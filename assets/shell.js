@@ -328,7 +328,7 @@
   }
   // That weekday's specials (STYLE.md schedule): Mon Morphemia Max + Arrhythmix; Tue Glimpsathon + Super Comorbix; Wed Super Zebritis;
   // Thu Long Linkase + Arrhythmix; Fri Sudokrine 9x9 (Wordemic Long is already slot 2); Sat Sensitosis Saturday + Cryptoplexy; Sun Anatomegaly Full Body + Grand Rounds.
-  var DAY3 = [["labelosis", "grandrounds"], ["morphemia", "arrhythmix"], ["glimpsis", "comorbix"], ["zebritis"], ["linkase", "arrhythmix"], ["panelysis"], ["sensitosis", "cryptogenic"]]; // Fri was Sudokrine (moved to Labs 29 Nov 2026)
+  var DAY3 = [["labelosis", "grandrounds"], ["morphemia", "arrhythmix"], ["glimpsis", "comorbix"], ["zebritis"], ["linkase", "arrhythmix"], ["panelysis"], ["sensitosis"]]; // Cryptoplexy left out of Today's 3 (29 Nov 2026); Fri was Sudokrine (moved to Labs 29 Nov 2026)
   function startIds() {
     var out = [], G = window.MW_GAMES || [];
     function byId(id) { return G.filter(function (x) { return x.id === id; })[0]; }
@@ -1744,14 +1744,14 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function hiddenOpen() {
       var n = new Date(), fm = new Date(mwFullNear(n.getTime()));
       var TDAY = n.getFullYear() + "-" + (n.getMonth() + 1) + "-" + n.getDate();
-      return { triagic: get("mw-open-quiet", "") === TDAY || n.getHours() >= 16, fridaemia: n.getDay() === 5 && n >= new Date(2026, 11, 11), lunicorn: get("mw-open-lunar", "") === TDAY || fm.toDateString() === n.toDateString(), toxiquest: !!get("mw-secret-toxic", 0) || n.getMonth() === 11, "dxtective-gauntlet": n.getDay() === 0 };
+      return { triagic: get("mw-open-quiet", "") === TDAY || n.getHours() >= 16, fridaemia: n.getDay() === 5 && n >= new Date(2026, 11, 11), lunicorn: get("mw-open-lunar", "") === TDAY || fm.toDateString() === n.toDateString(), toxiquest: !!get("mw-secret-toxic", 0) || n.getMonth() === 11, "dxtective-gauntlet": true };
     }
     // Open timed games go first in the grid; closed (stamped Hidden) ones go last.
     var TIMED = [["triagic", "Triagic", '<img src="/assets/mascots/triagic.svg" alt="" width="44" height="44" data-nolink>', "4pm to midnight", "#B3261E", "#FF8A80", "Fast ED triage"],
         ["fridaemia", "Fridaemia", '<img src="/assets/mascots/layla.svg" alt="" width="44" height="44" data-nolink>', "Fridays only", "#8A5A00", "#F2C46B", "Friday 5pm results"],
         ["lunicorn", "Lunicorn", '<img src="/assets/mascots/zebritis.svg" alt="" width="44" height="44" data-nolink>', "Full-moon days", "#5B3A8E", "#C9A3DD", "Ziggy’s colours"],
         ["toxiquest", "Toxiquest", '<img src="/assets/mascots/allergy.svg" alt="" width="44" height="44" data-nolink>', "From 1 December", "#2E6B3A", "#8FD18A", "Poison mysteries"],
-        ["dxtective-gauntlet", "Dx Gauntlet", '<img src="/assets/mascots/sherlock.svg" alt="" width="44" height="44" data-nolink>', "Sundays only", "#4A3480", "#B9A6E8", "Ten cases, no slips"]];
+        ["dxtective-gauntlet", "Dx Gauntlet", '<img src="/assets/mascots/sherlock.svg" alt="" width="44" height="44" data-nolink>', "Weekly", "#4A3480", "#B9A6E8", "Ten cases, no slips"]];
     function launched(id) { var L = { toxiquest: "2026-12-01", fridaemia: "2026-12-11", lunicorn: "2026-12-24", triagic: "2027-01-11" }[id], d = new Date(); return !!L && d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) >= L; }
     function timedList(openOnes) { if (NORMIE) return []; var o = hiddenOpen(); return TIMED.filter(function (h) { return !!o[h[0]] === openOnes; }); }
     function timedTile(h, on, done, chip) {

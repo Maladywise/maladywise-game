@@ -186,9 +186,9 @@ PAGES = {
 """ + END % dict(p="nm", etitle="Your eponyms", again="Play again"),
   scripts='<script defer src="signs.js?v=2"></script>\n<script defer src="facts.js?v=1"></script>\n<script defer src="nomulous.js?v=6"></script>'),
  "dxtective-gauntlet": dict(
-  title="Dxtective Gauntlet: Sunday Diagnosis Challenge", robots="index,follow", theme="#4A3480",
+  title="Dxtective Gauntlet: Weekly Diagnosis Challenge", robots="index,follow", theme="#4A3480",
   canon='<link rel="canonical" href="https://maladywise.com/dxtective-gauntlet/">\n',
-  desc="Dxtective Gauntlet is a free Sunday diagnosis challenge: ten cases in a row against Uncle Sherlock. One wrong answer and the run is over.",
+  desc="Dxtective Gauntlet is a free weekly diagnosis challenge: ten cases in a row against Uncle Sherlock. One wrong answer and the run is over.",
   foot="A teaching game. Cases are fictional.",
   css=""":root{--mg-a:#4A3480;--mg-b:#7A5230;--mg-hi:#FFE08A;--mg-soft:#F1ECF8}
 .gt-duo{display:flex;justify-content:center;align-items:flex-end;gap:6px}.gt-duo img{width:96px;height:96px}.gt-duo .gt-vs{font:700 20px var(--title);color:var(--mg-hi);margin-bottom:30px}
@@ -197,9 +197,9 @@ PAGES = {
 .gt-say{display:flex;gap:10px;align-items:center;font-style:italic;font-size:15px}.gt-say img{width:44px;height:44px;flex:none}""",
   body="""  <section class="mg-intro" id="gt-intro">
     <div class="gt-duo"><img class="mg-masc" src="/assets/mascots/dx.svg" alt="Dex the fox detective" width="96" height="96"><span class="gt-vs">v</span><img class="mg-masc" src="/assets/mascots/sherlock.svg" alt="Uncle Sherlock, a giant elk in a deerstalker" width="96" height="96"></div>
-    <p class="mg-kick">&#129418; Sundays only</p>
+    <p class="mg-kick">&#129418; Weekly · play any day</p>
     <h1>Dxtective Gauntlet</h1>
-    <p class="mg-lede">Dex’s Uncle Sherlock, a giant elk with enormous antlers, drops by every Sunday with a challenge: ten cases in a row. Fewer clues, more points. One wrong answer and the run is over. Beat his score to win.</p>
+    <p class="mg-lede">Dex’s Uncle Sherlock, a giant elk with enormous antlers, drops off a new challenge every week: ten cases in a row. Play it any day. Fewer clues, more points. One wrong answer and the run is over. Beat his score to win.</p>
     <p class="mg-lock" id="gt-lock" hidden></p>
     <button class="big" type="button" id="gt-play">Accept the challenge</button>
     <p class="mg-best" id="gt-best"></p>

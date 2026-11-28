@@ -6,7 +6,7 @@
   var G = window.MG, $ = G.$;
   var T = new Date(), DAY = G.localDay(T), WEEK = G.week(T), KEY = "mw-gauntlet-" + WEEK;
   var TEST = /[?&]t=open/.test(location.search);
-  var OPEN = TEST || T.getDay() === 0;
+  var OPEN = true; // 29 Nov 2026: open every day; still one new set of ten cases each week
   var r = G.rng("gauntlet-" + WEEK), TARGET = 30 + Math.floor(r() * 13);
   var SAY = {
     start: ["Ten cases, my dear Dex. One slip and the deerstalker is mine.", "I have solved cases on four continents. Your move.", "I’ll go easy on you. That was a joke."],
@@ -14,7 +14,7 @@
     ok: ["Correct. Carry on.", "Adequate.", "I’d have got it a clue earlier.", "Fine. Next."],
     no: ["Ha! The game is up.", "Dear me. Back to the textbooks.", "My antlers win again."],
     win: ["Well played. You may keep the hat.", "I concede. This week."],
-    lose: ["Sherlock wins this week. Same time next Sunday?"]
+    lose: ["Sherlock wins this week. New cases next week."]
   };
   function line(k) { var a = SAY[k]; return a[Math.floor(Math.random() * a.length)]; }
   var AUTO = 0, CASES = [], SET = [], idx = 0, score = 0, shown = 1, marks = [];
