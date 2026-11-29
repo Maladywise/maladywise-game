@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "63";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "65";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -250,10 +250,10 @@
   MED.HID[6].art = MED.HID[6].art.replace("</svg>", FACE(32, 56, 0.6) + FACE(68, 60, 0.6) + "</svg>");
   // 29 Nov 2026 (owner): 100-ward campaign. Each ward from 21 hides one secret organ (make a Kidney or bigger in that ward to reveal it).
   // Spread over the whole game, rarest last. Wards 21-30 are built; the rest of the plan is below for wards 31-100.
-  // 31 Oesophagus · 33 Big toe (gout ward) · 35 Duodenum · 37 Thyroid · 39 Jejunum · 41 Adrenal glands · 43 Ileum · 45 Larynx
-  // 47 Diaphragm · 49 Tendon · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix · 67 Breast · 70 Prostate
-  // 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus · 85 Umbilical cord · 88 Placenta · 91 Mesentery · 94 Interstitium
-  // 97 Tubarial glands · 100 Pituitary (gold, the rarest). Colon is already a hidden organ ("follow the wind").
+  // 31 Oesophagus · 32 Big toe · 34 Thyroid · 35 Duodenum · 37 Jejunum · 38 Adrenal glands (built, 30 Nov 2026)
+  // 43 Ileum · 45 Larynx · 47 Diaphragm · 49 Tendon · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix
+  // 67 Breast · 70 Prostate · 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus · 85 Umbilical cord · 88 Placenta
+  // 91 Mesentery · 94 Interstitium · 97 Tubarial glands · 100 Pituitary (gold, the rarest). Bosses every 3 wards from 33. Colon is already a hidden organ ("follow the wind").
   MED.HID = MED.HID.concat([
     { id: "nose", n: "Nose", ward: 21, clue: "Ward 21: sniff out the flu.", fact: "Your nose can tell apart a huge number of smells, and it warms, wets and filters every breath. Most colds and flu get in through it.",
       art: HSVG("<path d=\"M50 8 Q60 40 74 62 Q86 82 66 88 Q58 80 50 84 Q42 80 34 88 Q14 82 26 62 Q40 40 50 8Z\" fill=\"#F2C2A6\"/><ellipse cx=\"40\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/><ellipse cx=\"60\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/>", 50, 52, 0.7) },
@@ -276,6 +276,21 @@
     { id: "pancreas", n: "Pancreas", ward: 30, clue: "Ward 30: beat patient zero.", fact: "Your pancreas makes insulin to control blood sugar and juices to digest food. It sits behind the stomach, so pain from it often goes through to the back.",
       art: HSVG("<path d=\"M8 58 Q8 36 30 38 Q52 40 66 30 Q86 18 94 34 Q98 50 80 54 Q60 58 44 66 Q20 78 8 58Z\" fill=\"#F4D27A\"/><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"#D9A93A\" stroke=\"none\"/><circle cx=\"74\" cy=\"40\" r=\"3\" fill=\"#D9A93A\" stroke=\"none\"/>", 46, 50, 0.6) }
   ]);
+  MED.HID = MED.HID.concat([ // 30 Nov 2026: secret organs for wards 31-40
+    { id: "oesophagus", n: "Oesophagus", ward: 31, clue: "Ward 31: down the hatch.", fact: "Your oesophagus is a muscular tube about 25 cm long. Food doesn’t just fall down it: waves of muscle push it, which is why you can swallow upside down.",
+      art: HSVG("<path d=\"M40 6 L60 6 Q62 50 58 74 Q70 82 70 92 L30 92 Q30 82 42 74 Q38 50 40 6Z\" fill=\"#F2A3A0\"/><path d=\"M44 20 Q50 24 56 20 M44 36 Q50 40 56 36\" fill=\"none\" stroke=\"#C9666A\" stroke-width=\"2.5\"/>", 50, 56, 0.55) },
+    { id: "bigtoe", n: "Big toe", ward: 32, clue: "Ward 32: where gout loves to start.", fact: "The big toe joint is where gout most often first strikes, because uric acid crystals form more easily in cooler joints far from the heart.",
+      art: HSVG("<path d=\"M28 12 Q72 6 78 40 Q82 78 54 90 Q26 94 22 62 Q18 26 28 12Z\" fill=\"#F2C2A6\"/><path d=\"M36 16 Q56 12 64 24 Q62 40 46 40 Q32 38 36 16Z\" fill=\"#FBE3E8\"/>", 50, 64, 0.6) },
+    { id: "thyroid", n: "Thyroid", ward: 34, clue: "Ward 34: a butterfly in the neck.", fact: "Your butterfly-shaped thyroid sets your metabolism. Its hormones need iodine, which is why bread in Australia is made with iodised salt.",
+      art: HSVG("<path d=\"M50 52 Q40 30 26 22 Q8 18 10 46 Q12 76 34 74 Q46 70 50 58 Q54 70 66 74 Q88 76 90 46 Q92 18 74 22 Q60 30 50 52Z\" fill=\"#E27A8C\"/>", 0) },
+    { id: "duodenum", n: "Duodenum", ward: 35, clue: "Ward 35: the C-shaped first stop.", fact: "The duodenum is the first 25 cm or so of the small intestine. Bile and pancreatic juice pour into it, and most stomach ulcers that aren’t in the stomach are here.",
+      art: HSVG("<path d=\"M70 20 Q24 10 20 50 Q18 88 66 84\" fill=\"none\" stroke=\"#3A2A55\" stroke-width=\"24\" stroke-linecap=\"round\"/><path d=\"M70 20 Q24 10 20 50 Q18 88 66 84\" fill=\"none\" stroke=\"#F4B89A\" stroke-width=\"18\" stroke-linecap=\"round\"/>", 30, 50, 0.5) },
+    { id: "jejunum", n: "Jejunum", ward: 37, clue: "Ward 37: the busy middle bit.", fact: "The jejunum absorbs most of your food. Its name means ‘empty’ in Latin, because early anatomists usually found it empty after death.",
+      art: HSVG("<path d=\"M14 30 Q30 10 46 30 Q62 50 78 30 Q90 18 88 50 Q86 80 66 70 Q50 60 34 72 Q16 84 14 60\" fill=\"none\" stroke=\"#3A2A55\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M14 30 Q30 10 46 30 Q62 50 78 30 Q90 18 88 50 Q86 80 66 70 Q50 60 34 72 Q16 84 14 60\" fill=\"none\" stroke=\"#F6C2A8\" stroke-width=\"14\" stroke-linecap=\"round\"/>", 50, 48, 0.5) },
+    { id: "adrenal", n: "Adrenal glands", ward: 38, clue: "Ward 38: little hats on the kidneys.", fact: "Your two adrenal glands sit on top of the kidneys like hats. They make adrenaline, cortisol and aldosterone: your stress, sugar and salt hormones.",
+      art: HSVG("<path d=\"M14 46 L32 18 L48 46Z\" fill=\"#F2C14E\"/><path d=\"M52 46 L68 18 L86 46Z\" fill=\"#F2C14E\"/><ellipse cx=\"31\" cy=\"70\" rx=\"18\" ry=\"22\" fill=\"#8B3A62\"/><ellipse cx=\"69\" cy=\"70\" rx=\"18\" ry=\"22\" fill=\"#8B3A62\"/>", 0) }
+  ]);
+  MED.HID.forEach(function (h) { if (h.id === "thyroid") h.art = h.art.replace("</svg>", FACE(28, 48, 0.5) + FACE(72, 48, 0.5) + "</svg>"); if (h.id === "adrenal") h.art = h.art.replace("</svg>", FACE(31, 36, 0.38) + FACE(69, 36, 0.38) + "</svg>"); });
   // 29 Nov 2026 (owner): stones. Rare finds when you make the matching organ (any mode, any ward).
   MED.HID = MED.HID.concat([
     { id: "gallstone", n: "Gallstone", clue: "Some Gallbladders hide a little pebble.", fact: "Most gallstones are made of cholesterol. Lots of people have them without knowing, and most never cause symptoms. Trouble starts when one blocks the bile duct.",
@@ -1119,7 +1134,18 @@
     { n: ["Dental clinic", "Sunken chest"], lv: 8, dl: 60, box: true, mut: "narrow", find: "tooth", d: ["Every organ is in a specimen jar, and the chair is narrow. Make Lungs.", "Crates in a narrow gap. Make a whale shark."] },
     { n: ["ENT", "Echo cave"], lv: 8, dl: 60, flip: true, mut: "gust", find: "ear", d: ["Upside down AND windy: your balance is shot. Make Lungs.", "Topsy-turvy and windy."] },
     { n: ["Burns unit", "Sunburn beach"], lv: 8, time: 150, mut: "acid", find: "skin", d: ["Patients keep arriving. Make Lungs before the clock runs out.", "Make a whale shark before the clock runs out."] },
-    { n: ["Patient zero", "Kraken’s throne"], boss: 38, st: 3, dl: 100, abx: 5, kids: 6, eat: 3, mut: ["quake", "heavy"], find: "pancreas", d: ["The finale for now. The superbug starts as CRE, on a shaky, heavy ward, with six babies. Keep antibiotics away and vaccinate hard.", "The kraken king’s throne. Shaky, heavy, six babies."] }
+    { n: ["Patient zero", "Kraken’s throne"], boss: 38, st: 3, dl: 100, abx: 5, kids: 6, eat: 3, mut: ["quake", "heavy"], find: "pancreas", d: ["The finale for now. The superbug starts as CRE, on a shaky, heavy ward, with six babies. Keep antibiotics away and vaccinate hard.", "The kraken king’s throne. Shaky, heavy, six babies."] },
+    // 30 Nov 2026: wards 31-40. A boss every 3 wards (33, 36, 39), plus a pandemic finale at 40. Secret organs every other ward.
+    { n: ["Endoscopy suite", "Narrow reef"], lv: 8, dl: 60, mut: "narrow", find: "oesophagus", d: ["A camera down the oesophagus: everything’s squeezed into a narrow tube. Make Lungs.", "A narrow reef."] },
+    { n: ["Rheumatology", "Crab corner"], lv: 9, dl: 70, mut: "slippery", find: "bigtoe", d: ["Joints are slippery today. Make a Liver.", "Slippery rocks. Make a whale."] },
+    { n: ["Bird flu", "Gull island"], boss: 26, st: 0, vil: "birdflu", shape: "virus", bn: "bird flu", noAbx: true, morph: true, morphTxt: "IT JUMPED: ", cure: ["Antiviral", "💊", "Antiviral! Oseltamivir works best when it’s started within 48 hours of symptoms.", "an antiviral"], dl: 75, kids: 4, eat: 2, mut: "gust", d: ["H5N1 bird flu has jumped species. It’s a virus, so no antibiotics fall. Earn antivirals, pop the virions, and watch it adapt as you hurt it.", "A windy island kraken."] },
+    { n: ["Endocrinology", "Lantern bay"], lv: 9, dl: 70, mut: "lights", find: "thyroid", d: ["Hormones flicker: the lights keep going out. Make a Liver.", "Lights out. Make a whale."] },
+    { n: ["Gastro ward", "Tide pools"], lv: 9, dl: 70, mut: "flow", find: "duodenum", d: ["Everything moves along the gut. Make a Liver.", "Everything drifts. Make a whale."] },
+    { n: ["Anthrax lab", "Wreck site"], boss: 30, st: 0, vil: "anthrax", bn: "anthrax", abxGood: true, morph: true, morphTxt: "IT CHANGED: ", cure: ["Antitoxin", "💉", "Antitoxin! Antibodies that block anthrax toxin are given in severe cases, alongside antibiotics.", "an antitoxin"], dl: 75, abx: 5, kids: 3, eat: 1, mut: "heavy", d: ["A bacterium that antibiotics DO treat. For once, land the falling antibiotics right on it. Its spores hatch into babies: pop them.", "A heavy wreck. Sponges help this time."] },
+    { n: ["Small bowel", "Eel garden"], lv: 9, dl: 70, flip: true, find: "jejunum", d: ["Upside down: brains are small and microbes are big. Make a Liver.", "Topsy-turvy. Make a whale."] },
+    { n: ["ICU", "Deep trench"], lv: 9, time: 180, mut: "quake", find: "adrenal", d: ["Everything shakes and the clock’s running. Make a Liver in 3 minutes.", "Shaky and timed."] },
+    { n: ["Ebola unit", "Storm surge"], boss: 34, st: 0, vil: "ebola", shape: "ebola", bn: "Ebola", noAbx: true, morph: true, morphTxt: "NEW FILOVIRUS: ", cure: ["Antibodies", "💉", "Antibody treatment! Two Ebola antibody medicines cut deaths in trials. The Ebola vaccine also exists.", "an antibody treatment"], dl: 85, kids: 5, eat: 2, mut: ["gust", "heavy"], d: ["Full protective gear. Ebola spreads through body fluids; antibiotics are useless. Earn antibody treatments and pop every baby.", "A stormy surge with lots of babies."] },
+    { n: ["Pandemic", "Kraken tide"], boss: 36, st: 0, vil: "swineflu", shape: "virus", bn: "swine flu", noAbx: true, morph: true, morphTxt: "IT SPREAD: ", cure: ["Flu vaccine", "💉", "Vaccinated! Today’s yearly flu vaccine covers the H1N1 strain descended from 2009.", "a flu vaccine"], dl: 90, kids: 6, eat: 3, mut: ["quake", "slippery"], d: ["2009 all over again: H1N1 swine flu. Shaky, slippery, six babies. Vaccinate, pop and merge.", "The great kraken tide."] }
   ];
   var WARDKEY = "mrg-wards-" + (NORMIE ? "sea" : "med"), SETKEY = "mrg-set-" + (NORMIE ? "sea" : "med"), WARD = null, BOSS = null, wardWon = false;
   function wardsCleared() { return load(WARDKEY, { n: 0 }).n || 0; }
@@ -1579,6 +1605,26 @@
       { n: "Thrush", c: "#D9A93A", f: "Thrush: Candida overgrowth, often after antibiotics. Each antibiotic near it makes it worse." },
       { n: "Candida auris", c: "#B5762A", f: "Candida auris: a drug-resistant yeast that spreads in hospitals. WHO lists it as a critical priority fungus." }
     ],
+    birdflu: [
+      { n: "Bird flu H5N1", c: "#7FB3D5", f: "Bird flu (H5N1) mostly infects wild birds and poultry, and since 2024 US dairy cows. Human cases are rare but can be severe." },
+      { n: "H5N1 in mammals", c: "#5D8FB8", f: "Each jump into mammals gives the virus more chances to adapt. Health agencies test animals and farm workers closely." },
+      { n: "Human-adapted H5N1", c: "#3B6A96", f: "The worry: a version that spreads easily between people. That hasn’t happened. Antivirals like oseltamivir work best within 48 hours." }
+    ],
+    swineflu: [
+      { n: "Swine flu H1N1", c: "#F2A6B8", f: "Swine flu: a 2009 H1N1 flu that mixed pig, bird and human flu genes, and caused the first pandemic of this century." },
+      { n: "Pandemic H1N1", c: "#E07A96", f: "In 2009 it hit younger people harder than usual, because older people had some immunity from similar past strains." },
+      { n: "Seasonal H1N1", c: "#B8506E", f: "Today its descendants are a regular seasonal flu, covered by each year’s flu vaccine." }
+    ],
+    anthrax: [
+      { n: "Anthrax spores", c: "#C9C1A8", f: "Anthrax: a bacterium whose spores can survive in soil for decades. People catch it from infected animals or animal products." },
+      { n: "Anthrax bacilli", c: "#A79D7C", f: "Inside the body, spores turn into rod-shaped bacteria that multiply. Skin anthrax leaves a painless black scab." },
+      { n: "Anthrax toxin", c: "#6E6448", f: "The toxin does the damage. Severe cases get antitoxin antibodies alongside antibiotics." }
+    ],
+    ebola: [
+      { n: "Ebola", c: "#C77DBA", f: "Ebola spreads through the body fluids of very sick people. On average it has killed about half of those infected." },
+      { n: "Sudan virus", c: "#9C5A92", f: "Sudan virus is an Ebola cousin. The licensed Ebola vaccine and antibody treatments don’t cover it." },
+      { n: "Marburg virus", c: "#6E3A6A", f: "Marburg, another filovirus, causes a similar illness. Early supportive care, fluids and isolation save lives." }
+    ],
     parasite: [
       { n: "Tapeworm", c: "#E7B7A0", f: "Tapeworm: a gut parasite that can grow metres long. Antibiotics don’t touch it; antiparasitic drugs do. Hurt it and it hands over to a different parasite." },
       { n: "Hookworm", c: "#C98B78", f: "Hookworm: gets in through bare skin, lives in the gut and drinks blood, causing iron deficiency." },
@@ -1659,7 +1705,11 @@
       if (healed) { score += 30 * healed; TL.cure += 30 * healed; floatTxt(x, y - 10, (NORMIE ? "Saved" : "Healed") + " +" + 30 * healed); toast(NORMIE ? "Calm potion saved it!" : "The vaccine helped this organ fight it off."); sfx("chime"); hud(); return; }
       { floatTxt(x, y - 10, NORMIE ? "Missed!" : "Missed!"); toast(NORMIE ? "Calm potion missed. Aim it right on the kraken." : VAX.n + " missed. Aim it right on the " + BN() + "."); } return; }
     var k = ABX[c.ab === undefined ? 1 : c.ab];
-    if (d <= b.r + PO.r + k.reach) { for (var i = 0; i < k.evo; i++) bossEvolve(); }
+    if (d <= b.r + PO.r + k.reach && WARD !== null && WARDS[WARD].abxGood) { // 30 Nov 2026: anthrax is a normal bacterium: antibiotics work
+      var dm = 2 + k.evo; b.hp = Math.max(1, b.hp - dm); b.hitT = performance.now(); floatTxt(b.body.position.x, b.body.position.y - b.r - 10, "💊 −" + dm); sfx("pop", 6);
+      if (!b.abxT2) { b.abxT2 = 1; toast("Antibiotics work on anthrax! Ciprofloxacin or doxycycline are standard. Land them on it."); }
+    }
+    else if (d <= b.r + PO.r + k.reach) { for (var i = 0; i < k.evo; i++) bossEvolve(); }
     else { score += k.pts; TL.cure += k.pts; floatTxt(x, y - 10, "+" + k.pts); toast(NORMIE ? "Sponge kept clear. Nice." : "Good stewardship: no antibiotic near the bug. +" + k.pts); sfx("chime"); hud(); }
   }
   function bossDevolve() { // 28 Nov 2026: a vaccine knocks the bug back a stage (or hurts it at MSSA)
@@ -1696,9 +1746,9 @@
       toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); setTimeout(wardWin, 900);
     } else {
       var vk0 = vilKind();
-      if ((vk0 === "virus" || vk0 === "parasite") && b.st < 2 && b.hp <= b.max * (b.st ? 1 / 3 : 2 / 3)) { // 29 Nov 2026: a new form, not a stronger one
+      if ((vk0 === "virus" || vk0 === "parasite" || WARDS[WARD].morph) && b.st < 2 && b.hp <= b.max * (b.st ? 1 / 3 : 2 / 3)) { // 29 Nov 2026: a new form, not a stronger one
         b.st++; b.evoT = performance.now(); shakeBoard(2); sfx("germ");
-        toastBig(vk0 === "virus" ? "IT MUTATED: " + BSTAGE[b.st].n.toUpperCase() : "NEW PARASITE: " + BSTAGE[b.st].n.toUpperCase());
+        toastBig(WARDS[WARD].morphTxt ? WARDS[WARD].morphTxt + BSTAGE[b.st].n.toUpperCase() : vk0 === "virus" ? "IT MUTATED: " + BSTAGE[b.st].n.toUpperCase() : "NEW PARASITE: " + BSTAGE[b.st].n.toUpperCase());
         setTimeout(function () { toast(BSTAGE[b.st].f); }, 1300);
       } else if (b.hp <= b.max / 2 && !b.half) { b.half = true; toast(NORMIE ? "The kraken is sulking. Keep going!" : "The " + BN() + " is weakening. Keep going!"); }
     }
@@ -1874,8 +1924,8 @@
   function kidsClear() { var b = BOSS; if (!b) return; if (b.vic && b.vic.inf && !b.vic.gone) setInf(b.vic, false); b.vic = null; if (!b.kids) return; b.kids.forEach(function (k) { if (k.vic && k.vic.inf && !k.vic.gone) setInf(k.vic, false); C.remove(engine.world, k); poof(k.position.x, k.position.y, k.kr); }); b.kids = []; }
   // 29 Nov 2026 (owner): villains look like what they are. Virus: a spiky flu particle; fungus: a mushroom; parasites change species
   // as they're hurt (tapeworm, then hookworm, then malaria in a red cell). The physics body stays a circle.
-  function vilKind() { return !NORMIE && WARD !== null && WARDS[WARD] && WARDS[WARD].vil || ""; }
-  var VFACE = { virus: [0, 0, 0.85], fungus: [0, -20, 0.8], p0: [0, -2, 0.7], p1: [-2, -6, 0.7], p2: [-4, 0, 0.7] }; // face offset and scale per body
+  function vilKind() { var w = !NORMIE && WARD !== null && WARDS[WARD]; return w ? (w.shape || w.vil || "") : ""; }
+  var VFACE = { virus: [0, 0, 0.85], anthrax: [0, 12, 0.62], ebola: [0, 0, 0.62], fungus: [0, -20, 0.8], p0: [0, -2, 0.7], p1: [-2, -6, 0.7], p2: [-4, 0, 0.7] }; // face offset and scale per body
   function shade(hex, k) { var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, bl = n & 255; function f(v) { return Math.max(0, Math.min(255, Math.round(k > 0 ? v + (255 - v) * k : v * (1 + k)))); } return "rgb(" + f(r) + "," + f(g) + "," + f(bl) + ")"; }
   function vilBody(vk, st, col, now) {
     var D = "#2A1E3D"; ctx.lineWidth = 3; ctx.strokeStyle = D;
@@ -1886,6 +1936,9 @@
         ctx.fillStyle = i % 2 ? shade(col, 0.45) : shade(col, -0.25); ctx.beginPath(); ctx.arc(c * 52, s2 * 52, 5, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
       ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 0, 38, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
       ctx.fillStyle = "rgba(255,255,255,.28)"; ctx.beginPath(); ctx.arc(-15, -18, 11, 0, Math.PI * 2); ctx.fill();
+      var wv = WARD !== null && WARDS[WARD].vil;
+      if (wv === "birdflu") { ctx.fillStyle = "#F2A83A"; ctx.beginPath(); ctx.moveTo(-8, 6); ctx.lineTo(8, 6); ctx.lineTo(0, 18); ctx.closePath(); ctx.fill(); ctx.stroke(); } // a little beak
+      if (wv === "swineflu") { ctx.fillStyle = "#F7C6D2"; ctx.beginPath(); ctx.ellipse(0, 9, 11, 7, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); ctx.fillStyle = D; ctx.beginPath(); ctx.arc(-4, 9, 2, 0, 7); ctx.arc(4, 9, 2, 0, 7); ctx.fill(); } // a pig snout
       return;
     }
     if (vk === "fungus") { // a toadstool: pale stem, domed cap with spots; gills on the last stage
@@ -1894,6 +1947,18 @@
       if (st >= 2) { ctx.lineWidth = 1.5; for (var g = -40; g <= 40; g += 10) { ctx.beginPath(); ctx.moveTo(g, 2 - Math.abs(g) * 0.08); ctx.lineTo(g * 0.4, -2); ctx.stroke(); } ctx.lineWidth = 3; }
       ctx.fillStyle = "rgba(255,255,255,.85)"; [[-32, -26, 6], [26, -34, 7], [2, -44, 4.5], [38, -14, 4], [-14, -40, 4]].forEach(function (d) { ctx.beginPath(); ctx.arc(d[0], d[1], d[2], 0, Math.PI * 2); ctx.fill(); });
       return;
+    }
+    if (vk === "anthrax") { // boxcar-shaped rods in a chain (spores on the first stage)
+      if (st === 0) { [[-26, 10], [0, -6], [26, 10], [-12, 30], [14, 30]].forEach(function (p, i) { ctx.fillStyle = i % 2 ? shade(col, -0.15) : col; ctx.beginPath(); ctx.ellipse(p[0], p[1], 18, 14, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }); ctx.fillStyle = col; ctx.beginPath(); ctx.ellipse(0, 4, 34, 26, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); return; }
+      for (var q2 = -2; q2 <= 2; q2++) { if (!q2) continue; ctx.fillStyle = q2 % 2 ? shade(col, -0.12) : col; ctx.beginPath(); ctx.rect(q2 * 30 - 13, 4 + Math.abs(q2) * 4, 26, 32); ctx.fill(); ctx.stroke(); }
+      ctx.fillStyle = col; ctx.beginPath(); ctx.rect(-20, -8, 40, 52); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "rgba(255,255,255,.25)"; ctx.fillRect(-14, -2, 8, 30); return;
+    }
+    if (vk === "ebola") { // a long filament curled into a shepherd's crook, head at the curl
+      ctx.lineCap = "round"; ctx.lineWidth = 26; ctx.strokeStyle = D; ctx.beginPath(); ctx.moveTo(-34, 44); ctx.bezierCurveTo(-40, 0, -30, -10, -10, -4); ctx.bezierCurveTo(30, 6, 46, -30, 20, -40); ctx.stroke();
+      ctx.lineWidth = 20; ctx.strokeStyle = col; ctx.stroke();
+      ctx.lineWidth = 3; ctx.strokeStyle = D; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 0, 26, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.strokeStyle = shade(col, 0.4); ctx.lineWidth = 2; for (var e2 = -16; e2 <= 16; e2 += 8) { ctx.beginPath(); ctx.moveTo(e2, -22); ctx.lineTo(e2, -26); ctx.stroke(); } ctx.strokeStyle = D; ctx.lineWidth = 3; return;
     }
     // parasites
     if (st === 0) { // tapeworm: a small head and a long tail of flat segments, rising out of the gut
@@ -1921,6 +1986,8 @@
     var D = "#2A1E3D"; ctx.lineWidth = 2; ctx.strokeStyle = D; ctx.fillStyle = col;
     if (vk === "virus") { for (var i = 0; i < 8; i++) { var a = i * Math.PI / 4, c = Math.cos(a), s2 = Math.sin(a); ctx.beginPath(); ctx.moveTo(c * r * 0.8, s2 * r * 0.8); ctx.lineTo(c * r * 1.2, s2 * r * 1.2); ctx.stroke(); ctx.beginPath(); ctx.arc(c * r * 1.25, s2 * r * 1.25, r * 0.14, 0, 7); ctx.fill(); ctx.stroke(); } ctx.beginPath(); ctx.arc(0, 0, r * 0.85, 0, 7); ctx.fill(); ctx.stroke(); return; }
     if (vk === "fungus") { ctx.fillStyle = "#F3E9D8"; ctx.beginPath(); ctx.rect(-r * 0.3, 0, r * 0.6, r * 0.9); ctx.fill(); ctx.stroke(); ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-r * 1.1, r * 0.1); ctx.bezierCurveTo(-r * 1.1, -r * 1.2, r * 1.1, -r * 1.2, r * 1.1, r * 0.1); ctx.closePath(); ctx.fill(); ctx.stroke(); return; }
+    if (vk === "anthrax") { ctx.beginPath(); ctx.rect(-r * 0.9, -r * 0.6, r * 1.8, r * 1.2); ctx.fill(); ctx.stroke(); return; }
+    if (vk === "ebola") { ctx.beginPath(); ctx.arc(0, 0, r * 0.8, 0, 7); ctx.fill(); ctx.stroke(); ctx.lineCap = "round"; ctx.lineWidth = r * 0.5; ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(r * 0.6, r * 0.4); ctx.quadraticCurveTo(r * 1.4, r * 1.2, r * 0.4, r * 1.4); ctx.stroke(); ctx.lineWidth = 2; ctx.strokeStyle = D; return; }
     if (st === 2) { ctx.beginPath(); ctx.moveTo(0, -r * 1.1); ctx.quadraticCurveTo(r * 1.1, r * 0.2, 0, r * 0.95); ctx.quadraticCurveTo(-r * 1.1, r * 0.2, 0, -r * 1.1); ctx.fill(); ctx.stroke(); return; } // merozoite
     ctx.lineCap = "round"; ctx.lineWidth = r * 0.9; ctx.strokeStyle = D; ctx.beginPath(); ctx.moveTo(-r, r * 0.4); ctx.quadraticCurveTo(0, -r * 0.9, r, r * 0.4); ctx.stroke(); ctx.lineWidth = r * 0.65; ctx.strokeStyle = col; ctx.stroke(); ctx.lineWidth = 2; ctx.strokeStyle = D; // larva
   }
@@ -1952,7 +2019,7 @@
     var sc = R0 / BOSS_R; ctx.scale(sc, sc);
     ctx.lineWidth = 3; ctx.strokeStyle = "#2A1E3D"; ctx.fillStyle = hurt ? "#FFB0B0" : evo ? "#FFFFFF" : BSTAGE[b.st].c;
     var vk = vilKind();
-    if (vk) { vilBody(vk, b.st, ctx.fillStyle, now); var fp = VFACE[vk === "parasite" ? "p" + b.st : vk]; ctx.translate(fp[0], fp[1]); ctx.scale(fp[2], fp[2]); }
+    if (vk) { vilBody(vk, b.st, ctx.fillStyle, now); var fp = VFACE[vk === "parasite" ? "p" + b.st : vk] || VFACE.virus; ctx.translate(fp[0], fp[1]); ctx.scale(fp[2], fp[2]); }
     else {
     ctx.beginPath(); // spiky body (Medical, spikier as it evolves) or a lumpy kraken (Normie)
     var sp = 28 + b.st * 4;
