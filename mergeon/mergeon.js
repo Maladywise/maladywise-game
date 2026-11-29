@@ -250,9 +250,10 @@
   MED.HID[6].art = MED.HID[6].art.replace("</svg>", FACE(32, 56, 0.6) + FACE(68, 60, 0.6) + "</svg>");
   // 29 Nov 2026 (owner): 100-ward campaign. Each ward from 21 hides one secret organ (make a Kidney or bigger in that ward to reveal it).
   // Spread over the whole game, rarest last. Wards 21-30 are built; the rest of the plan is below for wards 31-100.
-  // 31 Oesophagus · 34 Thyroid · 37 Adrenal glands · 40 Larynx · 43 Diaphragm · 46 Tendon · 49 Cartilage · 52 Spinal cord · 55 Nerve
-  // 58 Retina · 61 Lens · 64 Appendix · 67 Breast · 70 Prostate · 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus
-  // 85 Umbilical cord · 88 Placenta · 91 Mesentery · 94 Interstitium · 97 Tubarial glands · 100 Pituitary (gold, the rarest)
+  // 31 Oesophagus · 33 Big toe (gout ward) · 35 Duodenum · 37 Thyroid · 39 Jejunum · 41 Adrenal glands · 43 Ileum · 45 Larynx
+  // 47 Diaphragm · 49 Tendon · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix · 67 Breast · 70 Prostate
+  // 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus · 85 Umbilical cord · 88 Placenta · 91 Mesentery · 94 Interstitium
+  // 97 Tubarial glands · 100 Pituitary (gold, the rarest). Colon is already a hidden organ ("follow the wind").
   MED.HID = MED.HID.concat([
     { id: "nose", n: "Nose", ward: 21, clue: "Ward 21: sniff out the flu.", fact: "Your nose can tell apart a huge number of smells, and it warms, wets and filters every breath. Most colds and flu get in through it.",
       art: HSVG("<path d=\"M50 8 Q60 40 74 62 Q86 82 66 88 Q58 80 50 84 Q42 80 34 88 Q14 82 26 62 Q40 40 50 8Z\" fill=\"#F2C2A6\"/><ellipse cx=\"40\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/><ellipse cx=\"60\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/>", 50, 52, 0.7) },
