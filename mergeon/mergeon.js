@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "52";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "53";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -301,8 +301,8 @@
     ' <div class="board" id="mrg-board"><canvas id="mrg-cv" aria-label="Mergeon board. Move to aim, tap or press space to drop."></canvas><div class="toast" id="mrg-toast" hidden></div><div class="combo" id="mrg-combo" hidden></div><div class="learn" id="mrg-learn" role="status" hidden></div><div class="over" id="mrg-over" hidden></div></div>' +
     ' <div class="tbar" id="mrg-tbar"><span class="tgt" id="mrg-tgt"></span><span class="tools" id="mrg-tools"><button type="button" class="tool" id="mrg-cut"></button><button type="button" class="tool rx" id="mrg-rx" hidden></button><button type="button" class="tool" id="mrg-shake">Shake</button><button type="button" class="tool" id="mrg-wards" hidden>🏥 Wards</button><button type="button" class="tool" id="mrg-scores">🏆 Scores</button></span><div class="fact" id="mrg-fact" role="status" hidden></div></div>' +
     ' <div class="chain" id="mrg-chain"></div>' +
-    ' <div class="top3" id="mrg-top3" hidden></div>' +
     ' <div class="skins" id="mrg-skins" role="group" aria-label="Skins"></div>' +
+    ' <div class="top3" id="mrg-top3" hidden></div>' +
     ' <p class="note" id="mrg-mode"></p>' +
     ' <div class="result" id="mrg-result" hidden></div>' +
     ' <p class="note" id="mrg-nextday" hidden></p>' + // hidden 28 Nov 2026
