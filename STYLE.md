@@ -165,9 +165,11 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 ## X posts: USEFUL TEACHING, SELF-CONTAINED (27 Nov 2026, owner's decision; overrides EVERY older X section below and every task prompt where they conflict)
 
 **Daily 9am MCQ (29 Nov 2026, after a 72K-view example; scheduled automatically by the evening trends task, owner-approved):**
-- Post 1: one clinical question, four options A to D, no hints in the wording, plausible distractors, ends "Answer in the reply 👇". No link, no image.
-- Post 2 (the first reply): "Answer: X) …", then why, the common trap, and the practical next step for clinic.
-- Post 3: "🐧 Penguin pebble:" one weird-but-true fact, bit of medical history or surprising trivia linked to the topic, then optionally one line "Today's puzzles go there too → https://maladywise.com/".
+- Audience: doctors and health-adjacent professionals (nurses, pharmacists, allied health, students). Write for clinicians, not the public.
+- Difficulty ramps through the week: Mon easiest (core textbook) → Sun hardest (registrar/fellowship level). Question stems are short vignettes with real numbers where possible (e.g. "Potassium 7.1, broad QRS"), or "Which is NOT…" for harder days.
+- Post 1: question, four options A to D, plausible distractors (at least one tempting trap), no hints, ends "Answer in the reply 👇". No link, no image.
+- Post 2: "Answer: X) …", the why, and "The trap:" (why the tempting wrong answer is wrong).
+- Post 3: informative payload, mixing as fits: "Clinic pearl:" (doses, thresholds, what to order, what to do next), "By the numbers:" (risk, prevalence, sensitivity), what's changed in recent guidelines, a myth-bust; then "🐧 Penguin pebble:" one weird-but-true fact, history or trivia. A 4th post is fine if the content earns it.
 - Topic: draw on the ideas in THAT DAY's puzzles across the games (the theme, organs, drugs, tests, conditions in them), so the quiz and the puzzles feel connected. NEVER reveal or hint at a guess-game answer for that day (Dxtective, Wordemic, Morphemia, Gridectomy, Suturix, Linkase, Zebritis, Comorbix groups, Triviosis questions): quiz a neighbouring concept instead. If no puzzle concept suits, use a high-yield GP pearl (bloods, drug interactions, red flags, ECG, vaccines, myths).
 - Every fact verified against a current reputable source; each post ≤280 characters; Australian spelling; Ahpra/TGA-safe (general guidance, no individual advice); no repeat of a topic used in the last 180 days (_social/pearls-used.json).
 - Purpose: X is for genuinely useful puzzles, information and teaching, NOT for driving site traffic. Every post must be complete on X: the answer, the teaching point and a one-line source live in the post or its first reply. A site link is optional, only ever in the LAST post of a thread, and never in post 1 or 2.
