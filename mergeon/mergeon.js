@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "62";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "63";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -509,7 +509,7 @@
   }
   function roll(prev) { var v = roll1(), n = 0; if (NOREP && prev !== undefined) while (v === prev && n++ < 20) v = roll1(); return v; }
   function newRun(isPractice) {
-    practice = !!isPractice; over = false; score = 0; top = -1; merges = []; canDrop = true;
+    practice = !!isPractice; over = false; score = 0; top = -1; merges = []; canDrop = true; WBCS = []; wbcAt = -1; wbcSeen = {};
     rnd = mulberry32(isPractice ? (Math.random() * 4294967296) >>> 0 : dayNum(day) * 2654435761 >>> 0);
     NOREP = practice || String(day) >= NEWDAY; NEW = NOREP; OUT = NEW && weekday(day) === 0; FIVE = practice || String(day) >= FIVEDAY; BIG = practice || String(day) >= BIGDAY; finished = false;
     O.forEach(function (q, i) { if (q.r0 === undefined) q.r0 = q.r; q.r = BIG && i >= 4 ? Math.round(q.r0 * BIGK) : q.r0; });
@@ -1705,7 +1705,7 @@
   }
   function bossTick() { // once per physics step: a slow sway; it coughs out pieces (bigger and more often as it evolves); stray antibiotics settle
     var b = BOSS; if (!b || b.dead || (over && !limbo)) return;
-    b.ph += 1; if (!over) abxSky(b); var nx = b.x0 + Math.sin(b.ph / Math.max(120, 240 - b.st * 30)) * B_SWAY;
+    b.ph += 1; if (!over) { abxSky(b); wbcSky(b); } var nx = b.x0 + Math.sin(b.ph / Math.max(120, 240 - b.st * 30)) * B_SWAY;
     Bd.setPosition(b.body, { x: nx, y: H - b.r - 2 });
     var every = Math.max(240, (b.max >= 16 ? 420 : 600) - b.st * 60);
     var wk = WARDS[WARD] || {};
@@ -1713,7 +1713,7 @@
       if (wk.kids) kidSpawn(b, nx, wk.kids); // 28 Nov 2026: baby bugs instead of coughed-up organs
       else { var o = add(Math.min(b.st, 2), nx + (Math.random() < 0.5 ? -1 : 1) * 20, b.body.position.y - b.r - 20); Bd.setVelocity(o, { x: (Math.random() - 0.5) * 3, y: -6 }); o.fresh = performance.now(); floatTxt(nx, b.body.position.y - b.r - 30, NORMIE ? "blub!" : "cough!"); }
     }
-    if (b.ph % 20 === 0) { abxDecay(b); abxHeal(); bossInfect(b); if (b.kids && b.kids.length) kidInfect(b); }
+    if (b.ph % 20 === 0) { wbcTick(b); abxDecay(b); abxHeal(); bossInfect(b); if (b.kids && b.kids.length) kidInfect(b); }
     if (b.ph % 20 === 0) { var now = performance.now(); pieces().forEach(function (q) { if (q.lv === CURE && q.ab === undefined && !q.gone && q.fresh && now - q.fresh > 2200 && Math.abs(q.velocity.y) < 0.6) { q.gone = true; merges.push([q, q, "cure"]); } }); }
   }
   // ---------- baby bugs (28 Nov 2026): block the pile, eat small pieces, popped by merges next to them ----------
@@ -1788,6 +1788,68 @@
     k.kr = KID_R; k.eatT = steps + 240; k.born = 0; Bd.setVelocity(k, { x: (Math.random() - 0.5) * 4, y: -6.5 }); C.add(engine.world, k); b.kids.push(k);
     floatTxt(nx, b.body.position.y - b.r - 30, NORMIE ? "blub!" : "pop!"); sfx("germ");
     if (!b.kidT) { b.kidT = 1; toast(NORMIE ? "A baby kraken! It gobbles the smallest creatures. Merge next to it to pop it." : "A baby bug! It eats the smallest organs and grows. Merge next to it to pop it."); }
+  }
+  // 30 Nov 2026 (owner): white blood cell helpers on wards with baby bugs. One drifts down every 6–12 organ drops and works
+  // on its own for 12 s. Neutrophils eat babies (then die: pus), macrophages eat babies and stray antibiotics, killer T cells
+  // attack the boss, eosinophils hit parasites twice as hard. They're not pieces: they never merge.
+  var WBC = {
+    neu: { n: "Neutrophil", c: "#EEE6FA", k: "#7A4FB0", f: "Neutrophils: your first responders, about 6 in 10 white cells. They eat germs, then die. Pus is mostly dead neutrophils.", say: "It eats baby bugs it touches." },
+    mac: { n: "Macrophage", c: "#F4DCC0", k: "#A0643A", f: "Macrophages: big eaters that hoover up germs, debris and dead cells, then show the pieces to T cells.", say: "It eats baby bugs and stray antibiotics." },
+    tk: { n: "Killer T cell", c: "#CFEBD6", k: "#2F7A4A", f: "Killer T cells: they recognise infected cells and make them self-destruct.", say: "Let it touch the boss to attack it." },
+    eos: { n: "Eosinophil", c: "#FBD0D4", k: "#B8324A", f: "Eosinophils: parasite fighters (and allergy drivers). Their granules stain bright red-orange in the lab.", say: "It hits parasites twice as hard." }
+  };
+  var WBCS = [], wbcAt = -1, wbcSeen = {}, WBC_R = 19, WBC_LIFE = 720;
+  function wbcSky(b) {
+    if (NORMIE || WARD === null || !WARDS[WARD].kids || !drops) return;
+    if (wbcAt < 0) wbcAt = drops + 6 + Math.floor(Math.random() * 7);
+    if (drops < wbcAt) return;
+    wbcAt = drops + 6 + Math.floor(Math.random() * 7);
+    var par = vilKind() === "parasite", opts = par ? ["eos", "eos", "neu", "mac"] : ["neu", "neu", "mac", "tk"], k = opts[Math.floor(Math.random() * opts.length)];
+    var o = B.circle(WBC_R + 8 + Math.random() * (W - 2 * WBC_R - 16), WBC_R + 4, WBC_R, { label: "wbc", restitution: 0.1, friction: 0.6, frictionAir: 0.04, density: 0.0006 });
+    o.wk = k; o.wS = steps; o.eat = 0; o.hitS = 0; C.add(engine.world, o); WBCS.push(o); sfx("chime");
+    if (!wbcSeen[k]) { wbcSeen[k] = 1; toast("🛡 " + WBC[k].n + "! " + WBC[k].say + " " + WBC[k].f); }
+  }
+  function wbcGone(o, txt) { o.dead = true; C.remove(engine.world, o); poof(o.position.x, o.position.y, WBC_R); if (txt) floatTxt(o.position.x, o.position.y - 24, txt); }
+  function wbcTick(b) {
+    WBCS = WBCS.filter(function (o) {
+      if (o.dead) return false;
+      if (steps - o.wS >= WBC_LIFE) { wbcGone(o); return false; }
+      var x = o.position.x, y = o.position.y;
+      if ((o.wk === "neu" || o.wk === "mac") && b.kids && b.kids.length) { // eat a touching baby
+        var hit = null; b.kids.forEach(function (k) { if (!hit && Math.hypot(x - k.position.x, y - k.position.y) <= WBC_R + k.kr + 4) hit = k; });
+        if (hit) {
+          b.kids = b.kids.filter(function (k) { return k !== hit; }); C.remove(engine.world, hit); poof(hit.position.x, hit.position.y, hit.kr);
+          score += 15; TL.merge += 15; floatTxt(x, y - 26, "gulp! +15"); hud(); o.eat++;
+          if (o.wk === "neu" && o.eat >= 3) { wbcGone(o, "pus 💛"); return false; }
+        }
+      }
+      if (o.wk === "mac") pieces().forEach(function (q) { // tidy up stray antibiotics
+        if (q.lv === CURE && q.ab !== undefined && !q.gone && Math.hypot(x - q.position.x, y - q.position.y) <= WBC_R + rad(q) + 4) { q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q)); floatTxt(x, y - 26, "tidied!"); }
+      });
+      if ((o.wk === "tk" || o.wk === "eos") && !b.dead && steps - o.hitS >= 60 && Math.hypot(x - b.body.position.x, y - b.body.position.y) <= WBC_R + b.r + 8) {
+        o.hitS = steps; bossHit(b.body.position.x, b.body.position.y, o.wk === "eos" && vilKind() === "parasite" ? 5 : 1);
+      }
+      return true;
+    });
+  }
+  function wbcDraw(now) {
+    WBCS.forEach(function (o) {
+      if (o.dead) return; var w = WBC[o.wk], x = o.position.x, y = o.position.y, r = WBC_R, age = steps - o.wS;
+      var fa = Math.max(0.15, Math.min(1, (WBC_LIFE - age) / 180));
+      ctx.save(); ctx.globalAlpha = fa; ctx.translate(x, y); ctx.lineWidth = 2.5; ctx.strokeStyle = "#2A1E3D"; ctx.fillStyle = w.c;
+      ctx.beginPath();
+      if (o.wk === "mac") { for (var i = 0; i <= 14; i++) { var a = i / 14 * Math.PI * 2, rr = r * (1.05 + 0.18 * Math.sin(i * 2.3 + now / 400)); ctx[i ? "lineTo" : "moveTo"](Math.cos(a) * rr, Math.sin(a) * rr); } ctx.closePath(); }
+      else ctx.arc(0, 0, r, 0, Math.PI * 2);
+      ctx.fill(); ctx.stroke();
+      ctx.fillStyle = w.k; ctx.globalAlpha = fa * 0.85;
+      if (o.wk === "neu") [[-7, -3], [0, -8], [7, -3]].forEach(function (p) { ctx.beginPath(); ctx.arc(p[0], p[1], 5, 0, Math.PI * 2); ctx.fill(); }); // three-lobed nucleus
+      else if (o.wk === "eos") { [[-6, -6], [6, -6]].forEach(function (p) { ctx.beginPath(); ctx.arc(p[0], p[1], 5.5, 0, Math.PI * 2); ctx.fill(); }); ctx.fillStyle = "#E0673A"; [[-10, 6], [-4, 10], [3, 8], [9, 4], [12, -2], [-12, -1]].forEach(function (p) { ctx.beginPath(); ctx.arc(p[0], p[1], 1.8, 0, Math.PI * 2); ctx.fill(); }); }
+      else if (o.wk === "tk") { ctx.beginPath(); ctx.arc(0, -2, r * 0.62, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = fa; ctx.strokeStyle = w.k; for (var j = 0; j < 8; j++) { var a2 = j / 8 * Math.PI * 2; ctx.beginPath(); ctx.moveTo(Math.cos(a2) * r, Math.sin(a2) * r); ctx.lineTo(Math.cos(a2) * (r + 5), Math.sin(a2) * (r + 5)); ctx.stroke(); } }
+      else { ctx.beginPath(); ctx.ellipse(4, -4, 7, 6, 0, 0, Math.PI * 2); ctx.fill(); }
+      ctx.globalAlpha = fa; ctx.fillStyle = "#2A1E3D"; ctx.beginPath(); ctx.arc(-5, 4, 2.2, 0, Math.PI * 2); ctx.arc(5, 4, 2.2, 0, Math.PI * 2); ctx.fill();
+      ctx.lineWidth = 1.8; ctx.beginPath(); ctx.arc(0, 8, 3.5, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+      ctx.restore();
+    });
   }
   function kidHit(x, y, n) {
     var b = BOSS; if (!b || !b.kids || !b.kids.length) return;
@@ -1884,7 +1946,7 @@
       ctx.fillStyle = wc; ctx.beginPath(); ctx.arc(b.wx, 16, 12, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = "#FFFFFF"; ctx.font = "700 14px Poppins,system-ui,sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(ABX[b.wk].s, b.wx, 17); ctx.restore();
     }
-    kidsDraw(b, now); dyingDraw(now);
+    kidsDraw(b, now); dyingDraw(now); wbcDraw(now);
     var R0 = b.r, x = b.body.position.x, y = b.body.position.y, hurt = now - b.hitT < 250, evo = now - b.evoT < 600, k = 1 + (0.03 + b.st * 0.012) * Math.sin(now / Math.max(120, 260 - b.st * 35));
     ctx.save(); ctx.translate(x + (hurt || evo ? Math.sin(now / 15) * (evo ? 6 : 3) : 0), y); ctx.scale(k, 1 / k);
     var sc = R0 / BOSS_R; ctx.scale(sc, sc);
@@ -2338,7 +2400,7 @@
   if (DEBUG) { // test hooks (?debug=1)
     var X = window.MW_mrg;
     X.spawn = function (lv, x, y) { return add(lv, x, y).id; };
-    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
+    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.wbc = function () { return WBCS.filter(function (o) { return !o.dead; }).map(function (o) { return o.wk + ":" + o.eat; }); }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
     X.setCur = function (lv) { cur = lv; hud(); };
     X.cut = function (x, y) { return cutAt(x, y); };
     X.shake = doShake; X.end = end; X.sfx = sfxLog; X.WILD = WILD; X.CURE = CURE; X.target = target;
