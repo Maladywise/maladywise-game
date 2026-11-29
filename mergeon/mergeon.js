@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "53";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "54";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -881,11 +881,14 @@
       }
       var jx = 0, ja = 0, js = 1;
       if (SP === "sick" && o.lv < O.length && !quiet()) { if (QUIRK[o.lv] === "fib") { ja = 0.05 * Math.sin(now / 32); js = 1 + 0.03 * Math.sin(now / 21); } if (o.shiv > steps) jx = 1.6 * Math.sin(now / 16); if (o.rat > steps) jx = 1.2 * Math.sin(now / 12); if (QUIRK[o.lv] === "sway") ja = 0.06 * Math.sin(now / 400); }
+      var fa = o.ab !== undefined && o.abS !== undefined ? Math.max(0.12, Math.min(1, (ABX_LIFE - (steps - o.abS)) / ABX_FADE)) : 1; // antibiotics fade before they wear off
+      if (fa < 1) { ctx.save(); ctx.globalAlpha = fa; }
       if (o.box) jarDraw(o, dark);
       organ(o.lv, o.position.x + jx, o.position.y, o.angle + ja, 1, o.off, (o.sw || 1) * js, o);
       tags(o.lv, o.bg, o.position.x, o.position.y, rad(o));
       if (o.lv >= O.length) aura(o.lv, o.position.x, o.position.y, now);
       if (o.ab !== undefined) abxDraw(o, now);
+      if (fa < 1) ctx.restore();
       if (o.vax) vaxDraw(o.position.x, o.position.y, rad(o));
       if (o.inf) germ(o);
       if (arm === "cut" || (arm === "rx" && o.inf)) { ctx.save(); ctx.strokeStyle = arm === "rx" ? "rgba(47,125,74,.8)" : "rgba(208,87,62,.55)"; ctx.lineWidth = arm === "rx" ? 2.5 : 2; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.arc(o.position.x, o.position.y, rad(o) * (arm === "rx" ? 1.12 : 0.95), 0, Math.PI * 2); ctx.stroke(); ctx.restore(); }
@@ -1047,7 +1050,7 @@
     { n: ["Paediatrics", "Splash park"], lv: 5, dl: 28, mut: "bouncy" },
     { n: ["Night shift", "Midnight reef"], lv: 6, dl: 40, mut: "lights", set: "hall" },
     { n: ["Respiratory", "Windy bay"], lv: 6, dl: 38, mut: "gust" },
-    { n: ["Isolation ward", "The wreck"], boss: 14, st: 0, dl: 60, abx: 8, kids: 3, eat: 1, d: ["A superbug has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Antibiotics fall from the sky and stay put. If one touches the bug, it evolves (red last-line: twice). Merge next to them to bin them.", "A grumpy kraken has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Sponges fall from the sky and stay put. If one touches the kraken, it grows (red mega sponges: twice). Merge next to them to bin them."] },
+    { n: ["Isolation ward", "The wreck"], boss: 14, st: 0, dl: 60, abx: 8, kids: 3, eat: 1, d: ["A superbug has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Every 5–15 drops an antibiotic falls from the sky; it wears off after 10 seconds. If one touches the bug, it evolves (red last-line: twice). Merge next to them to bin them.", "A grumpy kraken has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Sponges fall from the sky and stay put. If one touches the kraken, it grows (red mega sponges: twice). Merge next to them to bin them."] },
     { n: ["Cardiology", "The current"], lv: 7, dl: 50, mut: "flow", set: "easter" },
     { n: ["Space medicine", "Moon pool"], lv: 7, dl: 50, sp: "micro" },
     { n: ["Blood bank", "Potluck"], lv: 7, dl: 48, sp: "blood" },
@@ -1495,20 +1498,29 @@
     { n: "Last-line", s: "L", c: "#D2384A", reach: 85, evo: 2, pts: 30, f: "Last-line (like a carbapenem): kept for emergencies. Overuse breeds the scariest bugs." }
   ];
   function abxPick(w) { var m = w && w.st ? [0.35, 0.4, 0.25] : [0.6, 0.3, 0.1], x = Math.random(); return x < m[0] ? 0 : x < m[0] + m[1] ? 1 : 2; }
-  function abxSky(b) { // count down; warn 1 s ahead at the landing column; then drop one from the top
+  // 29 Nov 2026 (owner): one antibiotic every 5–15 organ drops (random), not on a timer; each one wears off after 10 s.
+  var ABX_LIFE = 600, ABX_FADE = 180; // steps (60 a second): 10 s, fading over the last 3 s
+  function abxSky(b) { // after the chosen number of drops: warn 1 s ahead at the landing column, then drop one from the top
     if (!drops) return; // nothing falls until the player starts
-    var w = WARDS[WARD] || {}, ev = (w.abx || 8) * 75;
-    if (b.abxT === undefined) { b.abxT = Math.round(ev * 1.3); }
+    var w = WARDS[WARD] || {};
+    if (b.abxAt === undefined) b.abxAt = drops + 5 + Math.floor(Math.random() * 11);
+    if (b.abxT === undefined) { if (drops < b.abxAt) return; b.abxT = 61; }
     b.abxT--;
-    if (b.abxT === 61 && pieces().filter(function (q) { return q.lv === CURE && q.ab !== undefined && !q.gone; }).length >= 4) b.abxT = 200;
     if (b.abxT === 60) { b.wk = abxPick(w); b.wx = PO.r + 6 + Math.random() * (W - 2 * PO.r - 12); sfx("drop"); }
     if (b.abxT <= 0) {
-      var o = add(CURE, b.wx, PO.r + 4); o.ab = b.wk; o.fresh = performance.now(); Bd.setVelocity(o, { x: 0, y: 2 });
+      var o = add(CURE, b.wx, PO.r + 4); o.ab = b.wk; o.abS = steps; o.fresh = performance.now(); Bd.setVelocity(o, { x: 0, y: 2 });
       Bd.setInertia(o, Infinity); o.friction = 1; o.frictionStatic = 3; o.restitution = 0; // lands and stays put: no rolling into the bug
       if (!b.seen) b.seen = {};
       if (!b.seen[b.wk]) { b.seen[b.wk] = 1; toast(NORMIE ? ABX[b.wk].n + " falling! Keep it away from the kraken." : ABX[b.wk].f); }
-      b.wk = undefined; b.abxT = Math.round(ev * (0.75 + Math.random() * 0.5));
+      b.wk = undefined; b.abxT = undefined; b.abxAt = drops + 5 + Math.floor(Math.random() * 11);
     }
+  }
+  function abxDecay(b) { // antibiotics wear off after 10 s and vanish
+    pieces().forEach(function (q) {
+      if (q.lv !== CURE || q.ab === undefined || q.gone || q.abS === undefined || steps - q.abS < ABX_LIFE) return;
+      q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q));
+      if (!b.decT) { b.decT = 1; toast(NORMIE ? "Sponges dry up after 10 seconds." : "Antibiotics wear off after 10 seconds."); }
+    });
   }
   function abxDraw(o, now) { // coloured ring and a strength letter on a falling antibiotic
     var k = ABX[o.ab], r = rad(o), x = o.position.x, y = o.position.y;
@@ -1592,7 +1604,7 @@
       if (wk.kids) kidSpawn(b, nx, wk.kids); // 28 Nov 2026: baby bugs instead of coughed-up organs
       else { var o = add(Math.min(b.st, 2), nx + (Math.random() < 0.5 ? -1 : 1) * 20, b.body.position.y - b.r - 20); Bd.setVelocity(o, { x: (Math.random() - 0.5) * 3, y: -6 }); o.fresh = performance.now(); floatTxt(nx, b.body.position.y - b.r - 30, NORMIE ? "blub!" : "cough!"); }
     }
-    if (b.ph % 20 === 0) { abxHeal(); bossInfect(b); if (b.kids && b.kids.length) kidInfect(b); }
+    if (b.ph % 20 === 0) { abxDecay(b); abxHeal(); bossInfect(b); if (b.kids && b.kids.length) kidInfect(b); }
     if (b.ph % 20 === 0) { var now = performance.now(); pieces().forEach(function (q) { if (q.lv === CURE && q.ab === undefined && !q.gone && q.fresh && now - q.fresh > 2200 && Math.abs(q.velocity.y) < 0.6) { q.gone = true; merges.push([q, q, "cure"]); } }); }
   }
   // ---------- baby bugs (28 Nov 2026): block the pile, eat small pieces, popped by merges next to them ----------
@@ -2146,12 +2158,12 @@
   if (DEBUG) { // test hooks (?debug=1)
     var X = window.MW_mrg;
     X.spawn = function (lv, x, y) { return add(lv, x, y).id; };
-    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.abxNow = function () { if (BOSS) BOSS.abxT = 61; }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
+    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
     X.setCur = function (lv) { cur = lv; hud(); };
     X.cut = function (x, y) { return cutAt(x, y); };
     X.shake = doShake; X.end = end; X.sfx = sfxLog; X.WILD = WILD; X.CURE = CURE; X.target = target;
     X.infect = function () { infect(null); }; X.spread = spread;
-    X.bodies = function () { return pieces().map(function (o) { return { id: o.id, lv: o.lv, x: Math.round(o.position.x), y: Math.round(o.position.y), inf: !!o.inf, res: !!o.res }; }); };
+    X.bodies = function () { return pieces().map(function (o) { return { id: o.id, lv: o.lv, x: Math.round(o.position.x), y: Math.round(o.position.y), inf: !!o.inf, res: !!o.res, ab: o.ab }; }); };
     // RX ("Treat it properly") hooks
     X.give = function (n) { doses = Math.max(0, Math.min(RX_MAX, doses + (n === undefined ? 1 : n))); tbarUI(); return doses; };
     X.resist = function (id) { pieces().forEach(function (o) { if (o.inf && (id === undefined || o.id === id)) o.infS = steps - RX_RES; }); }; // turns resistant on the next step
