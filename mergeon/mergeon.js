@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "55";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "56";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -1061,7 +1061,7 @@
     { n: ["Emergency", "Shipwreck cove"], lv: 7, dl: 50, mut: ["bouncy", "narrow"] },
     { n: ["Neonatal ICU", "Tiny tide pools"], lv: 8, dl: 60, mini: true, mut: "slippery", set: "hall" },
     { n: ["Gastroenterology", "Murky lagoon"], lv: 7, dl: 50, mut: ["acid", "water"] },
-    { n: ["Outbreak ward", "Kraken’s nest"], boss: 24, st: 0, dl: 80, abx: 7, kids: 4, eat: 2, mut: "slippery", d: ["The superbug is breeding. Baby bugs pop out, infect organs smaller than them and grow. Merge next to them to pop them.", "The kraken is breeding. Baby krakens pop out and gobble small creatures. Merge next to them to pop them."] },
+    { n: ["Outbreak ward", "Kraken’s nest"], boss: 24, st: 0, dl: 80, abx: 7, kids: 4, eat: 2, mut: "slippery", d: ["The superbug is breeding. Baby bugs pop out, eat the smallest organs and grow to eat bigger ones. Merge next to them to pop them.", "The kraken is breeding. Baby krakens pop out and gobble small creatures. Merge next to them to pop them."] },
     { n: ["Day surgery", "Shallow reef"], lv: 7, dl: 50, line: 170 },
     { n: ["Triage", "Rescue race"], lv: 7, time: 120, d: ["Patients are piling up. Make a Heart before the clock runs out.", "The tide is turning. Make a turtle before the clock runs out."] },
     { n: ["Pathology lab", "Shipping yard"], lv: 8, dl: 65, box: true, set: "easter", d: ["Every organ comes in a rectangular specimen jar. Jars stack like bricks and don’t roll into gaps.", "Every creature comes in a rectangular crate. Crates stack like bricks and don’t roll into gaps."] },
@@ -1083,7 +1083,7 @@
     if (w.line) t.push("📉 Low ceiling: the danger line is much lower.");
     if (w.time) t.push("⏱️ Against the clock: no drop limit, just " + (w.time / 60) + " minutes.");
     if (w.boss) t.push(NORMIE ? "🫧 Make a turtle or bigger to earn a calm potion, then land it on the kraken." : "💉 Make a Bladder or bigger to earn a vaccine, then land it on the superbug to knock it back a stage.");
-    if (w.kids) t.push(NORMIE ? "🐙 The kraken grabs touching creatures, and baby krakens grab smaller ones. Merge next to a grabbed creature to save it, or next to a baby to pop it." : "🦠 The superbug infects touching organs, and baby bugs infect organs smaller than them. Merge next to an infected organ to save it, or next to a baby to pop it.");
+    if (w.kids) t.push(NORMIE ? "🐙 The kraken grabs touching creatures, and baby krakens grab smaller ones. Merge next to a grabbed creature to save it, or next to a baby to pop it." : "🦠 The superbug infects touching organs, and baby bugs eat the smallest organs, growing with each one. Merge next to an infected organ to save it, or next to a baby to pop it.");
     return t.join(" ");
   }
   function wardGoal(w) { return (w.boss ? (NORMIE ? "Beat the kraken" : "Beat the superbug") : "Make " + aName(w.lv)) + (w.time ? " in " + (w.time / 60) + " minutes" : w.dl ? " in " + w.dl + " drops" : ""); }
@@ -1651,24 +1651,34 @@
     v = c[Math.floor(Math.random() * c.length)]; setInf(v, true); v.byBug = 1; b.vic = v;
     if (!b.infT) { b.infT = 1; toast(NORMIE ? "The kraken grabbed a creature! Merge next to it in time to save it." : "The superbug infected an organ! Save it within 6 seconds: merge it with its twin, merge next to it, or let an antibiotic or vaccine touch it."); }
   }
-  function kidInfect(b) { // baby bugs do the same, but only to organs smaller than themselves, and grow when one dies
+  // 29 Nov 2026 (owner): baby bugs EAT on contact, smallest first. A new baby can eat only the smallest organ; each meal
+  // grows it so it can also eat the next size up (up to Bladder-sized organs). Merging next to a baby still pops it.
+  var KID_TOP = 5; // the biggest size step a baby can reach (Bladder)
+  function kidSizes() { var a = O.map(function (o) { return o.r; }).sort(function (x, y) { return x - y; }); return a; }
+  function kidR(n) { var a = kidSizes(); return Math.max(KID_R, a[Math.min(n, a.length - 1)] + 2); }
+  function kidInfect(b) { // (name kept) babies eat touching organs no bigger than their current size step
+    var sz = kidSizes();
     b.kids.forEach(function (k) {
-      var v = k.vic;
-      if (v && (v.gone || !v.inf)) { k.vic = v = null; }
-      if (v) {
-        if (steps - v.infS >= K_INF) { killVic(v); k.vic = null; var nr = Math.min(KID_MAX, k.kr + 2.5); Bd.scale(k, nr / k.kr, nr / k.kr); k.kr = nr; floatTxt(k.position.x, k.position.y - k.kr - 8, NORMIE ? "gulp!" : "chomp!"); }
-        return;
-      }
-      var all = pieces();
-      for (var i = 0; i < all.length; i++) { var q = all[i]; if (q.gone || q.inf || q.lv >= O.length || rad(q) >= k.kr || !near(q, k, k.kr, 5)) continue; setInf(q, true); q.byBug = 2; k.vic = q; break; }
+      if (k.kl === undefined) k.kl = 0;
+      if (k.eatS && steps - k.eatS < 40) return; // a short pause to chew
+      var lim = sz[Math.min(k.kl, sz.length - 1)] + 0.5, all = pieces(), q = null;
+      for (var i = 0; i < all.length; i++) { var c = all[i]; if (c.gone || c.lv >= O.length || c.lv === CURE || rad(c) > lim || !near(c, k, k.kr, 5)) continue; if (!q || rad(c) < rad(q)) q = c; }
+      if (!q) return;
+      if (q.inf) setInf(q, false); q.gone = true; C.remove(engine.world, q);
+      DYING.push({ q: q, x: q.position.x, y: q.position.y, a: q.angle, r: rad(q), t0: performance.now(), c: BOSS ? BSTAGE[BOSS.st].c : "#7A2E4A" }); sfx("pop");
+      k.eatS = steps;
+      if (k.kl < KID_TOP) { k.kl++; var nr = kidR(k.kl); Bd.scale(k, nr / k.kr, nr / k.kr); k.kr = nr; }
+      floatTxt(k.position.x, k.position.y - k.kr - 8, NORMIE ? "gulp!" : "chomp!");
+      if (!b.eatT) { b.eatT = 1; toast(NORMIE ? "Baby krakens gobble the smallest creatures and grow. Pop them early!" : "Baby bugs eat the smallest organs on contact, and grow to eat the next size up. Pop them early!"); }
     });
   }
+
   function kidSpawn(b, nx, cap) {
     b.kids = b.kids || []; if (b.kids.length >= cap) return;
     var k = B.circle(nx + (Math.random() < 0.5 ? -1 : 1) * 24, b.body.position.y - b.r - 18, KID_R, { restitution: 0.2, friction: 0.3, density: 0.0016, label: "kid" });
     k.kr = KID_R; k.eatT = steps + 240; k.born = 0; Bd.setVelocity(k, { x: (Math.random() - 0.5) * 4, y: -6.5 }); C.add(engine.world, k); b.kids.push(k);
     floatTxt(nx, b.body.position.y - b.r - 30, NORMIE ? "blub!" : "pop!"); sfx("germ");
-    if (!b.kidT) { b.kidT = 1; toast(NORMIE ? "A baby kraken! It grabs smaller creatures. Merge next to it to pop it." : "A baby bug! It infects smaller organs. Merge next to it to pop it."); }
+    if (!b.kidT) { b.kidT = 1; toast(NORMIE ? "A baby kraken! It gobbles the smallest creatures. Merge next to it to pop it." : "A baby bug! It eats the smallest organs and grows. Merge next to it to pop it."); }
   }
   function kidHit(x, y, n) {
     var b = BOSS; if (!b || !b.kids || !b.kids.length) return;
@@ -2158,7 +2168,7 @@
   if (DEBUG) { // test hooks (?debug=1)
     var X = window.MW_mrg;
     X.spawn = function (lv, x, y) { return add(lv, x, y).id; };
-    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
+    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
     X.setCur = function (lv) { cur = lv; hud(); };
     X.cut = function (x, y) { return cutAt(x, y); };
     X.shake = doShake; X.end = end; X.sfx = sfxLog; X.WILD = WILD; X.CURE = CURE; X.target = target;
