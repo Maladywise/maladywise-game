@@ -1,0 +1,192 @@
+{
+ "hand-therapy": {
+  "name": "Hand therapy",
+  "people": [
+   {
+    "name": "Hand Therapy Centre (New Lambton Heights)",
+    "specialty": "Hand therapy",
+    "practice": "Hand Therapy Centre",
+    "address": "Cambridge Building, Suite 7-8, 14 Lookout Road, New Lambton Heights NSW 2305",
+    "suburb": "New Lambton Heights",
+    "phone": "(02) 4957 7900",
+    "fax": "(02) 4957 9722",
+    "email": "",
+    "ereferral": "",
+    "website": "https://handtherapycentre.com.au/",
+    "interests": [
+     "Finger, hand, wrist and arm injuries",
+     "Arthritis",
+     "Post-surgical hand therapy",
+     "Custom-made splints",
+     "No referral needed for private patients (stated)",
+     "WorkCover, DVA and EPC need a doctor’s referral (stated)"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "toddlers to older adults (stated)",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "new_patients": null,
+     "np_note": "Health fund extras claimable as OT or physio (HICAPS); splints not claimable on HICAPS (stated)"
+    },
+    "inclusive": [],
+    "sources": [
+     "https://handtherapycentre.com.au/about-us/our-clinics/",
+     "https://handtherapycentre.com.au/patient-info/faqs/"
+    ],
+    "checked": "2026-11-30",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Hand Therapy Centre (East Maitland)",
+    "specialty": "Hand therapy",
+    "practice": "Hand Therapy Centre",
+    "address": "92 High Street, East Maitland NSW 2323",
+    "suburb": "East Maitland",
+    "phone": "(02) 4933 0611",
+    "fax": "(02) 4933 0577",
+    "email": "",
+    "ereferral": "",
+    "website": "https://handtherapycentre.com.au/",
+    "interests": [
+     "Finger, hand, wrist and arm injuries",
+     "Arthritis",
+     "Post-surgical hand therapy",
+     "Custom-made splints",
+     "No referral needed for private patients (stated)",
+     "WorkCover, DVA and EPC need a doctor’s referral (stated)"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "toddlers to older adults (stated)",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "new_patients": null,
+     "np_note": "Health fund extras claimable as OT or physio (HICAPS); splints not claimable on HICAPS (stated)"
+    },
+    "inclusive": [],
+    "sources": [
+     "https://handtherapycentre.com.au/about-us/our-clinics/",
+     "https://handtherapycentre.com.au/patient-info/faqs/"
+    ],
+    "checked": "2026-11-30",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Hand Therapy Centre (Salamander Bay)",
+    "specialty": "Hand therapy",
+    "practice": "Hand Therapy Centre",
+    "address": "4/3 Town Centre Circuit, Salamander Bay NSW 2317",
+    "suburb": "Salamander Bay",
+    "phone": "(02) 4039 8551",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "https://handtherapycentre.com.au/",
+    "interests": [
+     "Finger, hand, wrist and arm injuries",
+     "Arthritis",
+     "Post-surgical hand therapy",
+     "Custom-made splints",
+     "No referral needed for private patients (stated)",
+     "WorkCover, DVA and EPC need a doctor’s referral (stated)"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "toddlers to older adults (stated)",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "new_patients": null,
+     "np_note": "Health fund extras claimable as OT or physio (HICAPS); splints not claimable on HICAPS (stated)"
+    },
+    "inclusive": [],
+    "sources": [
+     "https://handtherapycentre.com.au/about-us/our-clinics/",
+     "https://handtherapycentre.com.au/patient-info/faqs/"
+    ],
+    "checked": "2026-11-30",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Hunter Hand & Upper Limb Therapy",
+    "specialty": "Hand and upper limb physiotherapy",
+    "practice": "Hunter Hand & Upper Limb Therapy",
+    "address": "Suite 1, 18 Lambton Rd, Broadmeadow NSW 2292",
+    "suburb": "Broadmeadow",
+    "phone": "4962 4477",
+    "fax": "4927 6889",
+    "email": "physio@hhul.com.au",
+    "ereferral": "",
+    "website": "https://www.hhul.com.au/",
+    "interests": [
+     "Hand, wrist, elbow and shoulder problems",
+     "Post-operative care",
+     "Sport and work injuries",
+     "Includes a Certified Hand Therapist (USA) on staff (stated)",
+     "Self, GP and specialist referrals (stated)"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "new_patients": null,
+     "np_note": "Open Mon–Thu 8:30am–5pm, Fri 8:30am–3:30pm (stated)"
+    },
+    "inclusive": [],
+    "sources": [
+     "https://www.hhul.com.au/"
+    ],
+    "checked": "2026-11-30",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Newcastle Hand Therapy",
+    "specialty": "Hand therapy (occupational therapist-owned)",
+    "practice": "Newcastle Hand Therapy",
+    "address": "",
+    "suburb": "Cardiff",
+    "phone": "",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "https://www.newcastlehandtherapy.com.au/",
+    "interests": [
+     "Finger, hand, wrist and elbow injuries",
+     "Same premises as Newcastle Hand and Upper Limb Surgery (stated)",
+     "No referral needed for private patients (stated)",
+     "EPC rebates (stated)"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "new_patients": null,
+     "np_note": "Bring X-rays or scans to your appointment (stated)"
+    },
+    "inclusive": [],
+    "sources": [
+     "https://www.newcastlehandtherapy.com.au/"
+    ],
+    "checked": "2026-11-30",
+    "ahpra": "not checked"
+   }
+  ]
+ }
+}
