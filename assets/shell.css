@@ -1804,3 +1804,7 @@ footer.site.mwf .ft-links>*+*::before{content:none!important}footer.site.mwf .mw
 /* 29 Nov 2026: phones show "MW" next to the back arrow on game pages (the full name is hidden there) */
 .bar .back .back-mw{display:none}
 @media (max-width:520px){ .bar .back .back-mw{display:inline;font-family:var(--title);font-weight:700;font-size:20px;letter-spacing:.01em;color:var(--brand);margin-right:2px} }
+/* fact sheet -> quiz box (quiz_links.py, 29 Nov 2026) */
+.qz-link{margin:22px 0;padding:12px 16px;border-radius:14px;background:var(--card,#fff);border:1px solid var(--line,rgba(74,52,128,.18))}
+.qz-link p{margin:0;line-height:1.5}.qz-link span{font-weight:600;color:var(--brand,#4A3480)}
+.qz-link a{color:var(--brand,#4A3480)}

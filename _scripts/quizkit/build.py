@@ -10,7 +10,8 @@ from more import SIMPLE
 from conds import CONDS
 from conds2 import CONDS2
 from conds3 import CONDS3
-CONDS = CONDS + CONDS2 + CONDS3
+from conds4 import CONDS4
+CONDS = CONDS + CONDS2 + CONDS3 + CONDS4
 from physio import PHYS
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 from headkit import fix_html  # shared <head> clean-up: self-hosted fonts, deferred scripts, honest JSON-LD
@@ -295,7 +296,7 @@ PHYS_CARDS = '<h2>Choose an organ</h2><ul class="qk-cards">%s</ul><h2>Mixed phys
 
 def learn_more(z):
     """'Learn more' box: our fact sheet plus the trusted outside sites it already lists (26 Nov 2026)."""
-    slug = z["path"].strip("/").replace("-quiz", "")
+    slug = (z.get("fact") or z["path"].replace("-quiz", "")).strip("/")
     fp = os.path.join(ROOT, slug, "index.html")
     if not z.get("cond") or not os.path.exists(fp): return ""
     src = open(fp, encoding="utf-8").read()

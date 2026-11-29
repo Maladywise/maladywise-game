@@ -375,6 +375,20 @@
       .sort(function (a, b) { return playRank(a.id) - playRank(b.id); });
   }
   window.MW_nextUnplayed = nextUnplayed;
+  // "Keep playing" / "Take a break" lists (29 Nov 2026): match the home page, so no Labs games, and weekly games only on
+  // their release day; about 5 games, today's unfinished first (in play order), then done ones to fill.
+  var BREAK_LAB = { sudokrine: 1, stackulus: 1, nomulous: 1, gaslitis: 1, bunkemia: 1 };
+  function breakList(exId, n) {
+    var t = sydToday(), dw = new Date(t + "T12:00:00").getDay(), sk = get("mw-skip-" + t, []) || [];
+    var gl = (window.MW_GAMES || []).filter(function (x) {
+      if (!x.live || x.id === exId || !inMode(x) || BREAK_LAB[x.id] || (x.from && x.from > t)) return false;
+      if (x.weekly) { var ws = x.store && x.store.weekStart; ws = [].concat(ws == null ? [] : ws); if (ws.indexOf(dw) < 0) return false; }
+      return true;
+    }).map(function (x) { return { g: x, st: readStats(x), m: 0 }; });
+    function rk(o) { return (o.st && o.st.done ? 5000 : 0) + (sk.indexOf(o.g.id) >= 0 ? 1000 : 0) + playRank(o.g.id); }
+    gl.sort(function (a, b) { return rk(a) - rk(b); });
+    return { list: gl.slice(0, n || 5), left: gl.filter(function (o) { return !(o.st && o.st.done); }).length };
+  }
   function playedDays() {
     var seen = {}; get(mk("mw-days"), []).forEach(function (d) { seen[d] = 1; });
     (window.MW_GAMES || []).forEach(function (g) {
@@ -1959,12 +1973,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   function extras(g, box, today) {
     var arch = box.querySelector("details.archive");
     if (!arch) return;
-    var others = MW_GAMES.filter(function (x) { return x.live && x.id !== g.id && inMode(x); }).map(function (x) { return { g: x, st: readStats(x), m: inMode(x) ? 0 : 1 }; });
-    var sk0 = get("mw-skip-" + sydToday(), []) || []; // games skipped today drop below the other unfinished ones, like Next
-    function oi(x) { return (sk0.indexOf(x.g.id) >= 0 ? 1000 : 0) + playRank(x.g.id); }
-    others.sort(function (a, b) { return a.m - b.m || (a.st && a.st.done ? 1 : 0) - (b.st && b.st.done ? 1 : 0) || oi(a) - oi(b); });
-    var left = others.filter(function (o) { return !o.m && !o.g.weekly && !(o.st && o.st.done); }).length, gs0 = readStats(g);
-    if (!g.weekly && !(gs0 && gs0.done)) left++; // count this game too until it's done, like the home page
+    var bl = breakList(g.id, 5), others = bl.list;
+    var left = bl.left, gs0 = readStats(g);
+    if (!BREAK_LAB[g.id] && !(gs0 && gs0.done)) left++; // count this game too until it's done, like the home page
     var strip = el('<section class="mwx"><div class="mwx-head"><b>Keep playing</b><span>' + (left ? left + " left today" : "All done today. Show-off.") + '</span></div><div class="mwx-list">' +
       others.map(function (o) {
         var done = o.st && o.st.done;
@@ -2360,9 +2371,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   }
   function puzzlesPanel(foot) { // "Take a break: today's puzzles" box above the footer
     if (!window.MW_GAMES || !foot || document.querySelector(".mwx")) return;
-      var gl = MW_GAMES.filter(function (x) { return x.live && inMode(x); }).map(function (x) { return { g: x, st: readStats(x), m: inMode(x) ? 0 : 1 }; });
-      gl.sort(function (a, b) { return a.m - b.m || (a.st && a.st.done ? 1 : 0) - (b.st && b.st.done ? 1 : 0); });
-      var left2 = gl.filter(function (o) { return !o.m && !(o.st && o.st.done); }).length;
+      var bl = breakList("", 5), gl = bl.list, left2 = bl.left;
       foot.insertAdjacentHTML("beforebegin", '<section class="mwx mwx-info"><div class="mwx-head"><b>Take a break: today’s puzzles</b><span>' + (left2 ? left2 + " to play today" : "All done today. Impressive.") + '</span></div><div class="mwx-list">' +
         gl.map(function (o) { var dn = o.st && o.st.done; return '<a class="mwx-row' + (dn ? " done" : "") + (o.m ? " medonly" : "") + '" href="/' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '">' + mascImg(o.g.id, "", 34, "mwx-masc") + '<span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (dn ? "✓" : "›") + "</span></a>"; }).join("") +
         '</div><a class="mwx-all" href="/">All puzzles</a></section>');

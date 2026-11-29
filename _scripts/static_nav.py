@@ -297,6 +297,11 @@ def postbuild():
     except Exception as e:  # never fail a build over share-card tags
         print("share cards skipped: %s" % e)
     try:
+        import quiz_links    # fact sheet -> "[condition] quiz" -> daily game
+        quiz_links.run()
+    except Exception as e:
+        print("quiz_links skipped: %s" % e)
+    try:
         import tidy_titles   # keep titles and descriptions short enough for Google
         tidy_titles.run()
     except Exception as e:
