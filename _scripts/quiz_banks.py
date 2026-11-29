@@ -7,7 +7,8 @@ import glob, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "quizbank")
-MIN_EXTRA = 3  # only attach a bank when it adds at least this many questions
+MIN_EXTRA = 3
+DATED = re.compile(r"\bthis (week|month|morning)\b|\btoday\b|\brecently\b|\bon this date\b|\bin the news\b|\bthis week’s\b|\bsurging\b|\bnow (trending|in the news)\b|\bAnd it’s\b", re.I)  # news-of-the-day questions go stale  # only attach a bank when it adds at least this many questions
 
 # topic keywords per quiz id (regex, case-insensitive, matched on question + answer + explanation)
 KW = {
@@ -56,7 +57,7 @@ KW = {
     "pharmacology": r"antibiotic|overdose|antidote|side effect|adverse effect|penicillin|aspirin|paracetamol|ibuprofen|nsaid|opioid|morphine|naloxone|statin|warfarin|digoxin|digitalis|insulin|metformin|beta.blocker|ace inhibitor|diuretic|antidepressant|ssri|lithium|benzodiazepine|antihistamine|steroid|prednisolone|anticoagula|\bdrug (class|interaction)",
     "infectious-diseases": r"infect|bacteri|virus|viral|fung|parasit|malaria|tuberculosis|\btb\b|hiv|aids|measles|cholera|vaccin|antibiotic|penicillin|sepsis|plague|pandemic|outbreak|legionella|pneumonia|influenza|\bflu\b|hepatitis|syphilis|leprosy|rabies|typhoid|polio|smallpox|ebola|covid|mosquito|worm",
     "vitamin-d": r"vitamin d|calciferol|rickets|osteomalacia|sunlight|\buvb\b",
-    "egfr": r"\begfr\b|kidney function|creatinine|chronic kidney|\bckd\b|dialysis|nephron|glomerul|albuminuria",
+    "kidney-function": r"\begfr\b|kidney function|creatinine|chronic kidney|\bckd\b|dialysis|nephron|glomerul|albuminuria",
     "ecg": r"\becg\b|\bekg\b|qrs|p wave|t wave|qt interval|arrhythm|tachycardia|bradycardia|heart block",
     "anat-bones": r"\bbone\b|skeleton|femur|tibia|humerus|radius|ulna|skull|vertebra|pelvis|clavicle|scapula|hyoid|stapes",
     "anat-brain": r"\bbrain\b|cerebr|cortex|hippocamp|amygdala|thalamus|brainstem|frontal lobe|temporal lobe",
@@ -117,7 +118,7 @@ def run():
     pool = []
     for day in triv:
         for q in day.get("questions", []):
-            if q.get("q") and q.get("a") and len(q.get("w") or []) >= 3:
+            if q.get("q") and q.get("a") and len(q.get("w") or []) >= 3 and not DATED.search(q["q"]):
                 pool.append({"q": q["q"], "a": q["a"], "w": q["w"][:3], "e": q.get("e", ""), "d": day["date"],
                              "src": "Triviosis #%s" % day.get("number", "")})
     os.makedirs(OUT, exist_ok=True)
