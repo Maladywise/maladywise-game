@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "54";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "55";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -527,11 +527,11 @@
       if ((a.lv === CURE && a.vax) || (b.lv === CURE && b.vax)) { var vv = a.vax ? a : b; if (!vv.gone) { vv.gone = true; merges.push([vv, vv, "cure"]); } return; } // 28 Nov 2026: sky antibiotics stay until they touch the bug or a merge bins them
       if (a.lv === CURE || b.lv === CURE) { var c = a.lv === CURE ? a : b; c.gone = true; merges.push([c, c, "cure"]); return; }
       if ((a.inf && !a.byBug) || (b.inf && !b.byBug)) return; // infected pieces can't merge (outbreak); organs the superbug infected still can, 28 Nov 2026
-      if (a.inf) setInf(a, false); if (b.inf) setInf(b, false);
-      if (a.lv === WILD || b.lv === WILD) { if (a.lv === b.lv) return; a.gone = b.gone = true; merges.push(a.lv === WILD ? [b, a, "wild"] : [a, b, "wild"]); return; }
+      if (a.lv === WILD || b.lv === WILD) { if (a.lv === b.lv) return; if (a.inf) setInf(a, false); if (b.inf) setInf(b, false); a.gone = b.gone = true; merges.push(a.lv === WILD ? [b, a, "wild"] : [a, b, "wild"]); return; }
       if (a.lv !== b.lv) return;
       var g;
       if (SP === "blood" && a.bg !== undefined && b.bg !== undefined && a.lv < O.length) { g = bgPair(a.bg, b.bg); if (g < 0) { noMatch(a, b); return; } }
+      if (a.inf) setInf(a, false); if (b.inf) setInf(b, false); // 29 Nov 2026: only a real merge clears an infection (was any bump, so infections flickered on and off)
       a.gone = b.gone = true; merges.push([a, b, null, g]);
     });
   }
