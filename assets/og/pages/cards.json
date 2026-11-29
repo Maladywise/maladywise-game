@@ -3541,6 +3541,13 @@
 "label": "Exercise handout",
 "title": "Printable ME/CFS criteria"
 },
+"printables-new-af-checklist": {
+"url": "/printables/new-af-checklist/",
+"key": "4cebf7b4d230",
+"v": "aad3f7a8",
+"label": "Exercise handout",
+"title": "New AF work-up checklist"
+},
 "printables-pcos-criteria": {
 "url": "/printables/pcos-criteria/",
 "key": "090fbf3c59be",
@@ -3555,12 +3562,33 @@
 "label": "Exercise handout",
 "title": "Printable PHQ-9"
 },
+"printables-pmdd-criteria": {
+"url": "/printables/pmdd-criteria/",
+"key": "e568d8b37150",
+"v": "c09cf5ad",
+"label": "Exercise handout",
+"title": "Printable PMDD criteria checklist"
+},
+"printables-pmr-criteria": {
+"url": "/printables/pmr-criteria/",
+"key": "23388fc684bb",
+"v": "9687bb05",
+"label": "Exercise handout",
+"title": "Printable Polymyalgia rheumatica criteria"
+},
 "printables-pots-stand-test": {
 "url": "/printables/pots-stand-test/",
 "key": "5827a682c708",
 "v": "51904615",
 "label": "Exercise handout",
 "title": "POTS stand test record sheet"
+},
+"printables-ra-criteria": {
+"url": "/printables/ra-criteria/",
+"key": "9778f22e6771",
+"v": "cbfab669",
+"label": "Exercise handout",
+"title": "Printable Rheumatoid arthritis criteria"
 },
 "printables-stop-bang": {
 "url": "/printables/stop-bang/",

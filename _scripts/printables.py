@@ -69,6 +69,9 @@ LEARN = {
  "mcas-criteria": [("/mcas/", "MCAS fact sheet"), ("https://tmsforacure.org/", "The Mastocytosis Society")],
  "mecfs-criteria": [("/me-cfs/", "ME/CFS fact sheet"), ("https://www.emerge.org.au/", "Emerge Australia: ME/CFS support")],
  "pcos-criteria": [("/pcos/", "PCOS fact sheet"), ("https://www.jeanhailes.org.au/", "Jean Hailes for Women's Health")],
+ "ra-criteria": [("/rheumatoid/", "Rheumatoid arthritis fact sheet"), ("https://arthritisaustralia.com.au/", "Arthritis Australia")],
+ "pmr-criteria": [("/polymyalgia/", "Polymyalgia rheumatica fact sheet"), ("https://arthritisaustralia.com.au/", "Arthritis Australia")],
+ "pmdd-criteria": [("https://www.jeanhailes.org.au/", "Jean Hailes for Women's Health"), ("https://www.nhs.uk/conditions/pre-menstrual-syndrome/", "NHS: PMS and PMDD")],
  "pots-stand-test": [("/pots/", "POTS fact sheet"), ("https://www.dysautonomiainternational.org/", "Dysautonomia International")],
 }
 def learn(slug):
@@ -345,6 +348,48 @@ C = [
         ("Result",
          ["6 or more points (with age 50+) classifies as giant cell arteritis", "These are classification criteria for research; doctors also use clinical judgement, and treatment often starts before tests come back"])],
   ),
+ dict(slug="ra-criteria", name="Rheumatoid arthritis criteria", src="Based on the 2010 American College of Rheumatology/EULAR classification criteria for rheumatoid arthritis (Aletaha et al. 2010). Summarised in our own words.",
+  lede="A points checklist following the 2010 ACR/EULAR classification criteria for rheumatoid arthritis.",
+  body=[("Who it applies to",
+         ["At least one joint with definite swelling (synovitis)", "Not better explained by another condition, such as gout, psoriatic arthritis or lupus"]),
+        ("A. Joints involved (pick the highest)",
+         ["1 large joint: 0", "2–10 large joints: 1", "1–3 small joints (large joints may also be involved): 2", "4–10 small joints: 3", "More than 10 joints, at least 1 small: 5"]),
+        ("B. Blood tests: RF and anti-CCP (ACPA)",
+         ["Both negative: 0", "Either low positive (up to 3 times the upper limit): 2", "Either high positive (more than 3 times the upper limit): 3"]),
+        ("C. Inflammation markers",
+         ["CRP and ESR both normal: 0", "CRP or ESR raised: 1"]),
+        ("D. How long symptoms have lasted",
+         ["Under 6 weeks: 0", "6 weeks or more: 1"]),
+        ("Result",
+         ["6 or more out of 10 classifies as rheumatoid arthritis", "Large joints: shoulders, elbows, hips, knees, ankles. Small joints: knuckles, finger and toe joints, thumb base, wrists",
+          "Early referral matters: treatment in the first months protects joints. Under 6 points doesn’t rule RA out"])],
+  ),
+ dict(slug="pmr-criteria", name="Polymyalgia rheumatica criteria", src="Based on the 2012 EULAR/American College of Rheumatology provisional classification criteria for polymyalgia rheumatica (Dasgupta et al. 2012). Summarised in our own words.",
+  lede="A points checklist following the 2012 EULAR/ACR classification criteria for polymyalgia rheumatica (PMR).",
+  body=[("Needed first",
+         ["Age 50 or older", "Aching in both shoulders", "Raised CRP and/or ESR"]),
+        ("Points (without ultrasound)",
+         ["Morning stiffness lasting more than 45 minutes: 2", "Hip pain or reduced hip movement: 1", "RF and anti-CCP (ACPA) both negative: 2", "No other joint pain or swelling: 1"]),
+        ("Extra ultrasound points (optional)",
+         ["At least one shoulder (bursitis, biceps tendon or joint inflammation) and at least one hip (joint inflammation or trochanteric bursitis): 1", "Both shoulders affected: 1"]),
+        ("Result",
+         ["4 or more without ultrasound, or 5 or more with ultrasound, classifies as PMR",
+          "Check for giant cell arteritis: new headache, jaw pain when chewing or vision changes need same-day review (see the GCA checklist)",
+          "PMR usually responds quickly to low-dose steroids; a poor response suggests another cause"])],
+  ),
+ dict(slug="pmdd-criteria", name="PMDD criteria checklist", src="Structure based on the DSM-5-TR criteria for premenstrual dysphoric disorder. Descriptions are in our own words, not the DSM wording. Diagnosis needs a clinical assessment.",
+  lede="A plain-English checklist that follows the structure of the DSM-5-TR criteria for premenstrual dysphoric disorder (PMDD), for taking to an appointment.",
+  body=[("Timing (most cycles in the past year)",
+         ["Symptoms start in the week before the period", "They ease within a few days of the period starting", "They’re mild or gone in the week after the period"]),
+        ("At least 1 of these",
+         ["Sudden mood swings, tearfulness or feeling rejected", "Marked irritability, anger or more conflict with others", "Very low mood, hopelessness or harsh self-criticism", "Marked anxiety, tension or feeling on edge"]),
+        ("Plus enough of these to make 5 or more in total",
+         ["Less interest in usual activities", "Trouble concentrating", "Tiredness or low energy", "Appetite changes, overeating or cravings", "Sleeping much more or much less", "Feeling overwhelmed or out of control", "Physical symptoms: breast tenderness or swelling, joint or muscle aches, bloating, weight gain"]),
+        ("Also",
+         ["Causes real distress, or gets in the way of work, study, relationships or daily life", "Not just a flare of another condition, such as depression, though they can happen together", "Not due to a medicine, drug or another medical condition",
+          "Confirm with a daily symptom diary over at least 2 cycles: bring it to your GP"]),
+        ("Safety", [])],
+  ),
 ]
 for c in C:
     secs = ""
@@ -429,5 +474,5 @@ hub = ('<p class="meta"><a href="/tools/">Tools</a> · Printables</p>\n<h1>Print
        '<li><b>DASS-21:</b> free for clinicians, but its authors ask that it isn’t offered to the public on websites. Ask your GP or psychologist. Details: www2.psy.unsw.edu.au/dass.</li>'
        '<li><b>ASRS 18-question checklist:</b> needs permission; the free 6-question screener is here.</li><li><b>Epworth Sleepiness Scale:</b> licensed, so we can’t reproduce it. Your GP or sleep clinic will have a copy.</li>'
        '<li><b>RAADS-R:</b> copyrighted; ask the clinician doing your autism assessment.</li></ul>')
-page("", "Printables: Free Printable Health Questionnaires and Criteria", "Free printable PHQ-9, GAD-7, K10, AUDIT, EPDS, ASRS, STOP-Bang and falls risk questionnaires, a Beighton score sheet, plus checklists for fibromyalgia, hEDS, ME/CFS, IBS, PCOS, MCAS, autism, ADHD, depression and giant cell arteritis criteria. One A4 page each.", hub)
+page("", "Printables: Free Printable Health Questionnaires and Criteria", "Free printable PHQ-9, GAD-7, K10, AUDIT, EPDS, ASRS, STOP-Bang and falls risk questionnaires, a Beighton score sheet, plus checklists for fibromyalgia, hEDS, ME/CFS, IBS, PCOS, MCAS, autism, ADHD, depression, PMDD, rheumatoid arthritis, PMR and giant cell arteritis criteria. One A4 page each.", hub)
 print("printables built:", len(Q) + len(C) + 1)
