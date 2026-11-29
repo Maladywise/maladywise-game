@@ -99,7 +99,7 @@
     var o = J("mw-time", {}) || {}, y = today().slice(0, 4), tn = dn(today()), yr = 0, wk = 0;
     Object.keys(o).forEach(function (d) { if (d.slice(0, 4) === y) yr += o[d]; if (tn - dn(d) < 7) wk += o[d]; });
     var f = function (s) { var m = Math.round(s / 60); return m >= 120 ? (Math.round(m / 6) / 10) + " h" : m + " min"; };
-    return card("Learning time", y, '<div class="mx-big"><div><b>' + f(yr) + "</b><span>this year</span></div><div><b>" + f(wk) + '</b><span>last 7 days</span></div></div><p class="mx-note">Active time on Malady Wise, counted from 26 Nov 2026. A personal log, not formal CPD.</p>');
+    return card("Learning time", y, '<div class="mx-big"><div><b>' + f(yr) + "</b><span>this year</span></div></div>" + '<p class="mx-note">Active time on Malady Wise, counted from 26 Nov 2026. A personal log, not formal CPD.</p>');
   }
 
   function bests(st) {
@@ -127,7 +127,7 @@
     pts.forEach(function (p, i) { if (p == null) return; path += (path ? "L" : "M") + xs(i).toFixed(1) + " " + ys(p).toFixed(1); dots += '<circle cx="' + xs(i).toFixed(1) + '" cy="' + ys(p).toFixed(1) + '" r="2.6"/>'; });
     var avg = Math.round(have.reduce(function (a, b) { return a + b; }, 0) / have.length * 100), rec = have.slice(-7), ra = Math.round(rec.reduce(function (a, b) { return a + b; }, 0) / rec.length * 100);
     return card("Your trend", "Last 30 days", '<svg class="mx-spark" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Daily score, last 30 days"><line x1="6" x2="' + (W - 6) + '" y1="' + ys(0.5) + '" y2="' + ys(0.5) + '" class="mx-mid"/><path d="' + path + '"/>' + dots + "</svg>" +
-      '<p class="mx-note">Average ' + avg + "% · last 7 active days " + ra + "% " + (ra > avg + 4 ? "📈 improving" : ra < avg - 4 ? "📉 dipping" : "➡️ steady") + ". Puzzles count as solved or not; quizzes by score.</p>");
+      '<p class="mx-note">Average ' + avg + "%. Puzzles count as solved or not; quizzes by score.</p>");
   }
 
   function fun(st) {
