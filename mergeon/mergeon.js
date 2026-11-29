@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "65";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "66";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -1573,7 +1573,7 @@
       "<h3>" + esc(K.GOALW) + " stickers</h3><div class=\"mrg-strow\">" + row + "</div>" +
       '<button type="button" class="mrg-help-go" data-close>Close</button></div>';
   }
-  function openBook() { overlay("mrg-book-ov", bookHTML()); }
+  function openBook() { overlay("mrg-book-ov", bookHTML()); bookPokes(); }
 
   // ---------- end of run ----------
   var verdict = K.verdict;
@@ -2420,6 +2420,49 @@
   $("mute").onclick = function () { muted = !muted; put(MUTEKEY, muted ? 1 : 0); gestured = true; muteUI(); if (!muted) audio(); this.blur(); };
   muteUI();
 
+  // ---------- organ pokes (30 Nov 2026, owner): triple-tap an organ in the pile ----------
+  var pokeT = null, pokeQ = null, pokeN = 0, pokeLast = 0;
+  function pieceAt(x, y) {
+    if (y < LINE + 30) return null;
+    var all = pieces(); for (var i = 0; i < all.length; i++) { var q = all[i]; if (q.lv < O.length && !q.inf && Math.hypot(q.position.x - x, q.position.y - y) <= rad(q)) return q; }
+    return null;
+  }
+  var POKE = { // by organ level: [what floats up, sound, one-line fact shown the first time]
+    0: ["wiggle wiggle 🦠", "pop", "Some bacteria swim with a whip-like tail that spins like a propeller."],
+    1: ["drip… 🩸", "pop", "Your body makes about 2 million red blood cells every second."],
+    2: ["😉 wink", "pop", "You blink about 15 to 20 times a minute, a bit less when you’re staring at a screen."],
+    3: ["🪨 gallstone!", "pop", "Gallstones are common and most never cause any trouble."],
+    4: ["🪨 kidney stone!", "pop", "Drinking enough to keep your urine pale is the best way to prevent kidney stones."],
+    5: ["💛 tinkle", "pop", "A healthy bladder holds about 400 to 600 mL, but you usually feel the urge at about half that."],
+    6: ["BURP 💨", "big", "A burp is swallowed air escaping, mostly nitrogen and oxygen."],
+    7: ["ba-dum ❤️ ba-dum", "chime", "Your heart beats about 100,000 times a day."],
+    8: ["in… out… 🌬", "chime", "You breathe about 20,000 times a day."],
+    9: ["🍷 no thanks", "pop", "The liver can regrow from as little as a quarter of its original size."],
+    10: ["💡 big idea", "chime", "Your brain uses about a fifth of your body’s energy."]
+  };
+  var pokeSeen = {};
+  function poke(q, n) {
+    if (n !== 3) { floatTxt(q.position.x, q.position.y - rad(q) - 4, n === 2 ? "?" : "!"); return; }
+    var p = POKE[q.lv]; if (!p || NORMIE) return;
+    floatTxt(q.position.x, q.position.y - rad(q) - 8, p[0]); sfx(p[1]); buzz(15);
+    if (q.lv === 7) setTimeout(function () { if (!q.gone) burst(q.position.x, q.position.y, 1); }, 350);
+    if (q.lv === 5) for (var i = 0; i < 6; i++) parts.push({ k: "s", x: q.position.x, y: q.position.y + rad(q) * 0.5, vx: (Math.random() - 0.5) * 1.2, vy: 0.6 + Math.random(), g: 0.08, t: 0, max: 700, c: "#F2D45C", sz: 3.5 });
+    else burst(q.position.x, q.position.y, 0);
+    if (!pokeSeen[q.lv]) { pokeSeen[q.lv] = 1; toast(p[2]); }
+  }
+  function bookPokes() { // colon in the collection book: 3 taps for a toot, 5 for something worse
+    var ov = $("book-ov") || document.getElementById("mrg-book-ov"); if (!ov) return;
+    [].forEach.call(ov.querySelectorAll(".mrg-card:not(.locked)"), function (c) {
+      var nm = (c.querySelector("b") || {}).textContent; if (nm !== "Colon") return;
+      var t = 0, last = 0; c.style.cursor = "pointer";
+      c.addEventListener("click", function () {
+        var now = performance.now(); t = now - last < 600 ? t + 1 : 1; last = now; var art = c.querySelector(".mrg-card-art");
+        if (t === 3) { sfx("pop"); art.setAttribute("data-poke", "💨 toot"); }
+        if (t === 5) { sfx("big"); art.setAttribute("data-poke", "💩 oops"); t = 0; }
+        if (t === 3 || t === 0) { art.classList.remove("poked"); void art.offsetWidth; art.classList.add("poked"); }
+      });
+    });
+  }
   // ---------- input ----------
   function aim(e) { var b = cv.getBoundingClientRect(); aimX = (e.clientX - b.left) / scale; return (e.clientY - b.top) / scale; }
   var down = false;
@@ -2428,6 +2471,13 @@
   cv.addEventListener("pointerup", function (e) {
     if (arm) { var b = cv.getBoundingClientRect(), ux = (e.clientX - b.left) / scale, uy = (e.clientY - b.top) / scale; if (down && !over) { if (arm === "rx") doseAt(ux, uy); else cutAt(ux, uy); } down = false; return; }
     var sb = cv.getBoundingClientRect(); if (down && sparks.length && sparkAt((e.clientX - sb.left) / scale, (e.clientY - sb.top) / scale)) { down = false; return; }
+    var px = (e.clientX - sb.left) / scale, py = (e.clientY - sb.top) / scale, pq = down && !over ? pieceAt(px, py) : null;
+    if (pq) { // 30 Nov 2026: tap an organ in the pile three times for a little surprise (a single tap still drops, a moment later)
+      var pn = performance.now(); down = false;
+      if (pokeQ === pq && pn - pokeLast < 450) { clearTimeout(pokeT); pokeT = null; pokeN++; pokeLast = pn; poke(pq, pokeN); return; }
+      clearTimeout(pokeT); pokeQ = pq; pokeN = 1; pokeLast = pn; aim(e); var ax = aimX;
+      pokeT = setTimeout(function () { pokeT = null; if (!over) { aimX = ax; drop(); } }, 280); return;
+    }
     aim(e); if (down) drop(); down = false;
   });
   cv.addEventListener("pointercancel", function () { down = false; });

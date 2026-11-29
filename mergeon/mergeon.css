@@ -272,3 +272,7 @@ html[data-theme="dark"] .mrg-book,html[data-theme="dark"] .mrg-mm{--muted:#B4A8C
 #mrg .tool.rs.hot{background:#D2384A;color:#fff;border-color:#D2384A;animation:mrg-rs 1s ease-in-out infinite}
 @keyframes mrg-rs{50%{transform:scale(1.07)}}
 @media (prefers-reduced-motion:reduce){#mrg .tool.rs.hot{animation:none}}
+/* 30 Nov 2026: colon pokes in the collection book */
+.mrg-card-art{position:relative}
+.mrg-card-art.poked::after{content:attr(data-poke);position:absolute;left:50%;top:0;transform:translateX(-50%);font-weight:700;white-space:nowrap;animation:mrg-poke 1.2s ease-out forwards;pointer-events:none}
+@keyframes mrg-poke{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-34px)}}
