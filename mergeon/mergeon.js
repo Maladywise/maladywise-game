@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "59";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "60";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -239,7 +239,7 @@
       art: HSVG("<path d=\"M18 92 L18 30 Q18 12 36 12 L64 12 Q82 12 82 30 L82 80 Q82 92 70 92\" fill=\"none\" stroke=\"#3A2A55\" stroke-width=\"22\"/><path d=\"M18 92 L18 30 Q18 12 36 12 L64 12 Q82 12 82 30 L82 80 Q82 92 70 92\" fill=\"none\" stroke=\"#E8A87C\" stroke-width=\"16\"/>", 50, 14, 0.6) },
     { id: "bone", n: "Bone", clue: "Survive the float, or count to 206.", fact: "Adults have 206 bones; babies start with around 300 that fuse as they grow. In space, weight-bearing bones lose about 1–1.5% of their density a month.",
       art: HSVG("<path d=\"M26 30 Q12 18 22 10 Q32 4 38 16 L62 16 Q68 4 78 10 Q88 18 74 30 L74 70 Q88 82 78 90 Q68 96 62 84 L38 84 Q32 96 22 90 Q12 82 26 70Z\" fill=\"#F4EEDC\"/>", 50, 52, 0.9) },
-    { id: "ovary", n: "Ovary", clue: "Rare, precious, monthly-ish.", fact: "Each ovary is about the size of an almond. A baby girl is born with all the eggs she’ll ever have: around a million or more.",
+    { id: "ovary", n: "Ovaries", clue: "Rare, precious, monthly-ish.", fact: "Each ovary is about the size of an almond. A baby girl is born with all the eggs she’ll ever have: around a million or more.",
       art: HSVG("<ellipse cx=\"28\" cy=\"54\" rx=\"22\" ry=\"16\" fill=\"#F5B8C4\"/><ellipse cx=\"72\" cy=\"54\" rx=\"22\" ry=\"16\" fill=\"#F2A9B8\"/><circle cx=\"18\" cy=\"50\" r=\"3.5\" fill=\"#FFE3EA\"/><circle cx=\"36\" cy=\"62\" r=\"3\" fill=\"#FFE3EA\"/><circle cx=\"64\" cy=\"46\" r=\"3\" fill=\"#FFE3EA\"/><circle cx=\"84\" cy=\"60\" r=\"3.5\" fill=\"#FFE3EA\"/>", 0) },
     { id: "testicle", n: "Testicles", clue: "We always come as a pair.", fact: "Testicles hang outside the body because sperm develop best a few degrees cooler than your core temperature. One usually hangs a little lower than the other.",
       art: HSVG("<ellipse cx=\"32\" cy=\"56\" rx=\"22\" ry=\"28\" fill=\"#F2C9B0\"/><ellipse cx=\"68\" cy=\"60\" rx=\"22\" ry=\"28\" fill=\"#EDBEA2\"/>", 0) + "" },
