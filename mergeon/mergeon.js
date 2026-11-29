@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "56";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "57";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -248,6 +248,34 @@
   ];
   // the testicles get two small faces
   MED.HID[6].art = MED.HID[6].art.replace("</svg>", FACE(32, 56, 0.6) + FACE(68, 60, 0.6) + "</svg>");
+  // 29 Nov 2026 (owner): 100-ward campaign. Each ward from 21 hides one secret organ (make a Kidney or bigger in that ward to reveal it).
+  // Spread over the whole game, rarest last. Wards 21-30 are built; the rest of the plan is below for wards 31-100.
+  // 31 Oesophagus · 34 Thyroid · 37 Adrenal glands · 40 Larynx · 43 Diaphragm · 46 Tendon · 49 Cartilage · 52 Spinal cord · 55 Nerve
+  // 58 Retina · 61 Lens · 64 Appendix · 67 Breast · 70 Prostate · 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus
+  // 85 Umbilical cord · 88 Placenta · 91 Mesentery · 94 Interstitium · 97 Tubarial glands · 100 Pituitary (gold, the rarest)
+  MED.HID = MED.HID.concat([
+    { id: "nose", n: "Nose", ward: 21, clue: "Ward 21: sniff out the flu.", fact: "Your nose can tell apart a huge number of smells, and it warms, wets and filters every breath. Most colds and flu get in through it.",
+      art: HSVG("<path d=\"M50 8 Q60 40 74 62 Q86 82 66 88 Q58 80 50 84 Q42 80 34 88 Q14 82 26 62 Q40 40 50 8Z\" fill=\"#F2C2A6\"/><ellipse cx=\"40\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/><ellipse cx=\"60\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/>", 50, 52, 0.7) },
+    { id: "lymph", n: "Lymph node", ward: 22, clue: "Ward 22: where white cells meet.", fact: "You have about 600 lymph nodes. They swell when they’re busy fighting an infection, which is why your neck glands get tender with a sore throat.",
+      art: HSVG("<path d=\"M50 14 Q82 14 86 46 Q88 80 54 88 Q18 92 14 58 Q12 22 50 14Z\" fill=\"#B9D98A\"/><path d=\"M50 14 Q44 4 36 2 M86 46 Q96 44 100 50 M14 58 Q4 60 0 66\" fill=\"none\" stroke=\"#3A2A55\" stroke-width=\"4\"/>", 50, 52, 0.85) },
+    { id: "tongue", n: "Tongue", ward: 23, clue: "Ward 23: thrush loves me.", fact: "Your tongue is a group of eight muscles. A white coating that wipes off, especially after antibiotics or a steroid puffer, is often oral thrush.",
+      art: HSVG("<path d=\"M22 20 L78 20 Q84 60 66 84 Q50 98 34 84 Q16 60 22 20Z\" fill=\"#F08A9A\"/><path d=\"M50 34 L50 78\" stroke=\"#C9566A\" stroke-width=\"4\"/>", 50, 40, 0.75) },
+    { id: "muscle", n: "Muscle", ward: 24, clue: "Ward 24: lift something heavy.", fact: "You have over 600 skeletal muscles, about a third to two-fifths of your body weight. Strength training helps blood sugar, bones and mood at any age.",
+      art: HSVG("<path d=\"M10 50 Q30 18 50 22 Q70 18 90 50 Q70 82 50 78 Q30 82 10 50Z\" fill=\"#D9576A\"/><path d=\"M22 40 Q50 30 78 40 M22 60 Q50 70 78 60\" fill=\"none\" stroke=\"#F29AAA\" stroke-width=\"3\"/>", 50, 50, 0.8) },
+    { id: "tonsils", n: "Tonsils", ward: 25, clue: "Ward 25: guards at the throat.", fact: "Your tonsils are lymph tissue at the back of the throat that sample germs as they come in. Most sore throats are viral and don’t need antibiotics.",
+      art: HSVG("<ellipse cx=\"28\" cy=\"52\" rx=\"20\" ry=\"30\" fill=\"#F2A0A8\"/><ellipse cx=\"72\" cy=\"52\" rx=\"20\" ry=\"30\" fill=\"#EE9099\"/><circle cx=\"24\" cy=\"40\" r=\"3\" fill=\"#C9566A\" stroke=\"none\"/><circle cx=\"76\" cy=\"64\" r=\"3\" fill=\"#C9566A\" stroke=\"none\"/>", 0) },
+    { id: "smallint", n: "Small intestine", ward: 26, clue: "Ward 26: worms live in me.", fact: "Your small intestine is about 6 metres long, folded into your belly. It absorbs most of your food, and it’s where tapeworms and hookworms like to live.",
+      art: HSVG("<path d=\"M20 24 Q50 8 80 24 Q92 40 70 46 Q30 46 26 60 Q22 78 50 80 Q74 82 80 70\" fill=\"none\" stroke=\"#3A2A55\" stroke-width=\"20\"/><path d=\"M20 24 Q50 8 80 24 Q92 40 70 46 Q30 46 26 60 Q22 78 50 80 Q74 82 80 70\" fill=\"none\" stroke=\"#F4B89A\" stroke-width=\"14\"/>", 50, 22, 0.5) },
+    { id: "tooth", n: "Tooth", ward: 27, clue: "Ward 27: the hardest piece of you.", fact: "Tooth enamel is the hardest substance in your body, but it can’t regrow. Fluoride in water and toothpaste helps it repair early damage.",
+      art: HSVG("<path d=\"M18 22 Q18 8 34 10 Q50 16 66 10 Q82 8 82 22 Q84 46 72 60 Q68 92 58 92 Q52 70 50 66 Q48 70 42 92 Q32 92 28 60 Q16 46 18 22Z\" fill=\"#FFFFFF\"/>", 50, 38, 0.8) },
+    { id: "ear", n: "Ear", ward: 28, clue: "Ward 28: listen when it’s windy.", fact: "Your inner ear holds the snail-shaped cochlea for hearing and fluid-filled canals for balance. That’s why an inner ear infection can make the room spin.",
+      art: HSVG("<path d=\"M36 12 Q80 4 82 44 Q82 66 62 72 Q54 76 54 88 Q52 98 40 96 Q28 92 32 78 Q36 66 30 56 Q16 36 36 12Z\" fill=\"#F2C2A6\"/><path d=\"M44 30 Q66 26 64 46 Q62 58 50 58\" fill=\"none\" stroke=\"#C98A6A\" stroke-width=\"5\"/>", 0) },
+    { id: "skin", n: "Skin", ward: 29, clue: "Ward 29: the biggest organ of all.", fact: "Skin is your largest organ: about 2 square metres in an adult. You shed tens of thousands of skin cells every minute.",
+      art: HSVG("<path d=\"M12 30 Q30 18 50 28 Q70 38 88 26 L88 74 Q70 86 50 76 Q30 66 12 78Z\" fill=\"#E8B796\"/><path d=\"M26 46 L30 40 M48 52 L52 46 M70 44 L74 38\" stroke=\"#B98262\" stroke-width=\"3\"/>", 50, 56, 0.75) },
+    { id: "pancreas", n: "Pancreas", ward: 30, clue: "Ward 30: beat patient zero.", fact: "Your pancreas makes insulin to control blood sugar and juices to digest food. It sits behind the stomach, so pain from it often goes through to the back.",
+      art: HSVG("<path d=\"M8 58 Q8 36 30 38 Q52 40 66 30 Q86 18 94 34 Q98 50 80 54 Q60 58 44 66 Q20 78 8 58Z\" fill=\"#F4D27A\"/><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"#D9A93A\" stroke=\"none\"/><circle cx=\"74\" cy=\"40\" r=\"3\" fill=\"#D9A93A\" stroke=\"none\"/>", 46, 50, 0.6) }
+  ]);
+  MED.HID.forEach(function (h) { if (h.id === "tonsils") h.art = h.art.replace("</svg>", FACE(28, 54, 0.55) + FACE(72, 54, 0.55) + "</svg>"); if (h.id === "ear") h.art = h.art.replace("</svg>", FACE(48, 70, 0.5) + "</svg>"); });
   SEA.HID = [
     { id: "thymus", n: "Baby seahorse", clue: "Catch me early. I only turn up at the start.", fact: "Seahorse dads carry the babies: the male has a pouch where the eggs develop until they hatch.",
       art: HSVG("<path d=\"M58 10 Q76 10 76 26 Q76 36 64 40 Q78 52 70 70 Q64 84 50 92 Q40 96 38 86 Q46 84 46 76 Q34 70 38 54 Q42 42 50 38 Q42 34 44 22 Q46 10 58 10Z\" fill=\"#F5C842\"/><path d=\"M76 22 L92 20\" stroke=\"#3A2A55\" stroke-width=\"6\"/>", 60, 26, 0.6) },
@@ -505,6 +533,9 @@
     if (mut("narrow")) C.add(engine.world, [B.rectangle(NARROW - WALL / 2, H / 2, WALL, H * 2, opt), B.rectangle(W - NARROW + WALL / 2, H / 2, WALL, H * 2, opt)]);
     Ev.on(engine, "collisionStart", onHit); Ev.on(engine, "collisionActive", onHit);
     cur = roll(); nxt = roll(cur); PREV = mut("preview"); nx2 = PREV ? roll(nxt) : -1; // same chain of roll() calls, just read one ahead
+    var wv0 = WARD !== null ? WARDS[WARD] : null; // 29 Nov 2026: per-ward villain and cure names
+    BSTAGE = (!NORMIE && wv0 && wv0.vil && VIL[wv0.vil]) || BSUP;
+    VAX.n = !NORMIE && wv0 && wv0.cure ? wv0.cure[0] : VAX0.n; VAX.e = !NORMIE && wv0 && wv0.cure ? wv0.cure[1] : VAX0.e;
     if (WARD !== null && WARDS[WARD].boss) bossMake(WARDS[WARD].boss, WARDS[WARD].st || 0);
     $("over").hidden = true; $("result").hidden = !(!practice && st.done); hud();
     $("mode").textContent = practice ? "Practice mode: today’s run is done, so these games don’t count. Play as often as you like." : (isLive() ? "Today’s run. Same drop order for everyone. One shot counts." : "Archive run for " + nice(day) + ". Same drops as that day.");
@@ -569,7 +600,7 @@
       }
       var L = Math.min(n, O.length - 1);
       madeN[n] = (madeN[n] || 0) + 1; nMerge++; if (!big) learnFact(n); if (mut("slowmo")) slowN = 24;
-      hidMerge(x, y, n);
+      hidMerge(x, y, n); wardFind(x, y, n);
       if (BOSS) { kidHit(x, y, n); abxHit(x, y, n); bossHit(x, y, n); vaxEarn(n); }
       burst(x, y, L); chainFloat(x, y, pts, chain);
       if (!big) sfx("pop", L);
@@ -1038,7 +1069,7 @@
   // ---------- weekly features: runtime ----------
   var BG = K.BG, SPEC = K.SPEC, HID = K.HID, NARROW = 48; // 28 Nov 2026: twice as tight (was 24)
   var ernd = Math.random, TILT = 1, FLOW = 1, envFx = [], lights = [];
-  var VAX = { n: NORMIE ? "Calm potion" : "Vaccine", e: NORMIE ? "🫧" : "💉", c: "#3B82C4" }, curVax = false, nxtVax = false, vaxBest = 0;
+  var VAX = { n: NORMIE ? "Calm potion" : "Vaccine", e: NORMIE ? "🫧" : "💉", c: "#3B82C4" }, VAX0 = { n: VAX.n, e: VAX.e }, curVax = false, nxtVax = false, vaxBest = 0;
   var ZEN = false, MUT2 = null, FLIPR = [60, 54, 48, 43, 38, 33, 29, 25, 22, 19, 16]; // 28 Nov 2026: zen mode, a second ward twist, flipped sizes
   var SP = "", MUT = null, SKIN = "", GOALS = null, gDone = [], madeN = [], nMerge = 0, mixN = 0, tootN = 0, slowN = 0, PREV = false, nx2 = -1;
   // ---------- Ward rounds: a 10-ward campaign (Nov 2026). Each ward has a target piece and a twist; wards 5 and 10 have a boss. ----------
@@ -1066,7 +1097,18 @@
     { n: ["Triage", "Rescue race"], lv: 7, time: 120, d: ["Patients are piling up. Make a Heart before the clock runs out.", "The tide is turning. Make a turtle before the clock runs out."] },
     { n: ["Pathology lab", "Shipping yard"], lv: 8, dl: 65, box: true, set: "easter", d: ["Every organ comes in a rectangular specimen jar. Jars stack like bricks and don’t roll into gaps.", "Every creature comes in a rectangular crate. Crates stack like bricks and don’t roll into gaps."] },
     { n: ["Space station", "Upside-down moon"], lv: 8, dl: 60, flip: true, sp: "micro" },
-    { n: ["Superbug HQ", "Kraken’s lair"], boss: 34, st: 2, dl: 90, abx: 5, kids: 6, eat: 3, mut: "quake", set: "xmas", d: ["The final boss starts as VRE, on a shaky ward. Six baby bugs, and last-line antibiotics keep falling.", "The kraken king starts crosser than ever. Six baby krakens, and mega sponges keep falling."] }
+    { n: ["Superbug HQ", "Kraken’s lair"], boss: 34, st: 2, dl: 90, abx: 5, kids: 6, eat: 3, mut: "quake", set: "xmas", d: ["The final boss starts as VRE, on a shaky ward. Six baby bugs, and last-line antibiotics keep falling.", "The kraken king starts crosser than ever. Six baby krakens, and mega sponges keep falling."] },
+    // 29 Nov 2026: wards 21-30 (of a planned 100). New villains (virus, fungus, parasite), phages, and a secret organ in every ward.
+    { n: ["Flu season", "Cold snap"], boss: 20, st: 0, vil: "virus", bn: "flu virus", noAbx: true, cure: ["Flu vaccine", "💉", "Vaccinated! Flu vaccines are updated every year to match the strains going round.", "a flu vaccine"], dl: 60, kids: 4, eat: 1, mut: "gust", find: "nose", d: ["Flu has hit the ward. It’s a virus, so no antibiotics fall: they’d do nothing. Merge next to it, pop the baby virions, and earn flu vaccines.", "A cold snap. Merge next to the kraken and pop the babies."] },
+    { n: ["Lymph node", "Kelp forest"], lv: 8, dl: 60, mut: "flow", find: "lymph", d: ["The body’s checkpoints. Everything drifts on the lymph flow. Make Lungs.", "Everything drifts on the current."] },
+    { n: ["Thrush ward", "Sandy shallows"], boss: 24, st: 0, vil: "fungus", bn: "fungus", cure: ["Antifungal", "🍄", "Antifungal! It knocks the yeast back. Fewer antibiotics, less thrush.", "an antifungal"], dl: 70, kids: 3, eat: 1, mut: "slippery", find: "tongue", d: ["A yeast is taking over. Antibiotics still fall, and each one near it FEEDS it, because they kill the good bacteria that keep yeast in check. Keep them away.", "A slippery kraken. Keep sponges away from it."] },
+    { n: ["Gym", "Whale road"], lv: 8, dl: 55, mut: "heavy", find: "muscle", d: ["Heavy lifting day: every organ drops like a dumbbell. Make Lungs.", "Heavy day: everything sinks fast."] },
+    { n: ["Phage therapy", "Glow lagoon"], boss: 26, st: 4, cure: ["Phage", "🧫", "Phage attack! Bacteriophages are viruses that only infect bacteria, used when no antibiotic works.", "a phage"], dl: 80, abx: 6, kids: 3, eat: 2, find: "tonsils", d: ["The superbug is back, pan-resistant: antibiotics now just heal it. Your weapon is phages, viruses that hunt bacteria. Make a Bladder or bigger to earn one.", "The kraken king is back and sponges just feed it. Earn calm potions."] },
+    { n: ["Tropical ward", "Coral jungle"], boss: 28, st: 0, vil: "parasite", bn: "parasite", noAbx: true, cure: ["Antiparasitic", "💊", "Antiparasitic! Drugs like albendazole and praziquantel treat worms; antibiotics don’t.", "an antiparasitic"], dl: 80, kids: 5, eat: 2, mut: "water", find: "smallint", d: ["Tropical January comes early. A parasite has moved into the gut. Antibiotics won’t help, so none fall. Its babies eat small organs: pop them fast.", "A jungle kraken with lots of babies. Pop them fast."] },
+    { n: ["Dental clinic", "Sunken chest"], lv: 8, dl: 60, box: true, mut: "narrow", find: "tooth", d: ["Every organ is in a specimen jar, and the chair is narrow. Make Lungs.", "Crates in a narrow gap. Make a whale shark."] },
+    { n: ["ENT", "Echo cave"], lv: 8, dl: 60, flip: true, mut: "gust", find: "ear", d: ["Upside down AND windy: your balance is shot. Make Lungs.", "Topsy-turvy and windy."] },
+    { n: ["Burns unit", "Sunburn beach"], lv: 8, time: 150, mut: "acid", find: "skin", d: ["Patients keep arriving. Make Lungs before the clock runs out.", "Make a whale shark before the clock runs out."] },
+    { n: ["Patient zero", "Kraken’s throne"], boss: 38, st: 3, dl: 100, abx: 5, kids: 6, eat: 3, mut: ["quake", "heavy"], find: "pancreas", d: ["The finale for now. The superbug starts as CRE, on a shaky, heavy ward, with six babies. Keep antibiotics away and vaccinate hard.", "The kraken king’s throne. Shaky, heavy, six babies."] }
   ];
   var WARDKEY = "mrg-wards-" + (NORMIE ? "sea" : "med"), SETKEY = "mrg-set-" + (NORMIE ? "sea" : "med"), WARD = null, BOSS = null, wardWon = false;
   function wardsCleared() { return load(WARDKEY, { n: 0 }).n || 0; }
@@ -1082,11 +1124,11 @@
     if (w.box) t.push(NORMIE ? "📦 Crates: everything is a rectangle." : "🧪 Specimen jars: every organ is a rectangle.");
     if (w.line) t.push("📉 Low ceiling: the danger line is much lower.");
     if (w.time) t.push("⏱️ Against the clock: no drop limit, just " + (w.time / 60) + " minutes.");
-    if (w.boss) t.push(NORMIE ? "🫧 Make a turtle or bigger to earn a calm potion, then land it on the kraken." : "💉 Make a Bladder or bigger to earn a vaccine, then land it on the superbug to knock it back a stage.");
-    if (w.kids) t.push(NORMIE ? "🐙 The kraken grabs touching creatures, and baby krakens grab smaller ones. Merge next to a grabbed creature to save it, or next to a baby to pop it." : "🦠 The superbug infects touching organs, and baby bugs eat the smallest organs, growing with each one. Merge next to an infected organ to save it, or next to a baby to pop it.");
+    if (w.boss) t.push(NORMIE ? "🫧 Make a turtle or bigger to earn a calm potion, then land it on the kraken." : (w.cure ? w.cure[1] + " Make a Bladder or bigger to earn " + w.cure[3] + ", then land it on the " + BN(w) + " to knock it back a stage." : "💉 Make a Bladder or bigger to earn a vaccine, then land it on the " + BN(w) + " to knock it back a stage."));
+    if (w.kids) t.push(NORMIE ? "🐙 The kraken grabs touching creatures, and baby krakens grab smaller ones. Merge next to a grabbed creature to save it, or next to a baby to pop it." : "🦠 The " + BN(w) + " infects touching organs, and baby bugs eat the smallest organs, growing with each one. Merge next to an infected organ to save it, or next to a baby to pop it.");
     return t.join(" ");
   }
-  function wardGoal(w) { return (w.boss ? (NORMIE ? "Beat the kraken" : "Beat the superbug") : "Make " + aName(w.lv)) + (w.time ? " in " + (w.time / 60) + " minutes" : w.dl ? " in " + w.dl + " drops" : ""); }
+  function wardGoal(w) { return (w.boss ? (NORMIE ? "Beat the kraken" : "Beat the " + BN(w)) : "Make " + aName(w.lv)) + (w.time ? " in " + (w.time / 60) + " minutes" : w.dl ? " in " + w.dl + " drops" : ""); }
   function timeLeft() { return WARD !== null && WARDS[WARD].time ? Math.max(0, WARDS[WARD].time - Math.floor(steps / 60)) : -1; }
   var lastTL = -1, outOfTime = false;
   function timeTick() {
@@ -1376,6 +1418,10 @@
     if (!hidFound("testicle") && hrnd() < (hidRun.tc ? 0.03 : 0.004)) hidSpawn("testicle", x, y);
     if (n === O.length - 1 && hidFound("ovary")) hidSpawn("uterus", x, y);
   }
+  function wardFind(x, y, n) { // 29 Nov 2026: each ward from 21 hides a secret organ; make a Kidney or bigger to reveal it
+    if (NORMIE || WARD === null || over) return; var w = WARDS[WARD]; if (!w.find || hidFound(w.find) || n < 4 || n >= O.length || !hidDef(w.find)) return;
+    if (hidSpawn(w.find, x, y, true) && !w.findT) { w.findT = 1; toast("🔍 A secret organ appeared! Grab it before it fades."); }
+  }
   function hidTick() { // time and drop based triggers
     if (!hidOn()) return;
     if (SP === "micro" && steps === 10800) hidSpawn("bone", W / 2, H / 2); // 3 minutes of game time
@@ -1476,7 +1522,7 @@
   var BOSS_R = 44; // 28 Nov 2026: 44 (was 58, then 29); still grows 10 per stage
   // 27 Nov 2026: the superbug evolves. Every antibiotic that lands near it (or on it) makes it a scarier bug: bigger, tougher, angrier.
   // Merges next to it hurt it and shove it away; pinned against a wall it takes double damage.
-  var BSTAGE = NORMIE ? [
+  var BSUP = NORMIE ? [
     { n: "Kraken", c: "#B58AD8" }, { n: "Cross kraken", c: "#9A6BC8" }, { n: "Raging kraken", c: "#C2477E" }, { n: "Kraken king", c: "#8E2A5E" }, { n: "Abyss kraken", c: "#4A1F4F" }
   ] : [
     { n: "MSSA", c: "#8BC34A", f: "MSSA: Staph aureus that flucloxacillin still kills." },
@@ -1485,6 +1531,26 @@
     { n: "CRE", c: "#D2384A", f: "CRE: carbapenem-resistant Enterobacterales, resistant to our broadest antibiotics." },
     { n: "Pan-resistant", c: "#7A1F3D", f: "Pan-resistant: almost nothing works. Prevention and stewardship are the cure." }
   ];
+  var BSTAGE = BSUP;
+  // 29 Nov 2026: other villains for wards 21-30. Antibiotics don't work on viruses or parasites (none fall); they feed fungi.
+  var VIL = {
+    virus: [
+      { n: "Flu virus", c: "#4FA3D9", f: "Influenza: antibiotics do nothing to viruses, so none fall here. Vaccines are your weapon." },
+      { n: "Drifted flu", c: "#2F7FC1", f: "Antigenic drift: small mutations every season. It’s why the flu vaccine is updated each year." },
+      { n: "Shifted flu", c: "#1E4F9A", f: "Antigenic shift: a big gene swap between flu strains. That’s how flu pandemics start." }
+    ],
+    fungus: [
+      { n: "Candida", c: "#E3C55A", f: "Candida: a yeast that lives on us harmlessly until antibiotics kill off the bacteria that keep it in check." },
+      { n: "Thrush", c: "#D9A93A", f: "Thrush: Candida overgrowth, often after antibiotics. Each antibiotic near it makes it worse." },
+      { n: "Candida auris", c: "#B5762A", f: "Candida auris: a drug-resistant yeast that spreads in hospitals. WHO lists it as a critical priority fungus." }
+    ],
+    parasite: [
+      { n: "Tapeworm", c: "#E7B7A0", f: "Tapeworm: a gut parasite that can grow metres long. Antibiotics don’t touch it; antiparasitic drugs do." },
+      { n: "Hookworm", c: "#C98B78", f: "Hookworm: gets in through bare skin, lives in the gut and drinks blood, causing iron deficiency." },
+      { n: "Malaria", c: "#A04E5E", f: "Malaria: a mosquito-borne parasite that lives inside red blood cells. It still kills over half a million people a year." }
+    ]
+  };
+  function BN(w) { w = w || (WARD !== null ? WARDS[WARD] : null); return w && w.bn && !NORMIE ? w.bn : "superbug"; }
   var B_SWAY = 40;
   // 28 Nov 2026: antibiotics fall from the sky at random spots (the player no longer drops them), in 3 strengths.
   // Stronger = a wider danger zone around the bug, and last-line drugs evolve it twice. Block them with organs so they land far away.
@@ -1503,6 +1569,7 @@
   function abxSky(b) { // after the chosen number of drops: warn 1 s ahead at the landing column, then drop one from the top
     if (!drops) return; // nothing falls until the player starts
     var w = WARDS[WARD] || {};
+    if (w.noAbx) return; // 29 Nov 2026: viruses and parasites: no antibiotics
     if (b.abxAt === undefined) b.abxAt = drops + 5 + Math.floor(Math.random() * 11);
     if (b.abxT === undefined) { if (drops < b.abxAt) return; b.abxT = 61; }
     b.abxT--;
@@ -1531,7 +1598,7 @@
     ctx.restore();
   }
   function bossMake(hp, stage) {
-    var r = BOSS_R + 10 * stage;
+    var r = BOSS_R + 10 * Math.min(stage, 3);
     var o = B.circle(W / 2, H - r - 2, r, { isStatic: true, friction: 0.3, restitution: 0.1, label: "boss" });
     C.add(engine.world, o); BOSS = { body: o, hp: hp, max: hp, hitT: 0, spitN: 0, x0: W / 2, ph: 0, dead: false, st: stage, r: r, evoT: 0 };
     if (stage && !NORMIE) setTimeout(function () { toast(BSTAGE[stage].f); }, 2500);
@@ -1539,7 +1606,7 @@
   function bossLim(b) { return [b.r + B_SWAY + 2, W - b.r - B_SWAY - 2]; }
   function bossEvolve() {
     var b = BOSS; if (!b || b.dead) return;
-    if (b.st >= BSTAGE.length - 1) { b.hp = Math.min(b.max, b.hp + 3); floatTxt(b.body.position.x, b.body.position.y - b.r - 10, "+3 ❤"); toast(NORMIE ? "The kraken gobbles it up. +3 health." : "Pan-resistant. It just heals. +3 health."); return; }
+    if (b.st >= BSTAGE.length - 1) { b.hp = Math.min(b.max, b.hp + 3); floatTxt(b.body.position.x, b.body.position.y - b.r - 10, "+3 ❤"); toast(NORMIE ? "The kraken gobbles it up. +3 health." : BSTAGE !== BSUP ? "The " + BN() + " feeds on it. +3 health." : "Pan-resistant. It just heals. +3 health."); return; }
     var nr = b.r + 10; Bd.scale(b.body, nr / b.r, nr / b.r); b.r = nr; b.st++;
     b.max += 4; b.hp += 4; b.evoT = performance.now();
     var lim = bossLim(b); b.x0 = Math.max(lim[0], Math.min(lim[1], b.x0)); Bd.setPosition(b.body, { x: b.x0, y: H - b.r - 2 });
@@ -1555,7 +1622,7 @@
       if (d <= b.r + PO.r + 40) { bossDevolve(); return; }
       var healed = 0; pieces().forEach(function (q) { if (q.inf && q.byBug && Math.hypot(q.position.x - x, q.position.y - y) <= rad(q) + PO.r + 14) { setInf(q, false); healed++; burst(q.position.x, q.position.y, 3); } });
       if (healed) { score += 30 * healed; TL.cure += 30 * healed; floatTxt(x, y - 10, (NORMIE ? "Saved" : "Healed") + " +" + 30 * healed); toast(NORMIE ? "Calm potion saved it!" : "The vaccine helped this organ fight it off."); sfx("chime"); hud(); return; }
-      { floatTxt(x, y - 10, NORMIE ? "Missed!" : "Missed!"); toast(NORMIE ? "Calm potion missed. Aim it right on the kraken." : "Vaccine missed. Aim it right on the superbug."); } return; }
+      { floatTxt(x, y - 10, NORMIE ? "Missed!" : "Missed!"); toast(NORMIE ? "Calm potion missed. Aim it right on the kraken." : VAX.n + " missed. Aim it right on the " + BN() + "."); } return; }
     var k = ABX[c.ab === undefined ? 1 : c.ab];
     if (d <= b.r + PO.r + k.reach) { for (var i = 0; i < k.evo; i++) bossEvolve(); }
     else { score += k.pts; TL.cure += k.pts; floatTxt(x, y - 10, "+" + k.pts); toast(NORMIE ? "Sponge kept clear. Nice." : "Good stewardship: no antibiotic near the bug. +" + k.pts); sfx("chime"); hud(); }
@@ -1565,14 +1632,14 @@
     if (b.st > 0) {
       var nr = b.r - 10; Bd.scale(b.body, nr / b.r, nr / b.r); b.r = nr; b.st--; b.max = Math.max(4, b.max - 4); b.hp = Math.min(b.max, Math.max(1, b.hp - 4));
       Bd.setPosition(b.body, { x: b.body.position.x, y: H - b.r - 2 });
-      toast(NORMIE ? "Calm potion! The kraken shrinks." : "Vaccinated! Back to " + BSTAGE[b.st].n + ". Vaccines prevent infections, so fewer antibiotics are needed.");
+      toast(NORMIE ? "Calm potion! The kraken shrinks." : (WARDS[WARD] && WARDS[WARD].cure ? WARDS[WARD].cure[2] + " Back to " + BSTAGE[b.st].n + "." : "Vaccinated! Back to " + BSTAGE[b.st].n + ". Vaccines prevent infections, so fewer antibiotics are needed."));
     } else { b.hp = Math.max(1, b.hp - 4); toast(NORMIE ? "Calm potion! −4 health." : "Vaccinated! −4 health. Prevention beats cure."); }
     floatTxt(b.body.position.x, b.body.position.y - b.r - 14, "💉 −4"); score += 40; TL.cure += 40; burst(b.body.position.x, b.body.position.y, 5); sfx("chime"); hud();
   }
   function vaxEarn(n) { // making a Bladder or bigger in a boss ward earns a vaccine as your next drop (one at a time)
     if (!BOSS || BOSS.dead || curVax || nxtVax || n < 5 || n >= O.length || (vaxBest && drops - vaxBest < 6)) return; // at most one per 6 drops
     vaxBest = drops; nxtVax = true; nxt = CURE; hud();
-    toast(NORMIE ? "🫧 Calm potion earned! It’s your next drop. Land it on the kraken." : "💉 Vaccine earned! It’s your next drop. Land it right on the superbug to knock it back a stage.");
+    toast(NORMIE ? "🫧 Calm potion earned! It’s your next drop. Land it on the kraken." : VAX.e + " " + VAX.n + " earned! It’s your next drop. Land it right on the " + BN() + " to knock it back a stage.");
   }
   function vaxDraw(x, y, r) {
     ctx.save(); ctx.lineWidth = 4; ctx.strokeStyle = VAX.c; ctx.beginPath(); ctx.arc(x, y, r + 3, 0, Math.PI * 2); ctx.stroke();
@@ -1592,7 +1659,7 @@
       kidsClear(); b.dead = true; C.remove(engine.world, b.body); poof(b.body.position.x, b.body.position.y, b.r); confetti(); sfx("big");
       var pts = 50 * b.max + (b.st > (WARDS[WARD].st || 0) ? 0 : 200); score += pts; TL.merge += pts; floatTxt(W / 2, H / 2, "+" + pts); hud();
       toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); setTimeout(wardWin, 900);
-    } else if (b.hp <= b.max / 2 && !b.half) { b.half = true; toast(NORMIE ? "The kraken is sulking. Keep going!" : "The superbug is weakening. Keep going!"); }
+    } else if (b.hp <= b.max / 2 && !b.half) { b.half = true; toast(NORMIE ? "The kraken is sulking. Keep going!" : "The " + BN() + " is weakening. Keep going!"); }
   }
   function bossTick() { // once per physics step: a slow sway; it coughs out pieces (bigger and more often as it evolves); stray antibiotics settle
     var b = BOSS; if (!b || b.dead || (over && !limbo)) return;
@@ -1645,11 +1712,11 @@
   function bossInfect(b) { // the superbug infects one touching organ at a time; if it isn't saved in time it dies and the bug heals
     var v = b.vic;
     if (v && (v.gone || !v.inf)) { b.vic = v = null; }
-    if (v) { if (steps - v.infS >= B_INF) { killVic(v); b.vic = null; var g = 1; b.hp = Math.min(b.max, b.hp + g); floatTxt(b.body.position.x, b.body.position.y - b.r - 18, "+" + g + " ❤"); toast(NORMIE ? "The kraken ate it and healed." : "The organ died. The superbug healed."); hud(); } return; }
+    if (v) { if (steps - v.infS >= B_INF) { killVic(v); b.vic = null; var g = 1; b.hp = Math.min(b.max, b.hp + g); floatTxt(b.body.position.x, b.body.position.y - b.r - 18, "+" + g + " ❤"); toast(NORMIE ? "The kraken ate it and healed." : "The organ died. The " + BN() + " healed."); hud(); } return; }
     var c = pieces().filter(function (q) { return !q.gone && !q.inf && q.lv < O.length && near(q, b.body, b.r, 8); });
     if (!c.length) return;
     v = c[Math.floor(Math.random() * c.length)]; setInf(v, true); v.byBug = 1; b.vic = v;
-    if (!b.infT) { b.infT = 1; toast(NORMIE ? "The kraken grabbed a creature! Merge next to it in time to save it." : "The superbug infected an organ! Save it within 6 seconds: merge it with its twin, merge next to it, or let an antibiotic or vaccine touch it."); }
+    if (!b.infT) { b.infT = 1; toast(NORMIE ? "The kraken grabbed a creature! Merge next to it in time to save it." : "The " + BN() + " infected an organ! Save it within 6 seconds: merge it with its twin, merge next to it, or let an antibiotic or vaccine touch it."); }
   }
   // 29 Nov 2026 (owner): baby bugs EAT on contact, smallest first. A new baby can eat only the smallest organ; each meal
   // grows it so it can also eat the next size up (up to Bladder-sized organs). Merging next to a baby still pops it.
@@ -1798,6 +1865,7 @@
     toast("Ward " + (i + 1) + ": " + wn(w) + " · " + wardGoal(w));
     var o = overlay("mrg-ward-ov", '<div class="mrg-help-card mrg-mm" role="dialog" aria-modal="true" aria-labelledby="mrg-wd-h"><p class="mrg-mm-note">' + (NORMIE ? "Dive site " : "Ward ") + (i + 1) + " of " + WARDS.length + '</p><h2 id="mrg-wd-h">' + esc(wn(w)) + "</h2>" +
       "<p><b>Goal:</b> " + esc(wardGoal(w)) + (w.boss ? " (" + w.boss + " hits)" : "") + "</p>" + (d0 ? "<p>" + esc(d0) + "</p>" : "") + (tw ? "<p><b>Twist:</b> " + esc(tw) + "</p>" : "<p><b>Twist:</b> none. Enjoy it.</p>") +
+      (w.find && !NORMIE ? "<p><b>🔍 Secret organ:</b> " + (hidFound(w.find) ? "found (" + esc(hidDef(w.find).n) + ")." : "hidden somewhere on this ward. Make a Kidney or bigger to reveal it.") + "</p>" : "") +
       '<button type="button" class="mrg-help-go" data-close>Start</button></div>');
     try { if (desk()) { var rt = root.getBoundingClientRect().top, hb0 = document.querySelector("header.bar, .bar"), hh0 = hb0 ? hb0.getBoundingClientRect().height : 0; if (rt < hh0 + 4 || rt > window.innerHeight * 0.4) window.scrollTo({ top: Math.max(0, (window.pageYOffset || 0) + rt - hh0 - 12), behavior: "smooth" }); } else focusBoard(); } catch (e) {}
     var sb = o.querySelector("[data-close]"); autoGo(sb, "Start", function () { if (document.body.contains(o)) sb.click(); });
@@ -1818,7 +1886,7 @@
         '<small>' + esc(wardGoal(w)) + (w.set ? " · unlocks a set" : "") + "</small></button>";
     }).join("");
     var o = overlay("mrg-wards-ov", '<div class="mrg-help-card mrg-mm" role="dialog" aria-modal="true" aria-labelledby="mrg-ws-h"><h2 id="mrg-ws-h">🏥 ' + (NORMIE ? "Dive sites" : "Ward rounds") + "</h2>" +
-      '<p class="mrg-mm-note">' + WARDS.length + " wards, each with a goal and a twist. Clear one to open the next. Wards 5, 10, 15 and 20 have a boss. Earn up to 3 stars by finishing with drops (or time) to spare. Practice runs only: your daily is never touched." + (function () { var t = 0; WARDS.forEach(function (w, j) { t += starsOf(j); }); return t ? " <b>" + t + "/" + WARDS.length * 3 + " ★</b>" : ""; })() + "</p>" + rows +
+      '<p class="mrg-mm-note">' + WARDS.length + " wards, each with a goal and a twist. Clear one to open the next. Boss wards are marked 👾. From ward 21, each ward hides a secret organ. Earn up to 3 stars by finishing with drops (or time) to spare. Practice runs only: your daily is never touched." + (function () { var t = 0; WARDS.forEach(function (w, j) { t += starsOf(j); }); return t ? " <b>" + t + "/" + WARDS.length * 3 + " ★</b>" : ""; })() + "</p>" + rows +
       (WARD !== null ? '<button type="button" class="mrg-mm-btn" id="mrg-wdaily">↩ Back to today’s run</button>' : "") + '<button type="button" class="mrg-help-go" data-close>Close</button></div>');
     Array.prototype.forEach.call(o.querySelectorAll("[data-w]"), function (b) { b.onclick = function () { o.remove(); startWard(+b.getAttribute("data-w")); }; });
     if (o.querySelector("#mrg-wdaily")) o.querySelector("#mrg-wdaily").onclick = function () { o.remove(); show(day); };
