@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "60";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "61";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -1559,7 +1559,7 @@
       { n: "Candida auris", c: "#B5762A", f: "Candida auris: a drug-resistant yeast that spreads in hospitals. WHO lists it as a critical priority fungus." }
     ],
     parasite: [
-      { n: "Tapeworm", c: "#E7B7A0", f: "Tapeworm: a gut parasite that can grow metres long. Antibiotics don’t touch it; antiparasitic drugs do." },
+      { n: "Tapeworm", c: "#E7B7A0", f: "Tapeworm: a gut parasite that can grow metres long. Antibiotics don’t touch it; antiparasitic drugs do. Hurt it and it hands over to a different parasite." },
       { n: "Hookworm", c: "#C98B78", f: "Hookworm: gets in through bare skin, lives in the gut and drinks blood, causing iron deficiency." },
       { n: "Malaria", c: "#A04E5E", f: "Malaria: a mosquito-borne parasite that lives inside red blood cells. It still kills over half a million people a year." }
     ]
@@ -1673,7 +1673,14 @@
       kidsClear(); b.dead = true; C.remove(engine.world, b.body); poof(b.body.position.x, b.body.position.y, b.r); confetti(); sfx("big");
       var pts = 50 * b.max + (b.st > (WARDS[WARD].st || 0) ? 0 : 200); score += pts; TL.merge += pts; floatTxt(W / 2, H / 2, "+" + pts); hud();
       toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); setTimeout(wardWin, 900);
-    } else if (b.hp <= b.max / 2 && !b.half) { b.half = true; toast(NORMIE ? "The kraken is sulking. Keep going!" : "The " + BN() + " is weakening. Keep going!"); }
+    } else {
+      var vk0 = vilKind();
+      if ((vk0 === "virus" || vk0 === "parasite") && b.st < 2 && b.hp <= b.max * (b.st ? 1 / 3 : 2 / 3)) { // 29 Nov 2026: a new form, not a stronger one
+        b.st++; b.evoT = performance.now(); shakeBoard(2); sfx("germ");
+        toastBig(vk0 === "virus" ? "IT MUTATED: " + BSTAGE[b.st].n.toUpperCase() : "NEW PARASITE: " + BSTAGE[b.st].n.toUpperCase());
+        setTimeout(function () { toast(BSTAGE[b.st].f); }, 1300);
+      } else if (b.hp <= b.max / 2 && !b.half) { b.half = true; toast(NORMIE ? "The kraken is sulking. Keep going!" : "The " + BN() + " is weakening. Keep going!"); }
+    }
   }
   function bossTick() { // once per physics step: a slow sway; it coughs out pieces (bigger and more often as it evolves); stray antibiotics settle
     var b = BOSS; if (!b || b.dead || (over && !limbo)) return;
@@ -1782,12 +1789,66 @@
     hud();
   }
   function kidsClear() { var b = BOSS; if (!b) return; if (b.vic && b.vic.inf && !b.vic.gone) setInf(b.vic, false); b.vic = null; if (!b.kids) return; b.kids.forEach(function (k) { if (k.vic && k.vic.inf && !k.vic.gone) setInf(k.vic, false); C.remove(engine.world, k); poof(k.position.x, k.position.y, k.kr); }); b.kids = []; }
+  // 29 Nov 2026 (owner): villains look like what they are. Virus: a spiky flu particle; fungus: a mushroom; parasites change species
+  // as they're hurt (tapeworm, then hookworm, then malaria in a red cell). The physics body stays a circle.
+  function vilKind() { return !NORMIE && WARD !== null && WARDS[WARD] && WARDS[WARD].vil || ""; }
+  var VFACE = { virus: [0, 0, 0.85], fungus: [0, -20, 0.8], p0: [0, -2, 0.7], p1: [-2, -6, 0.7], p2: [-4, 0, 0.7] }; // face offset and scale per body
+  function shade(hex, k) { var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, bl = n & 255; function f(v) { return Math.max(0, Math.min(255, Math.round(k > 0 ? v + (255 - v) * k : v * (1 + k)))); } return "rgb(" + f(r) + "," + f(g) + "," + f(bl) + ")"; }
+  function vilBody(vk, st, col, now) {
+    var D = "#2A1E3D"; ctx.lineWidth = 3; ctx.strokeStyle = D;
+    if (vk === "virus") { // round envelope studded with lollipop spikes (more as it mutates)
+      var n = 14 + st * 4;
+      for (var i = 0; i < n; i++) { var a = i / n * Math.PI * 2, c = Math.cos(a), s2 = Math.sin(a);
+        ctx.beginPath(); ctx.moveTo(c * 36, s2 * 36); ctx.lineTo(c * 50, s2 * 50); ctx.stroke();
+        ctx.fillStyle = i % 2 ? shade(col, 0.45) : shade(col, -0.25); ctx.beginPath(); ctx.arc(c * 52, s2 * 52, 5, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+      ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 0, 38, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "rgba(255,255,255,.28)"; ctx.beginPath(); ctx.arc(-15, -18, 11, 0, Math.PI * 2); ctx.fill();
+      return;
+    }
+    if (vk === "fungus") { // a toadstool: pale stem, domed cap with spots; gills on the last stage
+      ctx.fillStyle = "#F3E9D8"; ctx.beginPath(); ctx.moveTo(-16, -4); ctx.quadraticCurveTo(-20, 30, -14, 44); ctx.lineTo(14, 44); ctx.quadraticCurveTo(20, 30, 16, -4); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-54, -2); ctx.bezierCurveTo(-56, -58, 56, -58, 54, -2); ctx.quadraticCurveTo(0, 10, -54, -2); ctx.closePath(); ctx.fill(); ctx.stroke();
+      if (st >= 2) { ctx.lineWidth = 1.5; for (var g = -40; g <= 40; g += 10) { ctx.beginPath(); ctx.moveTo(g, 2 - Math.abs(g) * 0.08); ctx.lineTo(g * 0.4, -2); ctx.stroke(); } ctx.lineWidth = 3; }
+      ctx.fillStyle = "rgba(255,255,255,.85)"; [[-32, -26, 6], [26, -34, 7], [2, -44, 4.5], [38, -14, 4], [-14, -40, 4]].forEach(function (d) { ctx.beginPath(); ctx.arc(d[0], d[1], d[2], 0, Math.PI * 2); ctx.fill(); });
+      return;
+    }
+    // parasites
+    if (st === 0) { // tapeworm: a small head and a long tail of flat segments, rising out of the gut
+      for (var j = 6; j >= 1; j--) { var t = j / 6, x = 10 + j * 13, y = -4 - j * 9 + Math.sin(now / 300 + j) * 3, w2 = 14 - j * 0.8, h2 = 11 - j * 0.6;
+        ctx.fillStyle = j % 2 ? col : shade(col, -0.12); ctx.beginPath(); ctx.ellipse(x, y, w2, h2, -0.6, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+      ctx.fillStyle = col; ctx.beginPath(); ctx.ellipse(0, 4, 34, 30, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = shade(col, -0.3); [[-14, -24], [0, -28], [14, -24]].forEach(function (h) { ctx.beginPath(); ctx.arc(h[0], h[1], 4, 0, Math.PI * 2); ctx.fill(); }); // hooks and suckers on the head
+      return;
+    }
+    if (st === 1) { // hookworm: a fat curled worm with a hooked mouth
+      ctx.lineCap = "round"; ctx.lineWidth = 34; ctx.strokeStyle = D; ctx.beginPath(); ctx.moveTo(-40, 30); ctx.bezierCurveTo(-52, -10, -20, -30, 0, -6); ctx.bezierCurveTo(16, 14, 44, 20, 46, -14); ctx.stroke();
+      ctx.lineWidth = 28; ctx.strokeStyle = col; ctx.stroke();
+      ctx.lineWidth = 3; ctx.strokeStyle = D; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(-2, -4, 28, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#FFFFFF"; ctx.beginPath(); ctx.moveTo(-12, 16); ctx.lineTo(-6, 26); ctx.lineTo(-2, 16); ctx.lineTo(4, 26); ctx.lineTo(8, 16); ctx.closePath(); ctx.fill(); ctx.stroke(); // the hooks
+      return;
+    }
+    // malaria: a red blood cell with the ring-shaped parasite inside, and a mosquito wing hint
+    ctx.fillStyle = "#E0505E"; ctx.beginPath(); ctx.ellipse(0, 0, 50, 42, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "#F09AA2"; ctx.beginPath(); ctx.ellipse(0, 2, 28, 22, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.lineWidth = 4.5; ctx.strokeStyle = "#6A3FA0"; ctx.beginPath(); ctx.arc(26, -18, 11, 0, Math.PI * 2); ctx.stroke();
+    ctx.fillStyle = "#6A3FA0"; ctx.beginPath(); ctx.arc(34, -25, 5, 0, Math.PI * 2); ctx.fill(); // the 'signet ring'
+    ctx.lineWidth = 3; ctx.strokeStyle = D;
+  }
+  function vilKid(vk, st, r, col) { // babies to match: virions, spores, worm larvae, merozoites
+    var D = "#2A1E3D"; ctx.lineWidth = 2; ctx.strokeStyle = D; ctx.fillStyle = col;
+    if (vk === "virus") { for (var i = 0; i < 8; i++) { var a = i * Math.PI / 4, c = Math.cos(a), s2 = Math.sin(a); ctx.beginPath(); ctx.moveTo(c * r * 0.8, s2 * r * 0.8); ctx.lineTo(c * r * 1.2, s2 * r * 1.2); ctx.stroke(); ctx.beginPath(); ctx.arc(c * r * 1.25, s2 * r * 1.25, r * 0.14, 0, 7); ctx.fill(); ctx.stroke(); } ctx.beginPath(); ctx.arc(0, 0, r * 0.85, 0, 7); ctx.fill(); ctx.stroke(); return; }
+    if (vk === "fungus") { ctx.fillStyle = "#F3E9D8"; ctx.beginPath(); ctx.rect(-r * 0.3, 0, r * 0.6, r * 0.9); ctx.fill(); ctx.stroke(); ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-r * 1.1, r * 0.1); ctx.bezierCurveTo(-r * 1.1, -r * 1.2, r * 1.1, -r * 1.2, r * 1.1, r * 0.1); ctx.closePath(); ctx.fill(); ctx.stroke(); return; }
+    if (st === 2) { ctx.beginPath(); ctx.moveTo(0, -r * 1.1); ctx.quadraticCurveTo(r * 1.1, r * 0.2, 0, r * 0.95); ctx.quadraticCurveTo(-r * 1.1, r * 0.2, 0, -r * 1.1); ctx.fill(); ctx.stroke(); return; } // merozoite
+    ctx.lineCap = "round"; ctx.lineWidth = r * 0.9; ctx.strokeStyle = D; ctx.beginPath(); ctx.moveTo(-r, r * 0.4); ctx.quadraticCurveTo(0, -r * 0.9, r, r * 0.4); ctx.stroke(); ctx.lineWidth = r * 0.65; ctx.strokeStyle = col; ctx.stroke(); ctx.lineWidth = 2; ctx.strokeStyle = D; // larva
+  }
   function kidsDraw(b, now) {
     if (!b.kids) return;
     b.kids.forEach(function (k) {
       var x = k.position.x, y = k.position.y, r = k.kr, wob = quiet() ? 0 : Math.sin(now / 120 + k.id) * 0.08;
       ctx.save(); ctx.translate(x, y); ctx.rotate(wob); ctx.lineWidth = 2; ctx.strokeStyle = "#2A1E3D"; ctx.fillStyle = BSTAGE[b.st].c;
-      ctx.beginPath(); for (var i = 0; i < 16; i++) { var a = i * Math.PI / 8, rr = i % 2 ? r * 0.82 : r * 1.12; ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } ctx.closePath(); ctx.fill(); ctx.stroke();
+      var vkk = vilKind();
+      if (vkk) vilKid(vkk, b.st, r, BSTAGE[b.st].c);
+      else { ctx.beginPath(); for (var i = 0; i < 16; i++) { var a = i * Math.PI / 8, rr = i % 2 ? r * 0.82 : r * 1.12; ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } ctx.closePath(); ctx.fill(); ctx.stroke(); }
       ctx.fillStyle = "#FFFFFF"; ctx.beginPath(); ctx.arc(-r * 0.32, -r * 0.12, r * 0.26, 0, 7); ctx.arc(r * 0.32, -r * 0.12, r * 0.26, 0, 7); ctx.fill();
       ctx.fillStyle = "#2A1E3D"; ctx.beginPath(); ctx.arc(-r * 0.28, -r * 0.08, r * 0.13, 0, 7); ctx.arc(r * 0.36, -r * 0.08, r * 0.13, 0, 7); ctx.fill();
       ctx.beginPath(); ctx.arc(0, r * 0.3, r * 0.22, 0, Math.PI); ctx.fill(); ctx.restore();
@@ -1807,11 +1868,16 @@
     ctx.save(); ctx.translate(x + (hurt || evo ? Math.sin(now / 15) * (evo ? 6 : 3) : 0), y); ctx.scale(k, 1 / k);
     var sc = R0 / BOSS_R; ctx.scale(sc, sc);
     ctx.lineWidth = 3; ctx.strokeStyle = "#2A1E3D"; ctx.fillStyle = hurt ? "#FFB0B0" : evo ? "#FFFFFF" : BSTAGE[b.st].c;
+    var vk = vilKind();
+    if (vk) { vilBody(vk, b.st, ctx.fillStyle, now); var fp = VFACE[vk === "parasite" ? "p" + b.st : vk]; ctx.translate(fp[0], fp[1]); ctx.scale(fp[2], fp[2]); }
+    else {
     ctx.beginPath(); // spiky body (Medical, spikier as it evolves) or a lumpy kraken (Normie)
     var sp = 28 + b.st * 4;
     for (var i = 0; i <= sp; i++) { var a = i / sp * Math.PI * 2, rr = BOSS_R * (NORMIE ? (i % 2 ? 0.94 : 1.02) : (i % 2 ? 0.86 - b.st * 0.03 : 1.06 + b.st * 0.02)); ctx[i ? "lineTo" : "moveTo"](Math.cos(a) * rr, Math.sin(a) * rr); }
     ctx.closePath(); ctx.fill(); ctx.stroke();
     ctx.fillStyle = "rgba(255,255,255,.25)"; ctx.beginPath(); ctx.arc(-18, -22, 14, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.lineWidth = 3; ctx.strokeStyle = "#2A1E3D";
     ctx.fillStyle = b.st >= 2 ? "#B3001B" : "#2A1E3D"; [-18, 18].forEach(function (ex) { ctx.beginPath(); ctx.arc(ex, -6, 7 + (b.st >= 3 ? 1.5 : 0), 0, Math.PI * 2); ctx.fill(); });
     ctx.fillStyle = "#fff"; [-20, 16].forEach(function (ex) { ctx.beginPath(); ctx.arc(ex, -8, 2.4, 0, Math.PI * 2); ctx.fill(); });
     var bw = 6 + b.st * 2; // brows get steeper as it gets angrier
@@ -2250,7 +2316,7 @@
   if (DEBUG) { // test hooks (?debug=1)
     var X = window.MW_mrg;
     X.spawn = function (lv, x, y) { return add(lv, x, y).id; };
-    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
+    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
     X.setCur = function (lv) { cur = lv; hud(); };
     X.cut = function (x, y) { return cutAt(x, y); };
     X.shake = doShake; X.end = end; X.sfx = sfxLog; X.WILD = WILD; X.CURE = CURE; X.target = target;
