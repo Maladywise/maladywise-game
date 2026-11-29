@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "57";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "58";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -275,6 +275,15 @@
       art: HSVG("<path d=\"M12 30 Q30 18 50 28 Q70 38 88 26 L88 74 Q70 86 50 76 Q30 66 12 78Z\" fill=\"#E8B796\"/><path d=\"M26 46 L30 40 M48 52 L52 46 M70 44 L74 38\" stroke=\"#B98262\" stroke-width=\"3\"/>", 50, 56, 0.75) },
     { id: "pancreas", n: "Pancreas", ward: 30, clue: "Ward 30: beat patient zero.", fact: "Your pancreas makes insulin to control blood sugar and juices to digest food. It sits behind the stomach, so pain from it often goes through to the back.",
       art: HSVG("<path d=\"M8 58 Q8 36 30 38 Q52 40 66 30 Q86 18 94 34 Q98 50 80 54 Q60 58 44 66 Q20 78 8 58Z\" fill=\"#F4D27A\"/><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"#D9A93A\" stroke=\"none\"/><circle cx=\"74\" cy=\"40\" r=\"3\" fill=\"#D9A93A\" stroke=\"none\"/>", 46, 50, 0.6) }
+  ]);
+  // 29 Nov 2026 (owner): stones. Rare finds when you make the matching organ (any mode, any ward).
+  MED.HID = MED.HID.concat([
+    { id: "gallstone", n: "Gallstone", clue: "Some Gallbladders hide a little pebble.", fact: "Most gallstones are made of cholesterol. Lots of people have them without knowing, and most never cause symptoms. Trouble starts when one blocks the bile duct.",
+      art: HSVG("<path d=\"M30 22 L64 14 L86 40 L78 76 L44 88 L16 64Z\" fill=\"#C9D36A\"/><path d=\"M30 22 L50 46 L86 40 M50 46 L44 88 M50 46 L16 64\" fill=\"none\" stroke=\"#8E9A3A\" stroke-width=\"2.5\"/>", 50, 56, 0.6) },
+    { id: "kidneystone", n: "Kidney stone", clue: "Some Kidneys hide a spiky surprise.", fact: "About 1 in 10 people get a kidney stone in their lifetime, most often calcium oxalate. Drinking enough to keep your urine pale is the best prevention, and most stones under 5 mm pass on their own.",
+      art: HSVG("<path d=\"M50 6 L58 30 L82 18 L72 42 L96 50 L72 58 L82 82 L58 70 L50 94 L42 70 L18 82 L28 58 L4 50 L28 42 L18 18 L42 30Z\" fill=\"#B98A5A\"/>", 50, 52, 0.6) },
+    { id: "bladderstone", n: "Bladder stone", clue: "Some Bladders keep a smooth round secret.", fact: "Bladder stones usually form when the bladder doesn’t empty fully. ‘Cutting for the stone’ is one of the oldest operations, and the Hippocratic Oath even mentions it.",
+      art: HSVG("<circle cx=\"50\" cy=\"52\" r=\"38\" fill=\"#E8D9A8\"/><circle cx=\"50\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#C9B477\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"52\" r=\"14\" fill=\"none\" stroke=\"#C9B477\" stroke-width=\"3\"/>", 50, 52, 0.7) }
   ]);
   MED.HID.forEach(function (h) { if (h.id === "tonsils") h.art = h.art.replace("</svg>", FACE(28, 54, 0.55) + FACE(72, 54, 0.55) + "</svg>"); if (h.id === "ear") h.art = h.art.replace("</svg>", FACE(48, 70, 0.5) + "</svg>"); });
   SEA.HID = [
@@ -1418,6 +1427,10 @@
     if (h3 < 0.0006) hidSpawn("ovary", x, y); // about one in 1,700 merges: roughly once a month for a daily player
     if (!hidFound("testicle") && hrnd() < (hidRun.tc ? 0.03 : 0.004)) hidSpawn("testicle", x, y);
     if (n === O.length - 1 && hidFound("ovary")) hidSpawn("uterus", x, y);
+    if (!NORMIE && !OCEAN) { // 29 Nov 2026: stones, about 1 in 120 of each matching organ made
+      var hs = hrnd();
+      if (n === 3 && hs < 0.008) hidSpawn("gallstone", x, y); else if (n === 4 && hs < 0.008) hidSpawn("kidneystone", x, y); else if (n === 5 && hs < 0.008) hidSpawn("bladderstone", x, y);
+    }
   }
   function wardFind(x, y, n) { // 29 Nov 2026: each ward from 21 hides a secret organ; make a Kidney or bigger to reveal it
     if (NORMIE || WARD === null || over) return; var w = WARDS[WARD]; if (!w.find || hidFound(w.find) || n < 4 || n >= O.length || !hidDef(w.find)) return;
