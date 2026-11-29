@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "61";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "62";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -337,7 +337,7 @@
     ' <div class="bgkey" id="mrg-bgkey" hidden></div>' +
     ' <div class="mbar"><div><span class="lab">Score</span><b id="mrg-score">0</b></div><div><span class="lab">' + K.top + '</span><b id="mrg-top">–</b></div><div class="nx"><span class="lab">Next</span><b id="mrg-next">–</b></div></div>' +
     ' <div class="board" id="mrg-board"><canvas id="mrg-cv" aria-label="Mergeon board. Move to aim, tap or press space to drop."></canvas><div class="toast" id="mrg-toast" hidden></div><div class="combo" id="mrg-combo" hidden></div><div class="learn" id="mrg-learn" role="status" hidden></div><div class="over" id="mrg-over" hidden></div></div>' +
-    ' <div class="tbar" id="mrg-tbar"><span class="tgt" id="mrg-tgt"></span><span class="tools" id="mrg-tools"><button type="button" class="tool" id="mrg-cut"></button><button type="button" class="tool rx" id="mrg-rx" hidden></button><button type="button" class="tool" id="mrg-shake">Shake</button><button type="button" class="tool" id="mrg-wards" hidden>🏥 Wards</button><button type="button" class="tool" id="mrg-scores">🏆 Scores</button></span><div class="fact" id="mrg-fact" role="status" hidden></div></div>' +
+    ' <div class="tbar" id="mrg-tbar"><span class="tgt" id="mrg-tgt"></span><span class="tools" id="mrg-tools"><button type="button" class="tool" id="mrg-cut"></button><button type="button" class="tool rx" id="mrg-rx" hidden></button><button type="button" class="tool" id="mrg-shake">Shake</button><button type="button" class="tool" id="mrg-wards" hidden>🏥 Wards</button><button type="button" class="tool" id="mrg-scores">🏆 Scores</button><button type="button" class="tool rs" id="mrg-restart" hidden>↺ Restart</button></span><div class="fact" id="mrg-fact" role="status" hidden></div></div>' +
     ' <div class="chain" id="mrg-chain"></div>' +
     ' <div class="skins" id="mrg-skins" role="group" aria-label="Skins"></div>' +
     ' <div class="top3" id="mrg-top3" hidden></div>' +
@@ -799,6 +799,7 @@
       }
       danger = over ? 0 : checkOver(now);
       if (JUICE && !over) clutch(danger, now);
+      restartHot(danger, now);
       // danger tension: a heartbeat (Normie: a sonar ping) that speeds up the longer a piece sits over the line
       if (danger && !over) { if (now >= nextBeat) { sfx(NORMIE ? "sonar" : "beat"); nextBeat = now + (NORMIE ? 1100 - 650 * Math.min(1, danger) : 900 - 560 * Math.min(1, danger)); } }
       else nextBeat = 0;
@@ -1179,6 +1180,26 @@
   }
   function startFever() { feverS = FEVER_STEPS; meter = METER; toastBig("FEVER! ×2"); sfx("big"); buzz([20, 30, 20, 30, 20]); }
   function endFever() { meter = 0; toast(NORMIE ? "Fever’s over. Back to normal tides." : "Fever’s broken. Back to normal."); }
+  // 30 Nov 2026 (owner): a Restart button for wards and practice games that look doomed. It glows while the pile is over the
+  // line (or a boss ward is nearly out of drops), and asks for a second tap so a stray tap can't wipe a good game. Never in the daily run.
+  var rsArm = 0, rsDanger = 0;
+  function restartOK() { return !over && (WARD !== null || practice); }
+  function restartHot(danger, now) {
+    var el = $("restart"); if (!el) return;
+    var ok = restartOK(); if (el.hidden === ok) el.hidden = !ok;
+    if (!ok) return;
+    if (danger) { if (!rsDanger) rsDanger = now; } else rsDanger = 0;
+    var w = WARD !== null ? WARDS[WARD] : null, dl = w && w.dl ? w.dl - drops : 99;
+    var hot = (rsDanger && now - rsDanger > 1500) || (BOSS && !BOSS.dead && dl <= 8 && BOSS.hp > BOSS.max * 0.5);
+    el.classList.toggle("hot", !!hot);
+  }
+  function doRestart() {
+    if (!restartOK()) return;
+    var el = $("restart"), now = performance.now();
+    if (now - rsArm > 3000) { rsArm = now; el.textContent = "Tap again to restart"; setTimeout(function () { if (performance.now() - rsArm >= 2900) el.textContent = "↺ Restart"; }, 3000); return; }
+    rsArm = 0; el.textContent = "↺ Restart"; el.classList.remove("hot");
+    if (WARD !== null) startWard(WARD); else newRun(true);
+  }
   function clutch(danger, now) { // a real save: the warning state was on for at least 1 s, and the pile came back below the line
     if (danger) { if (!dangerT) dangerT = now; return; }
     if (dangerT && now - dangerT >= 1000 && now - lastSave >= 20000) { lastSave = now; saves++; score += 25; TL.save += 25; slowN = 24; toastBig("Saved! +25"); sfx("chime"); hud(); }
@@ -2179,6 +2200,7 @@
     lbs[BD] = lbs[BD] || "wait"; draw(); get(BD); get(BA);
   }
   $("scores").onclick = function () { openScores(); this.blur(); };
+  $("restart").onclick = function () { doRestart(); this.blur(); };
   function lbProbe() {
     if (!window.fetch || PREVIEW) return;
     fetch(LB + "/top?b=" + BD + "&id=" + pid(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {

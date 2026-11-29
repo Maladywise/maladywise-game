@@ -26,7 +26,7 @@
 <link rel="preload" href="/assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{var r=document.documentElement,t=localStorage.getItem("mw-theme");r.setAttribute("data-pre","");try{t=JSON.parse(t)}catch(e){}r.setAttribute("data-theme",t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light")}catch(e){}</script>
 <link rel="stylesheet" href="/assets/shell.css?v=286">
-<link rel="stylesheet" href="/assets/quizkit.css?v=8">
+<link rel="stylesheet" href="/assets/quizkit.css?v=9">
 <script defer src="/assets/games.js?v=130"></script>
 <script defer src="/assets/site.js?v=99"></script>
 <script defer src="/assets/shell.js?v=376"></script>
@@ -40,7 +40,7 @@
 <h1>ECG Quiz: Practice ECG Interpretation</h1>
 <p class="lede">Twenty questions, easy to hard: the basics, rhythm strips, then 12-leads from STEMI to Brugada. Tap an answer to see if you’re right, and the key features light up on the trace.</p>
 <p class="meta">Standard paper: 25 mm/s and 10 mm/mV, so one small square is 40 ms and 0.1 mV.</p>
-<section class="qk" id="quiz" data-id="ecg" data-title="ECG quiz" data-emoji="💓">
+<section class="qk" data-bank="/data/quizbank/ecg.json" id="quiz" data-id="ecg" data-title="ECG quiz" data-emoji="💓">
 <ol class="qk-list">
 <li class="qk-q" id="ecg-q1" data-a="1"><p class="qk-n">Question 1 of 20</p><p class="qk-case">A 30-year-old woman at a routine check-up. Pulse 72 and regular. Lead II rhythm strip:</p><h3 class="qk-p">What is this rhythm?</h3><div class="qk-ecg" data-ecg="{&quot;layout&quot;:&quot;strip&quot;,&quot;rhythm&quot;:{&quot;type&quot;:&quot;sinus&quot;,&quot;rate&quot;:72},&quot;marks&quot;:[&quot;p&quot;,&quot;pr&quot;]}" data-seed="qk-nsr-1"><p>The ECG trace is drawn here by your browser (it needs JavaScript).</p></div><ol class="qk-opts" type="A"><li>Sinus bradycardia</li><li>Normal sinus rhythm</li><li>Junctional rhythm</li><li>First-degree AV block</li></ol><details class="qk-ans"><summary>Show answer</summary><p><b>Answer: Normal sinus rhythm.</b> <span class="why">A P wave before every QRS, a normal PR interval, narrow QRS complexes and a regular rate between 60 and 100.</span></p></details></li>
 <li class="qk-q" id="ecg-q2" data-a="0"><p class="qk-n">Question 2 of 20</p><p class="qk-case">A 58-year-old man on a beta blocker feels well. Pulse 44. Lead II rhythm strip:</p><h3 class="qk-p">What is this rhythm?</h3><div class="qk-ecg" data-ecg="{&quot;layout&quot;:&quot;strip&quot;,&quot;rhythm&quot;:{&quot;type&quot;:&quot;sinus&quot;,&quot;rate&quot;:44},&quot;marks&quot;:[&quot;p&quot;,&quot;rr&quot;]}" data-seed="qk-brady-2"><p>The ECG trace is drawn here by your browser (it needs JavaScript).</p></div><ol class="qk-opts" type="A"><li>Sinus bradycardia</li><li>Junctional rhythm</li><li>Normal sinus rhythm</li><li>Complete heart block</li></ol><details class="qk-ans"><summary>Show answer</summary><p><b>Answer: Sinus bradycardia.</b> <span class="why">Every QRS has its own P wave and a normal PR interval, but the rate is under 60. Beta blockers, fitness and sleep are common causes.</span></p></details></li>
@@ -75,7 +75,7 @@
 <p class="ft-base"><span class="ft-note">General education, not personal medical advice.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>
 </main>
 <script defer src="/arrhythmix/ecg.js"></script>
-<script defer src="/assets/quizkit.js?v=8"></script>
+<script defer src="/assets/quizkit.js?v=9"></script>
 <script defer src="/assets/boot.js?v=1" data-mw="page"></script>
 </body>
 </html>

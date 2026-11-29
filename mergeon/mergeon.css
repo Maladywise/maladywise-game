@@ -268,3 +268,7 @@ html[data-theme="dark"] .mrg-book,html[data-theme="dark"] .mrg-mm{--muted:#B4A8C
 /* 29 Nov 2026: skins above the top 3 (phone: DOM order; desktop: skins at the top of the side gap, top 3 at its foot) */
 #mrg.desk .skins{grid-row:6;align-self:start;margin:10px 0 0}
 #mrg.desk .top3{grid-row:6;align-self:end;margin:0}
+/* 30 Nov 2026: Restart button glows when the game looks doomed */
+#mrg .tool.rs.hot{background:#D2384A;color:#fff;border-color:#D2384A;animation:mrg-rs 1s ease-in-out infinite}
+@keyframes mrg-rs{50%{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){#mrg .tool.rs.hot{animation:none}}

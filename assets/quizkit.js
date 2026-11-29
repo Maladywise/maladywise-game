@@ -145,6 +145,35 @@
       h1.insertAdjacentElement("afterend", n);
     } catch (e) {}
   }
-  function run() { [].forEach.call(document.querySelectorAll("section.qk"), init); hub(); normieNote(); }
+  // Question banks (30 Nov 2026): a quiz with data-bank="/data/quizbank/<id>.json" mixes its own questions with past daily
+  // Triviosis questions on the same topic and plays a fresh random set of up to 15 each time. Without JS, the fixed list stays.
+  var PER_PLAY = 15;
+  function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c]; }); }
+  function sydToday() { try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney" }).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function bankItem(q) {
+    var opts = shuffle([q.a].concat(q.w)), ai = opts.indexOf(q.a), li = h("li", "qk-q");
+    li.setAttribute("data-a", ai);
+    li.innerHTML = '<p class="qk-n"></p><h3 class="qk-p">' + esc(q.q) + '</h3><ol class="qk-opts" type="A">' + opts.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") +
+      '</ol><details class="qk-ans"><summary>Show answer</summary><p><b>Answer: ' + esc(q.a) + '.</b> <span class="why">' + esc(q.e || "") +
+      (q.src ? ' <small class="qk-src">From <a href="/triviosis/archive/">' + esc(q.src) + "</a>.</small>" : "") + "</span></p></details>";
+    return li;
+  }
+  function bank(sec, go) {
+    var url = sec.getAttribute("data-bank"), list = sec.querySelector(".qk-list");
+    if (!url || !list || !window.fetch || !window.Promise) return go(sec);
+    var done = false, t = setTimeout(function () { if (!done) { done = true; go(sec); } }, 2500); // slow network: play the fixed set
+    fetch(url).then(function (r) { return r.json(); }).then(function (b) {
+      if (done) return; done = true; clearTimeout(t);
+      var today = sydToday(), own = [].slice.call(list.querySelectorAll(".qk-q"));
+      var extra = (b.extra || []).filter(function (q) { return q.d && q.d <= today; }).map(bankItem);
+      var all = shuffle(own.concat(extra)), n = Math.min(PER_PLAY, all.length);
+      own.forEach(function (q) { q.parentNode.removeChild(q); });
+      all.slice(0, n).forEach(function (q, i) { var lab = q.querySelector(".qk-n"); if (lab) lab.textContent = "Question " + (i + 1) + " of " + n; list.appendChild(q); });
+      sec.setAttribute("data-banked", own.length + extra.length);
+      go(sec);
+    }).catch(function () { if (!done) { done = true; clearTimeout(t); go(sec); } });
+  }
+  function run() { [].forEach.call(document.querySelectorAll("section.qk"), function (sec) { bank(sec, init); }); hub(); normieNote(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();

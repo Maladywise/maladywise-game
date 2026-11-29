@@ -220,3 +220,5 @@ svg.ecg .hl-tag.t2{fill:var(--hl2)}
   .qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg)>.qk-next{grid-row:8}
   .qk.qk-on .qk-q.cur .qk-art svg{max-height:52vh;width:auto;max-width:100%;margin:0 auto;display:block}
 }
+/* question bank source credit (30 Nov 2026) */
+.qk-src{display:block;margin-top:4px;opacity:.75;font-size:.85em}
