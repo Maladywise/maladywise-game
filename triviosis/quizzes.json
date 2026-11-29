@@ -4680,14 +4680,14 @@
     "e": "Still used by Scottish patients, so it\u2019s a useful one for the ward round."
    },
    {
-    "q": "If you\u2019re feeling \u2018wabbit\u2019 in Scotland, you\u2019re?",
-    "a": "Exhausted",
+    "q": "Flu season is here in the UK. Flu strains are named after two surface proteins, as in H3N2. What does the \u2018H\u2019 stand for?",
+    "a": "Haemagglutinin",
     "w": [
-     "Hungry",
-     "Hunted",
-     "Hard of hearing"
+     "Histamine",
+     "Helicase",
+     "Haemoglobin"
     ],
-    "e": "Elmer Fudd has nothing to do with it."
+    "e": "The N is neuraminidase. Small, steady changes in these proteins (antigenic drift) are why the flu vaccine is updated every year."
    },
    {
     "q": "Dolly, the first mammal cloned from an adult cell, was born in Scotland in 1996. What was she?",
@@ -4730,14 +4730,14 @@
     "e": "He brought tissue samples to a boilermaker\u2019s test site in 1955. Ultrasound\u2019s origin story involves steak and a shipyard."
    },
    {
-    "q": "In 1869, the \u2018Edinburgh Seven\u2019, led by Sophia Jex-Blake, became the first women to?",
-    "a": "Enrol at a British university to study medicine",
+    "q": "A Nature Medicine study tracking 219,000 people found that later-born generations, compared with earlier ones, reach old age with?",
+    "a": "Better memory that fades more slowly",
     "w": [
-     "Sit on a hospital board",
-     "Qualify as ship\u2019s surgeons",
-     "Run a hospital in Scotland"
+     "Worse memory that fades more slowly",
+     "Better memory that fades faster",
+     "Much the same memory as before"
     ],
-    "e": "Crowds threw mud at them at Surgeons\u2019 Hall. Their courage outlasted the mud."
+    "e": "Published November 2026 and led from the University of Oslo, using five long-running studies in Europe and the US. A rare bit of good news on dementia."
    },
    {
     "q": "In 2018, Scotland became the first country to bring in nationwide minimum unit pricing for?",
