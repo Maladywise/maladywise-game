@@ -251,7 +251,7 @@
   // 29 Nov 2026 (owner): 100-ward campaign. Each ward from 21 hides one secret organ (make a Kidney or bigger in that ward to reveal it).
   // Spread over the whole game, rarest last. Wards 21-30 are built; the rest of the plan is below for wards 31-100.
   // 31 Oesophagus · 32 Big toe · 34 Thyroid · 35 Duodenum · 37 Jejunum · 38 Adrenal glands (built, 30 Nov 2026)
-  // 43 Ileum · 45 Larynx · 47 Diaphragm · 49 Tendon · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix
+  // 41 Hand (hand clinic ward) · 43 Ileum · 45 Larynx · 47 Diaphragm · 49 Tendon · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix
   // 67 Breast · 70 Prostate · 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus · 85 Umbilical cord · 88 Placenta
   // 91 Mesentery · 94 Interstitium · 97 Tubarial glands · 100 Pituitary (gold, the rarest). Bosses every 3 wards from 33. Colon is already a hidden organ ("follow the wind").
   MED.HID = MED.HID.concat([
