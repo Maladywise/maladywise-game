@@ -2,6 +2,57 @@
  "_about": "Research hub data. The weekly research task adds a new week at the TOP of weeks[] (3-5 studies) and keeps trials[] current. Build with: python3 _scripts/build_research.py worldwide.items lists studies or citizen-science projects anyone can join online from any country (verified on official pages).",
  "weeks": [
   {
+   "week": "24–30 November 2026",
+   "date": "2026-11-30",
+   "studies": [
+    {
+     "title": "Antibiotics in the ambulance didn't save more lives in sepsis",
+     "what": "PITSTOP: 2,091 adults with a fever and low blood pressure were randomised by paramedics in Ontario, Canada, to an injection of the antibiotic ceftriaxone or a dummy injection before reaching hospital. Deaths in hospital were 18.0% with the antibiotic and 18.4% with placebo; at 90 days, 27.1% vs 25.2%. Side effects linked to the study drug were more common with the antibiotic (6.2% vs 1.5%).",
+     "sowhat": "Getting antibiotics a bit earlier, in the ambulance, didn't change survival compared with starting them quickly at hospital. If you think someone has sepsis, the job is the same: call 000 and get them to hospital fast.",
+     "evidence": "Strong",
+     "evnote": "large placebo-controlled randomised trial; couldn't rule out small differences, and some people enrolled may not have had an infection",
+     "source": "Contagion Live summary of the JAMA paper (24 Nov 2026)",
+     "url": "https://www.contagionlive.com/view/prehospital-ceftriaxone-fails-to-cut-sepsis-mortality-in-pitstop-trial"
+    },
+    {
+     "title": "ADHD medicines in pregnancy not linked to developmental conditions in kids",
+     "what": "Registry data on 3.6 million children born in Denmark, Norway and Sweden from 2000 to 2021, including 7,595 exposed to ADHD medicine in the womb (mostly methylphenidate). There was no increased risk of autism, ADHD, intellectual disability or other neurodevelopmental conditions overall or by medicine type. A few raised risks for later-pregnancy use of some drugs were judged likely to be chance.",
+     "sowhat": "Reassuring if you need ADHD medicine and are pregnant or planning to be. Don't stop suddenly on your own: talk with your GP, psychiatrist or obstetrician about what's right for you.",
+     "evidence": "Moderate",
+     "evnote": "very large observational study; can't fully account for ADHD severity or genetics, and some outcomes had small numbers",
+     "source": "BMJ Group summary of The BMJ paper (26 Nov 2026)",
+     "url": "https://bmjgroup.com/adhd-meds-in-pregnancy-not-linked-to-developmental-disorders-in-children/"
+    },
+    {
+     "title": "Lots of salty snacks as a teen linked to bowel disease later",
+     "what": "Three Nordic birth cohorts with 111,999 children, followed for 12–17 years; 653 developed inflammatory bowel disease (IBD). Teens who ate the most salty snacks had a 32% higher risk of any IBD and a 51% higher risk of ulcerative colitis than those who ate the least. Eating more fish in childhood, and more fruit in the teen years, was linked to a lower risk of Crohn's disease.",
+     "sowhat": "One more nudge to make chips a sometimes food and keep fruit and fish on the menu for kids. The overall risk of IBD stays low, and this doesn't prove snacks cause it.",
+     "evidence": "Moderate",
+     "evnote": "large observational study; shows a link, not cause; looked at single food groups and couldn't adjust for later activity or antibiotics",
+     "source": "BMJ Group summary of the Gut paper (24 Nov 2026)",
+     "url": "https://bmjgroup.com/high-teen-salty-snack-intake-linked-to-heightened-inflammatory-bowel-disease-risk/"
+    },
+    {
+     "title": "Music during a heart angiogram calmed blood pressure",
+     "what": "MUS.E I: 100 people having a coronary angiogram were randomised to music for 30 minutes beforehand, music before and during the procedure, or usual care. During the procedure heart rate was 71–72 beats a minute with music vs 80 without, and systolic blood pressure about 125 vs 136 mmHg with music throughout. Six people in the usual-care group needed sedation; none who listened to music did. Anxiety scores weren't clearly different.",
+     "sowhat": "Headphones and a favourite playlist are cheap, safe and might make a nerve-racking test a bit easier. Ask the team if you can bring music in.",
+     "evidence": "Early",
+     "evnote": "small randomised trial at one centre; people knew whether they had music",
+     "source": "BMJ Group summary of the Heart paper (24 Nov 2026)",
+     "url": "https://bmjgroup.com/music-before-during-stressful-procedure-to-visualise-coronary-artery-blood-flow-linked-to-lower-blood-pressure/"
+    },
+    {
+     "title": "Dad's antidepressants and kids' blood pressure: probably not the pills",
+     "what": "Danish registers covering 1,365,887 children born 2000–2023. Children whose fathers used antidepressants in the months before conception had slightly higher rates of metabolic conditions (1.39 vs 1.11 per 1,000 person-years), driven by high blood pressure only. There was no extra risk compared with children of fathers who started antidepressants only during the pregnancy.",
+     "sowhat": "This doesn't mean dads should stop antidepressants before trying for a baby. The authors think the link reflects the father's mental health or family factors rather than the medicine. Untreated depression matters too, so talk to your GP before changing anything.",
+     "evidence": "Weak",
+     "evnote": "observational; small absolute difference; the comparison group suggests the medicine itself isn't the cause",
+     "source": "BMJ Group summary of The BMJ paper (26 Nov 2026)",
+     "url": "https://bmjgroup.com/dads-antidepressant-use-linked-to-higher-metabolic-disorder-risk-in-children/"
+    }
+   ]
+  },
+  {
    "week": "17–23 November 2026",
    "date": "2026-11-23",
    "studies": [
@@ -123,8 +174,8 @@
   {
    "name": "TRIUMPH (retatrutide)",
    "q": "A weekly triple-hormone weight-loss injection. Phase 3 trials showed about 21–23% weight loss at 80 weeks.",
-   "when": "US approval filing planned early 2027",
-   "url": "https://www.epocrates.com/online/article/retatrutide-heads-toward-fda-filing-after-positive-phase-3-obesity-trial-results"
+   "when": "US approval filing planned for the first quarter of 2027",
+   "url": "https://www.biopharmadive.com/news/lilly-retatrutide-fda-application-obesity-drug-results/825987/"
   },
   {
    "name": "OCEAN(a)-Outcomes (olpasiran)",
@@ -141,14 +192,14 @@
   {
    "name": "TRAILBLAZER-ALZ 3 (donanemab)",
    "q": "Can an anti-amyloid antibody delay Alzheimer’s in people with amyloid on scans but no symptoms yet?",
-   "when": "Main results expected late 2027",
-   "url": "https://api.ai-analytics.org/clinical/NCT05026866.md"
+   "when": "Fully enrolled; completion estimated November 2027",
+   "url": "https://classic.clinicaltrials.gov/ct2/show/record/NCT05026866"
   },
   {
    "name": "AHEAD 3-45 (lecanemab)",
    "q": "Treating preclinical Alzheimer’s years before memory problems start.",
-   "when": "Main results expected late 2028",
-   "url": "https://www.geneonline.com/eight-phase-3-trials-29-phase-2-readouts-and-a-diversifying-pipeline-eyes-on-alzheimers-in-2026/"
+   "when": "Fully enrolled; main results estimated after December 2028",
+   "url": "https://classic.clinicaltrials.gov/ct2/show/NCT04468659"
   },
   {
    "name": "MIDAS (metformin)",
@@ -158,7 +209,7 @@
   }
  ],
  "recruiting": {
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "local": [
    {
     "name": "The BEYOND Study: COPD in non-smokers",
@@ -167,14 +218,6 @@
     "org": "HMRI",
     "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/the-beyond-study/",
     "mode": "One visit of 1.5–2 hours at HMRI after a phone screen; possibly a second visit."
-   },
-   {
-    "name": "Diabetic foot ulcer trial (CYWC628)",
-    "what": "Tests an experimental cell therapy added to usual wound care for slow-healing ulcers.",
-    "who": "Adults with a diabetic foot ulcer that hasn't healed with standard care.",
-    "org": "HMRI",
-    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/diabetic-foot-ulcer-clinical-trial/",
-    "mode": "Hunter-based. Check the listing for visit details."
    },
    {
     "name": "Minimising steroid tablets in asthma",
@@ -197,7 +240,7 @@
     "what": "Looks at the many causes of breathlessness in asthma.",
     "who": "Adults 18+ with asthma.",
     "org": "HMRI / University of Newcastle",
-    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/understanding-breathlessness-in-asthma/",
+    "url": "https://hmri.org.au/participate-research/breathlessness-asthma",
     "mode": "Hunter-based. Check the listing for visit details."
    },
    {
@@ -299,14 +342,6 @@
     "mode": "Online and by phone, anywhere in Australia (recruiting until June 2027)."
    },
    {
-    "name": "Diabeating Nutrition",
-    "what": "Telehealth dietitian support alongside a GLP-1 medicine.",
-    "who": "People with type 2 diabetes taking Ozempic, Trulicity, Mounjaro or similar.",
-    "org": "HMRI / University of Newcastle",
-    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/diabeating-nutrition/",
-    "mode": "Online or by phone, anywhere in Australia."
-   },
-   {
     "name": "Nutrition for cancer survivors",
     "what": "Online survey on what people eat during and after cancer.",
     "who": "People living with and beyond cancer.",
@@ -315,11 +350,27 @@
     "mode": "Online or by phone, anywhere in Australia."
    },
    {
+    "name": "Youth Vaping Prevention Study",
+    "what": "Tests text messages and surveys to help young teens steer clear of vaping.",
+    "who": "A parent or guardian and their child aged 12–15 together, including kids who've never vaped.",
+    "org": "HMRI / University of Newcastle",
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/youth-vaping-prevention-study/",
+    "mode": "Online and by text, anywhere in Australia."
+   },
+   {
+    "name": "AI and psychological wellbeing survey",
+    "what": "A 20–30 minute survey rating short wellbeing paragraphs, to help shape AI support tools.",
+    "who": "Adults 18+ living in Australia who read English.",
+    "org": "HMRI / University of Newcastle",
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/survey-harnessing-ai-to-support-psychological-wellbeing/",
+    "mode": "Online, anywhere in Australia."
+   },
+   {
     "name": "Dietary reporting: app vs paper",
     "what": "Compares a food diary app with a paper diary over two 4-day periods.",
     "who": "Adults with type 2 diabetes, LADA or MODY, with a smartphone or tablet.",
-    "org": "University of Newcastle",
-    "url": "https://redcap.link/7xdh76z7",
+    "org": "HMRI / University of Newcastle",
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/dietary-reporting-for-diabetes/",
     "mode": "Online or by phone, anywhere in Australia."
    },
    {
@@ -340,10 +391,10 @@
    },
    {
     "name": "Lonely older adults program",
-    "what": "A free online program for loneliness and chronic conditions.",
+    "what": "A free 8-week online program for loneliness and chronic conditions.",
     "who": "Adults 60+ with a chronic physical condition who feel lonely or isolated.",
     "org": "Macquarie University (eCentreClinic)",
-    "url": "https://www.ecentreclinic.org",
+    "url": "https://www.mq.edu.au/research/research-centres-institutes-and-initiatives/lifespan-health-and-wellbeing/our-projects/social-health-and-wellbeing/targeting-mechanisms-underlying-loneliness-in-chronic-conditions",
     "mode": "Online or by phone, anywhere in Australia."
    },
    {
@@ -381,14 +432,14 @@
   ]
  },
  "worldwide": {
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "items": [
    {
     "name": "Autism Research Centre volunteer database",
     "what": "Join a database and get invited to online autism studies; starts with short online questionnaires.",
     "who": "Autistic and non-autistic people and families; registration asks your country of residence.",
     "org": "Autism Research Centre, University of Cambridge",
-    "url": "https://autismresearchcentre.com/volunteer",
+    "url": "https://www.autismresearchcentre.com/volunteer/",
     "mode": "Online sign-up; many studies online."
    },
    {
