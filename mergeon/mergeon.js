@@ -1512,22 +1512,22 @@
     if (snackAt < 0) snackAt = Math.round(dl * (0.3 + Math.random() * 0.35));
     if (drops !== snackAt || snack) return;
     var f = SNACKS[Math.floor(Math.random() * SNACKS.length)];
-    snack = { e: f[0], n: f[1], fact: f[2], add: Math.random() < 0.3 ? 10 : 5, x: 50 + Math.random() * (W - 100), y: LINE + 60 + Math.random() * (H * 0.4), t0: performance.now() };
-    sfx("chime"); toast(snack.e + " A healthy snack! Tap it within 5 seconds for +" + snack.add + " drops.");
+    snack = { e: f[0], n: f[1], fact: f[2], add: Math.random() < 0.3 ? 10 : 5, x: 50 + Math.random() * (W - 100), y: 18, t0: performance.now() }; // falls from the top like a piece (30 Nov 2026)
+    sfx("chime"); toast(snack.e + " A healthy snack is falling! Tap it before it lands for +" + snack.add + " drops.");
   }
   function drawSnack(now) {
     if (!snack) return; var k = (now - snack.t0) / SNACK_MS; if (k >= 1) { snack = null; return; }
-    var x = snack.x, y = snack.y + Math.sin(now / 220) * 5, al = k > 0.85 ? (1 - k) / 0.15 : 1;
-    ctx.save(); ctx.globalAlpha = al; ctx.translate(x, y);
+    var x = snack.x + Math.sin(now / 380) * 10, y = 18 + (H - 64) * k * (0.6 + 0.4 * k), al = k > 0.9 ? (1 - k) / 0.1 : 1;
+    ctx.save(); ctx.globalAlpha = al; ctx.translate(x, y); ctx.rotate(Math.sin(now / 300) * 0.15);
     ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.strokeStyle = "#7CC36A"; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(0, 0, 30, 0, Math.PI * 2); ctx.fill();
     ctx.beginPath(); ctx.arc(0, 0, 30, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (1 - k)); ctx.stroke(); // countdown ring
     ctx.font = "34px system-ui,'Apple Color Emoji','Segoe UI Emoji',sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(snack.e, 0, 2);
     ctx.font = "700 12px Poppins,system-ui,sans-serif"; ctx.fillStyle = "#2F7A4A"; ctx.fillText("+" + snack.add, 0, 44);
-    ctx.restore(); snack.cy = y;
+    ctx.restore(); snack.cy = y; snack.cx = x;
   }
   function snackAtPt(px, py) {
-    if (!snack) return false; var dx = snack.x - px, dy = (snack.cy || snack.y) - py; if (dx * dx + dy * dy > 40 * 40) return false;
-    var s2 = snack; snack = null; bonusDl += s2.add; burst(s2.x, s2.cy || s2.y, 2); sfx("big"); buzz([20, 30, 20]);
+    if (!snack) return false; var dx = (snack.cx || snack.x) - px, dy = (snack.cy || snack.y) - py; if (dx * dx + dy * dy > 40 * 40) return false;
+    var s2 = snack; snack = null; bonusDl += s2.add; burst(s2.cx || s2.x, s2.cy || s2.y, 2); sfx("big"); buzz([20, 30, 20]);
     toastBig("+" + s2.add + " DROPS"); setTimeout(function () { toast(s2.e + " " + s2.fact); }, 1200); wardNote(); hud(); return true;
   }
   function drawSparks(now) {
@@ -2560,7 +2560,7 @@
   if (DEBUG) { // test hooks (?debug=1)
     var X = window.MW_mrg;
     X.spawn = function (lv, x, y) { return add(lv, x, y).id; };
-    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.wbc = function () { return WBCS.filter(function (o) { return !o.dead; }).map(function (o) { return o.wk + ":" + o.eat; }); }; X.snack = function () { snackAt = drops + 1; return snack; }; X.snackTap = function () { return snack ? snackAtPt(snack.x, snack.cy || snack.y) : false; }; X.bonus = function () { return bonusDl; }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
+    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.wbc = function () { return WBCS.filter(function (o) { return !o.dead; }).map(function (o) { return o.wk + ":" + o.eat; }); }; X.snack = function () { snackAt = drops + 1; return snack; }; X.snackTap = function () { return snack ? snackAtPt(snack.cx || snack.x, snack.cy || snack.y) : false; }; X.bonus = function () { return bonusDl; }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
     X.setCur = function (lv) { cur = lv; hud(); };
     X.cut = function (x, y) { return cutAt(x, y); };
     X.shake = doShake; X.end = end; X.sfx = sfxLog; X.WILD = WILD; X.CURE = CURE; X.target = target;
