@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "66";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "67";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -524,7 +524,7 @@
   }
   function roll(prev) { var v = roll1(), n = 0; if (NOREP && prev !== undefined) while (v === prev && n++ < 20) v = roll1(); return v; }
   function newRun(isPractice) {
-    practice = !!isPractice; over = false; score = 0; top = -1; merges = []; canDrop = true; WBCS = []; wbcAt = -1; wbcSeen = {};
+    practice = !!isPractice; over = false; score = 0; top = -1; merges = []; canDrop = true; WBCS = []; wbcAt = -1; wbcSeen = {}; bonusDl = 0; snack = null; snackAt = -1;
     rnd = mulberry32(isPractice ? (Math.random() * 4294967296) >>> 0 : dayNum(day) * 2654435761 >>> 0);
     NOREP = practice || String(day) >= NEWDAY; NEW = NOREP; OUT = NEW && weekday(day) === 0; FIVE = practice || String(day) >= FIVEDAY; BIG = practice || String(day) >= BIGDAY; finished = false;
     O.forEach(function (q, i) { if (q.r0 === undefined) q.r0 = q.r; q.r = BIG && i >= 4 ? Math.round(q.r0 * BIGK) : q.r0; });
@@ -676,7 +676,7 @@
     curVax = nxtVax; nxtVax = false;
     canDrop = false; hud(); sfx("drop");
     setTimeout(function () { canDrop = true; }, 260);
-    drops++; if (drops === 1) onFirstDrop(); hidTick(); if (DEBUG) dropLog.push(o.lv);
+    drops++; if (drops === 1) onFirstDrop(); hidTick(); snackTick(); if (DEBUG) dropLog.push(o.lv);
     if (WARD !== null) {
       var wl = dropsLeft(); wardNote(); hud();
       if (wl === 10 || wl === 5) toast(wl + " drops left!");
@@ -952,7 +952,7 @@
     });
     if (BOSS) bossDraw(now);
     drawParts(dt || 16);
-    drawFG(dark, now); if (MUT) drawEnvFG(dark, now); drawJuice(now);
+    drawFG(dark, now); if (MUT) drawEnvFG(dark, now); drawJuice(now); drawSnack(now); // on top of night/fog so it's always visible
   }
   // ---------- particles: sparkles, confetti, poofs, floating points ----------
   var SPK = ["#F5C842", "#FF7A9A", "#5EC8F2", "#B48CF0", "#7CC36A"];
@@ -1174,7 +1174,7 @@
     if (t === 0 && !wardWon && !over) { outOfTime = true; toast("Time’s up."); setTimeout(function () { if (!wardWon && !over) wardLose(); }, 700); }
   }
   function mmss(t) { return Math.floor(t / 60) + ":" + ("0" + t % 60).slice(-2); }
-  function dropsLeft() { return WARD !== null && WARDS[WARD].dl ? Math.max(0, WARDS[WARD].dl - drops) : -1; }
+  function dropsLeft() { return WARD !== null && WARDS[WARD].dl ? Math.max(0, WARDS[WARD].dl + bonusDl - drops) : -1; }
   function wardNote() { if (WARD === null) return; var w = WARDS[WARD], l = dropsLeft(), t = timeLeft(); $("mode").textContent = "Ward " + (WARD + 1) + ": " + wn(w) + " · " + wardGoal(w) + (t >= 0 ? " · " + mmss(t) + " left" : l >= 0 ? " · " + l + " drops left" : ""); }
   var outOfDrops = false, graceS = 0, limbo = 0; // limbo: after a ward is lost the board keeps moving for 25 s, in case of a miracle
   var MIRACLE = NORMIE ? [
@@ -1215,7 +1215,7 @@
     var ok = restartOK(); if (el.hidden === ok) el.hidden = !ok;
     if (!ok) return;
     if (danger) { if (!rsDanger) rsDanger = now; } else rsDanger = 0;
-    var w = WARD !== null ? WARDS[WARD] : null, dl = w && w.dl ? w.dl - drops : 99;
+    var w = WARD !== null ? WARDS[WARD] : null, dl = w && w.dl ? w.dl + bonusDl - drops : 99;
     var hot = (rsDanger && now - rsDanger > 1500) || (BOSS && !BOSS.dead && dl <= 8 && BOSS.hp > BOSS.max * 0.5);
     el.classList.toggle("hot", !!hot);
   }
@@ -1487,6 +1487,35 @@
     if (!hidOn()) return;
     if (SP === "micro" && steps === 10800) hidSpawn("bone", W / 2, H / 2); // 3 minutes of game time
     if (practice && drops === 206 && !hidRun.sp.bone) hidSpawn("bone", aimX, H / 2);
+  }
+  // 30 Nov 2026 (owner): once per ward game, a healthy snack pops up for 5 seconds. Tap it for 5 (or sometimes 10) extra drops.
+  var bonusDl = 0, snack = null, snackAt = -1, SNACK_MS = 5000;
+  var SNACKS = [["🍒", "Cherries", "Cherries are rich in vitamin C and polyphenols."], ["🥕", "Carrot", "Carrots give you beta-carotene, which your body turns into vitamin A for your eyes."],
+    ["🫐", "Blueberries", "Blueberries are packed with fibre and colourful antioxidants called anthocyanins."], ["🥦", "Broccoli", "Broccoli has more vitamin C than an orange, gram for gram."],
+    ["🍎", "Apple", "An apple’s skin holds much of its fibre."], ["🥑", "Avocado", "Avocados are full of healthy unsaturated fats and fibre."], ["💧", "Glass of water", "Water: still the best drink there is."]];
+  function snackTick() {
+    if (NORMIE || WARD === null || !WARDS[WARD].dl || over) return;
+    var dl = WARDS[WARD].dl;
+    if (snackAt < 0) snackAt = Math.round(dl * (0.3 + Math.random() * 0.35));
+    if (drops !== snackAt || snack) return;
+    var f = SNACKS[Math.floor(Math.random() * SNACKS.length)];
+    snack = { e: f[0], n: f[1], fact: f[2], add: Math.random() < 0.3 ? 10 : 5, x: 50 + Math.random() * (W - 100), y: LINE + 60 + Math.random() * (H * 0.4), t0: performance.now() };
+    sfx("chime"); toast(snack.e + " A healthy snack! Tap it within 5 seconds for +" + snack.add + " drops.");
+  }
+  function drawSnack(now) {
+    if (!snack) return; var k = (now - snack.t0) / SNACK_MS; if (k >= 1) { snack = null; return; }
+    var x = snack.x, y = snack.y + Math.sin(now / 220) * 5, al = k > 0.85 ? (1 - k) / 0.15 : 1;
+    ctx.save(); ctx.globalAlpha = al; ctx.translate(x, y);
+    ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.strokeStyle = "#7CC36A"; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(0, 0, 30, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(0, 0, 30, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (1 - k)); ctx.stroke(); // countdown ring
+    ctx.font = "34px system-ui,'Apple Color Emoji','Segoe UI Emoji',sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(snack.e, 0, 2);
+    ctx.font = "700 12px Poppins,system-ui,sans-serif"; ctx.fillStyle = "#2F7A4A"; ctx.fillText("+" + snack.add, 0, 44);
+    ctx.restore(); snack.cy = y;
+  }
+  function snackAtPt(px, py) {
+    if (!snack) return false; var dx = snack.x - px, dy = (snack.cy || snack.y) - py; if (dx * dx + dy * dy > 40 * 40) return false;
+    var s2 = snack; snack = null; bonusDl += s2.add; burst(s2.x, s2.cy || s2.y, 2); sfx("big"); buzz([20, 30, 20]);
+    toastBig("+" + s2.add + " DROPS"); setTimeout(function () { toast(s2.e + " " + s2.fact); }, 1200); wardNote(); hud(); return true;
   }
   function drawSparks(now) {
     for (var i = sparks.length - 1; i >= 0; i--) {
@@ -2470,7 +2499,8 @@
   cv.addEventListener("pointermove", function (e) { if (!arm) aim(e); });
   cv.addEventListener("pointerup", function (e) {
     if (arm) { var b = cv.getBoundingClientRect(), ux = (e.clientX - b.left) / scale, uy = (e.clientY - b.top) / scale; if (down && !over) { if (arm === "rx") doseAt(ux, uy); else cutAt(ux, uy); } down = false; return; }
-    var sb = cv.getBoundingClientRect(); if (down && sparks.length && sparkAt((e.clientX - sb.left) / scale, (e.clientY - sb.top) / scale)) { down = false; return; }
+    var sb = cv.getBoundingClientRect(); if (down && snack && snackAtPt((e.clientX - sb.left) / scale, (e.clientY - sb.top) / scale)) { down = false; return; }
+    if (down && sparks.length && sparkAt((e.clientX - sb.left) / scale, (e.clientY - sb.top) / scale)) { down = false; return; }
     var px = (e.clientX - sb.left) / scale, py = (e.clientY - sb.top) / scale, pq = down && !over ? pieceAt(px, py) : null;
     if (pq) { // 30 Nov 2026: tap an organ in the pile three times for a little surprise (a single tap still drops, a moment later)
       var pn = performance.now(); down = false;
@@ -2517,7 +2547,7 @@
   if (DEBUG) { // test hooks (?debug=1)
     var X = window.MW_mrg;
     X.spawn = function (lv, x, y) { return add(lv, x, y).id; };
-    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.wbc = function () { return WBCS.filter(function (o) { return !o.dead; }).map(function (o) { return o.wk + ":" + o.eat; }); }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
+    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.wbc = function () { return WBCS.filter(function (o) { return !o.dead; }).map(function (o) { return o.wk + ":" + o.eat; }); }; X.snack = function () { snackAt = drops + 1; return snack; }; X.snackTap = function () { return snack ? snackAtPt(snack.x, snack.cy || snack.y) : false; }; X.bonus = function () { return bonusDl; }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
     X.setCur = function (lv) { cur = lv; hud(); };
     X.cut = function (x, y) { return cutAt(x, y); };
     X.shake = doShake; X.end = end; X.sfx = sfxLog; X.WILD = WILD; X.CURE = CURE; X.target = target;
