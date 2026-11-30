@@ -4779,7 +4779,7 @@
    },
    {
     "q": "Who co-discovered HIV at the Pasteur Institute in 1983, sharing the 2008 Nobel Prize?",
-    "a": "Fran\u00e7oise Barr\u00e9-Sinoussi",
+    "a": "Françoise Barré-Sinoussi",
     "w": [
      "Gertrude Elion",
      "Tu Youyou",
@@ -4798,27 +4798,27 @@
     "e": "First made in the 1960s as a possible cancer drug, then shelved until it was urgently needed."
    },
    {
-    "q": "\u2018U=U\u2019 means?",
+    "q": "‘U=U’ means?",
     "a": "Undetectable equals untransmittable",
     "w": [
      "Unprotected equals unsafe",
      "Untreated equals unwell",
      "Universal equals urgent"
     ],
-    "e": "With an undetectable viral load on treatment, HIV doesn\u2019t pass on through sex. One of medicine\u2019s best sentences."
+    "e": "With an undetectable viral load on treatment, HIV doesn’t pass on through sex. One of medicine’s best sentences."
    },
    {
-    "q": "What does PrEP stand for?",
-    "a": "Pre-exposure prophylaxis",
+    "q": "Lenacapavir, a long-acting medicine now being rolled out to prevent HIV, is injected how often?",
+    "a": "Twice a year",
     "w": [
-     "Primary emergency prevention",
-     "Protective re-exposure programme",
-     "Prescribed early protection"
+     "Once a week",
+     "Once a month",
+     "Every five years"
     ],
-    "e": "Medicine taken ahead of time that greatly lowers the risk of getting HIV."
+    "e": "It’s PrEP (pre-exposure prophylaxis), not a vaccine. UNAIDS says over 50,000 people in nine African countries had received it by mid-2026, and its price for lower-income countries is set to fall to US$40 a year from 2027."
    },
    {
-    "q": "The red ribbon, first worn in 1991, was created by an artists\u2019 group in which city?",
+    "q": "The red ribbon, first worn in 1991, was created by an artists’ group in which city?",
     "a": "New York",
     "w": [
      "London",
