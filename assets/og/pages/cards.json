@@ -757,8 +757,8 @@
 },
 "deep-dives": {
 "url": "/deep-dives/",
-"key": "e57bfe2ccb92",
-"v": "b8ad7b25",
+"key": "e9d16d6c3907",
+"v": "c4ab5ead",
 "label": "Deep dives for clinicians",
 "title": "Evidence-dense topic reviews"
 },
@@ -803,6 +803,13 @@
 "v": "d9541494",
 "label": "Deep dive for clinicians · #15",
 "title": "Disorders of gut–brain interaction"
+},
+"deep-dives-hiv": {
+"url": "/deep-dives/hiv/",
+"key": "a4a9ae0ce155",
+"v": "25b60d93",
+"label": "Deep dive for clinicians · #17",
+"title": "HIV: deep dive"
 },
 "deep-dives-hypermobility": {
 "url": "/deep-dives/hypermobility/",
@@ -4450,6 +4457,13 @@
 "v": "71ad2900",
 "label": "Specialists",
 "title": "Haematology"
+},
+"specialists-hand-therapy": {
+"url": "/specialists/hand-therapy/",
+"key": "e441fd0dde23",
+"v": "4f0bce3f",
+"label": "Specialists",
+"title": "Hand therapy"
 },
 "specialists-immunology-and-allergy": {
 "url": "/specialists/immunology-and-allergy/",

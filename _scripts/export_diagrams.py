@@ -128,6 +128,7 @@ EXERCISES = {
 
 # deep dive folder -> (file name, alt / short caption)
 DEEP_DIVES = {
+    "hiv": ("hiv-life-cycle-antiretroviral-drug-targets-diagram", "HIV life cycle diagram: entry, capsid, reverse transcription, integration, latent reservoir, assembly, with drug classes"),
     "ild": ("interstitial-lung-disease-ipf-fibrosis-pathway-diagram", "ILD diagram: repeated alveolar injury, susceptible lung, failed repair, myofibroblasts, stiff matrix feedback, fibrosis"),
     "dgbi": ("disorders-of-gut-brain-interaction-ibs-gut-brain-loop-diagram", "DGBI diagram: triggers, gut hypersensitivity, motility, immune and microbiome changes, two-way gut-brain signals, symptoms"),
     "antimicrobial-resistance": ("antimicrobial-resistance-selection-mechanisms-spread-diagram", "Antimicrobial resistance diagram: antibiotic exposure, selection, four resistance mechanisms, spread and resistant infection"),
