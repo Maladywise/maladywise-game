@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "67";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "68";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -324,7 +324,20 @@
 
   // 28 Nov 2026: optional ocean skin in Medical mode: sea creatures' art, names and facts; Medical rules (wards, superbug) stay. Normie itself is unchanged.
   var OCEAN = !NORMIE && (function () { try { return localStorage.getItem("mrg-ocean") === "1"; } catch (e) { return false; } })();
-  if (OCEAN) ["O", "ART", "HULL", "FACTS", "W", "WART", "WFACT", "top"].forEach(function (k) { if (SEA[k]) MED[k] = SEA[k]; });
+  var MEDN = MED.O.map(function (o) { return o.n; }).concat([MED.W.n]); // organ names, kept for the ocean skin's text swap
+  // 30 Nov 2026: the ocean skin swaps every creature-flavoured text too (rules, bosses, antibiotics and secret organs stay medical)
+  if (OCEAN) ["O", "ART", "HULL", "FACTS", "FACTS2", "W", "WART", "WFACT", "WFACT2", "WTIP", "top", "SASS", "POPS", "DIST", "REACT", "BIG", "lede", "verdict", "SICKT", "SKIN"].forEach(function (k) { if (SEA[k]) MED[k] = SEA[k]; });
+  var SEAN = OCEAN ? MED.O.map(function (o) { return o.n; }).concat([MED.W.n]) : null;
+  function oceanText(t) { // swap organ names in ward and tip text for the matching sea creature (longest names first: Gallbladder before Bladder)
+    if (!OCEAN || !t) return t;
+    t = t.replace(/\bMake (Lungs|Liver)\b/g, "Make a $1");
+    var idx = MEDN.map(function (n, i) { return i; }).sort(function (a, b) { return MEDN[b].length - MEDN[a].length; });
+    idx.forEach(function (i) { var nm = MEDN[i], to = SEAN[i]; if (!nm || !to || nm === to) return;
+      t = t.replace(new RegExp("\\b(an?) " + nm + "\\b", "g"), function (m, a) { return (/^[AEIOU]/.test(to) ? "an" : "a") + " " + to; })
+           .replace(new RegExp("\\b" + nm + "\\b", "g"), to); });
+    t = t.replace(/\b(secret|hidden|Secret|Hidden) organ/g, "$1 ORGANKEEP").replace(/\borgans\b/g, "creatures").replace(/\ban organ\b/g, "a creature").replace(/\bAn organ\b/g, "A creature").replace(/\borgan\b/g, "creature").replace(/ORGANKEEP/g, "organ");
+    return t;
+  }
   var K = NORMIE ? SEA : MED, O = K.O, ART = K.ART, HULL = K.HULL, SASS = K.SASS, POPS = K.POPS, DIST = K.DIST, OUTK = K.OUT;
   var WILD = O.length, CURE = O.length + 1, WO = K.W, PO = OUTK.P; // special pieces live after the chain: wild (stem cell / pearl) and cure (antibiotic / sponge)
   function info(lv) { return lv === WILD ? WO : lv === CURE ? PO : O[lv]; }
@@ -1005,7 +1018,7 @@
     $("next").innerHTML = (nxtVax ? '<span style="font-size:24px;line-height:26px">' + VAX.e + "</span>" : pic(nxt, 26)) + (PREV ? pic(nx2, 18) : "") + (SP === "blood" && nxt < O.length ? '<small class="bgt" style="background:' + BG.col[nxtG] + '">' + BG.names[nxtG] + "</small>" : "");
   }
   function toast(m) {
-    var t = $("toast"); t.textContent = m; t.hidden = false; t.classList.remove("on"); void t.offsetWidth; t.classList.add("on");
+    var t = $("toast"); t.textContent = oceanText(m); t.hidden = false; t.classList.remove("on"); void t.offsetWidth; t.classList.add("on");
     clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 2200);
   }
   function combo(n, bonus) {
@@ -1013,7 +1026,7 @@
     c.hidden = false; c.classList.remove("on", "big"); void c.offsetWidth; c.classList.add("on");
     sfx(JUICE ? "note" : "combo", n); clearTimeout(comboT); comboT = setTimeout(function () { c.hidden = true; }, 1000);
   }
-  function toastBig(m) { var c = $("combo"); c.textContent = m; c.hidden = false; c.classList.remove("on"); void c.offsetWidth; c.classList.add("on", "big"); clearTimeout(comboT); comboT = setTimeout(function () { c.hidden = true; }, 1300); }
+  function toastBig(m) { var c = $("combo"); c.textContent = oceanText(m); c.hidden = false; c.classList.remove("on"); void c.offsetWidth; c.classList.add("on", "big"); clearTimeout(comboT); comboT = setTimeout(function () { c.hidden = true; }, 1300); }
   function hitTarget() {
     if (WARD !== null) { tgtHit = true; tbarUI(); return; }
     tgtHit = true; tbarUI(); sfx("target"); buzz([20, 30, 20]);
@@ -1544,7 +1557,7 @@
   // ---------- More menu (goals, collection, learn mode) and the collection book ----------
   function overlay(id, html) {
     var o = document.getElementById(id); if (o) o.remove();
-    o = document.createElement("div"); o.id = id; o.className = "mrg-help-ov"; o.innerHTML = html; document.body.appendChild(o);
+    o = document.createElement("div"); o.id = id; o.className = "mrg-help-ov"; o.innerHTML = id === "mrg-book-ov" ? html : oceanText(html); document.body.appendChild(o);
     function close() { o.remove(); document.removeEventListener("keydown", k); }
     function k(e) { if (e.key === "Escape") close(); }
     o.addEventListener("click", function (e) { if (e.target === o || e.target.closest("[data-close]")) close(); });
@@ -1711,7 +1724,7 @@
     var r = BOSS_R + 10 * Math.min(stage, 3);
     var o = B.circle(W / 2, H - r - 2, r, { isStatic: true, friction: 0.3, restitution: 0.1, label: "boss" });
     C.add(engine.world, o); BOSS = { body: o, hp: hp, max: hp, hitT: 0, spitN: 0, x0: W / 2, ph: 0, dead: false, st: stage, r: r, evoT: 0 };
-    if (stage && !NORMIE) setTimeout(function () { toast(BSTAGE[stage].f); }, 2500);
+    var sf = stage && !NORMIE && BSTAGE[stage] ? BSTAGE[stage].f : ""; if (sf) setTimeout(function () { if (BOSS && !BOSS.dead) toast(sf); }, 2500);
   }
   function bossLim(b) { return [b.r + B_SWAY + 2, W - b.r - B_SWAY - 2]; }
   function bossEvolve() {
@@ -2472,7 +2485,7 @@
   var pokeSeen = {};
   function poke(q, n) {
     if (n !== 3) { floatTxt(q.position.x, q.position.y - rad(q) - 4, n === 2 ? "?" : "!"); return; }
-    var p = POKE[q.lv]; if (!p || NORMIE) return;
+    var p = POKE[q.lv]; if (!p || NORMIE || OCEAN) return;
     floatTxt(q.position.x, q.position.y - rad(q) - 8, p[0]); sfx(p[1]); buzz(15);
     if (q.lv === 7) setTimeout(function () { if (!q.gone) burst(q.position.x, q.position.y, 1); }, 350);
     if (q.lv === 5) for (var i = 0; i < 6; i++) parts.push({ k: "s", x: q.position.x, y: q.position.y + rad(q) * 0.5, vx: (Math.random() - 0.5) * 1.2, vy: 0.6 + Math.random(), g: 0.08, t: 0, max: 700, c: "#F2D45C", sz: 3.5 });
