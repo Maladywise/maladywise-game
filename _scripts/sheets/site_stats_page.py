@@ -14,6 +14,8 @@ _SS_CSS = '''<style>
 .ss-cap{font-size:12.5px;color:var(--muted);margin:6px 0 0}
 .doc ul.ss-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}
 .ss-list li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
+.ss-box h3{font:700 14px var(--body);margin:14px 0 8px;color:var(--ink)}.ss-box h3:first-child{margin-top:2px}
+.ss-list span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ss-list a{text-decoration:none;color:var(--ink);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ss-list i{display:block;height:10px;border-radius:5px;background:var(--brand,#4A3480);min-width:3px}
 .ss-list em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
@@ -59,12 +61,43 @@ _SS_JS = r'''<script>
     h += '<div class="ss-box">' + bars(D.map(function (x) { return x.n; }), D.map(function (x) { return nice(x.d); }), D.length - 1) + '<p class="ss-cap">Sydney days. Today so far in gold. ' + nf(total) + " games in this period.</p></div>";
     h += "<h2>Today by game</h2>" + '<div class="ss-box">' + list(T.g || {}) + "</div>";
     h += "<h2>Last 7 days by game</h2>" + '<div class="ss-box">' + list(wk) + "</div>";
+    var cc = {}, ccT = 0; D.forEach(function (x) { for (var k in x.c || {}) { cc[k] = (cc[k] || 0) + x.c[k]; ccT += x.c[k]; } }); // countries, 2 Dec 2026
+    if (ccT) { var ck = Object.keys(cc).sort(function (a, b) { return cc[b] - cc[a]; });
+      h += "<h2>Where players are from</h2>" + '<div class="ss-box">' + rows(ck.slice(0, 12).map(function (k) { return { l: flag(k) + " " + cname(k), c: cc[k], p: cc[k] / ccT * 100 }; }), true) +
+        '<p class="ss-cap">' + ck.filter(function (k) { return k !== "ZZ"; }).length + " countries in this period. Each browser counts once a day, worked out from its time zone. No IP addresses stored.</p></div>"; }
+    h += '<div id="ss-gc"></div>';
     if (j.hourDays) h += "<h2>When people play</h2>" + '<div class="ss-box">' + bars(j.hours.map(function (v) { return v / j.hourDays; }), j.hours.map(function (v, i) { return (i % 12 || 12) + (i < 12 ? "am" : "pm"); }), -1, 120) + '<p class="ss-cap">Average games finished per hour, Sydney time, over the last ' + j.hourDays + " days.</p></div>";
     h += '<h2>All time</h2><div id="ss-all"><p class="ss-cap">Loading…</p></div>';
     h += '<h2>Hardest puzzles this week</h2><div class="ss-box" id="ss-hard"><p class="ss-cap">Loading…</p></div>';
     box.innerHTML = h;
     Array.prototype.forEach.call(box.querySelectorAll(".ss-tabs button"), function (b) { b.onclick = function () { load(+b.getAttribute("data-d")); }; });
-    hardest(); allTime();
+    hardest(); allTime(); goat(span);
+  }
+  function flag(cc) { return /^[A-Z]{2}$/.test(cc) && cc !== "ZZ" ? String.fromCodePoint.apply(null, cc.split("").map(function (c) { return 127397 + c.charCodeAt(0); })) : "🌐"; }
+  function cname(cc) { if (cc === "ZZ" || !cc) return "Unknown"; try { return new Intl.DisplayNames(["en-AU"], { type: "region" }).of(cc) || cc; } catch (e) { return cc; } }
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function rows(R, pct) { // [{l: label html, c: count, p: optional %}]
+    if (!R.length) return '<p class="ss-cap">Nothing yet.</p>';
+    var max = Math.max.apply(null, R.map(function (x) { return x.c; }));
+    return '<ul class="ss-list">' + R.map(function (x) { return "<li><span>" + x.l + '</span><i style="width:' + Math.max(2, x.c / max * 100) + '%"></i><em>' + (pct && x.p !== undefined ? Math.round(x.p) + "%" : nf(x.c)) + "</em></li>"; }).join("") + "</ul>";
+  }
+  // GoatCounter (2 Dec 2026): visitors, top pages, where they came from, devices. The server holds the key; hidden if it isn't set up.
+  var gcJ = {};
+  function goat(span) {
+    var el = document.getElementById("ss-gc"); if (!el) return;
+    var days = span >= 365 ? 365 : span >= 90 ? 90 : 30;
+    function sh(j) {
+      if (!j || !j.ok) { el.innerHTML = ""; return; }
+      function part(t, R, fn) { var tot = R.reduce(function (a, x) { return a + x.c; }, 0); return R.length ? "<h3>" + t + "</h3>" + rows(R.slice(0, 8).map(function (x) { return { l: fn ? fn(x) : esc(x.n), c: x.c, p: x.c / tot * 100 }; }), true) : ""; }
+      el.innerHTML = "<h2>Visitors</h2>" + '<div class="ss-kpis"><div class="ss-k"><b>' + nf(j.visitors || 0) + "</b><span>Visitors, last " + days + " days</span></div>" +
+        '<div class="ss-k"><b>' + nf((j.visitors || 0) / days) + "</b><span>Visitors a day, on average</span></div></div>" +
+        '<div class="ss-box">' + part("Top pages", (j.pages || []).map(function (x) { return { n: x.n, c: x.c }; }), function (x) { return '<a href="' + esc(x.n) + '">' + esc(x.n === "/" ? "Home" : x.n) + "</a>"; }) +
+        part("Countries", j.countries || []) + part("Where visitors came from", j.refs || [], function (x) { return esc(x.n || "Direct or unknown"); }) +
+        part("Devices", j.sizes || []) + part("Browsers", j.browsers || []) + part("Systems", j.systems || []) + part("Languages", j.languages || []) +
+        '<p class="ss-cap">From GoatCounter, a privacy-friendly counter with no cookies. Shares are of visitors in each list.</p></div>';
+    }
+    if (gcJ[days]) return sh(gcJ[days]);
+    fetch("https://mw-presence.onrender.com/gc?days=" + days, { mode: "cors" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { gcJ[days] = j; sh(j); }).catch(function () { el.innerHTML = ""; });
   }
   // Hardest this week: lowest solve rate over 7 days (games with 20+ results). 26 Nov 2026
   var hardJ = null;
@@ -106,7 +139,7 @@ _SS_JS = r'''<script>
 </script>'''
 body = ('<p class="lede">How many Malady Wise puzzles get finished, every day. Live, anonymous counts: one tally when a puzzle is finished, never who finished it.</p>\n'
         + _SS_CSS + '<div id="ss"><p id="ss-wait">Loading the numbers…</p></div>\n' + _SS_JS +
-        '<p class="meta">Counts come from finished daily puzzles (arcade games aren’t counted). No cookies, names or personal data. Your own streaks and badges live on <a href="/me/">My stats</a>.</p>\n')
+        '<p class="meta">Counts come from finished daily puzzles (arcade games aren’t counted). Countries come from each browser’s time zone, and visitor numbers from GoatCounter. No cookies, names or personal data. Your own streaks and badges live on <a href="/me/">My stats</a>.</p>\n')
 page("/site-stats/", "Malady Wise Stats: Games Played Every Day",
      "Live, anonymous stats for Malady Wise: daily medical puzzles finished today, each day for the past year, by game, and when people play.",
      "Games played", "Malady Wise stats", "Stats", [("Malady Wise", "/"), ("Games played", "/site-stats/")], body, [], [],

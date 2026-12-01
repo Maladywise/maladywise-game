@@ -93,6 +93,26 @@ async function heat() {
 // ---------- public history for /site-stats/: daily totals, per-game counts and hourly pattern (all anonymous counts) ----------
 let histCache = { t: 0, k: "", v: null };
 const hardCache = {};
+// GoatCounter summary for /site-stats/ (2 Dec 2026). Needs GOATCOUNTER_TOKEN (read-only API key) in Render's environment; never in the repo.
+// Cached 30 min per span so the public page never hits GoatCounter's rate limit.
+const gcCache = {};
+async function goat(days) {
+  const tok = process.env.GOATCOUNTER_TOKEN || "", site = process.env.GOATCOUNTER_SITE || "maladywise";
+  if (!tok) return { ok: false, why: "no token" };
+  const c = gcCache[days]; if (c && Date.now() - c.t < 30 * 60 * 1000) return c.v;
+  const end = new Date(), start = new Date(end.getTime() - days * 864e5), base = "https://" + site + ".goatcounter.com/api/v0/stats/";
+  const iso = (d) => d.toISOString().slice(0, 19) + "Z", qs = "?start=" + iso(start) + "&end=" + iso(end);
+  const get = async (path, extra) => { const r = await fetch(base + path + qs + (extra || ""), { headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" } }); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); };
+  const pick = (j) => ((j && j.stats) || []).map((x) => ({ n: x.name || x.id || "", c: x.count || 0 })).filter((x) => x.c > 0);
+  try {
+    const out = { ok: true, days };
+    const tot = await get("total"); out.visitors = tot.total || 0;
+    const parts = [["countries", "locations"], ["refs", "toprefs"], ["browsers", "browsers"], ["systems", "systems"], ["sizes", "sizes"], ["languages", "languages"]];
+    for (const [k, path] of parts) { try { out[k] = pick(await get(path, "&limit=10")); } catch (e) { out[k] = []; } }
+    try { const h = await get("hits", "&limit=10"); out.pages = ((h && h.hits) || []).filter((x) => !x.event).map((x) => ({ n: x.path, t: x.title || "", c: x.count || 0 })); } catch (e) { out.pages = []; }
+    gcCache[days] = { t: Date.now(), v: out }; return out;
+  } catch (e) { return { ok: false, why: String(e.message || e).slice(0, 80) }; }
+}
 async function history(days) {
   const key = String(days);
   if (Date.now() - histCache.t < 10 * 60 * 1000 && histCache.k === key && histCache.v) return histCache.v;
@@ -415,6 +435,11 @@ const server = http.createServer(async (req, res) => {
       hardCache.t = Date.now(); hardCache.k = days; hardCache.v = body;
       res.writeHead(200, { "Content-Type": "application/json" });
       return res.end(body);
+    }
+    if (url.pathname === "/gc") {
+      const days = [7, 30, 90, 365].indexOf(Number(url.searchParams.get("days"))) >= 0 ? Number(url.searchParams.get("days")) : 30;
+      res.writeHead(200, { "Content-Type": "application/json" });
+      return res.end(JSON.stringify(await goat(days)));
     }
     if (url.pathname === "/history") {
       const days = Math.max(7, Math.min(365, Number(url.searchParams.get("days")) || 90));
