@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "70";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "72";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -20,6 +20,9 @@
   var W = 400, H = 580, LINE = 96, DROP_Y = 46, WALL = 40, FIRST = "2026-10-19", WIN_LV = 9;
   // Normie mode swaps the organ chain for sea creatures. Same radii, hulls per drawing and drop order, so daily runs match.
   var NORMIE = !!(window.MW_mode && window.MW_mode() === "normie");
+  // 2 Dec 2026 (owner): Epic rounds at wards 30, 40 and 50. Each loads as /mergeon/?epic=<ward> because it swaps the chain: the 11 organs plus
+  // a third (30), two thirds (40) or all (50) of the secret organs, by real size.
+  var EPIC = NORMIE ? 0 : +((/[?&]epic=(30|40|50)\b/.exec(location.search) || [])[1] || 0);
   // the cute face every piece wears (same as in the drawings above)
   function FACE(x, y, k) { return "<g transform=\"translate(" + x + " " + y + ") scale(" + k + ")\"><circle cx=\"-9\" cy=\"0\" r=\"3.6\" fill=\"#2A1E3D\"/><circle cx=\"9\" cy=\"0\" r=\"3.6\" fill=\"#2A1E3D\"/><circle cx=\"-7.8\" cy=\"-1.2\" r=\"1.2\" fill=\"#fff\"/><circle cx=\"10.2\" cy=\"-1.2\" r=\"1.2\" fill=\"#fff\"/><path d=\"M-5 6 Q0 10.5 5 6\" stroke=\"#2A1E3D\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-15\" cy=\"6\" rx=\"4\" ry=\"2.4\" fill=\"#FF7A9A\" opacity=\".45\"/><ellipse cx=\"15\" cy=\"6\" rx=\"4\" ry=\"2.4\" fill=\"#FF7A9A\" opacity=\".45\"/></g>"; }
   var MED = {
@@ -251,7 +254,7 @@
   // 29 Nov 2026 (owner): 100-ward campaign. Each ward from 21 hides one secret organ (make a Kidney or bigger in that ward to reveal it).
   // Spread over the whole game, rarest last. Wards 21-30 are built; the rest of the plan is below for wards 31-100.
   // 31 Oesophagus · 32 Big toe · 34 Thyroid · 35 Duodenum · 37 Jejunum · 38 Adrenal glands (built, 30 Nov 2026)
-  // 43 Ileum · 45 Larynx · 47 Diaphragm · 49 Tendon · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix
+  // 43 Ileum · 45 Larynx · 47 Diaphragm · 49 Tendon (built, 2 Dec 2026) · 50 Epic (every organ, needs all secret organs) · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix
   // 67 Breast · 70 Prostate · 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus · 85 Umbilical cord · 88 Placenta
   // 91 Mesentery · 94 Interstitium · 97 Tubarial glands · 100 Pituitary (gold, the rarest). Bosses every 3 wards from 33. Colon is already a hidden organ ("follow the wind").
   MED.HID = MED.HID.concat([
@@ -301,6 +304,16 @@
       art: HSVG("<circle cx=\"50\" cy=\"52\" r=\"38\" fill=\"#E8D9A8\"/><circle cx=\"50\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#C9B477\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"52\" r=\"14\" fill=\"none\" stroke=\"#C9B477\" stroke-width=\"3\"/>", 50, 52, 0.7) }
   ]);
   MED.HID.forEach(function (h) { if (h.id === "ovary") h.art = h.art.replace("</svg>", FACE(28, 54, 0.5) + FACE(72, 54, 0.5) + "</svg>"); if (h.id === "tonsils") h.art = h.art.replace("</svg>", FACE(28, 54, 0.55) + FACE(72, 54, 0.55) + "</svg>"); if (h.id === "ear") h.art = h.art.replace("</svg>", FACE(48, 70, 0.5) + "</svg>"); });
+  MED.HID = MED.HID.concat([ // 2 Dec 2026: secret organs for wards 41-49
+    { id: "ileum", n: "Ileum", ward: 43, clue: "Ward 43: the long last stretch.", fact: "The ileum is the last and longest part of the small intestine, about 3 metres. It’s where vitamin B12 and bile salts are absorbed.",
+      art: HSVG("<path d=\"M16 24 Q34 8 50 24 Q66 40 84 24 M84 24 Q94 46 76 52 Q58 58 42 52 Q22 46 18 64 Q16 86 40 86 Q62 86 84 78\" fill=\"none\" stroke=\"#3A2A55\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M16 24 Q34 8 50 24 Q66 40 84 24 M84 24 Q94 46 76 52 Q58 58 42 52 Q22 46 18 64 Q16 86 40 86 Q62 86 84 78\" fill=\"none\" stroke=\"#F0B49C\" stroke-width=\"14\" stroke-linecap=\"round\"/>", 50, 52, 0.45) },
+    { id: "larynx", n: "Larynx", ward: 45, clue: "Ward 45: speak up!", fact: "Your larynx (voice box) holds the vocal cords. When you talk they vibrate about 100 to 250 times a second.",
+      art: HSVG("<path d=\"M30 8 L70 8 L74 30 Q74 44 64 50 L64 94 L36 94 L36 50 Q26 44 26 30Z\" fill=\"#E8B3B0\"/><path d=\"M40 64 L60 64 M40 74 L60 74 M40 84 L60 84\" fill=\"none\" stroke=\"#B9787A\" stroke-width=\"3\"/><path d=\"M36 22 L50 34 L64 22\" fill=\"none\" stroke=\"#B9787A\" stroke-width=\"3\"/>", 50, 40, 0.5) },
+    { id: "diaphragm", n: "Diaphragm", ward: 47, clue: "Ward 47: hic!", fact: "The diaphragm is the dome-shaped muscle under your lungs that does most of the work of breathing. Hiccups are sudden spasms of it.",
+      art: HSVG("<path d=\"M6 78 Q14 22 50 20 Q86 22 94 78 Q72 64 50 66 Q28 64 6 78Z\" fill=\"#E07C7C\"/><path d=\"M22 54 Q50 30 78 54 M16 66 Q50 44 84 66\" fill=\"none\" stroke=\"#B04E58\" stroke-width=\"2.5\"/>", 50, 44, 0.6) },
+    { id: "tendon", n: "Tendon", ward: 49, clue: "Ward 49: heel strong.", fact: "Tendons join muscle to bone. The Achilles is the body’s thickest, strongest tendon and takes several times your body weight with each running stride.",
+      art: HSVG("<path d=\"M34 6 Q66 6 66 26 Q60 40 56 46 L56 74 L44 74 L44 46 Q40 40 34 26 Q34 6 34 6Z\" fill=\"#D9545E\"/><path d=\"M44 40 L56 40 L56 78 L44 78Z\" fill=\"#F6EEDC\"/><path d=\"M28 78 Q50 70 72 78 Q78 92 50 94 Q22 92 28 78Z\" fill=\"#EFE6CF\"/>", 50, 22, 0.45) }
+  ]);
   SEA.HID = [
     { id: "thymus", n: "Baby seahorse", clue: "Catch me early. I only turn up at the start.", fact: "Seahorse dads carry the babies: the male has a pouch where the eggs develop until they hatch.",
       art: HSVG("<path d=\"M58 10 Q76 10 76 26 Q76 36 64 40 Q78 52 70 70 Q64 84 50 92 Q40 96 38 86 Q46 84 46 76 Q34 70 38 54 Q42 42 50 38 Q42 34 44 22 Q46 10 58 10Z\" fill=\"#F5C842\"/><path d=\"M76 22 L92 20\" stroke=\"#3A2A55\" stroke-width=\"6\"/>", 60, 26, 0.6) },
@@ -323,7 +336,7 @@
   MED.HIDW = "Hidden organ"; SEA.HIDW = "Hidden treasure";
 
   // 28 Nov 2026: optional ocean skin in Medical mode: sea creatures' art, names and facts; Medical rules (wards, superbug) stay. Normie itself is unchanged.
-  var OCEAN = !NORMIE && (function () { try { return localStorage.getItem("mrg-ocean") === "1"; } catch (e) { return false; } })();
+  var OCEAN = !NORMIE && !EPIC && (function () { try { return localStorage.getItem("mrg-ocean") === "1"; } catch (e) { return false; } })();
   var MEDN = MED.O.map(function (o) { return o.n; }).concat([MED.W.n]); // organ names, kept for the ocean skin's text swap
   // 30 Nov 2026: the ocean skin swaps every creature-flavoured text too (rules, bosses, antibiotics and secret organs stay medical)
   if (OCEAN) ["O", "ART", "HULL", "FACTS", "FACTS2", "W", "WART", "WFACT", "WFACT2", "WTIP", "top", "SASS", "POPS", "DIST", "REACT", "BIG", "lede", "verdict", "SICKT", "SKIN"].forEach(function (k) { if (SEA[k]) MED[k] = SEA[k]; });
@@ -338,6 +351,21 @@
     t = t.replace(/\b(secret|hidden|Secret|Hidden) organ/g, "$1 ORGANKEEP").replace(/\borgans\b/g, "creatures").replace(/\ban organ\b/g, "a creature").replace(/\bAn organ\b/g, "A creature").replace(/\borgan\b/g, "creature").replace(/ORGANKEEP/g, "organ");
     return t;
   }
+  if (EPIC) (function () { // 2 Dec 2026: Epic chain, by real size, smallest first. Brain biggest, then Lungs, then Heart (owner).
+    var ORD = [0, 1, "pineal", "lymph", "kidneystone", "tooth", "gallstone", "tonsils", 2, "adrenal", "ear", "ovary", "thymus", "thyroid", "larynx", "bigtoe", "testicle", "tendon", "nose", "bladderstone",
+      3, "oesophagus", "duodenum", "uterus", "tongue", "pancreas", 4, "spleen", 6, 5, "diaphragm", "jejunum", "ileum", "colon", "smallint", "bone", "skin", "muscle", 9, 7, 8, 10];
+    var hd = {}; MED.HID.forEach(function (h) { hd[h.id] = h; });
+    var f = EPIC === 30 ? 1 / 3 : EPIC === 40 ? 2 / 3 : 1, j = 0; // spread the chosen secret organs evenly along the size order
+    ORD = ORD.filter(function (k) { if (typeof k === "number") return true; var keep = Math.floor((j + 1) * f + 1e-9) > Math.floor(j * f + 1e-9); j++; return keep && k !== "pancreas" || (f === 1 && k === "pancreas"); });
+    var CIRC = []; for (var a = 0; a < 16; a++) CIRC.push([50 + 42 * Math.cos(a * Math.PI / 8), 50 + 42 * Math.sin(a * Math.PI / 8)]);
+    var O2 = [], A2 = [], H2 = [], F1 = [], F2 = [], N = ORD.length;
+    ORD.forEach(function (k, i) {
+      var r = Math.round(12 * Math.pow(92 / 12, i / (N - 1)));
+      if (typeof k === "number") { var q = MED.O[k]; O2.push({ e: q.e, n: q.n, r: r, c: q.c, core: k }); A2.push(MED.ART[k]); H2.push(MED.HULL[k]); F1.push(MED.FACTS[k]); F2.push(MED.FACTS2[k]); }
+      else { var h = hd[k]; O2.push({ e: "✨", n: h.n, r: r, c: "#F4E6F0", hid: k }); A2.push(h.art); H2.push(CIRC); F1.push(h.fact); F2.push(h.fact); }
+    });
+    MED.O = O2; MED.ART = A2; MED.HULL = H2; MED.FACTS = F1; MED.FACTS2 = F2; MED.SASS = {}; MED.SICKT = [];
+  })();
   var K = NORMIE ? SEA : MED, O = K.O, ART = K.ART, HULL = K.HULL, SASS = K.SASS, POPS = K.POPS, DIST = K.DIST, OUTK = K.OUT;
   var WILD = O.length, CURE = O.length + 1, WO = K.W, PO = OUTK.P; // special pieces live after the chain: wild (stem cell / pearl) and cure (antibiotic / sponge)
   function info(lv) { return lv === WILD ? WO : lv === CURE ? PO : O[lv]; }
@@ -386,7 +414,7 @@
       '<li><b>Don’t cross the dashed line.</b> If the pile stays above it for a couple of seconds, it’s game over.</li></ul>' +
       '<details class="mrg-help-more"><summary>More rules, tools and today’s twist</summary><ul>' +
       '<li><b>Chain reactions:</b> quick merges in a row multiply your points.</li>' +
-      '<li><b>' + (NORMIE ? "🥅 Net" : "🔪 Scalpel") + ' ×3:</b> tap it, then tap any ' + thing + ' to remove it. <b>Shake ×1</b> jiggles the board to free stuck ones.</li>' +
+      '<li><b>' + (NORMIE ? "🥅 Net" : "🔪 Scalpel") + ' ×3:</b> tap it, then tap any ' + thing + ' to remove it. <b>Shake ×2</b> jiggles the board to free stuck ones. Lost a ward? For 25 seconds you can still shake, use the scalpel, or hit 💥 Bump once.</li>' +
       '<li>' + pic(WILD, 22) + ' <b>' + (NORMIE ? "Pearl" : "Stem cell") + ' (wild):</b> a rare drop that merges with any ' + thing + ' and turns it into the next one up.</li>' +
       '<li><b>Daily run:</b> everyone gets the same drops each day. Your first game counts; after that it’s practice. Hit today’s 🎯 target for a ⭐. Make the ' + O[O.length - 1].n + ' to finish with a +1,000 bonus.</li>' +
       (featUI() ? '<li><b>🏥 ' + (NORMIE ? "Dive sites" : "Ward rounds") + ':</b> ten levels in More, each with a goal and a twist. Each ward has a drop limit. Wards 5 and 10 have a boss: merges next to it hurt it and shove it (pin it on a wall for double damage). ' + (NORMIE ? 'Sponges' : 'Antibiotics') + ' that land near it make it evolve, so drop them far away. Clearing wards 3, 6 and 9 unlocks costume sets.</li>' +
@@ -513,6 +541,7 @@
   // ---------- physics ----------
   var M = window.Matter, E = M.Engine, B = M.Bodies, C = M.Composite, Ev = M.Events, Bd = M.Body;
   var engine, rnd, queue, cur, nxt, aimX = W / 2, canDrop, score, top, practice, over, toastT, merges, lastT, acc, raf;
+  var SHAKES = 2, bumpUsed = false; // 2 Dec 2026 (owner): 2 shakes a game (was 1), and a one-off Bump in the last-ditch window
   var NEW, OUT, RX, doses, rxProg, resCleared, srnd, irnd, chain, lastMT, bestChain, tgt, tgtHit, wildUsed, shakeLeft, cuts, arm, parts = [], nextBeat = 0, drops, steps, infN, infCleared, comboT;
   var cv = $("cv"), ctx = cv.getContext("2d"), dpr = 1, scale = 1;
 
@@ -528,8 +557,11 @@
   // from 15 Nov 2026 ("Treat it properly"): Outbreak Sundays drop no cures (0%); its 3% goes back to the five smallest evenly,
   // which is exactly the plain odds (ODDS5, or ODDS before 9 Nov). Doses are earned by merging instead.
   var RXDAY = "2026-11-15", RX_EVERY = 6, RX_MAX = 2, RX_RES = 1200, RX_WASTE = 10; // RX_RES: 20 s in 60 Hz physics steps
+  var EPIC_CAP = O.length - 5; // Epic drops never include the top four (Liver, Heart, Lungs, Brain): those are made by merging
+  function epicWin() { var hi = Math.min(EPIC_CAP, Math.max(2, top - 1)); return [Math.max(0, hi - 2), hi]; } // Epic drops: the 3 sizes just under your best piece
   function roll1() {
     var x = rnd();
+    if (EPIC) { var w0 = epicWin(); return w0[0] + Math.floor(x * (w0[1] - w0[0] + 1)); }
     if (!NOREP) return x < 0.3 ? 0 : x < 0.57 ? 1 : x < 0.77 ? 2 : x < 0.92 ? 3 : 4; // older dailies keep their original odds
     var od = FIVE ? (OUT && !RX ? ODDS5_OUT : ODDS5) : (OUT && !RX ? ODDS_OUT : ODDS);
     for (var i = 0, c = 0; i < od.length; i++) { c += od[i]; if (x < c) return i === 8 ? WILD : i === 9 ? CURE : i; }
@@ -540,7 +572,7 @@
     practice = !!isPractice; over = false; score = 0; top = -1; merges = []; canDrop = true; zenT = 0; zenTold = false; WBCS = []; wbcAt = -1; wbcSeen = {}; bonusDl = 0; snack = null; snackAt = -1;
     rnd = mulberry32(isPractice ? (Math.random() * 4294967296) >>> 0 : dayNum(day) * 2654435761 >>> 0);
     NOREP = practice || String(day) >= NEWDAY; NEW = NOREP; OUT = NEW && weekday(day) === 0; FIVE = practice || String(day) >= FIVEDAY; BIG = practice || String(day) >= BIGDAY; finished = false;
-    O.forEach(function (q, i) { if (q.r0 === undefined) q.r0 = q.r; q.r = BIG && i >= 4 ? Math.round(q.r0 * BIGK) : q.r0; });
+    O.forEach(function (q, i) { if (q.r0 === undefined) q.r0 = q.r; q.r = BIG && i >= 4 && !EPIC ? Math.round(q.r0 * BIGK) : q.r0; });
     RX = OUT && String(day) >= RXDAY; doses = 0; rxProg = 0; resCleared = 0; // practice runs on those Sundays too
     // separate PRNGs for the shake and infections, so the drop order never changes
     var seed2 = isPractice ? (Math.random() * 4294967296) >>> 0 : (dayNum(day) * 2246822519) >>> 0;
@@ -556,6 +588,7 @@
       if (WW.flip) O.forEach(function (q, i) { q.r = FLIPR[i]; }); // upside-down round: microbe biggest, brain smallest
       if (WW.mini) O.forEach(function (q) { q.r = Math.round(q.r * 0.72); }); }
     if (ZEN) { SP = ""; MUT = null; GOALS = null; OUT = false; RX = false; tgt = -1; }
+    if (EPIC) { if (WARD !== null && WARDS[WARD].epic) EPK.forEach(function (p) { delete WARDS[WARD][p]; }); SKIN = ""; epicN = 0; epicAt = 12; epicSeen = {}; epicT = 0; EPW = epicWaves(); chainRow(); }
     madeN = []; nMerge = 0; mixN = 0; tootN = 0; slowN = 0;
     sparks = []; hidRun = { sp: {}, tc: 0 }; noPairs = {}; LEARN = featUI() && load("mrg-learn", 0) === 1; $("learn").hidden = true;
     brnd = mulberry32((seed2 ^ 0x85EBCA6B) >>> 0); qrnd = mulberry32((seed2 ^ 0xC2B2AE35) >>> 0); drnd = mulberry32((seed2 ^ 0x165667B1) >>> 0); hrnd = mulberry32((seed2 ^ 0x68E31DA4) >>> 0);
@@ -564,7 +597,7 @@
     var dh = 0; "drain".split("").forEach(function (c) { dh = (Math.imul(dh, 31) + c.charCodeAt(0)) | 0; }); xrnd = mulberry32((seed2 ^ dh ^ 0x7F4A7C15) >>> 0);
     driftA = 0.012 + drnd() * 0.008; driftP = 900 + drnd() * 600; driftPh = drnd() * Math.PI * 2;
     if (SP === "blood") { curG = drawG(); nxtG = drawG(); }
-    shakeLeft = NEW ? 1 : 0; cuts = NEW ? 3 : 0; arm = false; parts = []; nextBeat = 0; drops = 0; steps = 0; infN = 0; infCleared = 0;
+    shakeLeft = NEW ? SHAKES : 0; bumpUsed = false; cuts = NEW ? 3 : 0; arm = false; parts = []; nextBeat = 0; drops = 0; steps = 0; infN = 0; infCleared = 0;
     engine = E.create(); engine.gravity.y = SP === "micro" ? (NORMIE ? 0.19 : 0.115) : mut("heavy") ? 1.6 : mut("water") ? 0.75 : 1.15; if (mut("tilt")) engine.gravity.x = 0.2 * TILT; engine.positionIterations = 8; engine.velocityIterations = 6;
     var opt = { isStatic: true, friction: mut("slippery") ? 0 : 0.2, restitution: mut("bouncy") ? 0.8 : 0.1, label: "wall" };
     C.add(engine.world, [B.rectangle(W / 2, H + WALL / 2, W + WALL * 2, WALL, opt), B.rectangle(-WALL / 2, H / 2, WALL, H * 2, opt), B.rectangle(W + WALL / 2, H / 2, WALL, H * 2, opt)]);
@@ -585,6 +618,7 @@
   function aimClamp(r) { var L = mut("narrow") ? NARROW : 0; return Math.max(L + r + 1, Math.min(W - L - r - 1, aimX)); }
   var dropLog = [];
   function pieces() { return C.allBodies(engine.world).filter(function (o) { return o.lv !== undefined && !o.gone; }); }
+  function TIER(n) { return EPIC && n < O.length ? Math.round(n * 10 / (O.length - 1)) : n; } // Epic: the classic size step (0-10) for effects
   function rad(o) { return info(o.lv).r * (o.sw || 1); } // o.sw: swelling of an infected piece (RX Sundays only; 1 otherwise)
   function touching(a, b, pad) { var dx = a.position.x - b.position.x, dy = a.position.y - b.position.y, r = rad(a) + rad(b) + (pad || 3); return dx * dx + dy * dy < r * r; }
   function onHit(ev) {
@@ -636,7 +670,7 @@
         if (tgt >= 0 && n === tgt && !tgtHit) hitTarget();
         if (WARD !== null && !WARDS[WARD].boss && n >= WARDS[WARD].lv) wardWin();
       }
-      var L = Math.min(n, O.length - 1);
+      var L = TIER(Math.min(n, O.length - 1));
       madeN[n] = (madeN[n] || 0) + 1; nMerge++; if (!big) learnFact(n); if (mut("slowmo")) slowN = 24;
       hidMerge(x, y, n); wardFind(x, y, n);
       if (BOSS) { kidHit(x, y, n); abxHit(x, y, n); bossHit(x, y, n); vaxEarn(n); }
@@ -689,7 +723,7 @@
     curVax = nxtVax; nxtVax = false;
     canDrop = false; hud(); sfx("drop");
     setTimeout(function () { canDrop = true; }, 260);
-    drops++; if (drops === 1) onFirstDrop(); hidTick(); snackTick(); if (DEBUG) dropLog.push(o.lv);
+    drops++; if (drops === 1) onFirstDrop(); hidTick(); snackTick(); epicTick(); if (DEBUG) dropLog.push(o.lv);
     if (WARD !== null) {
       var wl = dropsLeft(); wardNote(); hud();
       if (wl === 10 || wl === 5) toast(wl + " drops left!");
@@ -804,8 +838,18 @@
     q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q)); sfx("pop"); zenT = now - 1600; // next pop in 0.4 s if still crowded
     if (!zenTold) { zenTold = true; toast("🧘 Board full: the smallest pieces at the top float away so you can keep going."); }
   }
+  // Epic: pieces left far below the drop window can never pair again, so they quietly float away (one every 1.5 s, +5)
+  function epicTidy(now) {
+    if (now - epicT < 1500) return; epicT = now;
+    var lo = epicWin()[0] - 3;
+    var q = pieces().filter(function (p) { return !p.gone && p.lv < lo && !p.inf && !(p.fresh && now - p.fresh < 3000); }).sort(function (a, b) { return a.lv - b.lv; })[0];
+    if (!q) return;
+    q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q)); floatTxt(q.position.x, q.position.y - rad(q) - 6, "+5"); score += 5; TL.merge += 5; hud();
+    if (!epicTidy.t) { epicTidy.t = 1; toast("🫧 Tiny leftovers float away: they’re too small to pair up any more."); }
+  }
   function checkOver(now) {
     if (ZEN) { zenTidy(now); return 0; }
+    if (EPIC && !over) epicTidy(now);
     var bodies = C.allBodies(engine.world), danger = 0;
     for (var i = 0; i < bodies.length; i++) {
       var o = bodies[i]; if (o.lv === undefined || o.gone) continue;
@@ -824,7 +868,7 @@
     if (!lastT) lastT = t;
     var dt = Math.min(100, t - lastT); lastT = t;
     var danger = 0, now = performance.now();
-    if (limbo && (now > limbo || wardWon)) limbo = 0;
+    if (limbo && (now > limbo || wardWon)) { limbo = 0; lastUI(); tbarUI(); }
     if (!over || limbo) {
       acc += dt;
       while (acc >= 1000 / 60) {
@@ -1052,7 +1096,7 @@
     if (GOALS) { var gn = practice ? 0 : gDone.filter(Boolean).length; html = '<button type="button" class="gl" id="mrg-gl" aria-label="' + esc(K.GOALW) + " goals: " + gn + ' of 3 done">📋 ' + gn + "/3</button> " + html; }
     t.innerHTML = html; if ($("gl")) $("gl").onclick = openMore; t.title = on ? "Today’s target: make " + aName(tgt) + (RX ? "\n" + RXK.tip.join("\n") : "") : "";
     $("tools").hidden = !NEW;
-    var c = $("cut"); c.textContent = K.TOOL.e + " " + cuts; c.disabled = !cuts || over;
+    var c = $("cut"); c.textContent = K.TOOL.e + " " + cuts; c.disabled = !cuts || (over && !limbo);
     c.classList.toggle("on", arm === "cut");
     c.setAttribute("aria-label", arm === "cut" ? K.TOOL.n + " ready. Tap a piece, or tap here to cancel" : K.TOOL.n + ": " + cuts + " left"); c.title = K.TOOL.n + " (" + cuts + " left)";
     var p = $("rx"); p.hidden = !RX;
@@ -1065,16 +1109,17 @@
       p.setAttribute("aria-label", arm === "rx" ? RXK.dose + " ready. Tap an infected piece or press Enter to treat the nearest. Tap here or press Escape to cancel" : lab);
       p.title = lab;
     }
-    var s = $("shake"); s.textContent = shakeLeft ? "Shake" : "Shaken"; s.disabled = !shakeLeft || over;
+    var s = $("shake"); s.textContent = shakeLeft ? "Shake " + shakeLeft : "Shaken"; s.disabled = !shakeLeft || (over && !limbo);
     $("tbar").hidden = !NEW && !on && !OUT;
     cv.classList.toggle("arm", !!arm);
   }
   // ---------- first-time unlocks: a fact card and the chain row lights up ----------
   var CKEY = "mrg-coll-" + (NORMIE ? "sea" : "med"), coll = load(CKEY, {}), factQ = [], factOn = false, factT;
   function ck(lv) { return lv === WILD ? "w" : lv === CURE ? "c" : String(lv); }
-  function chainRow() { $("chain").innerHTML = O.map(function (o, i) { return '<span id="mrg-c' + i + '" class="' + (coll[i] ? "" : "dim") + '" title="' + o.n + (coll[i] ? "" : " (not made yet)") + '">' + pic(i, 27) + "</span>" + (i < O.length - 1 ? "<i>›</i>" : ""); }).join(""); }
+  function chainRow() { $("chain").classList.toggle("ep", EPIC); $("chain").innerHTML = O.map(function (o, i) { var got = EPIC ? epicSeen && epicSeen[i] : coll[i]; return '<span id="mrg-c' + i + '" class="' + (got ? "" : "dim") + '" title="' + o.n + (got ? "" : " (not made yet)") + '">' + pic(i, EPIC ? 18 : 27) + "</span>" + (i < O.length - 1 ? "<i>›</i>" : ""); }).join(""); }
   chainRow();
   function collect(lv) {
+    if (EPIC) { if (epicSeen[lv] || lv >= O.length) return; epicSeen[lv] = 1; var e0 = $("c" + lv); if (e0) e0.classList.remove("dim"); factQ.push(lv); if (!factOn) nextFact(); return; }
     var k = ck(lv); if (coll[k]) return;
     coll[k] = 1; put(CKEY, coll);
     var c = $("c" + lv); if (c) { c.classList.remove("dim"); c.title = info(lv).n; if (!quiet()) { c.classList.remove("lit"); void c.offsetWidth; c.classList.add("lit"); } }
@@ -1093,7 +1138,7 @@
   function factOnce(k, obj) { if (coll[k]) return; coll[k] = 1; put(CKEY, coll); factQ.push(obj || k); if (!factOn) nextFact(); } // once per device
   $("fact").addEventListener("pointerdown", function (e) { e.stopPropagation(); e.preventDefault(); nextFact(); });
   // ---------- power-ups: scalpel (Normie: net) and shake ----------
-  $("cut").onclick = function () { if (!cuts || over) return; arm = arm === "cut" ? false : "cut"; if (arm) { toast(K.TOOL.hint); factQ = []; nextFact(); } tbarUI(); this.blur(); };
+  $("cut").onclick = function () { if (!cuts || (over && !limbo)) return; arm = arm === "cut" ? false : "cut"; if (arm) { toast(K.TOOL.hint); factQ = []; nextFact(); } tbarUI(); this.blur(); };
   $("rx").onclick = function () { if (!RX || over || (!doses && arm !== "rx")) return; arm = arm === "rx" ? false : "rx"; if (arm) { toast(RXK.ready); factQ = []; nextFact(); } tbarUI(); this.blur(); };
   $("shake").onclick = function () { doShake(); this.blur(); };
   $("wards").hidden = !featUI(); $("wards").onclick = function () { openWards(); this.blur(); }; // 27 Nov 2026: ward rounds one tap away
@@ -1105,16 +1150,17 @@
     C.remove(engine.world, hit); cuts--; arm = false; poof(hit.position.x, hit.position.y, info(hit.lv).r);
     sfx("snip"); buzz(12); tbarUI(); hud(); return true;
   }
-  function doShake() {
-    if (!shakeLeft || over || !engine) return;
-    shakeLeft = 0; var now = performance.now();
+  function doShake(bump) {
+    if (!engine || (over && !limbo)) return;
+    if (bump) { if (bumpUsed) return; bumpUsed = true; } else { if (!shakeLeft) return; shakeLeft--; }
+    var now = performance.now(), P = bump ? 3.2 : 1; // the Bump: a super shake, several times harder, once, only in the last-ditch window
     pieces().forEach(function (o) {
-      var k = 1 / Math.sqrt(1 + (o.lv < O.length ? o.lv : 0) * 0.3);
-      Bd.setVelocity(o, { x: o.velocity.x + (srnd() - 0.5) * 7 * k, y: o.velocity.y - (2.5 + srnd() * 3) * k });
+      var k = 1 / Math.sqrt(1 + (o.lv < O.length ? TIER(o.lv) : 0) * 0.3);
+      Bd.setVelocity(o, { x: o.velocity.x + (srnd() - 0.5) * 7 * k * P, y: o.velocity.y - (2.5 + srnd() * 3) * k * P });
       Bd.setAngularVelocity(o, o.angularVelocity + (srnd() - 0.5) * 0.1);
       o.fresh = now; o.overT = 0;
     });
-    shakeBoard(2); sfx("rumble"); buzz([20, 30, 20]); tbarUI();
+    shakeBoard(2); sfx("rumble"); if (bump) { sfx("big"); buzz([60, 40, 60, 40, 90]); } else buzz([20, 30, 20]); tbarUI(); lastUI();
   }
 
   // ---------- weekly features: runtime ----------
@@ -1159,7 +1205,7 @@
     { n: ["Dental clinic", "Sunken chest"], lv: 8, dl: 60, box: true, mut: "narrow", find: "tooth", d: ["Every organ is in a specimen jar, and the chair is narrow. Make Lungs.", "Crates in a narrow gap. Make a whale shark."] },
     { n: ["ENT", "Echo cave"], lv: 8, dl: 60, flip: true, mut: "gust", find: "ear", d: ["Upside down AND windy: your balance is shot. Make Lungs.", "Topsy-turvy and windy."] },
     { n: ["Burns unit", "Sunburn beach"], lv: 8, time: 150, mut: "acid", find: "skin", d: ["Patients keep arriving. Make Lungs before the clock runs out.", "Make a whale shark before the clock runs out."] },
-    { n: ["Patient zero", "Kraken’s throne"], boss: 38, st: 3, dl: 100, abx: 5, kids: 6, eat: 3, mut: ["quake", "heavy"], find: "pancreas", d: ["The finale for now. The superbug starts as CRE, on a shaky, heavy ward, with six babies. Keep antibiotics away and vaccinate hard.", "The kraken king’s throne. Shaky, heavy, six babies."] },
+    { n: ["Code yellow", "Code yellow"], epic: 30, lv: O.length - 1, find: "pancreas", d: ["A mini Epic: the 11 organs plus a third of the secret organs, all by real size, and the bugs from wards 1-29 in waves. Make a Brain.", "A mini Epic."] },
     // 30 Nov 2026: wards 31-40. A boss every 3 wards (33, 36, 39), plus a pandemic finale at 40. Secret organs every other ward.
     { n: ["Endoscopy suite", "Narrow reef"], lv: 8, dl: 60, mut: "narrow", find: "oesophagus", d: ["A camera down the oesophagus: everything’s squeezed into a narrow tube. Make Lungs.", "A narrow reef."] },
     { n: ["Rheumatology", "Crab corner"], lv: 9, dl: 70, mut: "slippery", find: "bigtoe", d: ["Joints are slippery today. Make a Liver.", "Slippery rocks. Make a whale."] },
@@ -1170,7 +1216,18 @@
     { n: ["Small bowel", "Eel garden"], lv: 9, dl: 70, flip: true, find: "jejunum", d: ["Upside down: brains are small and microbes are big. Make a Liver.", "Topsy-turvy. Make a whale."] },
     { n: ["ICU", "Deep trench"], lv: 9, time: 180, mut: "quake", find: "adrenal", d: ["Everything shakes and the clock’s running. Make a Liver in 3 minutes.", "Shaky and timed."] },
     { n: ["Ebola unit", "Storm surge"], boss: 34, st: 0, vil: "ebola", shape: "ebola", bn: "Ebola", noAbx: true, morph: true, morphTxt: "NEW FILOVIRUS: ", cure: ["Antibodies", "💉", "Antibody treatment! Two Ebola antibody medicines cut deaths in trials. The Ebola vaccine also exists.", "an antibody treatment"], dl: 85, kids: 5, eat: 2, mut: ["gust", "heavy"], d: ["Full protective gear. Ebola spreads through body fluids; antibiotics are useless. Earn antibody treatments and pop every baby.", "A stormy surge with lots of babies."] },
-    { n: ["Pandemic", "Kraken tide"], boss: 36, st: 0, vil: "swineflu", shape: "virus", bn: "swine flu", noAbx: true, morph: true, morphTxt: "IT SPREAD: ", cure: ["Flu vaccine", "💉", "Vaccinated! Today’s yearly flu vaccine covers the H1N1 strain descended from 2009.", "a flu vaccine"], dl: 90, kids: 6, eat: 3, mut: ["quake", "slippery"], d: ["2009 all over again: H1N1 swine flu. Shaky, slippery, six babies. Vaccinate, pop and merge.", "The great kraken tide."] }
+    { n: ["Code orange", "Code orange"], epic: 40, lv: O.length - 1, d: ["A bigger Epic: the 11 organs plus two thirds of the secret organs, and every bug from wards 1-39 in waves. Make a Brain.", "A bigger Epic."] },
+    // 2 Dec 2026: wards 41-49, bosses at 42, 45 and 48, and Epic at 50 (unlocked once every secret organ is found)
+    { n: ["Physio gym", "Bouncy bay"], lv: 9, dl: 70, mut: ["bouncy", "narrow"], d: ["Bouncy AND narrow: every organ springs about in a tight gym. Make a Liver.", "Bouncy and narrow."] },
+    { n: ["Measles outbreak", "Red tide"], boss: 30, st: 0, vil: "measles", shape: "virus", bn: "measles", noAbx: true, morph: true, morphTxt: "IT SPREAD: ", cure: ["MMR vaccine", "💉", "Vaccinated! Two doses of MMR are about 97% effective against measles.", "an MMR vaccine"], dl: 80, kids: 5, eat: 2, mut: "gust", d: ["Measles is back where vaccination rates dropped. It’s a virus, so no antibiotics fall. Earn MMR vaccines and pop every baby.", "A red tide with lots of babies."] },
+    { n: ["Stoma clinic", "Eel channel"], lv: 9, dl: 70, mut: ["flow", "slippery"], find: "ileum", d: ["Everything slides along the bowel. Make a Liver.", "A slippery current."] },
+    { n: ["Sleep lab", "Night reef"], lv: 9, dl: 70, mut: ["lights", "gust"], d: ["Lights out, and the wind keeps blowing. Make a Liver.", "Dark and windy."] },
+    { n: ["Candida auris", "Mould cove"], boss: 30, st: 1, vil: "fungus", bn: "Candida auris", cure: ["Antifungal", "🍄", "Antifungal! Echinocandins are usually the first choice for Candida auris.", "an antifungal"], dl: 80, abx: 6, kids: 4, eat: 2, mut: "water", find: "larynx", d: ["A drug-resistant yeast is spreading through the hospital. Antibiotics still fall, and each near it FEEDS it. Keep them away and earn antifungals.", "A mouldy kraken. Keep sponges away."] },
+    { n: ["Neurology", "Tiny abyss"], lv: 10, dl: 90, mini: true, mut: "slippery", d: ["Tiny patients, slippery floor. Make a whole Brain.", "Tiny and slippery. Make the biggest one."] },
+    { n: ["Respiratory", "Bubble trench"], lv: 9, dl: 70, mut: ["water", "gust"], find: "diaphragm", d: ["Deep breaths: everything floats and the air keeps moving. Make a Liver.", "Floaty and windy."] },
+    { n: ["TB clinic", "Fog bank"], boss: 34, st: 0, vil: "tb", shape: "anthrax", bn: "TB", abxGood: true, morph: true, morphTxt: "RESISTANCE: ", cure: ["BCG vaccine", "💉", "BCG! The TB vaccine protects young children best against severe TB.", "a BCG vaccine"], dl: 85, abx: 5, kids: 4, eat: 2, mut: "heavy", d: ["Tuberculosis, a bacterium antibiotics DO treat, if the course is finished. Land antibiotics on it, earn BCG, and pop the babies before it turns MDR.", "A heavy fog. Sponges help this time."] },
+    { n: ["Orthopaedics", "Wreck yard"], lv: 9, dl: 70, box: true, mut: "heavy", find: "tendon", d: ["Every organ in a specimen jar, and everything is heavy. Make a Liver.", "Heavy crates."] },
+    { n: ["Epic", "Epic"], epic: 50, lv: O.length - 1, d: ["Every organ in the body, from microbe to brain, all secret organs included, and every bug in the game. Drops climb the chain as you do; bugs arrive in waves. Make a Brain.", "Everything at once."] }
   ];
   var WARDKEY = "mrg-wards-" + (NORMIE ? "sea" : "med"), SETKEY = "mrg-set-" + (NORMIE ? "sea" : "med"), WARD = null, BOSS = null, wardWon = false;
   function wardsCleared() { return load(WARDKEY, { n: 0 }).n || 0; }
@@ -1179,6 +1236,7 @@
   function setsOwned() { var c = wardsCleared(), o = {}; WARDS.forEach(function (w, i) { if (w.set && i < c) o[w.set] = 1; }); ["xmas", "hall", "easter"].forEach(function (k) { if (coll["s-" + k]) o[k] = 1; }); return o; }
   function chosenSet() { var s0 = load(SETKEY, ""); return s0 && setsOwned()[s0] ? s0 : ""; }
   function wardTwist(w) {
+    if (w.epic && !w.boss) return "🧬 " + O.length + " pieces by real size, smallest first: Brain biggest, then Lungs, then Heart. 🦠 A new bug every few drops, each one different. 🫧 Tiny leftovers float away.";
     var L = NORMIE ? 1 : 0, t = [].concat(w.mut || []).map(mutById).filter(Boolean).map(function (m) { return m.e + " " + m.n[L] + ": " + m.d[L]; });
     if (w.sp && SPEC[w.sp]) t.push(SPEC[w.sp].e + " " + SPEC[w.sp].short + ": " + SPEC[w.sp].line);
     if (w.flip) t.push(NORMIE ? "🙃 Topsy-turvy: plankton are huge and whales are tiny." : "🙃 Upside down: microbes are huge and the brain is tiny.");
@@ -1190,7 +1248,7 @@
     if (w.kids) t.push(NORMIE ? "🐙 The kraken grabs touching creatures, and baby krakens grab smaller ones. Merge next to a grabbed creature to save it, or next to a baby to pop it." : "🦠 The " + BN(w) + " infects touching organs, and baby bugs eat the smallest organs, growing with each one. Merge next to an infected organ to save it, or next to a baby to pop it.");
     return t.join(" ");
   }
-  function wardGoal(w) { return (w.boss ? (NORMIE ? "Beat the kraken" : "Beat the " + BN(w)) : "Make " + aName(w.lv)) + (w.time ? " in " + (w.time / 60) + " minutes" : w.dl ? " in " + w.dl + " drops" : ""); }
+  function wardGoal(w) { if (w.epic) return "Make a Brain while every bug attacks"; return (w.boss ? (NORMIE ? "Beat the kraken" : "Beat the " + BN(w)) : "Make " + aName(w.lv)) + (w.time ? " in " + (w.time / 60) + " minutes" : w.dl ? " in " + w.dl + " drops" : ""); }
   function timeLeft() { return WARD !== null && WARDS[WARD].time ? Math.max(0, WARDS[WARD].time - Math.floor(steps / 60)) : -1; }
   var lastTL = -1, outOfTime = false;
   function timeTick() {
@@ -1458,7 +1516,7 @@
     if (g.id === "inf3") return infCleared >= 3;
     if (g.id === "mix4") return mixN >= 4;
     if (g.id === "nocut") return fin && cuts >= 3;
-    if (g.id === "noshake") return fin && shakeLeft > 0;
+    if (g.id === "noshake") return fin && shakeLeft === SHAKES;
     return false;
   }
   function goalTick(fin) {
@@ -1484,6 +1542,8 @@
   // ---------- hidden finds (from 16 Nov 2026): bonus sparkles, own PRNG (hrnd), never scored ----------
   function hidOn() { return goalsOn(day) && !over; }
   function hidFound(id) { return !!coll["h-" + id]; }
+  function hidN() { return HID.filter(function (h) { return hidFound(h.id); }).length; }
+  function hidAll() { return hidN() === HID.length; }
   function hidDef(id) { for (var i = 0; i < HID.length; i++) if (HID[i].id === id) return HID[i]; return null; }
   function hidSpawn(id, x, y, force) {
     if (!force && (!hidOn() || hidFound(id) || hidRun.sp[id] && id !== "testicle")) return false;
@@ -1492,7 +1552,7 @@
     sfx("chime"); return true;
   }
   function hidMerge(x, y, n) { // per-merge chances, all from hrnd so the same day plays the same for everyone
-    if (!hidOn()) return;
+    if (!hidOn() || EPIC) return;
     var h = hrnd(), h2 = hrnd(), h3 = hrnd(), hr = new Date().getHours(), dark = document.documentElement.getAttribute("data-theme") === "dark";
     if (steps < 3600 && h < 0.03) hidSpawn("thymus", x, y);
     if ((hr >= 21 || hr < 5 || dark) && h2 < 0.02) hidSpawn("pineal", x, y);
@@ -1505,7 +1565,7 @@
     }
   }
   function wardFind(x, y, n) { // 29 Nov 2026: each ward from 21 hides a secret organ; make a Kidney or bigger to reveal it
-    if (NORMIE || WARD === null || over) return; var w = WARDS[WARD]; if (!w.find || hidFound(w.find) || n < 4 || n >= O.length || !hidDef(w.find)) return;
+    if (NORMIE || WARD === null || over) return; var w = WARDS[WARD]; if (!w.find || hidFound(w.find) || TIER(n) < 4 || n >= O.length || !hidDef(w.find)) return;
     if (hidSpawn(w.find, x, y, true) && !w.findT) { w.findT = 1; toast("🔍 A secret organ appeared! Grab it before it fades."); }
   }
   function hidTick() { // time and drop based triggers
@@ -1562,7 +1622,7 @@
     burst(s.cx || s.x, s.cy || s.y, 6); sfx("target"); buzz([15, 25, 15]);
     if (s.id === "testicle" && !hidFound("testicle")) { hidRun.tc++; if (hidRun.tc < 2) { toast(NORMIE ? "🎲 One die! It needs its partner…" : "✨ One down. They always come as a pair…"); return; } }
     if (hidFound(s.id)) return;
-    coll["h-" + s.id] = 1; put(CKEY, coll);
+    coll["h-" + s.id] = 1; put(CKEY, coll); skinsUI();
     toast("🎉 " + K.HIDW + " found: " + d.n + "! It’s in your Collection.");
     if (HID.every(function (h) { return hidFound(h.id); }) && !coll.full) { coll.full = 1; put(CKEY, coll); setTimeout(function () { toastBig("🏅 " + K.FULL.n + "!"); toast("🏅 " + K.FULL.n + " unlocked! " + K.FULL.d); }, 2400); }
   }
@@ -1649,6 +1709,16 @@
   var BSTAGE = BSUP;
   // 29 Nov 2026: other villains for wards 21-30. Antibiotics don't work on viruses or parasites (none fall); they feed fungi.
   var VIL = {
+    measles: [ // 2 Dec 2026
+      { n: "Measles", c: "#E5735A", f: "Measles: one of the most contagious viruses known. One case can infect 12 to 18 people who aren’t immune." },
+      { n: "Measles rash", c: "#C9503E", f: "The rash starts on the face and spreads down. Measles can also wipe the immune memory of past infections: immune amnesia." },
+      { n: "Measles pneumonia", c: "#933226", f: "Pneumonia is the most common cause of measles deaths in children. Two doses of MMR are about 97% effective." }
+    ],
+    tb: [
+      { n: "TB", c: "#C7A97A", f: "Tuberculosis spreads through the air when people with lung TB cough. About a quarter of the world’s people carry it, mostly asleep (latent TB)." },
+      { n: "MDR-TB", c: "#A3814E", f: "Multidrug-resistant TB no longer responds to isoniazid and rifampicin, the two key TB drugs." },
+      { n: "XDR-TB", c: "#6E5430", f: "Extensively drug-resistant TB resists even more drugs. Newer all-oral regimens of about 6 months now cure most drug-resistant TB." }
+    ],
     virus: [
       { n: "Flu virus", c: "#4FA3D9", f: "Influenza: antibiotics do nothing to viruses, so none fall here. Vaccines are your weapon." },
       { n: "Drifted flu", c: "#2F7FC1", f: "Antigenic drift: small mutations every season. It’s why the flu vaccine is updated each year." },
@@ -1686,6 +1756,34 @@
     ]
   };
   function BN(w) { w = w || (WARD !== null ? WARDS[WARD] : null); return w && w.bn && !NORMIE ? w.bn : "superbug"; }
+  // ---------- Epic (2 Dec 2026): every bug in the game takes a turn, in a random order, one wave at a time ----------
+  var EPW = [], epicN = 0, epicAt = 12, epicSeen = {}, epicT = 0, EPK = ["vil", "shape", "bn", "noAbx", "abxGood", "morph", "morphTxt", "cure", "abx", "kids", "eat", "st", "say"];
+  var EPX = [ // the old ward 30 and 40 bosses, now waves
+    { at: 30, boss: 38, st: 3, abx: 5, kids: 6, eat: 3, d: ["Patient zero: the superbug as CRE. Keep antibiotics away and vaccinate hard."] },
+    { at: 40, boss: 36, st: 0, vil: "swineflu", shape: "virus", bn: "swine flu", noAbx: true, morph: true, morphTxt: "IT SPREAD: ", cure: ["Flu vaccine", "💉", "Vaccinated! Today’s yearly flu vaccine covers the H1N1 strain descended from 2009.", "a flu vaccine"], kids: 6, eat: 3, d: ["2009 all over again: H1N1 swine flu. Vaccinate, pop and merge."] }];
+  function epicWaves() {
+    var seen = {}, out = [], me = WARD === null ? WARDS.length : WARD;
+    WARDS.slice(0, me).concat(EPX.filter(function (x) { return x.at <= EPIC; })).forEach(function (w) { if (!w.boss || w.epic) return; var k = (w.vil || "sup") + "|" + (w.bn || ""); if (seen[k]) return; seen[k] = 1;
+      var o = {}; EPK.forEach(function (p) { if (w[p] !== undefined) o[p] = w[p]; }); o.say = w.d ? w.d[0] : ""; o.kids = Math.max(3, Math.min(5, o.kids || 3)); if (!o.vil && !o.noAbx) o.abx = 6; out.push(o); });
+    for (var i = out.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = out[i]; out[i] = out[j]; out[j] = t; }
+    return out;
+  }
+  function epicTick() { // called after each drop: the next bug arrives once the last one is beaten and enough drops have passed
+    if (!EPIC || WARD === null || over || (BOSS && !BOSS.dead) || drops < epicAt || !EPW.length) return;
+    var d = EPW[epicN % EPW.length], w = WARDS[WARD], lap = Math.floor(epicN / EPW.length), st = Math.min(2, (d.st || 0) + lap);
+    EPK.forEach(function (p) { delete w[p]; }); Object.keys(d).forEach(function (p) { w[p] = d[p]; }); w.st = st;
+    BSTAGE = (d.vil && VIL[d.vil]) || BSUP; VAX.n = d.cure ? d.cure[0] : VAX0.n; VAX.e = d.cure ? d.cure[1] : VAX0.e;
+    var hp = 12 + 3 * epicN; epicN++;
+    // keep the bottom middle clear for it: anything sitting there gets a gentle lift
+    var r = BOSS_R + 10 * Math.min(st, 3); pieces().forEach(function (q) { if (Math.abs(q.position.x - W / 2) < r + rad(q) && q.position.y > H - 2 * r - rad(q)) Bd.setVelocity(q, { x: (q.position.x < W / 2 ? -1 : 1) * 3, y: -7 }); });
+    BOSS = null; bossMake(hp, st); shakeBoard(2); sfx("germ"); buzz([40, 30, 40]);
+    toastBig("WAVE " + epicN + ": " + BSTAGE[st].n.toUpperCase());
+    setTimeout(function () { if (!over) toast(d.say || BSTAGE[st].f); }, 1600); hud(); wardNote();
+  }
+  function epicCleared() {
+    epicAt = drops + 10; var pts = 250 * epicN; score += pts; TL.merge += pts; floatTxt(W / 2, H / 2 + 30, "Wave " + epicN + " cleared +" + fmt(pts)); hud();
+    setTimeout(function () { if (!over) toast("Wave " + epicN + " beaten! The next bug arrives in 10 drops."); }, 1200);
+  }
   var B_SWAY = 40;
   // 28 Nov 2026: antibiotics fall from the sky at random spots (the player no longer drops them), in 3 strengths.
   // Stronger = a wider danger zone around the bug, and last-line drugs evolve it twice. Block them with organs so they land far away.
@@ -1776,7 +1874,7 @@
     floatTxt(b.body.position.x, b.body.position.y - b.r - 14, "💉 −4"); score += 40; TL.cure += 40; burst(b.body.position.x, b.body.position.y, 5); sfx("chime"); hud();
   }
   function vaxEarn(n) { // making a Bladder or bigger in a boss ward earns a vaccine as your next drop (one at a time)
-    if (!BOSS || BOSS.dead || curVax || nxtVax || n < 5 || n >= O.length || (vaxBest && drops - vaxBest < 6)) return; // at most one per 6 drops
+    if (!BOSS || BOSS.dead || curVax || nxtVax || TIER(n) < 5 || n >= O.length || (vaxBest && drops - vaxBest < 6)) return; // at most one per 6 drops
     vaxBest = drops; nxtVax = true; nxt = CURE; hud();
     toast(NORMIE ? "🫧 Calm potion earned! It’s your next drop. Land it on the kraken." : VAX.e + " " + VAX.n + " earned! It’s your next drop. Land it right on the " + BN() + " to knock it back a stage.");
   }
@@ -1791,13 +1889,13 @@
     if (d > reach) return;
     var dir = x < b.body.position.x ? 1 : x > b.body.position.x ? -1 : (Math.random() < 0.5 ? 1 : -1), lim = bossLim(b);
     var pinned = (dir < 0 && b.x0 <= lim[0] + 1) || (dir > 0 && b.x0 >= lim[1] - 1);
-    var dmg = (1 + (n >= 5 ? 1 : 0) + (n >= 8 ? 1 : 0)) * (pinned ? 2 : 1); b.hp = Math.max(0, b.hp - dmg); b.hitT = performance.now();
+    var tn = TIER(n), dmg = (1 + (tn >= 5 ? 1 : 0) + (tn >= 8 ? 1 : 0)) * (pinned ? 2 : 1); b.hp = Math.max(0, b.hp - dmg); b.hitT = performance.now();
     b.x0 = Math.max(lim[0], Math.min(lim[1], b.x0 + dir * 24)); // shoved away from the merge
     floatTxt(b.body.position.x, b.body.position.y - b.r - 10, (pinned ? "Pinned! " : "") + "−" + dmg); shakeBoard(1); sfx("pop", 6); buzz(20);
     if (b.hp <= 0) {
       kidsClear(); b.dead = true; C.remove(engine.world, b.body); poof(b.body.position.x, b.body.position.y, b.r); confetti(); sfx("big");
       var pts = 50 * b.max + (b.st > (WARDS[WARD].st || 0) ? 0 : 200); score += pts; TL.merge += pts; floatTxt(W / 2, H / 2, "+" + pts); hud();
-      toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); setTimeout(wardWin, 900);
+      toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); if (EPIC) epicCleared(); else setTimeout(wardWin, 900);
     } else {
       var vk0 = vilKind();
       if ((vk0 === "virus" || vk0 === "parasite" || WARDS[WARD].morph) && b.st < 2 && b.hp <= b.max * (b.st ? 1 / 3 : 2 / 3)) { // 29 Nov 2026: a new form, not a stronger one
@@ -1866,7 +1964,7 @@
   }
   // 29 Nov 2026 (owner): baby bugs EAT on contact, smallest first. A new baby can eat only the smallest organ; each meal
   // grows it so it can also eat the next size up (up to Bladder-sized organs). Merging next to a baby still pops it.
-  var KID_TOP = 5; // the biggest size step a baby can reach (Bladder)
+  var KID_TOP = EPIC ? 14 : 5; // the biggest size step a baby can reach (Bladder)
   function kidSizes() { var a = O.map(function (o) { return o.r; }).sort(function (x, y) { return x - y; }); return a; }
   function kidR(n) { var a = kidSizes(); return Math.max(KID_R, a[Math.min(n, a.length - 1)] + 2); }
   function kidInfect(b) { // (name kept) babies eat touching organs no bigger than their current size step
@@ -2138,12 +2236,26 @@
   function wardLose() {
     over = true; arm = false; tbarUI(); sfx("over"); var i = WARD; limbo = performance.now() + 25000;
     $("over").innerHTML = '<div class="ovcard"><b>Ward ' + (i + 1) + " not cleared</b><span>" + (outOfTime ? "Out of time. " : outOfDrops ? "Out of drops. " : "") + esc(wardGoal(WARDS[i])) + " · " + fmt(score) + " points</span>" +
-      '<div class="ovbtns"><button class="btn solid" type="button" id="mrg-wagain">Try again</button><button class="btn" type="button" id="mrg-wall">All wards</button><a class="btn mrg-home" href="/">🏠 Home</a></div><span class="ovnote mir-wait">🤞 The pieces are still settling. A miracle could still happen…</span><span class="ovnote">Ward rounds never touch your daily run</span></div>';
+      '<div class="ovbtns"><button class="btn solid" type="button" id="mrg-wagain">Try again</button><button class="btn" type="button" id="mrg-wall">All wards</button><a class="btn mrg-home" href="/">🏠 Home</a></div><span class="ovnote mir-wait">🤞 The pieces are still settling. A miracle could still happen…</span><div class="ovbtns mrg-last" id="mrg-last"></div><span class="ovnote">Ward rounds never touch your daily run</span></div>';
     $("over").hidden = false;
     $("wagain").onclick = function () { startWard(i); };
-    $("wall").onclick = openWards;
+    $("wall").onclick = openWards; lastUI();
   }
+  var EPHOME = "/mergeon/" + (DEBUG ? "?debug=1" : "");
+  function lastUI() { // 2 Dec 2026 (owner): last-ditch tools on the loss card, for the 25 s the board keeps moving
+    var el = $("last"); if (!el) return;
+    if (!limbo || !NEW) { el.innerHTML = ""; return; }
+    el.innerHTML = '<button type="button" class="btn" id="mrg-lshake"' + (shakeLeft ? "" : " disabled") + ">🫨 Shake " + shakeLeft + "</button>" +
+      '<button type="button" class="btn" id="mrg-lcut"' + (cuts ? "" : " disabled") + ">" + K.TOOL.e + " " + cuts + "</button>" +
+      '<button type="button" class="btn solid" id="mrg-lbump"' + (bumpUsed ? " disabled" : "") + ">💥 Bump</button>";
+    $("lshake").onclick = function () { doShake(); };
+    $("lbump").onclick = function () { doShake(true); toastBig("BUMP!"); };
+    $("lcut").onclick = function () { if (!cuts) return; $("over").hidden = true; arm = "cut"; tbarUI(); toast(K.TOOL.hint); lastCut = setInterval(function () { if (arm !== "cut" || !limbo) { clearInterval(lastCut); if (!wardWon) { $("over").hidden = false; arm = false; tbarUI(); lastUI(); } } }, 200); };
+  }
+  var lastCut = null;
   function startWard(i) {
+    if (WARDS[i].epic && WARDS[i].epic !== EPIC) { location.href = "/mergeon/?epic=" + WARDS[i].epic + (DEBUG ? "&debug=1" : ""); return; }
+    if (EPIC && !WARDS[i].epic) { location.href = "/mergeon/?w=" + (i + 1) + (DEBUG ? "&debug=1" : ""); return; }
     clearInterval(WT); WARD = i; ZEN = false; outOfTime = false; lastTL = -1; newRun(true); $("result").hidden = true;
     var w = WARDS[i], tw = wardTwist(w), d0 = w.d ? w.d[NORMIE ? 1 : 0] : "";
     toast("Ward " + (i + 1) + ": " + wn(w) + " · " + wardGoal(w));
@@ -2156,6 +2268,7 @@
     return o;
   }
   function startZen() { // 28 Nov 2026: no line, no score, no twists; just merging and facts
+    if (EPIC) { location.href = EPHOME; return; }
     clearInterval(WT); WARD = null; ZEN = true; newRun(true); $("result").hidden = true;
     $("mode").innerHTML = "🧘 Zen mode: no line, no score. Just merge and learn. <button type=\"button\" class=\"lnk\" id=\"mrg-zen-x\">Back to today’s run</button>";
     $("zen-x").onclick = function () { show(day); };
@@ -2164,10 +2277,10 @@
   function openWards() {
     var c = wardsCleared();
     var rows = WARDS.map(function (w, i) {
-      var lock = i > c, done = i < c;
+      var lock = i > c, done = i < c, eh = w.epic === 50 && !hidAll(); if (eh && !DEBUG) lock = true;
       var sn = starsOf(i);
       return '<button type="button" class="mrg-mm-btn mrg-ward' + (lock ? " locked" : "") + '" data-w="' + i + '"' + (lock ? " disabled" : "") + ">" + (done ? "✅" : lock ? "🔒" : w.boss ? "👾" : "▶️") + " " + (i + 1) + ". " + esc(wn(w)) + (done || sn ? ' <span class="wst">' + starTxt(sn) + "</span>" : "") +
-        '<small>' + esc(wardGoal(w)) + (w.set ? " · unlocks a set" : "") + "</small></button>";
+        '<small>' + esc(wardGoal(w)) + (w.set ? " · unlocks a set" : "") + (eh ? " · find all " + HID.length + " secret organs to unlock (" + hidN() + "/" + HID.length + ")" : "") + "</small></button>";
     }).join("");
     var o = overlay("mrg-wards-ov", '<div class="mrg-help-card mrg-mm" role="dialog" aria-modal="true" aria-labelledby="mrg-ws-h"><h2 id="mrg-ws-h">🏥 ' + (NORMIE ? "Dive sites" : "Ward rounds") + "</h2>" +
       '<p class="mrg-mm-note">' + WARDS.length + " wards, each with a goal and a twist. Clear one to open the next. Boss wards are marked 👾. From ward 21, each ward hides a secret organ. Earn up to 3 stars by finishing with drops (or time) to spare. Practice runs only: your daily is never touched." + (function () { var t = 0; WARDS.forEach(function (w, j) { t += starsOf(j); }); return t ? " <b>" + t + "/" + WARDS.length * 3 + " ★</b>" : ""; })() + "</p>" + rows +
@@ -2186,7 +2299,14 @@
       h += '<button type="button" class="sk' + (cur0 === k ? " on" : "") + (lock ? " lk" : "") + '" data-sk="' + k + '"' + (lock ? ' title="Clear ward ' + SKIN_UNL[k] + ' to unlock"' : "") + ">" + (lock ? "🔒" : K.SKIN[k].e) + " " + L[k] + "</button>";
     });
     if (!NORMIE) h += '<button type="button" class="sk' + (OCEAN ? " on" : "") + '" data-sk="ocean">🌊 Ocean</button>';
+    if (!NORMIE && featUI()) { // 2 Dec 2026 (owner): secret organ collection under the skins, with icons
+      h += '<div class="sk-sec"><button type="button" class="sk-lab sk-book" data-hbook>Secret organs ' + hidN() + "/" + HID.length + " ›</button><span class=\"sk-ic\">" +
+        HID.map(function (q) { var got = hidFound(q.id); return '<button type="button" class="sk-h' + (got ? "" : " no") + '" data-h="' + q.id + '" aria-label="' + esc(got ? q.n : "Not found yet") + '" title="' + esc(got ? q.n : "Not found yet") + '">' +
+          (got ? '<img src="data:image/svg+xml,' + encodeURIComponent(q.art) + '" width="26" height="26" alt="">' : "?") + "</button>"; }).join("") + "</span></div>";
+    }
     el.innerHTML = h;
+    var hb = el.querySelector("[data-hbook]"); if (hb) hb.onclick = function () { openBook(); };
+    Array.prototype.forEach.call(el.querySelectorAll("[data-h]"), function (b) { b.onclick = function () { var q = hidDef(b.getAttribute("data-h")); if (!q) return; toast(hidFound(q.id) ? "🔍 " + q.n + ": " + q.fact : "🔒 Clue: " + q.clue); }; });
     Array.prototype.forEach.call(el.querySelectorAll("[data-sk]"), function (b) {
       b.onclick = function () {
         var k = b.getAttribute("data-sk");
@@ -2498,7 +2618,7 @@
   var pokeSeen = {};
   function poke(q, n) {
     if (n !== 3) { floatTxt(q.position.x, q.position.y - rad(q) - 4, n === 2 ? "?" : "!"); return; }
-    var p = POKE[q.lv]; if (!p || NORMIE || OCEAN) return;
+    var p = POKE[q.lv]; if (!p || NORMIE || OCEAN || EPIC) return;
     floatTxt(q.position.x, q.position.y - rad(q) - 8, p[0]); sfx(p[1]); buzz(15);
     if (q.lv === 7) setTimeout(function () { if (!q.gone) burst(q.position.x, q.position.y, 1); }, 350);
     if (q.lv === 5) for (var i = 0; i < 6; i++) parts.push({ k: "s", x: q.position.x, y: q.position.y + rad(q) * 0.5, vx: (Math.random() - 0.5) * 1.2, vy: 0.6 + Math.random(), g: 0.08, t: 0, max: 700, c: "#F2D45C", sz: 3.5 });
@@ -2524,7 +2644,7 @@
   cv.addEventListener("pointerdown", function (e) { down = true; aim(e); try { cv.setPointerCapture(e.pointerId); } catch (x) {} });
   cv.addEventListener("pointermove", function (e) { if (!arm) aim(e); });
   cv.addEventListener("pointerup", function (e) {
-    if (arm) { var b = cv.getBoundingClientRect(), ux = (e.clientX - b.left) / scale, uy = (e.clientY - b.top) / scale; if (down && !over) { if (arm === "rx") doseAt(ux, uy); else cutAt(ux, uy); } down = false; return; }
+    if (arm) { var b = cv.getBoundingClientRect(), ux = (e.clientX - b.left) / scale, uy = (e.clientY - b.top) / scale; if (down && (!over || limbo)) { if (arm === "rx") doseAt(ux, uy); else cutAt(ux, uy); } down = false; return; }
     var sb = cv.getBoundingClientRect(); if (down && snack && snackAtPt((e.clientX - sb.left) / scale, (e.clientY - sb.top) / scale)) { down = false; return; }
     if (down && sparks.length && sparkAt((e.clientX - sb.left) / scale, (e.clientY - sb.top) / scale)) { down = false; return; }
     var px = (e.clientX - sb.left) / scale, py = (e.clientY - sb.top) / scale, pq = down && !over ? pieceAt(px, py) : null;
@@ -2613,5 +2733,10 @@
   var vis = new MutationObserver(function () { if (root.offsetParent !== null) size(); });
   var sec = document.getElementById("game"); if (sec) vis.observe(sec, { attributes: true, attributeFilter: ["hidden"] });
   size(); tick(); show(day); lbProbe();
+  if (EPIC) { // 2 Dec 2026: straight into Epic (needs every secret organ; the debug link skips that), and back to normal Mergeon for anything else
+    var EI = EPIC / 10 * 10 - 1; // ward index
+    if (!DEBUG && (wardsCleared() < EI || (EPIC === 50 && !hidAll()))) location.href = EPHOME;
+    else { startWard(EI); show = function () { location.href = EPHOME; }; }
+  } else { var WQ = +((/[?&]w=(\d+)/.exec(location.search) || [])[1] || 0); if (WQ && WQ - 1 <= wardsCleared() && WARDS[WQ - 1]) startWard(WQ - 1); } // back from an Epic: carry on with the next ward
   if (VS !== null) setTimeout(function () { toast("🆚 A friend scored " + fmt(VS) + " on this run. Beat it!"); }, 1400);
 })();
