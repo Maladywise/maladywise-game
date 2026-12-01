@@ -537,7 +537,7 @@
   }
   function roll(prev) { var v = roll1(), n = 0; if (NOREP && prev !== undefined) while (v === prev && n++ < 20) v = roll1(); return v; }
   function newRun(isPractice) {
-    practice = !!isPractice; over = false; score = 0; top = -1; merges = []; canDrop = true; WBCS = []; wbcAt = -1; wbcSeen = {}; bonusDl = 0; snack = null; snackAt = -1;
+    practice = !!isPractice; over = false; score = 0; top = -1; merges = []; canDrop = true; zenT = 0; zenTold = false; WBCS = []; wbcAt = -1; wbcSeen = {}; bonusDl = 0; snack = null; snackAt = -1;
     rnd = mulberry32(isPractice ? (Math.random() * 4294967296) >>> 0 : dayNum(day) * 2654435761 >>> 0);
     NOREP = practice || String(day) >= NEWDAY; NEW = NOREP; OUT = NEW && weekday(day) === 0; FIVE = practice || String(day) >= FIVEDAY; BIG = practice || String(day) >= BIGDAY; finished = false;
     O.forEach(function (q, i) { if (q.r0 === undefined) q.r0 = q.r; q.r = BIG && i >= 4 ? Math.round(q.r0 * BIGK) : q.r0; });
@@ -792,8 +792,20 @@
     if (n && !infN && wasInf) { score += 50; TL.cure += 50; toast(OUTK.clear); hud(); } else toast(n ? OUTK.cure : OUTK.wasted);
     sfx(n ? "chime" : "snip");
   }
+  // 2 Dec 2026 (owner): zen has no line, but the pile mustn't squeeze up past the top forever. When settled pieces sit above
+  // the line for 2 s, the smallest of them gently pops (no score), so zen can carry on as long as you like.
+  var zenT = 0, zenTold = false;
+  function zenTidy(now) {
+    var hi = pieces().filter(function (q) { return !q.gone && q.lv !== CURE && !(q.fresh && now - q.fresh < 1500) && q.position.y - rad(q) < LINE; });
+    if (!hi.length) { zenT = 0; return; }
+    if (!zenT) { zenT = now; return; }
+    if (now - zenT < 2000) return;
+    hi.sort(function (a, b) { return rad(a) - rad(b); }); var q = hi[0];
+    q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q)); sfx("pop"); zenT = now - 1600; // next pop in 0.4 s if still crowded
+    if (!zenTold) { zenTold = true; toast("🧘 Board full: the smallest pieces at the top float away so you can keep going."); }
+  }
   function checkOver(now) {
-    if (ZEN) return 0;
+    if (ZEN) { zenTidy(now); return 0; }
     var bodies = C.allBodies(engine.world), danger = 0;
     for (var i = 0; i < bodies.length; i++) {
       var o = bodies[i]; if (o.lv === undefined || o.gone) continue;
@@ -2222,7 +2234,8 @@
     var ov = $("over"), rq = K.REACT[top >= 8 ? 2 : top >= 6 ? 1 : 0];
     ov.innerHTML = '<div class="ovcard">' + (best ? '<p class="best">🏆 Best ever!</p>' : "") +
       '<div class="react">' + pic(top >= 0 ? top : 0, 56) + '<span class="bub">' + esc(pick(rq)) + "</span></div>" +
-      "<b>" + (finished ? (NORMIE ? "🐋 Whale of a run!" : "🎉 Discharged!") + "</b><span>Top piece made: +" + fmt(FIN_BONUS) + " bonus</span><span>" : "Game over</b><span>") + fmt(score) + " points · " + (top >= 0 ? pic(top, 22) + " " + O[top].n : "") + "</span>" +
+      (ZEN ? "<b>🧘 Zen complete</b><span>You made " + (top >= 0 ? pic(top, 22) + " " + O[top].n : "something lovely") + ". No score, no rush.</span>" : // 2 Dec 2026: zen shows no points
+      "<b>" + (finished ? (NORMIE ? "🐋 Whale of a run!" : "🎉 Discharged!") + "</b><span>Top piece made: +" + fmt(FIN_BONUS) + " bonus</span><span>" : "Game over</b><span>") + fmt(score) + " points · " + (top >= 0 ? pic(top, 22) + " " + O[top].n : "") + "</span>") +
       (OUT ? "<span>" + OUTK.cleared + ": " + infCleared + (RX ? " (" + RXK.resWord + ": " + resCleared + ")" : "") + "</span>" : "") +
       (DRAIN && (OUT || drained) ? "<span>" + (NORMIE ? "Points lost to oil" : "Points lost to infection") + ": " + fmt(drained) + "</span>" : "") +
       '<div class="ovbtns"><button class="btn solid" type="button" id="mrg-ovagain">Play again</button><button class="btn" type="button" id="mrg-ovres">' + (practice ? "Results" : "Share result") + '</button><a class="btn mrg-home" href="/">🏠 Home</a></div>' +
@@ -2560,7 +2573,7 @@
   if (DEBUG) { // test hooks (?debug=1)
     var X = window.MW_mrg;
     X.spawn = function (lv, x, y) { return add(lv, x, y).id; };
-    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.wbc = function () { return WBCS.filter(function (o) { return !o.dead; }).map(function (o) { return o.wk + ":" + o.eat; }); }; X.snack = function () { snackAt = drops + 1; return snack; }; X.snackTap = function () { return snack ? snackAtPt(snack.cx || snack.x, snack.cy || snack.y) : false; }; X.bonus = function () { return bonusDl; }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
+    X.ward = startWard; X.win = wardWin; X.lose = wardLose; X.limbo = function () { return limbo; }; X.abx = function () { return BOSS ? { t: BOSS.abxT, wk: BOSS.wk } : null; }; X.wbc = function () { return WBCS.filter(function (o) { return !o.dead; }).map(function (o) { return o.wk + ":" + o.eat; }); }; X.snack = function () { snackAt = drops + 1; return snack; }; X.snackTap = function () { return snack ? snackAtPt(snack.cx || snack.x, snack.cy || snack.y) : false; }; X.bonus = function () { return bonusDl; }; X.zen = function () { startZen(); }; X.pin = function (lv, x, y) { var o = add(lv, x, y); Bd.setStatic(o, true); o.fresh = 0; return o.id; }; X.bossSt = function (n) { if (BOSS) { BOSS.st = n; BOSS.hitT = 0; BOSS.evoT = 0; } }; X.abxNow = function () { if (BOSS) { BOSS.abxAt = drops; BOSS.abxT = 61; } }; X.boss = function () { return BOSS ? { hp: BOSS.hp, max: BOSS.max, st: BOSS.st, r: BOSS.r, kids: (BOSS.kids || []).map(function (k) { return Math.round(k.kr) + ":" + (k.kl || 0); }), x0: Math.round(BOSS.x0), x: Math.round(BOSS.body.position.x), dead: BOSS.dead } : null; }; X.radii = function () { return O.map(function (q) { return q.r; }); };
     X.setCur = function (lv) { cur = lv; hud(); };
     X.cut = function (x, y) { return cutAt(x, y); };
     X.shake = doShake; X.end = end; X.sfx = sfxLog; X.WILD = WILD; X.CURE = CURE; X.target = target;
