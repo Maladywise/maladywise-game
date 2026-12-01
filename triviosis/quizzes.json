@@ -4779,7 +4779,7 @@
    },
    {
     "q": "Who co-discovered HIV at the Pasteur Institute in 1983, sharing the 2008 Nobel Prize?",
-    "a": "Françoise Barré-Sinoussi",
+    "a": "Fran\u00e7oise Barr\u00e9-Sinoussi",
     "w": [
      "Gertrude Elion",
      "Tu Youyou",
@@ -4798,14 +4798,14 @@
     "e": "First made in the 1960s as a possible cancer drug, then shelved until it was urgently needed."
    },
    {
-    "q": "‘U=U’ means?",
+    "q": "\u2018U=U\u2019 means?",
     "a": "Undetectable equals untransmittable",
     "w": [
      "Unprotected equals unsafe",
      "Untreated equals unwell",
      "Universal equals urgent"
     ],
-    "e": "With an undetectable viral load on treatment, HIV doesn’t pass on through sex. One of medicine’s best sentences."
+    "e": "With an undetectable viral load on treatment, HIV doesn\u2019t pass on through sex. One of medicine\u2019s best sentences."
    },
    {
     "q": "Lenacapavir, a long-acting medicine now being rolled out to prevent HIV, is injected how often?",
@@ -4815,10 +4815,10 @@
      "Once a month",
      "Every five years"
     ],
-    "e": "It’s PrEP (pre-exposure prophylaxis), not a vaccine. UNAIDS says over 50,000 people in nine African countries had received it by mid-2026, and its price for lower-income countries is set to fall to US$40 a year from 2027."
+    "e": "It\u2019s PrEP (pre-exposure prophylaxis), not a vaccine. UNAIDS says over 50,000 people in nine African countries had received it by mid-2026, and its price for lower-income countries is set to fall to US$40 a year from 2027."
    },
    {
-    "q": "The red ribbon, first worn in 1991, was created by an artists’ group in which city?",
+    "q": "The red ribbon, first worn in 1991, was created by an artists\u2019 group in which city?",
     "a": "New York",
     "w": [
      "London",
@@ -4863,7 +4863,7 @@
   "date": "2026-12-02",
   "number": 46,
   "difficulty": "Medium",
-  "theme": "Spare parts: artificial hearts",
+  "theme": "Bitter pips (and a spare heart)",
   "questions": [
    {
     "q": "On 2 December 1982, Barney Clark received the first permanent artificial heart, the Jarvik-7. What had his job been?",
@@ -4876,68 +4876,64 @@
     "e": "He lived 112 days, tethered to a compressor the size of a fridge. He volunteered knowing the odds."
    },
    {
-    "q": "Who performed the first successful open-heart operation using a heart-lung machine, in 1953?",
-    "a": "John Gibbon",
+    "q": "Raw apricot kernels can release cyanide when chewed. Which compound inside them is to blame?",
+    "a": "Amygdalin",
     "w": [
-     "Christiaan Barnard",
-     "Michael DeBakey",
-     "Victor Chang"
+     "Solanine",
+     "Ricin",
+     "Coniine"
     ],
-    "e": "On Cecelia Bavolek, 18. He\u2019d spent about 20 years on the machine, with his wife Mary working beside him."
+    "e": "Harmless in the intact seed; crushing and digestion free hydrogen cyanide. This week a UK coroner called for clearer warnings on kernel packets after a young man's death."
    },
    {
-    "q": "Heparin keeps blood from clotting on bypass. Protamine, which reverses it, was traditionally obtained from?",
-    "a": "Salmon sperm",
+    "q": "EFSA says an adult can eat about how many small raw apricot kernels before passing the safe one-off limit?",
+    "a": "Three",
     "w": [
-     "Pig intestine",
-     "Cow lungs",
-     "Horse serum"
+     "Ten",
+     "Twenty",
+     "Thirty"
     ],
-    "e": "Heparin mostly comes from pig gut. Cardiac theatre is more of a farm than it looks.",
-    "more": {
-     "url": "https://derangedphysiology.com/main/required-reading/haematology-and-oncology/Chapter-142/reversal-agents-anticoagulants",
-     "label": "More on Deranged Physiology"
-    }
+    "e": "For a toddler it is about half of one small kernel (EFSA, 2016). That limit sits 25 times below the lowest reported lethal dose of cyanide."
    },
    {
-    "q": "Cardioplegia solution stops the heart mainly using high levels of?",
-    "a": "Potassium",
+    "q": "Laetrile, sold as \u2018vitamin B17\u2019, was tested in a 1982 NEJM trial in people with cancer. What did it show?",
+    "a": "Almost no benefit",
     "w": [
-     "Sodium",
-     "Calcium",
-     "Glucose"
+     "Cures in a third",
+     "Shrinkage in most",
+     "Benefit in breast cancer"
     ],
-    "e": "The same thing that can kill a heart, used on purpose so surgeons get a still target."
+    "e": "Only one of 175 evaluable patients met response criteria (Moertel, 1982). \u2018B17\u2019 was never a recognised vitamin, and laetrile isn't approved in the US."
    },
    {
-    "q": "What does ECMO stand for?",
-    "a": "Extracorporeal membrane oxygenation",
+    "q": "Konzo, a sudden and permanent weakness of the legs, is linked to cyanide from poorly processed bitter?",
+    "a": "Cassava",
     "w": [
-     "External cardiac massage operation",
-     "Emergency circulatory machine output",
-     "Extended cardiopulmonary monitoring"
+     "Almonds",
+     "Bamboo shoots",
+     "Lima beans"
     ],
-    "e": "A heart-lung machine for the ICU, running for days or weeks. Perfusionists are the unsung pilots."
+    "e": "The name means \u2018tied legs\u2019 in the Yaka language of the DR Congo. First described by Giovanni Trolli in 1938; diets low in protein make it worse."
    },
    {
-    "q": "People with modern continuous-flow LVADs often have what unusual finding?",
-    "a": "No easily felt pulse",
+    "q": "Myeloma, a cancer whose rates in Australia are rising, starts in which cells?",
+    "a": "Plasma cells",
     "w": [
-     "Two heartbeats",
-     "Very high oxygen levels",
-     "A loud whistle on inhaling"
+     "T cells",
+     "Megakaryocytes",
+     "Red cell precursors"
     ],
-    "e": "The pump flows steadily, so paramedics have to check other signs. A real curveball for the unprepared."
+    "e": "The marrow's antibody factories. Classic clues spell CRAB: high calcium, renal trouble, anaemia and bone lesions."
    },
    {
-    "q": "A \u2018hybrid closed-loop\u2019 system, sometimes called an artificial pancreas, links an insulin pump to?",
-    "a": "A continuous glucose monitor and an algorithm",
+    "q": "On 24 Nov 2026 the FDA approved bezuclastinib with sunitinib for GIST. These gut tumours arise from?",
+    "a": "Interstitial cells of Cajal",
     "w": [
-     "A kidney dialysis machine",
-     "A pacemaker",
-     "A daily blood test by mail"
+     "Enterochromaffin-like cells",
+     "Paneth cells in the crypts",
+     "Brunner's glands of the duodenum"
     ],
-    "e": "Most of the sums get done for you. People with type 1 diabetes have earned the break."
+    "e": "The gut's own pacemaker cells. Approved for advanced GIST after imatinib, on the PEAK trial: progression-free survival 16.5 v 9.2 months."
    },
    {
     "q": "Australian engineer Daniel Timms\u2019s BiVACOR titanium heart moves blood using?",
@@ -4960,14 +4956,14 @@
     "e": "Her valve design was among the first of its kind to replace a human mitral valve successfully."
    },
    {
-    "q": "Who first implanted a total artificial heart in a person, in Houston in 1969?",
-    "a": "Denton Cooley",
+    "q": "Amygdalin and the brain's amygdala share a Greek root meaning?",
+    "a": "Almond",
     "w": [
-     "Robert Jarvik",
-     "William DeVries",
-     "Christiaan Barnard"
+     "Kernel",
+     "Bitter",
+     "Seed"
     ],
-    "e": "It was designed by Argentine surgeon Domingo Liotta and kept the patient going for almost three days, until a donor heart arrived. Christiaan Barnard, a wrong answer here, did the first human heart transplant in Cape Town on 3 December 1967: that's tomorrow's anniversary."
+    "e": "The amygdala is roughly almond-shaped, and amygdalin was first found in bitter almonds."
    }
   ]
  },

@@ -95,15 +95,15 @@
     "info": "LVAD = left ventricular assist device. Intra-aortic balloon pump. ICD shocks dangerous rhythms. Pacemakers fix slow ones."
    },
    {
-    "label": "Stand-ins for other body parts",
+    "label": "Plant foods with cyanide-releasing glycosides",
     "level": 3,
     "words": [
-     "DIALYSIS",
-     "COCHLEAR IMPLANT",
-     "JOINT REPLACEMENT",
-     "INTRAOCULAR LENS"
+     "CASSAVA",
+     "BAMBOO SHOOT",
+     "FLAXSEED",
+     "LIMA BEAN"
     ],
-    "info": "Dialysis does the kidney's job, cochlear implants the ear's, joint replacements the joint's, an intraocular lens the eye's own lens (after cataract surgery)."
+    "info": "All carry cyanogenic glycosides (Hong Kong Centre for Food Safety). Cutting and cooking can remove over 90%; raw bitter apricot kernels are the riskiest."
    },
    {
     "label": "Hidden ART",
