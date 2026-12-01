@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "72";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "73";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -1153,7 +1153,7 @@
   function doShake(bump) {
     if (!engine || (over && !limbo)) return;
     if (bump) { if (bumpUsed) return; bumpUsed = true; } else { if (!shakeLeft) return; shakeLeft--; }
-    var now = performance.now(), P = bump ? 3.2 : 1; // the Bump: a super shake, several times harder, once, only in the last-ditch window
+    var now = performance.now(), P = bump || 1; // the Bump: a super shake (bump = 2-5x), once, only in the last-ditch window
     pieces().forEach(function (o) {
       var k = 1 / Math.sqrt(1 + (o.lv < O.length ? TIER(o.lv) : 0) * 0.3);
       Bd.setVelocity(o, { x: o.velocity.x + (srnd() - 0.5) * 7 * k * P, y: o.velocity.y - (2.5 + srnd() * 3) * k * P });
@@ -2249,7 +2249,7 @@
       '<button type="button" class="btn" id="mrg-lcut"' + (cuts ? "" : " disabled") + ">" + K.TOOL.e + " " + cuts + "</button>" +
       '<button type="button" class="btn solid" id="mrg-lbump"' + (bumpUsed ? " disabled" : "") + ">💥 Bump</button>";
     $("lshake").onclick = function () { doShake(); };
-    $("lbump").onclick = function () { doShake(true); toastBig("BUMP!"); };
+    $("lbump").onclick = function () { var x = Math.random(), k = x < 0.1 ? 5 : x < 0.3 ? 4 : x < 0.63 ? 3 : 2; doShake(k); toastBig("BUMP ×" + k + "!"); }; // 2 Dec 2026 (owner): 5x 1 in 10, 4x 1 in 5, 3x 1 in 3, else 2x
     $("lcut").onclick = function () { if (!cuts) return; $("over").hidden = true; arm = "cut"; tbarUI(); toast(K.TOOL.hint); lastCut = setInterval(function () { if (arm !== "cut" || !limbo) { clearInterval(lastCut); if (!wardWon) { $("over").hidden = false; arm = false; tbarUI(); lastUI(); } } }, 200); };
   }
   var lastCut = null;
