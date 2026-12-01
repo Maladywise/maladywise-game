@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "73";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "75";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -351,16 +351,20 @@
     t = t.replace(/\b(secret|hidden|Secret|Hidden) organ/g, "$1 ORGANKEEP").replace(/\borgans\b/g, "creatures").replace(/\ban organ\b/g, "a creature").replace(/\bAn organ\b/g, "A creature").replace(/\borgan\b/g, "creature").replace(/ORGANKEEP/g, "organ");
     return t;
   }
-  if (EPIC) (function () { // 2 Dec 2026: Epic chain, by real size, smallest first. Brain biggest, then Lungs, then Heart (owner).
+  if (EPIC) (function () { // 2 Dec 2026 (owner): Epic chain. Starts like the main game (Microbe, Blood drop, Eye, Gallbladder, same sizes), the extra organs
+    // (plus Kidney and Bladder) slot into the middle by real size, and it ends with the main game's last five at their normal sizes: Stomach, Heart, Lungs, Liver, Brain.
     var ORD = [0, 1, "pineal", "lymph", "kidneystone", "tooth", "gallstone", "tonsils", 2, "adrenal", "ear", "ovary", "thymus", "thyroid", "larynx", "bigtoe", "testicle", "tendon", "nose", "bladderstone",
       3, "oesophagus", "duodenum", "uterus", "tongue", "pancreas", 4, "spleen", 6, 5, "diaphragm", "jejunum", "ileum", "colon", "smallint", "bone", "skin", "muscle", 9, 7, 8, 10];
     var hd = {}; MED.HID.forEach(function (h) { hd[h.id] = h; });
     var f = EPIC === 30 ? 1 / 3 : EPIC === 40 ? 2 / 3 : 1, j = 0; // spread the chosen secret organs evenly along the size order
     ORD = ORD.filter(function (k) { if (typeof k === "number") return true; var keep = Math.floor((j + 1) * f + 1e-9) > Math.floor(j * f + 1e-9); j++; return keep && k !== "pancreas" || (f === 1 && k === "pancreas"); });
     var CIRC = []; for (var a = 0; a < 16; a++) CIRC.push([50 + 42 * Math.cos(a * Math.PI / 8), 50 + 42 * Math.sin(a * Math.PI / 8)]);
+    var HEAD = [0, 1, 2, 3], TAIL = [6, 7, 8, 9, 10], MID = ORD.filter(function (k) { return HEAD.indexOf(k) < 0 && TAIL.indexOf(k) < 0; });
+    ORD = HEAD.concat(MID, TAIL);
+    var R0 = [16, 22, 29, 36], R1 = [69, 81, 94, 109, 125], M = MID.length; // main game sizes (wards: Kidney and up 12% bigger)
     var O2 = [], A2 = [], H2 = [], F1 = [], F2 = [], N = ORD.length;
     ORD.forEach(function (k, i) {
-      var r = Math.round(12 * Math.pow(92 / 12, i / (N - 1)));
+      var r = i < 4 ? R0[i] : i >= N - 5 ? R1[i - (N - 5)] : Math.round(36 * Math.pow(64 / 36, (i - 3) / (M + 1))); // the middle climbs gently from Gallbladder to just under Stomach
       if (typeof k === "number") { var q = MED.O[k]; O2.push({ e: q.e, n: q.n, r: r, c: q.c, core: k }); A2.push(MED.ART[k]); H2.push(MED.HULL[k]); F1.push(MED.FACTS[k]); F2.push(MED.FACTS2[k]); }
       else { var h = hd[k]; O2.push({ e: "✨", n: h.n, r: r, c: "#F4E6F0", hid: k }); A2.push(h.art); H2.push(CIRC); F1.push(h.fact); F2.push(h.fact); }
     });
@@ -557,7 +561,7 @@
   // from 15 Nov 2026 ("Treat it properly"): Outbreak Sundays drop no cures (0%); its 3% goes back to the five smallest evenly,
   // which is exactly the plain odds (ODDS5, or ODDS before 9 Nov). Doses are earned by merging instead.
   var RXDAY = "2026-11-15", RX_EVERY = 6, RX_MAX = 2, RX_RES = 1200, RX_WASTE = 10; // RX_RES: 20 s in 60 Hz physics steps
-  var EPIC_CAP = O.length - 5; // Epic drops never include the top four (Liver, Heart, Lungs, Brain): those are made by merging
+  var EPIC_CAP = O.length - 6; // Epic drops never include the last five (Stomach to Brain): those are made by merging
   function epicWin() { var hi = Math.min(EPIC_CAP, Math.max(2, top - 1)); return [Math.max(0, hi - 2), hi]; } // Epic drops: the 3 sizes just under your best piece
   function roll1() {
     var x = rnd();
@@ -618,7 +622,8 @@
   function aimClamp(r) { var L = mut("narrow") ? NARROW : 0; return Math.max(L + r + 1, Math.min(W - L - r - 1, aimX)); }
   var dropLog = [];
   function pieces() { return C.allBodies(engine.world).filter(function (o) { return o.lv !== undefined && !o.gone; }); }
-  function TIER(n) { return EPIC && n < O.length ? Math.round(n * 10 / (O.length - 1)) : n; } // Epic: the classic size step (0-10) for effects
+  var CLR = [16, 22, 29, 36, 49, 59, 69, 81, 94, 109, 125];
+  function TIER(n) { if (!EPIC || n >= O.length) return n; var r = O[n].r, b = 0; CLR.forEach(function (c, i) { if (Math.abs(c - r) < Math.abs(CLR[b] - r)) b = i; }); return b; } // Epic: the main game's size step (0-10), by size
   function rad(o) { return info(o.lv).r * (o.sw || 1); } // o.sw: swelling of an infected piece (RX Sundays only; 1 otherwise)
   function touching(a, b, pad) { var dx = a.position.x - b.position.x, dy = a.position.y - b.position.y, r = rad(a) + rad(b) + (pad || 3); return dx * dx + dy * dy < r * r; }
   function onHit(ev) {
@@ -665,7 +670,7 @@
         if (SP === "blood") bloodMerge(o, a, b, wild, m[3]);
         if (SP === "sick" && n === O.length - 1) { o.frz = steps + 50; toast(K.SICKT[n]); }
         if (n > top) { top = n; if (SASS[n]) toast(pick(SASS[n])); }
-        if (BIG && WARD === null && n === O.length - 1 && !finished) { finished = true; score += FIN_BONUS; TL.merge += FIN_BONUS; floatTxt(W / 2, H / 2 - 40, "+" + fmt(FIN_BONUS)); toastBig(NORMIE ? "WHALE OF A RUN!" : "DISCHARGED!"); confetti(); sfx("target"); setTimeout(function () { if (!over) end(); }, 1600); }
+        if (BIG && WARD === null && !ZEN && n === O.length - 1 && !finished) { finished = true; score += FIN_BONUS; TL.merge += FIN_BONUS; floatTxt(W / 2, H / 2 - 40, "+" + fmt(FIN_BONUS)); toastBig(NORMIE ? "WHALE OF A RUN!" : "DISCHARGED!"); confetti(); sfx("target"); setTimeout(function () { if (!over) end(); }, 1600); }
         collect(n);
         if (tgt >= 0 && n === tgt && !tgtHit) hitTarget();
         if (WARD !== null && !WARDS[WARD].boss && n >= WARDS[WARD].lv) wardWin();
@@ -1116,10 +1121,15 @@
   // ---------- first-time unlocks: a fact card and the chain row lights up ----------
   var CKEY = "mrg-coll-" + (NORMIE ? "sea" : "med"), coll = load(CKEY, {}), factQ = [], factOn = false, factT;
   function ck(lv) { return lv === WILD ? "w" : lv === CURE ? "c" : String(lv); }
-  function chainRow() { $("chain").classList.toggle("ep", EPIC); $("chain").innerHTML = O.map(function (o, i) { var got = EPIC ? epicSeen && epicSeen[i] : coll[i]; return '<span id="mrg-c' + i + '" class="' + (got ? "" : "dim") + '" title="' + o.n + (got ? "" : " (not made yet)") + '">' + pic(i, EPIC ? 18 : 27) + "</span>" + (i < O.length - 1 ? "<i>›</i>" : ""); }).join(""); }
+  function chainRow() { $("chain").classList.toggle("ep", EPIC);
+    if (EPIC) { // a sliding strip of 11 around your best piece, so the side column stays short (2 Dec 2026)
+      var s0 = Math.max(0, Math.min(O.length - 11, (top < 0 ? 0 : top) - 6)), h0 = s0 > 0 ? "<i>…</i>" : "";
+      for (var i0 = s0; i0 < s0 + 11 && i0 < O.length; i0++) { var g0 = epicSeen && epicSeen[i0]; h0 += '<span id="mrg-c' + i0 + '" class="' + (g0 ? "" : "dim") + '" title="' + O[i0].n + '">' + pic(i0, 24) + "</span>" + (i0 < O.length - 1 ? "<i>›</i>" : ""); }
+      $("chain").innerHTML = h0 + (s0 + 11 < O.length ? "…" : "") + ' <small class="ep-n">' + (top + 1) + "/" + O.length + "</small>"; return; }
+    $("chain").innerHTML = O.map(function (o, i) { var got = EPIC ? epicSeen && epicSeen[i] : coll[i]; return '<span id="mrg-c' + i + '" class="' + (got ? "" : "dim") + '" title="' + o.n + (got ? "" : " (not made yet)") + '">' + pic(i, EPIC ? 18 : 27) + "</span>" + (i < O.length - 1 ? "<i>›</i>" : ""); }).join(""); }
   chainRow();
   function collect(lv) {
-    if (EPIC) { if (epicSeen[lv] || lv >= O.length) return; epicSeen[lv] = 1; var e0 = $("c" + lv); if (e0) e0.classList.remove("dim"); factQ.push(lv); if (!factOn) nextFact(); return; }
+    if (EPIC) { if (epicSeen[lv] || lv >= O.length) return; epicSeen[lv] = 1; chainRow(); factQ.push(lv); if (!factOn) nextFact(); return; }
     var k = ck(lv); if (coll[k]) return;
     coll[k] = 1; put(CKEY, coll);
     var c = $("c" + lv); if (c) { c.classList.remove("dim"); c.title = info(lv).n; if (!quiet()) { c.classList.remove("lit"); void c.offsetWidth; c.classList.add("lit"); } }
@@ -1236,7 +1246,7 @@
   function setsOwned() { var c = wardsCleared(), o = {}; WARDS.forEach(function (w, i) { if (w.set && i < c) o[w.set] = 1; }); ["xmas", "hall", "easter"].forEach(function (k) { if (coll["s-" + k]) o[k] = 1; }); return o; }
   function chosenSet() { var s0 = load(SETKEY, ""); return s0 && setsOwned()[s0] ? s0 : ""; }
   function wardTwist(w) {
-    if (w.epic && !w.boss) return "🧬 " + O.length + " pieces by real size, smallest first: Brain biggest, then Lungs, then Heart. 🦠 A new bug every few drops, each one different. 🫧 Tiny leftovers float away.";
+    if (w.epic && !w.boss) return "🧬 " + O.length + " pieces: the usual start, extra organs in the middle by real size, and the usual top five (Stomach, Heart, Lungs, Liver, Brain). 🦠 A new bug every few drops, each one different. 🫧 Tiny leftovers float away.";
     var L = NORMIE ? 1 : 0, t = [].concat(w.mut || []).map(mutById).filter(Boolean).map(function (m) { return m.e + " " + m.n[L] + ": " + m.d[L]; });
     if (w.sp && SPEC[w.sp]) t.push(SPEC[w.sp].e + " " + SPEC[w.sp].short + ": " + SPEC[w.sp].line);
     if (w.flip) t.push(NORMIE ? "🙃 Topsy-turvy: plankton are huge and whales are tiny." : "🙃 Upside down: microbes are huge and the brain is tiny.");

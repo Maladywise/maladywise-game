@@ -282,10 +282,12 @@ html[data-theme="dark"] .mrg-help-card h2,html[data-theme="dark"] .mrg-help-more
 #mrg .mute,#mrg .tool,#mrg .skins .sk,#mrg .gl{position:relative}
 #mrg .mute::after{content:"";position:absolute;inset:-6px}
 #mrg .tool::after,#mrg .skins .sk::after,#mrg .gl::after{content:"";position:absolute;inset:-8px -2px}
-#mrg .chain.ep span{width:20px;height:20px}#mrg .chain.ep i{font-size:9px}
+#mrg .chain.ep span{width:24px;height:24px}#mrg .chain.ep i{font-size:10px}#mrg .chain .ep-n{font:600 11px var(--body);color:var(--muted);margin-left:4px}
 #mrg .skins .sk-sec{flex-basis:100%;display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:6px}
 #mrg .skins .sk-book{background:none;border:0;padding:4px;cursor:pointer}
 #mrg .skins .sk-ic{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:420px}
 #mrg .skins .sk-h{width:32px;height:32px;padding:0;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--line,#ddd);background:var(--card,#fff);color:var(--muted);font:700 13px/1 var(--body);cursor:pointer}
 #mrg .skins .sk-h.no{border-style:dashed;opacity:.7}
 #mrg.desk .skins .sk-sec{align-items:flex-start}#mrg.desk .skins .sk-ic{justify-content:flex-start}
+#mrg.desk .board{align-self:start}
+#mrg.desk .skins .sk-h{width:26px;height:26px;font-size:11px}#mrg.desk .skins .sk-h img{width:21px;height:21px}#mrg.desk .skins .sk-ic{gap:3px;max-width:300px}
