@@ -52,6 +52,11 @@
 .ss-list li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
 .ss-box h3{font:700 14px var(--body);margin:14px 0 8px;color:var(--ink)}.ss-box h3:first-child{margin-top:2px}
 .ss-list span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ss-prog{height:10px;border-radius:5px;background:var(--line,#E7E0F2);overflow:hidden;margin:2px 0 0}.ss-prog i{display:block;height:100%;background:#D69A00;border-radius:5px}
+.ss-leg{display:flex;align-items:center;gap:8px}.ss-leg i{flex:0 0 90px;height:8px;border-radius:4px;background:linear-gradient(90deg,rgb(214,202,240),rgb(74,52,128))}
+.ss-todo{margin-top:12px}.ss-todo summary{cursor:pointer;font-weight:700;color:var(--ink)}.ss-todo small{color:var(--muted);font-weight:500}
+.doc .ss-todo ul{list-style:none;padding:0;margin:0 0 6px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:3px 10px;font-size:13.5px}
+.ss-todo li{color:var(--muted)}.ss-todo li.on{color:var(--ink);font-weight:600}
 .ss-list a{text-decoration:none;color:var(--ink);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ss-list i{display:block;height:10px;border-radius:5px;background:var(--brand,#4A3480);min-width:3px}
 .ss-list em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
@@ -103,6 +108,7 @@
         '<p class="ss-cap">' + ck.filter(function (k) { return k !== "ZZ"; }).length + " countries in this period. Each browser counts once a day, worked out from its time zone. No IP addresses stored.</p></div>"; }
     h += '<div id="ss-gc"></div>';
     if (j.hourDays) h += "<h2>When people play</h2>" + '<div class="ss-box">' + bars(j.hours.map(function (v) { return v / j.hourDays; }), j.hours.map(function (v, i) { return (i % 12 || 12) + (i < 12 ? "am" : "pm"); }), -1, 120) + '<p class="ss-cap">Average games finished per hour, Sydney time, over the last ' + j.hourDays + " days.</p></div>";
+    h += '<h2>Around the world</h2><div id="ss-world"><p class="ss-cap">Loading…</p></div>';
     h += '<h2>All time</h2><div id="ss-all"><p class="ss-cap">Loading…</p></div>';
     h += '<h2>Hardest puzzles this week</h2><div class="ss-box" id="ss-hard"><p class="ss-cap">Loading…</p></div>';
     box.innerHTML = h;
@@ -135,6 +141,38 @@
     if (gcJ[days]) return sh(gcJ[days]);
     fetch("https://mw-presence.onrender.com/gc?days=" + days, { mode: "cors" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { gcJ[days] = j; sh(j); }).catch(function () { el.innerHTML = ""; });
   }
+  // World map (2 Dec 2026): all-time countries from the 365-day history, a heat map, "X of 195", and a tick-off list by continent.
+  // Map outlines: Natural Earth (public domain) via world-atlas, projected to /site-stats/world.json.
+  var UN = { Africa: "DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG ZM ZW",
+    Asia: "AF AM AZ BH BD BT BN KH CN CY GE IN ID IR IQ IL JP JO KZ KW KG LA LB MY MV MN MM NP KP OM PK PS PH QA SA SG KR LK SY TJ TH TL TR TM AE UZ VN YE",
+    Europe: "AL AD AT BY BE BA BG HR CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MD MC ME NL MK NO PL PT RO RU SM RS SK SI ES SE CH UA GB VA",
+    "North America": "AG BS BB BZ CA CR CU DM DO SV GD GT HT HN JM MX NI PA KN LC VC TT US", "South America": "AR BO BR CL CO EC GY PY PE SR UY VE",
+    Oceania: "AU FJ KI MH FM NR NZ PW PG WS SB TO TV VU" }; // 193 UN members plus the 2 observer states (Vatican City, Palestine) = 195
+  var ALLC = []; for (var ct in UN) ALLC = ALLC.concat(UN[ct].split(" "));
+  var worldG = null;
+  function world(j) {
+    var el = document.getElementById("ss-world"); if (!el) return;
+    var cnt = {}, first = {}; ((j && j.days) || []).forEach(function (x) { for (var k in x.c || {}) if (x.c[k] > 0 && k !== "ZZ") { cnt[k] = (cnt[k] || 0) + x.c[k]; if (!first[k]) first[k] = x.d; } });
+    var got = ALLC.filter(function (k) { return cnt[k]; }), extra = Object.keys(cnt).filter(function (k) { return ALLC.indexOf(k) < 0; }), max = 1;
+    for (var k in cnt) max = Math.max(max, cnt[k]);
+    var newest = Object.keys(first).sort(function (a, b) { return first[b] < first[a] ? -1 : first[b] > first[a] ? 1 : cnt[a] - cnt[b]; })[0];
+    function col(n) { if (!n) return "var(--line,#E7E0F2)"; var t = Math.log(1 + n) / Math.log(1 + max), a = [214, 202, 240], b = [74, 52, 128]; return "rgb(" + a.map(function (v, i) { return Math.round(v + (b[i] - v) * t); }).join(",") + ")"; }
+    function draw(w) {
+      var s = '<svg viewBox="0 0 ' + w.w + " " + w.h + '" role="img" aria-label="World map of where players are from">';
+      for (var c in w.p) s += '<path d="' + w.p[c] + '" fill="' + col(cnt[c]) + '" stroke="var(--card,#fff)" stroke-width=".6"><title>' + esc(cname(c === "_" ? "ZZ" : c)) + (cnt[c] ? ": " + nf(cnt[c]) : "") + "</title></path>";
+      for (var d in w.dot) if (cnt[d]) s += '<circle cx="' + w.dot[d][0] + '" cy="' + w.dot[d][1] + '" r="3.2" fill="' + col(cnt[d]) + '" stroke="var(--card,#fff)" stroke-width=".8"><title>' + esc(cname(d)) + ": " + nf(cnt[d]) + "</title></circle>";
+      var pc = got.length / ALLC.length * 100, h = '<div class="ss-kpis"><div class="ss-k"><b>' + got.length + " / " + ALLC.length + "</b><span>Countries reached" + (extra.length ? ", plus " + extra.length + " other territor" + (extra.length === 1 ? "y" : "ies") : "") + "</span></div>" +
+        (newest ? '<div class="ss-k"><b>' + flag(newest) + " " + esc(cname(newest)) + "</b><span>Newest country (" + nice(first[newest]) + ")</span></div>" : "") + "</div>";
+      h += '<div class="ss-box"><div class="ss-prog"><i style="width:' + Math.max(1, pc) + '%"></i></div><p class="ss-cap">' + Math.round(pc) + "% of the world’s 195 countries.</p>" + s + "</svg>" +
+        '<p class="ss-cap ss-leg"><span>Fewer</span><i></i><span>More players</span></p>';
+      h += '<details class="ss-todo"><summary>Countries to go: ' + (ALLC.length - got.length) + " left</summary>";
+      for (var ct in UN) { var L = UN[ct].split(" ").map(function (k) { return [k, cname(k)]; }).sort(function (a, b) { return a[1].localeCompare(b[1]); }), n = L.filter(function (x) { return cnt[x[0]]; }).length;
+        h += "<h3>" + ct + " <small>" + n + "/" + L.length + "</small></h3><ul>" + L.map(function (x) { var on = !!cnt[x[0]]; return '<li class="' + (on ? "on" : "") + '">' + (on ? "✅ " : "⬜ ") + flag(x[0]) + " " + esc(x[1]) + "</li>"; }).join("") + "</ul>"; }
+      el.innerHTML = h + "</details></div>";
+    }
+    if (worldG) return draw(worldG);
+    fetch("/site-stats/world.json").then(function (r) { return r.json(); }).then(function (w) { worldG = w; draw(w); }).catch(function () { el.innerHTML = ""; });
+  }
   // Hardest this week: lowest solve rate over 7 days (games with 20+ results). 26 Nov 2026
   var hardJ = null;
   function hardest() {
@@ -155,6 +193,7 @@
   function allTime() {
     var el = document.getElementById("ss-all"); if (!el) return;
     function show(j) {
+      world(j);
       var D = (j && j.days) || [], tot = 0, best = { n: 0, d: "" }, mon = {}, m0 = (j && j.day || "").slice(0, 7), act = 0;
       D.forEach(function (x) { tot += x.n; if (x.n) act++; if (x.n > best.n) best = x; if (x.d.slice(0, 7) === m0) for (var k in x.g) mon[k] = (mon[k] || 0) + x.g[k]; });
       var top = Object.keys(mon).filter(function (k) { return k !== "home"; }).sort(function (a, b) { return mon[b] - mon[a]; })[0], g = top ? gname(top) : null;
