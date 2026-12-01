@@ -40,7 +40,7 @@ button{font-family:inherit}
 .back{display:flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
 .back svg{width:18px;height:18px}
 .tools{display:flex;gap:6px}
-.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
 .icon-btn svg{width:18px;height:18px}
 
 /* hub */
@@ -482,7 +482,7 @@ html[data-theme="dark"] .mw-ticket .d{color:#16121F}
 .cb-dx .cb-cap{margin-top:34px}
 .card .pill.einc{margin:4px 0 6px;font-size:9.5px;padding:3px 8px}
 .azbar{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px}
-.azbar a,.azbar span{flex:0 0 auto;min-width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;font:700 13px Poppins,system-ui,sans-serif;text-decoration:none}
+.azbar a,.azbar span{flex:0 0 auto;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;font:700 13px Poppins,system-ui,sans-serif;text-decoration:none}
 .azbar a{background:var(--card);border:1px solid var(--line);color:var(--brand,#4A3480)}
 .azbar a:hover,.azbar a:focus-visible{background:var(--brand,#4A3480);color:#fff}
 .azbar span{color:var(--line);border:1px solid transparent}
@@ -559,7 +559,7 @@ html[data-theme="dark"] .mw-ticket .d{color:#16121F}
 }
 @media (max-width:520px){ .bar .back .back-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} }
 @media (max-width:400px){
-  .bar .icon-btn{width:36px;height:36px}
+  .bar .icon-btn{width:44px;height:44px}
   .bar .tools{gap:4px}
   .bar .logo{font-size:20px}
   .bar-in{gap:6px}
@@ -618,7 +618,7 @@ main .stats,main .dist{display:none!important}
 /* small phones: shrink, and wrap to a second line rather than cut icons off */
 .bar-in{flex-wrap:wrap;row-gap:6px}.bar .tools{flex-wrap:wrap;justify-content:flex-end;row-gap:6px;margin-left:auto}
 @media (max-width:360px){
-  .bar .icon-btn{width:32px;height:32px}.bar .icon-btn svg{width:16px;height:16px}
+  .bar .icon-btn{width:40px;height:40px}
   .bar .logo{font-size:17px}
   .bar .tools{gap:3px}
   .bar-in{padding-left:12px;padding-right:12px;gap:4px}
@@ -1216,6 +1216,7 @@ a.tl:hover{border-color:var(--accent)}
 .tl-cats{display:flex;align-items:flex-end}.tl-cats img{width:28px;height:38px}.tl-cats img+img{margin-left:-6px}
 .tl b{font-size:13px;font-weight:600;line-height:1.2;overflow-wrap:anywhere}
 .tl small{font-size:11px;color:var(--muted);line-height:1.2}
+html[data-theme="dark"] .tl-tag{color:#16121F}
 .tl-tag{position:absolute;top:5px;right:5px;font-size:9.5px;font-weight:700;letter-spacing:.03em;background:var(--brand);color:#fff;border-radius:99px;padding:1px 6px;z-index:1;max-width:calc(100% - 10px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tl .tick{position:absolute;right:-4px;bottom:-4px;width:20px;height:20px;border-radius:50%;background:#2E7D4F;color:#fff;font-size:12px;display:grid;place-items:center}
 .tl.done{opacity:.72}.tl.soon{opacity:.55}
@@ -1587,7 +1588,7 @@ html[data-theme=dark] .mw-crowd{background:#1E1A2B;color:#F1ECFA;border-color:#9
 .mw-pearl .mw-pearl-l{margin-top:8px;display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
 .skip.evl li{padding-left:12px}.skip.evl li::before{display:none}
 
-.tl-hid{cursor:default}.tl-hid>:not(.tl-stamp){filter:grayscale(1);opacity:.45}
+.tl-hid{cursor:default}.tl-hid>:not(.tl-stamp){filter:grayscale(1)}.tl-hid .tl-ic{opacity:.45}.tl-hid b,.tl-hid small{color:var(--muted,#5F5480)}.tl-hid .mw-beta{background:var(--line,#E4DDEE);color:var(--ink,#2B2340)}
 .tl-stamp{position:absolute;top:50%;left:50%;transform:translate(-50%,-60%) rotate(-14deg);border:2.5px solid #D93025;color:#D93025;border-radius:6px;padding:2px 8px;font:800 13px/1.2 var(--body,system-ui);letter-spacing:.14em;text-transform:uppercase;background:color-mix(in srgb,var(--card) 70%,transparent);pointer-events:none}
 
 /* Hide games you don't play (home): edit button, edit mode and the Hidden games section */
@@ -1786,12 +1787,12 @@ footer.site.mwf .soc{justify-content:flex-end;gap:4px 14px}
 footer.site.mwf .mwf-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 24px;padding:4px 0 22px}
 footer.site.mwf .mwf-col{display:flex;flex-direction:column;gap:2px;min-width:0}
 footer.site.mwf .mwf-col b{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
-footer.site.mwf .mwf-col a{color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;padding:4px 0}
+footer.site.mwf .mwf-col a{color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;padding:4px 0;min-height:44px;display:flex;align-items:center}
 footer.site.mwf .mwf-col a:hover{text-decoration:underline}
 footer.site.mwf .ft-base{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 20px;border-top:1px solid var(--line);padding-top:14px;font-size:12.5px;text-align:left}
 footer.site.mwf .ft-note{display:inline;margin:0}
 footer.site.mwf .ft-links{column-gap:16px;justify-content:flex-end}
-footer.site.mwf .ft-ack{margin:12px 0 0;max-width:none;font-size:11.5px;text-align:left;opacity:.85}
+footer.site.mwf .ft-ack{margin:12px 0 0;max-width:none;font-size:12px;text-align:left}
 @media (max-width:600px){
   footer.site.mwf .mwf-top{flex-direction:column;align-items:flex-start}
   footer.site.mwf .soc{justify-content:flex-start}
@@ -1808,3 +1809,22 @@ footer.site.mwf .ft-links>*+*::before{content:none!important}footer.site.mwf .mw
 .qz-link{margin:22px 0;padding:12px 16px;border-radius:14px;background:var(--card,#fff);border:1px solid var(--line,rgba(74,52,128,.18))}
 .qz-link p{margin:0;line-height:1.5}.qz-link span{font-weight:600;color:var(--brand,#4A3480)}
 .qz-link a{color:var(--brand,#4A3480)}
+
+/* Tap targets: at least 44px for controls and stand-alone links (site health check, Dec 2026).
+   Negative margins keep the visual spacing where a link sits in a line of text. */
+.logo,.back{display:inline-flex;align-items:center;min-height:44px}
+.printbtn,.btn,.cal-today,.dl-chips button,.cal-yr button,.chip,.tl-edit,.tl-unhide,.play-cta{min-height:44px}
+.mwt-all,.days-jump a,.dd-go,.dl-tx>a,.hday-go,.hday-off,.hday-up,.mw-mestat,.sp-lbb{display:inline-flex;align-items:center;min-height:44px;margin-top:-11px;margin-bottom:-11px}
+@media screen{.src li{margin-bottom:6px}.src li>a{display:inline-block;padding:3px 0;min-height:24px}}
+details.src-fold>summary{cursor:pointer;font:600 14px var(--body);color:var(--brand);min-height:44px;display:flex;align-items:center}
+details.src-fold[open]>summary{margin-bottom:4px}
+@media (max-width:600px){
+  .doc ul.fslist li span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .doc ul#med-list li{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+}
+footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+.mw-nl input[type=email],.mw-nl button{min-height:44px}
+.sp-sug,.sp-rep,.sp-prall,.sp-pr1{min-height:44px}
+.sp-pr1{min-width:44px}
+.sp-lines a,.mw-ab-more a,.wd li a.wu{display:inline-flex;align-items:center;min-height:44px;margin-top:-12px;margin-bottom:-12px}
+.masc-link{display:inline-block;min-width:44px;min-height:44px}

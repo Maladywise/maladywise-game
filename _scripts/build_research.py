@@ -27,7 +27,7 @@ def card(s):
             '<p><b>What they found.</b> ' + e(s["what"]) + '</p><p><b>So what.</b> ' + e(s["sowhat"]) + '</p><p class="rh-src">Source: <a href="' + e(s["url"]) + '" rel="noopener">' + e(s["source"]) + "</a></p></div>")
 w0 = D["weeks"][0]
 body = ['</head>\n<body>\n<main class="wrap doc">',
-  '<div class="dd-hero" style="display:flex;align-items:center;gap:12px;margin:8px 0 4px"><img src="/assets/mascots/research.svg" width="84" height="84" alt="Mei the lab mouse, who reads the studies so you don\'t have to" style="flex:0 0 auto"><div><h1 style="margin:0">Research hub</h1><p style="margin:2px 0 0;font:600 13px Poppins,sans-serif;color:#6B5A93">Mei, a former lab mouse, reads the studies so you don’t have to.</p></div></div>',
+  '<div class="dd-hero" style="display:flex;align-items:center;gap:12px;margin:8px 0 4px"><img src="/assets/mascots/research.svg" width="84" height="84" alt="Mei the lab mouse, who reads the studies so you don\'t have to" style="flex:0 0 auto"><div><h1 style="margin:0">Research hub</h1><p style="margin:2px 0 0;font:600 13px Poppins,sans-serif;color:var(--muted,#6B5A93)">Mei, a former lab mouse, reads the studies so you don’t have to.</p></div></div>',
   '<p class="lede">The week’s most interesting medical studies in plain English, how much to trust each one, and the big trials still to come.</p>',
   '<nav class="rh-jump" aria-label="Jump to"><a href="#news">📰 In the news</a><a href="#newcastle" class="rc-local">📍 Trials in Newcastle</a><a href="#australia">🇦🇺 Join from anywhere in Australia</a><a href="#worldwide">🌏 Join from anywhere in the world</a></nav>',
   '<h2 id="news">This week in research</h2><p class="meta">' + e(w0["week"]) + "</p>"] + [card(s) for s in w0["studies"]]

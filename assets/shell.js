@@ -2109,7 +2109,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     if (medOnly || q.get("date") || q.get("play") !== null) { start(); return; }
     sp.style.setProperty("--accent", accentOf(g));
     var einToday = (!g.weekly && !g.dailyLine || (((g.nmode ? window.MW_EINSTEIN_N : window.MW_EINSTEIN) || {})[g.id] || []).indexOf(today) >= 0) && diffFor(g, today, dow) === "Einstein";
-    sp.innerHTML = '<div class="splash-in">' + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + g.icon + "</div><p class=\"sp-title\" role=\"heading\" aria-level=\"2\">" + g.name + "</p><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
+    sp.innerHTML = '<div class="splash-in">' + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + g.icon + "</div><h1 class=\"sp-title\">" + g.name + "</h1><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
       '<button class="big" type="button" id="mw-play">' + (st && st.done ? "Review" : "Play") + "</button>" +
       '<div class="meta"><b>' + nice(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</b><br>" + (g.dailyLine ? g.dailyLine : g.weekly ? (g.weeklyLine || "A new quiz every Monday. Ten questions, one theme.") : "Today: " + diffFor(g, today, dow) + ". " + DIFFQ[diffFor(g, today, dow)]) +
       (st && st.s.streak ? " &middot; Streak &#128293; " + st.s.streak : "") + "</div><p class=\"mw-live\" hidden></p></div>";
@@ -2590,6 +2590,21 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       main.insertBefore(nav, main.firstChild);
     }
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", draw); else draw();
+  })();
+  // ---------- long source lists: fold behind "Show all N sources" on screen (keeps long pages shorter on phones) ----------
+  (function () {
+    function fold() {
+      Array.prototype.forEach.call(document.querySelectorAll("main ul.src"), function (ul) {
+        var n = ul.children.length, h = ul.previousElementSibling;
+        if (n <= 8 || ul.closest("details") || !h || !/^H[23]$/.test(h.tagName)) return;
+        var d = document.createElement("details"), sm = document.createElement("summary");
+        d.className = "src-fold"; sm.textContent = "Show all " + n + " " + h.textContent.trim().toLowerCase();
+        ul.parentNode.insertBefore(d, ul); d.appendChild(sm); d.appendChild(ul);
+      });
+    }
+    window.addEventListener("beforeprint", function () { Array.prototype.forEach.call(document.querySelectorAll("details.src-fold:not([open])"), function (d) { d.setAttribute("open", ""); d.setAttribute("data-print-open", ""); }); });
+    window.addEventListener("afterprint", function () { Array.prototype.forEach.call(document.querySelectorAll("details[data-print-open]"), function (d) { d.removeAttribute("open"); d.removeAttribute("data-print-open"); }); });
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fold); else fold();
   })();
   window.MW = { hub: hub, game: game, modal: modal, page: page, feedback: feedback };
 })();

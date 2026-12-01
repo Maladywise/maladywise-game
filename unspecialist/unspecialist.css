@@ -36,7 +36,7 @@
 .us-home{display:flex;flex-direction:column;gap:16px}
 .us-brand{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .us-brand>div{display:flex;flex-direction:column;gap:2px}
-.us-title{font-family:var(--title);font-size:28px;font-weight:700;color:var(--brand);line-height:1.1}
+.us-title{display:block;margin:0;font-family:var(--title);font-size:28px;font-weight:700;color:var(--brand);line-height:1.1}
 .us-rank{background:var(--us-rank);color:var(--us-rank-ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
 .us-rank .us-kick{color:#D9CFF2}
 .us-rname{font-family:var(--title);font-size:22px;font-weight:700}

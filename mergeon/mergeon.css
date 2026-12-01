@@ -190,6 +190,7 @@ html[data-theme="dark"] .mrg-book,html[data-theme="dark"] .mrg-mm{--muted:#B4A8C
 .mrg-help-more{margin:0 0 12px;border-top:1px solid var(--line,#D9D1E3);padding-top:6px}
 .mrg-help-more summary{cursor:pointer;font-weight:600;font-size:14.5px;min-height:44px;display:flex;align-items:center;color:var(--accent,#4A3480)}
 .mrg-help-more ul{margin-top:6px}
+html[data-theme="dark"] .mrg-help-card h2,html[data-theme="dark"] .mrg-help-more summary{color:#C9B8F0}
 #mrg .over .ovbtns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
 #mrg .over .ovbtns .btn{min-height:44px}
 #mrg .over .ovnote{font-size:12px;color:var(--muted,#7a7090)}
@@ -226,8 +227,8 @@ html[data-theme="dark"] .mrg-book,html[data-theme="dark"] .mrg-mm{--muted:#B4A8C
 #mrg .skins{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:8px 0 2px}
 #mrg .skins .sk-lab{font:700 11px/1 var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:2px}
 #mrg .skins .sk{font:600 13px/1 var(--body);padding:7px 11px;border-radius:999px;border:1.5px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;cursor:pointer}
-#mrg .skins .sk.on{border-color:var(--ink,#2A1E3D);background:var(--ink,#2A1E3D);color:#fff}
-#mrg .skins .sk.lk{opacity:.55}
+#mrg .skins .sk.on{border-color:var(--ink,#2A1E3D);background:var(--ink,#2A1E3D);color:var(--bg,#fff)}
+#mrg .skins .sk.lk{color:var(--muted);border-style:dashed}
 #mrg.desk .skins{grid-column:2;grid-row:6;align-self:start;justify-content:flex-start;margin-top:10px}
 /* 28 Nov 2026: miracle win after a lost ward */
 #mrg .ovcard.miracle{border:2px solid #F5B83D;box-shadow:0 0 0 4px color-mix(in srgb,#F5B83D 25%,transparent),0 12px 30px rgba(0,0,0,.18)}
@@ -276,3 +277,8 @@ html[data-theme="dark"] .mrg-book,html[data-theme="dark"] .mrg-mm{--muted:#B4A8C
 .mrg-card-art{position:relative}
 .mrg-card-art.poked::after{content:attr(data-poke);position:absolute;left:50%;top:0;transform:translateX(-50%);font-weight:700;white-space:nowrap;animation:mrg-poke 1.2s ease-out forwards;pointer-events:none}
 @keyframes mrg-poke{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-34px)}}
+/* Tap targets (Dec 2026): 44px rows; invisible 44px hit areas on the small game buttons so the board keeps its size */
+#mrg .arow{min-height:44px}
+#mrg .mute,#mrg .tool,#mrg .skins .sk,#mrg .gl{position:relative}
+#mrg .mute::after{content:"";position:absolute;inset:-6px}
+#mrg .tool::after,#mrg .skins .sk::after,#mrg .gl::after{content:"";position:absolute;inset:-8px -2px}

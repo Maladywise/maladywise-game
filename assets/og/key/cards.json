@@ -71,6 +71,12 @@
 "v": "dda888f0",
 "title": "Dxtective"
 },
+"dxg": {
+"file": "assets/og/dxg.png",
+"key": "cb32505b75b5",
+"v": "38e0a903",
+"title": "Dx Gauntlet"
+},
 "ecg-quiz": {
 "file": "assets/og/key/ecg-quiz.png",
 "key": "1f95bc0be026",
@@ -88,6 +94,12 @@
 "key": "c41ace4f63f8",
 "v": "2871e7e2",
 "title": "Fridaemia"
+},
+"funny-scales": {
+"file": "assets/og/key/funny-scales.png",
+"key": "516eacbd35fb",
+"v": "a40a2d15",
+"title": "Funny medical scales"
 },
 "gaslitis": {
 "file": "assets/og/gaslitis.png",
@@ -185,11 +197,29 @@
 "v": "8295a9c3",
 "title": "Panelysis"
 },
+"printables": {
+"file": "assets/og/key/printables.png",
+"key": "b8b8d239de7c",
+"v": "0941a3a3",
+"title": "Free printable health forms"
+},
 "sensitosis": {
 "file": "assets/og/sensitosis.png",
 "key": "ec7f60103bbc",
 "v": "ff0271d4",
 "title": "Sensitosis"
+},
+"signs": {
+"file": "assets/og/key/signs.png",
+"key": "08ffecf00bd4",
+"v": "bced335e",
+"title": "Eponymous medical signs"
+},
+"site-stats": {
+"file": "assets/og/key/site-stats.png",
+"key": "b15f36d01c93",
+"v": "20cfbccc",
+"title": "Malady Wise in numbers"
 },
 "specialty-quiz": {
 "file": "assets/og/key/specialty-quiz.png",

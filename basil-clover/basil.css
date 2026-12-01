@@ -239,3 +239,5 @@
 .bk-go:hover{background:#FFC61A!important}.bk-go:active{transform:translateY(1px);box-shadow:none}
 .bk-endnote{margin:8px 0 0;font-size:13px;line-height:1.35;opacity:.8;text-align:center}
 .bk-hsst{flex-wrap:wrap;justify-content:center;max-width:100%}.bk-hsst button{flex:0 0 auto}
+/* Tap targets (Dec 2026): menu, guide and score tabs at least 44px tall */
+.bk-sbn,.bk-gtabs button,.bk-tabs button{min-height:44px}
