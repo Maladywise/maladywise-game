@@ -164,6 +164,11 @@ async function addCountry(tz) {
   memCc[cc] = (memCc[cc] || 0) + 1;
   if (kv && kv.isReady) { try { await kv.hIncrBy("cc:" + d, cc, 1); await kv.expire("cc:" + d, 60 * 60 * 24 * 400); } catch (e) {} }
 }
+async function visitorsToday() { // 2 Dec 2026: browsers seen today (each counts once a day, from the time-zone ping)
+  const d = sydDay(); let h = null;
+  if (kv && kv.isReady) { try { h = await kv.hGetAll("cc:" + d); } catch (e) {} } else if (memCcDay === d) h = memCc;
+  let t = 0; for (const k in h || {}) t += Number(h[k] || 0); return t;
+}
 async function addPageView() {
   const d = sydDay();
   if (memPvDay !== d) { memPvDay = d; memPv = 0; }
@@ -450,7 +455,7 @@ const server = http.createServer(async (req, res) => {
       const cut = Date.now() - WINDOW, by = {}; let n = 0;
       for (const v of seen.values()) if (v.t >= cut) { n++; if (v.g) by[v.g] = (by[v.g] || 0) + 1; }
       res.writeHead(200, { "Content-Type": "application/json" });
-      return res.end(JSON.stringify({ online: n, games: by, today: await today(), heat: await heat(), solved: await solvedToday(), day: sydDay() }));
+      return res.end(JSON.stringify({ online: n, games: by, today: await today(), heat: await heat(), solved: await solvedToday(), visitors: await visitorsToday(), day: sydDay() }));
     }
     if (url.pathname === "/top") {
       const b = lbBoard(url.searchParams.get("b"));

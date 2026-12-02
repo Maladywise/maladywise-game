@@ -1830,3 +1830,4 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .sp-lines a,.mw-ab-more a,.wd li a.wu{display:inline-flex;align-items:center;min-height:44px;margin-top:-12px;margin-bottom:-12px}
 .masc-link{display:inline-block;min-width:44px;min-height:44px}
 .mz-nav a{display:inline-flex;align-items:center;min-height:44px} /* design polish 2 Dec 2026: 44px tap targets on sign and mascot prev/next */
+.mw-vis{display:inline-flex;align-items:baseline;padding:3px 10px;border-radius:12px;font-weight:600;line-height:1.35;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2)}
