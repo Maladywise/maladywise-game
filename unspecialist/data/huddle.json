@@ -3133,5 +3133,470 @@
   "why": "FND is a real, positive diagnosis, never just ‘tests normal’ or ‘stress’. It needs specific signs, and it can coexist with other neurological disease, so keep investigating new or changing symptoms.",
   "source": "https://doi.org/10.1001/jamaneurol.2018.1264",
   "cu": "Neurology"
+ },
+ {
+  "id": "2612h01",
+  "room": "mind",
+  "q": "Prolonged-release melatonin 2 mg is approved for short-term primary insomnia from what age?",
+  "options": [
+   "18 years",
+   "55 years",
+   "40 years",
+   "75 years"
+  ],
+  "answer": 1,
+  "why": "It's indicated for short-term use (up to 3 weeks) in people 55 and over with poor sleep quality. CBT for insomnia is still first-line.",
+  "source": "https://www.nps.org.au/radar/articles/melatonin-prolonged-release-tablets-circadin-for-primary-insomnia-in-older-people",
+  "cu": "Sleep"
+ },
+ {
+  "id": "2612h02",
+  "room": "kids",
+  "q": "A 16-year-old can't fall asleep before 2am, can't wake for school and sleeps till noon on weekends. Most likely?",
+  "options": [
+   "Delayed sleep phase",
+   "Obstructive apnoea",
+   "Narcolepsy type 1",
+   "Just being lazy"
+  ],
+  "answer": 0,
+  "why": "Delayed sleep phase is most common in teenagers (about 7%). Their body clock runs late. Light in the morning and a steady wake time help.",
+  "source": "https://www.sleephealthfoundation.org.au/delayed-sleep-phase-syndrome-dsps.html",
+  "cu": "Sleep"
+ },
+ {
+  "id": "2612h03",
+  "room": "blind",
+  "q": "How does sleep apnoea often present differently in women?",
+  "options": [
+   "Only after menopause",
+   "It doesn't occur in women",
+   "Fatigue, insomnia, headaches",
+   "Louder snoring than men"
+  ],
+  "answer": 2,
+  "why": "Women more often report tiredness, low mood, morning headaches and waking, rather than classic snoring. They're often treated for insomnia or depression instead.",
+  "source": "https://www.jeanhailes.org.au/articles/is-it-tiredness-or-is-it-sleep-apnoea-free-health-article/",
+  "cu": "Sleep"
+ },
+ {
+  "id": "2612h04",
+  "room": "chronic",
+  "q": "When is an HFE gene test for haemochromatosis rebated by Medicare?",
+  "options": [
+   "Only after a liver biopsy",
+   "Any tired adult who asks for it",
+   "Anyone aged over 50, yearly",
+   "Raised iron studies on repeat"
+  ],
+  "answer": 3,
+  "why": "It's rebated when transferrin saturation or ferritin is raised on repeated testing, or the person has a first-degree relative with haemochromatosis or C282Y homozygosity.",
+  "source": "https://www9.health.gov.au/mbs/fullDisplay.cfm?type=item&q=73317",
+  "cu": "Genetics"
+ },
+ {
+  "id": "2612h05",
+  "room": "womens",
+  "q": "A non-invasive prenatal test (NIPT) shows a high chance of trisomy 21. What does it mean?",
+  "options": [
+   "The baby has Down syndrome",
+   "The lab made an error",
+   "Repeat NIPT in 6 months",
+   "Confirm with CVS or amnio"
+  ],
+  "answer": 3,
+  "why": "NIPT is a screening test and can't diagnose. Offer a diagnostic test (CVS or amniocentesis) before any irreversible decision; the choice is hers.",
+  "source": "https://www.pregnancybirthbaby.org.au/non-invasive-prenatal-testing-nipt",
+  "cu": "Genetics"
+ },
+ {
+  "id": "2612h06",
+  "room": "womens",
+  "q": "A trans man, 30, on testosterone, has a cervix and has had sex. Cervical screening?",
+  "options": [
+   "Not needed on testosterone",
+   "Yearly Pap smears",
+   "Only if he has symptoms",
+   "Every 5 years, as usual"
+  ],
+  "answer": 3,
+  "why": "Screening follows the organs: anyone with a cervix aged 25 to 74 who has ever been sexually active. Offer self-collection.",
+  "source": "https://www.health.gov.au/our-work/national-cervical-screening-program/getting-a-cervical-screening-test/who-should-get-a-cervical-screening-test",
+  "cu": "LGBTIQ+ health"
+ },
+ {
+  "id": "2612h07",
+  "room": "drugs",
+  "q": "Gender-affirming testosterone: which blood test watches for a common side effect?",
+  "options": [
+   "Lipase",
+   "Amylase",
+   "Troponin",
+   "Haematocrit"
+  ],
+  "answer": 3,
+  "why": "Testosterone can raise haematocrit. If it's over 0.50, look for other causes such as smoking, then lower the dose or stretch the interval.",
+  "source": "https://www.mja.com.au/journal/2019/211/3/position-statement-hormonal-management-adult-transgender-and-gender-diverse",
+  "cu": "LGBTIQ+ health"
+ },
+ {
+  "id": "2612h08",
+  "room": "chronic",
+  "q": "A patient wants compounded semaglutide from an online clinic. What's the status in Australia?",
+  "options": [
+   "Allowed for over-65s",
+   "Fine if cheaper",
+   "Compounding is banned",
+   "Allowed with a script"
+  ],
+  "answer": 2,
+  "why": "Compounding GLP-1 medicines like semaglutide and tirzepatide has been banned since 1 October 2024. Only registered products should be used.",
+  "source": "https://www1.racgp.org.au/newsgp/clinical/replica-ozempic-and-mounjaro-to-be-banned",
+  "cu": "Nutrition and obesity"
+ },
+ {
+  "id": "2612h09",
+  "room": "kids",
+  "q": "A family is raising their toddler vegan. Which supplement is most important?",
+  "options": [
+   "Vitamin E",
+   "Vitamin C",
+   "Vitamin A",
+   "Vitamin B12"
+  ],
+  "answer": 3,
+  "why": "B12 comes almost only from animal foods, so many vegan children need a supplement. Iron and other nutrients need checking with a dietitian too.",
+  "source": "https://www.pregnancybirthbaby.org.au/vegetarian-and-vegan-feeding-guide-for-babies",
+  "cu": "Nutrition and obesity"
+ },
+ {
+  "id": "2612h10",
+  "room": "chronic",
+  "q": "Which adults are now usually considered for bariatric surgery?",
+  "options": [
+   "Only after age 60",
+   "BMI 30, no other conditions",
+   "BMI 35 or more",
+   "Only BMI 50 or more"
+  ],
+  "answer": 2,
+  "why": "Current criteria: BMI 35 or more regardless of other conditions, or BMI 30 or more with type 2 diabetes. The old cut-off was 40.",
+  "source": "https://www1.racgp.org.au/getattachment/ce718c89-2693-4785-915b-53987f42fc09/Bariatric-surgery.aspx",
+  "cu": "Nutrition and obesity"
+ },
+ {
+  "id": "2612h11",
+  "room": "outreach",
+  "q": "Which adults are generally considered immune to measles in Australia?",
+  "options": [
+   "Anyone over 30",
+   "Born before 1966",
+   "Anyone who had chickenpox",
+   "Born before 1990"
+  ],
+  "answer": 1,
+  "why": "People born before 1966 are generally considered immune. If unsure, giving MMR is simpler than testing.",
+  "source": "https://immunisationhandbook.health.gov.au/node/627",
+  "cu": "Population health"
+ },
+ {
+  "id": "2612h12",
+  "room": "desk",
+  "q": "A child in your waiting room looks like measles. When do you notify public health?",
+  "options": [
+   "At the end of the week",
+   "When the PCR is back",
+   "By phone, on suspicion",
+   "Only if two cases"
+  ],
+  "answer": 2,
+  "why": "Notify by phone as soon as you suspect it, without waiting for results. Isolate the patient and list who was in the waiting room.",
+  "source": "https://www.health.nsw.gov.au/Infectious/alerts/Documents/measles-clinician-alert-nov25.pdf",
+  "cu": "Population health"
+ },
+ {
+  "id": "2612h13",
+  "room": "consult",
+  "q": "Which statement about decision-making capacity is correct?",
+  "options": [
+   "It's all or nothing",
+   "It's decision-specific",
+   "Family decides it",
+   "Dementia removes it"
+  ],
+  "answer": 1,
+  "why": "Adults are presumed to have capacity. It's assessed for each decision at the time it's made, so someone can decide some things and not others.",
+  "source": "https://dcj.nsw.gov.au/resources/capacity-toolkit/decision-making-and-capacity-module/chapter-2-the-right-to-make-decisions/presumption-of-decision-making-ability.html",
+  "cu": "Ethics and law"
+ },
+ {
+  "id": "2612h14",
+  "room": "mind",
+  "q": "A patient credibly threatens to kill a named person and won't agree to you telling anyone. Can you disclose?",
+  "options": [
+   "Yes, to prevent serious harm",
+   "Never, it's strictly confidential",
+   "Only to their own family",
+   "Only once you have a court order"
+  ],
+  "answer": 0,
+  "why": "Privacy law allows disclosure without consent when it's impracticable to get consent and you reasonably believe it's needed to lessen or prevent a serious threat to life, health or safety.",
+  "source": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-c-permitted-general-situations",
+  "cu": "Ethics and law"
+ },
+ {
+  "id": "2612h15",
+  "room": "desk",
+  "q": "In open disclosure, what's true about saying 'I'm sorry'?",
+  "options": [
+   "Avoid it in writing",
+   "Only lawyers may say it",
+   "It's legally protected",
+   "It admits legal liability"
+  ],
+  "answer": 2,
+  "why": "Every Australian jurisdiction has apology laws. A sincere apology is a core part of open disclosure and is protected in legal proceedings.",
+  "source": "https://www.safetyandquality.gov.au/sites/default/files/2026-06/open-disclosure-fact-sheet-when-and-how-do-it.pdf",
+  "cu": "Quality and safety"
+ },
+ {
+  "id": "2612h16",
+  "room": "drugs",
+  "q": "What does Tall Man lettering (for example, hydrOXYzine and hydrALAZINE) aim to prevent?",
+  "options": [
+   "Look-alike name mix-ups",
+   "Dose rounding errors",
+   "Wrong-route errors",
+   "Allergy errors"
+  ],
+  "answer": 0,
+  "why": "Mixed-case letters highlight the differences between look-alike and sound-alike names, so the wrong medicine is picked less often.",
+  "source": "https://www.safetyandquality.gov.au/our-work/medication-safety/safer-naming-labelling-packaging-and-storage-medicines/national-tall-man-lettering-list",
+  "cu": "Quality and safety"
+ },
+ {
+  "id": "2612h17",
+  "room": "desk",
+  "q": "Since November 2025, which can count instead of a recent face-to-face visit for GP telehealth eligibility?",
+  "options": [
+   "MyMedicare registration",
+   "Any phone call",
+   "A pharmacy visit",
+   "A My Health Record login"
+  ],
+  "answer": 0,
+  "why": "The 'eligible telehealth practitioner' rule needs a face-to-face visit in the past 12 months, or registration with the practice in MyMedicare. Some groups are exempt.",
+  "source": "https://www.health.gov.au/sites/default/files/2025-11/askmbs-advisory-mbs-telehealth-eligible-telehealth-practitioner-previously-known-as-established-clinical-relationship-requirements-clarification.pdf",
+  "cu": "Digital health"
+ },
+ {
+  "id": "2612h18",
+  "room": "treatment",
+  "q": "Swimmer's ear (acute otitis externa) in a well adult. First-line treatment?",
+  "options": [
+   "Oral amoxicillin for a week",
+   "Clean, then steroid-antibiotic drops",
+   "Oral antifungal tablets for 2 weeks",
+   "Ear syringing with warm water"
+  ],
+  "answer": 1,
+  "why": "Dry aural toilet, then topical antibiotic plus steroid drops for about a week. Oral antibiotics only if it spreads or the person is unwell.",
+  "source": "https://www.racgp.org.au/getattachment/5635a887-98bd-45c4-9546-248c13afc210/Acute-otitis-externa.aspx",
+  "cu": "ENT"
+ },
+ {
+  "id": "2612h19",
+  "room": "kids",
+  "q": "A 4-year-old has glue ear after an ear infection. Hearing and speech seem fine. Plan?",
+  "options": [
+   "Review at 3 months",
+   "Grommets straight away",
+   "Nasal steroid spray",
+   "Antibiotics for a month"
+  ],
+  "answer": 0,
+  "why": "Most effusions clear on their own: about 90% by 3 months. Review then, and refer for audiology if it persists or hearing is affected.",
+  "source": "https://www.rch.org.au/primary-care-liaison/prereferral_guidelines/Otitis_media_with_effusion/",
+  "cu": "ENT"
+ },
+ {
+  "id": "2612h20",
+  "room": "kids",
+  "q": "A 16-year-old with an eating disorder has potassium 2.8 mmol/L. Action?",
+  "options": [
+   "Dietitian next week",
+   "Oral potassium and home",
+   "Repeat the test in a month",
+   "Same-day admission"
+  ],
+  "answer": 3,
+  "why": "Potassium under 3.0 is a reason for ED or medical admission, as are a resting heart rate of 50 or less and a big postural drop.",
+  "source": "https://www.rch.org.au/uploadedFiles/Main/Content/adolescent-medicine/RCH%20Eating%20Disorder%20Pre-Referral%20Guidelines_Aug2025%20(1).pdf",
+  "cu": "Adolescent health"
+ },
+ {
+  "id": "2612h21",
+  "room": "outreach",
+  "q": "Unvaccinated traveller bitten by a dog in Bali. After washing the wound, what's needed?",
+  "options": [
+   "Rabies vaccine and immunoglobulin",
+   "Antibiotics and nothing else",
+   "Tetanus booster and nothing else",
+   "Watch the dog for 10 days first"
+  ],
+  "answer": 0,
+  "why": "Wash thoroughly with soap and water and apply antiseptic. An unvaccinated person needs rabies immunoglobulin plus 4 doses of vaccine, as soon as possible.",
+  "source": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/rabies-and-other-lyssaviruses",
+  "cu": "Travel medicine"
+ },
+ {
+  "id": "2612h22",
+  "room": "drugs",
+  "q": "From what age can a child have the injectable typhoid vaccine?",
+  "options": [
+   "12 months",
+   "10 years",
+   "6 weeks",
+   "2 years"
+  ],
+  "answer": 3,
+  "why": "Injectable typhoid vaccine is recommended from age 2 for travel to endemic areas. People visiting friends and relatives are at higher risk.",
+  "source": "https://immunisationhandbook.health.gov.au/recommendations/children-aged-2-years-and-adults-travelling-to-typhoid-endemic-regions-are-recommended-to-receive-typhoid-vaccine",
+  "cu": "Travel medicine"
+ },
+ {
+  "id": "2612h23",
+  "room": "mind",
+  "q": "You're treating a nurse with depression who's engaged in care and working safely. Notification?",
+  "options": [
+   "Required if on medicines",
+   "Not required",
+   "Mandatory, always",
+   "Required after 3 months"
+  ],
+  "answer": 1,
+  "why": "For impairment, treating practitioners only notify when it places the public at substantial risk of harm. That's a very high bar. (WA treating practitioners are exempt.)",
+  "source": "https://www.ahpra.gov.au/Notifications/Raise-a-concern/Mandatory-notifications.aspx",
+  "cu": "Professionalism"
+ },
+ {
+  "id": "2612h24",
+  "room": "drugs",
+  "q": "What did the PRECISE trial find about pregabalin for sciatica?",
+  "options": [
+   "Large pain relief",
+   "No benefit, more side effects",
+   "Works only for night pain",
+   "Cures nerve damage completely"
+  ],
+  "answer": 1,
+  "why": "Pregabalin didn't reduce leg pain more than placebo at 8 or 52 weeks, and caused more side effects.",
+  "source": "https://doi.org/10.1056/NEJMoa1614292",
+  "cu": "Pain"
+ },
+ {
+  "id": "2612h25",
+  "room": "treatment",
+  "q": "A contact lens wearer has a painful red eye and a white spot on the cornea. Action?",
+  "options": [
+   "Urgent ophthalmology today",
+   "Chloramphenicol, review in a week",
+   "Steroid drops",
+   "Lubricant drops"
+  ],
+  "answer": 0,
+  "why": "Think microbial keratitis: an eye emergency. Stop lens wear, bring the lenses and case, and get urgent ophthalmic review. No steroid drops.",
+  "source": "https://www1.racgp.org.au/ajgp/2019/august/management-of-microbial-keratitis-in-general-pract",
+  "cu": "Eye"
+ },
+ {
+  "id": "2612h26",
+  "room": "blind",
+  "q": "Roughly what share of men over 60 will have a minimal-trauma fracture in their remaining life?",
+  "options": [
+   "1 in 10",
+   "1 in 25",
+   "1 in 4",
+   "1 in 100"
+  ],
+  "answer": 2,
+  "why": "About 25% of men over 60 (and 44% of women). Osteoporosis in men is missed often; look for causes like low testosterone, alcohol and steroids.",
+  "source": "https://healthybonesaustralia.org.au/wp-content/uploads/2024/03/hba-racgp-guidelines-2024.pdf",
+  "cu": "Men's health"
+ },
+ {
+  "id": "2612h27",
+  "room": "consult",
+  "q": "A 28-year-old has a painless, hard lump in one testicle. First steps?",
+  "options": [
+   "Antibiotics, review in 6 weeks",
+   "Repeat exam in 3 months",
+   "Ultrasound and tumour markers",
+   "Reassure: it's a cyst"
+  ],
+  "answer": 2,
+  "why": "Urgent scrotal ultrasound plus AFP, beta-hCG and LDH. Testicular cancer is most common in men aged about 20 to 40.",
+  "source": "https://www.cancer.org.au/cancer-information/types-of-cancer/testicular-cancer",
+  "cu": "Men's health"
+ },
+ {
+  "id": "2612h28",
+  "room": "drugs",
+  "q": "Starting regular opioids for a palliative patient. What should you prescribe with them?",
+  "options": [
+   "Regular laxative",
+   "Benzodiazepine",
+   "Proton pump inhibitor",
+   "Antihistamine"
+  ],
+  "answer": 0,
+  "why": "Everyone taking opioids regularly needs a laxative. Opioid constipation doesn't wear off.",
+  "source": "https://australianprescriber.tg.org.au/articles/opioids-clinical-applications-in-palliative-care.html",
+  "cu": "Palliative care"
+ },
+ {
+  "id": "2612h29",
+  "room": "resus",
+  "q": "COPD flare, SpO2 85% on air. What saturation should oxygen aim for?",
+  "options": [
+   "96 to 100%",
+   "88 to 92%",
+   "80 to 85%",
+   "100%"
+  ],
+  "answer": 1,
+  "why": "Titrate oxygen to 88 to 92% in COPD. Too much oxygen can cause carbon dioxide retention.",
+  "source": "https://copdx.org.au/copd-x-plan/x-manage-exacerbations/x3-refer-appropriately-to-prevent-further-deterioration-p/x31-controlled-oxygen-delivery/",
+  "cu": "Respiratory"
+ },
+ {
+  "id": "2612h30",
+  "room": "blind",
+  "q": "An adult with Down syndrome has new memory loss. Before calling it dementia, check for...",
+  "options": [
+   "Only a brain MRI",
+   "Nothing else, it's expected",
+   "Thyroid, hearing, vision, mood",
+   "Vitamin C levels"
+  ],
+  "answer": 2,
+  "why": "Dementia does come earlier in Down syndrome, but treatable causes are common: thyroid disease, hearing and vision loss, depression, sleep apnoea and coeliac disease.",
+  "source": "https://www.downsyndrome.org.au/blog/resource/down-syndrome-and-dementia-a-guide-for-families",
+  "cu": "Disability"
+ },
+ {
+  "id": "2612h31",
+  "room": "kids",
+  "q": "A child is 2 years behind on vaccines after one dose of each. What do you do?",
+  "options": [
+   "Test antibodies first",
+   "Restart the whole schedule",
+   "Skip the missed doses",
+   "Continue where they left off"
+  ],
+  "answer": 3,
+  "why": "In almost all cases, don't restart a schedule, however long the gap. Plan catch-up from the doses already given.",
+  "source": "https://immunisationhandbook.health.gov.au/contents/catch-up-vaccination",
+  "cu": "Immunisation"
  }
 ]

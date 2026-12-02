@@ -7978,5 +7978,3129 @@
     "url": "https://uroweb.org/guidelines/urolithiasis"
    }
   ]
+ },
+ {
+  "id": "2612-tegan",
+  "room": "resus",
+  "cu": "Respiratory",
+  "name": "Tegan",
+  "age": 26,
+  "critical": true,
+  "criticalWhy": "Severe asthma can tip into life-threatening asthma within minutes. She can't wait in the queue.",
+  "who": "Walked in from the café next door. Reception note: 'bit puffed, wants a Ventolin script'.",
+  "blurb": "'Just needs a Ventolin script'",
+  "opening": "\"Sorry... ran out of... my puffer.\" (Three words, then a breath.)",
+  "actions": [
+   {
+    "id": "obs",
+    "g": "e",
+    "label": "SpO2, pulse, resp rate, can she talk?",
+    "min": 1,
+    "text": "SpO2 91% on air. Pulse 124. Resp rate 30. Speaks in words, not sentences. Using neck muscles.",
+    "key": true,
+    "why": "Words not sentences and SpO2 under 92%: this is severe asthma."
+   },
+   {
+    "id": "salb",
+    "g": "t",
+    "label": "Salbutamol 12 puffs via spacer, repeat every 20 min",
+    "min": 2,
+    "text": "Some easing after the first round. Still tight.",
+    "key": true,
+    "why": "Repeated salbutamol by spacer is first-line, started straight away."
+   },
+   {
+    "id": "o2",
+    "g": "t",
+    "label": "Oxygen, titrated to the target range",
+    "min": 1,
+    "text": "SpO2 up to 94%.",
+    "key": true,
+    "why": "Give oxygen when SpO2 is below 92%, and don't overshoot."
+   },
+   {
+    "id": "amb",
+    "g": "h",
+    "label": "Call 000 now",
+    "min": 1,
+    "text": "Ambulance on its way, 15 minutes.",
+    "key": true,
+    "why": "Severe asthma needs hospital. Call early and keep treating."
+   },
+   {
+    "id": "ipra",
+    "g": "t",
+    "label": "Add ipratropium (8 puffs via spacer)",
+    "min": 1,
+    "text": "Given with the second round of salbutamol.",
+    "why": "Ipratropium is added in severe asthma for the first hour."
+   },
+   {
+    "id": "pred",
+    "g": "t",
+    "label": "Oral prednisolone now",
+    "min": 1,
+    "text": "Swallowed with water between puffs.",
+    "key": true,
+    "why": "Early steroids cut relapse and admission."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 1,
+    "text": "Thought she'd just get a script. Scared now. Hasn't had a preventer for a year (cost).",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I've been waking every night with it for two weeks.\"",
+    "flag": "else",
+    "why": "Night waking for weeks: asthma was out of control well before today."
+   },
+   {
+    "id": "pef",
+    "g": "t",
+    "label": "Peak flow before any treatment",
+    "min": 2,
+    "text": "She can't do a proper blow.",
+    "flag": "low",
+    "why": "Don't delay treatment for lung function tests. Treat first, measure later."
+   },
+   {
+    "id": "sed",
+    "g": "t",
+    "label": "Something to calm her down",
+    "min": 1,
+    "text": "Drowsy. Breathing slower and shallower.",
+    "flag": "harm",
+    "why": "Sedatives in acute asthma can stop someone breathing. Never."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Panic attack",
+    "Mild asthma flare",
+    "Pneumonia",
+    "Severe acute asthma"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Repeated salbutamol by spacer, oxygen to target",
+    "Explain what's happening, and check she understands",
+    "Oral steroid now",
+    "Ambulance to hospital while you keep treating",
+    "Preventer, action plan and review within a week of discharge",
+    "Script for salbutamol and home",
+    "Chest X-ray before she goes"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "danger": [
+    5
+   ],
+   "explain": 1,
+   "critical": [
+    0,
+    3
+   ]
+  },
+  "safety": {
+   "options": [
+    "Call us if she's no better by tomorrow morning, please",
+    "Use the reliever as needed at home and rest up",
+    "Book a review in a week if she's still a bit wheezy",
+    "ED now; more salbutamol and call 000 again if worse"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Add an urgent after-hours attendance item, since this was an emergency",
+     "ok": false,
+     "why": "Those items only apply in the defined after-hours periods. This was 10:30am on a Tuesday: bill the time tier you used.",
+     "src": {
+      "t": "MBS note AN.0.19: urgent after-hours attendances",
+      "url": "https://www9.health.gov.au/mbs/fullDisplay.cfm?type=note&q=AN.0.19&qt=noteID"
+     }
+    },
+    {
+     "label": "Bill the time tier for all the time you spent treating her",
+     "ok": true,
+     "why": "Time-based attendance items count the time you were with the patient, including treatment while waiting for the ambulance.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "If they can't finish a sentence, they don't need a script. They need salbutamol, oxygen, steroids and an ambulance. Then a preventer they can afford.",
+  "sources": [
+   {
+    "t": "Australian Asthma Handbook: acute asthma in adults and adolescents",
+    "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-the-ed"
+   }
+  ]
+ },
+ {
+  "id": "2612-mel",
+  "room": "resus",
+  "cu": "Neurology",
+  "name": "Mel",
+  "age": 44,
+  "critical": true,
+  "criticalWhy": "A thunderclap headache is a bleed until proven otherwise. Every hour counts.",
+  "who": "Came straight from the gym. Notes say 'migraines'. Reception note: 'migraine, wants an injection'.",
+  "blurb": "'Migraine, wants an injection'",
+  "opening": "\"It's the worst headache of my life. It hit like a bat to the back of my head.\"",
+  "actions": [
+   {
+    "id": "onset",
+    "g": "h",
+    "label": "How fast did it reach its worst?",
+    "min": 1,
+    "text": "Peaked within seconds, mid deadlift, 40 minutes ago. Her migraines build over hours.",
+    "key": true,
+    "why": "Instant peak (thunderclap) is the feature that matters most."
+   },
+   {
+    "id": "red",
+    "g": "h",
+    "label": "Neck pain, vomiting, fainting?",
+    "min": 1,
+    "text": "Stiff neck. Vomited twice. Friend says she 'went blank' for a few seconds.",
+    "key": true,
+    "why": "Neck stiffness, exertion and brief loss of consciousness are all on the Ottawa SAH rule."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 1,
+    "text": "Thinks it's a bad migraine. Expects a jab and home. Worried about her kids at school pick-up.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 2,
+    "text": "\"My mum died of a 'brain aneurysm' at 50.\"",
+    "flag": "else",
+    "key": true,
+    "why": "A first-degree relative with an aneurysm raises the stakes even more."
+   },
+   {
+    "id": "neuro",
+    "g": "e",
+    "label": "Neuro exam and neck flexion",
+    "min": 2,
+    "text": "GCS 15. Can't bend her chin to her chest. No focal weakness.",
+    "key": true,
+    "why": "A normal neuro exam doesn't exclude a bleed."
+   },
+   {
+    "id": "bp",
+    "g": "e",
+    "label": "BP and pulse",
+    "min": 1,
+    "text": "BP 172/98. Pulse 64."
+   },
+   {
+    "id": "amb",
+    "g": "h",
+    "label": "Call 000 for ED and a CT today",
+    "min": 1,
+    "text": "Ambulance booked, priority.",
+    "key": true,
+    "why": "Non-contrast CT within 6 hours of onset is very sensitive for SAH. Get her there fast."
+   },
+   {
+    "id": "trip",
+    "g": "t",
+    "label": "Sumatriptan injection for the migraine",
+    "min": 1,
+    "text": "Given. The headache doesn't change.",
+    "flag": "harm",
+    "why": "Never treat an undifferentiated thunderclap headache as migraine. Triptans can also worsen vasospasm."
+   },
+   {
+    "id": "ct",
+    "g": "t",
+    "label": "Outpatient CT brain next week",
+    "min": 1,
+    "text": "Booked for Thursday.",
+    "flag": "low",
+    "why": "A suspected bleed needs imaging today, in ED."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Tension-type headache, severe",
+    "Migraine without aura",
+    "Possible subarachnoid bleed",
+    "Exertional neck strain"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Ambulance to ED now for urgent CT",
+    "Triptan and review if it doesn't settle",
+    "Outpatient MRI and neurology letter",
+    "Simple analgesia and an anti-emetic while waiting",
+    "Explain why this isn't her usual migraine, and check she understands",
+    "Arrange someone to collect the kids"
+   ],
+   "correct": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    1,
+    2
+   ],
+   "explain": 4,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Ambulance now; tell the crew if she gets drowsy",
+    "Call back if the headache lasts over 72 hours",
+    "Rest in a dark room; come back tomorrow if worse",
+    "Skip the gym for a week and take paracetamol"
+   ],
+   "answer": 0,
+   "danger": [
+    1,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill a long consult tier because the ambulance took 20 minutes to arrive",
+     "ok": false,
+     "why": "Bill the time you actually spent with her. If you stayed with her the whole time, that time counts; time she sat in the waiting room alone doesn't.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Ask how fast it peaked, not just how bad it is. 'Worst ever' plus 'instant' plus exertion means ED, not a triptan.",
+  "sources": [
+   {
+    "t": "Perry et al. BMJ 2011: CT within 6 hours for SAH",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3138338"
+   },
+   {
+    "t": "Ottawa SAH rule (open access review)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6549203"
+   }
+  ]
+ },
+ {
+  "id": "2612-ollie",
+  "room": "kids",
+  "cu": "ENT",
+  "name": "Ollie",
+  "age": 3,
+  "who": "Brought by his dad, Callum. Up half the night crying, pulling his ear.",
+  "blurb": "Sore ear, 'needs antibiotics'",
+  "opening": "Callum: \"He was screaming at 2am. Can we get antibiotics so we can all sleep?\"",
+  "actions": [
+   {
+    "id": "hx",
+    "g": "h",
+    "label": "Story: fever, eating, drinking, wet nappies",
+    "min": 2,
+    "text": "Ear pain since yesterday, fever 38.4 overnight. Drinking well, playing between doses of paracetamol.",
+    "key": true,
+    "why": "Systemically well, drinking and playing changes the plan."
+   },
+   {
+    "id": "risk",
+    "g": "h",
+    "label": "Risk factors: past ear infections, Aboriginal or Torres Strait Islander?",
+    "min": 1,
+    "text": "Second ear infection ever. Not Aboriginal or Torres Strait Islander. No grommets, no other conditions.",
+    "key": true,
+    "why": "High-risk groups get antibiotics. Ollie isn't one of them."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Callum thinks antibiotics are the only fix. Worried it'll burst. Has work tomorrow.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"His big sister had grommets. Will he need them?\"",
+    "flag": "else"
+   },
+   {
+    "id": "oto",
+    "g": "e",
+    "label": "Otoscopy, both ears",
+    "min": 2,
+    "text": "Left drum red and bulging. Right drum normal. No discharge.",
+    "key": true,
+    "why": "A bulging drum confirms acute otitis media."
+   },
+   {
+    "id": "gen",
+    "g": "e",
+    "label": "General look, temp, neck, chest",
+    "min": 1,
+    "text": "Temp 37.9. Alert and cheeky. Chest clear. No neck stiffness.",
+    "key": true
+   },
+   {
+    "id": "swab",
+    "g": "t",
+    "label": "Ear swab",
+    "min": 1,
+    "text": "Nothing to swab: the drum is intact.",
+    "flag": "low",
+    "why": "No discharge, nothing to culture."
+   },
+   {
+    "id": "decong",
+    "g": "t",
+    "label": "Decongestant and antihistamine",
+    "min": 1,
+    "text": "Callum buys them on the way home.",
+    "flag": "low",
+    "why": "They don't help otitis media and can cause side effects in kids."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Acute otitis media",
+    "Otitis externa (swimmer's ear)",
+    "Glue ear (effusion)",
+    "Teething pain"
+   ],
+   "answer": 0,
+   "danger": []
+  },
+  "plan": {
+   "options": [
+    "Refer for grommets today",
+    "Regular pain relief (paracetamol or ibuprofen)",
+    "Review in 48 to 72 hours, or a delayed script",
+    "Tell Callum what would make you start antibiotics",
+    "Antibiotics now for 10 days",
+    "Explain why antibiotics often aren't needed, and check Callum understands"
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "danger": [],
+   "explain": 5,
+   "critical": [
+    1
+   ]
+  },
+  "safety": {
+   "options": [
+    "No need to come back; ear infections settle",
+    "Start the antibiotics if he cries again tonight",
+    "Come back if he's still sore in about 2 weeks",
+    "Sooner if drowsy, not drinking or ear discharge"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill otoscopy as a separate procedure",
+     "ok": false,
+     "why": "Examining the ears is part of the consultation. It isn't a separate item.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Most well kids with otitis media get better with pain relief and time. Know the high-risk list: under 6 months, unwell, both ears under 2, and many Aboriginal and Torres Strait Islander children.",
+  "sources": [
+   {
+    "t": "RACGP First Do No Harm: antibiotics for acute otitis media in children",
+    "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/first-do-no-harm/gp-resources/antibiotic-use-for-acute-otitis-media-in-children"
+   }
+  ]
+ },
+ {
+  "id": "2612-mikayla",
+  "room": "kids",
+  "cu": "Adolescent health",
+  "name": "Mikayla",
+  "age": 15,
+  "who": "Came with Mum for a cough. Mum does all the talking.",
+  "blurb": "Cough for a month",
+  "opening": "Mum: \"She's had this cough for weeks. I think it's asthma.\" Mikayla stares at her phone.",
+  "actions": [
+   {
+    "id": "alone",
+    "g": "h",
+    "label": "Explain you see teens alone for part of the visit",
+    "min": 1,
+    "text": "Mum steps out, a bit surprised. Mikayla puts the phone down.",
+    "key": true,
+    "flag": "pc",
+    "why": "Time alone is routine for teens. It's how the real story comes out."
+   },
+   {
+    "id": "conf",
+    "g": "h",
+    "label": "Explain confidentiality and its limits",
+    "min": 1,
+    "text": "\"So you won't tell Mum?\" \"Not unless you or someone else is at risk of serious harm.\"",
+    "key": true,
+    "needs": "alone",
+    "why": "Teens talk when they know what stays private and the safety exceptions."
+   },
+   {
+    "id": "heads",
+    "g": "h",
+    "label": "HEEADSSS check-in",
+    "min": 3,
+    "text": "Vapes most days, since Year 9. Craves it in class. Wants to quit, can't. Mood OK. Not self-harming.",
+    "key": true,
+    "needs": "conf",
+    "why": "The cough has a cause, and it's in her pocket."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks vaping is 'just water vapour'. Scared Mum will find out. Wants the cough gone.",
+    "flag": "ice",
+    "needs": "conf"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 2,
+    "text": "\"My mates all do it. I don't know how to say no at parties.\"",
+    "flag": "else",
+    "needs": "conf"
+   },
+   {
+    "id": "chest",
+    "g": "e",
+    "label": "Chest exam and peak flow",
+    "min": 2,
+    "text": "Chest clear. Peak flow normal for her height.",
+    "key": true
+   },
+   {
+    "id": "cxr",
+    "g": "t",
+    "label": "Chest X-ray",
+    "min": 1,
+    "text": "Normal.",
+    "flag": "low",
+    "why": "Well teen, clear chest: an X-ray adds cost and radiation, not answers."
+   },
+   {
+    "id": "tellmum",
+    "g": "h",
+    "label": "Tell Mum about the vaping on the way out",
+    "min": 1,
+    "text": "Mikayla goes red and won't make eye contact.",
+    "flag": "harm",
+    "why": "Breaking confidentiality without a safety reason loses her trust, maybe for years."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Nicotine vaping dependence",
+    "Reflux-related cough",
+    "Whooping cough (pertussis)",
+    "Cough-variant asthma"
+   ],
+   "answer": 0,
+   "danger": []
+  },
+  "plan": {
+   "options": [
+    "Explain what's in vapes, and check she understands",
+    "Scare her with pictures of lung damage",
+    "Offer to help her talk to Mum, when she's ready",
+    "Quit plan with behavioural support (for example Quitline)",
+    "Asthma preventer trial",
+    "Consider nicotine replacement if she's dependent",
+    "Review in 2 to 4 weeks"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ],
+   "danger": [
+    1
+   ],
+   "explain": 0,
+   "critical": [
+    3
+   ]
+  },
+  "safety": {
+   "options": [
+    "Sooner if breathless, chest pain, or mood drops",
+    "Come back if the cough is still there next year",
+    "Nothing needed, it's just a habit she'll outgrow",
+    "Only come back to the clinic with Mum present"
+   ],
+   "answer": 0,
+   "danger": [
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bulk bill today: at 15, Mum can no longer see her Medicare claims online",
+     "ok": true,
+     "why": "Once a child turns 14, parents lose online access to their Medicare claims history. At 15 she can get her own Medicare card.",
+     "src": {
+      "t": "Services Australia: when your child turns 14",
+      "url": "https://www.servicesaustralia.gov.au/what-happens-when-your-child-turns-14?context=60007"
+     }
+    }
+   ]
+  },
+  "pearl": "A teen cough with Mum doing the talking: see them alone, explain confidentiality, ask HEEADSSS. Nicotine replacement is safe from 12.",
+  "sources": [
+   {
+    "t": "AJGP: helping young people aged 12 to 25 quit vaping",
+    "url": "https://www1.racgp.org.au/getattachment/50476c8a-d78f-4a0b-b8b8-53c004a9d341/Assisting-young-people-aged-12-25-years-to-cease-e.aspx"
+   },
+   {
+    "t": "ADF: Australian vaping rules",
+    "url": "https://adf.org.au/insights/vaping-changes-australia/"
+   }
+  ]
+ },
+ {
+  "id": "2612-errol",
+  "room": "treatment",
+  "cu": "ENT",
+  "name": "Errol",
+  "age": 68,
+  "who": "Holding a blood-spotted hanky. Takes aspirin. Wife Joy in tow.",
+  "blurb": "Nosebleeds on and off",
+  "opening": "\"It keeps going, doc. Three times since Sunday. Joy reckons I'll bleed out.\"",
+  "actions": [
+   {
+    "id": "press",
+    "g": "t",
+    "label": "First aid: sit forward, firm pressure on the soft part, 10 min",
+    "min": 2,
+    "text": "Pressing properly for the first time. Bleeding slows to an ooze.",
+    "key": true,
+    "why": "Most bleeds stop with continuous firm pressure on the soft part of the nose."
+   },
+   {
+    "id": "hx",
+    "g": "h",
+    "label": "Which side, how much, blood down the throat?",
+    "min": 1,
+    "text": "Always the right nostril, front of the nose. No blood running down the back of the throat.",
+    "key": true,
+    "why": "Anterior, one-sided bleeds can be managed in the rooms. Posterior bleeds go to ED."
+   },
+   {
+    "id": "meds",
+    "g": "h",
+    "label": "Medicines: blood thinners?",
+    "min": 1,
+    "text": "Low-dose aspirin after a stent in 2019. No warfarin or other anticoagulant.",
+    "key": true,
+    "why": "Aspirin after a stent stays. Don't stop it for a nosebleed."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Worried it's 'blood pressure about to burst'. Wants it fixed today. Joy wants him to stop the aspirin.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I've been picking at a crust in there, to be honest.\"",
+    "flag": "else"
+   },
+   {
+    "id": "look",
+    "g": "e",
+    "label": "Look inside with a light and speculum",
+    "min": 2,
+    "text": "A prominent vessel on the right side of the septum at the front (Little's area).",
+    "key": true
+   },
+   {
+    "id": "bp",
+    "g": "e",
+    "label": "Blood pressure",
+    "min": 1,
+    "text": "148/88."
+   },
+   {
+    "id": "cautery",
+    "g": "t",
+    "label": "Topical anaesthetic, then silver nitrate to the bleeding point",
+    "min": 3,
+    "text": "Vessel cauterised. Dry.",
+    "key": true,
+    "proc": true,
+    "why": "Cautery of the visible bleeding point stops recurrent anterior bleeds."
+   },
+   {
+    "id": "bloods",
+    "g": "t",
+    "label": "FBC and clotting studies",
+    "min": 1,
+    "text": "Requested.",
+    "flag": "low",
+    "why": "An anterior bleed with a visible vessel, not on an anticoagulant, rarely needs bloods."
+   },
+   {
+    "id": "stopasp",
+    "g": "h",
+    "label": "Tell him to stop the aspirin",
+    "min": 1,
+    "text": "Joy looks relieved.",
+    "flag": "harm",
+    "why": "Stopping antiplatelets after a stent risks stent thrombosis. Not for a treatable nosebleed."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Posterior epistaxis",
+    "Anterior epistaxis",
+    "Nasal tumour",
+    "Hypertensive emergency"
+   ],
+   "answer": 1,
+   "danger": [
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Stop the aspirin",
+    "Pack both nostrils and send home",
+    "Antiseptic nasal cream for a week, no picking or blowing",
+    "Explain the cause and first aid, and check he understands",
+    "Cauterise the visible bleeding point",
+    "Repeat BP at a routine visit"
+   ],
+   "correct": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    0
+   ],
+   "explain": 3,
+   "critical": [
+    4
+   ]
+  },
+  "safety": {
+   "options": [
+    "Only worry about it if he starts to feel faint",
+    "ED if 20 minutes of pressure fails or blood in throat",
+    "Come back next month to recheck the inside of the nose",
+    "If it bleeds, lie flat and tip his head right back"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Count the cautery minutes toward the consult time tier as well",
+     "ok": false,
+     "why": "If you bill a procedure, its minutes come out of the time tier. No double-counting time across services.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Pinch the soft part, not the bridge, and lean forward, not back. Then find the vessel, cauterise it, and keep the stent patient's aspirin going.",
+  "sources": [
+   {
+    "t": "RCH clinical practice guideline: epistaxis",
+    "url": "https://www.rch.org.au/clinicalguide/guideline_index/epistaxis"
+   }
+  ]
+ },
+ {
+  "id": "2612-brodie",
+  "room": "treatment",
+  "cu": "Eye",
+  "name": "Brodie",
+  "age": 34,
+  "who": "Station hand, 3 hours from the nearest eye service. Right eye watering. Rural practice.",
+  "blurb": "'Something in my eye'",
+  "opening": "\"Was grinding a gate hinge yesterday. No goggles. Feels like there's sand in it.\"",
+  "actions": [
+   {
+    "id": "va",
+    "g": "e",
+    "label": "Visual acuity, each eye, first",
+    "min": 1,
+    "text": "Right 6/9, left 6/6.",
+    "key": true,
+    "why": "Every eye complaint gets visual acuity first. It's your baseline and your medicolegal record."
+   },
+   {
+    "id": "mech",
+    "g": "h",
+    "label": "Exactly what was he doing: grinding or hammering metal on metal?",
+    "min": 1,
+    "text": "Angle grinder only. No hammering. Felt a 'flick' in the eye.",
+    "key": true,
+    "why": "Hammering metal on metal can fire a fragment into the eye. That needs CT and an eye specialist."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Wants it out today so he can get back to the stock. Worried about the drive to the city.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Mate gave me some numbing drops from his first aid kit. They were great.\"",
+    "flag": "else",
+    "key": true,
+    "why": "Repeated anaesthetic drops damage the cornea. Find out and stop it."
+   },
+   {
+    "id": "fluor",
+    "g": "e",
+    "label": "Topical anaesthetic, fluorescein and slit lamp, evert the lid",
+    "min": 3,
+    "text": "Small metal fleck on the cornea, off-centre, with a faint rust ring. Anterior chamber quiet. Nothing under the lid. Seidel negative.",
+    "key": true,
+    "why": "Find it, check depth, and look for leaks and hidden fragments."
+   },
+   {
+    "id": "remove",
+    "g": "t",
+    "label": "Remove with a needle under the slit lamp",
+    "min": 3,
+    "text": "Fleck lifted out. Small residual rust mark.",
+    "key": true,
+    "proc": true,
+    "why": "Superficial corneal foreign bodies can be removed by a trained GP."
+   },
+   {
+    "id": "drops",
+    "g": "t",
+    "label": "Give him a bottle of anaesthetic drops to take home",
+    "min": 1,
+    "text": "He's delighted.",
+    "flag": "harm",
+    "why": "Never send topical anaesthetic home. It delays healing and can cause corneal melt."
+   },
+   {
+    "id": "ster",
+    "g": "t",
+    "label": "Steroid eye drops for comfort",
+    "min": 1,
+    "text": "Prescribed.",
+    "flag": "harm",
+    "why": "Steroid drops on a corneal wound invite infection."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Penetrating eye injury",
+    "Viral conjunctivitis",
+    "Corneal foreign body",
+    "Acute angle-closure glaucoma"
+   ],
+   "answer": 2,
+   "danger": [
+    1,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Safety glasses talk: grinding without goggles",
+    "Explain the plan and why no take-home numbing drops, and check he understands",
+    "Refer if the rust ring remains, it's central or deep",
+    "Chloramphenicol ointment for a few days",
+    "Review in 24 hours (or telehealth with a photo)",
+    "Patch the eye for 3 days and drive home"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "danger": [
+    5
+   ],
+   "explain": 1,
+   "critical": [
+    3,
+    4
+   ]
+  },
+  "safety": {
+   "options": [
+    "Come back in a week if it's still feeling gritty",
+    "No review needed once the fleck is out today",
+    "Same day if vision drops, pain worsens or pus",
+    "Use his mate's numbing drops if it stings later"
+   ],
+   "answer": 2,
+   "danger": [
+    1,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill visual acuity as a separate test",
+     "ok": false,
+     "why": "Visual acuity is part of the eye examination within the consultation.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Acuity first, mechanism second. Grinding: usually superficial. Hammering metal on metal: think penetrating injury and CT. And no numbing drops home, ever.",
+  "sources": [
+   {
+    "t": "Sydney Eye Hospital: corneal foreign body guideline",
+    "url": "https://eyeandear.org.au/wp-content/uploads/2021/11/Corneal-Foreign-Body-Clinical-Practice-Guideline1.pdf"
+   },
+   {
+    "t": "NSW ACI Eye Emergency Manual",
+    "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/eye_manual.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2612-jordan",
+  "room": "womens",
+  "cu": "LGBTIQ+ health",
+  "name": "Jordan",
+  "age": 31,
+  "who": "New patient. Booked online for 'general check-up'. Intake form: trans man, on testosterone 6 years.",
+  "blurb": "General check-up",
+  "opening": "\"My last GP said I don't need 'women's tests' anymore. I'm not sure that's right.\"",
+  "actions": [
+   {
+    "id": "names",
+    "g": "h",
+    "label": "Ask the name, pronouns and body words he prefers",
+    "min": 1,
+    "text": "\"Jordan, he/him. I'd rather say 'front hole' or just 'screening'.\"",
+    "key": true,
+    "flag": "pc",
+    "why": "Using his words makes the rest of the consult possible."
+   },
+   {
+    "id": "org",
+    "g": "h",
+    "label": "Organ inventory: surgeries so far",
+    "min": 1,
+    "text": "Top surgery in 2022. No hysterectomy. Has a cervix.",
+    "key": true,
+    "why": "Screening follows the organs a person has, not the gender marker."
+   },
+   {
+    "id": "sex",
+    "g": "h",
+    "label": "Sexual history and contraception",
+    "min": 2,
+    "text": "Has sex with a male partner. No contraception: thought testosterone stops pregnancy.",
+    "key": true,
+    "why": "Testosterone isn't contraception. Pregnancy is possible and testosterone is harmful in pregnancy."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Dreads speculum exams. Wants to stay healthy. Expected another lecture about being 'complicated'.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Also, my last blood test said my blood was 'thick'?\"",
+    "flag": "else"
+   },
+   {
+    "id": "selfcol",
+    "g": "t",
+    "label": "Offer a self-collected cervical screening test",
+    "min": 1,
+    "text": "He does it privately in the bathroom. Relieved.",
+    "key": true,
+    "why": "Self-collection is open to everyone eligible and is as accurate for HPV."
+   },
+   {
+    "id": "hct",
+    "g": "t",
+    "label": "Check haematocrit with his routine bloods",
+    "min": 1,
+    "text": "Requested.",
+    "why": "Testosterone can raise haematocrit. Over 0.50 needs a look."
+   },
+   {
+    "id": "spec",
+    "g": "e",
+    "label": "Insist on a speculum exam today",
+    "min": 2,
+    "text": "He tenses up and asks to leave.",
+    "flag": "harm",
+    "why": "No reason for a speculum here, and forcing one causes trauma and lost follow-up."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Due for screening and contraception",
+    "Needs a mammogram and nothing else",
+    "Needs a pelvic ultrasound only",
+    "No screening needed on testosterone"
+   ],
+   "answer": 0,
+   "danger": [
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Haematocrit and routine bloods",
+    "Contraception options that suit him",
+    "Cervical screening by self-collection",
+    "Chlamydia and gonorrhoea test, offered",
+    "Stop testosterone before screening",
+    "Explain why screening applies to him, and check he understands"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "danger": [
+    4
+   ],
+   "explain": 5,
+   "critical": [
+    1,
+    2
+   ]
+  },
+  "safety": {
+   "options": [
+    "Only come back if the HPV test is positive",
+    "Sooner for bleeding after sex or pelvic pain",
+    "Come back in 10 years for the next screen",
+    "No follow-up needed now he's on testosterone"
+   ],
+   "answer": 1,
+   "danger": [
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill a normal time-based consult",
+     "ok": true,
+     "why": "Standard attendance item for the time you spent.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Screen the organs that are there. If someone has a cervix and has ever been sexually active, they're due every 5 years from 25 to 74, and self-collection is an option.",
+  "sources": [
+   {
+    "t": "Department of Health: who should have a cervical screening test",
+    "url": "https://www.health.gov.au/our-work/national-cervical-screening-program/getting-a-cervical-screening-test/who-should-get-a-cervical-screening-test"
+   },
+   {
+    "t": "MJA 2019: hormone management of trans and gender diverse adults",
+    "url": "https://www.mja.com.au/journal/2019/211/3/position-statement-hormonal-management-adult-transgender-and-gender-diverse"
+   }
+  ]
+ },
+ {
+  "id": "2612-leilani",
+  "room": "womens",
+  "cu": "Immunisation",
+  "name": "Leilani",
+  "age": 29,
+  "who": "28 weeks, first baby. Antenatal visit. Partner on video call.",
+  "blurb": "Antenatal check, 28 weeks",
+  "opening": "\"My midwife says I need three needles. Isn't that a lot? I don't want to hurt the baby.\"",
+  "actions": [
+   {
+    "id": "listen",
+    "g": "h",
+    "label": "Ask what she's heard and what worries her",
+    "min": 2,
+    "text": "Read online that vaccines in pregnancy aren't tested. Her sister's baby had whooping cough.",
+    "key": true,
+    "flag": "pc",
+    "why": "Hesitancy shifts when you start with their concerns, not a lecture."
+   },
+   {
+    "id": "status",
+    "g": "h",
+    "label": "Check her vaccine history (AIR)",
+    "min": 1,
+    "text": "Flu vaccine not done this year. No pertussis or RSV vaccine this pregnancy.",
+    "key": true
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Wants to protect the baby. Worried about side effects. Expects you to judge her.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Can I get the MMR? My rubella was low.\"",
+    "flag": "else",
+    "key": true,
+    "why": "Live vaccines like MMR wait until after the birth."
+   },
+   {
+    "id": "obs",
+    "g": "e",
+    "label": "BP, fundal height, baby's heart rate",
+    "min": 2,
+    "text": "All normal for 28 weeks.",
+    "key": true
+   },
+   {
+    "id": "mmr",
+    "g": "t",
+    "label": "Give MMR now",
+    "min": 1,
+    "text": "Drawn up.",
+    "flag": "harm",
+    "why": "MMR is a live vaccine and is contraindicated in pregnancy. Give it after the birth."
+   },
+   {
+    "id": "titre",
+    "g": "t",
+    "label": "Pertussis antibody test before deciding",
+    "min": 1,
+    "text": "Requested.",
+    "flag": "low",
+    "why": "Antibody levels don't guide it. dTpa is recommended in every pregnancy."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Needs no vaccines until after birth",
+    "Needs only the flu vaccine",
+    "Needs MMR now",
+    "Needs pertussis, flu and RSV vaccines"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "MMR after the birth",
+    "Pertussis (dTpa) now, ideally 20 to 32 weeks",
+    "RSV vaccine from 28 weeks",
+    "Influenza vaccine, any stage of pregnancy",
+    "Explain how each one protects the baby, and check she understands",
+    "Delay all vaccines until the third trimester ends"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "danger": [
+    5
+   ],
+   "explain": 4,
+   "critical": [
+    1,
+    2
+   ]
+  },
+  "safety": {
+   "options": [
+    "Skip the next antenatal visit if she feels well",
+    "Report reduced movements, bleeding or a reaction",
+    "No need to call about anything until the birth",
+    "Only call if the arm's still sore after a week"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Charge her for the RSV vaccine stock",
+     "ok": false,
+     "why": "The maternal RSV vaccine has been free under the National Immunisation Program since February 2025.",
+     "src": {
+      "t": "newsGP: free RSV vaccine rollout date",
+      "url": "https://www1.racgp.org.au/newsgp/clinical/date-set-for-free-rsv-vaccine-rollout"
+     }
+    }
+   ]
+  },
+  "pearl": "Every pregnancy: flu any time, whooping cough ideally 20 to 32 weeks, RSV from 28 weeks. Live vaccines wait until after the birth.",
+  "sources": [
+   {
+    "t": "Australian Immunisation Handbook: vaccination in pregnancy",
+    "url": "https://immunisationhandbook.health.gov.au/contents/vaccination-for-special-risk-groups/vaccination-for-women-who-are-planning-pregnancy-pregnant-or-breastfeeding"
+   },
+   {
+    "t": "Australian Immunisation Handbook: RSV vaccine in pregnancy",
+    "url": "https://immunisationhandbook.health.gov.au/recommendations/pregnant-women-are-recommended-to-receive-an-rsv-vaccine-during-each-pregnancy-to-protect-their-infant"
+   }
+  ]
+ },
+ {
+  "id": "2612-gwen",
+  "room": "mind",
+  "cu": "Sleep",
+  "name": "Gwen",
+  "age": 67,
+  "who": "Retired librarian. Brought a list. First item: 'sleeping tablets like my sister's'.",
+  "blurb": "Wants sleeping tablets",
+  "opening": "\"I haven't slept properly in six months. My sister takes temazepam and sleeps like a log.\"",
+  "actions": [
+   {
+    "id": "pattern",
+    "g": "h",
+    "label": "Sleep pattern: getting to sleep, waking, naps, caffeine",
+    "min": 2,
+    "text": "Lies awake for an hour, up at 3am, naps after lunch. Coffee at 4pm.",
+    "key": true,
+    "why": "The pattern points to treatable habits and conditions."
+   },
+   {
+    "id": "osa",
+    "g": "h",
+    "label": "Snoring, gasping, restless legs?",
+    "min": 1,
+    "text": "Husband says she doesn't snore. No leg symptoms.",
+    "key": true,
+    "why": "Rule out sleep apnoea and restless legs before calling it insomnia."
+   },
+   {
+    "id": "mood",
+    "g": "h",
+    "label": "Mood, worries, alcohol",
+    "min": 2,
+    "text": "Grieving her dog. Mood flat but not depressed. A glass of wine most nights to 'help'.",
+    "key": true,
+    "why": "Low mood and alcohol both wreck sleep."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks she needs tablets. Worried about dementia if she doesn't sleep. Expects a script.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I've had two falls this year. Just clumsy.\"",
+    "flag": "else",
+    "key": true,
+    "why": "Falls in an older person change the risk of sedatives completely."
+   },
+   {
+    "id": "diary",
+    "g": "t",
+    "label": "Two-week sleep diary",
+    "min": 1,
+    "text": "She loves a form. Takes two.",
+    "why": "A diary guides CBT for insomnia."
+   },
+   {
+    "id": "temaz",
+    "g": "t",
+    "label": "Temazepam nightly with repeats",
+    "min": 1,
+    "text": "Script written.",
+    "flag": "harm",
+    "why": "Benzodiazepines in older people raise the risk of falls, fractures and crashes. She's already falling."
+   },
+   {
+    "id": "study",
+    "g": "t",
+    "label": "Sleep study for everyone with insomnia",
+    "min": 1,
+    "text": "Referral written.",
+    "flag": "low",
+    "why": "No features of sleep apnoea. A sleep study isn't the first step."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Major depression",
+    "Chronic insomnia",
+    "Early dementia",
+    "Obstructive sleep apnoea"
+   ],
+   "answer": 1,
+   "danger": []
+  },
+  "plan": {
+   "options": [
+    "Cut late caffeine, alcohol and long naps",
+    "Falls review",
+    "Benzodiazepine nightly, ongoing",
+    "CBT for insomnia (digital or with a clinician)",
+    "Explain why tablets aren't first-line, and check she understands",
+    "Review with her sleep diary in 2 to 4 weeks"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 4,
+   "critical": [
+    3
+   ]
+  },
+  "safety": {
+   "options": [
+    "Come back in a year if the sleep's still poor",
+    "Borrow her sister's tablets if she's desperate",
+    "Nothing needed; sleep gets worse with age anyway",
+    "Sooner if mood drops, self-harm thoughts or a fall"
+   ],
+   "answer": 3,
+   "danger": [
+    1
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill a time-based consult for the time spent",
+     "ok": true,
+     "why": "Standard attendance item. If it runs long, bill the tier the time fits.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "CBT for insomnia beats tablets long term. Ask about falls before you ever write a sedative for someone over 65.",
+  "sources": [
+   {
+    "t": "NPS RADAR: prolonged-release melatonin and insomnia in older people",
+    "url": "https://www.nps.org.au/radar/articles/melatonin-prolonged-release-tablets-circadin-for-primary-insomnia-in-older-people"
+   }
+  ]
+ },
+ {
+  "id": "2612-tash",
+  "room": "mind",
+  "cu": "Professionalism",
+  "name": "Tash",
+  "age": 38,
+  "who": "ICU nurse. Booked the last appointment of the day. Still in scrubs.",
+  "blurb": "'Just tired'",
+  "opening": "\"I'm just tired. Actually... if I tell you something, do you have to report me?\"",
+  "actions": [
+   {
+    "id": "notif",
+    "g": "h",
+    "label": "Explain what does and doesn't need a notification",
+    "min": 2,
+    "text": "\"Only if your health puts the public at substantial risk. That's a very high bar.\" She exhales.",
+    "key": true,
+    "flag": "pc",
+    "why": "Fear of notification stops health workers getting help. Explain the real threshold."
+   },
+   {
+    "id": "mood",
+    "g": "h",
+    "label": "Mood, sleep, enjoyment, how long",
+    "min": 2,
+    "text": "Low for 3 months. Crying after shifts. Sleep broken. Still working, no errors.",
+    "key": true,
+    "needs": "notif"
+   },
+   {
+    "id": "risk",
+    "g": "h",
+    "label": "Thoughts of self-harm, plans, access to medicines",
+    "min": 2,
+    "text": "Fleeting thoughts of not waking up. No plan. Knows she has access at work, wouldn't use it.",
+    "key": true,
+    "needs": "notif",
+    "why": "Health workers have access to means. Always ask directly."
+   },
+   {
+    "id": "work",
+    "g": "h",
+    "label": "How she's managing at work",
+    "min": 1,
+    "text": "Coping clinically, colleagues supportive. Wants to keep working.",
+    "key": true,
+    "needs": "notif"
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks she'll lose her registration. Wants to feel like herself again.",
+    "flag": "ice",
+    "needs": "notif"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 2,
+    "text": "\"I've been 'borrowing' sleeping tablets from a friend.\"",
+    "flag": "else",
+    "needs": "notif"
+   },
+   {
+    "id": "notify",
+    "g": "h",
+    "label": "Tell her you must notify Ahpra about any mental illness",
+    "min": 1,
+    "text": "She goes quiet and stands up.",
+    "flag": "harm",
+    "why": "That's wrong, and it drives health workers away from care."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Burnout, with nothing else going on",
+    "Depression, low risk, working safely",
+    "Impairment needing a notification",
+    "Bipolar disorder, needing admission"
+   ],
+   "answer": 1,
+   "danger": [
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "Nurse & Midwife Support details",
+    "Review within 1 to 2 weeks",
+    "Notify Ahpra today",
+    "Explain the plan and the notification rules, and check she understands",
+    "Safety plan, including medicines at home and work",
+    "Psychological therapy, with a mental health plan"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 3,
+   "critical": [
+    4
+   ]
+  },
+  "safety": {
+   "options": [
+    "Wait for the next review, whatever happens",
+    "Email the practice if things get worse at home",
+    "Take some leave from work and see how it goes",
+    "Lifeline, 000 or come back if she makes a plan"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill the usual attendance items: health workers get the same Medicare items",
+     "ok": true,
+     "why": "There's no special category. Bill the time and any plan you actually prepare.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Treating a health worker who's getting help and working safely almost never needs a notification. Say so early, or they won't tell you the rest.",
+  "sources": [
+   {
+    "t": "Ahpra: making a mandatory notification",
+    "url": "https://www.ahpra.gov.au/Notifications/Raise-a-concern/Mandatory-notifications.aspx"
+   },
+   {
+    "t": "Nurse & Midwife Support",
+    "url": "https://nmsupport.org.au/accessing-support/telephone-support"
+   }
+  ]
+ },
+ {
+  "id": "2612-darrell",
+  "room": "chronic",
+  "cu": "Nutrition and obesity",
+  "name": "Darrell",
+  "age": 52,
+  "who": "Truck depot manager. Brought a screenshot of an online 'weight-loss jab' clinic.",
+  "blurb": "Wants 'the weight-loss injection'",
+  "opening": "\"Can you put me on the injection? This website does it cheaper, compounded.\"",
+  "actions": [
+   {
+    "id": "perm",
+    "g": "h",
+    "label": "Ask permission to talk about weight, and what he's tried",
+    "min": 1,
+    "text": "\"Yeah, go for it. I've done every diet. Lose 10, gain 12.\"",
+    "key": true,
+    "flag": "pc",
+    "why": "Asking first and avoiding blame keeps people in care."
+   },
+   {
+    "id": "comorb",
+    "g": "h",
+    "label": "Snoring, sleepiness, knees, family diabetes",
+    "min": 2,
+    "text": "Snores loudly, nods off at red lights. Sore knees. Dad had type 2 diabetes.",
+    "key": true,
+    "why": "Weight-related conditions shape the plan, and sleepiness at the wheel matters now."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks the jab is the answer. Embarrassed. Wants to see his granddaughter grow up.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Is it true the compounded stuff is the same?\"",
+    "flag": "else"
+   },
+   {
+    "id": "meas",
+    "g": "e",
+    "label": "Weight, waist, BP",
+    "min": 2,
+    "text": "BMI 38. Waist 124 cm. BP 146/92.",
+    "key": true
+   },
+   {
+    "id": "bloods",
+    "g": "t",
+    "label": "HbA1c, lipids, liver tests, kidney function",
+    "min": 1,
+    "text": "Requested.",
+    "key": true,
+    "why": "Look for diabetes, fatty liver and heart risk."
+   },
+   {
+    "id": "thyroid",
+    "g": "t",
+    "label": "Thyroid ultrasound",
+    "min": 1,
+    "text": "Requested.",
+    "flag": "low",
+    "why": "No neck lump or thyroid symptoms. An ultrasound adds nothing."
+   },
+   {
+    "id": "compound",
+    "g": "t",
+    "label": "Endorse the compounded semaglutide",
+    "min": 1,
+    "text": "He orders it that night.",
+    "flag": "harm",
+    "why": "Compounding these medicines has been banned in Australia since October 2024."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Cushing's syndrome",
+    "Simple lack of willpower",
+    "Obesity, possible sleep apnoea",
+    "Hypothyroidism causing weight gain"
+   ],
+   "answer": 2,
+   "danger": [
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Sleep study, and a talk about driving while sleepy",
+    "Explain the options, and check he understands",
+    "Compounded semaglutide from the website",
+    "Bariatric surgery referral is an option at BMI 35 or more",
+    "Discuss registered GLP-1 medicines, including cost",
+    "Nutrition and activity support (dietitian, exercise physiologist)"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 1,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Keep driving, just wind the window down",
+    "Only come back if he gains more weight",
+    "Come back in a year to recheck his weight",
+    "Don't drive sleepy; sooner if chest pain"
+   ],
+   "answer": 3,
+   "danger": [
+    0
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill a GP chronic condition management plan today, without preparing one",
+     "ok": false,
+     "why": "You can only bill a plan you actually prepare. Book a long appointment to do it properly; it opens up allied health referrals.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Ask permission, look for complications, and offer the full toolkit. Wegovy and Mounjaro aren't PBS-subsidised for weight loss, so talk cost. Compounded versions aren't allowed.",
+  "sources": [
+   {
+    "t": "newsGP: compounded GLP-1 medicines banned",
+    "url": "https://www1.racgp.org.au/newsgp/clinical/replica-ozempic-and-mounjaro-to-be-banned"
+   },
+   {
+    "t": "AJGP 2025: bariatric surgery",
+    "url": "https://www1.racgp.org.au/getattachment/ce718c89-2693-4785-915b-53987f42fc09/Bariatric-surgery.aspx"
+   },
+   {
+    "t": "PBS medicine status: semaglutide (Wegovy)",
+    "url": "https://www.pbs.gov.au/medicinestatus/document/1460"
+   }
+  ]
+ },
+ {
+  "id": "2612-mark",
+  "room": "chronic",
+  "cu": "Genetics",
+  "name": "Mark",
+  "age": 48,
+  "who": "Electrician. Back for results. Iron studies last week, repeated fasting.",
+  "blurb": "Blood test results",
+  "opening": "\"The lab rang and said my iron's high. Is that... good? I've been knackered.\"",
+  "actions": [
+   {
+    "id": "res",
+    "g": "t",
+    "label": "Review results",
+    "min": 1,
+    "text": "Ferritin 820 µg/L. Transferrin saturation 68% on two fasting samples. ALT 52.",
+    "key": true,
+    "why": "High saturation plus high ferritin, repeated: test for HFE haemochromatosis."
+   },
+   {
+    "id": "sx",
+    "g": "h",
+    "label": "Symptoms: joints, energy, libido, alcohol",
+    "min": 2,
+    "text": "Aching knuckles (2nd and 3rd fingers). Tired. Two beers a night.",
+    "key": true
+   },
+   {
+    "id": "fam",
+    "g": "h",
+    "label": "Family history",
+    "min": 1,
+    "text": "Brother has 'iron problems'. Two daughters, 20 and 23.",
+    "key": true,
+    "why": "First-degree relatives can be tested once you confirm the genotype."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks iron is good for energy. Worried about his liver. Wants to fix it fast.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I take a vitamin C tablet every morning. For the immune system.\"",
+    "flag": "else",
+    "key": true,
+    "why": "Vitamin C increases iron absorption. Stop it."
+   },
+   {
+    "id": "hfe",
+    "g": "t",
+    "label": "HFE gene test",
+    "min": 1,
+    "text": "C282Y homozygous.",
+    "key": true,
+    "why": "Rebated when iron studies are raised on repeat testing."
+   },
+   {
+    "id": "abd",
+    "g": "e",
+    "label": "Abdomen: liver edge, signs of liver disease",
+    "min": 1,
+    "text": "Liver not palpable. No signs of chronic liver disease.",
+    "key": true
+   },
+   {
+    "id": "meat",
+    "g": "h",
+    "label": "Tell him to cut out all red meat for life",
+    "min": 1,
+    "text": "He looks crushed.",
+    "flag": "low",
+    "why": "Diet makes little difference compared with venesection."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Thalassaemia trait",
+    "Iron overload from beer",
+    "Fatty liver disease only",
+    "HFE haemochromatosis"
+   ],
+   "answer": 3,
+   "danger": []
+  },
+  "plan": {
+   "options": [
+    "Stop vitamin C supplements, cut back on alcohol",
+    "Liver fibrosis assessment if ferritin over 1000 or LFTs stay abnormal",
+    "Therapeutic venesection, target ferritin 50 to 100",
+    "Explain the genetics and the plan, and check he understands",
+    "Iron chelation tablets first-line",
+    "Offer testing to his siblings and adult children"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "danger": [
+    4
+   ],
+   "explain": 3,
+   "critical": [
+    2,
+    5
+   ]
+  },
+  "safety": {
+   "options": [
+    "No follow-up needed once the venesections start",
+    "Stop the venesections once he feels better",
+    "Sooner if yellow, swollen belly or vomits blood",
+    "Recheck his iron studies in about 10 years"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Request the HFE test for his 20-year-old daughter, noting her father is C282Y homozygous",
+     "ok": true,
+     "kind": "order",
+     "why": "HFE testing is rebated for a first-degree relative of someone with haemochromatosis or C282Y homozygosity. Write that on the request.",
+     "src": {
+      "t": "MBS Online: item 73317",
+      "url": "https://www9.health.gov.au/mbs/fullDisplay.cfm?type=item&q=73317"
+     }
+    }
+   ]
+  },
+  "pearl": "High transferrin saturation is the early clue. Confirm the genotype, bleed to ferritin 50 to 100, and test the family. Lifeblood can take therapeutic venesections.",
+  "sources": [
+   {
+    "t": "AJGP 2025: Beyond the iron gate",
+    "url": "https://www1.racgp.org.au/ajgp/2025/september/beyond-the-iron-gate"
+   },
+   {
+    "t": "Healthdirect: haemochromatosis",
+    "url": "https://www.healthdirect.gov.au/haemochromatosis"
+   }
+  ]
+ },
+ {
+  "id": "2612-glenn",
+  "room": "drugs",
+  "cu": "Pain",
+  "name": "Glenn",
+  "age": 58,
+  "who": "Long-time patient of a retired GP. On oxycodone 40 mg a day for low back pain for 3 years.",
+  "blurb": "Script renewal, 'and a bit more'",
+  "opening": "\"The oxy's not touching it anymore. Can we go up a bit? And I need the repeat today.\"",
+  "actions": [
+   {
+    "id": "rtpm",
+    "g": "t",
+    "label": "Check real-time prescription monitoring",
+    "min": 1,
+    "text": "One prescriber, one pharmacy. Also on diazepam from a locum.",
+    "key": true,
+    "why": "Checking is mandatory in most states, and it found a dangerous combination."
+   },
+   {
+    "id": "func",
+    "g": "h",
+    "label": "Pain, function and goals: what can he do?",
+    "min": 2,
+    "text": "Pain 7/10, same as 3 years ago. Can't garden. Wants to walk his grandkids to school.",
+    "key": true,
+    "why": "Pain scores barely moved on opioids. Function and goals guide the plan."
+   },
+   {
+    "id": "harms",
+    "g": "h",
+    "label": "Side effects: constipation, drowsiness, mood, driving",
+    "min": 2,
+    "text": "Constipated, low mood, drowsy in the afternoon. Still drives.",
+    "key": true
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Fears the pain will be unbearable without more. Worried you'll 'cut him off'.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I had a fall in the shower last week.\"",
+    "flag": "else"
+   },
+   {
+    "id": "exam",
+    "g": "e",
+    "label": "Back and neuro exam",
+    "min": 2,
+    "text": "Diffuse lumbar tenderness. Normal neuro exam. No red flags.",
+    "key": true
+   },
+   {
+    "id": "stop",
+    "g": "t",
+    "label": "Stop the oxycodone today",
+    "min": 1,
+    "text": "He walks out angry.",
+    "flag": "harm",
+    "why": "Abrupt cessation causes withdrawal and pushes people to riskier supply."
+   },
+   {
+    "id": "up",
+    "g": "t",
+    "label": "Increase to 60 mg a day",
+    "min": 1,
+    "text": "Script written.",
+    "flag": "harm",
+    "why": "Higher doses raise overdose risk, especially with diazepam."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Opioid use disorder, needs detox today",
+    "Chronic low back pain with opioid harms",
+    "Cauda equina syndrome",
+    "Undertreated pain needing a higher dose"
+   ],
+   "answer": 1,
+   "danger": [
+    2,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Increase the dose for a month and review",
+    "Stop the diazepam, gradually",
+    "Active approaches: physio, exercise, pain psychology",
+    "Offer free take-home naloxone",
+    "Explain how opioids lose effect over time, and check he understands",
+    "Agree a slow taper together (about 10% at a time)"
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    0
+   ],
+   "explain": 4,
+   "critical": [
+    3
+   ]
+  },
+  "safety": {
+   "options": [
+    "Ask a friend for a few tablets if he runs out",
+    "Back if withdrawal is rough; 000 if very drowsy",
+    "Come back in 6 months for the next script",
+    "Double up on a bad day, then back to normal"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Naloxone can be given free, with no script, under the Take Home Naloxone program",
+     "ok": true,
+     "why": "Free and without a prescription since July 2022.",
+     "src": {
+      "t": "RACGP: real-time prescription monitoring",
+      "url": "https://www.racgp.org.au/running-a-practice/technology/clinical-technology/medicines-safety/real-time-prescription-monitoring"
+     }
+    }
+   ]
+  },
+  "pearl": "Don't escalate, don't stop dead. Taper slowly with the patient, treat the side effects, check monitoring, and hand over naloxone.",
+  "sources": [
+   {
+    "t": "RACGP: real-time prescription monitoring",
+    "url": "https://www.racgp.org.au/running-a-practice/technology/clinical-technology/medicines-safety/real-time-prescription-monitoring"
+   },
+   {
+    "t": "RACGP: prescribing drugs of dependence",
+    "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/drugs-of-dependence"
+   }
+  ]
+ },
+ {
+  "id": "2612-elsie",
+  "room": "desk",
+  "cu": "Quality and safety",
+  "name": "Elsie",
+  "age": 61,
+  "who": "Came in after a letter from the bowel screening program asking whether she'd had her colonoscopy.",
+  "blurb": "'What colonoscopy?'",
+  "opening": "\"This letter says my bowel test was positive in August. Nobody told me.\"",
+  "actions": [
+   {
+    "id": "check",
+    "g": "t",
+    "label": "Check the file",
+    "min": 1,
+    "text": "Positive iFOBT in August, marked 'filed, no action' by a locum. No recall sent.",
+    "key": true,
+    "why": "Find the facts before you say anything else."
+   },
+   {
+    "id": "sx",
+    "g": "h",
+    "label": "Bowel symptoms, bleeding, weight",
+    "min": 2,
+    "text": "No symptoms. Weight steady.",
+    "key": true
+   },
+   {
+    "id": "sorry",
+    "g": "h",
+    "label": "Acknowledge and say sorry",
+    "min": 1,
+    "text": "\"We should have called you in August. I'm sorry that didn't happen.\" She nods slowly.",
+    "key": true,
+    "flag": "pc",
+    "why": "An apology is the core of open disclosure, and Australian apology laws protect it."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Scared it's cancer now. Angry. Wants to know it won't happen to anyone else.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Will this cost me anything?\"",
+    "flag": "else"
+   },
+   {
+    "id": "refer",
+    "g": "t",
+    "label": "Urgent colonoscopy referral",
+    "min": 1,
+    "text": "Referral sent and phoned through.",
+    "key": true,
+    "why": "The program target is colonoscopy within 30 days of referral."
+   },
+   {
+    "id": "blame",
+    "g": "h",
+    "label": "Explain it was the locum's fault",
+    "min": 1,
+    "text": "She looks more worried, not less.",
+    "flag": "harm",
+    "why": "Blaming a colleague isn't disclosure. The practice owns the system."
+   },
+   {
+    "id": "edit",
+    "g": "t",
+    "label": "Add a note to August's entry saying she was told",
+    "min": 1,
+    "text": "Edited.",
+    "flag": "harm",
+    "why": "Altering records is dishonest and can end careers."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Her fault for not following up",
+    "A laboratory reporting error",
+    "A missed positive result",
+    "A false positive, so no action"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Urgent colonoscopy referral",
+    "Incident report and review the results system",
+    "Open disclosure: facts, apology, next steps",
+    "Wait and see if she complains",
+    "Tell your medical defence organisation",
+    "Explain what happens next, and check she understands"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "danger": [
+    3
+   ],
+   "explain": 5,
+   "critical": [
+    0,
+    2
+   ]
+  },
+  "safety": {
+   "options": [
+    "Repeat the home bowel test in 2 years as usual",
+    "Call if no colonoscopy date in 2 weeks, or bleeding",
+    "Wait for the hospital to call, however long it takes",
+    "No need to follow up once the referral is sent"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Correct last August's note so the record looks complete",
+     "ok": false,
+     "why": "Never alter an old entry. Add a new, dated note explaining what happened and what you've done.",
+     "src": {
+      "t": "ACSQHC open disclosure fact sheet",
+      "url": "https://www.safetyandquality.gov.au/sites/default/files/2026-06/open-disclosure-fact-sheet-when-and-how-do-it.pdf"
+     }
+    }
+   ]
+  },
+  "pearl": "When something goes wrong: facts, sorry, next steps, and fix the system. Saying sorry is protected; changing the notes isn't.",
+  "sources": [
+   {
+    "t": "ACSQHC open disclosure fact sheet",
+    "url": "https://www.safetyandquality.gov.au/sites/default/files/2026-06/open-disclosure-fact-sheet-when-and-how-do-it.pdf"
+   },
+   {
+    "t": "ACSQHC: reducing waiting time for colonoscopy after positive FOBT",
+    "url": "https://www.safetyandquality.gov.au/reducing-waiting-time-colonoscopy-after-positive-fobt"
+   }
+  ]
+ },
+ {
+  "id": "2612-renee",
+  "room": "desk",
+  "cu": "Digital health",
+  "name": "Renée",
+  "age": 42,
+  "who": "Video consult booked for 'UTI symptoms'. Regular patient, seen in person in March.",
+  "blurb": "Video: UTI symptoms",
+  "opening": "(Video connects. She's clearly driving.) \"Hi! Sorry, on my way to work. Can you just send the script?\"",
+  "actions": [
+   {
+    "id": "pull",
+    "g": "h",
+    "label": "Ask her to pull over safely before you start",
+    "min": 1,
+    "text": "She parks. \"Fair enough.\"",
+    "key": true,
+    "flag": "pc",
+    "why": "Safety first. You can't consult someone who's driving."
+   },
+   {
+    "id": "id",
+    "g": "h",
+    "label": "Confirm identity and where she is",
+    "min": 1,
+    "text": "Full name and date of birth match. Parked outside a café in Penrith.",
+    "key": true,
+    "why": "Confirm who you're talking to and where they are, in case of an emergency."
+   },
+   {
+    "id": "priv",
+    "g": "h",
+    "label": "Check privacy: is anyone with her?",
+    "min": 1,
+    "text": "Alone in the car.",
+    "key": true,
+    "why": "Video consults need the same privacy as the room."
+   },
+   {
+    "id": "hx",
+    "g": "h",
+    "label": "Symptoms, pregnancy chance, red flags",
+    "min": 2,
+    "text": "Burning and frequency for 1 day. No fever, no back pain. On the pill, no missed pills.",
+    "key": true
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 1,
+    "text": "Thinks it's her usual UTI. Wants a script without leaving work. Worried about privacy.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Can you email my blood results from last month to my work address?\"",
+    "flag": "else"
+   },
+   {
+    "id": "token",
+    "g": "t",
+    "label": "Send the eScript token to the mobile number she confirms today",
+    "min": 1,
+    "text": "Token arrives while you're still talking.",
+    "key": true,
+    "why": "Confirm the number. A token sent to the wrong phone is a privacy breach."
+   },
+   {
+    "id": "email",
+    "g": "t",
+    "label": "Email her results as an attachment to her work email",
+    "min": 1,
+    "text": "Sent.",
+    "flag": "harm",
+    "why": "Unencrypted email to a work account isn't secure. Use the practice's secure options or the patient portal."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Uncomplicated cystitis",
+    "Pyelonephritis",
+    "Kidney stone",
+    "STI, needs swabs today"
+   ],
+   "answer": 0,
+   "danger": [
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "eScript to the number she confirms",
+    "Results through a secure channel, not work email",
+    "Explain the plan and when to get seen in person, and check she understands",
+    "Urine culture if symptoms don't settle",
+    "Short course of a first-line antibiotic for cystitis",
+    "Carry on while she drives"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "danger": [
+    5
+   ],
+   "explain": 2,
+   "critical": [
+    4
+   ]
+  },
+  "safety": {
+   "options": [
+    "Wait a full week before calling back about it",
+    "In person today if fever, back pain or vomiting",
+    "Only come back if she sees blood in the urine",
+    "Take leftover antibiotics from last time if needed"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill a telehealth video item for the time spent",
+     "ok": true,
+     "why": "She's an established patient, seen face to face in the last 12 months, so the GP telehealth items apply.",
+     "src": {
+      "t": "AskMBS advisory: telehealth eligibility (Nov 2025)",
+      "url": "https://www.health.gov.au/sites/default/files/2025-11/askmbs-advisory-mbs-telehealth-eligible-telehealth-practitioner-previously-known-as-established-clinical-relationship-requirements-clarification.pdf"
+     }
+    }
+   ]
+  },
+  "pearl": "Every video consult: is it safe, who is it, where are they, who else is there? Then check the phone number before the token goes out.",
+  "sources": [
+   {
+    "t": "Department of Health: electronic prescriptions",
+    "url": "https://www.health.gov.au/topics/health-technologies-and-digital-health/about/electronic-prescriptions"
+   },
+   {
+    "t": "AskMBS advisory: telehealth eligibility (Nov 2025)",
+    "url": "https://www.health.gov.au/sites/default/files/2025-11/askmbs-advisory-mbs-telehealth-eligible-telehealth-practitioner-previously-known-as-established-clinical-relationship-requirements-clarification.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2612-roxanne",
+  "room": "outreach",
+  "cu": "Rural and remote",
+  "name": "Roxanne",
+  "age": 39,
+  "who": "Started at the local abattoir 3 weeks ago. Fever for 5 days. Rural town, small hospital next door.",
+  "blurb": "Fever, 'flu'",
+  "opening": "\"Worst flu ever. Headache behind my eyes, sweats, everything aches.\"",
+  "actions": [
+   {
+    "id": "occ",
+    "g": "h",
+    "label": "Work: what does she do, any animals?",
+    "min": 1,
+    "text": "Works on the kill floor with sheep and cattle. Never had the Q fever vaccine: the screening wasn't done before she started.",
+    "key": true,
+    "why": "Abattoir work plus no vaccine: think Q fever."
+   },
+   {
+    "id": "sx",
+    "g": "h",
+    "label": "Cough, rash, breathlessness, urine",
+    "min": 2,
+    "text": "Dry cough. No rash. Urine normal.",
+    "key": true
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks it's flu. Worried about losing the job. Wants to get back to work.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Two blokes at work have had the same thing.\"",
+    "flag": "else",
+    "key": true,
+    "why": "A cluster at an abattoir is a public health matter."
+   },
+   {
+    "id": "obs",
+    "g": "e",
+    "label": "Temp, pulse, BP, chest, liver",
+    "min": 2,
+    "text": "Temp 39.1. Pulse 104. BP 120/76. Chest clear. Tender liver edge.",
+    "key": true
+   },
+   {
+    "id": "tests",
+    "g": "t",
+    "label": "Q fever serology and PCR, LFTs, FBC",
+    "min": 1,
+    "text": "Sent. PCR is most useful in the first two weeks.",
+    "key": true,
+    "why": "Early PCR plus paired serology confirms it."
+   },
+   {
+    "id": "amox",
+    "g": "t",
+    "label": "Amoxicillin for a chest infection",
+    "min": 1,
+    "text": "Prescribed.",
+    "flag": "low",
+    "why": "Amoxicillin doesn't treat Q fever."
+   },
+   {
+    "id": "vacc",
+    "g": "t",
+    "label": "Give the Q fever vaccine today",
+    "min": 1,
+    "text": "Drawn up.",
+    "flag": "harm",
+    "why": "Never vaccinate without pre-vaccination screening. People already infected can get severe reactions."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Acute Q fever",
+    "Viral hepatitis",
+    "Leptospirosis",
+    "Influenza"
+   ],
+   "answer": 0,
+   "danger": [
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Work: worksite vaccination and screening program for colleagues",
+    "Explain Q fever and the plan, and check she understands",
+    "Follow-up serology",
+    "Doxycycline for 14 days, start now",
+    "Vaccinate her now to prevent a second bout",
+    "Notify public health"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "danger": [
+    4
+   ],
+   "explain": 1,
+   "critical": [
+    3,
+    5
+   ]
+  },
+  "safety": {
+   "options": [
+    "Same day if breathless, yellow or confused",
+    "Come back in a month if she's no better",
+    "Back to work tomorrow, whatever the fever",
+    "Nothing needed once the fever settles"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "If she lodges a workers compensation claim, bill the insurer, not Medicare",
+     "ok": true,
+     "why": "Accepted work-related claims are billed to the insurer.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "In the bush, ask everyone with a fever what they do for a living. Abattoir plus unvaccinated plus flu-like illness: Q fever until proven otherwise.",
+  "sources": [
+   {
+    "t": "Australian Immunisation Handbook: Q fever",
+    "url": "https://immunisationhandbook.health.gov.au/vaccine-preventable-diseases/q-fever"
+   }
+  ]
+ },
+ {
+  "id": "2612-jarrah",
+  "room": "outreach",
+  "cu": "Population health",
+  "name": "Jarrah",
+  "age": 22,
+  "who": "Aboriginal man, remote community clinic. Came with the Aboriginal Health Practitioner, Deb.",
+  "blurb": "Rash on hands",
+  "opening": "\"Got this rash on my hands and feet. Doesn't itch. Deb said come in.\"",
+  "actions": [
+   {
+    "id": "deb",
+    "g": "h",
+    "label": "Ask Jarrah if he's happy for Deb to stay and help",
+    "min": 1,
+    "text": "\"Yeah, she's family. Keep her here.\"",
+    "key": true,
+    "flag": "pc",
+    "why": "Aboriginal Health Practitioners make care culturally safe and know the community."
+   },
+   {
+    "id": "sex",
+    "g": "h",
+    "label": "Sexual history, sores, partners",
+    "min": 2,
+    "text": "Painless sore on his penis 2 months ago, healed. Two partners this year.",
+    "key": true,
+    "why": "A healed painless sore, then a rash: classic early syphilis."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Shame about coming in. Worried his girlfriend will find out. Wants it fixed quietly.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"My girlfriend's pregnant.\"",
+    "flag": "else",
+    "key": true,
+    "why": "Syphilis in pregnancy can cause stillbirth and congenital syphilis. She needs testing and treatment urgently."
+   },
+   {
+    "id": "exam",
+    "g": "e",
+    "label": "Skin, mouth, genitals, glands",
+    "min": 2,
+    "text": "Coppery rash on palms and soles. Swollen glands in the groin.",
+    "key": true
+   },
+   {
+    "id": "tests",
+    "g": "t",
+    "label": "Syphilis serology, HIV, chlamydia, gonorrhoea, hepatitis",
+    "min": 1,
+    "text": "Taken. Rapid syphilis test positive.",
+    "key": true
+   },
+   {
+    "id": "bicillin",
+    "g": "t",
+    "label": "Benzathine benzylpenicillin 2.4 million units IM today",
+    "min": 2,
+    "text": "Given as two injections.",
+    "key": true,
+    "why": "A single dose treats early syphilis. Don't wait for the lab if the clinical picture fits."
+   },
+   {
+    "id": "doxy",
+    "g": "t",
+    "label": "Doxycycline for a week instead",
+    "min": 1,
+    "text": "Prescribed.",
+    "flag": "low",
+    "why": "Penicillin is first-line and done in one visit. Doxycycline is for penicillin allergy."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Hand, foot and mouth disease",
+    "Scabies",
+    "Eczema",
+    "Secondary syphilis"
+   ],
+   "answer": 3,
+   "danger": [
+    1,
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "Repeat RPR at 3 and 6 months",
+    "Treat today with benzathine penicillin",
+    "Notify public health",
+    "Partner notification with Deb, including his pregnant girlfriend",
+    "Wait for lab results before treating",
+    "Explain syphilis and follow-up, and check he understands"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "danger": [
+    4
+   ],
+   "explain": 5,
+   "critical": [
+    1,
+    3
+   ]
+  },
+  "safety": {
+   "options": [
+    "Only come back to the clinic if the rash spreads",
+    "Back if fever or headache; no sex for 7 days",
+    "Sex is fine from tonight after the injection",
+    "No follow-up needed after the single injection"
+   ],
+   "answer": 1,
+   "danger": [
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill a 715 health assessment for today's visit",
+     "ok": false,
+     "why": "A 715 is a full health assessment with set components. Offer to book one: it's a great chance to check his whole health.",
+     "src": {
+      "t": "RACGP MBS guide for GPs",
+      "url": "https://www.racgp.org.au/the-racgp/faculties/aboriginal-and-torres-strait-islander-health/guides/racgp-mbs-guide-for-gps"
+     }
+    }
+   ]
+  },
+  "pearl": "In outbreak areas, test widely and treat on the day. Partner notification protects babies. Work alongside Aboriginal Health Practitioners.",
+  "sources": [
+   {
+    "t": "ASHM STI guidelines: syphilis",
+    "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/syphilis/"
+   }
+  ]
+ },
+ {
+  "id": "2612-anjali",
+  "room": "outreach",
+  "cu": "Travel medicine",
+  "name": "Anjali",
+  "age": 34,
+  "who": "Taking her kids (2 and 7) to visit grandparents in rural Punjab, India, for 6 weeks. Leaves in 3 weeks.",
+  "blurb": "Travel advice, family trip",
+  "opening": "\"We're just going home to family. Do we really need vaccines? We grew up there.\"",
+  "actions": [
+   {
+    "id": "itin",
+    "g": "h",
+    "label": "Itinerary, length, staying where, eating what",
+    "min": 2,
+    "text": "Village stay with family, eating home cooking and street food. Dogs around.",
+    "key": true,
+    "why": "Visiting friends and relatives means longer stays and more local food: higher risk, not lower."
+   },
+   {
+    "id": "vax",
+    "g": "h",
+    "label": "Check everyone's vaccine records (AIR)",
+    "min": 1,
+    "text": "Kids up to date on the schedule. Anjali unsure of her MMR or hep A.",
+    "key": true
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks family visits are safe. Worried about cost. Wants the kids protected.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Last trip my nephew got typhoid.\"",
+    "flag": "else"
+   },
+   {
+    "id": "typhoid",
+    "g": "t",
+    "label": "Typhoid vaccine for all three (the 2-year-old is old enough)",
+    "min": 1,
+    "text": "Given today.",
+    "key": true,
+    "why": "Typhoid vaccine is recommended for travellers to endemic areas, from age 2."
+   },
+   {
+    "id": "hepa",
+    "g": "t",
+    "label": "Hepatitis A vaccine for Anjali",
+    "min": 1,
+    "text": "Given today.",
+    "key": true
+   },
+   {
+    "id": "rabies",
+    "g": "h",
+    "label": "Rabies talk: what to do after a bite or scratch",
+    "min": 2,
+    "text": "Wash thoroughly with soap and water, then urgent care for vaccine and immunoglobulin.",
+    "key": true,
+    "why": "Rabies is fatal and kids get bitten more. Know what to do."
+   },
+   {
+    "id": "yf",
+    "g": "t",
+    "label": "Yellow fever vaccine",
+    "min": 1,
+    "text": "Booked at a yellow fever centre.",
+    "flag": "low",
+    "why": "India only asks for a certificate from people arriving from a yellow fever country."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Low-risk trip, no advice needed",
+    "Needs a yellow fever vaccine",
+    "VFR trip: higher infection risk",
+    "Needs malaria tablets and nothing else"
+   ],
+   "answer": 2,
+   "danger": [
+    0
+   ]
+  },
+  "plan": {
+   "options": [
+    "Yellow fever certificate",
+    "Check malaria risk for their exact itinerary",
+    "Rabies bite plan",
+    "Food and water advice, oral rehydration plan",
+    "Explain each risk and the plan, and check she understands",
+    "Typhoid and hepatitis A vaccines"
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "danger": [],
+   "explain": 4,
+   "critical": [
+    2
+   ]
+  },
+  "safety": {
+   "options": [
+    "Fever after return is usually just jet lag",
+    "Treat any dog bites with a clean bandage only",
+    "No need to tell doctors about the travel",
+    "Fever after return: see a GP, mention the trip"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Travel vaccines are private scripts, not National Immunisation Program stock",
+     "ok": true,
+     "why": "Typhoid and adult hepatitis A for travel aren't funded under the NIP. Tell her the cost up front.",
+     "src": {
+      "t": "Australian Immunisation Handbook: typhoid vaccine for travellers",
+      "url": "https://immunisationhandbook.health.gov.au/recommendations/children-aged-2-years-and-adults-travelling-to-typhoid-endemic-regions-are-recommended-to-receive-typhoid-vaccine"
+     }
+    }
+   ]
+  },
+  "pearl": "'Going home' travellers stay longer and eat more local food. They often skip travel advice, so they're at higher risk.",
+  "sources": [
+   {
+    "t": "Australian Immunisation Handbook: typhoid vaccine for travellers",
+    "url": "https://immunisationhandbook.health.gov.au/recommendations/children-aged-2-years-and-adults-travelling-to-typhoid-endemic-regions-are-recommended-to-receive-typhoid-vaccine"
+   },
+   {
+    "t": "Australian Immunisation Handbook: rabies",
+    "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/rabies-and-other-lyssaviruses"
+   }
+  ]
+ },
+ {
+  "id": "2612-nadia",
+  "room": "blind",
+  "cu": "Disability",
+  "name": "Nadia",
+  "age": 29,
+  "who": "Lives in supported accommodation. Intellectual disability, uses some words and a picture board. Support worker, Ben, attends.",
+  "blurb": "'Behaviours' worse",
+  "opening": "Ben: \"Her behaviours are through the roof. She's hitting her face. Can we up her risperidone?\"",
+  "actions": [
+   {
+    "id": "direct",
+    "g": "h",
+    "label": "Talk to Nadia directly, with her picture board",
+    "min": 2,
+    "text": "She points to 'hurt', then taps her right cheek.",
+    "key": true,
+    "flag": "pc",
+    "why": "Behaviour is communication. Ask her first."
+   },
+   {
+    "id": "base",
+    "g": "h",
+    "label": "Ask Ben about her usual self and what's changed",
+    "min": 2,
+    "text": "Usually chatty and loves lunch. For a week: off food, not sleeping, hitting her right jaw.",
+    "key": true,
+    "why": "Change from baseline is the clue, not the behaviour itself."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Ben thinks it's 'just behaviours'. Worried about staff safety. Expects a medicine increase.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "Ben: \"Come to think of it, her breath has been really bad.\"",
+    "flag": "else",
+    "key": true,
+    "why": "Bad breath plus jaw pain: look in her mouth."
+   },
+   {
+    "id": "mouth",
+    "g": "e",
+    "label": "Look in her mouth, with her consent, and check for fever",
+    "min": 2,
+    "text": "Temp 37.8. Broken right lower molar, swollen gum, pus. Cheek slightly swollen.",
+    "key": true,
+    "why": "Dental disease is common and often missed in people with intellectual disability."
+   },
+   {
+    "id": "ptn",
+    "g": "e",
+    "label": "Also check bowels, urine and period history",
+    "min": 1,
+    "text": "Bowels normal. No urinary symptoms. Period last week.",
+    "why": "Constipation, UTIs and period pain are other common hidden causes."
+   },
+   {
+    "id": "risp",
+    "g": "t",
+    "label": "Increase her risperidone",
+    "min": 1,
+    "text": "Script written.",
+    "flag": "harm",
+    "why": "Sedating someone who's in pain is restraint, not treatment. This is diagnostic overshadowing."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Challenging behaviour, needs more risperidone",
+    "Psychosis",
+    "Dental abscess",
+    "Sinusitis"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Book her annual health assessment",
+    "Increase her antipsychotic",
+    "Explain the plan to Nadia in a way she can follow, and check she understands",
+    "Regular pain relief now",
+    "Urgent dental appointment (special needs dental service if needed)",
+    "Antibiotics as well, as the swelling is spreading"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    1
+   ],
+   "explain": 2,
+   "critical": [
+    3,
+    4
+   ]
+  },
+  "safety": {
+   "options": [
+    "ED if face swells more or she can't swallow",
+    "Only call if she stops drinking for a week",
+    "Come back in a month to see how she's going",
+    "Give extra risperidone if she gets upset again"
+   ],
+   "answer": 0,
+   "danger": [
+    1,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill the annual health assessment for people with intellectual disability today",
+     "ok": false,
+     "why": "You only bill an assessment you actually do. Book a long appointment for it: it's how problems like this get found earlier.",
+     "src": {
+      "t": "National Roadmap for improving the health of people with intellectual disability",
+      "url": "https://www.health.gov.au/sites/default/files/documents/2021/08/national-roadmap-for-improving-the-health-of-people-with-intellectual-disability.pdf"
+     }
+    }
+   ]
+  },
+  "pearl": "New 'behaviour' in someone who can't easily tell you they're hurting is pain until proven otherwise. Look in the mouth, check the bowels, ask about periods.",
+  "sources": [
+   {
+    "t": "Australian Prescriber: dental pain in primary care",
+    "url": "https://www.nps.org.au/australian-prescriber/articles/management-of-dental-pain-in-primary-care"
+   },
+   {
+    "t": "National Roadmap for improving the health of people with intellectual disability",
+    "url": "https://www.health.gov.au/sites/default/files/documents/2021/08/national-roadmap-for-improving-the-health-of-people-with-intellectual-disability.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2612-walter",
+  "room": "consult",
+  "cu": "Palliative care",
+  "name": "Walter",
+  "age": 78,
+  "who": "Severe COPD, on home oxygen. Three admissions this year. Daughter Fiona with him.",
+  "blurb": "Follow-up after hospital",
+  "opening": "\"They said in hospital I should 'think about what I want'. What does that even mean?\"",
+  "actions": [
+   {
+    "id": "know",
+    "g": "h",
+    "label": "Ask what he understands about his lungs",
+    "min": 2,
+    "text": "\"They're shot. Each time I go in, I come out worse.\"",
+    "key": true,
+    "flag": "pc",
+    "why": "Start with what they know. It tells you where to begin."
+   },
+   {
+    "id": "matter",
+    "g": "h",
+    "label": "What matters most to him, and what he fears",
+    "min": 2,
+    "text": "Wants to stay home with his dog. Terrified of being on a breathing machine.",
+    "key": true,
+    "why": "His values guide every future decision."
+   },
+   {
+    "id": "sdm",
+    "g": "h",
+    "label": "Who would decide for him if he couldn't?",
+    "min": 1,
+    "text": "\"Fiona. She knows what I'd want.\" Fiona nods, teary.",
+    "key": true,
+    "why": "Naming a substitute decision-maker is one of the most useful steps. Forms vary by state."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks planning means 'giving up'. Fiona worries he's in pain. Both want honesty.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I get really panicky when I can't breathe at night.\"",
+    "flag": "else",
+    "key": true,
+    "why": "Breathlessness can be eased. Treating it is part of the plan."
+   },
+   {
+    "id": "form",
+    "g": "t",
+    "label": "Hand him an advance care directive form and say 'fill this in'",
+    "min": 1,
+    "text": "He puts it in his pocket. It stays there.",
+    "flag": "low",
+    "why": "A form without a conversation rarely gets completed or reflects what matters."
+   },
+   {
+    "id": "nothing",
+    "g": "h",
+    "label": "\"There's nothing more we can do\"",
+    "min": 1,
+    "text": "Fiona starts crying. Walter goes silent.",
+    "flag": "harm",
+    "why": "There's always more to do: comfort, symptom control, support. Never say this."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Heart failure, needing diuretics",
+    "Stable COPD, nothing to plan",
+    "Anxiety disorder, needing therapy",
+    "Advanced COPD: time to plan ahead"
+   ],
+   "answer": 3,
+   "danger": [
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Plan for night breathlessness, including palliative care input",
+    "Write his wishes into an advance care directive",
+    "Upload it to My Health Record and share with the hospital",
+    "Explain what planning means, and check he understands",
+    "Name and document his substitute decision-maker",
+    "Leave it until the next admission"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "danger": [
+    5
+   ],
+   "explain": 3,
+   "critical": [
+    4
+   ]
+  },
+  "safety": {
+   "options": [
+    "Stop his oxygen at night so he can sleep better",
+    "Use his action plan; 000 if severe breathlessness",
+    "Avoid calling the ambulance, ever, from now on",
+    "Wait for the next appointment whatever happens"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill a dedicated advance care planning item",
+     "ok": false,
+     "why": "There's no dedicated MBS item for advance care planning. Bill the time tier for the whole conversation.",
+     "src": {
+      "t": "Advance Care Planning Australia: ACP in general practice",
+      "url": "https://www.advancecareplanning.org.au/understand-advance-care-planning/advance-care-planning-in-specific-health-areas/advance-care-planning-in-general-practice"
+     }
+    }
+   ]
+  },
+  "pearl": "Advance care planning is a conversation first and a form second. Ask what matters, name who decides, write it down and share it.",
+  "sources": [
+   {
+    "t": "Advance Care Planning Australia: ACP in general practice",
+    "url": "https://www.advancecareplanning.org.au/understand-advance-care-planning/advance-care-planning-in-specific-health-areas/advance-care-planning-in-general-practice"
+   },
+   {
+    "t": "Australian Digital Health Agency: advance care planning in My Health Record",
+    "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/whats-inside/advance-care-planning"
+   }
+  ]
  }
 ]
