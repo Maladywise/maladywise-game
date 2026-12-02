@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "79";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "80";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -20,9 +20,9 @@
   var W = 400, H = 580, LINE = 96, DROP_Y = 46, WALL = 40, FIRST = "2026-10-19", WIN_LV = 9;
   // Normie mode swaps the organ chain for sea creatures. Same radii, hulls per drawing and drop order, so daily runs match.
   var NORMIE = !!(window.MW_mode && window.MW_mode() === "normie");
-  // 2 Dec 2026 (owner): Epic rounds at wards 30, 40 and 50. Each loads as /mergeon/?epic=<ward> because it swaps the chain: the 11 organs plus
-  // a third (30), two thirds (40) or all (50) of the secret organs, by real size.
-  var EPIC = NORMIE ? 0 : +((/[?&]epic=(30|40|50)\b/.exec(location.search) || [])[1] || 0);
+  // 2 Dec 2026 (owner): wards 30, 40 and 50 are Epic rounds with the normal 11 organs and every earlier bug in waves. The full 39-piece Epic is a
+  // hidden game (/mergeon/?epic=1) that unlocks once every secret organ is found; it swaps the chain, so it needs its own page load.
+  var EPIC = NORMIE ? 0 : /[?&]epic=\d+\b/.test(location.search) ? 1 : 0; // 2 Dec 2026 (owner): EPIC = the hidden full-chain game only
   // the cute face every piece wears (same as in the drawings above)
   function FACE(x, y, k) { return "<g transform=\"translate(" + x + " " + y + ") scale(" + k + ")\"><circle cx=\"-9\" cy=\"0\" r=\"3.6\" fill=\"#2A1E3D\"/><circle cx=\"9\" cy=\"0\" r=\"3.6\" fill=\"#2A1E3D\"/><circle cx=\"-7.8\" cy=\"-1.2\" r=\"1.2\" fill=\"#fff\"/><circle cx=\"10.2\" cy=\"-1.2\" r=\"1.2\" fill=\"#fff\"/><path d=\"M-5 6 Q0 10.5 5 6\" stroke=\"#2A1E3D\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"-15\" cy=\"6\" rx=\"4\" ry=\"2.4\" fill=\"#FF7A9A\" opacity=\".45\"/><ellipse cx=\"15\" cy=\"6\" rx=\"4\" ry=\"2.4\" fill=\"#FF7A9A\" opacity=\".45\"/></g>"; }
   var MED = {
@@ -351,7 +351,7 @@
     var ORD = [0, 1, "pineal", "lymph", "kidneystone", "tooth", "gallstone", "tonsils", 2, "adrenal", "ear", "ovary", "thymus", "thyroid", "larynx", "bigtoe", "testicle", "tendon", "nose", "bladderstone",
       3, "oesophagus", "uterus", "tongue", "pancreas", 4, "spleen", 6, 5, "diaphragm", "smallint", "colon", "bone", "skin", "muscle", 9, 7, 8, 10];
     var hd = {}; MED.HID.forEach(function (h) { hd[h.id] = h; });
-    var f = EPIC === 30 ? 1 / 3 : EPIC === 40 ? 2 / 3 : 1, j = 0; // spread the chosen secret organs evenly along the size order
+    var f = 1, j = 0; // spread the chosen secret organs evenly along the size order
     ORD = ORD.filter(function (k) { if (typeof k === "number") return true; var keep = Math.floor((j + 1) * f + 1e-9) > Math.floor(j * f + 1e-9); j++; return keep && k !== "pancreas" || (f === 1 && k === "pancreas"); });
     // outlines traced from each drawing (convex hull of the painted pixels, 14 points) so pieces sit snugly instead of on a round bumper
     var HH = {"thymus":[[18,52],[22,34],[30,20],[38,16],[61,16],[73,24],[81,48],[81,67],[75,84],[67,91],[33,91],[25,85],[21,77],[18,64]],"pineal":[[20,56],[24,36],[34,19],[47,6],[51,5],[62,15],[76,37],[79,49],[79,62],[73,81],[58,95],[48,97],[35,91],[23,73]],"spleen":[[19,21],[30,12],[42,10],[58,10],[72,14],[81,20],[89,29],[93,51],[90,64],[84,75],[75,84],[57,92],[37,91],[17,34]],"colon":[[7,25],[9,17],[16,7],[23,3],[31,1],[69,1],[82,6],[88,12],[92,22],[92,87],[86,97],[77,102],[14,102],[7,94]],"bone":[[17,14],[18,12],[22,8],[24,7],[75,7],[79,9],[83,14],[83,85],[82,87],[78,91],[74,93],[26,93],[21,91],[17,86]],"ovary":[[5,49],[12,41],[21,37],[79,37],[86,40],[92,45],[95,51],[95,56],[91,64],[83,69],[76,71],[24,71],[11,66],[5,58]],"testicle":[[9,48],[15,35],[26,27],[37,27],[73,31],[86,41],[91,55],[91,65],[88,75],[80,85],[64,89],[28,85],[14,75],[9,63]],"uterus":[[1,36],[5,31],[15,28],[41,25],[59,25],[84,28],[94,31],[99,37],[98,45],[59,94],[58,95],[41,95],[3,47],[1,44]],"nose":[[20,72],[21,68],[48,8],[51,7],[78,67],[79,70],[79,79],[76,84],[73,86],[67,89],[33,89],[26,86],[22,82],[20,77]],"lymph":[[-2,65],[34,1],[37,0],[69,16],[79,24],[101,48],[101,51],[80,74],[73,81],[64,86],[55,89],[38,89],[27,85],[-1,67]],"tongue":[[19,30],[21,19],[79,19],[80,25],[80,51],[76,68],[68,83],[59,90],[53,92],[43,91],[32,84],[26,74],[21,60],[19,47]],"muscle":[[13,42],[27,27],[42,20],[57,20],[68,24],[75,29],[91,49],[82,63],[73,72],[59,79],[40,79],[32,76],[24,70],[9,51]],"tonsils":[[7,43],[13,29],[23,21],[76,21],[82,24],[88,31],[93,46],[93,57],[87,74],[80,81],[74,83],[25,83],[14,76],[7,60]],"smallint":[[15,15],[32,8],[57,6],[71,9],[86,16],[94,36],[89,73],[80,84],[72,88],[51,90],[34,87],[19,77],[16,70],[10,26]],"tooth":[[17,16],[22,10],[28,8],[72,8],[78,10],[83,18],[83,37],[81,46],[68,83],[59,93],[40,93],[31,82],[18,44],[16,33]],"ear":[[25,26],[32,14],[37,10],[53,9],[66,12],[78,23],[83,40],[81,57],[76,65],[53,93],[48,97],[39,97],[30,89],[23,44]],"skin":[[11,29],[12,28],[15,26],[20,24],[23,23],[27,22],[37,22],[89,25],[89,74],[87,76],[81,79],[75,81],[60,81],[11,79]],"pancreas":[[7,50],[10,43],[19,37],[75,24],[86,24],[94,31],[96,40],[93,48],[90,51],[84,54],[34,71],[22,71],[15,68],[7,59]],"oesophagus":[[29,87],[38,9],[39,5],[61,5],[71,89],[71,92],[70,93],[29,93]],"bigtoe":[[20,29],[24,15],[29,10],[50,10],[60,13],[72,22],[79,38],[79,59],[76,70],[66,84],[54,91],[41,91],[28,83],[20,60]],"thyroid":[[9,31],[13,23],[19,20],[81,20],[88,25],[91,33],[91,49],[88,62],[80,72],[73,75],[26,75],[15,68],[9,53],[8,43]],"adrenal":[[12,63],[13,44],[31,17],[69,17],[87,45],[88,65],[88,74],[84,84],[80,89],[72,93],[28,93],[21,90],[14,82],[12,76]],"gallstone":[[15,61],[28,22],[30,20],[60,13],[65,13],[83,34],[87,39],[86,46],[80,73],[79,76],[76,78],[44,89],[43,89],[15,65]],"kidneystone":[[3,49],[17,17],[49,5],[51,5],[83,17],[97,49],[97,50],[83,82],[82,83],[50,95],[49,95],[17,83],[3,51]],"bladderstone":[[15,33],[25,21],[42,13],[57,13],[72,19],[82,29],[89,47],[87,65],[75,82],[63,89],[45,91],[27,84],[18,75],[11,59]],"larynx":[[25,25],[27,14],[28,9],[29,7],[71,7],[73,17],[75,28],[75,34],[65,94],[64,95],[35,95],[25,37]],"diaphragm":[[5,73],[11,50],[19,35],[28,26],[37,21],[44,19],[56,19],[67,23],[79,33],[88,49],[92,61],[95,78],[94,79],[5,79]],"tendon":[[26,78],[33,5],[45,5],[56,8],[62,12],[67,22],[74,80],[74,85],[70,90],[64,93],[54,95],[40,94],[31,91],[26,86]]};
@@ -589,7 +589,8 @@
       if (WW.flip) O.forEach(function (q, i) { q.r = FLIPR[i]; }); // upside-down round: microbe biggest, brain smallest
       if (WW.mini) O.forEach(function (q) { q.r = Math.round(q.r * 0.72); }); }
     if (ZEN) { SP = ""; MUT = null; GOALS = null; OUT = false; RX = false; tgt = -1; }
-    if (EPIC) { if (WARD !== null && WARDS[WARD].epic) EPK.forEach(function (p) { delete WARDS[WARD][p]; }); SKIN = ""; epicN = 0; epicAt = 12; epicSeen = {}; epicT = 0; EPW = epicWaves(); chainRow(); }
+    if (epicOn()) { EPK.forEach(function (p) { delete WARDS[WARD][p]; }); epicN = 0; epicAt = 12; EPW = epicWaves(); }
+    if (EPIC) { SKIN = ""; epicSeen = {}; epicT = 0; chainRow(); }
     madeN = []; nMerge = 0; mixN = 0; tootN = 0; slowN = 0;
     sparks = []; hidRun = { sp: {}, tc: 0 }; noPairs = {}; LEARN = featUI() && load("mrg-learn", 0) === 1; $("learn").hidden = true;
     brnd = mulberry32((seed2 ^ 0x85EBCA6B) >>> 0); qrnd = mulberry32((seed2 ^ 0xC2B2AE35) >>> 0); drnd = mulberry32((seed2 ^ 0x165667B1) >>> 0); hrnd = mulberry32((seed2 ^ 0x68E31DA4) >>> 0);
@@ -1223,7 +1224,7 @@
     { n: ["Dental clinic", "Sunken chest"], lv: 8, dl: 60, box: true, mut: "narrow", find: "tooth", d: ["Every organ is in a specimen jar, and the chair is narrow. Make Lungs.", "Crates in a narrow gap. Make a whale shark."] },
     { n: ["ENT", "Echo cave"], lv: 8, dl: 60, flip: true, mut: "gust", find: "ear", d: ["Upside down AND windy: your balance is shot. Make Lungs.", "Topsy-turvy and windy."] },
     { n: ["Burns unit", "Sunburn beach"], lv: 8, time: 150, mut: "acid", find: "skin", d: ["Patients keep arriving. Make Lungs before the clock runs out.", "Make a whale shark before the clock runs out."] },
-    { n: ["Code yellow", "Code yellow"], epic: 30, lv: O.length - 1, find: "pancreas", d: ["A mini Epic: the 11 organs plus a third of the secret organs, all by real size, and the bugs from wards 1-29 in waves. Make a Brain.", "A mini Epic."] },
+    { n: ["Code yellow", "Code yellow"], epic: 30, lv: O.length - 1, find: "pancreas", d: ["A mini Epic: every bug from wards 1-29 attacks in waves. Make a Brain.", "A mini Epic."] },
     // 30 Nov 2026: wards 31-40. A boss every 3 wards (33, 36, 39), plus a pandemic finale at 40. Secret organs every other ward.
     { n: ["Endoscopy suite", "Narrow reef"], lv: 8, dl: 60, mut: "narrow", find: "oesophagus", d: ["A camera down the oesophagus: everything’s squeezed into a narrow tube. Make Lungs.", "A narrow reef."] },
     { n: ["Rheumatology", "Crab corner"], lv: 9, dl: 70, mut: "slippery", find: "bigtoe", d: ["Joints are slippery today. Make a Liver.", "Slippery rocks. Make a whale."] },
@@ -1234,7 +1235,7 @@
     { n: ["Small bowel", "Eel garden"], lv: 9, dl: 70, flip: true, d: ["Upside down: brains are small and microbes are big. Make a Liver.", "Topsy-turvy. Make a whale."] },
     { n: ["ICU", "Deep trench"], lv: 9, time: 180, mut: "quake", find: "adrenal", d: ["Everything shakes and the clock’s running. Make a Liver in 3 minutes.", "Shaky and timed."] },
     { n: ["Ebola unit", "Storm surge"], boss: 34, st: 0, vil: "ebola", shape: "ebola", bn: "Ebola", noAbx: true, morph: true, morphTxt: "NEW FILOVIRUS: ", cure: ["Antibodies", "💉", "Antibody treatment! Two Ebola antibody medicines cut deaths in trials. The Ebola vaccine also exists.", "an antibody treatment"], dl: 85, kids: 5, eat: 2, mut: ["gust", "heavy"], d: ["Full protective gear. Ebola spreads through body fluids; antibiotics are useless. Earn antibody treatments and pop every baby.", "A stormy surge with lots of babies."] },
-    { n: ["Code orange", "Code orange"], epic: 40, lv: O.length - 1, d: ["A bigger Epic: the 11 organs plus two thirds of the secret organs, and every bug from wards 1-39 in waves. Make a Brain.", "A bigger Epic."] },
+    { n: ["Code orange", "Code orange"], epic: 40, lv: O.length - 1, d: ["A bigger Epic: every bug from wards 1-39 attacks in waves. Make a Brain.", "A bigger Epic."] },
     // 2 Dec 2026: wards 41-49, bosses at 42, 45 and 48, and Epic at 50 (unlocked once every secret organ is found)
     { n: ["Physio gym", "Bouncy bay"], lv: 9, dl: 70, mut: ["bouncy", "narrow"], d: ["Bouncy AND narrow: every organ springs about in a tight gym. Make a Liver.", "Bouncy and narrow."] },
     { n: ["Measles outbreak", "Red tide"], boss: 30, st: 0, vil: "measles", shape: "virus", bn: "measles", noAbx: true, morph: true, morphTxt: "IT SPREAD: ", cure: ["MMR vaccine", "💉", "Vaccinated! Two doses of MMR are about 97% effective against measles.", "an MMR vaccine"], dl: 80, kids: 5, eat: 2, mut: "gust", d: ["Measles is back where vaccination rates dropped. It’s a virus, so no antibiotics fall. Earn MMR vaccines and pop every baby.", "A red tide with lots of babies."] },
@@ -1245,8 +1246,9 @@
     { n: ["Respiratory", "Bubble trench"], lv: 9, dl: 70, mut: ["water", "gust"], find: "diaphragm", d: ["Deep breaths: everything floats and the air keeps moving. Make a Liver.", "Floaty and windy."] },
     { n: ["TB clinic", "Fog bank"], boss: 34, st: 0, vil: "tb", shape: "anthrax", bn: "TB", abxGood: true, morph: true, morphTxt: "RESISTANCE: ", cure: ["BCG vaccine", "💉", "BCG! The TB vaccine protects young children best against severe TB.", "a BCG vaccine"], dl: 85, abx: 5, kids: 4, eat: 2, mut: "heavy", d: ["Tuberculosis, a bacterium antibiotics DO treat, if the course is finished. Land antibiotics on it, earn BCG, and pop the babies before it turns MDR.", "A heavy fog. Sponges help this time."] },
     { n: ["Orthopaedics", "Wreck yard"], lv: 9, dl: 70, box: true, mut: "heavy", find: "tendon", d: ["Every organ in a specimen jar, and everything is heavy. Make a Liver.", "Heavy crates."] },
-    { n: ["Epic", "Epic"], epic: 50, lv: O.length - 1, d: ["Every organ in the body, from microbe to brain, all secret organs included, and every bug in the game. Drops climb the chain as you do; bugs arrive in waves. Make a Brain.", "Everything at once."] }
+    { n: ["Code red", "Code red"], epic: 50, lv: O.length - 1, d: ["The final Epic: every bug in the game attacks in waves. Make a Brain.", "Everything at once."] }
   ];
+  if (EPIC) WARDS.push({ n: ["Epic", "Epic"], epic: 50, secret: true, lv: O.length - 1, d: ["The hidden game: every organ in the body, from microbe to brain, all secret organs included, and every bug in the game. Make a Brain.", "Everything at once."] });
   var WARDKEY = "mrg-wards-" + (NORMIE ? "sea" : "med"), SETKEY = "mrg-set-" + (NORMIE ? "sea" : "med"), WARD = null, BOSS = null, wardWon = false;
   function wardsCleared() { return load(WARDKEY, { n: 0 }).n || 0; }
   function wn(w) { return w.n[NORMIE ? 1 : 0]; }
@@ -1254,6 +1256,7 @@
   function setsOwned() { var c = wardsCleared(), o = {}; WARDS.forEach(function (w, i) { if (w.set && i < c) o[w.set] = 1; }); ["xmas", "hall", "easter"].forEach(function (k) { if (coll["s-" + k]) o[k] = 1; }); return o; }
   function chosenSet() { var s0 = load(SETKEY, ""); return s0 && setsOwned()[s0] ? s0 : ""; }
   function wardTwist(w) {
+    if (w.epic && !w.secret) return "🦠 Every bug from earlier wards attacks, one wave at a time, in a random order. Beat each one for bonus points, and make a Brain to win.";
     if (w.epic && !w.boss) return "🧬 " + O.length + " pieces: the usual start, extra organs in the middle by real size, and the usual top five (Stomach, Heart, Lungs, Liver, Brain). 🦠 A new bug every few drops, each one different. 🫧 Tiny leftovers float away.";
     var L = NORMIE ? 1 : 0, t = [].concat(w.mut || []).map(mutById).filter(Boolean).map(function (m) { return m.e + " " + m.n[L] + ": " + m.d[L]; });
     if (w.sp && SPEC[w.sp]) t.push(SPEC[w.sp].e + " " + SPEC[w.sp].short + ": " + SPEC[w.sp].line);
@@ -1779,15 +1782,16 @@
   var EPX = [ // the old ward 30 and 40 bosses, now waves
     { at: 30, boss: 38, st: 3, abx: 5, kids: 6, eat: 3, d: ["Patient zero: the superbug as CRE. Keep antibiotics away and vaccinate hard."] },
     { at: 40, boss: 36, st: 0, vil: "swineflu", shape: "virus", bn: "swine flu", noAbx: true, morph: true, morphTxt: "IT SPREAD: ", cure: ["Flu vaccine", "💉", "Vaccinated! Today’s yearly flu vaccine covers the H1N1 strain descended from 2009.", "a flu vaccine"], kids: 6, eat: 3, d: ["2009 all over again: H1N1 swine flu. Vaccinate, pop and merge."] }];
+  function epicOn() { return WARD !== null && !!WARDS[WARD] && !!WARDS[WARD].epic; } // a ward with bug waves (30, 40, 50, or the hidden Epic)
   function epicWaves() {
     var seen = {}, out = [], me = WARD === null ? WARDS.length : WARD;
-    WARDS.slice(0, me).concat(EPX.filter(function (x) { return x.at <= EPIC; })).forEach(function (w) { if (!w.boss || w.epic) return; var k = (w.vil || "sup") + "|" + (w.bn || ""); if (seen[k]) return; seen[k] = 1;
+    WARDS.slice(0, me).concat(EPX.filter(function (x) { return x.at <= ((WARDS[WARD] || {}).epic || 99); })).forEach(function (w) { if (!w.boss || w.epic) return; var k = (w.vil || "sup") + "|" + (w.bn || ""); if (seen[k]) return; seen[k] = 1;
       var o = {}; EPK.forEach(function (p) { if (w[p] !== undefined) o[p] = w[p]; }); o.say = w.d ? w.d[0] : ""; o.kids = Math.max(3, Math.min(5, o.kids || 3)); if (!o.vil && !o.noAbx) o.abx = 6; out.push(o); });
     for (var i = out.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = out[i]; out[i] = out[j]; out[j] = t; }
     return out;
   }
   function epicTick() { // called after each drop: the next bug arrives once the last one is beaten and enough drops have passed
-    if (!EPIC || WARD === null || over || (BOSS && !BOSS.dead) || drops < epicAt || !EPW.length) return;
+    if (!epicOn() || over || (BOSS && !BOSS.dead) || drops < epicAt || !EPW.length) return;
     var d = EPW[epicN % EPW.length], w = WARDS[WARD], lap = Math.floor(epicN / EPW.length), st = Math.min(2, (d.st || 0) + lap);
     EPK.forEach(function (p) { delete w[p]; }); Object.keys(d).forEach(function (p) { w[p] = d[p]; }); w.st = st;
     BSTAGE = (d.vil && VIL[d.vil]) || BSUP; VAX.n = d.cure ? d.cure[0] : VAX0.n; VAX.e = d.cure ? d.cure[1] : VAX0.e;
@@ -1913,7 +1917,7 @@
     if (b.hp <= 0) {
       kidsClear(); b.dead = true; C.remove(engine.world, b.body); poof(b.body.position.x, b.body.position.y, b.r); confetti(); sfx("big");
       var pts = 50 * b.max + (b.st > (WARDS[WARD].st || 0) ? 0 : 200); score += pts; TL.merge += pts; floatTxt(W / 2, H / 2, "+" + pts); hud();
-      toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); if (EPIC) epicCleared(); else setTimeout(wardWin, 900);
+      toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); if (epicOn()) epicCleared(); else setTimeout(wardWin, 900);
     } else {
       var vk0 = vilKind();
       if ((vk0 === "virus" || vk0 === "parasite" || WARDS[WARD].morph) && b.st < 2 && b.hp <= b.max * (b.st ? 1 / 3 : 2 / 3)) { // 29 Nov 2026: a new form, not a stronger one
@@ -2235,11 +2239,11 @@
   function wardWin() {
     if (WARD === null || wardWon) return; var miracle = !!limbo; limbo = 0; wardWon = true; over = true; arm = false; tbarUI();
     var stz = wardStars(), sall = load(STARKEY, {}) || {}, sbest = Math.max(stz, sall[WARD] || 0); sall[WARD] = sbest; put(STARKEY, sall);
-    var i = WARD, prev = wardsCleared(), newly = i + 1 > prev; if (newly) put(WARDKEY, { n: i + 1 });
+    var i = WARD, prev = wardsCleared(), newly = !WARDS[i].secret && i + 1 > prev; if (newly) put(WARDKEY, { n: i + 1 });
     var w = WARDS[i], unl = newly && w.set && K.SKIN[w.set] ? K.SKIN[w.set] : null;
     confetti(); sfx("target"); buzz([20, 30, 20, 30]);
-    var last = i === WARDS.length - 1;
-    $("over").innerHTML = '<div class="ovcard"><p class="best">' + (last ? "🏆 All " + WARDS.length + " wards cleared!" : "✅ Ward " + (i + 1) + " cleared") + "</p><b>" + esc(wn(w)) + '</b><span class="wstars" aria-label="' + stz + ' of 3 stars">' + starTxt(stz) + "</span><span>" + fmt(score) + " points" + (stz < 3 ? " · " + (stz === 2 ? "Finish with 40% left for 3 stars" : "Finish with 20% left for 2 stars") : "") + "</span>" +
+    var last = i >= 49 || i === WARDS.length - 1;
+    $("over").innerHTML = '<div class="ovcard"><p class="best">' + (w.secret ? "🧬 Epic complete! A whole body, start to finish." : last ? "🏆 All 50 wards cleared!" : "✅ Ward " + (i + 1) + " cleared") + "</p><b>" + esc(wn(w)) + '</b><span class="wstars" aria-label="' + stz + ' of 3 stars">' + starTxt(stz) + "</span><span>" + fmt(score) + " points" + (stz < 3 ? " · " + (stz === 2 ? "Finish with 40% left for 3 stars" : "Finish with 20% left for 2 stars") : "") + "</span>" +
       (unl ? "<span>🎁 New set unlocked: " + esc(unl.n) + ". Pick it under Skins.</span>" : "") +
       '<div class="ovbtns">' + (last ? "" : '<button class="btn solid" type="button" id="mrg-wnext">Next ward</button>') + '<button class="btn" type="button" id="mrg-wall">All wards</button><a class="btn mrg-home" href="/">🏠 Home</a></div></div>';
     $("over").hidden = false;
@@ -2273,8 +2277,7 @@
   }
   var lastCut = null;
   function startWard(i) {
-    if (WARDS[i].epic && WARDS[i].epic !== EPIC) { location.href = "/mergeon/?epic=" + WARDS[i].epic + (DEBUG ? "&debug=1" : ""); return; }
-    if (EPIC && !WARDS[i].epic) { location.href = "/mergeon/?w=" + (i + 1) + (DEBUG ? "&debug=1" : ""); return; }
+    if (EPIC && !WARDS[i].secret) { location.href = "/mergeon/?w=" + (i + 1) + (DEBUG ? "&debug=1" : ""); return; }
     clearInterval(WT); WARD = i; ZEN = false; outOfTime = false; lastTL = -1; newRun(true); $("result").hidden = true;
     var w = WARDS[i], tw = wardTwist(w), d0 = w.d ? w.d[NORMIE ? 1 : 0] : "";
     toast("Ward " + (i + 1) + ": " + wn(w) + " · " + wardGoal(w));
@@ -2296,7 +2299,7 @@
   function openWards() {
     var c = wardsCleared();
     var rows = WARDS.map(function (w, i) {
-      var lock = i > c, done = i < c, eh = w.epic === 50 && !hidAll(); if (eh && !DEBUG) lock = true;
+      if (w.secret) return ""; var lock = i > c, done = i < c, eh = false;
       var sn = starsOf(i);
       return '<button type="button" class="mrg-mm-btn mrg-ward' + (lock ? " locked" : "") + '" data-w="' + i + '"' + (lock ? " disabled" : "") + ">" + (done ? "✅" : lock ? "🔒" : w.boss ? "👾" : "▶️") + " " + (i + 1) + ". " + esc(wn(w)) + (done || sn ? ' <span class="wst">' + starTxt(sn) + "</span>" : "") +
         '<small>' + esc(wardGoal(w)) + (w.set ? " · unlocks a set" : "") + (eh ? " · find all " + HID.length + " secret organs to unlock (" + hidN() + "/" + HID.length + ")" : "") + "</small></button>";
@@ -2321,10 +2324,11 @@
     if (!NORMIE && featUI()) { // 2 Dec 2026 (owner): secret organ collection under the skins, with icons
       h += '<div class="sk-sec"><button type="button" class="sk-lab sk-book" data-hbook>Secret organs ' + hidN() + "/" + HID.length + " ›</button><span class=\"sk-ic\">" +
         HID.map(function (q) { var got = hidFound(q.id); return '<button type="button" class="sk-h' + (got ? "" : " no") + '" data-h="' + q.id + '" aria-label="' + esc(got ? q.n : "Not found yet") + '" title="' + esc(got ? q.n : "Not found yet") + '">' +
-          (got ? '<img src="data:image/svg+xml,' + encodeURIComponent(q.art) + '" width="26" height="26" alt="">' : "?") + "</button>"; }).join("") + "</span></div>";
+          (got ? '<img src="data:image/svg+xml,' + encodeURIComponent(q.art) + '" width="26" height="26" alt="">' : "?") + "</button>"; }).join("") + "</span>" + (hidAll() ? '<button type="button" class="sk on" data-epic>🧬 Epic: the hidden game</button>' : "") + "</div>";
     }
     el.innerHTML = h;
     var hb = el.querySelector("[data-hbook]"); if (hb) hb.onclick = function () { openBook(); };
+    var ep = el.querySelector("[data-epic]"); if (ep) ep.onclick = function () { location.href = "/mergeon/?epic=1"; };
     Array.prototype.forEach.call(el.querySelectorAll("[data-h]"), function (b) { b.onclick = function () { var q = hidDef(b.getAttribute("data-h")); if (!q) return; toast(hidFound(q.id) ? "🔍 " + q.n + ": " + q.fact : "🔒 Clue: " + q.clue); }; });
     Array.prototype.forEach.call(el.querySelectorAll("[data-sk]"), function (b) {
       b.onclick = function () {
@@ -2754,8 +2758,8 @@
   var sec = document.getElementById("game"); if (sec) vis.observe(sec, { attributes: true, attributeFilter: ["hidden"] });
   size(); tick(); show(day); lbProbe();
   if (EPIC) { // 2 Dec 2026: straight into Epic (needs every secret organ; the debug link skips that), and back to normal Mergeon for anything else
-    var EI = EPIC / 10 * 10 - 1; // ward index
-    if (!DEBUG && (wardsCleared() < EI || (EPIC === 50 && !hidAll()))) location.href = EPHOME;
+    var EI = WARDS.length - 1; // the hidden game
+    if (!DEBUG && !hidAll()) location.href = EPHOME;
     else { startWard(EI); show = function () { location.href = EPHOME; }; }
   } else { var WQ = +((/[?&]w=(\d+)/.exec(location.search) || [])[1] || 0); if (WQ && WQ - 1 <= wardsCleared() && WARDS[WQ - 1]) startWard(WQ - 1); } // back from an Epic: carry on with the next ward
   if (VS !== null) setTimeout(function () { toast("🆚 A friend scored " + fmt(VS) + " on this run. Beat it!"); }, 1400);
