@@ -3,7 +3,7 @@
 Triviosis questions on the same topic. Writes data/quizbank/<quiz id>.json and adds data-bank to the quiz section.
 Future Triviosis questions are included with their date and only used once that date has passed (filtered in quizkit.js).
 Run after any quiz build or Triviosis update:  python3 _scripts/quiz_banks.py"""
-import glob, json, os, re
+import glob, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "quizbank")
@@ -104,6 +104,54 @@ KW = {
 }
 
 
+# Shared banks (2 Dec 2026, owner): quizzes also borrow each other's questions. A question from another quiz joins this
+# quiz's bank when it matches this quiz's topic keywords (same family only: conditions with conditions, anatomy with
+# anatomy, physiology with physiology), and close cousins below share their whole sets.
+RELATED = [("fatty-liver", "high-alt"), ("high-tsh", "hypothyroidism"), ("high-cholesterol", "heart-attack"),
+           ("stroke", "atrial-fibrillation"), ("osteoporosis", "vitamin-d"), ("kidney-function", "high-potassium")]  # near-synonyms only
+
+
+def family(qid):
+    for f in ("anat-", "phys-", "terms-"):
+        if qid.startswith(f):
+            return f
+    return "img" if qid in ("ct", "mri", "nuclear", "ultrasound", "x-ray") else "cond"
+
+
+def quiz_pool(pages):
+    """Every single-section quiz page's own questions, in the bank format, tagged with the quiz they came from."""
+    out = []
+    for fp in pages:
+        s = open(fp, encoding="utf-8").read()
+        if s.count('<section class="qk"') != 1:
+            continue
+        m = re.search(r'<section class="qk"[^>]*data-id="([^"]+)"', s)
+        if not m:
+            continue
+        qid = m.group(1)
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
+        title = re.sub(r"<[^>]+>", "", h1.group(1)).strip() if h1 else qid
+        href = "/" + os.path.relpath(os.path.dirname(fp), ROOT).replace(os.sep, "/") + "/"
+        for chunk in s.split('<li class="qk-q"')[1:]:  # one chunk per question
+            li = re.match(r'[^>]*data-a="(\d+)"[^>]*>', chunk)
+            if not li:
+                continue
+            body = chunk.split("</details>")[0]
+            q = re.search(r'<h3 class="qk-p">(.*?)</h3>', body, re.S)
+            opts = re.search(r'<ol class="qk-opts"[^>]*>(.*?)</ol>', body, re.S)
+            if not q or not opts:
+                continue
+            o = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in re.findall(r"<li>(.*?)</li>", opts.group(1), re.S)]
+            a = int(li.group(1))
+            if a >= len(o) or len(o) < 4:
+                continue
+            why = re.search(r'<span class="why">(.*?)</span>', body, re.S)
+            out.append({"q": html.unescape(re.sub(r"<[^>]+>", "", q.group(1))).strip(), "a": o[a], "w": [x for i, x in enumerate(o) if i != a][:3],
+                        "e": html.unescape(re.sub(r"<[^>]+>", "", why.group(1))).strip() if why else "", "d": "2026-01-01",
+                        "src": title, "from": qid, "href": href})
+    return out
+
+
 def kw_rx(rx):  # short whole words (iris, lens, ear, hip…) must not match longer words (Irish, lenses…)
     parts = rx.split("|")
     return "|".join(p + r"(?!\w)" if re.fullmatch(r"[a-z]{2,5}", p) else p for p in parts)
@@ -193,6 +241,10 @@ def run():
     pages = glob.glob(os.path.join(ROOT, "*", "index.html")) + glob.glob(os.path.join(ROOT, "*", "*", "index.html"))
     made = 0
     counts = {}
+    qpool = quiz_pool(sorted(pages))
+    rel = {}
+    for x, y in RELATED:
+        rel.setdefault(x, set()).add(y); rel.setdefault(y, set()).add(x)
     today = __import__("datetime").date.today().isoformat()
     for fp in sorted(pages):
         s = open(fp, encoding="utf-8").read()
@@ -208,6 +260,13 @@ def run():
         own = {norm(x) for x in re.findall(r'<h3 class="qk-p">(.*?)</h3>', s)}
         r = re.compile(r"\b(?:" + kw_rx(rx) + r")", re.I)  # matches must start at a word boundary
         extra = [q for q in pool if norm(q["q"]) not in own and r.search(q["q"] + " " + q["a"])]  # topic must be in the question or answer
+        seen = own | {norm(q["q"]) for q in extra}
+        for q in qpool:  # other quizzes' questions: close cousins share everything; same-family quizzes share on-topic ones
+            k = norm(q["q"])
+            if q["from"] == qid or k in seen:
+                continue
+            if q["from"] in rel.get(qid, ()) or (family(q["from"]) == family(qid) and r.search(q["q"] + " " + q["a"])):
+                extra.append({kk: v for kk, v in q.items() if kk != "from"}); seen.add(k)
         bank_attr = ' data-bank="/data/quizbank/%s.json"' % qid
         if len(extra) < MIN_EXTRA:
             t = s.replace(bank_attr, "")

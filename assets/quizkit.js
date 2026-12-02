@@ -156,7 +156,7 @@
     li.setAttribute("data-a", ai);
     li.innerHTML = '<p class="qk-n"></p><h3 class="qk-p">' + esc(q.q) + '</h3><ol class="qk-opts" type="A">' + opts.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") +
       '</ol><details class="qk-ans"><summary>Show answer</summary><p><b>Answer: ' + esc(q.a) + '.</b> <span class="why">' + esc(q.e || "") +
-      (q.src ? ' <small class="qk-src">From <a href="/triviosis/archive/">' + esc(q.src) + "</a>.</small>" : "") + "</span></p></details>";
+      (q.src ? ' <small class="qk-src">From <a href="' + esc(q.href || "/triviosis/archive/") + '">' + esc(q.src) + "</a>.</small>" : "") + "</span></p></details>";
     return li;
   }
   function bank(sec, go) {
