@@ -197,14 +197,14 @@
     [10, "\ud83c\udf0b", "Mass casualty. Call everyone in.", "Legendary", 5]
   ];
   function heatHtml(d) {
-    var n = d.today, num = n.toLocaleString("en-AU") + " games today", h = d.heat, out;
+    var n = d.today, num = "\ud83e\udde9 " + n.toLocaleString("en-AU"), h = d.heat, out; // 2 Dec 2026 (owner): puzzle icon + number, then the comment
     var rec = !!(h && h.best && h.best.n >= LIVE.MIN_TODAY && n > h.best.n); // record day: drop the heat comment so both chips fit on one line
     // Level = today's count v the usual pace for this time of day, up to 10x (back to the ratio system, 22 Nov 2026)
-    if (!h || h.days < 3 || h.expect < 3) out = "\ud83e\udde9 " + num; // not enough history yet
+    if (!h || h.days < 3 || h.expect < 3) out = num; // not enough history yet
     else {
       var r = n / h.expect, k = 0;
       for (var i = 0; i < HEAT.length; i++) if (r >= HEAT[i][0]) k = i;
-      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="About ' + Math.round(r * 100) + '% of the usual pace for this time of day">' + (rec ? "" : HEAT[k][1] + " ") + num + (rec ? "" : " <small>" + HEAT[k][NORMIE ? 3 : 2] + "</small>") + "</span>";
+      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="About ' + Math.round(r * 100) + '% of the usual pace for this time of day. Games played today.">' + num + (rec ? "" : " <small>" + HEAT[k][NORMIE ? 3 : 2] + "</small>") + "</span>";
     }
     // New all-time daily record: Code purple shows as well, and stays for the rest of the day
     if (rec)
