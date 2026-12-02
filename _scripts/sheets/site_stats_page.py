@@ -83,6 +83,7 @@ _SS_JS = r'''<script>
     if (ccT) { var ck = Object.keys(cc).sort(function (a, b) { return cc[b] - cc[a]; });
       h += "<h2>Where players are from</h2>" + '<div class="ss-box">' + rows(ck.slice(0, 12).map(function (k) { return { l: flag(k) + " " + cname(k), c: cc[k], p: cc[k] / ccT * 100 }; }), true) +
         '<p class="ss-cap">' + ck.filter(function (k) { return k !== "ZZ"; }).length + " countries in this period. Each browser counts once a day, worked out from its time zone. No IP addresses stored.</p></div>"; }
+    h += '<h2>Top pages (not games)</h2><div id="ss-pages"><p class="ss-cap">Loading…</p></div>';
     h += '<div id="ss-gc"></div>';
     if (j.hourDays) h += "<h2>When people play</h2>" + '<div class="ss-box">' + bars(j.hours.map(function (v) { return v / j.hourDays; }), j.hours.map(function (v, i) { return (i % 12 || 12) + (i < 12 ? "am" : "pm"); }), -1, 120) + '<p class="ss-cap">Average games finished per hour, Sydney time, over the last ' + j.hourDays + " days.</p></div>";
     h += '<h2>Around the world</h2><div id="ss-world"><p class="ss-cap">Loading…</p></div>';
@@ -90,7 +91,7 @@ _SS_JS = r'''<script>
     h += '<h2>Hardest puzzles this week</h2><div class="ss-box" id="ss-hard"><p class="ss-cap">Loading…</p></div>';
     box.innerHTML = h;
     Array.prototype.forEach.call(box.querySelectorAll(".ss-tabs button"), function (b) { b.onclick = function () { load(+b.getAttribute("data-d")); }; });
-    hardest(); allTime(); goat(span);
+    hardest(); allTime(); goat(span); topPg(span);
   }
   function flag(cc) { return /^[A-Z]{2}$/.test(cc) && cc !== "ZZ" ? String.fromCodePoint.apply(null, cc.split("").map(function (c) { return 127397 + c.charCodeAt(0); })) : "🌐"; }
   function cname(cc) { if (cc === "ZZ" || !cc) return "Unknown"; try { return new Intl.DisplayNames(["en-AU"], { type: "region" }).of(cc) || cc; } catch (e) { return cc; } }
@@ -149,6 +150,22 @@ _SS_JS = r'''<script>
     }
     if (worldG) return draw(worldG);
     fetch("/site-stats/world.json").then(function (r) { return r.json(); }).then(function (w) { worldG = w; draw(w); }).catch(function () { el.innerHTML = ""; });
+  }
+  // Top non-game pages (2 Dec 2026): page loads by path, from the stats server (counted from 2 Dec 2026)
+  var pgJ = {};
+  function topPg(span) {
+    var el = document.getElementById("ss-pages"); if (!el) return;
+    var days = span >= 90 ? 90 : 30;
+    function sh(j) {
+      var games = {}; (window.MW_GAMES || []).forEach(function (g) { if (g.path) games[g.path.split("/")[0]] = 1; });
+      var R = ((j && j.pages) || []).filter(function (x) { var seg = x[0].split("/")[1] || ""; return x[0] !== "/" && !games[seg] && !/^(basil-clover|stackulus|mergeon|sudokrine|nomulous|gaslitis|bunkemia|toxiquest|arcade|normie|weird|labs)$/.test(seg) && !/^\/(site-stats|games|labs)\/?$/.test(x[0]); }).slice(0, 15);
+      if (!R.length) { el.innerHTML = '<p class="ss-cap">Counting started on 2 December 2026. Check back soon.</p>'; return; }
+      var tot = R.reduce(function (a, x) { return a + x[1]; }, 0);
+      el.innerHTML = '<div class="ss-box">' + rows(R.map(function (x) { var t = x[0].replace(/\/$/, "").split("/").pop().replace(/-/g, " "); t = t.charAt(0).toUpperCase() + t.slice(1);
+        return { l: '<a href="' + esc(x[0]) + '">' + esc(t) + "</a>", c: x[1] }; }), false) + '<p class="ss-cap">Page loads in the last ' + days + " days, excluding games and the home page.</p></div>";
+    }
+    if (pgJ[days]) return sh(pgJ[days]);
+    fetch("https://mw-presence.onrender.com/pages?days=" + days, { mode: "cors" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { pgJ[days] = j; sh(j); }).catch(function () { el.innerHTML = '<p class="ss-cap">Couldn’t load right now.</p>'; });
   }
   // Hardest this week: lowest solve rate over 7 days (games with 20+ results). 26 Nov 2026
   var hardJ = null;

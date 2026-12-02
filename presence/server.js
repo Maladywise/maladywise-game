@@ -146,6 +146,24 @@ async function addView(g) {
     try { await kv.hIncrBy("views:" + d, g, 1); await kv.expire("views:" + d, 60 * 60 * 24 * 40); } catch (e) {}
   }
 }
+// Top pages (2 Dec 2026): one hit per page load, by path, for the "Top pages" list on /site-stats/. Paths only, no IDs or IPs.
+async function addPageHit(path) {
+  if (!/^\/[a-z0-9\-\/]{0,90}$/.test(path)) return;
+  const d = sydDay();
+  if (kv && kv.isReady) { try { await kv.hIncrBy("pages:" + d, path, 1); await kv.expire("pages:" + d, 60 * 60 * 24 * 400); } catch (e) {} }
+}
+const pagesCache = {};
+async function topPages(days) {
+  const c = pagesCache[days]; if (c && Date.now() - c.t < 10 * 60 * 1000) return c.v;
+  const out = {};
+  for (let i = 0; i < days; i++) {
+    const d = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney" }).format(new Date(Date.now() - i * 864e5));
+    let h = null; if (kv && kv.isReady) { try { h = await kv.hGetAll("pages:" + d); } catch (e) {} }
+    for (const k in h || {}) out[k] = (out[k] || 0) + Number(h[k] || 0);
+  }
+  const v = Object.keys(out).sort((a, b) => out[b] - out[a]).slice(0, 150).map((k) => [k, out[k]]);
+  pagesCache[days] = { t: Date.now(), v }; return v;
+}
 // page views: one per page load (each tab load gets a new random id; first ping = one view)
 let memPv = 0, memPvDay = "";
 // game/page opens (24 Nov 2026): one per tab per page, counted on the first ping for that page (opens:<day> hash).
@@ -396,7 +414,7 @@ const server = http.createServer(async (req, res) => {
   try {
     if (url.pathname === "/ping") {
       const id = clean(url.searchParams.get("id"), 24);
-      if (id && !limited(ip, 400)) { const g = clean(url.searchParams.get("g"), 24); const prev = seen.get(id), fresh = !prev; seen.set(id, { t: Date.now(), g }); await addView(g); if (fresh) await addPageView(); const tz = String(url.searchParams.get("tz") || "").slice(0, 40); if (tz) await addCountry(tz); if (g && (!prev || prev.g !== g)) await addOpen(g); }
+      if (id && !limited(ip, 400)) { const g = clean(url.searchParams.get("g"), 24); const prev = seen.get(id), fresh = !prev; seen.set(id, { t: Date.now(), g }); await addView(g); if (fresh) { await addPageView(); await addPageHit(String(url.searchParams.get("p") || "").toLowerCase().replace(/index\.html$/, "").slice(0, 92)); } const tz = String(url.searchParams.get("tz") || "").slice(0, 40); if (tz) await addCountry(tz); if (g && (!prev || prev.g !== g)) await addOpen(g); }
       res.writeHead(204); return res.end();
     }
     if (url.pathname === "/done" && req.method === "POST") {
@@ -418,6 +436,11 @@ const server = http.createServer(async (req, res) => {
       if (g && kv && kv.isReady) { try { n = Number(await kv.hGet("fin2:" + d, g) || 0); w = Number(await kv.hGet("wins:" + d, g) || 0); } catch (e) {} }
       res.writeHead(200, { "Content-Type": "application/json", "Cache-Control": "no-store" });
       return res.end(JSON.stringify({ g, n, w, day: d }));
+    }
+    if (url.pathname === "/pages") {
+      const days = [7, 30, 90].indexOf(Number(url.searchParams.get("days"))) >= 0 ? Number(url.searchParams.get("days")) : 30;
+      res.writeHead(200, { "Content-Type": "application/json" });
+      return res.end(JSON.stringify({ days, pages: await topPages(days) }));
     }
     if (url.pathname === "/hubrank") {
       const days = Math.max(1, Math.min(35, Number(url.searchParams.get("days")) || 28));
