@@ -204,7 +204,7 @@
     else {
       var r = n / h.expect, k = 0;
       for (var i = 0; i < HEAT.length; i++) if (r >= HEAT[i][0]) k = i;
-      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="About ' + Math.round(r * 100) + '% of the usual pace for this time of day. Games played today.">' + num + (rec ? "" : " <small>" + HEAT[k][NORMIE ? 3 : 2] + "</small>") + "</span>";
+      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="About ' + Math.round(r * 100) + '% of the usual pace for this time of day. Games played today.">' + num + (rec ? "" : " <small>" + HEAT[k][1] + " " + HEAT[k][NORMIE ? 3 : 2] + "</small>") + "</span>"; // 2 Dec 2026 (owner): 🧩 number, then the varying emoji and comment
     }
     // New all-time daily record: Code purple shows as well, and stays for the rest of the day
     if (rec)
