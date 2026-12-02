@@ -13,7 +13,7 @@ E = html.escape
 TODAY = "21 November 2026"
 CSS = """<style>
 .pr-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 16px}
-.pr-btn{font:600 15px var(--body);border:0;border-radius:999px;padding:11px 20px;background:var(--brand,#4A3480);color:#fff;cursor:pointer}
+.pr-btn{font:600 15px var(--body);border:0;border-radius:999px;padding:11px 20px;background:var(--brand,#4A3480);color:var(--card,#fff);cursor:pointer}
 .pr-sheet{background:#fff;color:#1d1a24;border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:20px 20px 16px;font-size:14px;line-height:1.5}
 .pr-sheet li,.pr-sheet p,.pr-sheet td,.pr-sheet th,.pr-sheet span,.pr-sheet h3{color:#1d1a24}.pr-sheet li{font-size:1em!important;line-height:inherit}
 .pr-brand{margin:0 0 4px;font:700 10.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#6B5A93}
@@ -36,6 +36,7 @@ CSS = """<style>
 .pr-hub{list-style:none!important;padding:0!important;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .pr-hub li{margin:0!important}.pr-hub a{display:block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
 .pr-hub b{display:block;color:var(--brand,#4A3480)}.pr-hub span{font-size:14px}
+@media screen and (max-width:520px){.pr-sheet{padding:16px 12px 12px}.pr-t th,.pr-t td{padding:6px 5px}.pr-t td.a{min-width:0}.pr-opt{display:block;margin:2px 0;white-space:normal}} /* phones: table fits the sheet (design polish 2 Dec 2026) */
 @media print{@page{size:A4;margin:14mm 14mm 12mm}
  html,body{background:#fff!important;height:auto!important}
  body>*:not(main),main>*:not(.pr-sheet),.mw-secret-pill{display:none!important}

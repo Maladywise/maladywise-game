@@ -1095,7 +1095,7 @@ a.hday-chip:hover .hc-go{text-decoration:underline}
   .exh .doc ol.ex .dose{display:block;font-size:7.8px;line-height:1.25;margin-top:3px;padding:2px 6px;border-radius:5px;background:#F1ECF8!important;color:#4A3480}
   .exh .ex-track{display:flex;align-items:center;gap:2px;margin-top:3px;max-width:62mm;font:500 6px Poppins,system-ui,sans-serif;color:#6B5A93}
   .exh .ex-track span{margin-right:2px;font-weight:600}
-  .exh .ex-track i{flex:1;font-style:normal;text-align:center;border:1px solid #B3ABC2;border-radius:2px;height:13px;line-height:20px;font-size:5.4px;color:#9C93AE}
+  .exh .ex-track i{flex:1;font-style:normal;text-align:center;border:1px solid #B3ABC2;border-radius:2px;height:13px;line-height:20px;font-size:5.4px;color:#5C4E7E}
   .exh .doc h2.exh-stop-h{background:#FBEFF5!important;border-left:3px solid #B5308A;color:#8E2369;margin:7px 0 0;padding:4px 8px 1px;border-radius:0 6px 0 0}
   .exh .doc ul.exh-stop{background:#FBEFF5!important;border-left:3px solid #B5308A;margin:0 0 2px;padding:1px 8px 4px 20px;border-radius:0 0 6px 0;columns:2;column-gap:16px}
   .exh .doc ul.exh-stop li{break-inside:avoid}
@@ -1270,6 +1270,7 @@ html.medp-on body.medp>*:not(main){display:none!important}
 html.medp-on body.medp main.doc{display:block;width:188mm;max-width:188mm;margin:0;padding:0;position:relative;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 html.medp-on body.medp main.doc>*{display:none!important}
 html.medp-on body.medp main.doc>:is(.medp-head,h1,.drug-tags,.lede,.glance,.medp-cols,.callout,.print-qr,.medp-upd){display:block!important}
+html.medp-on body.medp main.doc>.bt-play{display:none!important} /* design polish 2 Dec 2026 */
 html.medp-on .medp main.doc>.medp-upd{font-size:7.4px!important;color:#6B5A93!important;margin:2px 0 0!important}
 html.medp-on body.medp main.doc>.drug-tags{display:flex!important}
 html.medp-on .medp main.doc,html.medp-on .medp main.doc :is(p,li,dd,dt,b){color:#2B2340!important;font-family:Poppins,"Segoe UI",system-ui,sans-serif}
@@ -1645,7 +1646,7 @@ html[data-theme=dark] .mw-crowd{background:#1E1A2B;color:#F1ECFA;border-color:#9
 .hday-slim .hs-t{flex:1 1 180px;min-width:0;font-size:15px;line-height:1.35}
 .hday-slim .hs-t .rd-k{margin-right:4px}
 .hday-slim .hs-l{display:flex;gap:12px;font-size:14px;font-weight:600;white-space:nowrap}
-.hday-slim .hs-l a{color:var(--brand);text-decoration:none}
+.hday-slim .hs-l a{color:var(--brand);text-decoration:none;display:inline-block;padding:12px 0;margin:-12px 0} /* 44px tap area, same layout (design polish 2 Dec 2026) */
 .mw-heat{padding:2px 8px}
 @media(max-width:520px){
   .mw-top h1{font-size:23px;line-height:1.15}
@@ -1828,3 +1829,4 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .sp-pr1{min-width:44px}
 .sp-lines a,.mw-ab-more a,.wd li a.wu{display:inline-flex;align-items:center;min-height:44px;margin-top:-12px;margin-bottom:-12px}
 .masc-link{display:inline-block;min-width:44px;min-height:44px}
+.mz-nav a{display:inline-flex;align-items:center;min-height:44px} /* design polish 2 Dec 2026: 44px tap targets on sign and mascot prev/next */

@@ -2299,7 +2299,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   }
   function medPrint() { // one-page branded print for fact sheets and medicine guides: code in /assets/medprint.js (24 Nov 2026)
     if (!document.querySelector("main.doc")) return;
-    var sc = document.createElement("script"); sc.src = "/assets/medprint.js?v=1"; sc.async = true;
+    var sc = document.createElement("script"); sc.src = "/assets/medprint.js?v=2"; sc.async = true;
     sc.onload = function () { try { window.MW_medPrintFn(); } catch (e) {} };
     document.head.appendChild(sc);
   }
