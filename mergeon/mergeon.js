@@ -251,13 +251,10 @@
   ];
   // the testicles get two small faces
   MED.HID[6].art = MED.HID[6].art.replace("</svg>", FACE(32, 56, 0.6) + FACE(68, 60, 0.6) + "</svg>");
-  // 29 Nov 2026 (owner): 100-ward campaign. Each ward from 21 hides one secret organ (make a Kidney or bigger in that ward to reveal it).
-  // Spread over the whole game, rarest last. Wards 21-30 are built; the rest of the plan is below for wards 31-100.
-  // 31 Oesophagus · 32 Big toe · 34 Thyroid · 38 Adrenal glands (built, 30 Nov 2026). Duodenum (35), Jejunum (37) and Ileum (43) removed 2 Dec 2026 (owner):
-  // the bowel is just Small bowel and Large bowel. Their wards now hide Cartilage (35), Spinal cord (37) and Nerve (43).
-  // 45 Larynx · 47 Diaphragm · 49 Tendon (built, 2 Dec 2026) · 50 Epic (every organ, needs all secret organs) · 51 Cartilage · 53 Spinal cord · 55 Nerve · 58 Retina · 61 Lens · 64 Appendix
-  // 67 Breast · 70 Prostate · 73 Fat · 76 Bone marrow · 79 Parathyroids · 82 Hypothalamus · 85 Umbilical cord · 88 Placenta
-  // 91 Mesentery · 94 Interstitium · 97 Tubarial glands · 100 Pituitary (gold, the rarest). Bosses every 3 wards from 33. Colon is already a hidden organ ("follow the wind").
+  // 29 Nov 2026 (owner): ward campaign. Each ward from 21 hides one secret organ (make a Kidney or bigger in that ward to reveal it).
+  // 2 Dec 2026 (owner): the campaign STOPS AT 50 WARDS. No wards past 50. Bosses every 3 wards from 33; Epic rounds at 30, 40 and 50.
+  // 31 Oesophagus · 32 Big toe · 34 Thyroid · 35 Cartilage · 37 Spinal cord · 38 Adrenal glands · 43 Nerve · 45 Larynx · 47 Diaphragm · 49 Tendon.
+  // The bowel is just Small bowel and Large bowel (Duodenum, Jejunum and Ileum removed). The full 39-piece Epic is a hidden game once every secret organ is found.
   MED.HID = MED.HID.concat([
     { id: "nose", n: "Nose", ward: 21, clue: "Ward 21: sniff out the flu.", fact: "Your nose can tell apart a huge number of smells, and it warms, wets and filters every breath. Most colds and flu get in through it.",
       art: HSVG("<path d=\"M50 8 Q60 40 74 62 Q86 82 66 88 Q58 80 50 84 Q42 80 34 88 Q14 82 26 62 Q40 40 50 8Z\" fill=\"#F2C2A6\"/><ellipse cx=\"40\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/><ellipse cx=\"60\" cy=\"80\" rx=\"5\" ry=\"3\" fill=\"#8A5A4A\"/>", 50, 52, 0.7) },
@@ -1220,7 +1217,7 @@
     { n: ["Pathology lab", "Shipping yard"], lv: 8, dl: 65, box: true, set: "easter", d: ["Every organ comes in a rectangular specimen jar. Jars stack like bricks and don’t roll into gaps.", "Every creature comes in a rectangular crate. Crates stack like bricks and don’t roll into gaps."] },
     { n: ["Space station", "Upside-down moon"], lv: 8, dl: 60, flip: true, sp: "micro" },
     { n: ["Superbug HQ", "Kraken’s lair"], boss: 34, st: 2, dl: 90, abx: 5, kids: 6, eat: 3, mut: "quake", set: "xmas", d: ["The final boss starts as VRE, on a shaky ward. Six baby bugs, and last-line antibiotics keep falling.", "The kraken king starts crosser than ever. Six baby krakens, and mega sponges keep falling."] },
-    // 29 Nov 2026: wards 21-30 (of a planned 100). New villains (virus, fungus, parasite), phages, and a secret organ in every ward.
+    // 29 Nov 2026: wards 21-30 (the campaign ends at 50). New villains (virus, fungus, parasite), phages, and a secret organ in every ward.
     { n: ["Flu season", "Cold snap"], boss: 20, st: 0, vil: "virus", bn: "flu virus", noAbx: true, cure: ["Flu vaccine", "💉", "Vaccinated! Flu vaccines are updated every year to match the strains going round.", "a flu vaccine"], dl: 60, kids: 4, eat: 1, mut: "gust", find: "nose", d: ["Flu has hit the ward. It’s a virus, so no antibiotics fall: they’d do nothing. Merge next to it, pop the baby virions, and earn flu vaccines.", "A cold snap. Merge next to the kraken and pop the babies."] },
     { n: ["Lymph node", "Kelp forest"], lv: 8, dl: 60, mut: "flow", find: "lymph", d: ["The body’s checkpoints. Everything drifts on the lymph flow. Make Lungs.", "Everything drifts on the current."] },
     { n: ["Thrush ward", "Sandy shallows"], boss: 24, st: 0, vil: "fungus", bn: "fungus", cure: ["Antifungal", "🍄", "Antifungal! It knocks the yeast back. Fewer antibiotics, less thrush.", "an antifungal"], dl: 70, kids: 3, eat: 1, mut: "slippery", find: "tongue", d: ["A yeast is taking over. Antibiotics still fall, and each one near it FEEDS it, because they kill the good bacteria that keep yeast in check. Keep them away.", "A slippery kraken. Keep sponges away from it."] },
