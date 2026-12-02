@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "75";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "76";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -180,7 +180,7 @@
   MED.SPEC = {
     micro: { e: "🚀", n: "Microgravity Monday", short: "Microgravity", line: "a tenth of normal gravity and a gentle drift.",
       fact: { t: "Microgravity", x: "In space, body fluids shift towards the head (hello, puffy face), weight-bearing bones lose about 1–1.5% of their density a month, and some astronauts get eye changes called SANS." } },
-    blood: { e: "🩸", n: "Blood Bank Wednesday", short: "Blood Bank", line: "compatible groups only.",
+    blood: { e: "🩸", n: "Blood Bank Wednesday", short: "Blood Bank", line: "compatible groups only. Mismatches reject each other and bounce apart.",
       fact: { t: "Blood groups", x: "Your group comes from A and B markers on red cells plus the Rh factor (the + or −). O negative red cells can go to almost anyone in an emergency. In Australia, donations are collected by Lifeblood." } },
     sick: { e: "🤒", n: "Sick Day Friday", short: "Sick Day", line: "everyone’s a bit poorly.",
       fact: { t: "Why we feel sick", x: "Feeling rotten is partly your immune system’s plan. Fever makes life harder for many germs and speeds up immune cells, and ‘sickness behaviour’ (tired, off your food) saves energy for the fight." } }
@@ -643,8 +643,17 @@
       a.gone = b.gone = true; merges.push([a, b, null, g]);
     });
   }
+  var noPush = {};
   function noMatch(a, b) { // Blood Bank: incompatible pair touching (toast throttled)
     var k = Math.min(a.id, b.id) + "-" + Math.max(a.id, b.id), now = performance.now();
+    // 2 Dec 2026 (owner): incompatible groups REJECT each other: a springy shove apart, a red "✖ Rejected" and a thud
+    if (!noPush[k] || now - noPush[k] > 450) { noPush[k] = now;
+      var dx = b.position.x - a.position.x, dy = b.position.y - a.position.y, d = Math.sqrt(dx * dx + dy * dy) || 1, f = 3.2 / Math.sqrt(1 + TIER(a.lv) * 0.25);
+      dx /= d; dy /= d;
+      Bd.setVelocity(a, { x: a.velocity.x - dx * f, y: a.velocity.y - dy * f - 1.2 });
+      Bd.setVelocity(b, { x: b.velocity.x + dx * f, y: b.velocity.y + dy * f - 1.2 });
+      parts.push({ k: "t", x: (a.position.x + b.position.x) / 2, y: (a.position.y + b.position.y) / 2 - 8, vx: 0, vy: -0.8, g: 0, t: 0, max: 700, c: "#C0392B", txt: "✖ Rejected" });
+      sfx("tick"); buzz(15); }
     if (noPairs[k] && now - noPairs[k] < 5000) return; noPairs[k] = now;
     if (now - lastNoT > 3000) { lastNoT = now; toast(pick(BG.no)); }
   }
