@@ -298,38 +298,38 @@
   "date": "2026-12-09",
   "number": 46,
   "difficulty": "Medium",
-  "title": "After antibiotics",
-  "context": "A man who started penicillin last week and is worried about a painless coating on his tongue.",
-  "question": "What's the sign?",
+  "title": "Bumps along the jaw",
+  "context": "A 17-year-old with painful lumps along the jaw and neck that come and go, and are starting to leave marks.",
+  "question": "What's the diagnosis?",
   "img": {
    "url": "img/2026-12-09.jpg",
    "source": "CDC Public Health Image Library",
-   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=22317",
-   "author": "CDC/ Dr. Sellers, Grady Hospital (cropped)",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=20484",
+   "author": "CDC/Glen Lambert (cropped)",
    "licence": "Public domain",
    "licence_url": "",
-   "alt": "An open mouth showing a dark brown-black, furry coating over the centre of the tongue."
+   "alt": "The side of a young man's jaw and neck covered in red papules, deep nodules and small cysts."
   },
-  "answer": "Black hairy tongue",
+  "answer": "Nodulocystic acne",
   "wrong": [
-   "Oral melanoma",
-   "Oral hairy leukoplakia",
-   "Addison's disease pigmentation",
-   "Oral candidiasis",
-   "Oral acanthosis nigricans"
+   "Rosacea",
+   "Folliculitis",
+   "Hidradenitis suppurativa",
+   "Sycosis barbae",
+   "Furunculosis (boils)"
   ],
   "hints": [
-   "Painless overgrown papillae are trapping pigment.",
-   "Elongated filiform papillae, with antibiotics and smoking as common triggers."
+   "Deep, tender nodules and cysts among smaller red bumps and early scars.",
+   "Hormones, oily skin, blocked pores and Cutibacterium acnes."
   ],
-  "why": "A dark, shaggy coat on the top of the tongue, made by elongated filiform papillae stained by trapped pigment.",
+  "why": "Tender nodules and cysts with inflamed papules and early scarring along the jaw and neck: severe inflammatory acne.",
   "assoc": [
-   "Antibiotics",
-   "Smoking",
-   "Poor oral hygiene",
-   "Filiform papillae"
+   "Adolescence",
+   "Comedones",
+   "Scarring",
+   "Cutibacterium acnes"
   ],
-  "pearl": "It looks alarming but is benign and usually reverses once the trigger stops and the tongue is cleaned regularly. Causes include antibiotics, smoking, strong tea or coffee and a soft diet."
+  "pearl": "Nodulocystic acne scars, so treat early and refer for oral isotretinoin if it doesn't settle. Isotretinoin needs reliable contraception because it causes serious birth defects."
  },
  {
   "date": "2026-12-10",
@@ -592,37 +592,38 @@
   "date": "2026-12-17",
   "number": 54,
   "difficulty": "Medium",
-  "title": "A week into treatment",
-  "context": "A woman in hospital, a week into penicillin, with a new widespread blotchy rash and no fever.",
+  "title": "After the gardening",
+  "context": "A man who cleared vines and shrubs in the garden two days ago now has an intensely itchy rash on his arm.",
   "question": "What's the diagnosis?",
   "img": {
    "url": "img/2026-12-17.jpg",
    "source": "CDC Public Health Image Library",
-   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=22324",
-   "author": "CDC/ Dr. Sellers, Grady Hospital",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=15727",
+   "author": "CDC/Richard S. Hibbits",
    "licence": "Public domain",
    "licence_url": "",
-   "alt": "An upper arm with a dressing and a blotchy, mottled red rash."
+   "alt": "An elbow with clusters of small clear blisters on reddened skin."
   },
-  "answer": "Morbilliform drug eruption",
+  "answer": "Allergic contact dermatitis (plant)",
   "wrong": [
-   "Measles",
-   "Viral exanthem",
-   "Urticaria",
-   "Scarlet fever",
-   "DRESS syndrome"
+   "Irritant contact dermatitis",
+   "Shingles (herpes zoster)",
+   "Scabies",
+   "Bullous impetigo",
+   "Insect bites"
   ],
   "hints": [
-   "Look at the timing: about a week after starting a medicine.",
-   "Flat, blotchy red spots, symmetrical on the limbs and trunk."
+   "Small blisters in clusters and streaks, wherever skin brushed against something.",
+   "Poison ivy, and in Australia the Rhus tree, carry the same allergen: urushiol."
   ],
-  "why": "Symmetrical, blotchy pink-red macules and papules that merge on the arm, with no blisters.",
+  "why": "Itchy grouped blisters appearing a day or two after plant contact, often in lines where leaves brushed the skin: a delayed (type IV) allergic reaction to urushiol.",
   "assoc": [
-   "Penicillins",
-   "Amoxicillin and EBV",
-   "Red-flag features"
+   "Urushiol",
+   "Rhus tree",
+   "Delayed (type IV) hypersensitivity",
+   "Linear blisters"
   ],
-  "pearl": "The commonest drug rash, usually appearing 4 to 14 days after a new medicine and fading after it stops. Red flags for a severe reaction are mouth sores, blisters, skin pain, fever and facial swelling."
+  "pearl": "Wash skin and clothes soon after contact. Blister fluid doesn't spread the rash: new patches appear later where less allergen landed. Treat with a potent topical steroid, or oral steroids if it's severe or widespread."
  },
  {
   "date": "2026-12-18",
@@ -850,38 +851,38 @@
   "date": "2026-12-24",
   "number": 61,
   "difficulty": "Medium",
-  "title": "A small papule on the hand",
-  "context": "A teenager who recently adopted a kitten, with a small papule on the hand and a tender lump in the armpit.",
+  "title": "Rosy cheeks",
+  "context": "Christmas Eve: a 7-year-old with bright red cheeks a week after a mild cold. She feels perfectly well.",
   "question": "What's the diagnosis?",
   "img": {
    "url": "img/2026-12-24.jpg",
    "source": "CDC Public Health Image Library",
-   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=22328",
-   "author": "CDC/ Dr. Sellers, Grady Hospital",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=25808",
+   "author": "CDC/Dr. Philip S. Brachman (cropped)",
    "licence": "Public domain",
    "licence_url": "",
-   "alt": "The palm side of a hand with a single small red papule at the base of the thumb."
+   "alt": "A girl's face, eyes covered by a grey bar, with bright red cheeks and a paler area around the nose and mouth."
   },
-  "answer": "Cat-scratch disease",
+  "answer": "Slapped cheek (fifth disease)",
   "wrong": [
-   "Sporotrichosis",
-   "Orf",
-   "Tularaemia",
-   "Lymphoma",
-   "Pyogenic granuloma"
+   "Scarlet fever",
+   "Measles",
+   "Sunburn",
+   "Malar rash of lupus",
+   "Rosacea"
   ],
   "hints": [
-   "A small papule where a claw broke the skin, plus a swollen node.",
-   "Bartonella henselae; fleas spread it between kittens."
+   "Bright red cheeks that spare the nose and mouth, often followed by a lacy rash on the arms and legs.",
+   "Parvovirus B19."
   ],
-  "why": "A small red papule with a crust on the thenar eminence: the inoculation site.",
+  "why": "Bright red 'slapped' cheeks in a well child after a mild viral illness, often followed by a lacy rash on the limbs: erythema infectiosum, caused by parvovirus B19.",
   "assoc": [
-   "Bartonella henselae",
-   "Kittens and fleas",
-   "Lymphadenopathy",
-   "Parinaud oculoglandular syndrome"
+   "Parvovirus B19",
+   "Lacy limb rash",
+   "Aplastic crisis",
+   "Pregnancy (fetal anaemia)"
   ],
-  "pearl": "A papule appears days after a scratch, and the regional node swells one to three weeks later. Most cases settle on their own. Rarely, it can affect the eyes, liver, spleen or brain, so think of it in unexplained fever in a child who has a kitten."
+  "pearl": "By the time the rash appears the child is no longer infectious, so there's no need to keep them home. Pregnant contacts should see their doctor, as infection in pregnancy can rarely cause severe fetal anaemia."
  },
  {
   "date": "2026-12-25",
