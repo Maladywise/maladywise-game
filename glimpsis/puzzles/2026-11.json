@@ -1067,12 +1067,12 @@
   "question": "What's the diagnosis?",
   "img": {
    "url": "img/2026-11-30.jpg",
-   "source": "Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Tinea_pedis_1318.jpg",
-   "author": "Soodleksw",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2939",
+   "author": "CDC/Dr. Lucille K. Georg",
    "licence": "Public domain",
    "licence_url": "",
-   "alt": "Toes with red, peeling, cracked skin in the web spaces."
+   "alt": "Close view between two toes: white, soggy, peeling scale with cracks in the toe web."
   },
   "answer": "Tinea pedis (athlete's foot)",
   "wrong": [
