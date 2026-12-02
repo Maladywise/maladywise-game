@@ -23,6 +23,7 @@ body>header.bar{margin:-20px calc(-1 * max(16px,env(safe-area-inset-left,0px))) 
 .wrap>footer.site{margin-bottom:10px}
 .wrap>.mwx{max-width:none;width:auto;box-sizing:border-box}
 .wrap>.mwx .mwx-list{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.nextc{margin:12px 0 0;text-align:center;font-weight:600}.nextc a{display:inline-block;padding:11px 22px;border-radius:999px;background:#F5C518;color:#1A1F1B;border:2px solid #1A1F1B;font-weight:800;text-decoration:none}.nextc a:hover{filter:brightness(1.05)}
 </style>
 <title>Toxiquest: Medicine Cabinet</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -305,6 +306,15 @@ button[disabled]{opacity:.45;cursor:not-allowed}
   function tqSave() { try { localStorage.setItem("mw-toxiquest", JSON.stringify(TQ)); } catch (e) {} }
   var TESTER = false; try { TESTER = localStorage.getItem("mw-tester") === "1" || localStorage.getItem("mw-secret-toxic") === "1" || /[?&]t=all/.test(location.search); if (/[?&]t=all/.test(location.search)) localStorage.setItem("mw-tester", "1"); } catch (e) {}
   var ALL = TESTER || !/maladywise\.com$/.test(location.hostname);
+  // 2 Dec 2026 (owner): "Next case" once a case is over: the next day's case, in this scene or the next one
+  var SCENES = ["herb-patch", "low-tide", "whiteout", "off-track", "dinner-party", "medicine-cabinet", "the-shed", "dry-heat", "canopy", "midnight-ward"];
+  function nextHtml() {
+    var i = CASES.indexOf(C), d = dayOf(i) + 1;
+    if (d > 30) return '<p class="nextc">That was the last case of Toxicology December. &#127942;</p>';
+    var open = ALL || new Date() >= new Date(2026, 11, d), href = i < CASES.length - 1 ? "#next" : SCENES[SCENE] + ".html?c=1";
+    return open ? '<p class="nextc"><a class="btn solid" id="nextc" href="' + href + '">Next case &#8594;</a></p>' : '<p class="nextc">Next case opens on ' + d + " December.</p>";
+  }
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("#nextc"); if (a && a.getAttribute("href") === "#next") { e.preventDefault(); load(CASES.indexOf(C) + 1); window.scrollTo({ top: 0, behavior: "smooth" }); } });
   function dayOf(i) { return (SCENE - 1) * 3 + i + 1; }
   function isOpen(i) { return ALL || new Date() >= new Date(2026, 11, dayOf(i)); }
   function celebrate(stars, name) {
@@ -358,7 +368,7 @@ button[disabled]{opacity:.45;cursor:not-allowed}
     if (done) return; done = true; var name = P[C.ans - 1][1];
     shown = C.clues.length; renderClues(); $("accuse").disabled = true; $("giveup").disabled = true;
     Array.prototype.forEach.call($("suspects").children, function (b) { if (+b.getAttribute("data-n") === C.ans) b.classList.add("win"); });
-    $("verdict").innerHTML = '<div class="verdict no"><b>Case handed over.</b> It was ' + name.toLowerCase() + ". " + C.solver.charAt(0).toUpperCase() + C.solver.slice(1) + " took it from here.</div>" + planHtml();
+    $("verdict").innerHTML = '<div class="verdict no"><b>Case handed over.</b> It was ' + name.toLowerCase() + ". " + C.solver.charAt(0).toUpperCase() + C.solver.slice(1) + " took it from here.</div>" + planHtml() + nextHtml();
     recover(); if (TQ[C.id] === undefined) { TQ[C.id] = 0; tqSave(); }
   };
   $("more").onclick = function () { if (shown < C.clues.length) { shown++; renderClues(); } };
@@ -367,7 +377,7 @@ button[disabled]{opacity:.45;cursor:not-allowed}
     var name = P[C.ans - 1][1];
     if (pick === C.ans) {
       done = true; var stars = Math.max(1, (shown <= 2 ? 3 : shown <= 4 ? 2 : 1) - (lives < 3 ? 1 : 0));
-      $("verdict").innerHTML = '<div class="verdict yes"><div class="stars">' + "★".repeat(stars) + "☆".repeat(3 - stars) + "</div><b>" + name + ". You and " + C.solver + " cracked it on clue " + shown + ".</b> " + C.win + "</div>" + planHtml();
+      $("verdict").innerHTML = '<div class="verdict yes"><div class="stars">' + "★".repeat(stars) + "☆".repeat(3 - stars) + "</div><b>" + name + ". You and " + C.solver + " cracked it on clue " + shown + ".</b> " + C.win + "</div>" + planHtml() + nextHtml();
       Array.prototype.forEach.call($("suspects").children, function (b) { if (+b.getAttribute("data-n") === C.ans) b.classList.add("win"); });
       shown = C.clues.length; renderClues(); $("accuse").disabled = true; recover(); if (!(TQ[C.id] >= stars)) TQ[C.id] = stars; tqSave(); var keep = C; drawCases(); Array.prototype.forEach.call($("cases").children, function (b, k) { b.setAttribute("aria-pressed", CASES[k] === keep ? "true" : "false"); }); celebrate(stars); if (window.MW_timedDone) window.MW_timedDone("toxiquest");
     } else {
@@ -375,7 +385,7 @@ button[disabled]{opacity:.45;cursor:not-allowed}
       Array.prototype.forEach.call($("suspects").children, function (b) { if (+b.getAttribute("data-n") === pick) b.classList.add("out"); });
       var why = C.why[pick] || "Not this time.";
       if (!lives) { done = true; why += " Out of accusations. Luckily " + C.solver + " worked it out: " + name.toLowerCase() + "."; shown = C.clues.length; renderClues(); }
-      $("verdict").innerHTML = '<div class="verdict no"><b>Not that one.</b> ' + why + "</div>" + (lives ? "" : planHtml());
+      $("verdict").innerHTML = '<div class="verdict no"><b>Not that one.</b> ' + why + "</div>" + (lives ? "" : planHtml() + nextHtml());
       if (!lives) { recover(); if (TQ[C.id] === undefined) { TQ[C.id] = 0; tqSave(); } if (window.MW_timedDone) window.MW_timedDone("toxiquest"); }
       $("accuse").disabled = true;
     }

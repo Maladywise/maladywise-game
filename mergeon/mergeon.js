@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "78";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "79";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -2217,7 +2217,8 @@
   // 28 Nov 2026: ward intro starts the game, and a cleared ward moves to the next one, after a 5 s countdown on the button
   var WT = null;
   function autoGo(btn, label, fn) {
-    clearInterval(WT); if (!btn) return; var n = 5; btn.textContent = label + " (" + n + ")";
+    clearInterval(WT); if (!btn) return; btn.textContent = label; return; // 2 Dec 2026 (owner): auto-start switched off; the boxes wait for a tap
+    var n = 5; btn.textContent = label + " (" + n + ")";
     WT = setInterval(function () {
       if (!document.body.contains(btn)) { clearInterval(WT); return; }
       n--; if (n > 0) { btn.textContent = label + " (" + n + ")"; return; }
