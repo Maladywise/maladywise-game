@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "76";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "77";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -646,8 +646,10 @@
   var noPush = {};
   function noMatch(a, b) { // Blood Bank: incompatible pair touching (toast throttled)
     var k = Math.min(a.id, b.id) + "-" + Math.max(a.id, b.id), now = performance.now();
-    // 2 Dec 2026 (owner): incompatible groups REJECT each other: a springy shove apart, a red "✖ Rejected" and a thud
-    if (!noPush[k] || now - noPush[k] > 450) { noPush[k] = now;
+    // 2 Dec 2026 (owner): only a newly dropped piece (first 3 s) gets rejected, once per pair; pieces already resting side by side stay quiet
+    if (!((a.fresh && now - a.fresh < 3000) || (b.fresh && now - b.fresh < 3000))) return;
+    // incompatible groups REJECT each other: a springy shove apart, a red "✖ Rejected" and a thud
+    if (!noPush[k]) { noPush[k] = now;
       var dx = b.position.x - a.position.x, dy = b.position.y - a.position.y, d = Math.sqrt(dx * dx + dy * dy) || 1, f = 3.2 / Math.sqrt(1 + TIER(a.lv) * 0.25);
       dx /= d; dy /= d;
       Bd.setVelocity(a, { x: a.velocity.x - dx * f, y: a.velocity.y - dy * f - 1.2 });
