@@ -6,7 +6,7 @@ FIRSTAID = dict(
     path="/first-aid-quiz/", qid="first-aid", emoji="🚑", og="tools",
     h1="CPR and First Aid Quiz", title="CPR and First Aid Quiz: DRSABCD Practice Questions",
     desc="Free CPR and first aid quiz: 20 questions on DRSABCD, CPR, defibrillators, choking, burns, bites, stings, asthma and anaphylaxis. Australian guidelines.",
-    lede="Twenty questions, easy to hard, following Australian (ANZCOR) first aid guidelines: DRSABCD and CPR first, then bleeding, burns, asthma, anaphylaxis, bites and stings. Tap an answer to see if you’re right.",
+    lede="Twenty questions, easy to hard, following Australian (ANZCOR) first aid guidelines: DRSABCD and CPR, bleeding, burns, asthma, anaphylaxis, bites and stings. Tap an answer to see if you’re right.",
     cta='<p class="qk-cta"><b>Need a refresher?</b> Read our <a href="/drsabcd/">DRSABCD and CPR guide</a>, then do a hands-on course: practice is what makes CPR stick.</p>',
     qs=[
         Q("What does the first D in DRSABCD stand for?", "Danger", ["Defibrillation", "Distress", "Diagnosis"],
@@ -115,7 +115,7 @@ ABBR = dict(
     path="/medical-abbreviations-quiz/", qid="abbreviations", emoji="📋", og="morphemia",
     h1="Medical Abbreviations Quiz", title="Medical Abbreviations Quiz: Common Healthcare Abbreviations",
     desc="Free medical abbreviations quiz: 20 questions, from BP and PRN to NBM, NAD, ROSC and the risky abbreviations Australian hospitals ban. Easy to hard.",
-    lede="Twenty questions on the shorthand used in hospitals and GP notes, easy to hard, ending with the abbreviations that cause medication errors. Australian usage. Tap an answer to see if you’re right.",
+    lede="Twenty questions on the shorthand used in hospitals and GP notes, easy to hard, including the abbreviations that cause medication errors. Australian usage. Tap an answer to see if you’re right.",
     cta='<p class="qk-cta"><b>Like medical words?</b> Try the <a href="/medical-terminology-quiz/">medical terminology quiz</a> or play <a href="/morphemia/">Morphemia</a>, our daily word game.</p>',
     qs=[
         Q("What does BP stand for?", "Blood pressure", ["Bowel problem", "Body position", "Breathing pattern"], "Written as two numbers, like 120/80: systolic over diastolic."),

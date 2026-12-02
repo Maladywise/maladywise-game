@@ -113,6 +113,74 @@ def norm(t):
     return re.sub(r"\W+", " ", (t or "").lower()).strip()
 
 
+# Count wording (2 Dec 2026). A banked quiz plays min(PER_PLAY, own + past bank questions) in a shuffled order, so the
+# page's "Twelve questions, easy to hard" wording went stale. sync_counts() rewrites the count and the order claim in
+# the lede, meta/og/twitter descriptions and JSON-LD descriptions, and the question counts on the quiz hubs.
+PER_PLAY = 15  # keep in step with PER_PLAY in assets/quizkit.js
+WORDS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen",
+         "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty", "Twenty-one", "Twenty-two",
+         "Twenty-three", "Twenty-four", "Twenty-five", "Twenty-six", "Twenty-seven", "Twenty-eight", "Twenty-nine", "Thirty"]
+NUM = r"(?:\d{1,2}|" + "|".join(sorted(WORDS[1:], key=len, reverse=True)) + r")"
+
+
+def _say(tok, n):  # keep the page's style: digits stay digits, words stay words
+    return str(n) if tok[0].isdigit() else WORDS[n]
+
+
+def _fix_text(t, n):
+    t = re.sub(r"\b(" + NUM + r") questions\b", lambda m: _say(m.group(1), n) + " questions", t)
+    t = re.sub(r"\b(" + NUM + r") real ", lambda m: _say(m.group(1), n) + " questions, mostly real ", t)
+    t = re.sub(r",? starting easy and getting harder", ", a fresh mix each play", t)
+    t = t.replace(", easy to hard,", ", a fresh mix each play,").replace(", easy to hard:", ", a fresh mix each play:")
+    t = t.replace(", easy to hard", ", a fresh mix each play").replace("Easy to hard.", "A fresh mix each play.")
+    return t
+
+
+def sync_page(s, n):
+    s = re.sub(r'(<p class="lede">)(.*?)(</p>)', lambda m: m.group(1) + _fix_text(m.group(2), n) + m.group(3), s, count=1, flags=re.S)
+    s = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")([^"]*)(")',
+               lambda m: m.group(1) + _fix_text(m.group(2), n) + m.group(3), s)
+    s = re.sub(r'("description": ?")([^"]*)(")', lambda m: m.group(1) + _fix_text(m.group(2), n) + m.group(3), s)
+    return s
+
+
+def sync_hubs(counts):
+    """counts: {"/anatomy-quiz/heart/": 15, ...} for every single-quiz page. Updates the hub cards' "N questions"
+    text and data-qk-n (the "Your best: x/N" score), and an "N questions each" line in a hub lede."""
+    for hub in ("anatomy-quiz", "physiology-quiz"):
+        fp = os.path.join(ROOT, hub, "index.html")
+        if not os.path.exists(fp):
+            continue
+        s = open(fp, encoding="utf-8").read()
+        seen = []
+
+        def card(m):
+            n = counts.get(m.group(1))
+            if n is None:
+                return m.group(0)
+            seen.append(n)
+            return re.sub(r'data-qk-n="\d+">\d+ questions', 'data-qk-n="%d">%d questions' % (n, n), m.group(0))
+        t = re.sub(r'<a href="(/%s/[^"/]+/)"><b>[^<]*</b><span>[^<]*</span><small data-qk-best="[^"]*" data-qk-n="\d+">\d+ questions</small>' % hub, card, s)
+        if seen:
+            lo, hi = min(seen), max(seen)
+            each = "%d questions each" % lo if lo == hi else "%d to %d questions each" % (lo, hi)
+            t = re.sub(r"\b\d{1,2}(?: to \d{1,2})? questions each", each, t)
+        if t != s:
+            open(fp, "w", encoding="utf-8").write(t)
+
+
+def sync_links(counts, pages):
+    """Fact sheets' "Test yourself" boxes (quiz_links.py) say "(N questions)": keep N in step with what the quiz plays."""
+    rx = re.compile(r'(<a href="(/[^"]*quiz/)"><b>[^<]*</b></a> \()(\d+)( questions\))')
+    for fp in pages:
+        s = open(fp, encoding="utf-8").read()
+        if "<!-- quiz-link -->" not in s:
+            continue
+        t = rx.sub(lambda m: m.group(1) + str(counts.get(m.group(2), m.group(3))) + m.group(4), s)
+        if t != s:
+            open(fp, "w", encoding="utf-8").write(t)
+
+
 def run():
     triv = json.load(open(os.path.join(ROOT, "triviosis", "quizzes.json")))
     pool = []
@@ -124,6 +192,8 @@ def run():
     os.makedirs(OUT, exist_ok=True)
     pages = glob.glob(os.path.join(ROOT, "*", "index.html")) + glob.glob(os.path.join(ROOT, "*", "*", "index.html"))
     made = 0
+    counts = {}
+    today = __import__("datetime").date.today().isoformat()
     for fp in sorted(pages):
         s = open(fp, encoding="utf-8").read()
         m = re.search(r'<section class="qk"([^>]*)data-id="([^"]+)"', s)
@@ -145,8 +215,17 @@ def run():
             json.dump({"id": qid, "extra": extra}, open(os.path.join(OUT, qid + ".json"), "w"), ensure_ascii=False, separators=(",", ":"))
             t = s if bank_attr in s else s.replace('<section class="qk"', '<section class="qk"' + bank_attr, 1)
             made += 1
+        nown = len(re.findall(r'<li class="qk-q"', t))
+        if bank_attr in t and nown:
+            n = min(PER_PLAY, nown + len([q for q in extra if q["d"] <= today]))
+            t = sync_page(t, n)
+        else:
+            n = nown
+        counts["/" + os.path.relpath(os.path.dirname(fp), ROOT).replace(os.sep, "/") + "/"] = n
         if t != s:
             open(fp, "w", encoding="utf-8").write(t)
+    sync_hubs(counts)
+    sync_links(counts, pages)
     print("quiz_banks: %d banks" % made)
 
 

@@ -224,4 +224,4 @@ _HARD = [
 ]
 ECG["qs"] = _q[:2] + _basics + _q[2:10] + _HARD
 ECG["desc"] = "Free ECG quiz: 20 questions with rhythm strips and 12-leads, from sinus rhythm and heart block to WPW, Brugada and Wellens. Gets harder as you go."
-ECG["lede"] = "Twenty questions, easy to hard: the basics, rhythm strips, then 12-leads from STEMI to Brugada. Tap an answer to see if you’re right, and the key features light up on the trace."
+ECG["lede"] = "Twenty questions, easy to hard: the basics, rhythm strips and 12-leads from STEMI to Brugada. Tap an answer to see if you’re right, and the key features light up on the trace."

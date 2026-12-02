@@ -5,7 +5,7 @@ PHARM = dict(
     slug="pharmacology-quiz", emoji="💊", h1="Pharmacology Quiz: Drug Classes, Antidotes and Interactions",
     title="Pharmacology Quiz: Practice Questions on Drug Classes",
     desc="Free pharmacology quiz: 20 practice questions, from drug name endings like -olol and -pril to antidotes, side effects and interactions. Easy to hard.",
-    lede="Twenty questions, easy to hard: drug name endings first, then antidotes, side effects and the interactions that catch people out. Tap an answer to see if you’re right.",
+    lede="Twenty questions, easy to hard: drug name endings, antidotes, side effects and the interactions that catch people out. Tap an answer to see if you’re right.",
     qs=[
         Q("Drugs ending in -olol (like metoprolol) are usually what?", "Beta blockers", ["ACE inhibitors", "Statins", "Calcium channel blockers"],
           "Beta blockers slow the heart and lower blood pressure: metoprolol, atenolol, bisoprolol, propranolol.", None),

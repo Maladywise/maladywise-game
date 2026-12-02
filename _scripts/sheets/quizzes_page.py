@@ -10,7 +10,7 @@ def _c(href, img, t, d, best=None, n=None):
             % (href, img, t, tag, d))
 _anat = "".join(_c("/anatomy-quiz/%s/" % q["slug"], _IMG.get(q["slug"], "dx"), q["h1"].replace(" Quiz", "").replace("Bones: The Human Skeleton", "Bones"),
                    q["card"], "anat-" + q["slug"], len(q["qs"])) for q in _QZ)
-body = ('<p class="lede">Free practice quizzes with diagrams, real X-rays and ECG strips. Twenty questions each, easy to hard. No login. Best scores stay on your device.</p>\n'
+body = ('<p class="lede">Free practice quizzes with diagrams, real X-rays and ECG strips. Most have 10–20 questions. No login. Best scores stay on your device.</p>\n'
  '<h2>Start here</h2>\n<div class="dh-grid">\n'
  + _c("/ecg-quiz/", "arrhythmix", "ECG quiz", "Rhythm strips and 12-leads, from sinus rhythm to Brugada.", "ecg", 20)
  + _c("/x-ray-quiz/", "opacitis", "X-ray quiz", "Real chest, abdominal and bone X-rays to read.", "x-ray", None)
@@ -66,7 +66,7 @@ body = ('<p class="lede">Free practice quizzes with diagrams, real X-rays and EC
  '<script>(function(){document.querySelectorAll("[data-qq]").forEach(function(el){var b=null;try{b=localStorage.getItem("qk-best-"+el.getAttribute("data-qq"))}catch(e){}'
  'if(b==null)return;var n=el.getAttribute("data-n");el.textContent="Best "+b+(n&&n!=="None"?"/"+n:"");el.hidden=false;});})();</script>\n')
 page("/quizzes/", "Free Medical Practice Quizzes: Anatomy, ECG, X-ray",
- "Free practice quizzes with diagrams: anatomy (brain, heart, bones, muscles and more), ECG strips, real X-rays and medical terminology. Twenty questions each.",
+ "Free practice quizzes with diagrams: anatomy (brain, heart, bones, muscles and more), ECG strips, real X-rays and medical terminology. Most have 10–20 questions.",
  "Practice quizzes", "Practice quizzes", "Hub", [("Malady Wise", "/"), ("Practice quizzes", "/quizzes/")], body, [], [],
  [("All games", "/medical-games/"), ("GP School", "/gp-school/"), ("For doctors", "/doctors/")], audience="Patient", about_type="WebPage")
 _fq = _osq.path.join("quizzes", "index.html")
