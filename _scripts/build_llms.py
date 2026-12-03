@@ -21,7 +21,7 @@ SECTIONS = [
     ("For doctors and GPs", lambda p: p.startswith(("/mbs-billing/", "/gp-school/", "/rare-conditions/"))),
 ]
 SKIP = ("/archive", "/specialists/", "/tag-review/", "/case-1/", "/mental-health-check/")
-ARCHIVED = ("/suturix/", "/sudokrine/", "/sensitosis/", "/cryptoplexy/", "/grand-rounds/", "/dxtective-gauntlet/", "/triagic/", "/nomulous/", "/lunicorn/", "/fridaemia/")  # archived games (4 Dec 2026)
+ARCHIVED = ("/stackulus/", "/lab/bunkemia/", "/lab/gaslitis-r8q/", "/suturix/", "/sudokrine/", "/sensitosis/", "/cryptoplexy/", "/grand-rounds/", "/dxtective-gauntlet/", "/triagic/", "/nomulous/", "/lunicorn/", "/fridaemia/")  # archived games (4 Dec 2026)
 
 def meta(p):
     f = os.path.join(ROOT, p.strip("/"), "index.html") if p != "/" else os.path.join(ROOT, "index.html")
