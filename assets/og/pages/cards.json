@@ -757,8 +757,8 @@
 },
 "deep-dives": {
 "url": "/deep-dives/",
-"key": "e9d16d6c3907",
-"v": "c4ab5ead",
+"key": "4a2d375e5a67",
+"v": "c03d54c9",
 "label": "Deep dives for clinicians",
 "title": "Evidence-dense topic reviews"
 },
@@ -789,6 +789,13 @@
 "v": "2f47f579",
 "label": "Deep dive for clinicians · #3",
 "title": "Behçet's disease"
+},
+"deep-dives-chronic-pain": {
+"url": "/deep-dives/chronic-pain/",
+"key": "ba9808e2d62b",
+"v": "13da615b",
+"label": "Deep dive for clinicians · #18",
+"title": "Chronic pain: deep dive"
 },
 "deep-dives-coeliac": {
 "url": "/deep-dives/coeliac/",
