@@ -2309,6 +2309,24 @@
     "triviosis"
    ],
    "note": "trends-google.json fetched 2026-12-02T04:54Z (about 4 h old); fresh fetch could not be triggered from this run. Not used: TGA finasteride/dutasteride psychiatric safety warning (2 Dec 2026; sensitive, suicidal ideation, not fitting a gentle day); myeloma (used 2 Dec); apricot kernels (used 2 Dec). 9am X MCQ: planned iron-deficiency draft re-checked against BSG 2021 and BSG/ACPGBI 2025 FIT guidance, trap wording corrected, scheduled."
+  },
+  {
+   "date": "2026-12-04",
+   "main_theme": "Australian heatwave (AU trend 'australia summer heatwave 40 degrees', GB 'heatwave australia'; BoM warnings in NSW, Qld, WA, SA, NT, Sydney's west forecast 40°C+ on Friday 4 Dec). International Cheetah Day (priority 5) kept as the nod and Animal ER Triviosis; Dxtective's existing exertional heat stroke case left as is, so no game names heat stroke.",
+   "source": "trend",
+   "terms_used": [
+    "heatwave / heat-related illness (AU, GB): Zebritis prompt 'medicines that raise heat-illness risk' (Victorian Department of Health clinician list) replaces the OECD diabetes prompt",
+    "kangaroo forearm-licking evaporative cooling (CSIRO) (Triviosis Q2, Animal ER, replaces the captive-cheetah gastritis question)",
+    "heat/fire etymology: Comorbix 'From Greek words for fire, heat or burning' PYROSIS/ANTIPYRETIC/THERMOGENESIS/CAUTERY replaces 'Muscle fuel stores'",
+    "Gridectomy STEW clue 'Swelter, as in a heatwave'",
+    "9am MCQ: ciprofloxacin adverse effects (planned draft re-checked, trap added, scheduled)"
+   ],
+   "niche_terms": [
+    "heat-risk medicines (triptans, stimulant laxatives, lithium, ACE inhibitors)",
+    "kangaroo 'spit bath' thermoregulation",
+    "pyrosis"
+   ],
+   "note": "Google Trends file fetched 2026-12-02T15:19Z (about 17 h old); fresh fetch not triggered. Considered but not used: upadacitinib first systemic vitiligo therapy (FDA 23 Nov 2026), finasteride (AU Health), Ebola DRC 2026."
   }
  ],
  "suggested_days": [
