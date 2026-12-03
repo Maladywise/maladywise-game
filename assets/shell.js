@@ -300,6 +300,7 @@
           if (!prev || !/"done":true/.test(prev)) {
             var win = /"win":true/.test(v);
             track("finished/" + g.id, g.name + " finished");
+            window.MW_justDone = Date.now();
             if (!g.store.weekly ? k === pre + sydToday() : true) liveDone(NORMIE ? g.id + "-n" : g.id, win); // Normie results counted separately (different puzzles)
             if (!g.store.weekly && k === pre + sydToday()) crowdRate(g, win);
             if (win) track("won/" + g.id, g.name + " won");
@@ -472,6 +473,14 @@
       if (st.win === false || (st.hints || 0) >= 20) return null;
       var m = Math.floor((st.t || 0) / 60), sec = ("0" + ((st.t || 0) % 60)).slice(-2);
       return { cls: "cb-news", html: '<div class="cb-paper"><span class="mast">The Malady Wise Times</span><b>SOLVED</b><span class="sig">in ' + m + ":" + sec + (st.hints ? " \u00b7 " + st.hints + " hints" : " \u00b7 unaided") + "</span></div>" + '<p class="cb-cap">' + (st.hints ? "Signed, sealed, solved." : "Unaided. Hold the front page.") + "</p>" };
+    },
+    labelosis: function (st) {
+      if (!st.win) return null; var n = st.score || 0, gold = n >= 5;
+      return { cls: "cb-dx" + (gold ? " gold" : ""), html: '<div class="cb-stamp">ANATOMY<br>LABELLED</div><p class="cb-cap">' + (gold ? "Five from five. Textbook." : n + " from 5. Nicely dissected.") + "</p>" };
+    },
+    toxiquest: function (st) {
+      if (!st.win) return null; var n = st.shown || 1, gold = n === 1;
+      return { cls: "cb-dx" + (gold ? " gold" : ""), html: '<div class="cb-stamp">CASE<br>CLOSED</div><p class="cb-cap">' + (gold ? "First clue. Are you the toxicologist?" : "Culprit named on clue " + n + ".") + "</p>" };
     },
     panelysis: function (st) {
       if (!st.win) return null; var n = (st.picks || []).length;
@@ -2025,7 +2034,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var r0 = todo[0], d0 = r0 ? rowDate(r0) : null;
       var stk = document.getElementById("mw-stuck");
       if (!done && ng) {
-        var sh = '<button type="button" class="mwx-stuck">Stuck? Skip to ' + ng.name + ' \u203a</button>';
+        var sh = '<span class="mwx-btns mwx-skipbar"><button type="button" class="mwx-stuck mwx-pill2">\u23ed Skip to ' + ng.name + '<small>' + nLeft + ' left today</small></button></span>';
         if (!stk) { strip.insertAdjacentHTML("beforebegin", '<p id="mw-stuck" class="mwx-stuckp"></p>'); stk = document.getElementById("mw-stuck"); }
         if (stk.getAttribute("data-h") !== sh) { stk.innerHTML = sh; stk.setAttribute("data-h", sh); stk.querySelector("button").onclick = function () { var l = get(skipK, []) || []; if (l.indexOf(g.id) < 0) l.push(g.id); set(skipK, l); track("stuck-skip/" + g.id, "stuck " + g.name); location.href = "../" + ng.path + "?play"; }; }
       } else if (stk) stk.remove();
@@ -2042,6 +2051,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }
       if (tb.getAttribute("data-h") === th) return;
       tb.innerHTML = th; tb.setAttribute("data-h", th); tb.classList.toggle("mwx-lead", !!ng);
+      if (window.MW_justDone && Date.now() - MW_justDone < 20000 && !tb.getAttribute("data-scrolled")) { tb.setAttribute("data-scrolled", "1"); setTimeout(function () { var sp = document.getElementById("mw-next-top"); if (sp) sp.scrollIntoView({ behavior: "smooth", block: "center" }); }, 3400); } // no hunting for the Next button
       var mb = tb.querySelector(".mwx-more2"); if (mb) mb.onclick = function () { track("next-unsolved/" + g.id, g.name + " next unsolved"); tb.remove(); r0.click(); window.scrollTo({ top: 0, behavior: "smooth" }); };
       var tl = tb.querySelector(".mwx-today"); if (tl) tl.onclick = function () { track("next-today/" + g.id, g.name + " next today"); };
       var mo = tb.querySelector(".mwx-mode"); if (mo) mo.onclick = function () { setMode(NORMIE ? "medical" : "normie"); };
@@ -2530,7 +2540,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   // Secrets and easter eggs live in /assets/secrets.js (24 Nov 2026), loaded once the page is idle so first paint is lighter.
   (function () {
     function go() {
-      var s = document.createElement("script"); s.src = "/assets/secrets.js?v=4"; s.async = true;
+      var s = document.createElement("script"); s.src = "/assets/secrets.js?v=5"; s.async = true;
       s.onload = function () { try { window.MW_secrets(checkBadges, esc2, get, set, mwFullNear, root, sydToday); } catch (e) {} };
       document.head.appendChild(s);
     }
