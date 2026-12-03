@@ -104,12 +104,12 @@
   "number": 53,
   "difficulty": "Easy",
   "chain": [
-   "BIRTH",
-   "PLACE",
-   "KICK",
-   "OFF",
-   "SHORE",
-   "LINE"
+   "HEAD",
+   "COLD",
+   "SNAP",
+   "DRAGON",
+   "BOAT",
+   "RACE"
   ]
  },
  {
@@ -117,12 +117,12 @@
   "number": 54,
   "difficulty": "Medium",
   "chain": [
-   "LAUGHING",
-   "GAS",
-   "STATION",
-   "MASTER",
-   "KEY",
-   "RING"
+   "SOLAR",
+   "FLARE",
+   "UP",
+   "TAKE",
+   "HOME",
+   "VISIT"
   ]
  },
  {
