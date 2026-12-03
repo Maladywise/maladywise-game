@@ -102,7 +102,7 @@ async function goat(days) {
   const c = gcCache[days]; if (c && Date.now() - c.t < 30 * 60 * 1000) return c.v;
   const end = new Date(), start = new Date(end.getTime() - days * 864e5), base = "https://" + site + ".goatcounter.com/api/v0/stats/";
   const iso = (d) => d.toISOString().slice(0, 19) + "Z", qs = "?start=" + iso(start) + "&end=" + iso(end);
-  const get = async (path, extra) => { const r = await fetch(base + path + qs + (extra || ""), { headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" } }); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); };
+  const get = async (path, extra) => { const r = await fetch(base + path + qs + (extra || ""), { headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" } }); if (!r.ok) { let b = ""; try { b = (await r.text()).replace(/\s+/g, " ").slice(0, 120); } catch (e) {} throw new Error(path + " " + r.status + " " + b); } return r.json(); };
   const pick = (j) => ((j && j.stats) || []).map((x) => ({ n: x.name || x.id || "", c: x.count || 0 })).filter((x) => x.c > 0);
   try {
     const out = { ok: true, days };
@@ -111,7 +111,7 @@ async function goat(days) {
     for (const [k, path] of parts) { try { out[k] = pick(await get(path, "&limit=10")); } catch (e) { out[k] = []; } }
     try { const h = await get("hits", "&limit=10"); out.pages = ((h && h.hits) || []).filter((x) => !x.event).map((x) => ({ n: x.path, t: x.title || "", c: x.count || 0 })); } catch (e) { out.pages = []; }
     gcCache[days] = { t: Date.now(), v: out }; return out;
-  } catch (e) { return { ok: false, why: String(e.message || e).slice(0, 80) }; }
+  } catch (e) { return { ok: false, why: String(e.message || e).slice(0, 200) }; }
 }
 async function history(days) {
   const key = String(days);
