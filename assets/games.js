@@ -293,3 +293,34 @@ window.MW_GAMES = [
   MW_GAMES.forEach(function (g) { if (N[g.id]) g.normie = N[g.id]; });
   window.MW_EINSTEIN_N = window.MW_EINSTEIN_N || {}; MW_EINSTEIN_N.glimpsis = ["2026-12-09"]; MW_EINSTEIN_N.opacitis = ["2026-11-25"];
 })();
+
+// ---- Extra games with the normal game page (splash, top bar, How to play), kept out of the daily lists (4 Dec 2026) ----
+window.MW_XGAMES = [
+  { id: "dxtective-gauntlet", extra: true, back: "/", kind: "Weekly diagnosis challenge", name: "Dx Gauntlet", path: "dxtective-gauntlet/",
+    tagline: "Ten cases in a row. One slip and it’s over.",
+    quip: "Uncle Sherlock, a giant elk in a deerstalker, has set the cases. He thinks you’ll crack by case four.",
+    dailyLine: "New cases every week. Play any day.",
+    helpQuip: "Fewer clues, more points. More nerve, more glory.",
+    help: [
+      "Ten past Dxtective cases in a row, the same for everyone that week.",
+      "Read the clue, then pick the diagnosis from four. Clue 1 is worth 6 points, down to 1 point on clue 6.",
+      "One wrong answer ends the run.",
+      "Beat Uncle Sherlock’s score to win the week. Play as often as you like; a new set arrives every week."
+    ],
+    accent: "#4A3480", accentDark: "#B9A6E8",
+    icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="11"/><path d="M29 29l11 11"/><path d="M16 21l4 4 7-8"/></svg>' },
+  { id: "toxiquest", extra: true, back: "/", kind: "Poison mysteries", name: "Toxiquest", path: "toxiquest/",
+    tagline: "One poisoning mystery a day through December.",
+    quip: "Hosted by Hana the pufferfish and Fizz the poison dart frog. Please don’t lick either of them.",
+    dailyLine: "A new case opens every day from 1 to 30 December. All 30 open for replays on 31 December.",
+    helpQuip: "Fewer clues, more stars. In real life, call the Poisons Information Centre on 13 11 26.",
+    help: [
+      "A new poisoning mystery opens every day from 1 to 30 December. Tap today’s case on the calendar.",
+      "Tap the yellow evidence tags to learn about each suspect, and reveal clues one at a time.",
+      "Accuse the culprit. You get three accusations per case.",
+      "Fewer clues and fewer wrong guesses earn more stars, up to 3 a case. Then learn the antidote from the team that cracked it.",
+      "Fictional cases for learning. In an emergency, call 000."
+    ],
+    accent: "#2E6B3A", accentDark: "#8FD18A",
+    icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7h10M21 7v12L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L27 19V7"/><path d="M15 31h18"/><circle cx="21" cy="36" r="1.4" fill="#fff"/><circle cx="27" cy="35" r="1.4" fill="#fff"/></svg>' }
+];

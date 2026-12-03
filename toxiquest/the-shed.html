@@ -18,11 +18,6 @@
 .cases button .st{color:var(--tag);margin-left:4px}
 .lockmsg{display:block;background:#183024;border:1px dashed #3B5E48;border-radius:12px;padding:14px;color:var(--mist)}
 .tqcal{font:500 12px var(--mono);color:var(--tag);text-decoration:none;border:1px solid var(--tag);border-radius:999px;padding:6px 12px}
-body>header.bar{margin:-20px calc(-1 * max(16px,env(safe-area-inset-left,0px))) 18px calc(-1 * max(16px,env(safe-area-inset-left,0px)))}
-.wrap>.mw-today,.wrap>.mwx,.wrap>footer.site{background:#FAF7F2;color:#2B2340;border-radius:18px;padding:18px 16px;margin:18px 0 0}
-.wrap>footer.site{margin-bottom:10px}
-.wrap>.mwx{max-width:none;width:auto;box-sizing:border-box}
-.wrap>.mwx .mwx-list{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
 .nextc{margin:12px 0 0;text-align:center;font-weight:600}.nextc a{display:inline-block;padding:11px 22px;border-radius:999px;background:#F5C518;color:#1A1F1B;border:2px solid #1A1F1B;font-weight:800;text-decoration:none}.nextc a:hover{filter:brightness(1.05)}
 </style>
 <title>Toxiquest: The Shed</title>
@@ -34,11 +29,8 @@ body>header.bar{margin:-20px calc(-1 * max(16px,env(safe-area-inset-left,0px))) 
   --night:#13241C; --moss:#1F3A2C; --leaf:#2F5A3F; --mist:#D8E6D9;
   --paper:#F2F0E6; --ink:#1A1F1B; --tag:#F5C518; --tox:#B23A48; --ok:#2E8B57;
   --display:"Young Serif",Georgia,serif; --body:"Figtree",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
-  color-scheme:dark;
 }
-html,body{background:var(--night);color:var(--mist)}
-body{font:16px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
-.wrap{max-width:900px;margin:0 auto;display:grid;gap:18px}
+.tq-board{background:var(--night);color:var(--mist);font:16px/1.5 var(--body);border-radius:20px;padding:20px 16px;display:grid;gap:18px;color-scheme:dark}
 .top{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
 .top h1{font:400 clamp(30px,6vw,46px)/1 var(--display);margin:0;text-wrap:balance}
 .kick{font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--tag);margin:0 0 6px}
@@ -99,9 +91,11 @@ button[disabled]{opacity:.45;cursor:not-allowed}
 @keyframes sway{50%{transform:rotate(1.6deg)}}
 .ff{animation:ff 3s ease-in-out infinite}@keyframes ff{0%,100%{opacity:.15}50%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.ff{animation:none}}
-</style><script defer src="../assets/games.js?v=131"></script><script defer src="../assets/shell.js?v=384"></script><script defer src="/assets/boot.js?v=1" data-mw="page"></script></head><body>
+</style><script defer src="../assets/games.js?v=132"></script><script defer src="../assets/shell.js?v=385"></script><script defer src="/assets/boot.js?v=1" data-mw="game" data-g="toxiquest"></script></head><body>
 
-<div class="wrap">
+<main class="wrap">
+<section class="splash" id="splash" data-skip hidden></section>
+<section id="game" data-back="./" data-notitle><div class="tq-board">
   <nav class="scenes" aria-label="Scenes"><a class="tqcal" href="./">&#128197; December calendar</a><a href="herb-patch.html">1 · The Herb Patch</a><a href="low-tide.html">2 · Low Tide</a><a href="whiteout.html">3 · Whiteout</a><a href="off-track.html">4 · Off Track</a><a href="dinner-party.html">5 · Dinner Party</a><a href="medicine-cabinet.html">6 · Medicine Cabinet</a><a href="the-shed.html" aria-current="page">7 · The Shed</a><a href="dry-heat.html">8 · Dry Heat</a><a href="canopy.html">9 · Canopy</a><a href="midnight-ward.html">10 · Midnight Ward</a></nav>
   <div class="top">
     <div>
@@ -226,10 +220,11 @@ button[disabled]{opacity:.45;cursor:not-allowed}
     </section>
   </div>
   <p class="foot">Fictional cases. Keep chemicals in their original bottles, and take old ones to a chemical collection day.</p>
+</div></section>
 <footer class="site">
 <!-- static-nav --><nav class="static-nav" aria-label="Site sections"><a href="/medical-games/">Puzzles</a> <a href="/conditions/" class="sn-med">Conditions</a> <a href="/medicines/" class="sn-med">Medicines</a> <a href="/blood-tests/" class="sn-med">Blood tests</a> <a href="/exercises/" class="sn-med">Exercises</a> <a href="/tools/" class="sn-med">Tools</a> <a href="/quizzes/">Quizzes</a> <a href="/specialists/" class="sn-med">Specialists</a> <a href="/days/">Health days</a></nav><!-- /static-nav -->
 <p class="ft-base"><span class="ft-note">Toxiquest: fictional poisoning mysteries for learning. Not medical advice. Poisons Information Centre 13 11 26.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>
-</div>
+</main>
 
 <script>
 (function () {

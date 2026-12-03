@@ -1530,13 +1530,13 @@
     var ARC = !g && /^\/(stackulus|mergeon|basil-clover)\//.test(location.pathname); // arcade games get the same back-arrow bar as the daily games
     var sub = window.MW_HOME ? "" : "<span>" + MW_SITE.sub + "</span>";
     var bar = el('<header class="bar"><div class="bar-in">' +
-      (g || ARC ? '<a class="back" href="' + (g ? "../" : "/") + '" aria-label="Back to ' + MW_SITE.name + '">' + I.back + '<span class="back-t">' + MW_SITE.name + '</span><span class="back-mw" aria-hidden="true">MW</span>' + season() + "</a>" : '<a class="logo" href="' + (home || "./") + '">' + MW_SITE.name + season() + sub + "</a>") +
+      (g || ARC ? '<a class="back" href="' + (g ? g.back || "../" : "/") + '" aria-label="Back to ' + MW_SITE.name + '">' + I.back + '<span class="back-t">' + MW_SITE.name + '</span><span class="back-mw" aria-hidden="true">MW</span>' + season() + "</a>" : '<a class="logo" href="' + (home || "./") + '">' + MW_SITE.name + season() + sub + "</a>") +
       '<nav class="tools" aria-label="Tools">' + modeSwitch() +
       (!g && window.MW_HOME ? '<div class="navwrap" id="mw-nav"><button type="button" class="nav-search" data-a="search">' + I.search + '<span>Search the site</span></button>' + navHTML() +
         '<a class="subpill" href="#newsletter" data-a="sub">Subscribe</a></div><button class="icon-btn burger" data-a="menu" aria-label="Menu" aria-expanded="false" aria-controls="mw-nav">' + I.menu + "</button>" : "") +
       (g ? '<button class="icon-btn" data-a="help" aria-label="How to play">' + I.help + "</button>" +
-           '<button class="icon-btn" data-a="stats" aria-label="Stats">' + I.stats + "</button>" +
-           '<button class="icon-btn" data-a="archive" aria-label="Past puzzles">' + I.archive + "</button>" : "") +
+           (g.extra ? "" : '<button class="icon-btn" data-a="stats" aria-label="Stats">' + I.stats + "</button>" +
+           '<button class="icon-btn" data-a="archive" aria-label="Past puzzles">' + I.archive + "</button>") : "") +
       (!g ? '<button class="icon-btn" data-a="search" aria-label="Search the site">' + I.search + "</button>" : "") +
       '<button class="icon-btn" data-a="settings" aria-label="Settings">' + I.gear + "</button></nav></div></header>");
     bar.addEventListener("click", function (e) {
@@ -2075,7 +2075,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
   }
   function game(id) { setTimeout(social, 0); archiveLink(id);
-    var g = MW_GAMES.filter(function (x) { return x.id === id; })[0]; window.MW_curGame = g;
+    var g = MW_GAMES.filter(function (x) { return x.id === id; })[0] || (window.MW_XGAMES || []).filter(function (x) { return x.id === id; })[0]; window.MW_curGame = g; // MW_XGAMES: extra games (Dx Gauntlet, Toxiquest) with the normal game page, kept out of the daily lists
+    var gbx = document.getElementById("game"); if (g && gbx && gbx.getAttribute("data-back")) g = Object.assign({}, g, { back: gbx.getAttribute("data-back") }); // e.g. Toxiquest case pages go back to the calendar
     watchDone(g);
     if (chalVs()) { var cbn = function () { try { chalBanner(); } catch (e) {} }; if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", cbn); else setTimeout(cbn, 0); }
     topBar(g);
@@ -2084,10 +2085,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var sp = document.getElementById("splash"), box = document.getElementById("game");
     var q = new URLSearchParams(location.search);
     function start() {
-      sp.hidden = true; box.hidden = false; window.scrollTo(0, 0);
+      sp.hidden = true; box.hidden = false; window.scrollTo(0, 0); if (window.MW_onPlay) try { MW_onPlay(); } catch (e) {}
       if (g.help && !medOnly && !get("mw-seen-" + g.id, 0)) { set("mw-seen-" + g.id, 1); setTimeout(function () { modal("How to play " + g.name, mascotHelp(g) + helpList(g.help) + (g.helpQuip ? '<p style="margin:0;color:var(--muted)">' + g.helpQuip + "</p>" : "") + '' + PLAYROW + '<p style="margin:8px 0 0;font-size:13px;color:var(--muted);text-align:center">Find this again under the ? icon.</p>'); }, 350); }
     }
-    if (g.id !== "dx" && box && !box.querySelector(".gtitle")) {
+    if (g.id !== "dx" && box && !box.querySelector(".gtitle") && !box.hasAttribute("data-notitle")) {
       var gt = document.createElement("header"); gt.className = "gtitle";
       gt.style.setProperty("--ga", g.accent); gt.style.setProperty("--gad", g.accentDark);
       var spT = g.special && g.special.tagline && g.special.dow === dow && !(g.special.from && today < g.special.from) ? g.special.tagline : g.tagline;
@@ -2118,7 +2119,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     if (window.MW_ABOUT_N) aboutBlock();
     else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=1"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
-    if (medOnly || q.get("date") || q.get("play") !== null) { start(); return; }
+    if (medOnly || q.get("date") || q.get("play") !== null || sp.hasAttribute("data-skip")) { start(); return; }
     sp.style.setProperty("--accent", accentOf(g));
     var einToday = (!g.weekly && !g.dailyLine || (((g.nmode ? window.MW_EINSTEIN_N : window.MW_EINSTEIN) || {})[g.id] || []).indexOf(today) >= 0) && diffFor(g, today, dow) === "Einstein";
     sp.innerHTML = '<div class="splash-in">' + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + g.icon + "</div><h1 class=\"sp-title\">" + g.name + "</h1><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
@@ -2152,6 +2153,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       case "glimpsis": h = '<div class="pv-photo"><span></span><b></b></div>'; break;
       case "opacitis": h = '<div class="pv-photo scan"><span></span><b></b></div>'; break;
       case "labelosis": h = '<div class="pv-body"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="30" cy="11" r="8"/><path d="M18 22h24l6 22h-6l-4-14v38h-6V48h-4v20h-6V30l-4 14h-6z"/></svg>' + cells(5, function (i) { return "<em>" + (i + 1) + "</em>"; }) + "</div>"; break;
+      case "dxtective-gauntlet": h = '<div class="pv-clues">' + cells(5, function (i) { return '<b class="' + (i < 3 ? "on" : "") + '"><em>' + (i < 3 ? "\u2713" : i + 1) + "</em></b>"; }) + "</div>"; break;
+      case "toxiquest": h = '<div class="pv-grid c5 sq">' + cells(10, function (i) { return t(i < 3 ? A : (i === 3 ? A + " soft" : ""), i < 3 ? "\u2605" : ""); }) + "</div>"; break;
       case "sensitosis": h = '<div class="pv-meter"><b></b><span><i style="width:85%"></i><u style="left:62%"></u></span><small>Your guess vs the real number</small></div>'; break;
       default: return "";
     }

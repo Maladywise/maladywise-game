@@ -214,6 +214,7 @@ PAGES = {
   scripts='<script defer src="gauntlet.js?v=3"></script>'),
 }
 for k, v in PAGES.items():
+    if k == "dxtective-gauntlet": continue  # 4 Dec 2026: now a normal game page (splash + top bar), edited by hand in dxtective-gauntlet/index.html
     os.makedirs(ROOT + k, exist_ok=True)
     open(ROOT + k + "/index.html", "w").write(HEAD % v)
     print("wrote /%s/" % k)

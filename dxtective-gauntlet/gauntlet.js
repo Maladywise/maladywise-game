@@ -87,6 +87,8 @@
   }
   function nextSunday() { var n = new Date(T); n.setDate(n.getDate() + ((7 - n.getDay()) % 7 || 7)); return n.toLocaleDateString("en-AU", { weekday: "long", day: "numeric", month: "long" }); }
 
+  var want = 0; // the site splash's Play button starts the run as soon as the cases load
+  window.MW_onPlay = function () { want = 1; if (!$("gt-play").disabled) start(); };
   var done = G.get(KEY, null);
   if (done) $("gt-best").innerHTML = "This week: <b>" + done.score + " v " + TARGET + "</b> " + (done.marks || "") + (done.win ? " 🏆" : "");
   if (!OPEN) {
@@ -99,5 +101,6 @@
     if (CASES.length < 4) { $("gt-play").textContent = "Couldn’t load cases"; return; }
     build(); $("gt-play").disabled = false; $("gt-play").textContent = done ? "Try again" : "Accept the challenge";
     $("gt-play").onclick = start; $("gt-again").onclick = start;
+    if (want) start();
   });
 })();
