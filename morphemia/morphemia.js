@@ -3,7 +3,7 @@
    Puzzles in puzzles/YYYY-MM.json: {date, number, difficulty, centre, outer, words[], medical[], pangrams[], max} */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "20";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "21";
   // Normie mode: everyday letters from puzzles/normie/, stats under "n-" keys, no medical double-score words.
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", NAME = NORMIE ? "Morphemia (Normie)" : "Morphemia";
   var root = document.getElementById("mph");
@@ -25,7 +25,7 @@
     ' <div class="hive" id="mph-hive"></div>' +
     ' <div class="ctrls"><button class="btn" type="button" id="mph-del" aria-label="Delete last letter">Delete</button><button class="btn" type="button" id="mph-shuf" aria-label="Shuffle letters">&#8635;</button><button class="btn solid" type="button" id="mph-enter" aria-label="Submit word">Enter</button></div>' +
     ' <div class="pk"><button class="pk-tog" type="button" id="mph-pktog" aria-pressed="false" aria-label="Use phone keyboard">\u2328\ufe0f Phone keyboard</button></div>' +
-    ' <div class="mw-tools" id="mph-tools"><button class="btn sm" type="button" id="mph-hint">\ud83d\udca1 Hint</button><button class="mw-giveup" type="button" id="mph-give">Give up and show answers</button></div>' +
+    ' <div class="mw-tools" id="mph-tools"><button class="btn sm" type="button" id="mph-hint">\ud83d\udca1 Hint</button><button class="btn sm" type="button" id="mph-done2" hidden>\u2713 Done for today</button><button class="mw-giveup" type="button" id="mph-give">Give up and show answers</button></div>' +
     '<details class="legend"><summary id="mph-legs">' + (NORMIE ? "Long words earn bonuses." : "<b>Medical words</b> score double. Long words earn bonuses.") + ' <u>Scoring</u></summary><ul><li>4 letters: 1 point</li><li>5+ letters: 1 point per letter</li><li>8 letters: +8 bonus</li><li>9 letters: +10 bonus</li><li>10 letters: +12 bonus</li><li>11+ letters: +15 bonus</li><li>Pangram (all seven letters): +7 bonus</li>' + (NORMIE ? '<li id="mph-legt" hidden>Theme word: whole score doubled</li>' : "<li>Medical word: whole score doubled</li>") + '</ul></details>' +
     ' <div class="result" id="mph-result" hidden></div>' +
     ' <p class="note" id="mph-next"></p>' +
@@ -133,6 +133,9 @@
     $("hints").innerHTML = H.map(function (w) { return "<p>\ud83d\udca1 A " + w.length + "-letter " + (P.pangrams.indexOf(w) >= 0 ? "pangram" : P.medical.indexOf(w) >= 0 ? (NORMIE ? "theme word" : "medical word") : "word") + " starting <b>" + w.slice(0, 2).toUpperCase() + "\u2026</b></p>"; }).join("");
     $("tools").hidden = !!st.gaveUp;
     $("hint").disabled = !nextHint() || H.length >= 3;
+    // 4 Dec 2026: "Done for today" sits next to Hint (it was hidden under the keyboard), so players can bank the day and move on
+    var d2 = $("done2"); d2.hidden = !(isLive() && !st.done && st.found.length);
+    if (!d2._w) { d2._w = 1; d2.onclick = function () { var s0 = $("stop"); if (!s0) return; s0.click(); d2.textContent = s0._sure ? "Bank it? Tap again" : "\u2713 Done for today"; if (s0._sure) setTimeout(function () { d2.textContent = "\u2713 Done for today"; }, 3000); }; }
   }
   function renderResult(nMed) {
     var r = $("result");

@@ -8,7 +8,7 @@
    Ties share a rank number. Never reorder a: saved picks are indices into it. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "17", TRIES = 3, WIN = 24;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "18", TRIES = 3, WIN = 24;
   var root = document.getElementById("zbr");
   // Normie mode: everyday prompts from puzzles/normie/, stats under "n-" keys (tracking prefixed "normie/" by the shell).
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", FIRST = NORMIE ? "2026-10-24" : "2026-10-18";
@@ -268,7 +268,8 @@
     try { fetch(ZURL + "/zcounts?d=" + d + "&m=" + (NORMIE ? "n" : "m"), { mode: "cors" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (o) { if (!o || d !== day || !P) return; zLive = o.c || {}; zApply(); if (!st.done || !isLive()) render(); }).catch(function () {}); } catch (e) {}
   }
   var pend = null;
-  function lock(p, msg) { pend = null; st.picks[st.i] = p; st.pts = st.pts || {}; st.pts[st.i] = P.prompts[st.i].a[p][1]; put(KEY, st); zSend(st.i, p); render(msg); }
+  function lock(p, msg) { pend = null; st.picks[st.i] = p; st.pts = st.pts || {}; st.pts[st.i] = (P.prompts[st.i].a[p] || [0, 0])[1]; put(KEY, st); zSend(st.i, p); render(msg);
+    if (st.i >= P.prompts.length - 1 && !st.done) setTimeout(function () { var g = $("go"); if (g && !st.done) g.click(); }, 2600); } // 4 Dec 2026: last prompt goes straight to the score
   root.addEventListener("submit", function (e) {
     if (e.target.id !== "zbr-form") return; e.preventDefault();
     var inp = $("in"), g = (inp.value || "").trim(); if (!g || st.done) return;

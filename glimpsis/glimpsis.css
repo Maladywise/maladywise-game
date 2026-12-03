@@ -157,3 +157,7 @@ html[data-motion="reduce"] #glm *{animation:none!important;scroll-behavior:auto!
 #glm .sprint,#glm #glm-main{scroll-margin-top:72px}
 #glm .result .grid{margin:-6px 0 0;font-size:18px;letter-spacing:2px}
 #glm .glm-keep a.btn{text-decoration:none;display:inline-flex;align-items:center}
+/* 4 Dec 2026: blurred copy of the photo fills the empty sides instead of black bars */
+#glm .imgbox{overflow:hidden;isolation:isolate}
+#glm .imgbox::before{content:"";position:absolute;inset:-24px;background:var(--fill,none) center/cover no-repeat;filter:blur(22px) brightness(.75) saturate(1.1);z-index:-1}
+#glm .imgbox img{position:relative}

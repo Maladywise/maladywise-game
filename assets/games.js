@@ -44,7 +44,7 @@ window.MW_GAMES = [
       "A new case arrives at midnight, Sydney time. Past cases live in the archive.",
       "Rarely, about one day in 50, you get an Einstein. You will know it when you see it."
     ] },
-  { id: "wordemic", normieMascot: true, kind: "Word guess", name: "Wordemic", path: "wordemic/", live: true, special: { dow: 5, from: "2026-11-06", short: "\ud83d\udccf Long Friday", label: "\ud83d\udccf Long Friday \u00b7 7 to 15 letters" }, store: { stats: "wde-stats", day: "wde-day-" },
+  { id: "wordemic", normieMascot: true, kind: "Word guess", name: "Wordemic", path: "wordemic/", live: true, special: { dow: 5, from: "2026-11-06", short: "\ud83d\udccf Long Friday", label: "\ud83d\udccf Long Friday \u00b7 a longer word, more tries" }, store: { stats: "wde-stats", day: "wde-day-" },
     normie: { kind: "Word guess", tagline: "Guess the word in six tries (longer words on Fridays).", quip: "Everyday words. No Latin required.", help: [
       "Guess the hidden five-letter word in six tries. Normie mode: everyday words, no medicine.",
       "Green: right letter, right spot. Yellow: in the word, wrong spot. Grey: not in the word.",

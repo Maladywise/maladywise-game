@@ -29,7 +29,7 @@
   window.MW_EINSTEIN = window.MW_EINSTEIN || {};
   if (!MW_EINSTEIN.labelosis) MW_EINSTEIN.labelosis = ["2026-11-13"];
 
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "7", N = 5, PASS = 3, ONE = "2026-11-15"; // from ONE: one picture a day (the first round with a diagram)
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "8", N = 5, PASS = 3, ONE = "2026-11-15"; // from ONE: one picture a day (the first round with a diagram)
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", NAME = NORMIE ? "Anatomegaly (Normie)" : "Anatomegaly";
   // Normie wording swaps
   var T = NORMIE ? { foot: "Diagrams are simplified, original sketches, not to scale. Animal facts checked, but nature loves an exception.", noart: "No diagram for this one. Just you and your nature documentaries.", next: "Go and look at a cat’s ears. Respectfully.", emoji: " 🐙 ", masc: "/assets/mascots/normie/labelosis.svg" }
@@ -210,8 +210,11 @@
     today = date; loadDay(); P = null;
     return month(date.slice(0, 7)).then(function (list) {
       P = list.filter(function (x) { return x.date === date; })[0] || null;
-      if (P && date >= ONE && st.picks.length <= 1 && new Date(dayNum(date) * 864e5).getUTCDay() !== 0) P = { date: P.date, number: P.number, difficulty: P.difficulty, rounds: [P.rounds.filter(function (R) { return R.art; })[0] || P.rounds[0]] };
-      N = P ? P.rounds.length : 5; PASS = N === 1 ? 1 : 3;
+      if (P && date >= ONE && st.picks.length <= 3 && new Date(dayNum(date) * 864e5).getUTCDay() !== 0) { // 4 Dec 2026: 3 questions on weekdays (was 1); a day already finished on 1 keeps 1
+        var art = P.rounds.filter(function (R) { return R.art; }), rest = P.rounds.filter(function (R) { return !R.art; });
+        P = { date: P.date, number: P.number, difficulty: P.difficulty, rounds: (st.done && st.picks.length === 1) ? [art[0] || P.rounds[0]] : art.concat(rest).slice(0, 3) };
+      }
+      N = P ? P.rounds.length : 5; PASS = N === 1 ? 1 : N === 3 ? 2 : 3;
       if (!P) { hidePlay(date < "2026-11-02" ? '<p class="empty">Anatomegaly opens Monday 2 November. ' + (NORMIE ? "The octopus is still stretching." : "The skeleton is still warming up.") + "</p>" : NORMIE && window.MW_noNormie ? MW_noNormie("anatomy puzzle") : '<p class="empty">Today’s set is still being labelled. Back tomorrow.</p>'); renderArchive(); return; }
       ["pips", "opts"].forEach(function (k) { $(k).hidden = false; });
       $("eyebrow").textContent = (isLive() ? NAME : "Archive") + " · #" + P.number + " · " + nice(date) + (P.theme ? " · " + P.theme : "");

@@ -11,7 +11,7 @@
    stored in "glm-athon-<date>" (separate from daily stats). */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "7", TRIES = 3;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "8", TRIES = 3;
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), NAME = NORMIE ? "Glimpsis (Normie)" : "Glimpsis", PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/";
   var NT = { q: "What is it?", foot: "Real close-ups and microscope images of everyday things, animals and plants, from Wikimedia Commons under free licences (public domain, CC0, CC BY, CC BY-SA), credited under each image. Just for fun.", alt: "Mystery close-up for today’s puzzle", unit: "close-up" };
   var root = document.getElementById("glm");
@@ -83,7 +83,7 @@
   function renderReport() {
     $("report").innerHTML =
       '<p class="ctx"><b>' + esc(P.title || "Take a look") + "</b>" + esc(P.context || "") + "</p>" +
-      '<div class="imgbox" id="glm-box" role="button" tabindex="0" aria-label="Enlarge image"><img id="glm-img" src="' + src(1000) + '" alt="' + esc(st.done ? P.img.alt || P.answer : (NORMIE ? NT.alt : "Clinical image for today’s puzzle")) + '" referrerpolicy="no-referrer"><span class="zm">Tap to zoom</span></div>' +
+      '<div class="imgbox" id="glm-box" role="button" tabindex="0" aria-label="Enlarge image" style="--fill:url(\'' + src(400) + '\')"><img id="glm-img" src="' + src(1000) + '" alt="' + esc(st.done ? P.img.alt || P.answer : (NORMIE ? NT.alt : "Clinical image for today’s puzzle")) + '" referrerpolicy="no-referrer"><span class="zm">Tap to zoom</span></div>' +
       '<p class="credit">' + credit() + "</p>";
     var img = $("img");
     img.onerror = function () { $("box").innerHTML = '<p class="err">The image didn’t load. Wikimedia may be having a moment. Try refreshing.</p>'; };

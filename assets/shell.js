@@ -419,10 +419,11 @@
       var gold = st.revealed === 1;
       return { cls: "cb-dx" + (gold ? " gold" : ""), html: '<div class="cb-stamp">CASE<br>CLOSED</div><p class="cb-cap">' + (gold ? "First clue. Frankly suspicious." : (NORMIE ? "Solved on clue " : "Diagnosed on clue ") + st.revealed + ".") + "</p>" };
     },
-    wordemic: function (st) {
+    wordemic: function (st) { // 4 Dec 2026: letter tiles flip green (the ECG line belongs to Arrhythmix)
       if (!st.win) return null;
-      var n = (st.guesses || []).length, gold = n <= 2;
-      return { cls: "cb-ecg" + (gold ? " gold" : ""), html: '<svg class="cb-line" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L30 70 Q36.5 56 43 70 L56 70 L58 76 L62 15 L66 84 L69 70 L80 70 C90 54 98 52 108 70 L160 70 Q166.5 56 173 70 L186 70 L188 76 L192 15 L196 84 L199 70 L210 70 C220 54 228 52 238 70 L290 70 Q296.5 56 303 70 L316 70 L318 76 L322 15 L326 84 L329 70 L340 70 C350 54 358 52 368 70 L400 70"/></svg><p class="cb-cap">' + (NORMIE ? (gold ? "Got it in " + n + ". Show-off." : "Cracked it in " + n + ".") : (gold ? "Pulse restored in " + n + ". Show-off." : "Pulse restored. Solved in " + n + ".")) + "</p>" };
+      var n = (st.guesses || []).length, gold = n <= 2, w = String((st.guesses || [])[n - 1] || "").toUpperCase().slice(0, 10), t = "";
+      for (var k = 0; k < w.length; k++) t += '<i style="animation-delay:' + (k * 0.12).toFixed(2) + 's">' + w[k] + "</i>";
+      return { cls: "cb-wde" + (gold ? " gold" : ""), html: '<div class="cb-tiles" style="--n:' + Math.max(5, w.length) + '">' + t + '</div><p class="cb-cap">' + (NORMIE ? (gold ? "Got it in " + n + ". Show-off." : "Cracked it in " + n + ".") : (gold ? "Got it in " + n + ". Show-off." : "Solved in " + n + ".")) + "</p>" };
     },
     comorbix: function (st) {
       if (!st.win) return null; var m = st.mistakes || 0;
@@ -606,7 +607,7 @@
       queue({ cls: "cb-wrc", ms: 2600, html: confetti(["#F59E0B", "#EA580C", "#DC2626", "#4A3480"], 40) + '<div class="cb-big">3 for 3 \ud83d\udd25</div><p class="cb-cap">' + (run > 1 ? run + " days running. Keep the fire going." : "Today\u2019s 3, done. Same again tomorrow?") + "</p>" });
     }
     // First finish ever: a gentle nudge to the next game
-    if (get(mk("mw-days"), []).length === 1 && !get(mk("mw-firstnudge"), 0)) { set(mk("mw-firstnudge"), 1); var nu = nextUnplayed(g.id)[0]; if (nu) queue({ cls: "cb-wrc", ms: 2200, html: '<div class="cb-big">Nice.</div><p class="cb-cap">Try another? ' + nu.name + " is next.</p>" }); }
+    if (false && get(mk("mw-days"), []).length === 1 && !get(mk("mw-firstnudge"), 0)) { /* 4 Dec 2026: dropped, the Next button does this job */ set(mk("mw-firstnudge"), 1); var nu = nextUnplayed(g.id)[0]; if (nu) queue({ cls: "cb-wrc", ms: 2200, html: '<div class="cb-big">Nice.</div><p class="cb-cap">Try another? ' + nu.name + " is next.</p>" }); }
     var daily = (window.MW_GAMES || []).filter(function (x) { return x.live && !x.weekly && x.store && inMode(x); });
     var all = daily.every(function (x) { var s2 = get(x.store.day + t, null); return s2 && s2.done; });
     if (all && get(mk("mw-wrc"), "") !== t) {
@@ -646,6 +647,7 @@
   function resultRank(id, st, sc) {
     var q = resultQ(id, st, sc), L = NORMIE ? RANKS_N : RANKS, cut = [0.15, 0.35, 0.5, 0.65, 0.8, 0.95], k = 0;
     for (var i = 0; i < cut.length; i++) if (q >= cut[i]) k = i + 1;
+    var wd = new Date(sydToday() + "T12:00:00Z").getUTCDay(); if (k > 5 && !(wd === 5 || wd === 6 || wd === 0)) k = 5; // 4 Dec 2026: top rank only on Hard/Genius days (Fri-Sun)
     return { t: L[k][0], icon: L[k][1], k: k };
   }
   window.MW_rank = function (id, st) { return resultRank(id, st, null); };
@@ -1122,7 +1124,13 @@
       pre.parentNode.insertBefore(tk, pre); pre.classList.add("mw-sr");
     });
   }
-  if (window.MutationObserver) new MutationObserver(function () { ticketify(); addShare(); }).observe(document.documentElement, { childList: true, subtree: true });
+  // Long answer options go one per row (4 Dec 2026): two columns of 3-line buttons look ragged.
+  function oneCol() {
+    var bs = document.querySelectorAll("#game button.opt, #game button.choice");
+    var seen = []; for (var i = 0; i < bs.length; i++) { var p = bs[i].parentNode; if (seen.indexOf(p) < 0) seen.push(p); }
+    seen.forEach(function (p) { var long = Array.prototype.some.call(p.children, function (b) { return (b.textContent || "").trim().length > 26; }); p.classList.toggle("mw-1col", long); });
+  }
+  if (window.MutationObserver) new MutationObserver(function () { ticketify(); addShare(); oneCol(); }).observe(document.documentElement, { childList: true, subtree: true });
   // Any mascot picture that isn't already a link or button links to that mascot's page (/mascots/<name>/).
   // Hosts: file name -> name (keep in step with data/mascot-cast.json). Game mascots come from MW_MASCOTS.
   var HOSTS = { nomulous: "Shelby", triagic: "Tilly", dartfrog: "Fizz", sherlock: "Sherlock", ortho: "Hugo", dental: "Kiri", emergency: "Zola", immunisation: "Tembi", menshealth: "Magnus", mentalhealth: "Otto", nutrition: "Fig", pregnancy: "Marisol", satire: "Quill", travel: "Yara", medicines: "Yuki", norm: "Norm", gphub: "Ines", gpschool: "Saga", specialists: "Percy", research: "Mei", mythbusting: "Ama", neurology: "Nalu", allergy: "Hana", exercises: "Jett", sleep: "Kip", layla: "Layla", stats: "Hazel", patients: "Pippa" };
@@ -1528,8 +1536,8 @@
       (!g && window.MW_HOME ? '<div class="navwrap" id="mw-nav"><button type="button" class="nav-search" data-a="search">' + I.search + '<span>Search the site</span></button>' + navHTML() +
         '<a class="subpill" href="#newsletter" data-a="sub">Subscribe</a></div><button class="icon-btn burger" data-a="menu" aria-label="Menu" aria-expanded="false" aria-controls="mw-nav">' + I.menu + "</button>" : "") +
       (g ? '<button class="icon-btn" data-a="help" aria-label="How to play">' + I.help + "</button>" +
-           (g.extra ? "" : '<button class="icon-btn" data-a="stats" aria-label="Stats">' + I.stats + "</button>" +
-           '<button class="icon-btn" data-a="archive" aria-label="Past puzzles">' + I.archive + "</button>") : "") +
+           (g.extra ? "" : '<span class="mw-morewrap"><button class="icon-btn" data-a="more" aria-label="Stats and past puzzles" aria-expanded="false">' + I.stats + "</button>" + // 4 Dec 2026: stats and past puzzles share one button
+           '<span class="mw-pop" hidden><button type="button" data-a="stats">' + I.stats + ' Your stats</button><button type="button" data-a="archive">' + I.archive + " Past puzzles</button></span></span>") : "") +
       (!g ? '<button class="icon-btn" data-a="search" aria-label="Search the site">' + I.search + "</button>" : "") +
       '<button class="icon-btn" data-a="settings" aria-label="Settings">' + I.gear + "</button></nav></div></header>");
     bar.addEventListener("click", function (e) {
@@ -1541,6 +1549,8 @@
       if (a === "sub") { var t = document.getElementById("newsletter"); if (t) { e.preventDefault(); var nv2 = document.getElementById("mw-nav"); if (nv2) nv2.classList.remove("open"); t.scrollIntoView({ behavior: "smooth", block: "center" }); var inp = t.querySelector("input[type=email]"); if (inp) setTimeout(function () { inp.focus({ preventScroll: true }); }, 400); } else { e.preventDefault(); location.href = "/#newsletter"; } }
       if (a === "settings") settings();
       if (a === "search") siteSearch();
+      if (a === "more") { var pp = b.parentNode.querySelector(".mw-pop"), opn = pp.hidden; pp.hidden = !opn; b.setAttribute("aria-expanded", opn ? "true" : "false"); if (opn) setTimeout(function () { document.addEventListener("click", function cl(ev) { if (!ev.target.closest(".mw-morewrap")) { pp.hidden = true; b.setAttribute("aria-expanded", "false"); } document.removeEventListener("click", cl); }); }, 0); return; }
+      if (a === "stats" || a === "archive") { var pp2 = bar.querySelector(".mw-pop"); if (pp2) pp2.hidden = true; }
       if (a === "stats") statsModal(g);
       if (a === "help") modal("How to play", mascotHelp(g) + helpList(g.help || []) + (g.helpQuip ? '<p style="margin:0;color:var(--muted)">' + g.helpQuip + "</p>" : "") + PLAYROW.replace("Let\u2019s play", "Back to the game"));
       if (a === "archive") { if (window.MW_openArchive) window.MW_openArchive(); }
@@ -1586,17 +1596,13 @@
         '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : '<a class="mt-cats" href="/basil-clover/" aria-label="Basil + Clover arcade game"><img src="/assets/mascots/basil.svg?v=2" alt="" width="54" height="70"><img src="/assets/mascots/clover.svg?v=1" alt="" width="52" height="68"></a>') + "</div>" +
         "</section>"; // the day's quip line and the Einstein badge count moved off the home page (24 Nov 2026; badges live on My stats)
     }
+    // 4 Dec 2026: one hero button (Play all in order) and a row of today's games with ticks, instead of a separate "today's 3" list.
     function todays3(list) {
-      if (!list.length) return "";
-      var st3 = function (g) { return g.timed ? (g.tdone ? { done: true, win: true } : null) : readStats(g); }, done = list.filter(function (o) { var st = st3(o.g); return st && st.done; }).length, mins = list.reduce(function (a, o) { return a + o.min; }, 0);
-      return '<section class="t3s" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Start here: today’s ' + list.length + "</h2><span>" + (done === list.length ? "\ud83d\udd25 3 for 3" + (threeRun() > 1 ? " \u00b7 " + threeRun() + " days running" : ". Smug.") : done ? done + " of " + list.length + " done" + (threeRun() ? " \u00b7 \ud83d\udd25 " + threeRun() + "-day 3 for 3 run" : "") : "About " + mins + " minutes" + (threeRun() ? " \u00b7 \ud83d\udd25 " + threeRun() + "-day run" : "")) + '</span></div><div class="t3-row">' +
-        list.map(function (o, i) {
-          var g = o.g, st = st3(g), dn = st && st.done, ein = !g.dailyLine && diffFor(g, today, dow) === "Einstein", sp = g.special && g.special.dow === dow && !(g.special.from && today < g.special.from);
-          return '<a class="t3' + (dn ? " done" : "") + '" data-g="' + g.id + '" href="' + g.path + '" style="--accent:' + accentOf(g) + '">' +
-            '<span class="t3-ic">' + (window.MW_MASCOTS && MW_MASCOTS[g.id] ? mascImg(g.id, "", 40, "band-masc") : g.icon) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : '<span class="t3-n" aria-hidden="true">' + (i + 1) + "</span>") + "</span>" +
-            '<span class="t3-tx"><b>' + g.name + (ein ? ' <i class="t3-ein" title="Einstein day">' + EIN + "</i>" : "") + "</b><small>" + (sp ? g.special.short : g.kind) + "</small></span>" +
-            '<span class="t3-go">' + (dn ? (st.win ? "Solved" : "Done") : "~" + o.min + " min") + "</span></a>";
-        }).join("") + "</div>" + playAll() + "</section>";
+      var G = window.MW_GAMES || [], all = (window.MW_ORDER || []).map(function (id) { return G.filter(function (x) { return x.id === id; })[0]; }).filter(openToday);
+      if (!all.length) return "";
+      var dots = all.map(function (g, i) { var st = readStats(g), dn = st && st.done;
+        return '<a class="t3d' + (dn ? " done" : "") + '" href="' + g.path + '" style="--accent:' + accentOf(g) + '" title="' + g.name + (dn ? " (done)" : "") + '" aria-label="' + (i + 1) + ". " + g.name + (dn ? ", done" : "") + '"><span class="t3d-ic">' + g.icon + "</span>" + (dn ? '<span class="tick" aria-hidden="true">\u2713</span>' : "") + "</a>"; }).join("");
+      return '<section class="t3s" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s puzzles</h2><span>About ' + Math.round(all.length * 3.5) + " minutes</span></div>" + playAll() + '<div class="t3-dots">' + dots + "</div></section>";
     }
     // One tap into the whole run (4 Dec 2026): first unfinished game in play order; Next on each game walks the rest, Triviosis last.
     function playAll() {
@@ -1696,7 +1702,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var TL_EDIT = false;
     function userHidden() { var h = get("mw-hide-games", []); return Array.isArray(h) ? h : []; }
     function tiles(skip) {
-      var hid = userHidden(), list = order().filter(function (g) { return skip.indexOf(g.id) < 0 && hid.indexOf(g.id) < 0; });
+      var hid = userHidden(), list = order().filter(function (g) { return skip.indexOf(g.id) < 0 && hid.indexOf(g.id) < 0 && !(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); }); // 4 Dec 2026: ECG and weekly games only on their days
       // Popular today (24 Nov 2026): sort by today's finishes in this mode (live counts, cached on this device so the
       // page doesn't jump). Early in the day (under HOT_MIN finishes) use yesterday's ranking; with no data at all,
       // the old order with Zebritis first. Games this player has done still sink to the end.
@@ -1948,7 +1954,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function draw() {
       var t3 = startList();
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles(t3.map(function (o) { return o.g.id; })) + hiddenSec() + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + hiddenSec() + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
@@ -1966,7 +1972,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     window.MW_hotRedraw = function () { // swap in a re-sorted "More daily puzzles" only when its order or badge changed
       var el = document.getElementById("g-more"); if (!el) return;
-      var box = document.createElement("div"); box.innerHTML = tiles(startList().map(function (o) { return o.g.id; }));
+      var box = document.createElement("div"); box.innerHTML = tiles([]);
       var nu = box.firstElementChild; if (nu && nu.outerHTML !== el.outerHTML) el.parentNode.replaceChild(nu, el);
     };
     draw(); liveShow(); window.MW_onTheme = function () { draw(); healthDay(); liveShow(); };
@@ -2029,7 +2035,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         .sort(function (a, b) { return playRank(a.id) - playRank(b.id); });
       var pool = left.filter(function (x) { return skips.indexOf(x.id) < 0; }); if (!pool.length) { pool = left; if (skips.length) set(skipK, []); }
       // daily games still to finish today, counted like the home page (this game included until today's is done)
-      var gst = readStats(g), nLeft = left.filter(function (x) { return !x.weekly; }).length + (!g.weekly && !(gst && gst.done) ? 1 : 0);
+      var gst = readStats(g), nLeft = left.length + (openToday(g) && !(gst && gst.done) ? 1 : 0);
       var sh0 = strip.querySelector(".mwx-head span"), ht = nLeft ? nLeft + " left today" : "All done today. Show-off."; if (sh0 && sh0.textContent !== ht) sh0.textContent = ht;
       var ng = pool[0];
       var r0 = todo[0], d0 = r0 ? rowDate(r0) : null;
@@ -2092,7 +2098,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var q = new URLSearchParams(location.search);
     function start() {
       sp.hidden = true; box.hidden = false; window.scrollTo(0, 0); if (window.MW_onPlay) try { MW_onPlay(); } catch (e) {}
-      if (g.help && !medOnly && !get("mw-seen-" + g.id, 0)) { set("mw-seen-" + g.id, 1); setTimeout(function () { modal("How to play " + g.name, mascotHelp(g) + helpList(g.help) + (g.helpQuip ? '<p style="margin:0;color:var(--muted)">' + g.helpQuip + "</p>" : "") + '' + PLAYROW + '<p style="margin:8px 0 0;font-size:13px;color:var(--muted);text-align:center">Find this again under the ? icon.</p>'); }, 350); }
+      // 4 Dec 2026: no how-to pop-up on first visit (13 in a row was too many). One line of rules under the title instead; full rules behind the ? icon.
+      if (g.help && !medOnly && !box.querySelector(".mw-rule1")) { var r1 = document.createElement("p"); r1.className = "mw-rule1"; r1.innerHTML = "\ud83d\udca1 " + String(g.help[0]).replace(/<[^>]+>/g, "") + ' <button type="button" class="mw-rule1-more">How to play</button>'; var gt0 = box.querySelector(".gtitle") || box.querySelector("h1"); if (gt0 && gt0.tagName === "H1" && gt0.nextElementSibling && gt0.nextElementSibling.tagName === "P") gt0 = gt0.nextElementSibling; if (gt0) gt0.parentNode.insertBefore(r1, gt0.nextSibling); else box.insertBefore(r1, box.firstChild); r1.querySelector("button").onclick = function () { var hb = document.querySelector('[data-a="help"]'); if (hb) hb.click(); }; set("mw-seen-" + g.id, 1); }
     }
     if (g.id !== "dx" && box && !box.querySelector(".gtitle") && !box.hasAttribute("data-notitle")) {
       var gt = document.createElement("header"); gt.className = "gtitle";

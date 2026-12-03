@@ -1849,3 +1849,33 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 #mw-stuck.mwx-early{margin:18px 0 10px}
 /* 4 Dec 2026: share picture card hidden on finish screens (buttons stay; Save picture still draws it) */
 .mw-ticket{display:none!important}
+/* One-line rules under the game title (4 Dec 2026) */
+.mw-rule1{margin:2px 0 10px;font-size:14px;line-height:1.4;color:var(--muted)}
+.mw-rule1-more{border:0;background:none;padding:0;color:var(--brand);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+/* Home: game row under Play all (4 Dec 2026) */
+.t3-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px auto 0;max-width:420px}
+.t3d{position:relative;width:40px;height:40px;border-radius:12px;background:var(--accent);display:grid;place-items:center;opacity:.9}
+.t3d-ic svg{width:22px;height:22px}
+.t3d.done{opacity:.45}
+.t3d .tick{position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;border-radius:50%;background:#2F7D4A;color:#fff;font:700 11px/18px Poppins,system-ui,sans-serif;text-align:center;border:2px solid var(--bg)}
+/* One main-button colour (4 Dec 2026): Play, Play all and Next all use the brand purple */
+#mw-play.big,.t3-all{background:var(--brand,#4A3480)!important;color:#fff!important}
+html[data-theme="dark"] #mw-play.big,html[data-theme="dark"] .t3-all{background:#7B61C9!important}
+html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
+/* Wordemic celebration: flipping tiles (4 Dec 2026) */
+.cb-tiles{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;max-width:92vw}
+.cb-tiles i{font:800 30px/1 Poppins,system-ui,sans-serif;font-style:normal;width:46px;height:52px;display:grid;place-items:center;border-radius:8px;background:#2F7D4A;color:#fff;transform:rotateX(90deg);animation:cbflip .45s ease-out forwards}
+.cb-wde.gold .cb-tiles i{background:#B8860B}
+@keyframes cbflip{to{transform:rotateX(0)}}
+@media (max-width:420px){.cb-tiles i{width:34px;height:42px;font-size:22px}}
+@media (prefers-reduced-motion:reduce){.cb-tiles i{animation:none;transform:none}}
+.mw-1col{grid-template-columns:1fr!important}
+/* Stats + past puzzles menu in the game top bar (4 Dec 2026) */
+.mw-morewrap{position:relative;display:inline-flex}
+.mw-pop{position:absolute;right:0;top:calc(100% + 6px);z-index:60;display:grid;gap:4px;min-width:190px;padding:6px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.mw-pop[hidden]{display:none}
+.mw-pop button{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:0;border-radius:10px;background:none;color:var(--ink);font:600 15px Poppins,system-ui,sans-serif;text-align:left;cursor:pointer}
+.mw-pop button:hover{background:var(--line)}
+.mw-pop svg{width:18px;height:18px}
+.cb-tiles{flex-wrap:nowrap}
+.cb-tiles i{width:min(46px,calc((90vw - 6px * (var(--n,5) - 1)) / var(--n,5)));height:auto;aspect-ratio:46/52;font-size:min(30px,calc(60vw / var(--n,5)))}
