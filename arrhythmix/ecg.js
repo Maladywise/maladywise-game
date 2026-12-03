@@ -131,6 +131,7 @@
         var e = ect[n] || (R.bigeminy && n % 2 === 1 ? R.bigeminy : null);
         var lq = Q[Q.length - 1];
         if (e === "pvc" && lq) { Q.push({ t: lq.t + rr * (R.coupling || 0.56), m: "pvc", ect: 1 }); P.push({ t: t, pf: 1, pw: 1, c: false, hid: 1 }); t += rr; n++; continue; }
+        if (e === "bpac" && lq) { var tb = lq.t + rr * 0.48 - prDef / MS; P.push({ t: tb, pf: R.pacPf == null ? -0.7 : R.pacPf, pw: 0.85, c: false, ect: 1 }); t = tb + rr; n++; continue; } // blocked (non-conducted) PAC, 3 Dec 2026
         if (e === "pac" && lq) { var tp = lq.t + rr * 0.7 - prDef / MS; P.push({ t: tp, pf: R.pacPf == null ? -0.75 : R.pacPf, pw: 0.85, c: true, ect: 1 }); Q.push({ t: tp + (prDef + 20) / MS, m: "n", pOn: -(prDef + 20), ect: 1 }); t = tp + rr; n++; continue; }
         beat(t, prDef); t += rr; n++;
       }
@@ -146,7 +147,8 @@
       for (t = start + (R.voff || 0.9); t < end; t += pv) Q.push({ t: t, m: R.escape === "narrow" ? "n" : "esc" });
     } else if (type === "af") {
       var mean = 60 / R.rate, prev = 1; t = start;
-      while (t < end) { Q.push({ t: t, m: "n" }); var x = 0.52 + rnd() * 0.96; x = 0.6 * x + 0.4 * prev; prev = 0.52 + rnd() * 0.96; t += Math.max(0.3, mean * x); }
+      if (R.regular) { for (; t < end; t += mean) Q.push({ t: t, m: R.qm || "n" }); } // AF with complete heart block: regular escape under fibrillating atria
+      else while (t < end) { Q.push({ t: t, m: "n" }); var x = 0.52 + rnd() * 0.96; x = 0.6 * x + 0.4 * prev; prev = 0.52 + rnd() * 0.96; t += Math.max(0.3, mean * x); }
       base = { type: "af", amp: R.f || 0.06, ph: [rnd() * 6, rnd() * 6, rnd() * 6, rnd() * 6] };
     } else if (type === "flutter") {
       var cy = 60 / (R.arate || 300), t0 = start + rnd() * cy, ratios = R.ratios || [2], fr = R.fr || 0.26, i = 0;
@@ -155,8 +157,8 @@
     } else if (type === "svt") {
       for (t = start; t < end; t += 60 / R.rate) { Q.push({ t: t, m: "n" }); if (R.retro) P.push({ t: t + (R.rp || 35) / MS, pf: -0.45, pw: 0.7, c: false, retro: 1 }); }
     } else if (type === "vt") {
-      for (t = start + 0.1; t < end; t += 60 / R.rate) Q.push({ t: t, m: "vt" });
-      var pa2 = 60 / (R.arate || 78); for (t = start + 0.37; t < end; t += pa2) P.push({ t: t, pf: 0.9, pw: 1, c: false });
+      for (t = start + 0.1; t < end; t += 60 / R.rate) Q.push({ t: t, m: R.qm || "vt" });
+      if (!R.noP) { var pa2 = 60 / (R.arate || 78); for (t = start + 0.37; t < end; t += pa2) P.push({ t: t, pf: 0.9, pw: 1, c: false }); } // noP: ventricular escape with no atrial activity
     } else if (type === "vf") {
       base = { type: "vf", amp: R.amp || 0.45, ph: [rnd() * 6, rnd() * 6, rnd() * 6, rnd() * 6, rnd() * 6] };
     } else if (type === "torsades") {
@@ -170,6 +172,14 @@
     } else if (type === "mat") {
       var MP = [[1, 1], [-0.55, 0.85], [0.5, 1.45], [1.55, 0.7], [0.35, 1.1]], PR = [120, 150, 175, 200, 135]; t = start;
       while (t < end) { var j = Math.floor(rnd() * MP.length); beat(t, PR[j], "n", { pf: MP[j][0], pw: MP[j][1], mat: j }); t += rr0 * (0.72 + rnd() * 0.56); }
+    } else if (type === "paced" && R.native) { // 3 Dec 2026: VVI undersensing: spikes fire on schedule regardless of the patient's own beats
+      var nr = 60 / R.native, pr2 = 60 / R.rate;
+      for (t = start + rnd() * nr; t < end; t += nr * (1 + (rnd() - 0.5) * 0.03)) beat(t, prDef);
+      for (t = start + (R.poff || 0.45); t < end; t += pr2) {
+        spikes.push({ t: t, a: 1.6 });
+        var refr = Q.some(function (q) { return q.t <= t && t - q.t < 0.34 && q.m !== "paced"; }) || Q.some(function (q) { return q.t > t && q.t - t < 0.12 && q.m !== "paced"; });
+        if (!refr) { Q = Q.filter(function (q) { return !(q.m !== "paced" && q.t > t && q.t - t < 0.36); }); Q.push({ t: t + 0.004, m: "paced", pOn: null }); } // a captured beat makes the next native beat fall in the refractory period
+      }
     } else if (type === "paced") {
       var av = (R.av || 160) / MS;
       for (var pk = 0; t = start + pk * rr0, t < end; pk++) {

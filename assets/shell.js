@@ -56,7 +56,18 @@
   function mk(k) { return NORMIE ? "n-" + k : k; } // mode-aware site-wide keys (streak, badges, trophies)
   window.MW_key = mk;
   // Days back from day-number n to the most recent release day (weekStart may be one weekday or an array, e.g. [1, 4]).
-  function relBack(n, ws) { var wd = new Date(n * 864e5).getUTCDay(), a = Array.isArray(ws) ? ws : [ws == null ? 1 : ws]; return Math.min.apply(null, a.map(function (r) { return (wd - r + 7) % 7; })); }
+  // weekStart can also change on a date (3 Dec 2026): { old: [1, 4], from: "2027-01-01", days: [0, 2, 4] } = Mon & Thu until 31 Dec, then Sun, Tue & Thu.
+  function relDays(ws, n) {
+    if (ws && ws.from) { var p = ws.from.split("-").map(Number), fn = Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5); return n >= fn ? ws.days : ws.old; }
+    return Array.isArray(ws) ? ws : [ws == null ? 1 : ws];
+  }
+  function relBack(n, ws) {
+    if (ws && ws.from) { for (var k = 0; k < 7; k++) { if (relDays(ws, n - k).indexOf(new Date((n - k) * 864e5).getUTCDay()) >= 0) return k; } return 0; }
+    var wd = new Date(n * 864e5).getUTCDay(), a = relDays(ws, n); return Math.min.apply(null, a.map(function (r) { return (wd - r + 7) % 7; }));
+  }
+  // Text that changes with the schedule (e.g. Arrhythmix relday from 1 Jan 2027): g.switch = { from, relday, weeklyLine, ... }
+  (function () { var t; try { t = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); } catch (e) { t = new Date().toISOString().slice(0, 10); }
+    (window.MW_GAMES || []).forEach(function (g) { var sw = g.switch; if (sw && t >= sw.from) Object.keys(sw).forEach(function (k) { if (k !== "from") g[k] = sw[k]; }); }); })();
   // In Normie mode, games with a "normie" block swap their text and use "n-" prefixed store keys,
   // so every reader below (readStats, watchDone, extras, celebrate...) is mode-aware for free.
   if (NORMIE) (window.MW_GAMES || []).forEach(function (g) {
@@ -383,7 +394,7 @@
     var t = sydToday(), dw = new Date(t + "T12:00:00").getDay(), sk = get("mw-skip-" + t, []) || [];
     var gl = (window.MW_GAMES || []).filter(function (x) {
       if (!x.live || x.id === exId || !inMode(x) || BREAK_LAB[x.id] || (x.from && x.from > t)) return false;
-      if (x.weekly) { var ws = x.store && x.store.weekStart; ws = [].concat(ws == null ? [] : ws); if (ws.indexOf(dw) < 0) return false; }
+      if (x.weekly) { var ws = relDays(x.store && x.store.weekStart, Math.floor(Date.UTC(+t.slice(0, 4), +t.slice(5, 7) - 1, +t.slice(8, 10)) / 864e5)); if (ws.indexOf(dw) < 0) return false; }
       return true;
     }).map(function (x) { return { g: x, st: readStats(x), m: 0 }; });
     function rk(o) { return (o.st && o.st.done ? 5000 : 0) + (sk.indexOf(o.g.id) >= 0 ? 1000 : 0) + playRank(o.g.id); }
@@ -1671,7 +1682,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
 
     // Compact game tiles (new home layout): mascot, name, short kind, small tag. Today's 3 are skipped.
-    function shortDay(r) { return r.split(/\s*&\s*/).map(function (x) { return x.slice(0, 3); }).join(" + "); }
+    function shortDay(r) { return r.split(/\s*[&,]\s*/).map(function (x) { return x.slice(0, 3); }).join(" + "); }
     function tile(g, chip) {
       var st = g.live ? readStats(g) : null, dn = st && st.done, sp = g.special && g.live && g.special.dow === dow && !(g.special.from && today < g.special.from);
       var tag = sp ? g.special.short : g.weekly ? (g.relday ? shortDay(g.relday) : "Weekly") : g.live && !g.dailyLine && diffFor(g, today, dow) === "Einstein" ? EIN : !g.live ? "Soon" : "";

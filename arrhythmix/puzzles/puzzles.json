@@ -1321,5 +1321,6831 @@
   ],
   "pearl": "In hypokalaemia, the T falls and the U rises. Mistaking the U for the T gives a falsely long QT. Forceful vomiting has a nastier cousin too: Boerhaave syndrome, oesophageal rupture, named after the Dutch physician Herman Boerhaave, born on 31 December 1668.",
   "seed": "2026-11-28"
+ },
+ {
+  "date": "2027-01-03",
+  "number": 23,
+  "difficulty": "Medium",
+  "vignette": "A 70-year-old woman with COPD has felt 'fluttery' and short of breath since yesterday.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "flutter",
+    "ratios": [
+     4,
+     4,
+     3,
+     4,
+     2,
+     4,
+     4,
+     3
+    ],
+    "famp": 0.26
+   }
+  },
+  "highlight": {
+   "marks": [
+    "flutter"
+   ]
+  },
+  "answer": "Atrial flutter with variable block",
+  "options": [
+   "Atrial flutter with variable block",
+   "Atrial fibrillation",
+   "Multifocal atrial tachycardia",
+   "Sinus tachycardia",
+   "Second-degree AV block, Mobitz I",
+   "Sinus rhythm with atrial ectopics"
+  ],
+  "hints": [
+   "Ignore the QRS complexes. Look at the baseline between them.",
+   "A regular sawtooth at about 300/min."
+  ],
+  "explanation": "Regular sawtooth flutter waves at about 300/min, with the AV node letting through every 2nd to 4th wave. The changing ratio makes the ventricular rhythm irregular, which can fool you into calling AF, but the atrial activity itself is perfectly regular and organised.",
+  "features": [
+   "Sawtooth F waves at about 300/min (one per big square)",
+   "Variable conduction: 2:1, 3:1 and 4:1",
+   "Narrow QRS"
+  ],
+  "pearl": "Flutter waves arrive once every big square (200 ms = 300/min). An organised, regular baseline means flutter, even when the QRS rhythm is irregular.",
+  "seed": "2026-11-04"
+ },
+ {
+  "date": "2027-01-05",
+  "number": 24,
+  "difficulty": "Hard",
+  "vignette": "A 77-year-old woman has had two blackouts this month. Her ECG:",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 68
+   },
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       -0.04,
+       5
+      ],
+      [
+       40,
+       0.75,
+       9.5
+      ],
+      [
+       98,
+       -0.3,
+       17
+      ]
+     ],
+     "qd": 140
+    },
+    "II": {
+     "qrs": [
+      [
+       16,
+       0.14,
+       5
+      ],
+      [
+       40,
+       0.28,
+       9
+      ],
+      [
+       70,
+       -0.8,
+       10
+      ],
+      [
+       100,
+       -0.16,
+       15
+      ]
+     ],
+     "qd": 140
+    }
+   },
+   "preset": "rbbb",
+   "pr": 262
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1"
+     ],
+     "label": "RSR'",
+     "tone": 1
+    },
+    {
+     "leads": [
+      "II",
+      "III",
+      "aVF"
+     ],
+     "label": "LAD",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "pr"
+   ]
+  },
+  "answer": "Trifascicular block (RBBB + LAFB + first-degree AV block)",
+  "options": [
+   "Trifascicular block (RBBB + LAFB + first-degree AV block)",
+   "Bifascicular block (RBBB + LAFB)",
+   "Complete heart block",
+   "First-degree AV block",
+   "Left bundle branch block",
+   "Second-degree AV block, Mobitz II"
+  ],
+  "hints": [
+   "Count the problems: QRS shape, axis and PR.",
+   "Three conduction problems on one trace."
+  ],
+  "explanation": "Right bundle branch block, left anterior fascicular block (left axis deviation) and a prolonged PR interval (about 260 ms): the combination often called 'trifascicular block'.",
+  "features": [
+   "RBBB pattern",
+   "Left axis deviation (LAFB)",
+   "PR over 200 ms"
+  ],
+  "pearl": "Strictly, the long PR is usually AV nodal disease rather than a third fascicle, but this pattern with syncope suggests intermittent complete heart block and often needs a pacemaker. Refer urgently.",
+  "seed": "x-trifas"
+ },
+ {
+  "date": "2027-01-07",
+  "number": 25,
+  "difficulty": "Genius",
+  "vignette": "A 26-year-old man has his first ECG at a sports medical. The nurse checks the leads and they're placed correctly.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70
+   },
+   "tweaks": {
+    "I": {
+     "p": [
+      [
+       50,
+       -0.09,
+       18
+      ]
+     ],
+     "qrs": [
+      [
+       14,
+       0.05,
+       5
+      ],
+      [
+       42,
+       -0.85,
+       9.5
+      ],
+      [
+       70,
+       0.1,
+       8
+      ]
+     ],
+     "t": -0.24
+    },
+    "II": {
+     "p": [
+      [
+       50,
+       0.06,
+       18
+      ]
+     ],
+     "qrs": [
+      [
+       14,
+       -0.02,
+       5
+      ],
+      [
+       42,
+       0.22,
+       9
+      ],
+      [
+       70,
+       -0.08,
+       8
+      ]
+     ],
+     "t": 0.06
+    },
+    "V1": {
+     "qrs": [
+      [
+       20,
+       0.25,
+       6.5
+      ],
+      [
+       50,
+       -0.9,
+       12
+      ]
+     ],
+     "t": 0.06
+    },
+    "V2": {
+     "qrs": [
+      [
+       22,
+       0.24,
+       7
+      ],
+      [
+       54,
+       -0.85,
+       12
+      ]
+     ],
+     "t": 0.1
+    },
+    "V3": {
+     "qrs": [
+      [
+       28,
+       0.2,
+       8
+      ],
+      [
+       60,
+       -0.7,
+       11
+      ]
+     ],
+     "t": 0.08
+    },
+    "V4": {
+     "qrs": [
+      [
+       38,
+       0.15,
+       9
+      ],
+      [
+       66,
+       -0.5,
+       9
+      ]
+     ],
+     "t": 0.06
+    },
+    "V5": {
+     "qrs": [
+      [
+       40,
+       0.1,
+       9
+      ],
+      [
+       70,
+       -0.35,
+       8
+      ]
+     ],
+     "t": 0.05
+    },
+    "V6": {
+     "qrs": [
+      [
+       42,
+       0.08,
+       9
+      ],
+      [
+       72,
+       -0.25,
+       8
+      ]
+     ],
+     "t": 0.04
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I"
+     ],
+     "label": "all inverted",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "aVR"
+     ],
+     "label": "upright",
+     "tone": 1
+    },
+    {
+     "leads": [
+      "V4",
+      "V5",
+      "V6"
+     ],
+     "label": "shrinking R",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Dextrocardia",
+  "options": [
+   "Dextrocardia",
+   "Limb lead reversal (LA/RA)",
+   "Left posterior fascicular block",
+   "Right ventricular hypertrophy",
+   "Lateral STEMI",
+   "Low QRS voltage"
+  ],
+  "hints": [
+   "Lead I is completely upside down: P, QRS and T.",
+   "The leads are on correctly. Now look at how the R waves change across V1 to V6."
+  ],
+  "explanation": "Lead I is globally inverted (negative P, QRS and T), aVR is upright, and the R waves get smaller from V1 to V6 instead of bigger. With leads correctly placed, the heart is on the right: dextrocardia.",
+  "features": [
+   "Inverted P, QRS and T in lead I",
+   "Upright aVR",
+   "Reverse R-wave progression (V1 to V6)"
+  ],
+  "pearl": "Swapped arm leads also invert lead I, but the chest leads stay normal. In dextrocardia the chest leads lose R waves across V1–V6; repeat the ECG with right-sided chest leads. Think of Kartagener syndrome.",
+  "seed": "x-dextro"
+ },
+ {
+  "date": "2027-01-10",
+  "number": 26,
+  "difficulty": "Medium",
+  "vignette": "A 24-year-old for a pre-employment ECG. Fit and well, no symptoms.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 66
+   },
+   "tweaks": {
+    "V1": {
+     "qrs": [
+      [
+       18,
+       0.25,
+       6
+      ],
+      [
+       42,
+       -0.55,
+       8
+      ],
+      [
+       70,
+       0.55,
+       8
+      ]
+     ],
+     "qd": 106,
+     "t": -0.08
+    },
+    "V2": {
+     "qrs": [
+      [
+       20,
+       0.3,
+       7
+      ],
+      [
+       50,
+       -1.1,
+       11
+      ],
+      [
+       80,
+       0.2,
+       7
+      ]
+     ],
+     "qd": 104
+    },
+    "I": {
+     "qrs": [
+      [
+       14,
+       -0.05,
+       5
+      ],
+      [
+       42,
+       0.85,
+       9.5
+      ],
+      [
+       76,
+       -0.18,
+       9
+      ]
+     ]
+    },
+    "V6": {
+     "qrs": [
+      [
+       12,
+       -0.08,
+       5
+      ],
+      [
+       42,
+       1.15,
+       10
+      ],
+      [
+       76,
+       -0.2,
+       9
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1"
+     ],
+     "label": "rSr′"
+    }
+   ],
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "Incomplete right bundle branch block",
+  "options": [
+   "Incomplete right bundle branch block",
+   "Right bundle branch block",
+   "Brugada pattern (type 2)",
+   "Right ventricular hypertrophy",
+   "Normal ECG for age (child)",
+   "Wolff-Parkinson-White pattern"
+  ],
+  "hints": [
+   "Look at V1, then measure the QRS.",
+   "An rSr′ in V1, but the QRS is under 120 ms."
+  ],
+  "explanation": "An rSr′ pattern in V1 with a small terminal S wave in I and V6, but a QRS duration under 120 ms: incomplete right bundle branch block. A complete RBBB needs a QRS of 120 ms or more.",
+  "features": [
+   "rSr′ in V1",
+   "QRS 100–119 ms",
+   "Small terminal S in I and V6"
+  ],
+  "pearl": "Usually a normal finding in healthy young people. With a fixed split second heart sound, think atrial septal defect.",
+  "seed": "arx-n11"
+ },
+ {
+  "date": "2027-01-12",
+  "number": 27,
+  "difficulty": "Hard",
+  "vignette": "An 88-year-old man collapses on the ward. No pulse. The monitor shows:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "chb",
+    "rate": 70,
+    "vrate": 0.4,
+    "voff": 30
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "P-wave asystole (ventricular standstill)",
+  "options": [
+   "P-wave asystole (ventricular standstill)",
+   "Asystole",
+   "Complete heart block",
+   "Ventricular fibrillation",
+   "Sinus bradycardia",
+   "Pulseless electrical activity"
+  ],
+  "hints": [
+   "The atria are still working.",
+   "Nothing is reaching the ventricles at all."
+  ],
+  "explanation": "Regular P waves at about 70/min but no QRS complexes at all: the atria are depolarising, but nothing conducts and no escape rhythm has appeared. This is P-wave asystole (ventricular standstill), a non-shockable cardiac arrest.",
+  "features": [
+   "Regular P waves",
+   "No QRS complexes",
+   "Pulseless patient"
+  ],
+  "pearl": "Ventricular standstill is treated as asystole (CPR, adrenaline), but the P waves mean pacing may work, so consider it early. It can follow complete heart block when the escape rhythm fails.",
+  "seed": "x-pwasys"
+ },
+ {
+  "date": "2027-01-14",
+  "number": 28,
+  "difficulty": "Genius",
+  "vignette": "An 80-year-old man with known left bundle branch block has had crushing chest pain for 40 minutes.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 86
+   },
+   "tweaks": {
+    "V5": {
+     "st": 0.22,
+     "t": 0.22
+    },
+    "V6": {
+     "st": 0.2,
+     "t": 0.2
+    },
+    "I": {
+     "st": 0.14,
+     "t": 0.12
+    }
+   },
+   "preset": "lbbb"
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "V5",
+      "V6"
+     ],
+     "label": "concordant ST up",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "STEMI in LBBB (Sgarbossa positive)",
+  "options": [
+   "STEMI in LBBB (Sgarbossa positive)",
+   "Left bundle branch block",
+   "Lateral STEMI",
+   "Left ventricular hypertrophy with strain",
+   "Ventricular paced rhythm",
+   "Acute pericarditis"
+  ],
+  "hints": [
+   "In LBBB, the ST segment normally goes the opposite way to the QRS.",
+   "Here, in leads with a positive QRS, the ST goes up too."
+  ],
+  "explanation": "Left bundle branch block, but with concordant ST elevation (in the same direction as the QRS) in I, V5 and V6. In LBBB the ST normally goes against the QRS, so concordant elevation meets a Sgarbossa criterion: acute MI.",
+  "features": [
+   "LBBB morphology (broad QRS, deep S in V1)",
+   "Concordant ST elevation in leads with a positive QRS",
+   "Ongoing ischaemic pain"
+  ],
+  "pearl": "Sgarbossa criteria (concordant ST elevation 1 mm or more, concordant ST depression in V1–V3, or excessively discordant ST elevation) help find MI hidden by LBBB. A new LBBB alone is no longer treated as a STEMI equivalent.",
+  "seed": "x-sgarb"
+ },
+ {
+  "date": "2027-01-17",
+  "number": 29,
+  "difficulty": "Medium",
+  "vignette": "A 38-year-old woman with fluttering in her chest when anxious. Bloods normal.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 76,
+    "ectopics": [
+     {
+      "n": 2,
+      "type": "pac"
+     },
+     {
+      "n": 5,
+      "type": "pac"
+     },
+     {
+      "n": 8,
+      "type": "pac"
+     },
+     {
+      "n": 11,
+      "type": "pac"
+     },
+     {
+      "n": 14,
+      "type": "pac"
+     },
+     {
+      "n": 17,
+      "type": "pac"
+     },
+     {
+      "n": 20,
+      "type": "pac"
+     },
+     {
+      "n": 23,
+      "type": "pac"
+     },
+     {
+      "n": 26,
+      "type": "pac"
+     },
+     {
+      "n": 29,
+      "type": "pac"
+     }
+    ],
+    "pacPf": -0.6
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic",
+    "p"
+   ]
+  },
+  "answer": "Atrial trigeminy",
+  "options": [
+   "Atrial trigeminy",
+   "Atrial bigeminy",
+   "Ventricular trigeminy",
+   "Sinus arrhythmia",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Multifocal atrial tachycardia"
+  ],
+  "hints": [
+   "Look closely at the P wave before each early beat.",
+   "Every third beat is early, narrow and preceded by an odd-looking P wave."
+  ],
+  "explanation": "Every third beat is a premature narrow complex preceded by an abnormal, early P wave: premature atrial complexes in a trigeminal pattern (atrial trigeminy). The QRS is normal because conduction below the atria is normal.",
+  "features": [
+   "Every third beat early",
+   "Early beats narrow",
+   "Abnormal P wave before each early beat"
+  ],
+  "pearl": "Narrow early beat with an abnormal P wave = atrial; broad early beat with no P wave = ventricular.",
+  "seed": "arx-n03"
+ },
+ {
+  "date": "2027-01-19",
+  "number": 30,
+  "difficulty": "Hard",
+  "vignette": "A 47-year-old woman, three days after thyroid surgery, has tingling around her mouth and cramps in her hands. ECG:",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 76
+   },
+   "tweaks": {
+    "I": {
+     "ts": [
+      62,
+      46
+     ]
+    },
+    "II": {
+     "ts": [
+      62,
+      46
+     ]
+    },
+    "V1": {
+     "ts": [
+      62,
+      46
+     ]
+    },
+    "V2": {
+     "ts": [
+      62,
+      46
+     ]
+    },
+    "V3": {
+     "ts": [
+      62,
+      46
+     ]
+    },
+    "V4": {
+     "ts": [
+      62,
+      46
+     ]
+    },
+    "V5": {
+     "ts": [
+      62,
+      46
+     ]
+    },
+    "V6": {
+     "ts": [
+      62,
+      46
+     ]
+    }
+   },
+   "qtc": 0.54
+  },
+  "highlight": {
+   "marks": [
+    "qt"
+   ],
+   "boxes": []
+  },
+  "answer": "Hypocalcaemia (long QT)",
+  "options": [
+   "Hypocalcaemia (long QT)",
+   "Hypercalcaemia (short QT)",
+   "Hypokalaemia",
+   "Long QT syndrome",
+   "Hypothermia (Osborn J waves)",
+   "Digoxin effect"
+  ],
+  "hints": [
+   "Measure the QT, then look at which part is long.",
+   "The T wave itself is normal: it's the flat segment before it that's stretched."
+  ],
+  "explanation": "Sinus rhythm with a prolonged QT, caused by a long, flat ST segment with a normal-looking T wave at the end. After thyroid surgery with perioral tingling and carpopedal spasm, this is hypocalcaemia (often from parathyroid damage).",
+  "features": [
+   "Long QT (QTc about 540 ms)",
+   "Long isoelectric ST segment",
+   "Normal T-wave shape"
+  ],
+  "pearl": "In hypocalcaemia the ST segment stretches; in congenital long QT and with QT-prolonging drugs the T wave itself is broad or notched. Check Chvostek's and Trousseau's signs.",
+  "seed": "x-loca"
+ },
+ {
+  "date": "2027-01-21",
+  "number": 31,
+  "difficulty": "Genius",
+  "vignette": "A 49-year-old for a routine check. A previous ECG last year looked different.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72
+   },
+   "tweaks": {
+    "I": {
+     "p": [
+      [
+       50,
+       0.15,
+       18
+      ]
+     ],
+     "qrs": [
+      [
+       14,
+       -0.07,
+       5
+      ],
+      [
+       42,
+       1.05,
+       9.5
+      ],
+      [
+       70,
+       -0.18,
+       8
+      ]
+     ],
+     "t": 0.3
+    },
+    "II": {
+     "p": [
+      [
+       50,
+       0.09,
+       18
+      ]
+     ],
+     "qrs": [
+      [
+       14,
+       -0.05,
+       5
+      ],
+      [
+       42,
+       0.85,
+       9.5
+      ],
+      [
+       70,
+       -0.1,
+       8
+      ]
+     ],
+     "t": 0.24
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "II"
+     ],
+     "label": "P bigger in I than II",
+     "tone": 1
+    },
+    {
+     "leads": [
+      "III"
+     ],
+     "label": "inverted",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "Limb lead reversal (LA/LL)",
+  "options": [
+   "Limb lead reversal (LA/LL)",
+   "Limb lead reversal (LA/RA)",
+   "Left anterior fascicular block",
+   "Old inferior myocardial infarction",
+   "Dextrocardia",
+   "Normal sinus rhythm"
+  ],
+  "hints": [
+   "Compare the P waves in lead I and lead II.",
+   "The P wave is taller in I than in II, and lead III is upside down."
+  ],
+  "explanation": "Lead I now looks like a normal lead II and vice versa, aVL and aVF have swapped, and lead III is inverted, while the chest leads are normal. The P wave being taller in I than II is the giveaway: the left arm and left leg electrodes have been swapped.",
+  "features": [
+   "P wave taller in I than II",
+   "Lead III inverted",
+   "Chest leads normal"
+  ],
+  "pearl": "LA/LL reversal is the hardest limb-lead swap to spot. Compare with an old ECG and repeat with correct placement before diagnosing anything.",
+  "seed": "arx-n25"
+ },
+ {
+  "date": "2027-01-24",
+  "number": 32,
+  "difficulty": "Medium",
+  "vignette": "A 69-year-old man on a beta blocker has a routine ECG at the GP. He feels well. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "flutter",
+    "arate": 300,
+    "ratios": [
+     4
+    ],
+    "famp": 0.26
+   }
+  },
+  "highlight": {
+   "marks": [
+    "flutter"
+   ]
+  },
+  "answer": "Atrial flutter with 4:1 block",
+  "options": [
+   "Atrial flutter with 4:1 block",
+   "Atrial flutter with 2:1 block",
+   "Atrial fibrillation",
+   "Sinus rhythm",
+   "Multifocal atrial tachycardia",
+   "Second-degree AV block, 2:1"
+  ],
+  "hints": [
+   "Look at the baseline between the QRS complexes.",
+   "Count the sawtooth waves for each QRS."
+  ],
+  "explanation": "A regular sawtooth baseline at about 300/min with four flutter waves for every QRS, giving a regular ventricular rate of about 75/min: atrial flutter with 4:1 block.",
+  "features": [
+   "Sawtooth flutter waves at about 300/min",
+   "Four flutter waves per QRS",
+   "Regular ventricular rate about 75/min"
+  ],
+  "pearl": "Atrial flutter carries a stroke risk like AF, so it needs the same anticoagulation assessment. Typical flutter is very treatable with catheter ablation.",
+  "seed": "x-fl41"
+ },
+ {
+  "date": "2027-01-26",
+  "number": 33,
+  "difficulty": "Hard",
+  "vignette": "A 60-year-old woman with long-standing high blood pressure has become breathless walking uphill.",
+  "ecg": {
+   "layout": "12",
+   "preset": "lvh",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "deep S"
+    },
+    {
+     "leads": [
+      "I",
+      "aVL",
+      "V5",
+      "V6"
+     ],
+     "label": "tall R + strain",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Left ventricular hypertrophy with strain",
+  "options": [
+   "Left ventricular hypertrophy with strain",
+   "Lateral STEMI",
+   "Left bundle branch block",
+   "Wellens syndrome",
+   "Hypokalaemia",
+   "Digoxin effect"
+  ],
+  "hints": [
+   "Measure: S wave in V1 plus R wave in V5.",
+   "Huge voltages, with asymmetric T inversion in the lateral leads."
+  ],
+  "explanation": "Very tall R waves in V5–V6, I and aVL with deep S waves in V1–V2 (S in V1 + R in V5 about 47 mm; Sokolow-Lyon criterion is 35 mm or more), plus downsloping ST depression and asymmetric T inversion in the lateral leads (the 'strain' pattern) and mild discordant ST elevation in V1–V3. Long-standing hypertension is the usual cause; aortic stenosis and hypertrophic cardiomyopathy are others.",
+  "features": [
+   "S V1 + R V5 about 47 mm (≥35 mm)",
+   "R in aVL about 11 mm",
+   "Lateral downsloping ST depression with asymmetric T inversion"
+  ],
+  "pearl": "Voltage criteria are insensitive, and young, slim people can exceed them without LVH. Strain changes make true LVH much more likely.",
+  "seed": "2026-11-27"
+ },
+ {
+  "date": "2027-01-28",
+  "number": 34,
+  "difficulty": "Genius",
+  "vignette": "A 66-year-old woman with diabetes has had two hours of upper abdominal discomfort and breathlessness. 'Just indigestion,' she says.",
+  "ecg": {
+   "layout": "12",
+   "preset": "posteriorMI",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 84
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "label": "ST depression + tall R"
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Posterior STEMI",
+  "options": [
+   "Posterior STEMI",
+   "Anterior subendocardial ischaemia",
+   "Right bundle branch block",
+   "Right ventricular hypertrophy",
+   "Wolff-Parkinson-White pattern",
+   "Wellens syndrome"
+  ],
+  "hints": [
+   "The depression is horizontal and the T waves stay upright. Odd for ischaemia.",
+   "Mirror V1–V3 in your head: picture the back wall of the heart."
+  ],
+  "explanation": "Horizontal ST depression in V1–V3 with upright T waves and a tall, broad R wave in V2 (R/S over 1). The anterior leads view the back of the heart from the front, so a posterior STEMI shows up upside down. Posterior leads V7–V9 would show ST elevation. It is a STEMI equivalent. Women and people with diabetes more often present without classic chest pain.",
+  "features": [
+   "Horizontal ST depression in V1–V3",
+   "Upright T waves in V1–V3",
+   "Tall, broad R in V2 (R/S > 1)"
+  ],
+  "pearl": "Flip the ECG over and hold it up to the light: the V1–V3 changes turn into Q waves and ST elevation.",
+  "seed": "2026-11-15"
+ },
+ {
+  "date": "2027-01-31",
+  "number": 35,
+  "difficulty": "Medium",
+  "vignette": "A 76-year-old woman admitted with a severe COPD flare is breathless on the ward. The monitor alarms for an irregular tachycardia.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "mat",
+    "rate": 116
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "pr"
+   ]
+  },
+  "answer": "Multifocal atrial tachycardia",
+  "options": [
+   "Multifocal atrial tachycardia",
+   "Atrial fibrillation",
+   "Sinus tachycardia",
+   "Atrial flutter with variable block",
+   "Sinus arrhythmia",
+   "Wandering atrial pacemaker"
+  ],
+  "hints": [
+   "There ARE P waves. Do they all look the same?",
+   "At least three P-wave shapes, varying PR, irregular, over 100/min."
+  ],
+  "explanation": "An irregular narrow-complex tachycardia at about 115/min with a P wave before every QRS, but the P waves come in at least three shapes and the PR interval keeps changing. That is multifocal atrial tachycardia, typically seen with severe lung disease, and it usually settles as the underlying illness does.",
+  "features": [
+   "Rate over 100/min, irregular",
+   "Three or more distinct P-wave shapes",
+   "Varying PR intervals"
+  ],
+  "pearl": "The same picture under 100/min is called a wandering atrial pacemaker.",
+  "seed": "2026-11-18"
+ },
+ {
+  "date": "2027-02-02",
+  "number": 36,
+  "difficulty": "Hard",
+  "vignette": "An 80-year-old with known left bundle branch block, now breathless with a fast irregular pulse.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "af",
+    "rate": 104,
+    "f": 0.05
+   },
+   "preset": "lbbb"
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "broad QS"
+    },
+    {
+     "leads": [
+      "I",
+      "V6"
+     ],
+     "label": "broad R",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "rr"
+   ]
+  },
+  "answer": "Atrial fibrillation with left bundle branch block",
+  "options": [
+   "Atrial fibrillation with left bundle branch block",
+   "Ventricular tachycardia",
+   "Pre-excited atrial fibrillation (AF with WPW)",
+   "Left bundle branch block",
+   "Atrial fibrillation with rapid ventricular response",
+   "Polymorphic VT (normal QT, ischaemic)"
+  ],
+  "hints": [
+   "Broad complexes, but is the rhythm regular?",
+   "Irregularly irregular, no P waves, and every complex has the same LBBB shape."
+  ],
+  "explanation": "An irregularly irregular broad-complex rhythm with no P waves, in which every QRS has the same left bundle branch block morphology: atrial fibrillation conducted with LBBB. The uniform shape and rate well under 200 argue against pre-excited AF or polymorphic VT.",
+  "features": [
+   "Irregularly irregular",
+   "No P waves",
+   "Same LBBB morphology every beat"
+  ],
+  "pearl": "Irregular broad-complex tachycardia has three causes: AF with bundle branch block, pre-excited AF, or polymorphic VT.",
+  "seed": "arx-n07"
+ },
+ {
+  "date": "2027-02-04",
+  "number": 37,
+  "difficulty": "Genius",
+  "vignette": "A 64-year-old man is having a large anterior heart attack. His QT was normal on admission. Monitor:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "torsades",
+    "rate": 90,
+    "from": 3.4,
+    "trate": 220,
+    "tw": 3.2
+   },
+   "qtc": 0.41
+  },
+  "highlight": {
+   "marks": [
+    "qt",
+    "twist"
+   ]
+  },
+  "answer": "Polymorphic VT (normal QT, ischaemic)",
+  "options": [
+   "Polymorphic VT (normal QT, ischaemic)",
+   "Torsades de pointes",
+   "Ventricular fibrillation",
+   "Ventricular flutter",
+   "Atrial fibrillation with rapid ventricular response",
+   "Bidirectional ventricular tachycardia"
+  ],
+  "hints": [
+   "Look at the QT of the normal beats before it starts.",
+   "Same twisting look, but the trigger here is acute ischaemia, not a long QT."
+  ],
+  "explanation": "A fast, irregular, wide-complex rhythm with constantly changing QRS shape and axis, triggered from sinus beats with a normal QT, during an acute MI: polymorphic VT due to ischaemia.",
+  "features": [
+   "Wide, changing QRS morphology",
+   "Normal QT on the preceding beats",
+   "Acute ischaemia"
+  ],
+  "pearl": "Polymorphic VT with a long QT is torsades (give magnesium, stop QT-prolonging drugs, raise the heart rate). With a normal QT, think ischaemia: urgent reperfusion. If pulseless, either one is treated as VF.",
+  "seed": "x-pvt"
+ },
+ {
+  "date": "2027-02-07",
+  "number": 38,
+  "difficulty": "Medium",
+  "vignette": "A 63-year-old woman has tiredness, weight gain, constipation and feels the cold. Her skin is dry and her reflexes are slow to relax.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 47
+   },
+   "volt": 0.5
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "V3",
+      "V4"
+     ],
+     "label": "small complexes",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "rr"
+   ]
+  },
+  "answer": "Hypothyroidism (sinus bradycardia with low voltage)",
+  "options": [
+   "Hypothyroidism (sinus bradycardia with low voltage)",
+   "Hypothermia (Osborn J waves)",
+   "Sinus bradycardia",
+   "Electrical alternans (pericardial effusion)",
+   "Hyperkalaemia",
+   "Digoxin effect"
+  ],
+  "hints": [
+   "Two things: the rate and the size of the complexes.",
+   "Put the ECG together with the cold intolerance and slow reflexes."
+  ],
+  "explanation": "Sinus bradycardia at about 47/min with low QRS voltages and flattened T waves throughout. With fatigue, weight gain, cold intolerance and slow-relaxing reflexes, the likely cause is hypothyroidism.",
+  "features": [
+   "Sinus bradycardia",
+   "Low QRS voltage",
+   "Flattened T waves"
+  ],
+  "pearl": "Severe hypothyroidism can cause bradycardia, low voltage (sometimes from a pericardial effusion) and QT prolongation. Check TSH in unexplained bradycardia or low-voltage ECGs.",
+  "seed": "x-hypothy"
+ },
+ {
+  "date": "2027-02-09",
+  "number": 39,
+  "difficulty": "Hard",
+  "vignette": "A 74-year-old woman fainted at the shops. She is pale but alert. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "mobitz2",
+    "rate": 88,
+    "pr": 200,
+    "conduct": [
+     1,
+     0
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "pr",
+    "dropped"
+   ]
+  },
+  "answer": "Second-degree AV block, 2:1",
+  "options": [
+   "Second-degree AV block, 2:1",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Complete heart block",
+   "Sinus bradycardia",
+   "Atrial bigeminy (blocked)",
+   "First-degree AV block"
+  ],
+  "hints": [
+   "Count the P waves against the QRS complexes.",
+   "Every second P wave is not followed by a QRS, and the PR of the conducted beats never changes."
+  ],
+  "explanation": "Regular P waves at about 88/min, but only every second one is conducted, giving a ventricular rate of about 44/min. The conducted beats all have the same PR. With 2:1 block you can't see whether the PR would lengthen first, so you can't tell Mobitz I from Mobitz II on this strip alone.",
+  "features": [
+   "Atrial rate about 88/min, ventricular about 44/min",
+   "Exactly two P waves per QRS",
+   "Constant PR in conducted beats"
+  ],
+  "pearl": "2:1 block can't be labelled Mobitz I or II from one strip. A wide QRS or syncope makes an infranodal (Mobitz II-like) block more likely, so treat it as dangerous.",
+  "seed": "x-21av"
+ },
+ {
+  "date": "2027-02-11",
+  "number": 40,
+  "difficulty": "Genius",
+  "vignette": "A 44-year-old woman with lung cancer has worsening breathlessness and a raised JVP. BP 92/70, HR 112.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 112,
+    "alternans": 0.45
+   },
+   "volt": 0.45
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "V2",
+      "V3"
+     ],
+     "label": "small, alternating",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Electrical alternans (pericardial effusion)",
+  "options": [
+   "Electrical alternans (pericardial effusion)",
+   "Low QRS voltage only",
+   "Acute pericarditis",
+   "Pulmonary embolism (right heart strain)",
+   "Ventricular bigeminy",
+   "Sinus tachycardia"
+  ],
+  "hints": [
+   "The complexes are small. Now compare each beat with the next.",
+   "The heart is swinging back and forth inside a fluid-filled sac."
+  ],
+  "explanation": "Sinus tachycardia with low QRS voltages and beat-to-beat variation in QRS height (electrical alternans). With hypotension, a raised JVP and cancer, this suggests a large pericardial effusion with tamponade.",
+  "features": [
+   "Sinus tachycardia",
+   "Low QRS voltage",
+   "QRS height alternates beat to beat"
+  ],
+  "pearl": "Electrical alternans is specific for a large effusion, as the heart swings within it. Tamponade is a clinical diagnosis: hypotension, raised JVP and muffled heart sounds (Beck's triad). Get an urgent echo.",
+  "seed": "x-altern"
+ },
+ {
+  "date": "2027-02-14",
+  "number": 41,
+  "difficulty": "Easy",
+  "vignette": "A 67-year-old woman is in cardiac arrest. Leads are checked and the gain is turned up. The monitor shows:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "none"
+   },
+   "noise": 0.015
+  },
+  "highlight": {
+   "marks": []
+  },
+  "answer": "Asystole",
+  "options": [
+   "Asystole",
+   "Fine ventricular fibrillation",
+   "P-wave asystole (ventricular standstill)",
+   "Pulseless electrical activity",
+   "Complete heart block",
+   "Lead disconnected"
+  ],
+  "hints": [
+   "There's nothing organised here at all.",
+   "Always check the leads and the gain before calling it."
+  ],
+  "explanation": "A nearly flat line with only slight baseline wander and noise: no P waves, no QRS complexes, no fibrillatory activity. With leads connected and gain checked, this is asystole.",
+  "features": [
+   "No QRS complexes",
+   "No P waves",
+   "No fibrillatory waves"
+  ],
+  "pearl": "Asystole is non-shockable: start CPR, give adrenaline and look for reversible causes (the 4 Hs and 4 Ts). A perfectly flat line is often a disconnected lead, so check the patient and the leads.",
+  "seed": "x-asys"
+ },
+ {
+  "date": "2027-02-16",
+  "number": 42,
+  "difficulty": "Hard",
+  "vignette": "A 26-year-old man has had sharp chest pain for two days, worse lying flat and better leaning forward. He had a cold last week.",
+  "ecg": {
+   "layout": "12",
+   "preset": "pericarditis",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 104
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "II",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+     ],
+     "label": "concave STE"
+    },
+    {
+     "leads": [
+      "aVR"
+     ],
+     "label": "PR up, ST down",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Acute pericarditis",
+  "options": [
+   "Acute pericarditis",
+   "Anterior STEMI",
+   "Inferior STEMI",
+   "Benign early repolarisation",
+   "Brugada pattern (type 1)",
+   "Hyperkalaemia"
+  ],
+  "hints": [
+   "Which coronary territory is the ST elevation in? All of them?",
+   "Look just before each QRS, and then at aVR."
+  ],
+  "explanation": "Widespread concave ST elevation across several coronary territories (I, II, aVF, V2–V6), PR-segment depression, and the mirror image in aVR: ST depression with PR elevation. No reciprocal ST depression elsewhere. Sinus tachycardia is common, and pain that eases on leaning forward fits.",
+  "features": [
+   "Diffuse concave ST elevation, not confined to one territory",
+   "PR depression (II, V4–V6)",
+   "aVR: ST depression with PR elevation",
+   "No reciprocal change except aVR and V1"
+  ],
+  "pearl": "PR elevation in aVR is the quiet tell of pericarditis. An ST/T ratio over 0.25 in V6 favours pericarditis over early repolarisation.",
+  "seed": "2026-11-07"
+ },
+ {
+  "date": "2027-02-18",
+  "number": 43,
+  "difficulty": "Genius",
+  "vignette": "A 19-year-old man with palpitations is pale and clammy. HR about 190, BP 94/58.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "af",
+    "rate": 185,
+    "f": 0.03
+   },
+   "preset": "wpw"
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V2",
+      "V3",
+      "V4"
+     ],
+     "label": "wide, varying",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "rr"
+   ]
+  },
+  "answer": "Pre-excited atrial fibrillation (AF with WPW)",
+  "options": [
+   "Pre-excited atrial fibrillation (AF with WPW)",
+   "Ventricular tachycardia",
+   "Atrial fibrillation with rapid ventricular response",
+   "Torsades de pointes",
+   "Supraventricular tachycardia (AVNRT)",
+   "Atrial flutter with 2:1 block"
+  ],
+  "hints": [
+   "Is it regular? Is it narrow?",
+   "Fast, irregular and broad: the impulses are taking a shortcut that bypasses the AV node."
+  ],
+  "explanation": "A very fast, irregularly irregular, broad-complex tachycardia (about 190/min) with slurred delta-wave upstrokes: atrial fibrillation conducting down an accessory pathway in Wolff-Parkinson-White syndrome.",
+  "features": [
+   "Irregularly irregular",
+   "Broad QRS with delta waves",
+   "Very fast rate (can exceed 250/min)"
+  ],
+  "pearl": "Never give AV-nodal blockers (adenosine, verapamil, diltiazem, beta blockers, digoxin) in pre-excited AF: they can push it into VF. If unstable, synchronised DC cardioversion; if stable, procainamide or flecainide, then ablation.",
+  "seed": "x-preaf"
+ },
+ {
+  "date": "2027-02-21",
+  "number": 44,
+  "difficulty": "Medium",
+  "vignette": "A 74-year-old woman reports brief light-headed spells. This strip catches one.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72,
+    "pr": 160,
+    "pause": {
+     "at": 1.7,
+     "len": 3.1
+    }
+   }
+  },
+  "highlight": {
+   "marks": [
+    "pause",
+    "p"
+   ]
+  },
+  "answer": "Sinus pause (sinus arrest)",
+  "options": [
+   "Sinus pause (sinus arrest)",
+   "Second-degree AV block, Mobitz II",
+   "Complete heart block",
+   "Blocked atrial ectopic",
+   "Sinus arrhythmia",
+   "Atrial fibrillation"
+  ],
+  "hints": [
+   "During the gap, is there a P wave that failed to conduct?",
+   "No P wave at all, and the gap isn't a multiple of the normal P-P."
+  ],
+  "explanation": "Normal sinus beats, then a gap of about 3 seconds with no P wave and no QRS, then sinus rhythm resumes. There is no non-conducted P wave, so this is not AV block: the sinus node itself paused. Recurrent symptomatic pauses point to sick sinus syndrome (sinus node dysfunction), common in older people.",
+  "features": [
+   "Sudden pause of about 3 s",
+   "No P wave during the pause",
+   "Pause not an exact multiple of the P-P interval"
+  ],
+  "pearl": "Pause an exact multiple of P-P: sinoatrial exit block. Not a multiple: sinus arrest. A P wave hiding in the preceding T: blocked PAC, the commonest cause of a pause.",
+  "seed": "2026-11-26"
+ },
+ {
+  "date": "2027-02-23",
+  "number": 45,
+  "difficulty": "Hard",
+  "vignette": "A 77-year-old man with Parkinson's disease has a routine ECG before a hip operation. He is chatting comfortably. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72
+   },
+   "tremor": 0.13
+  },
+  "highlight": {
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "Tremor artefact (sinus rhythm)",
+  "options": [
+   "Tremor artefact (sinus rhythm)",
+   "Atrial flutter with variable block",
+   "Atrial fibrillation",
+   "Ventricular fibrillation",
+   "Multifocal atrial tachycardia",
+   "Torsades de pointes"
+  ],
+  "hints": [
+   "Look past the fuzzy baseline: are the QRS complexes regular?",
+   "The patient is talking to you, and the wobble is about 5–6 per second."
+  ],
+  "explanation": "Regular, normal QRS complexes at about 72/min hidden in a busy, jittery baseline. The underlying rhythm is sinus: the baseline noise is tremor artefact, not an arrhythmia.",
+  "features": [
+   "Regular QRS complexes at a normal rate",
+   "Fast, irregular baseline wobble",
+   "Comfortable, well patient"
+  ],
+  "pearl": "Treat the patient, not the monitor. Parkinsonian tremor, shivering and patient movement can mimic flutter, AF or even VF. Ask the patient to relax and repeat the trace.",
+  "seed": "x-tremor"
+ },
+ {
+  "date": "2027-02-25",
+  "number": 46,
+  "difficulty": "Genius",
+  "vignette": "A slim 55-year-old man with no lung or heart disease has an ECG before surgery. Echo was normal.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 68
+   },
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       0.1,
+       5
+      ],
+      [
+       40,
+       0.25,
+       8
+      ],
+      [
+       64,
+       -0.58,
+       9
+      ]
+     ],
+     "t": 0.12
+    },
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.08,
+       5
+      ],
+      [
+       42,
+       1.3,
+       9.5
+      ],
+      [
+       70,
+       -0.1,
+       8
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "aVL"
+     ],
+     "label": "rS",
+     "tone": 1
+    },
+    {
+     "leads": [
+      "III",
+      "aVF"
+     ],
+     "label": "qR",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Left posterior fascicular block",
+  "options": [
+   "Left posterior fascicular block",
+   "Left anterior fascicular block",
+   "Right ventricular hypertrophy",
+   "Pulmonary embolism (right heart strain)",
+   "Dextrocardia",
+   "Right bundle branch block"
+  ],
+  "hints": [
+   "Lead I is mostly negative and lead III tall: which way is the axis?",
+   "The QRS is narrow and the echo shows no right ventricular cause."
+  ],
+  "explanation": "Narrow QRS with right axis deviation: rS in I and aVL and qR in II, III and aVF. With no right ventricular hypertrophy, lung disease or other cause, this is left posterior fascicular block.",
+  "features": [
+   "Right axis deviation (about +110°)",
+   "rS in I and aVL",
+   "qR in III and aVF, narrow QRS"
+  ],
+  "pearl": "LPFB is a diagnosis of exclusion: rule out RVH, PE, lateral MI and lead misplacement first. It's much rarer than LAFB because the posterior fascicle is thick and has a double blood supply.",
+  "seed": "x-lpfb"
+ },
+ {
+  "date": "2027-02-28",
+  "number": 47,
+  "difficulty": "Medium",
+  "vignette": "A 70-year-old woman sees a new GP and brings her old letters: she had a heart attack in 2019. No symptoms today.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 66
+   },
+   "tweaks": {
+    "II": {
+     "qrs": [
+      [
+       18,
+       -0.36,
+       9
+      ],
+      [
+       48,
+       0.55,
+       9.5
+      ],
+      [
+       72,
+       -0.08,
+       8
+      ]
+     ],
+     "t": 0.22
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "III",
+      "aVF"
+     ],
+     "label": "Q waves",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Old inferior myocardial infarction",
+  "options": [
+   "Old inferior myocardial infarction",
+   "Inferior STEMI",
+   "Left anterior fascicular block",
+   "Wolff-Parkinson-White pattern",
+   "Normal sinus rhythm",
+   "Posterior STEMI"
+  ],
+  "hints": [
+   "Look at the start of the QRS in II, III and aVF.",
+   "The ST segments are flat: this isn't happening now."
+  ],
+  "explanation": "Pathological Q waves in II, III and aVF with isoelectric ST segments and upright T waves: an old (established) inferior myocardial infarction.",
+  "features": [
+   "Pathological Q waves in II, III, aVF",
+   "Flat ST segments",
+   "No acute changes"
+  ],
+  "pearl": "Pathological Q waves are over 40 ms wide or over 25% of the R-wave height, in two contiguous leads. A small isolated Q in lead III alone can be normal.",
+  "seed": "x-oldinf"
+ },
+ {
+  "date": "2027-03-02",
+  "number": 48,
+  "difficulty": "Hard",
+  "vignette": "A 54-year-old Aboriginal man presents to a remote clinic in the Northern Territory with an hour of crushing central chest pain.",
+  "ecg": {
+   "layout": "12",
+   "preset": "anteriorSTEMI",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 88
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3",
+      "V4"
+     ],
+     "label": "ST elevation"
+    },
+    {
+     "leads": [
+      "III",
+      "aVF"
+     ],
+     "label": "reciprocal",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Anterior STEMI",
+  "options": [
+   "Anterior STEMI",
+   "Acute pericarditis",
+   "Left bundle branch block",
+   "Benign early repolarisation",
+   "Wellens syndrome",
+   "Hyperkalaemia"
+  ],
+  "hints": [
+   "Which leads, and which artery supplies them?",
+   "Convex ST elevation V1–V4, lost R waves, and inferior reciprocal depression."
+  ],
+  "explanation": "ST elevation from V1 to V5 (maximal in V2–V3) with hyperacute T waves and loss of R waves, plus ST elevation in I and aVL and reciprocal depression in III and aVF: an anterolateral STEMI from a proximal left anterior descending (LAD) occlusion. Aboriginal and Torres Strait Islander people carry a higher burden of coronary disease and present younger, so chest pain at 54 gets taken seriously.",
+  "features": [
+   "ST elevation V1–V5, maximal V2–V3",
+   "Loss of R waves in V2–V3",
+   "ST elevation in I and aVL",
+   "Reciprocal ST depression in III and aVF"
+  ],
+  "pearl": "ST elevation in aVL with inferior ST depression points to a proximal LAD occlusion, so a bigger territory is at risk.",
+  "seed": "2026-11-14"
+ },
+ {
+  "date": "2027-03-04",
+  "number": 49,
+  "difficulty": "Genius",
+  "vignette": "An 82-year-old with a pacemaker fitted for heart block, now with occasional dizziness.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "paced",
+    "mode": "vvi",
+    "rate": 60,
+    "native": 74,
+    "poff": 0.45
+   }
+  },
+  "highlight": {
+   "marks": [
+    "spike"
+   ]
+  },
+  "answer": "Pacemaker undersensing",
+  "options": [
+   "Pacemaker undersensing",
+   "Pacemaker failure to capture",
+   "Ventricular paced rhythm",
+   "Dual-chamber paced rhythm",
+   "Sinus rhythm with ventricular couplets",
+   "Accelerated idioventricular rhythm"
+  ],
+  "hints": [
+   "Do the pacing spikes respect the patient’s own beats?",
+   "Spikes keep firing on schedule, straight through native complexes and T waves."
+  ],
+  "explanation": "The patient’s own sinus beats are present, yet pacing spikes fire at a fixed rate regardless, some landing just after native QRS complexes or on T waves (where they cannot capture) and some capturing with broad paced beats. The pacemaker is failing to sense intrinsic activity: undersensing.",
+  "features": [
+   "Native beats present",
+   "Spikes at a fixed rate, ignoring native beats",
+   "Some spikes fall on T waves"
+  ],
+  "pearl": "Undersensing can drop a spike on the T wave (R-on-T). Causes include lead displacement, small intrinsic signals and battery depletion: arrange a device check.",
+  "seed": "arx-n19"
+ },
+ {
+  "date": "2027-03-07",
+  "number": 50,
+  "difficulty": "Medium",
+  "vignette": "A 55-year-old with 30 minutes of central chest pain radiating to the left arm.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 92
+   },
+   "preset": "anteriorSTEMI",
+   "tweaks": {
+    "I": {
+     "st": 0.2,
+     "t": 0.36
+    },
+    "II": {
+     "st": -0.04,
+     "t": 0.18
+    },
+    "V5": {
+     "st": 0.26,
+     "t": 0.48
+    },
+    "V6": {
+     "st": 0.2,
+     "t": 0.38
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+     ],
+     "label": "ST elevation"
+    },
+    {
+     "leads": [
+      "I",
+      "aVL"
+     ],
+     "label": "ST elevation"
+    },
+    {
+     "leads": [
+      "III",
+      "aVF"
+     ],
+     "label": "reciprocal",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Anterolateral STEMI",
+  "options": [
+   "Anterolateral STEMI",
+   "Anterior STEMI",
+   "Lateral STEMI",
+   "Acute pericarditis",
+   "Benign early repolarisation",
+   "Left ventricular aneurysm"
+  ],
+  "hints": [
+   "Map the ST elevation: which leads?",
+   "ST elevation V2–V6 plus I and aVL, with reciprocal ST depression inferiorly."
+  ],
+  "explanation": "ST elevation across the anterior (V2–V4) and lateral (V5–V6, I, aVL) leads with reciprocal ST depression in III and aVF: an anterolateral STEMI, typically a proximal left anterior descending artery occlusion.",
+  "features": [
+   "ST elevation V2–V6",
+   "ST elevation I and aVL",
+   "Reciprocal inferior ST depression"
+  ],
+  "pearl": "Reciprocal change argues strongly against pericarditis. This is a proximal LAD until proven otherwise: straight to the cath lab.",
+  "seed": "arx-n14"
+ },
+ {
+  "date": "2027-03-09",
+  "number": 51,
+  "difficulty": "Hard",
+  "vignette": "A 63-year-old in the coronary care unit after an anterior heart attack. The monitor alarms.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 82,
+    "coupling": 0.36,
+    "ectopics": [
+     {
+      "n": 5,
+      "type": "pvc"
+     }
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic"
+   ]
+  },
+  "answer": "R-on-T ventricular ectopic",
+  "options": [
+   "R-on-T ventricular ectopic",
+   "Ventricular fibrillation",
+   "Torsades de pointes",
+   "Long QT syndrome",
+   "Sinus rhythm with atrial ectopics",
+   "Ventricular bigeminy"
+  ],
+  "hints": [
+   "Look at exactly where the early beat lands.",
+   "The PVC fires on top of the preceding T wave: the vulnerable period."
+  ],
+  "explanation": "A premature ventricular complex with a very short coupling interval, landing on the peak of the preceding T wave. During this vulnerable period of repolarisation, a PVC can trigger ventricular tachycardia or fibrillation, especially in acute ischaemia or with a long QT.",
+  "features": [
+   "Very short coupling interval",
+   "PVC lands on the T wave",
+   "Underlying sinus rhythm"
+  ],
+  "pearl": "R-on-T beats in acute ischaemia or long QT can tip into VT or VF: keep potassium and magnesium high-normal and treat the ischaemia.",
+  "seed": "arx-n05"
+ },
+ {
+  "date": "2027-03-11",
+  "number": 52,
+  "difficulty": "Genius",
+  "vignette": "A 67-year-old man had a large anterior heart attack six months ago. Now breathless with ankle swelling; no chest pain today. Troponin normal.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 74
+   },
+   "tweaks": {
+    "V1": {
+     "qrs": [
+      [
+       30,
+       -0.9,
+       12
+      ]
+     ],
+     "st": 0.14,
+     "t": 0.1
+    },
+    "V2": {
+     "qrs": [
+      [
+       30,
+       -1.3,
+       12
+      ]
+     ],
+     "st": 0.2,
+     "t": 0.15
+    },
+    "V3": {
+     "qrs": [
+      [
+       32,
+       -1.0,
+       12
+      ]
+     ],
+     "st": 0.22,
+     "t": 0.18
+    },
+    "V4": {
+     "qrs": [
+      [
+       14,
+       -0.3,
+       7
+      ],
+      [
+       44,
+       0.4,
+       10
+      ],
+      [
+       70,
+       -0.2,
+       8
+      ]
+     ],
+     "st": 0.12,
+     "t": 0.15
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3",
+      "V4"
+     ],
+     "label": "QS + ST up",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Left ventricular aneurysm",
+  "options": [
+   "Left ventricular aneurysm",
+   "Anterior STEMI",
+   "Benign early repolarisation",
+   "Brugada pattern (type 1)",
+   "Hyperacute T waves (early anterior STEMI)",
+   "Left bundle branch block"
+  ],
+  "hints": [
+   "Q waves have already formed, and the T waves are small.",
+   "The ST elevation hasn't settled months after the infarct."
+  ],
+  "explanation": "Deep QS waves in V1–V3 and a Q in V4 with persistent ST elevation and small T waves, months after an anterior MI, with no new pain and a normal troponin: left ventricular aneurysm.",
+  "features": [
+   "QS complexes V1–V3",
+   "Persistent ST elevation with small T waves",
+   "Months after an MI, troponin normal"
+  ],
+  "pearl": "Persistent ST elevation after an old MI suggests an aneurysm. Small T waves relative to the QRS favour aneurysm; big T waves favour acute STEMI. Echo confirms it. Watch for heart failure, thrombus and VT.",
+  "seed": "x-lvan"
+ },
+ {
+  "date": "2027-03-14",
+  "number": 53,
+  "difficulty": "Medium",
+  "vignette": "An 84-year-old man on digoxin and a beta blocker for atrial fibrillation feels tired and light-headed. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "af",
+    "rate": 44,
+    "f": 0.05
+   }
+  },
+  "highlight": {
+   "marks": [
+    "f",
+    "rr"
+   ]
+  },
+  "answer": "Atrial fibrillation with slow ventricular response",
+  "options": [
+   "Atrial fibrillation with slow ventricular response",
+   "Sinus bradycardia",
+   "Complete heart block",
+   "Junctional escape rhythm",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Sinus pause (sinus arrest)"
+  ],
+  "hints": [
+   "Are there any P waves?",
+   "The gaps are irregular and long. Think about his medicines."
+  ],
+  "explanation": "No P waves, an irregular baseline and an irregularly irregular ventricular rate of about 45/min: atrial fibrillation with a slow ventricular response, likely from too much rate-slowing medicine.",
+  "features": [
+   "No P waves",
+   "Irregularly irregular",
+   "Slow ventricular rate (under 60/min)"
+  ],
+  "pearl": "Slow AF in an older person on rate-control drugs: check digoxin levels, kidney function and potassium. Regular slow beats in AF suggest complete heart block with an escape rhythm.",
+  "seed": "x-afslow"
+ },
+ {
+  "date": "2027-03-16",
+  "number": 54,
+  "difficulty": "Hard",
+  "vignette": "A 57-year-old woman who had rheumatic fever as a child in Fiji is breathless on exertion. An echo shows a narrowed mitral valve.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 78
+   },
+   "tweaks": {
+    "II": {
+     "p": [
+      [
+       34,
+       0.14,
+       13
+      ],
+      [
+       92,
+       0.14,
+       13
+      ]
+     ]
+    },
+    "I": {
+     "p": [
+      [
+       34,
+       0.07,
+       13
+      ],
+      [
+       92,
+       0.07,
+       13
+      ]
+     ]
+    },
+    "V1": {
+     "p": [
+      [
+       34,
+       0.06,
+       11
+      ],
+      [
+       88,
+       -0.18,
+       20
+      ]
+     ]
+    }
+   },
+   "pr": 200
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II"
+     ],
+     "label": "notched P",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "V1"
+     ],
+     "label": "deep terminal P",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "Left atrial enlargement (P mitrale)",
+  "options": [
+   "Left atrial enlargement (P mitrale)",
+   "Right atrial enlargement (P pulmonale)",
+   "Atrial flutter with 4:1 block",
+   "First-degree AV block",
+   "Ectopic atrial rhythm",
+   "Normal sinus rhythm"
+  ],
+  "hints": [
+   "The QRS and T are fine. Zoom in on the P waves.",
+   "Broad and double-humped in II, with a big negative tail in V1."
+  ],
+  "explanation": "Sinus rhythm with broad (over 120 ms), notched, double-humped P waves in lead II and a deep, wide negative terminal P wave in V1: left atrial enlargement (P mitrale), here from rheumatic mitral stenosis.",
+  "features": [
+   "Broad, notched P wave in II (over 120 ms)",
+   "Deep negative terminal P in V1",
+   "Sinus rhythm"
+  ],
+  "pearl": "Rheumatic heart disease is still common in many low- and middle-income countries and in Aboriginal and Torres Strait Islander and Pacific Islander communities. Mitral stenosis enlarges the left atrium, which often leads to AF.",
+  "seed": "x-pmit"
+ },
+ {
+  "date": "2027-03-18",
+  "number": 55,
+  "difficulty": "Genius",
+  "vignette": "A 61-year-old woman with breast cancer has bone pain, constipation and confusion. ECG:",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72
+   },
+   "qtc": 0.31
+  },
+  "highlight": {
+   "marks": [
+    "qt"
+   ],
+   "boxes": []
+  },
+  "answer": "Hypercalcaemia (short QT)",
+  "options": [
+   "Hypercalcaemia (short QT)",
+   "Hypocalcaemia",
+   "Hyperkalaemia",
+   "Digoxin effect",
+   "Long QT syndrome",
+   "Normal sinus rhythm"
+  ],
+  "hints": [
+   "Measure from the start of the QRS to the end of the T wave.",
+   "The ST segment has almost disappeared. Think bones, stones, groans and moans."
+  ],
+  "explanation": "Sinus rhythm with a short QT interval: the T wave starts almost straight after the QRS, with very little ST segment. In this story (cancer, bone pain, constipation, confusion) that means hypercalcaemia.",
+  "features": [
+   "Short QT (QTc about 310 ms)",
+   "T wave starts right after the QRS",
+   "Otherwise normal"
+  ],
+  "pearl": "High calcium shortens the QT and low calcium lengthens it (by stretching the ST segment). Malignancy and primary hyperparathyroidism cause most hypercalcaemia.",
+  "seed": "x-hica"
+ },
+ {
+  "date": "2027-03-21",
+  "number": 56,
+  "difficulty": "Easy",
+  "vignette": "A 48-year-old woman notices 'skipped beats' after her third coffee of the morning.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 76,
+    "bigeminy": "pvc"
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic"
+   ]
+  },
+  "answer": "Ventricular bigeminy",
+  "options": [
+   "Ventricular bigeminy",
+   "Atrial bigeminy",
+   "Atrial fibrillation",
+   "Second-degree AV block, Mobitz II",
+   "Ventricular tachycardia",
+   "Sinus arrhythmia"
+  ],
+  "hints": [
+   "Look at every second beat: early, broad, and no P wave in front.",
+   "Broad complex with a T wave pointing the opposite way, then a pause."
+  ],
+  "explanation": "Every second beat is a premature, broad, bizarre QRS with no P wave before it and a T wave pointing the opposite way, followed by a full compensatory pause: ventricular bigeminy. In a structurally normal heart it is usually benign. Caffeine, alcohol, stress, low potassium or magnesium, and structural heart disease are the usual suspects.",
+  "features": [
+   "Alternating sinus beat and PVC",
+   "PVC: early, broad (about 150 ms), no P wave",
+   "Discordant T wave and full compensatory pause"
+  ],
+  "pearl": "Full compensatory pause: the sinus beat after a PVC lands exactly two cycles after the one before it, because the sinus node never noticed the PVC.",
+  "seed": "2026-11-10"
+ },
+ {
+  "date": "2027-03-23",
+  "number": 57,
+  "difficulty": "Hard",
+  "vignette": "A 68-year-old who had a heart attack 10 years ago, here for a driver’s licence medical.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70
+   },
+   "tweaks": {
+    "V1": {
+     "qrs": [
+      [
+       30,
+       -0.9,
+       12
+      ]
+     ],
+     "t": 0.1
+    },
+    "V2": {
+     "qrs": [
+      [
+       30,
+       -1.25,
+       12
+      ]
+     ],
+     "t": 0.06,
+     "st": 0.02
+    },
+    "V3": {
+     "qrs": [
+      [
+       30,
+       -1.0,
+       12
+      ]
+     ],
+     "t": -0.08,
+     "st": 0.0
+    },
+    "V4": {
+     "qrs": [
+      [
+       16,
+       -0.4,
+       8
+      ],
+      [
+       44,
+       0.5,
+       10
+      ],
+      [
+       70,
+       -0.2,
+       8
+      ]
+     ],
+     "t": 0.12
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "label": "QS",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Old anterior myocardial infarction",
+  "options": [
+   "Old anterior myocardial infarction",
+   "Left ventricular aneurysm",
+   "Anterior STEMI",
+   "Left bundle branch block",
+   "Left ventricular hypertrophy with strain",
+   "Precordial lead misplacement (V1–V2 too high)"
+  ],
+  "hints": [
+   "Follow the R wave from V1 across to V4.",
+   "QS complexes in V1–V3, a small R in V4, and no ST elevation."
+  ],
+  "explanation": "Loss of R waves with QS complexes in V1–V3 and poor R-wave progression, a narrow QRS and no ST elevation: an old (established) anterior myocardial infarction. Persistent ST elevation would instead suggest a left ventricular aneurysm.",
+  "features": [
+   "QS complexes V1–V3",
+   "Poor R-wave progression",
+   "No ST elevation"
+  ],
+  "pearl": "Old anterior Q waves plus ST elevation that never settles suggests a left ventricular aneurysm: ask for an echo.",
+  "seed": "arx-n12"
+ },
+ {
+  "date": "2027-03-25",
+  "number": 58,
+  "difficulty": "Genius",
+  "vignette": "A 49-year-old man collapses in a gym. A bystander attaches an AED and the screen shows:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "vt",
+    "rate": 280,
+    "arate": 1
+   }
+  },
+  "highlight": {
+   "marks": []
+  },
+  "answer": "Ventricular flutter",
+  "options": [
+   "Ventricular flutter",
+   "Ventricular fibrillation",
+   "Torsades de pointes",
+   "Atrial flutter with 2:1 block",
+   "Supraventricular tachycardia (AVNRT)",
+   "Sinus tachycardia"
+  ],
+  "hints": [
+   "You can't separate the QRS from the T wave.",
+   "Regular, very fast, sine-wave-like."
+  ],
+  "explanation": "A very rapid (about 280/min), regular, sine-wave-like wide-complex rhythm where QRS and T waves merge: ventricular flutter, which usually degenerates into VF.",
+  "features": [
+   "Regular, about 280/min",
+   "No separate QRS and T",
+   "Sine-wave appearance"
+  ],
+  "pearl": "Ventricular flutter is treated like VF: it's shockable and pulseless. Torsades twists around the baseline; VF is chaotic with no regular pattern.",
+  "seed": "x-vflut"
+ },
+ {
+  "date": "2027-03-28",
+  "number": 59,
+  "difficulty": "Easy",
+  "vignette": "A 31-year-old wheelchair basketballer in the national Paralympic squad has a routine pre-season ECG. She feels great.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 46,
+    "pr": 170
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "rr"
+   ]
+  },
+  "answer": "Sinus bradycardia",
+  "options": [
+   "Sinus bradycardia",
+   "Junctional rhythm",
+   "Complete heart block",
+   "Second-degree AV block, Mobitz II",
+   "First-degree AV block",
+   "Sinus arrest"
+  ],
+  "hints": [
+   "Count the big squares between beats. What's the rate?",
+   "Is there a normal P wave before every QRS?"
+  ],
+  "explanation": "A regular rhythm at about 46/min with a normal P wave before every QRS and a normal PR interval: sinus bradycardia. In trained athletes it is usually physiological, from high vagal tone and a big stroke volume. Other causes include beta blockers, hypothyroidism, sleep, raised intracranial pressure and sinus node disease.",
+  "features": [
+   "Rate about 46/min (under 60)",
+   "Normal P before every QRS; PR about 170 ms",
+   "Regular, narrow QRS"
+  ],
+  "pearl": "Rate shortcut: 300 ÷ number of big squares between R waves. About six and a half big squares here, so roughly 46/min.",
+  "seed": "2026-11-02"
+ },
+ {
+  "date": "2027-03-30",
+  "number": 60,
+  "difficulty": "Hard",
+  "vignette": "A 41-year-old woman with pulmonary arterial hypertension is increasingly breathless on exertion.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 88
+   },
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       0.1,
+       5
+      ],
+      [
+       40,
+       0.28,
+       8
+      ],
+      [
+       66,
+       -0.55,
+       9
+      ]
+     ],
+     "t": 0.08
+    },
+    "II": {
+     "p": [
+      [
+       48,
+       0.27,
+       13
+      ]
+     ],
+     "qrs": [
+      [
+       14,
+       -0.06,
+       5
+      ],
+      [
+       42,
+       1.25,
+       9.5
+      ],
+      [
+       70,
+       -0.1,
+       8
+      ]
+     ],
+     "t": 0.15
+    },
+    "V1": {
+     "qrs": [
+      [
+       22,
+       0.95,
+       9
+      ],
+      [
+       56,
+       -0.25,
+       9
+      ]
+     ],
+     "st": -0.07,
+     "t": -0.32
+    },
+    "V2": {
+     "qrs": [
+      [
+       24,
+       0.8,
+       9
+      ],
+      [
+       58,
+       -0.55,
+       10
+      ]
+     ],
+     "st": -0.05,
+     "t": -0.22
+    },
+    "V5": {
+     "qrs": [
+      [
+       14,
+       -0.03,
+       5
+      ],
+      [
+       40,
+       0.6,
+       10
+      ],
+      [
+       70,
+       -0.7,
+       9
+      ]
+     ]
+    },
+    "V6": {
+     "qrs": [
+      [
+       40,
+       0.45,
+       10
+      ],
+      [
+       70,
+       -0.62,
+       9
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "tall R, T inv",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "I"
+     ],
+     "label": "RAD",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Right ventricular hypertrophy",
+  "options": [
+   "Right ventricular hypertrophy",
+   "Posterior STEMI",
+   "Right bundle branch block",
+   "Wolff-Parkinson-White pattern",
+   "Left posterior fascicular block",
+   "Pulmonary embolism (right heart strain)"
+  ],
+  "hints": [
+   "V1 has a dominant R wave. What can do that?",
+   "Right axis, tall R and T inversion in V1–V2, peaked P in II."
+  ],
+  "explanation": "Right axis deviation, a dominant R wave in V1 with ST depression and T inversion in V1–V2 (right ventricular strain), deep S waves in V5–V6 and a tall peaked P wave in lead II: right ventricular hypertrophy with right atrial enlargement.",
+  "features": [
+   "Right axis deviation",
+   "Dominant R in V1 with strain pattern",
+   "Deep S in V5–V6, P pulmonale"
+  ],
+  "pearl": "Causes of a dominant R in V1: RVH, RBBB, posterior MI, WPW (type A), dextrocardia, HCM and normal in young children. The clinical story usually separates them.",
+  "seed": "x-rvh"
+ },
+ {
+  "date": "2027-04-01",
+  "number": 61,
+  "difficulty": "Genius",
+  "vignette": "A healthy 4-year-old girl has an ECG before a minor operation. She is well and her heart sounds are normal.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 108
+   },
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       0.06,
+       5
+      ],
+      [
+       40,
+       0.45,
+       8
+      ],
+      [
+       64,
+       -0.32,
+       9
+      ]
+     ]
+    },
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       5
+      ],
+      [
+       42,
+       1.2,
+       9.5
+      ],
+      [
+       70,
+       -0.1,
+       8
+      ]
+     ]
+    },
+    "V1": {
+     "qrs": [
+      [
+       22,
+       0.85,
+       9
+      ],
+      [
+       56,
+       -0.5,
+       10
+      ]
+     ],
+     "t": -0.25
+    },
+    "V2": {
+     "qrs": [
+      [
+       24,
+       0.85,
+       9
+      ],
+      [
+       58,
+       -0.9,
+       11
+      ]
+     ],
+     "t": -0.2
+    },
+    "V3": {
+     "t": -0.12
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "label": "T inv",
+     "tone": 1
+    },
+    {
+     "leads": [
+      "V1"
+     ],
+     "label": "tall R",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Normal ECG for age (child)",
+  "options": [
+   "Normal ECG for age (child)",
+   "Right ventricular hypertrophy",
+   "Pulmonary embolism (right heart strain)",
+   "Wellens syndrome",
+   "Arrhythmogenic right ventricular cardiomyopathy",
+   "Left posterior fascicular block"
+  ],
+  "hints": [
+   "Remember the patient's age before you call anything abnormal.",
+   "In young children, the right ventricle still dominates."
+  ],
+  "explanation": "A rate of about 110/min, a rightward axis, a dominant R wave in V1 and T-wave inversion in V1–V3. In an adult these would be worrying; in a healthy 4-year-old they are all normal for age.",
+  "features": [
+   "Faster normal heart rate for age",
+   "Right axis and dominant R in V1",
+   "T inversion V1–V3 (the 'juvenile T-wave pattern')"
+  ],
+  "pearl": "Right-sided dominance fades through childhood. T inversion in V1–V3 can persist into adolescence and is still normal in some young adults, especially people of African descent.",
+  "seed": "x-paeds"
+ },
+ {
+  "date": "2027-04-04",
+  "number": 62,
+  "difficulty": "Easy",
+  "vignette": "An 84-year-old woman with a pacemaker attends her routine device check. She feels well.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "paced",
+    "rate": 70,
+    "av": 160
+   }
+  },
+  "highlight": {
+   "marks": [
+    "spike"
+   ]
+  },
+  "answer": "Dual-chamber paced rhythm",
+  "options": [
+   "Dual-chamber paced rhythm",
+   "Left bundle branch block",
+   "Ventricular tachycardia",
+   "Complete heart block",
+   "Atrial flutter with variable block",
+   "Accelerated idioventricular rhythm"
+  ],
+  "hints": [
+   "Look for very sharp, thin vertical lines.",
+   "Two spikes per beat: one before the P wave, one before a broad QRS."
+  ],
+  "explanation": "Sharp pacing spikes come before both the P waves (atrial pacing) and the broad QRS complexes (ventricular pacing) at a steady 70/min: dual-chamber pacing. Pacing from the right ventricle gives a broad, LBBB-like QRS with discordant T waves, so it is neither LBBB nor VT.",
+  "features": [
+   "Atrial spike, then a P wave",
+   "Ventricular spike, then a broad QRS",
+   "Regular at the programmed rate, about 70/min"
+  ],
+  "pearl": "Right ventricular apical pacing gives an LBBB-like QRS with a superior axis, so the QRS is negative in II, III and aVF.",
+  "seed": "2026-11-23"
+ },
+ {
+  "date": "2027-04-06",
+  "number": 63,
+  "difficulty": "Hard",
+  "vignette": "A 58-year-old smoker with crushing chest pain and sweating for 40 minutes.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 84
+   },
+   "preset": "inferiorSTEMI",
+   "tweaks": {
+    "V1": {
+     "st": -0.28,
+     "t": 0.26,
+     "qrs": [
+      [
+       24,
+       0.6,
+       9
+      ],
+      [
+       56,
+       -0.4,
+       10
+      ]
+     ]
+    },
+    "V2": {
+     "st": -0.42,
+     "t": 0.34,
+     "qrs": [
+      [
+       30,
+       1.1,
+       10
+      ],
+      [
+       60,
+       -0.4,
+       9
+      ]
+     ]
+    },
+    "V3": {
+     "st": -0.3,
+     "t": 0.3
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "III",
+      "aVF"
+     ],
+     "label": "ST elevation"
+    },
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "label": "ST depression, tall R",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Inferoposterior STEMI",
+  "options": [
+   "Inferoposterior STEMI",
+   "Inferior STEMI",
+   "Posterior STEMI",
+   "Lateral STEMI",
+   "Acute pericarditis",
+   "Right bundle branch block"
+  ],
+  "hints": [
+   "Inferior leads first, then look at V1–V3.",
+   "ST elevation in II, III and aVF, plus ST depression with tall R waves in V1–V3."
+  ],
+  "explanation": "ST elevation in the inferior leads (II, III, aVF) with reciprocal change in I and aVL, plus horizontal ST depression and tall R waves in V1–V3 (the mirror image of posterior ST elevation): an inferoposterior STEMI, usually from a right coronary or circumflex occlusion.",
+  "features": [
+   "ST elevation II, III, aVF",
+   "ST depression and tall R in V1–V3",
+   "Reciprocal change in aVL"
+  ],
+  "pearl": "Record V7–V9: ST elevation of 0.5 mm or more there confirms posterior involvement.",
+  "seed": "arx-n13"
+ },
+ {
+  "date": "2027-04-08",
+  "number": 64,
+  "difficulty": "Genius",
+  "vignette": "A 19-year-old footballer felt faint during a sprint. His father died suddenly at 40.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 68
+   },
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       -0.55,
+       4
+      ],
+      [
+       40,
+       1.3,
+       9
+      ],
+      [
+       68,
+       -0.1,
+       8
+      ]
+     ]
+    },
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.5,
+       4
+      ],
+      [
+       42,
+       1.3,
+       9.5
+      ],
+      [
+       70,
+       -0.1,
+       8
+      ]
+     ]
+    },
+    "V2": {
+     "qrs": [
+      [
+       22,
+       0.3,
+       7.5
+      ],
+      [
+       54,
+       -2.5,
+       12.5
+      ]
+     ]
+    },
+    "V5": {
+     "qrs": [
+      [
+       14,
+       -0.7,
+       4
+      ],
+      [
+       40,
+       2.4,
+       10
+      ],
+      [
+       70,
+       -0.2,
+       8
+      ]
+     ],
+     "st": -0.05,
+     "t": 0.2
+    },
+    "V6": {
+     "qrs": [
+      [
+       14,
+       -0.65,
+       4
+      ],
+      [
+       42,
+       2.0,
+       10
+      ],
+      [
+       72,
+       -0.1,
+       8
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "aVL",
+      "V5",
+      "V6"
+     ],
+     "label": "deep narrow Q",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "II",
+      "III",
+      "aVF"
+     ],
+     "label": "deep narrow Q",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Hypertrophic cardiomyopathy",
+  "options": [
+   "Hypertrophic cardiomyopathy",
+   "Old inferior myocardial infarction",
+   "Left ventricular hypertrophy with strain",
+   "Athlete’s heart (normal training changes)",
+   "Apical hypertrophic cardiomyopathy",
+   "Wolff-Parkinson-White pattern"
+  ],
+  "hints": [
+   "Look at the Q waves: wide or narrow?",
+   "Deep, narrow ‘dagger’ Q waves in the lateral and inferior leads, with tall voltages."
+  ],
+  "explanation": "Deep but narrow (‘dagger-like’) Q waves in the lateral and inferior leads with tall QRS voltages, in a young athlete with exertional presyncope and a family history of sudden death: hypertrophic cardiomyopathy with asymmetric septal hypertrophy. Infarct Q waves are broad.",
+  "features": [
+   "Deep, narrow Q waves (lateral, inferior)",
+   "Tall QRS voltages",
+   "Young, exertional symptoms, family history"
+  ],
+  "pearl": "Stop competitive sport until assessed, and screen first-degree relatives with an ECG and echo.",
+  "seed": "arx-n24"
+ },
+ {
+  "date": "2027-04-11",
+  "number": 65,
+  "difficulty": "Medium",
+  "vignette": "A 45-year-old on methadone, recently started on erythromycin, felt faint in the shower.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 64
+   },
+   "qtc": 0.56
+  },
+  "highlight": {
+   "marks": [
+    "qt"
+   ]
+  },
+  "answer": "Drug-induced long QT",
+  "options": [
+   "Drug-induced long QT",
+   "Hypocalcaemia (long QT)",
+   "Hypokalaemia",
+   "Long QT syndrome",
+   "Hypothermia (Osborn J waves)",
+   "Wellens syndrome"
+  ],
+  "hints": [
+   "Measure from the start of the QRS to the end of the T.",
+   "QTc around 560 ms with a normal QRS, in someone on two QT-prolonging drugs."
+  ],
+  "explanation": "A markedly prolonged QT interval (QTc about 560 ms) with otherwise normal complexes, in a patient taking methadone plus a macrolide antibiotic: acquired, drug-induced long QT. Congenital long QT syndrome is less likely given the clear new trigger.",
+  "features": [
+   "QTc ~560 ms",
+   "Normal QRS",
+   "Two QT-prolonging drugs"
+  ],
+  "pearl": "QTc over 500 ms raises the risk of torsades: stop the offending drugs and keep potassium and magnesium high-normal.",
+  "seed": "arx-n22"
+ },
+ {
+  "date": "2027-04-13",
+  "number": 66,
+  "difficulty": "Hard",
+  "vignette": "A 23-year-old woman has had episodes of sudden fast palpitations since her teens. This ECG is between episodes.",
+  "ecg": {
+   "layout": "12",
+   "preset": "wpw",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 74
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "V2",
+      "V3",
+      "V4"
+     ],
+     "label": "delta wave"
+    },
+    {
+     "leads": [
+      "III"
+     ],
+     "label": "pseudo-Q",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "pr"
+   ]
+  },
+  "answer": "Wolff-Parkinson-White pattern",
+  "options": [
+   "Wolff-Parkinson-White pattern",
+   "Left bundle branch block",
+   "Right bundle branch block",
+   "Old inferior MI",
+   "Left ventricular hypertrophy",
+   "First-degree AV block"
+  ],
+  "hints": [
+   "Measure the PR interval. Short or long?",
+   "Look at the very start of the QRS: a slurred, ramp-like upstroke."
+  ],
+  "explanation": "A short PR (under 120 ms), a slurred delta wave at the start of a broad QRS, and secondary ST-T changes: ventricular pre-excitation through an accessory pathway, the Wolff-Parkinson-White pattern. With symptomatic tachycardias it becomes WPW syndrome. A dominant R in V1 suggests a left-sided pathway, and negative delta waves in III can mimic inferior Q waves.",
+  "features": [
+   "PR about 100 ms (short)",
+   "Delta wave: slurred QRS upstroke",
+   "Broad QRS (about 130 ms)",
+   "Dominant R in V1; pseudo-Q in III"
+  ],
+  "pearl": "AF in WPW looks like an irregular, very fast broad-complex tachycardia. It is dangerous because the accessory pathway has no 'speed limit' like the AV node.",
+  "seed": "2026-11-20"
+ },
+ {
+  "date": "2027-04-15",
+  "number": 67,
+  "difficulty": "Genius",
+  "vignette": "A 23-year-old woman, a keen distance runner, fainted during a race. Her uncle died suddenly at 30.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 66
+   },
+   "tweaks": {
+    "V1": {
+     "qrs": [
+      [
+       20,
+       0.2,
+       6.5
+      ],
+      [
+       50,
+       -1.0,
+       12
+      ],
+      [
+       108,
+       0.13,
+       4
+      ]
+     ],
+     "qd": 116,
+     "t": -0.32
+    },
+    "V2": {
+     "qrs": [
+      [
+       22,
+       0.4,
+       7.5
+      ],
+      [
+       54,
+       -1.45,
+       12.5
+      ],
+      [
+       110,
+       0.11,
+       4
+      ]
+     ],
+     "qd": 116,
+     "t": -0.36
+    },
+    "V3": {
+     "t": -0.25
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "epsilon wave",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "V3"
+     ],
+     "label": "T inv",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Arrhythmogenic right ventricular cardiomyopathy",
+  "options": [
+   "Arrhythmogenic right ventricular cardiomyopathy",
+   "Brugada pattern (type 1)",
+   "Right bundle branch block",
+   "Wellens syndrome",
+   "Benign early repolarisation",
+   "Pulmonary embolism (right heart strain)"
+  ],
+  "hints": [
+   "Look closely just after the QRS in V1 and V2.",
+   "T inversion beyond V1 in an adult, exercise-related syncope, and a family history of sudden death."
+  ],
+  "explanation": "T-wave inversion in V1–V3 and a small notch at the very end of the QRS in V1–V2 (an epsilon wave), in a young athlete with exertional syncope and a family history of sudden death: arrhythmogenic right ventricular cardiomyopathy (ARVC).",
+  "features": [
+   "T inversion V1–V3 (adult)",
+   "Epsilon wave after the QRS in V1–V2",
+   "Exertional syncope, family history"
+  ],
+  "pearl": "ARVC is a leading cause of sudden cardiac death in young athletes, and endurance exercise speeds it up. Refer urgently: cardiac MRI, Holter, genetic testing and family screening.",
+  "seed": "x-arvc"
+ },
+ {
+  "date": "2027-04-18",
+  "number": 68,
+  "difficulty": "Medium",
+  "vignette": "A 66-year-old woman develops chest tightness on a treadmill exercise test at minute 6. HR 120.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 120
+   },
+   "tweaks": {
+    "II": {
+     "st": -0.14,
+     "t": 0.12
+    },
+    "V4": {
+     "st": -0.22,
+     "t": 0.12,
+     "ts": [
+      60,
+      40
+     ]
+    },
+    "V5": {
+     "st": -0.24,
+     "t": 0.1,
+     "ts": [
+      60,
+      40
+     ]
+    },
+    "V6": {
+     "st": -0.2,
+     "t": 0.08
+    },
+    "I": {
+     "st": -0.08
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V4",
+      "V5",
+      "V6",
+      "II"
+     ],
+     "label": "flat ST down",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Exercise-induced ischaemia (horizontal ST depression)",
+  "options": [
+   "Exercise-induced ischaemia (horizontal ST depression)",
+   "Digoxin effect",
+   "Posterior STEMI",
+   "Left ventricular hypertrophy with strain",
+   "Sinus tachycardia",
+   "ST elevation in aVR with widespread ST depression"
+  ],
+  "hints": [
+   "Look at the shape of the ST depression: sloping or flat?",
+   "Flat ST depression of 2 mm with chest tightness on exertion."
+  ],
+  "explanation": "Sinus tachycardia with horizontal (flat) ST depression of about 2 mm in the lateral and inferior leads, appearing with chest tightness during exercise: a positive exercise test for ischaemia.",
+  "features": [
+   "Horizontal or downsloping ST depression",
+   "1 mm or more, 80 ms after the J point",
+   "Appears with exertional symptoms"
+  ],
+  "pearl": "Horizontal or downsloping ST depression is more specific for ischaemia than upsloping. Women have more false-positive exercise ECGs, so imaging-based testing is often preferred.",
+  "seed": "x-isch"
+ },
+ {
+  "date": "2027-04-20",
+  "number": 69,
+  "difficulty": "Hard",
+  "vignette": "A 19-year-old woman fainted the moment her alarm clock went off this morning. Her brother died suddenly and unexpectedly at 24.",
+  "ecg": {
+   "layout": "12",
+   "preset": "longqt",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 60
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "V2",
+      "V3",
+      "V4"
+     ],
+     "label": "long QT"
+    }
+   ],
+   "marks": [
+    "qt"
+   ]
+  },
+  "answer": "Long QT syndrome",
+  "options": [
+   "Long QT syndrome",
+   "Hypokalaemia",
+   "Hypocalcaemia",
+   "Wellens syndrome",
+   "Hyperkalaemia",
+   "Normal ECG"
+  ],
+  "hints": [
+   "Measure from the start of the QRS to the end of the T wave.",
+   "The T wave ends well past halfway to the next QRS, and it's notched."
+  ],
+  "explanation": "QTc about 590 ms (normal is under about 460 ms in women and 450 ms in men), with broad, notched T waves. Syncope triggered by a sudden noise plus a family history of sudden death fits congenital long QT syndrome, classically type 2 (notched T waves, startle or auditory triggers). It predisposes to torsades de pointes.",
+  "features": [
+   "QT about 590 ms at 60/min (QTc about 590 ms)",
+   "T wave ends beyond the R-R midpoint",
+   "Broad, notched (bifid) T waves"
+  ],
+  "pearl": "Triggers by type: LQT1 exercise and swimming, LQT2 sudden noise or emotion, LQT3 rest and sleep.",
+  "seed": "2026-11-21"
+ },
+ {
+  "date": "2027-04-22",
+  "number": 70,
+  "difficulty": "Genius",
+  "vignette": "A fit 19-year-old man fainted while swimming. His father died suddenly at 34.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 68
+   },
+   "qtc": 0.3
+  },
+  "highlight": {
+   "marks": [
+    "qt"
+   ]
+  },
+  "answer": "Short QT syndrome",
+  "options": [
+   "Short QT syndrome",
+   "Hypercalcaemia (short QT)",
+   "Normal sinus rhythm",
+   "Benign early repolarisation",
+   "Long QT syndrome",
+   "Digoxin effect"
+  ],
+  "hints": [
+   "Everything looks normal at first glance. Measure from the start of the QRS to the end of the T.",
+   "Calcium is normal and there's a family history of sudden death."
+  ],
+  "explanation": "Sinus rhythm with a very short QT (about 300 ms) and tall, peaked T waves starting almost straight after the QRS. With normal calcium, syncope and a family history of sudden death, this suggests congenital short QT syndrome.",
+  "features": [
+   "QTc about 300 ms",
+   "Tall, narrow T waves right after the QRS",
+   "Syncope, family history of sudden death"
+  ],
+  "pearl": "Short QT syndrome is a rare inherited channelopathy causing AF, VF and sudden death. Rule out hypercalcaemia, hyperkalaemia and digoxin first, then refer to a cardiac genetics service.",
+  "seed": "x-sqts"
+ },
+ {
+  "date": "2027-04-25",
+  "number": 71,
+  "difficulty": "Easy",
+  "vignette": "A 33-year-old woman, 20 weeks pregnant, has an ECG for occasional palpitations. This trace was recorded during one.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 84,
+    "pr": 160
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "pr"
+   ]
+  },
+  "answer": "Normal sinus rhythm",
+  "options": [
+   "Normal sinus rhythm",
+   "Sinus tachycardia",
+   "First-degree AV block",
+   "Atrial fibrillation",
+   "Sinus arrhythmia",
+   "Atrial flutter with 2:1 block"
+  ],
+  "hints": [
+   "Rate, rhythm, P waves, PR, QRS. Tick them off one by one.",
+   "Sometimes the answer is reassuringly boring."
+  ],
+  "explanation": "Rate about 84/min, regular, an upright P wave before every QRS, PR about 160 ms, narrow QRS, normal ST-T: normal sinus rhythm. Resting heart rate rises by 10–20 beats/min in pregnancy and palpitations are common. A normal ECG captured during palpitations is reassuring.",
+  "features": [
+   "Rate 60–100 (about 84/min)",
+   "Regular, with a P wave before every QRS",
+   "Normal PR and QRS"
+  ],
+  "pearl": "Read every ECG the same way: rate, rhythm, axis, intervals, morphology. A system beats a hunch.",
+  "seed": "2026-11-30"
+ },
+ {
+  "date": "2027-04-27",
+  "number": 72,
+  "difficulty": "Hard",
+  "vignette": "A 77-year-old found drowsy and grey at home. Blood pressure 70/40.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "vt",
+    "rate": 34,
+    "noP": true,
+    "qm": "esc"
+   }
+  },
+  "highlight": {
+   "marks": [
+    "qrs",
+    "rr"
+   ]
+  },
+  "answer": "Ventricular escape rhythm",
+  "options": [
+   "Ventricular escape rhythm",
+   "Accelerated idioventricular rhythm",
+   "Junctional escape rhythm",
+   "Complete heart block",
+   "Ventricular tachycardia",
+   "P-wave asystole (ventricular standstill)"
+  ],
+  "hints": [
+   "Note the rate and width, then hunt for P waves.",
+   "Broad complexes at about 35/min with no atrial activity at all."
+  ],
+  "explanation": "Slow (about 35/min), regular, broad QRS complexes with no P waves anywhere: the atria and AV junction have failed and a ventricular pacemaker has taken over. This is a ventricular (idioventricular) escape rhythm. Accelerated idioventricular rhythm runs faster, 50–110/min.",
+  "features": [
+   "Rate 20–40/min",
+   "Broad QRS",
+   "No P waves"
+  ],
+  "pearl": "Never suppress a ventricular escape rhythm with antiarrhythmics: it is keeping the patient alive. Pace, and look for causes like hyperkalaemia or ischaemia.",
+  "seed": "arx-n10"
+ },
+ {
+  "date": "2027-04-29",
+  "number": 73,
+  "difficulty": "Genius",
+  "vignette": "A 71-year-old referred with ‘intermittent heart block’ and pauses on her smartwatch.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 78,
+    "ectopics": [
+     {
+      "n": 4,
+      "type": "bpac"
+     },
+     {
+      "n": 10,
+      "type": "bpac"
+     }
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "dropped"
+   ]
+  },
+  "answer": "Blocked (non-conducted) atrial ectopics",
+  "options": [
+   "Blocked (non-conducted) atrial ectopics",
+   "Second-degree AV block, Mobitz II",
+   "Sinus pause (sinus arrest)",
+   "Sinus node exit block",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Sinus arrhythmia"
+  ],
+  "hints": [
+   "Look hard at the T wave just before each pause.",
+   "An early P wave hides in the T wave, too soon to conduct. The P waves are not on time, so this isn’t Mobitz II."
+  ],
+  "explanation": "Each pause is preceded by a premature P wave deforming the preceding T wave. It arrives while the AV node is still refractory, so it does not conduct, and the sinus node resets. Because the blocked P wave is early (not on time), this is a blocked premature atrial complex, not Mobitz II.",
+  "features": [
+   "Pause after a deformed T wave",
+   "Hidden early P wave not conducted",
+   "Sinus P waves otherwise regular, PR constant"
+  ],
+  "pearl": "The commonest cause of an unexplained pause is a blocked PAC. Always search the preceding T wave for a hump.",
+  "seed": "arx-n04"
+ },
+ {
+  "date": "2027-05-02",
+  "number": 74,
+  "difficulty": "Medium",
+  "vignette": "A 79-year-old woman has had two blackouts this week, one while sitting watching TV.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "mobitz2",
+    "rate": 84,
+    "pr": 180,
+    "conduct": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "phase": 2
+   },
+   "preset": "rbbb",
+   "tweaks": {
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       5
+      ],
+      [
+       40,
+       0.9,
+       9.5
+      ],
+      [
+       100,
+       -0.38,
+       18
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "pr",
+    "dropped"
+   ]
+  },
+  "answer": "Second-degree AV block, Mobitz II",
+  "options": [
+   "Second-degree AV block, Mobitz II",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Complete heart block",
+   "First-degree AV block",
+   "Sinus arrest",
+   "Blocked atrial ectopics"
+  ],
+  "hints": [
+   "Compare the PR before and after the dropped beat.",
+   "The PR never changes. A P wave just suddenly fails to conduct."
+  ],
+  "explanation": "Regular P waves with a fixed PR interval, then a P wave suddenly fails to conduct (here 4:3). The broad QRS (bundle branch block) fits disease below the AV node. Mobitz II can progress to complete heart block without warning, which is why the blackouts matter.",
+  "features": [
+   "Regular P-P interval",
+   "Constant PR (about 180 ms) in conducted beats",
+   "Sudden non-conducted P wave; broad QRS"
+  ],
+  "pearl": "Mobitz I: PR stretches, then drops (usually the AV node, often benign). Mobitz II: PR fixed, then drops (usually below the node, high risk).",
+  "seed": "2026-11-05"
+ },
+ {
+  "date": "2027-05-04",
+  "number": 75,
+  "difficulty": "Hard",
+  "vignette": "A 22-year-old athlete has a screening ECG. He has no symptoms. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "mat",
+    "rate": 72
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "pr"
+   ]
+  },
+  "answer": "Wandering atrial pacemaker",
+  "options": [
+   "Wandering atrial pacemaker",
+   "Multifocal atrial tachycardia",
+   "Atrial fibrillation",
+   "Sinus arrhythmia",
+   "Sinus rhythm with atrial ectopics",
+   "Second-degree AV block, Mobitz I (Wenckebach)"
+  ],
+  "hints": [
+   "Every QRS has a P wave, but they don't all look the same.",
+   "The rate is under 100."
+  ],
+  "explanation": "A slightly irregular rhythm at about 70/min. Every QRS has a P wave, but the P waves vary in shape (at least three different shapes) with varying PR intervals: wandering atrial pacemaker.",
+  "features": [
+   "Rate under 100/min",
+   "Three or more different P-wave shapes",
+   "Varying PR intervals"
+  ],
+  "pearl": "Same pattern, different rate: under 100/min it's wandering atrial pacemaker (often benign, e.g. in athletes); over 100/min it's multifocal atrial tachycardia (often severe lung disease).",
+  "seed": "x-waps"
+ },
+ {
+  "date": "2027-05-06",
+  "number": 76,
+  "difficulty": "Genius",
+  "vignette": "A 34-year-old woman, routine ECG before minor surgery. Feels perfectly well.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72
+   },
+   "tweaks": {
+    "V1": {
+     "p": [
+      [
+       50,
+       -0.08,
+       17
+      ]
+     ],
+     "qrs": [
+      [
+       20,
+       0.15,
+       6
+      ],
+      [
+       48,
+       -0.7,
+       10
+      ],
+      [
+       76,
+       0.25,
+       7
+      ]
+     ],
+     "t": -0.16
+    },
+    "V2": {
+     "p": [
+      [
+       50,
+       -0.05,
+       17
+      ]
+     ],
+     "qrs": [
+      [
+       22,
+       0.25,
+       7
+      ],
+      [
+       52,
+       -1.0,
+       11
+      ],
+      [
+       80,
+       0.2,
+       7
+      ]
+     ],
+     "t": -0.08
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "looks like aVR",
+     "tone": 1
+    },
+    {
+     "leads": [
+      "aVR"
+     ],
+     "label": "compare",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Precordial lead misplacement (V1–V2 too high)",
+  "options": [
+   "Precordial lead misplacement (V1–V2 too high)",
+   "Incomplete right bundle branch block",
+   "Brugada pattern (type 2)",
+   "Old anterior myocardial infarction",
+   "Wellens syndrome",
+   "Right ventricular hypertrophy"
+  ],
+  "hints": [
+   "Compare the P waves in V1–V2 with aVR.",
+   "Negative P waves, an rSr′ and T inversion in V1–V2: they look just like aVR."
+  ],
+  "explanation": "V1 and V2 show negative P waves, an rSr′ pattern and T-wave inversion, closely resembling aVR, in a well patient with an otherwise normal ECG. This is the classic signature of electrodes placed one or two intercostal spaces too high, not true conduction disease or ischaemia.",
+  "features": [
+   "Negative P waves in V1–V2",
+   "rSr′ with T inversion in V1–V2",
+   "V1 resembles aVR"
+  ],
+  "pearl": "If V1 looks like aVR (negative P, QRS and T), suspect high lead placement and repeat with V1–V2 in the 4th intercostal space.",
+  "seed": "arx-n18"
+ },
+ {
+  "date": "2027-05-09",
+  "number": 77,
+  "difficulty": "Easy",
+  "vignette": "A 52-year-old notices ‘skipped beats’ after his morning coffee. Otherwise well.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72,
+    "ectopics": [
+     {
+      "n": 3,
+      "type": "pvc"
+     },
+     {
+      "n": 9,
+      "type": "pvc"
+     }
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic"
+   ]
+  },
+  "answer": "Sinus rhythm with unifocal ventricular ectopics",
+  "options": [
+   "Sinus rhythm with unifocal ventricular ectopics",
+   "Sinus rhythm with atrial ectopics",
+   "Ventricular bigeminy",
+   "Sinus arrhythmia",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Atrial fibrillation"
+  ],
+  "hints": [
+   "Two beats arrive early and look nothing like the rest.",
+   "Wide, bizarre early beats with no P wave in front, each followed by a full compensatory pause."
+  ],
+  "explanation": "Sinus rhythm with two early, broad, bizarre complexes of identical shape, not preceded by P waves and followed by a full compensatory pause: unifocal premature ventricular complexes (PVCs).",
+  "features": [
+   "Early broad QRS, no preceding P wave",
+   "Same shape each time (one focus)",
+   "Full compensatory pause after each"
+  ],
+  "pearl": "Frequent PVCs (more than about 10% of beats) deserve an echo: a high burden can weaken the heart over time.",
+  "seed": "arx-n01"
+ },
+ {
+  "date": "2027-05-11",
+  "number": 78,
+  "difficulty": "Hard",
+  "vignette": "A 45-year-old man took an overdose of his blood pressure tablets (a calcium channel blocker) 3 hours ago. BP 76/40, glucose 14 mmol/L.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "junctional",
+    "rate": 38
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "rr"
+   ]
+  },
+  "answer": "Calcium channel blocker toxicity",
+  "options": [
+   "Calcium channel blocker toxicity",
+   "Beta blocker toxicity",
+   "Complete heart block",
+   "Hypothermia (Osborn J waves)",
+   "Digoxin toxicity",
+   "Sinus bradycardia"
+  ],
+  "hints": [
+   "The rhythm is slow and junctional. Now look at the blood sugar.",
+   "Severe bradycardia, low blood pressure and a high glucose."
+  ],
+  "explanation": "A slow junctional rhythm (about 38/min) with no P waves before the QRS, in a hypotensive patient after an overdose of a non-dihydropyridine calcium channel blocker. The high blood glucose is a clue: CCBs block insulin release.",
+  "features": [
+   "Junctional bradycardia",
+   "No P waves before the QRS",
+   "Shock and hyperglycaemia"
+  ],
+  "pearl": "In CCB toxicity, hyperglycaemia tracks severity; in beta-blocker toxicity, glucose is usually normal or low. Treatment includes IV calcium, high-dose insulin with glucose, and vasopressors. Call your poisons centre.",
+  "seed": "x-ccb"
+ },
+ {
+  "date": "2027-05-13",
+  "number": 79,
+  "difficulty": "Genius",
+  "vignette": "A 72-year-old man has occasional dizzy spells. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72,
+    "pause": {
+     "at": 4.0,
+     "len": 1.667
+    }
+   }
+  },
+  "highlight": {
+   "marks": [
+    "pause",
+    "rr"
+   ]
+  },
+  "answer": "Sinus node exit block",
+  "options": [
+   "Sinus node exit block",
+   "Sinus pause (sinus arrest)",
+   "Second-degree AV block, Mobitz II",
+   "Sinus arrhythmia",
+   "Atrial bigeminy",
+   "Second-degree AV block, 2:1"
+  ],
+  "hints": [
+   "Measure the pause and compare it with the normal gap between beats.",
+   "The pause is exactly two normal cycles, and there's no P wave in it."
+  ],
+  "explanation": "Sinus rhythm with a pause in which a whole P-QRS-T is missing; the pause is exactly twice the normal P-P interval. The sinus node fired on time but the impulse didn't leave it: sinoatrial (sinus node) exit block.",
+  "features": [
+   "Pause with no P wave",
+   "Pause exactly 2 x the P-P interval",
+   "Normal rhythm resumes on schedule"
+  ],
+  "pearl": "If the pause is an exact multiple of the P-P interval, think exit block; if it isn't, think sinus arrest. If a P wave is present but not followed by a QRS, it's AV block. Both sinus problems are part of sick sinus syndrome.",
+  "seed": "x-exitbl"
+ },
+ {
+  "date": "2027-05-16",
+  "number": 80,
+  "difficulty": "Medium",
+  "vignette": "A 29-year-old student feels her heart 'fluttering' after an all-nighter with energy drinks. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70,
+    "bigeminy": "pac"
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic",
+    "p"
+   ]
+  },
+  "answer": "Atrial bigeminy",
+  "options": [
+   "Atrial bigeminy",
+   "Ventricular bigeminy",
+   "Sinus arrhythmia",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Atrial fibrillation",
+   "Multifocal atrial tachycardia"
+  ],
+  "hints": [
+   "Every second beat comes early.",
+   "The early beats are narrow and have their own abnormal-looking P wave."
+  ],
+  "explanation": "Every second beat is a premature narrow QRS preceded by an abnormal (inverted) P wave: a premature atrial complex after each sinus beat, called atrial bigeminy.",
+  "features": [
+   "Alternating sinus beat and early beat",
+   "Early beats are narrow with an abnormal P wave",
+   "Grouped beating in pairs"
+  ],
+  "pearl": "Atrial ectopics are common and usually benign; caffeine, alcohol, nicotine, stress and sleep deprivation are classic triggers. Narrow early beats point to an atrial origin, wide ones to a ventricular origin.",
+  "seed": "x-abig"
+ },
+ {
+  "date": "2027-05-18",
+  "number": 81,
+  "difficulty": "Hard",
+  "vignette": "A 69-year-old with palpitations for a day. Pulse regular at 100.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "flutter",
+    "arate": 300,
+    "ratios": [
+     3
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "flutter"
+   ]
+  },
+  "answer": "Atrial flutter with 3:1 block",
+  "options": [
+   "Atrial flutter with 3:1 block",
+   "Atrial flutter with 2:1 block",
+   "Atrial flutter with 4:1 block",
+   "Atrial fibrillation",
+   "Focal atrial tachycardia",
+   "Sinus tachycardia"
+  ],
+  "hints": [
+   "Count the waves between each QRS.",
+   "Sawtooth waves at 300/min, every third one conducted: a ventricular rate of 100."
+  ],
+  "explanation": "Regular sawtooth flutter waves at about 300/min with three flutter waves for every QRS complex, giving a regular ventricular rate of about 100: atrial flutter with 3:1 AV conduction.",
+  "features": [
+   "Sawtooth flutter waves ~300/min",
+   "Three flutter waves per QRS",
+   "Regular ventricular rate ~100"
+  ],
+  "pearl": "Odd conduction ratios like 3:1 are less common than 2:1 or 4:1. Always count the waves rather than assume.",
+  "seed": "arx-n06"
+ },
+ {
+  "date": "2027-05-20",
+  "number": 82,
+  "difficulty": "Genius",
+  "vignette": "A 49-year-old woman has had 30 minutes of crushing chest pain that started while shovelling soil. She is still in pain.",
+  "ecg": {
+   "layout": "12",
+   "preset": "dewinter",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 86
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V2",
+      "V3",
+      "V4",
+      "V5"
+     ],
+     "label": "upsloping STD + tall T"
+    },
+    {
+     "leads": [
+      "aVR"
+     ],
+     "label": "ST up",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "de Winter T waves (STEMI equivalent)",
+  "options": [
+   "de Winter T waves (STEMI equivalent)",
+   "Hyperkalaemia",
+   "Wellens syndrome",
+   "Posterior STEMI",
+   "Anterior subendocardial ischaemia",
+   "Benign early repolarisation"
+  ],
+  "hints": [
+   "No ST elevation. Look closely at where the ST segment starts in V2–V4.",
+   "Upsloping ST depression at the J point into tall, symmetrical T waves, plus ST elevation in aVR."
+  ],
+  "explanation": "Upsloping ST depression of 1–3 mm at the J point in V2–V5, running into tall, symmetrical T waves, with slight ST elevation in aVR, in someone with ongoing chest pain. These de Winter T waves signal acute proximal LAD occlusion and are regarded as a STEMI equivalent, even with no ST elevation in the chest leads.",
+  "features": [
+   "Upsloping ST depression at the J point, V2–V5",
+   "Tall, symmetrical T waves",
+   "Mild ST elevation in aVR",
+   "Ongoing chest pain"
+  ],
+  "pearl": "Tall T waves plus upsloping ST depression plus pain: think de Winter. Wellens, by contrast, appears once the pain has gone.",
+  "seed": "2026-11-29"
+ },
+ {
+  "date": "2027-05-23",
+  "number": 83,
+  "difficulty": "Medium",
+  "vignette": "A 63-year-old man with heart failure has a routine monitor strip on the ward. Lead II:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 74,
+    "ectopics": [
+     {
+      "n": 3,
+      "type": "pvc"
+     },
+     {
+      "n": 4,
+      "type": "pvc"
+     },
+     {
+      "n": 10,
+      "type": "pvc"
+     },
+     {
+      "n": 11,
+      "type": "pvc"
+     }
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic"
+   ]
+  },
+  "answer": "Sinus rhythm with ventricular couplets",
+  "options": [
+   "Sinus rhythm with ventricular couplets",
+   "Ventricular bigeminy",
+   "Non-sustained ventricular tachycardia",
+   "Torsades de pointes",
+   "Sinus rhythm with atrial ectopics",
+   "Ventricular trigeminy"
+  ],
+  "hints": [
+   "The wide beats come in pairs.",
+   "Three or more in a row would be called something else."
+  ],
+  "explanation": "Sinus rhythm interrupted by pairs of consecutive wide, early ventricular complexes: ventricular couplets.",
+  "features": [
+   "Underlying sinus rhythm",
+   "Two PVCs back to back",
+   "No P wave before the wide beats"
+  ],
+  "pearl": "Two PVCs in a row is a couplet; three or more at over 100/min is non-sustained VT. In heart failure, check potassium and magnesium and review the medicines.",
+  "seed": "x-coup"
+ },
+ {
+  "date": "2027-05-25",
+  "number": 84,
+  "difficulty": "Hard",
+  "vignette": "A 22-year-old marathon runner for a pre-participation screen. Resting pulse 46, no symptoms.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 46
+   },
+   "pr": 210,
+   "tweaks": {
+    "V2": {
+     "qrs": [
+      [
+       22,
+       0.4,
+       7.5
+      ],
+      [
+       54,
+       -2.3,
+       12.5
+      ]
+     ],
+     "st": 0.12,
+     "t": 0.6
+    },
+    "V3": {
+     "st": 0.12,
+     "t": 0.6
+    },
+    "V4": {
+     "qrs": [
+      [
+       12,
+       -0.04,
+       5
+      ],
+      [
+       38,
+       2.1,
+       10
+      ],
+      [
+       68,
+       -0.5,
+       9
+      ]
+     ],
+     "st": 0.1,
+     "t": 0.55
+    },
+    "V5": {
+     "qrs": [
+      [
+       12,
+       -0.07,
+       5
+      ],
+      [
+       40,
+       2.6,
+       10
+      ],
+      [
+       70,
+       -0.25,
+       8
+      ]
+     ],
+     "st": 0.06,
+     "t": 0.45
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V2",
+      "V5"
+     ],
+     "label": "tall voltage"
+    },
+    {
+     "leads": [
+      "V3",
+      "V4"
+     ],
+     "label": "early repolarisation",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "pr",
+    "rr"
+   ]
+  },
+  "answer": "Athlete’s heart (normal training changes)",
+  "options": [
+   "Athlete’s heart (normal training changes)",
+   "Left ventricular hypertrophy with strain",
+   "Hypertrophic cardiomyopathy",
+   "Hypothyroidism (sinus bradycardia with low voltage)",
+   "Acute pericarditis",
+   "Anterior STEMI"
+  ],
+  "hints": [
+   "Put it in context: young, very fit, no symptoms.",
+   "Slow sinus rhythm, a slightly long PR, tall voltages and early repolarisation, but no T inversion or Q waves."
+  ],
+  "explanation": "Sinus bradycardia, mild first-degree AV block, isolated tall QRS voltages and early repolarisation (concave ST elevation with tall T waves) in an asymptomatic endurance athlete, with no T-wave inversion, ST depression or pathological Q waves: normal training-related changes (athlete’s heart).",
+  "features": [
+   "Sinus bradycardia, PR ~210 ms",
+   "Isolated tall voltages",
+   "Early repolarisation, no T inversion"
+  ],
+  "pearl": "Training changes are normal. Lateral T inversion, ST depression or pathological Q waves are not, and need imaging.",
+  "seed": "arx-n16"
+ },
+ {
+  "date": "2027-05-27",
+  "number": 85,
+  "difficulty": "Genius",
+  "vignette": "An 84-year-old on digoxin for AF, with nausea, yellow-tinged vision and new kidney injury.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "af",
+    "rate": 42,
+    "f": 0.08,
+    "regular": true
+   }
+  },
+  "highlight": {
+   "marks": [
+    "f",
+    "rr"
+   ]
+  },
+  "answer": "Atrial fibrillation with complete heart block (digoxin toxicity)",
+  "options": [
+   "Atrial fibrillation with complete heart block (digoxin toxicity)",
+   "Junctional escape rhythm",
+   "Atrial fibrillation with slow ventricular response",
+   "Sinus bradycardia",
+   "Atrial flutter with 4:1 block",
+   "Complete heart block"
+  ],
+  "hints": [
+   "Is the ventricular rhythm regular or irregular?",
+   "Fibrillation waves, yet a perfectly regular, slow, narrow rhythm."
+  ],
+  "explanation": "A chaotic fibrillatory baseline with no P waves, but the QRS complexes are slow (about 42/min), narrow and perfectly regular. In AF the ventricular rhythm should be irregular, so regularisation means the AV node is blocked and a junctional escape has taken over: classic digoxin toxicity.",
+  "features": [
+   "Fibrillatory baseline, no P waves",
+   "Regular slow narrow QRS",
+   "Regularised AF = AV block"
+  ],
+  "pearl": "Regularisation of AF is a classic clue to digoxin toxicity. Stop digoxin, check potassium and levels, and consider digoxin-specific antibody fragments.",
+  "seed": "arx-n08"
+ },
+ {
+  "date": "2027-05-30",
+  "number": 86,
+  "difficulty": "Medium",
+  "vignette": "A 66-year-old man with long-standing severe COPD has worsening breathlessness.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 92
+   },
+   "tweaks": {
+    "II": {
+     "p": [
+      [
+       48,
+       0.3,
+       13
+      ]
+     ]
+    },
+    "I": {
+     "p": [
+      [
+       48,
+       0.04,
+       13
+      ]
+     ]
+    },
+    "V1": {
+     "p": [
+      [
+       38,
+       0.17,
+       12
+      ],
+      [
+       72,
+       -0.03,
+       13
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "III",
+      "aVF"
+     ],
+     "label": "tall peaked P",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "Right atrial enlargement (P pulmonale)",
+  "options": [
+   "Right atrial enlargement (P pulmonale)",
+   "Left atrial enlargement (P mitrale)",
+   "Hyperkalaemia",
+   "Sinus tachycardia",
+   "Atrial flutter with 2:1 block",
+   "Normal sinus rhythm"
+  ],
+  "hints": [
+   "The QRS and T are fine. Look at the P waves.",
+   "Tall and pointed in the inferior leads."
+  ],
+  "explanation": "Sinus rhythm with tall, peaked P waves (over 2.5 mm) in II, III and aVF: right atrial enlargement (P pulmonale), from chronic lung disease and pulmonary hypertension.",
+  "features": [
+   "Tall, peaked P waves (over 2.5 mm) in II",
+   "Normal P duration",
+   "Sinus rhythm"
+  ],
+  "pearl": "Tall peaked P = right atrium (P pulmonale); broad notched P = left atrium (P mitrale). Peaked T waves, not P waves, are the hyperkalaemia sign.",
+  "seed": "x-ppul"
+ },
+ {
+  "date": "2027-06-01",
+  "number": 87,
+  "difficulty": "Hard",
+  "vignette": "A 61-year-old man, the day after heart valve surgery, feels his heart racing. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "junctional",
+    "rate": 124
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "qrs"
+   ]
+  },
+  "answer": "Junctional tachycardia",
+  "options": [
+   "Junctional tachycardia",
+   "Accelerated junctional rhythm",
+   "Sinus tachycardia",
+   "Supraventricular tachycardia (AVNRT)",
+   "Focal atrial tachycardia",
+   "Atrial flutter with 2:1 block"
+  ],
+  "hints": [
+   "Narrow and regular. Where are the P waves?",
+   "No P before the QRS, an inverted one just after, and a rate over 100."
+  ],
+  "explanation": "A regular narrow-complex rhythm at about 125/min with no P wave before the QRS and a retrograde P wave just after it: junctional tachycardia. It's common after cardiac surgery.",
+  "features": [
+   "Narrow QRS, regular, about 125/min",
+   "Retrograde P after the QRS",
+   "Gradual onset (automatic focus)"
+  ],
+  "pearl": "Junctional escape is 40–60/min, accelerated junctional rhythm 60–100/min and junctional tachycardia over 100/min. After cardiac surgery, think electrolytes, inotropes and inflammation; check for digoxin toxicity too.",
+  "seed": "x-jt"
+ },
+ {
+  "date": "2027-06-03",
+  "number": 88,
+  "difficulty": "Genius",
+  "vignette": "A fit 35-year-old woman has an ECG before surgery. She has no symptoms. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 64,
+    "pr": 128
+   },
+   "tweaks": {
+    "II": {
+     "p": [
+      [
+       50,
+       -0.12,
+       16
+      ]
+     ]
+    },
+    "I": {
+     "p": [
+      [
+       50,
+       0.06,
+       16
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "pr"
+   ]
+  },
+  "answer": "Ectopic atrial rhythm",
+  "options": [
+   "Ectopic atrial rhythm",
+   "Junctional escape rhythm",
+   "Normal sinus rhythm",
+   "Focal atrial tachycardia",
+   "Wandering atrial pacemaker",
+   "Accelerated junctional rhythm"
+  ],
+  "hints": [
+   "The rate is normal and every beat has a P wave.",
+   "But the P waves point the wrong way in lead II, with a shortish PR."
+  ],
+  "explanation": "A regular rhythm at about 64/min with a P wave before every QRS, but the P waves are inverted in lead II and the PR is short. The pacemaker is an ectopic focus low in the atrium: an ectopic (low) atrial rhythm.",
+  "features": [
+   "Normal rate, regular",
+   "Inverted P waves in lead II",
+   "Short PR, every P conducted"
+  ],
+  "pearl": "Ectopic atrial rhythm is usually benign in a healthy person. The same P-wave pattern at over 100/min would be focal atrial tachycardia; without P waves before the QRS, think junctional.",
+  "seed": "x-ear"
+ },
+ {
+  "date": "2027-06-06",
+  "number": 89,
+  "difficulty": "Medium",
+  "vignette": "A 69-year-old man on digoxin and a beta blocker feels tired. Pulse 48 and regular.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "junctional",
+    "rate": 48
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "Junctional escape rhythm",
+  "options": [
+   "Junctional escape rhythm",
+   "Sinus bradycardia",
+   "Complete heart block",
+   "Atrial fibrillation with slow ventricular response",
+   "Second-degree AV block (2:1)",
+   "Idioventricular rhythm"
+  ],
+  "hints": [
+   "Where is the P wave? Before the QRS, inside it, or after it?",
+   "Narrow QRS at 40–60/min with small inverted P waves just after it."
+  ],
+  "explanation": "A regular narrow-complex rhythm at about 48/min with no P wave before the QRS; small inverted (retrograde) P waves sit just after it. The AV junction has taken over as pacemaker, at its intrinsic rate of 40–60/min, because the sinus node has slowed, here most likely from the drugs.",
+  "features": [
+   "Rate about 48/min, regular",
+   "Narrow QRS",
+   "No P before the QRS; retrograde inverted P just after"
+  ],
+  "pearl": "Escape rates: sinus 60–100, junction 40–60, ventricle 20–40. Narrow at 40–60 is junctional; broad at 20–40 is ventricular.",
+  "seed": "2026-11-12"
+ },
+ {
+  "date": "2027-06-08",
+  "number": 90,
+  "difficulty": "Hard",
+  "vignette": "A 27-year-old woman is drowsy after an overdose of her antidepressant tablets, taken an hour ago. HR 126.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 126
+   },
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       -0.05,
+       7
+      ],
+      [
+       46,
+       0.7,
+       13
+      ],
+      [
+       96,
+       -0.55,
+       17
+      ]
+     ],
+     "qd": 140
+    },
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.07,
+       7
+      ],
+      [
+       46,
+       0.9,
+       13
+      ],
+      [
+       96,
+       -0.5,
+       17
+      ]
+     ],
+     "qd": 140
+    },
+    "V1": {
+     "qrs": [
+      [
+       20,
+       0.2,
+       8
+      ],
+      [
+       60,
+       -1.1,
+       16
+      ],
+      [
+       108,
+       0.25,
+       12
+      ]
+     ],
+     "qd": 140
+    },
+    "V5": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       7
+      ],
+      [
+       46,
+       1.3,
+       13
+      ],
+      [
+       96,
+       -0.45,
+       16
+      ]
+     ],
+     "qd": 140
+    },
+    "V6": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       7
+      ],
+      [
+       46,
+       1.05,
+       13
+      ],
+      [
+       96,
+       -0.4,
+       16
+      ]
+     ],
+     "qd": 140
+    }
+   },
+   "qtc": 0.48
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "aVR"
+     ],
+     "label": "terminal R",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "Tricyclic antidepressant toxicity",
+  "options": [
+   "Tricyclic antidepressant toxicity",
+   "Brugada pattern (type 1)",
+   "Right bundle branch block",
+   "Sinus tachycardia",
+   "Hyperkalaemia",
+   "Wolff-Parkinson-White pattern"
+  ],
+  "hints": [
+   "The QRS is wide. Check aVR carefully.",
+   "Sodium channel blockade from her tablets."
+  ],
+  "explanation": "Sinus tachycardia with a widened QRS (about 140 ms), a tall terminal R wave in aVR and a deep terminal S in I: sodium channel blockade from tricyclic antidepressant overdose.",
+  "features": [
+   "Sinus tachycardia",
+   "QRS over 100 ms",
+   "Terminal R wave in aVR over 3 mm"
+  ],
+  "pearl": "A QRS over 100 ms predicts seizures and over 160 ms predicts ventricular arrhythmias. The antidote for sodium channel blockade is IV sodium bicarbonate. Call your poisons centre.",
+  "seed": "x-tca"
+ },
+ {
+  "date": "2027-06-10",
+  "number": 91,
+  "difficulty": "Genius",
+  "vignette": "A 58-year-old man has had heavy chest pain and sweating for 45 minutes.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 88
+   },
+   "tweaks": {
+    "I": {
+     "st": 0.18,
+     "t": 0.36
+    },
+    "II": {
+     "st": -0.12,
+     "t": 0.15
+    },
+    "V2": {
+     "st": 0.2,
+     "t": 0.6
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "aVL",
+      "V2"
+     ],
+     "label": "ST up",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "III"
+     ],
+     "label": "ST down",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "High lateral STEMI ('South African flag' sign)",
+  "options": [
+   "High lateral STEMI ('South African flag' sign)",
+   "Anterior STEMI",
+   "Inferior STEMI",
+   "Acute pericarditis",
+   "Benign early repolarisation",
+   "Left anterior fascicular block"
+  ],
+  "hints": [
+   "The ST elevation skips leads. Which ones?",
+   "Picture the 12-lead as a flag: I, aVL and V2 up, III down."
+  ],
+  "explanation": "ST elevation in I, aVL and V2 with reciprocal ST depression in III (and aVF): a high lateral STEMI, usually from the first diagonal branch. On the standard layout the pattern looks like the South African flag.",
+  "features": [
+   "ST elevation in I, aVL and V2",
+   "Reciprocal ST depression in III",
+   "Spares V3–V6"
+  ],
+  "pearl": "High lateral STEMIs are easily missed because the ST elevation in aVL is small. Reciprocal ST depression in III is often the most obvious clue, so always check where the mirror image is.",
+  "seed": "x-saflag"
+ },
+ {
+  "date": "2027-06-13",
+  "number": 92,
+  "difficulty": "Easy",
+  "vignette": "A 38-year-old woman notices occasional 'thuds' in her chest when lying in bed at night.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 74,
+    "ectopics": [
+     {
+      "n": 4,
+      "type": "pac"
+     },
+     {
+      "n": 10,
+      "type": "pac"
+     }
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic"
+   ]
+  },
+  "answer": "Sinus rhythm with atrial ectopics",
+  "options": [
+   "Sinus rhythm with atrial ectopics",
+   "Ventricular ectopics",
+   "Atrial fibrillation",
+   "Second-degree AV block, Mobitz I",
+   "Sinus arrhythmia",
+   "Second-degree AV block, Mobitz II"
+  ],
+  "hints": [
+   "Find the early beats. Is their QRS narrow or broad?",
+   "Early narrow beats with an odd-looking P wave in front."
+  ],
+  "explanation": "Sinus rhythm interrupted by early beats with a differently shaped (here inverted) P wave and a normal narrow QRS, followed by a pause that is not fully compensatory because the ectopic resets the sinus node. Premature atrial complexes are very common and usually harmless; caffeine, alcohol, stress and poor sleep are classic triggers.",
+  "features": [
+   "Early beat with an abnormal P wave",
+   "Narrow QRS, same shape as the sinus beats",
+   "Non-compensatory pause (sinus node reset)"
+  ],
+  "pearl": "PVC: broad, no P wave, full compensatory pause. PAC: narrow, odd P wave, non-compensatory pause.",
+  "seed": "2026-11-24"
+ },
+ {
+  "date": "2027-06-15",
+  "number": 93,
+  "difficulty": "Hard",
+  "vignette": "A 58-year-old woman has a routine ECG for a new job. She is well, with no symptoms.",
+  "ecg": {
+   "layout": "12",
+   "preset": "rbbb",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 72
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "rSR′"
+    },
+    {
+     "leads": [
+      "I",
+      "V5",
+      "V6"
+     ],
+     "label": "slurred S",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "Right bundle branch block",
+  "options": [
+   "Right bundle branch block",
+   "Left bundle branch block",
+   "Wolff-Parkinson-White pattern",
+   "Brugada pattern (type 1)",
+   "Posterior MI",
+   "Left anterior fascicular block"
+  ],
+  "hints": [
+   "Check the QRS width first. Then look at the shape in V1.",
+   "'Rabbit ears' rSR′ in V1, broad slurred S in I and V6."
+  ],
+  "explanation": "QRS of 120 ms or more (here about 140) with an rSR′ 'M' in V1–V2, wide slurred S waves in I, aVL and V5–V6, and secondary T inversion in V1–V2. The right ventricle depolarises late, adding a terminal rightward wave. RBBB can be a normal finding, or reflect right heart strain (such as PE), ischaemia or congenital heart disease (such as an ASD).",
+  "features": [
+   "QRS about 140 ms",
+   "rSR′ in V1–V2",
+   "Wide slurred S in I, aVL, V5–V6",
+   "Secondary T inversion in V1–V2"
+  ],
+  "pearl": "Unlike LBBB, RBBB doesn't hide a STEMI: the start of the QRS is normal, so ST elevation stays readable.",
+  "seed": "2026-11-13"
+ },
+ {
+  "date": "2027-06-17",
+  "number": 94,
+  "difficulty": "Genius",
+  "vignette": "A 52-year-old woman had a sudden 'worst ever' headache two hours ago and is now drowsy. Troponin is normal.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 54
+   },
+   "tweaks": {
+    "I": {
+     "t": -0.38,
+     "ts": [
+      85,
+      70
+     ]
+    },
+    "II": {
+     "t": -0.5,
+     "ts": [
+      85,
+      70
+     ]
+    },
+    "V2": {
+     "t": -0.7,
+     "ts": [
+      90,
+      75
+     ]
+    },
+    "V3": {
+     "t": -1.0,
+     "ts": [
+      90,
+      75
+     ]
+    },
+    "V4": {
+     "t": -1.05,
+     "ts": [
+      90,
+      75
+     ]
+    },
+    "V5": {
+     "t": -0.8,
+     "ts": [
+      90,
+      75
+     ]
+    },
+    "V6": {
+     "t": -0.55,
+     "ts": [
+      85,
+      70
+     ]
+    }
+   },
+   "qtc": 0.58
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V3",
+      "V4",
+      "V5"
+     ],
+     "label": "giant T inv",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "qt"
+   ]
+  },
+  "answer": "Cerebral T waves (subarachnoid haemorrhage)",
+  "options": [
+   "Cerebral T waves (subarachnoid haemorrhage)",
+   "Wellens syndrome",
+   "Apical hypertrophic cardiomyopathy",
+   "Long QT syndrome",
+   "Anterior STEMI",
+   "Hypokalaemia"
+  ],
+  "hints": [
+   "Huge, wide T inversion and a very long QT. Now reread the story.",
+   "The heart is fine. The problem is in the head."
+  ],
+  "explanation": "Widespread giant, broad, inverted T waves with marked QT prolongation and a slowish rate, in a patient with a thunderclap headache and normal troponin: 'cerebral T waves' from a subarachnoid haemorrhage.",
+  "features": [
+   "Giant, deep, broad T inversion",
+   "Marked QT prolongation",
+   "Thunderclap headache, normal troponin"
+  ],
+  "pearl": "Raised intracranial pressure and subarachnoid haemorrhage can produce dramatic ECG changes from a surge of catecholamines. Don't send this patient to the cath lab: get a CT head.",
+  "seed": "x-cerebT"
+ },
+ {
+  "date": "2027-06-20",
+  "number": 95,
+  "difficulty": "Easy",
+  "vignette": "A 71-year-old woman has had palpitations and breathlessness since this morning. BP 118/70. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "af",
+    "rate": 148,
+    "f": 0.07
+   }
+  },
+  "highlight": {
+   "marks": [
+    "f",
+    "rr"
+   ]
+  },
+  "answer": "Atrial fibrillation with rapid ventricular response",
+  "options": [
+   "Atrial fibrillation with rapid ventricular response",
+   "Sinus tachycardia",
+   "Atrial flutter with 2:1 block",
+   "Supraventricular tachycardia (AVNRT)",
+   "Multifocal atrial tachycardia",
+   "Ventricular tachycardia"
+  ],
+  "hints": [
+   "Measure the gaps between beats. Are any two the same?",
+   "No P waves, just a wobbly baseline."
+  ],
+  "explanation": "An irregularly irregular narrow-complex tachycardia at about 150/min with no P waves and a chaotic, fibrillating baseline: atrial fibrillation with a rapid ventricular response.",
+  "features": [
+   "Irregularly irregular",
+   "No P waves, fibrillatory baseline",
+   "Ventricular rate about 150/min"
+  ],
+  "pearl": "Control the rate, look for the trigger (infection, alcohol, thyroid, ischaemia) and assess stroke risk with CHA2DS2-VA. A regular rate fixed at 150 suggests flutter instead.",
+  "seed": "x-afrvr"
+ },
+ {
+  "date": "2027-06-22",
+  "number": 96,
+  "difficulty": "Hard",
+  "vignette": "A 66-year-old with ischaemic cardiomyopathy, wearing a Holter monitor.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 76,
+    "ectopics": [
+     {
+      "n": 4,
+      "type": "pvc"
+     },
+     {
+      "n": 5,
+      "type": "pvc"
+     },
+     {
+      "n": 6,
+      "type": "pvc"
+     },
+     {
+      "n": 7,
+      "type": "pvc"
+     },
+     {
+      "n": 8,
+      "type": "pvc"
+     }
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic"
+   ]
+  },
+  "answer": "Non-sustained ventricular tachycardia",
+  "options": [
+   "Non-sustained ventricular tachycardia",
+   "Ventricular tachycardia",
+   "Sinus rhythm with ventricular couplets",
+   "Ventricular bigeminy",
+   "Supraventricular tachycardia (AVNRT)",
+   "Accelerated idioventricular rhythm"
+  ],
+  "hints": [
+   "How many broad beats in a row, and does it stop by itself?",
+   "A run of five broad beats faster than 100/min that ends on its own."
+  ],
+  "explanation": "A run of five consecutive broad ventricular complexes at a rate above 100/min that terminates spontaneously, with sinus rhythm either side: non-sustained ventricular tachycardia (three or more beats, lasting under 30 seconds).",
+  "features": [
+   "Run of ≥3 broad beats",
+   "Rate >100/min",
+   "Stops on its own, under 30 s"
+  ],
+  "pearl": "NSVT in someone with structural heart disease warrants an echo and cardiology review: it can be a marker of sudden death risk.",
+  "seed": "arx-n21"
+ },
+ {
+  "date": "2027-06-24",
+  "number": 97,
+  "difficulty": "Genius",
+  "vignette": "A 73-year-old with recurrent falls. No new medicines.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70
+   },
+   "preset": "rbbb",
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       0.08,
+       5
+      ],
+      [
+       36,
+       0.22,
+       7
+      ],
+      [
+       60,
+       -0.55,
+       10
+      ],
+      [
+       100,
+       -0.25,
+       14
+      ]
+     ],
+     "t": 0.15
+    },
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.1,
+       5
+      ],
+      [
+       42,
+       1.25,
+       9.5
+      ],
+      [
+       100,
+       -0.12,
+       14
+      ]
+     ],
+     "t": 0.3
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1"
+     ],
+     "label": "rSR′"
+    },
+    {
+     "leads": [
+      "I",
+      "aVL"
+     ],
+     "label": "rS (right axis)",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "III",
+      "aVF"
+     ],
+     "label": "qR",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "Bifascicular block (RBBB + LPFB)",
+  "options": [
+   "Bifascicular block (RBBB + LPFB)",
+   "Bifascicular block (RBBB + LAFB)",
+   "Right bundle branch block",
+   "Right ventricular hypertrophy",
+   "Left posterior fascicular block",
+   "Trifascicular block (RBBB + LAFB + first-degree AV block)"
+  ],
+  "hints": [
+   "RBBB in V1 first. Then check the axis.",
+   "An RBBB pattern plus right axis deviation: rS in I and aVL, qR in II, III and aVF."
+  ],
+  "explanation": "Right bundle branch block (broad QRS with rSR′ in V1) together with right axis deviation from an rS pattern in I and aVL and qR in the inferior leads, with no other reason for right axis: RBBB plus left posterior fascicular block, a bifascicular block.",
+  "features": [
+   "RBBB pattern",
+   "Right axis deviation",
+   "rS in I and aVL, qR in III and aVF"
+  ],
+  "pearl": "RBBB with LPFB is rarer than RBBB with LAFB and more often progresses to complete heart block, so falls or syncope need urgent assessment.",
+  "seed": "arx-n23"
+ },
+ {
+  "date": "2027-06-27",
+  "number": 98,
+  "difficulty": "Easy",
+  "vignette": "A 57-year-old man collapses at a footy club barbecue. Bystanders start CPR; compressions pause while the AED analyses the rhythm.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "vf",
+    "amp": 0.45
+   }
+  },
+  "highlight": {
+   "marks": []
+  },
+  "answer": "Ventricular fibrillation",
+  "options": [
+   "Ventricular fibrillation",
+   "Ventricular tachycardia",
+   "Torsades de pointes",
+   "Asystole",
+   "Atrial fibrillation",
+   "CPR artefact"
+  ],
+  "hints": [
+   "Can you find a single organised QRS complex?",
+   "Chaotic, irregular waves of changing size. No P, no QRS, no T."
+  ],
+  "explanation": "Chaotic, irregular deflections of varying size and shape with no identifiable P waves, QRS complexes or T waves: ventricular fibrillation. It is a shockable cardiac arrest rhythm, which is exactly why early bystander CPR and a nearby AED save lives.",
+  "features": [
+   "No identifiable QRS complexes",
+   "Chaotic, irregular waveform",
+   "Varying amplitude (coarse VF)"
+  ],
+  "pearl": "Coarse VF fades to fine VF, then asystole, over minutes. Survival drops by roughly 10% for every minute without CPR and defibrillation. Learn CPR.",
+  "seed": "2026-11-16"
+ },
+ {
+  "date": "2027-06-29",
+  "number": 99,
+  "difficulty": "Hard",
+  "vignette": "A 71-year-old with 50 pack-years of smoking, breathless on exertion, with a barrel chest.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 98
+   },
+   "volt": 0.5,
+   "tweaks": {
+    "II": {
+     "p": [
+      [
+       50,
+       0.3,
+       13
+      ]
+     ]
+    },
+    "I": {
+     "p": [
+      [
+       50,
+       0.05,
+       16
+      ]
+     ],
+     "qrs": [
+      [
+       16,
+       0.15,
+       6
+      ],
+      [
+       40,
+       0.2,
+       8
+      ],
+      [
+       62,
+       -0.35,
+       9
+      ]
+     ]
+    },
+    "V1": {
+     "qrs": [
+      [
+       20,
+       0.08,
+       6
+      ],
+      [
+       50,
+       -0.7,
+       12
+      ]
+     ]
+    },
+    "V2": {
+     "qrs": [
+      [
+       22,
+       0.12,
+       7
+      ],
+      [
+       54,
+       -0.9,
+       12
+      ]
+     ]
+    },
+    "V3": {
+     "qrs": [
+      [
+       28,
+       0.25,
+       9
+      ],
+      [
+       60,
+       -0.7,
+       11
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "III",
+      "aVF"
+     ],
+     "label": "peaked P",
+     "tone": 1
+    },
+    {
+     "leads": [
+      "I"
+     ],
+     "label": "right axis",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "Chronic lung disease pattern (COPD)",
+  "options": [
+   "Chronic lung disease pattern (COPD)",
+   "Hypothyroidism (sinus bradycardia with low voltage)",
+   "Electrical alternans (pericardial effusion)",
+   "Old anterior myocardial infarction",
+   "Pulmonary embolism (right heart strain)",
+   "Dextrocardia"
+  ],
+  "hints": [
+   "Small complexes everywhere. Then check the P waves and the axis.",
+   "Low voltage, tall peaked P waves in II, right axis and poor R-wave progression."
+  ],
+  "explanation": "Low QRS voltages, tall peaked P waves in the inferior leads (P pulmonale), right axis deviation and poor R-wave progression across the chest leads, in a heavy smoker with a barrel chest: the chronic lung disease (COPD) pattern from hyperinflated lungs and right heart strain.",
+  "features": [
+   "Low QRS voltage",
+   "P pulmonale in II",
+   "Right axis, poor R-wave progression"
+  ],
+  "pearl": "Low voltage in COPD comes from air between the heart and electrodes. Also consider effusion, obesity, hypothyroidism and amyloid.",
+  "seed": "arx-n17"
+ },
+ {
+  "date": "2027-07-01",
+  "number": 100,
+  "difficulty": "Genius",
+  "vignette": "A 31-year-old man of Thai background had a febrile illness and fainted. His brother died in his sleep at 35.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 78
+   },
+   "tweaks": {
+    "V1": {
+     "qrs": [
+      [
+       20,
+       0.15,
+       6
+      ],
+      [
+       44,
+       -0.6,
+       9
+      ],
+      [
+       80,
+       0.3,
+       10
+      ]
+     ],
+     "qd": 100,
+     "st": 0.12,
+     "t": 0.06
+    },
+    "V2": {
+     "qrs": [
+      [
+       22,
+       0.3,
+       7
+      ],
+      [
+       52,
+       -0.9,
+       10
+      ],
+      [
+       84,
+       0.36,
+       10
+      ]
+     ],
+     "qd": 100,
+     "st": 0.22,
+     "t": 0.26
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "saddleback",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Brugada pattern (type 2)",
+  "options": [
+   "Brugada pattern (type 2)",
+   "Brugada pattern (type 1)",
+   "Right bundle branch block",
+   "Benign early repolarisation",
+   "Acute pericarditis",
+   "Arrhythmogenic right ventricular cardiomyopathy"
+  ],
+  "hints": [
+   "Look at the shape of the ST segment in V2.",
+   "It dips between two humps, then the T wave is upright."
+  ],
+  "explanation": "In V1–V2, a terminal r' followed by ST elevation with a 'saddleback' shape (the ST dips then rises into an upright T wave): Brugada type 2 pattern. With syncope and a family history of sudden death, it needs specialist assessment.",
+  "features": [
+   "Saddleback ST elevation V1–V2",
+   "Upright T wave in V2",
+   "Terminal r' in V1"
+  ],
+  "pearl": "Only the coved type 1 pattern is diagnostic. A type 2 pattern can be unmasked into type 1 by fever or a drug challenge (ajmaline/flecainide) under specialist care. Brugada is more common in men of Southeast Asian descent.",
+  "seed": "x-brug2"
+ },
+ {
+  "date": "2027-07-04",
+  "number": 101,
+  "difficulty": "Medium",
+  "vignette": "A 61-year-old on a Holter monitor for palpitations. The pattern repeats all day.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 78,
+    "ectopics": [
+     {
+      "n": 3,
+      "type": "pvc"
+     },
+     {
+      "n": 7,
+      "type": "pvc"
+     },
+     {
+      "n": 11,
+      "type": "pvc"
+     },
+     {
+      "n": 15,
+      "type": "pvc"
+     },
+     {
+      "n": 19,
+      "type": "pvc"
+     },
+     {
+      "n": 23,
+      "type": "pvc"
+     },
+     {
+      "n": 27,
+      "type": "pvc"
+     }
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "ectopic"
+   ]
+  },
+  "answer": "Ventricular quadrigeminy",
+  "options": [
+   "Ventricular quadrigeminy",
+   "Ventricular trigeminy",
+   "Ventricular bigeminy",
+   "Sinus rhythm with ventricular couplets",
+   "Atrial trigeminy",
+   "Non-sustained ventricular tachycardia"
+  ],
+  "hints": [
+   "Count the normal beats between each odd one.",
+   "Three sinus beats, then a broad PVC, over and over."
+  ],
+  "explanation": "A repeating cycle of three normal sinus beats followed by one broad premature ventricular complex: ventricular quadrigeminy (every fourth beat is a PVC).",
+  "features": [
+   "Regular repeating pattern",
+   "Three sinus beats then one PVC",
+   "PVCs broad, no preceding P"
+  ],
+  "pearl": "Bigeminy, trigeminy and quadrigeminy name how often the PVC repeats: every 2nd, 3rd or 4th beat.",
+  "seed": "arx-n02"
+ },
+ {
+  "date": "2027-07-06",
+  "number": 102,
+  "difficulty": "Hard",
+  "vignette": "A healthy 15-year-old girl, ECG done before starting stimulant medication for ADHD.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 84
+   },
+   "tweaks": {
+    "V1": {
+     "t": -0.2
+    },
+    "V2": {
+     "t": -0.24
+    },
+    "V3": {
+     "t": -0.12
+    },
+    "V4": {
+     "t": 0.3
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "label": "T inversion",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Persistent juvenile T-wave pattern (normal variant)",
+  "options": [
+   "Persistent juvenile T-wave pattern (normal variant)",
+   "Wellens syndrome",
+   "Arrhythmogenic right ventricular cardiomyopathy",
+   "Pulmonary embolism (right heart strain)",
+   "Hypertrophic cardiomyopathy",
+   "Cerebral T waves (subarachnoid haemorrhage)"
+  ],
+  "hints": [
+   "Who is the patient, and how is she?",
+   "T inversion in V1–V3 in a healthy teenager, upright from V4, with a normal QRS and ST."
+  ],
+  "explanation": "Shallow T-wave inversion confined to V1–V3 in a well adolescent, with upright T waves from V4 onwards and a normal QRS and ST segment: the persistent juvenile T-wave pattern, a normal variant that usually fades in early adulthood.",
+  "features": [
+   "T inversion V1–V3 only",
+   "Upright T from V4",
+   "Normal QRS and ST segments"
+  ],
+  "pearl": "Normal in children and young teens. In adults, T inversion beyond V2 deserves a closer look for cardiomyopathy, especially with symptoms or a family history.",
+  "seed": "arx-n15"
+ },
+ {
+  "date": "2027-07-08",
+  "number": 103,
+  "difficulty": "Genius",
+  "vignette": "An 86-year-old woman on digoxin has nausea, yellow-tinged vision and palpitations. Potassium 3.1 mmol/L.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "vt",
+    "rate": 148,
+    "arate": 1,
+    "alternans": -1
+   }
+  },
+  "highlight": {
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "Bidirectional ventricular tachycardia",
+  "options": [
+   "Bidirectional ventricular tachycardia",
+   "Ventricular bigeminy",
+   "Torsades de pointes",
+   "Ventricular tachycardia",
+   "Electrical alternans (pericardial effusion)",
+   "Atrial flutter with 2:1 block"
+  ],
+  "hints": [
+   "Wide and fast, but look at the direction of each beat.",
+   "Each beat flips: up, down, up, down. Think about her medicine and her vision."
+  ],
+  "explanation": "A regular wide-complex tachycardia where the QRS axis flips by 180 degrees with every beat: bidirectional VT. With nausea, visual changes and a low potassium on digoxin, this is a classic sign of digoxin toxicity.",
+  "features": [
+   "Wide-complex tachycardia, about 150/min",
+   "QRS direction alternates beat to beat",
+   "Context: digoxin, low potassium"
+  ],
+  "pearl": "Bidirectional VT has two classic causes: digoxin toxicity and catecholaminergic polymorphic VT (CPVT). For digoxin toxicity, digoxin-specific antibody fragments are the antidote. Correct potassium and magnesium.",
+  "seed": "x-bivt"
+ },
+ {
+  "date": "2027-07-11",
+  "number": 104,
+  "difficulty": "Easy",
+  "vignette": "A 30-year-old woman whose pulse speeds up and slows down as she breathes. Feels well.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70,
+    "sa": 0.14,
+    "saP": 4.2
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "rr"
+   ]
+  },
+  "answer": "Sinus arrhythmia",
+  "options": [
+   "Sinus arrhythmia",
+   "Atrial fibrillation",
+   "Sinus rhythm with atrial ectopics",
+   "Wandering atrial pacemaker",
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Sinus pause (sinus arrest)"
+  ],
+  "hints": [
+   "Every beat has the same P wave. So what’s changing?",
+   "The rate rises and falls smoothly in a cycle, with identical P waves throughout."
+  ],
+  "explanation": "Normal, identical P waves before every QRS with a constant PR interval, but the R-R interval lengthens and shortens gradually in a cyclical pattern: sinus arrhythmia, the normal speeding with inspiration and slowing with expiration.",
+  "features": [
+   "Identical P waves before every QRS",
+   "Gradual cyclical change in rate",
+   "Constant PR interval"
+  ],
+  "pearl": "Sinus arrhythmia is a sign of a healthy, responsive vagus nerve: most marked in the young and fit.",
+  "seed": "arx-n30"
+ },
+ {
+  "date": "2027-07-13",
+  "number": 105,
+  "difficulty": "Hard",
+  "vignette": "A 24-year-old woman has sudden palpitations that started while lifting boxes. She has had short episodes since her teens. BP 112/70.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "svt",
+    "rate": 196,
+    "retro": true,
+    "rp": 115
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "rr"
+   ]
+  },
+  "answer": "AV re-entrant tachycardia (orthodromic AVRT)",
+  "options": [
+   "AV re-entrant tachycardia (orthodromic AVRT)",
+   "Supraventricular tachycardia (AVNRT)",
+   "Sinus tachycardia",
+   "Atrial flutter with 2:1 block",
+   "Focal atrial tachycardia",
+   "Ventricular tachycardia"
+  ],
+  "hints": [
+   "Regular and narrow. Now look in the ST segment after each QRS.",
+   "The inverted P wave sits well after the QRS, not hidden inside it."
+  ],
+  "explanation": "A regular narrow-complex tachycardia at about 195/min with an inverted (retrograde) P wave clearly separated from the QRS, about 110 ms after it. The circuit runs down the AV node and back up an accessory pathway: orthodromic AV re-entrant tachycardia.",
+  "features": [
+   "Regular narrow-complex tachycardia, about 195/min",
+   "Retrograde P wave in the ST segment",
+   "RP interval over 70 ms"
+  ],
+  "pearl": "In AVNRT the retrograde P is usually buried in or just after the QRS (RP under 70 ms); in AVRT it sits further out. Both often respond to vagal manoeuvres or adenosine. Look at the baseline ECG for a delta wave afterwards.",
+  "seed": "x-avrt"
+ },
+ {
+  "date": "2027-07-15",
+  "number": 106,
+  "difficulty": "Genius",
+  "vignette": "A 79-year-old on digoxin and frusemide, vomiting for two days. Potassium 2.9.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "mobitz2",
+    "rate": 170,
+    "conduct": [
+     1,
+     0
+    ],
+    "pr": 150
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "dropped"
+   ]
+  },
+  "answer": "Atrial tachycardia with 2:1 block (digoxin toxicity)",
+  "options": [
+   "Atrial tachycardia with 2:1 block (digoxin toxicity)",
+   "Atrial flutter with 2:1 block",
+   "Second-degree AV block, 2:1",
+   "Sinus tachycardia",
+   "Focal atrial tachycardia",
+   "Atrial fibrillation"
+  ],
+  "hints": [
+   "Count the P waves: how many for each QRS?",
+   "Rapid discrete P waves (about 170/min) with a flat baseline between them, every second one conducted."
+  ],
+  "explanation": "Discrete, rapid P waves at about 170/min separated by a flat (isoelectric) baseline, with only every second P wave conducted. Unlike flutter, there is no sawtooth. Atrial tachycardia with block in a patient on digoxin with low potassium is a hallmark of digoxin toxicity.",
+  "features": [
+   "Atrial rate ~170, discrete P waves",
+   "Flat baseline between P waves (not sawtooth)",
+   "2:1 AV conduction"
+  ],
+  "pearl": "Atrial tachycardia with block is the arrhythmia most specific for digoxin toxicity, and low potassium makes it worse.",
+  "seed": "arx-n09"
+ },
+ {
+  "date": "2027-07-18",
+  "number": 107,
+  "difficulty": "Medium",
+  "vignette": "A 66-year-old on a new beta-blocker. The nurse notes the pulse ‘comes in pairs’.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "wenck",
+    "rate": 84,
+    "prs": [
+     200,
+     320
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "pr",
+    "dropped"
+   ]
+  },
+  "answer": "Second-degree AV block, Mobitz I (Wenckebach)",
+  "options": [
+   "Second-degree AV block, Mobitz I (Wenckebach)",
+   "Second-degree AV block, Mobitz II",
+   "Atrial bigeminy",
+   "Ventricular bigeminy",
+   "Second-degree AV block, 2:1",
+   "First-degree AV block"
+  ],
+  "hints": [
+   "Grouped beats in pairs: compare the PR intervals within each pair.",
+   "The PR lengthens from the first beat to the second, then a P wave fails to conduct."
+  ],
+  "explanation": "The beats come in pairs. Within each pair the PR interval lengthens, then a regular, on-time P wave is not conducted before the cycle restarts: second-degree AV block, Mobitz type I (Wenckebach) with 3:2 conduction.",
+  "features": [
+   "Group beating in pairs",
+   "PR lengthens before the dropped beat",
+   "P waves regular and on time"
+  ],
+  "pearl": "Group beating in pairs can mimic bigeminy. March out the P waves: in Wenckebach they’re on time.",
+  "seed": "arx-n20"
+ },
+ {
+  "date": "2027-07-20",
+  "number": 108,
+  "difficulty": "Hard",
+  "vignette": "A fit 24-year-old Black man has an ECG at a cardiology clinic after his brother's routine screen. He feels well.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 56
+   },
+   "tweaks": {
+    "II": {
+     "st": 0.08,
+     "j": 0.07,
+     "t": 0.42
+    },
+    "V2": {
+     "st": 0.12,
+     "t": 0.62
+    },
+    "V3": {
+     "st": 0.17,
+     "j": 0.1,
+     "t": 0.72
+    },
+    "V4": {
+     "st": 0.17,
+     "j": 0.14,
+     "t": 0.66
+    },
+    "V5": {
+     "st": 0.11,
+     "j": 0.11,
+     "t": 0.52
+    },
+    "V6": {
+     "st": 0.06,
+     "j": 0.06,
+     "t": 0.38
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V3",
+      "V4",
+      "V5"
+     ],
+     "label": "J notch, concave ST",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Benign early repolarisation",
+  "options": [
+   "Benign early repolarisation",
+   "Acute pericarditis",
+   "Anterior STEMI",
+   "Brugada pattern (type 1)",
+   "Hyperkalaemia",
+   "Hypothermia (Osborn J waves)"
+  ],
+  "hints": [
+   "The ST segments are raised, but look at their shape and the notch at the J point.",
+   "Young, fit, symptom-free, with no reciprocal changes."
+  ],
+  "explanation": "Mild concave ST elevation in V2–V5 with notched J points ('fish hooks'), tall T waves and a slow sinus rate, in a fit young man without symptoms and without reciprocal ST depression: benign early repolarisation.",
+  "features": [
+   "Concave ST elevation, mostly V2–V5",
+   "J-point notching or slurring",
+   "No reciprocal ST depression, slow sinus rate"
+  ],
+  "pearl": "Early repolarisation is common in young men, athletes and people of African descent. Pericarditis has widespread ST elevation with PR depression; STEMI has convex ST elevation and reciprocal changes. If unsure, compare with old ECGs and repeat.",
+  "seed": "x-er"
+ },
+ {
+  "date": "2027-07-22",
+  "number": 109,
+  "difficulty": "Genius",
+  "vignette": "A 41-year-old Filipino man fainted overnight while sleeping off a fever of 39.5 °C. His uncle died suddenly in his sleep at 45.",
+  "ecg": {
+   "layout": "12",
+   "preset": "brugada",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 92
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2"
+     ],
+     "label": "coved ST"
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Brugada pattern (type 1)",
+  "options": [
+   "Brugada pattern (type 1)",
+   "Right bundle branch block",
+   "Anterior STEMI",
+   "Arrhythmogenic right ventricular cardiomyopathy",
+   "Benign early repolarisation",
+   "Acute pericarditis"
+  ],
+  "hints": [
+   "Focus on V1 and V2. Ignore everything else.",
+   "Coved ST elevation of at least 2 mm sloping straight into an inverted T wave."
+  ],
+  "explanation": "Coved ST elevation of 2 mm or more in V1–V2, sloping down into inverted T waves, with a pseudo-RBBB terminal r′ and otherwise normal leads: the type 1 Brugada pattern, the only diagnostic type. Fever, some drugs and alcohol can unmask it. It is more common in men and in people of Southeast Asian heritage. Syncope plus a family history of sudden death are high-risk features.",
+  "features": [
+   "Coved ST elevation ≥2 mm in V1–V2",
+   "ST slopes down into inverted T waves",
+   "r′ in V1, no reciprocal change, other leads normal"
+  ],
+  "pearl": "Recording V1–V2 one or two rib spaces higher increases the chance of catching a type 1 pattern.",
+  "seed": "2026-11-01"
+ },
+ {
+  "date": "2027-07-25",
+  "number": 110,
+  "difficulty": "Medium",
+  "vignette": "A 74-year-old with dizzy spells. Pulse 45 and regular.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "chb",
+    "rate": 80,
+    "vrate": 45,
+    "escape": "narrow"
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "dissoc"
+   ]
+  },
+  "answer": "Complete heart block",
+  "options": [
+   "Complete heart block",
+   "Second-degree AV block, Mobitz II",
+   "Second-degree AV block, 2:1",
+   "Junctional escape rhythm",
+   "Sinus bradycardia",
+   "First-degree AV block"
+  ],
+  "hints": [
+   "Do the P waves and QRS complexes have anything to do with each other?",
+   "P waves at 80 and narrow QRS at 45, each regular, with no fixed relationship."
+  ],
+  "explanation": "Regular P waves at about 80/min and regular narrow QRS complexes at about 45/min, with constantly changing PR intervals because the two are completely independent: complete (third-degree) heart block with a narrow junctional escape.",
+  "features": [
+   "P waves regular, faster than QRS",
+   "QRS regular, narrow, slow",
+   "No consistent PR interval"
+  ],
+  "pearl": "A narrow escape suggests the block is at the AV node and is usually more stable than a broad ventricular escape. Still needs a pacemaker if symptomatic.",
+  "seed": "arx-n28"
+ },
+ {
+  "date": "2027-07-27",
+  "number": 111,
+  "difficulty": "Hard",
+  "vignette": "A 30-year-old man has a routine ECG at an insurance medical. He occasionally gets short bursts of palpitations.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70,
+    "pr": 98
+   }
+  },
+  "highlight": {
+   "marks": [
+    "pr",
+    "qrs"
+   ]
+  },
+  "answer": "Short PR interval (no delta wave)",
+  "options": [
+   "Short PR interval (no delta wave)",
+   "Wolff-Parkinson-White pattern",
+   "First-degree AV block",
+   "Junctional escape rhythm",
+   "Normal sinus rhythm",
+   "Ectopic atrial rhythm"
+  ],
+  "hints": [
+   "Measure the PR interval.",
+   "It's short, but the QRS starts sharply with no slurred upstroke."
+  ],
+  "explanation": "Sinus rhythm with a short PR interval (under 120 ms) and a normal, narrow QRS with no delta wave. This is a short PR without pre-excitation, sometimes called the Lown-Ganong-Levine pattern.",
+  "features": [
+   "PR under 120 ms",
+   "Narrow QRS, no delta wave",
+   "Sinus P waves"
+  ],
+  "pearl": "Short PR plus a slurred upstroke and wide QRS means WPW. Short PR with a normal QRS usually reflects fast AV nodal conduction; most people are fine, but palpitations deserve a look for an SVT.",
+  "seed": "x-lgl"
+ },
+ {
+  "date": "2027-07-29",
+  "number": 112,
+  "difficulty": "Genius",
+  "vignette": "A 38-year-old man of Japanese descent has an ECG at an insurance medical. His echo later shows a thick heart apex.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 64
+   },
+   "tweaks": {
+    "V3": {
+     "t": -0.6,
+     "ts": [
+      60,
+      50
+     ]
+    },
+    "V4": {
+     "t": -1.05,
+     "ts": [
+      60,
+      50
+     ],
+     "st": -0.06
+    },
+    "V5": {
+     "t": -0.95,
+     "ts": [
+      60,
+      50
+     ],
+     "st": -0.08
+    },
+    "V6": {
+     "t": -0.5,
+     "st": -0.08
+    }
+   },
+   "preset": "lvh"
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V3",
+      "V4",
+      "V5"
+     ],
+     "label": "giant T inv",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Apical hypertrophic cardiomyopathy",
+  "options": [
+   "Apical hypertrophic cardiomyopathy",
+   "Wellens syndrome",
+   "Left ventricular hypertrophy with strain",
+   "Anterior STEMI",
+   "Pulmonary embolism (right heart strain)",
+   "Hypokalaemia"
+  ],
+  "hints": [
+   "Tall voltages, and look at the depth of those T waves.",
+   "Very deep, symmetrical T inversion in the chest leads, in a well person with a thick apex."
+  ],
+  "explanation": "Very tall QRS voltages with giant, symmetrical T-wave inversion in V3–V5 in a symptom-free person: the classic pattern of apical hypertrophic cardiomyopathy (Yamaguchi syndrome), confirmed by the thickened apex on echo.",
+  "features": [
+   "LVH voltage criteria",
+   "Giant T-wave inversion (over 10 mm) V3–V5",
+   "No acute symptoms"
+  ],
+  "pearl": "Apical HCM is more common in people of East Asian descent. Giant T inversion can also mean Wellens or cerebral T waves, so put it with the story and image the heart (echo or MRI).",
+  "seed": "x-ahcm"
+ },
+ {
+  "date": "2027-08-01",
+  "number": 113,
+  "difficulty": "Easy",
+  "vignette": "A 78-year-old with an irregular pulse found at her flu vaccine visit. Feels fine.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "af",
+    "rate": 88,
+    "f": 0.12
+   }
+  },
+  "highlight": {
+   "marks": [
+    "f",
+    "rr"
+   ]
+  },
+  "answer": "Atrial fibrillation",
+  "options": [
+   "Atrial fibrillation",
+   "Atrial flutter with variable block",
+   "Multifocal atrial tachycardia",
+   "Sinus arrhythmia",
+   "Sinus rhythm with atrial ectopics",
+   "Wandering atrial pacemaker"
+  ],
+  "hints": [
+   "Is there any pattern to the R-R intervals?",
+   "Irregularly irregular, with a coarse, chaotic baseline and no clear P waves."
+  ],
+  "explanation": "An irregularly irregular narrow-complex rhythm with no identifiable P waves and a coarse, chaotic fibrillatory baseline: atrial fibrillation with a controlled ventricular rate.",
+  "features": [
+   "Irregularly irregular",
+   "No P waves",
+   "Coarse fibrillatory baseline"
+  ],
+  "pearl": "Use CHA₂DS₂-VA to decide on anticoagulation: current Australian guidelines no longer count sex as a risk factor.",
+  "seed": "arx-n29"
+ },
+ {
+  "date": "2027-08-03",
+  "number": 114,
+  "difficulty": "Hard",
+  "vignette": "An 82-year-old woman with atrial fibrillation takes digoxin. Her ECG at a routine check:",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "af",
+    "rate": 72,
+    "f": 0.05
+   },
+   "tweaks": {
+    "I": {
+     "st": -0.12,
+     "t": 0.05
+    },
+    "II": {
+     "st": -0.22,
+     "t": 0.06
+    },
+    "V4": {
+     "st": -0.2,
+     "t": 0.08
+    },
+    "V5": {
+     "st": -0.25,
+     "t": 0.05
+    },
+    "V6": {
+     "st": -0.22,
+     "t": 0.04
+    }
+   },
+   "qtc": 0.36
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "V5",
+      "V6"
+     ],
+     "label": "scooped ST",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "f"
+   ]
+  },
+  "answer": "Digoxin effect",
+  "options": [
+   "Digoxin effect",
+   "Digoxin toxicity",
+   "Lateral ischaemia (ST depression)",
+   "Hypokalaemia",
+   "Left ventricular hypertrophy with strain",
+   "Posterior STEMI"
+  ],
+  "hints": [
+   "Look at the shape of the ST depression, not just its depth.",
+   "Think of a reverse tick, and check her medicine list."
+  ],
+  "explanation": "AF at a controlled rate with sagging, 'reverse tick' (scooped) ST depression in the inferior and lateral leads, flattened T waves and a short QT: digoxin effect.",
+  "features": [
+   "Scooped ST depression ('reverse tick')",
+   "Short QT, flattened T waves",
+   "Background AF, rate controlled"
+  ],
+  "pearl": "Digoxin effect is expected at therapeutic levels and isn't toxicity. Toxicity shows as new arrhythmias (bidirectional VT, atrial tachycardia with block, bradycardia) plus nausea and visual changes.",
+  "seed": "x-dig"
+ },
+ {
+  "date": "2027-08-05",
+  "number": 115,
+  "difficulty": "Genius",
+  "vignette": "A 54-year-old woman had 20 minutes of chest pain while gardening yesterday. She is pain-free in the emergency department now.",
+  "ecg": {
+   "layout": "12",
+   "preset": "wellens",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 70
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V2",
+      "V3",
+      "V4"
+     ],
+     "label": "deep symmetric T"
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Wellens syndrome",
+  "options": [
+   "Wellens syndrome",
+   "Anterior STEMI",
+   "Posterior MI",
+   "Hypokalaemia",
+   "Left ventricular hypertrophy with strain",
+   "Acute pericarditis"
+  ],
+  "hints": [
+   "She's pain-free. Look at the T waves in V2 and V3.",
+   "Deep, symmetrical T inversion, preserved R waves, almost no ST elevation."
+  ],
+  "explanation": "Deep, symmetrical T-wave inversion in V2–V4 (type B Wellens; type A is biphasic), with preserved R waves, no Q waves and minimal ST change, recorded after chest pain has settled. This pattern points to a critical proximal left anterior descending (LAD) stenosis and a high risk of a large anterior MI in the coming days.",
+  "features": [
+   "Deep symmetrical T inversion in V2–V4",
+   "Preserved R waves, no Q waves",
+   "Isoelectric or minimally raised ST",
+   "Recorded in a pain-free period"
+  ],
+  "pearl": "Wellens is a pain-free ECG. If the pain returns, the T waves can 'pseudo-normalise', so a normal-looking repeat ECG can be falsely reassuring.",
+  "seed": "2026-11-08"
+ },
+ {
+  "date": "2027-08-08",
+  "number": 116,
+  "difficulty": "Medium",
+  "vignette": "A 70-year-old with a previous large heart attack: palpitations and light-headedness. BP 100/60.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "vt",
+    "rate": 150,
+    "arate": 75
+   }
+  },
+  "highlight": {
+   "marks": [
+    "dissoc"
+   ]
+  },
+  "answer": "Ventricular tachycardia",
+  "options": [
+   "Ventricular tachycardia",
+   "Supraventricular tachycardia (AVNRT)",
+   "Atrial flutter with 2:1 block",
+   "Sinus tachycardia",
+   "Torsades de pointes",
+   "Accelerated idioventricular rhythm"
+  ],
+  "hints": [
+   "Broad and regular. Look between complexes for anything marching through.",
+   "A broad regular tachycardia at 150, with P waves marching along at their own slower rate."
+  ],
+  "explanation": "A regular broad-complex tachycardia at about 150/min, with P waves at a slower independent rate (AV dissociation) in a patient with previous myocardial infarction: ventricular tachycardia. AV dissociation is close to diagnostic of VT.",
+  "features": [
+   "Broad regular tachycardia",
+   "AV dissociation",
+   "History of previous MI"
+  ],
+  "pearl": "After a previous MI, a broad regular tachycardia is VT about 9 times in 10. Treat it as VT, not SVT with aberrancy.",
+  "seed": "arx-n26"
+ },
+ {
+  "date": "2027-08-10",
+  "number": 117,
+  "difficulty": "Hard",
+  "vignette": "An 81-year-old man on the cardiology ward feels dizzy whenever he stands. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "mobitz2",
+    "rate": 96,
+    "pr": 190,
+    "conduct": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "dropped"
+   ]
+  },
+  "answer": "High-grade AV block",
+  "options": [
+   "High-grade AV block",
+   "Complete heart block",
+   "Second-degree AV block, 2:1",
+   "Sinus bradycardia",
+   "Junctional escape rhythm",
+   "Second-degree AV block, Mobitz I (Wenckebach)"
+  ],
+  "hints": [
+   "Some P waves do conduct, at a fixed PR.",
+   "Two P waves in a row are blocked before each conducted beat."
+  ],
+  "explanation": "Regular P waves at about 96/min with a 3:1 pattern: two consecutive P waves blocked, then one conducted with a constant PR. Because some P waves still conduct with a fixed relationship, this is high-grade (advanced) AV block rather than complete heart block.",
+  "features": [
+   "Atrial rate about 96/min, ventricular about 32/min",
+   "Two consecutive non-conducted P waves",
+   "Fixed PR on conducted beats"
+  ],
+  "pearl": "High-grade AV block (3:1 or worse) usually needs pacing. In complete heart block, P waves and QRS complexes are completely unrelated; here the conducted beats keep a fixed PR.",
+  "seed": "x-hgavb"
+ },
+ {
+  "date": "2027-08-12",
+  "number": 118,
+  "difficulty": "Genius",
+  "vignette": "A 71-year-old man has breathlessness, bilateral carpal tunnel syndrome and a thick-walled heart on echo.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 74
+   },
+   "tweaks": {
+    "V1": {
+     "qrs": [
+      [
+       30,
+       -0.55,
+       12
+      ]
+     ]
+    },
+    "V2": {
+     "qrs": [
+      [
+       30,
+       -0.7,
+       12
+      ]
+     ]
+    },
+    "V3": {
+     "qrs": [
+      [
+       32,
+       -0.55,
+       12
+      ]
+     ]
+    }
+   },
+   "volt": 0.45,
+   "pr": 230
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "I",
+      "II",
+      "aVF"
+     ],
+     "label": "low voltage",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "label": "QS",
+     "tone": 1
+    }
+   ],
+   "marks": [
+    "pr"
+   ]
+  },
+  "answer": "Cardiac amyloidosis",
+  "options": [
+   "Cardiac amyloidosis",
+   "Hypothyroidism (sinus bradycardia with low voltage)",
+   "Old anterior myocardial infarction",
+   "Left ventricular hypertrophy with strain",
+   "Electrical alternans (pericardial effusion)",
+   "Dilated cardiomyopathy"
+  ],
+  "hints": [
+   "The heart wall is thick on echo, but look at the QRS size.",
+   "Low voltage plus 'pseudo-infarct' Q waves in V1–V3, and carpal tunnel on both sides."
+  ],
+  "explanation": "Low QRS voltages in the limb leads, QS complexes in V1–V3 without a history of infarction (pseudo-infarct pattern) and first-degree AV block, despite a thick-walled heart on echo. That mismatch (thick walls, small voltages) strongly suggests cardiac amyloidosis.",
+  "features": [
+   "Low limb-lead voltage",
+   "Pseudo-infarct QS pattern V1–V3",
+   "Thick ventricle on echo (voltage-mass mismatch)"
+  ],
+  "pearl": "In hypertrophy from high blood pressure, voltages go up; in amyloid they go down. Bilateral carpal tunnel, spinal stenosis and a ruptured biceps tendon can precede cardiac transthyretin amyloid by years. Effective treatments now exist.",
+  "seed": "x-amyloid"
+ },
+ {
+  "date": "2027-08-15",
+  "number": 119,
+  "difficulty": "Hard",
+  "vignette": "A 66-year-old with palpitations since lunch. Pulse regular at exactly 150.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "flutter",
+    "arate": 300,
+    "ratios": [
+     2
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "flutter"
+   ],
+   "boxes": [
+    {
+     "leads": [
+      "II",
+      "III",
+      "aVF"
+     ],
+     "label": "sawtooth",
+     "tone": 1
+    }
+   ]
+  },
+  "answer": "Atrial flutter with 2:1 block",
+  "options": [
+   "Atrial flutter with 2:1 block",
+   "Sinus tachycardia",
+   "Supraventricular tachycardia (AVNRT)",
+   "Focal atrial tachycardia",
+   "Atrial fibrillation with rapid ventricular response",
+   "Ventricular tachycardia"
+  ],
+  "hints": [
+   "A regular narrow tachycardia at exactly 150: think twice.",
+   "Sawtooth flutter waves in II, III and aVF, two for every QRS, one hiding in the QRS or T wave."
+  ],
+  "explanation": "A regular narrow-complex tachycardia at 150/min. In the inferior leads there are sawtooth flutter waves at 300/min, with every second wave buried in the QRS or T wave: atrial flutter with 2:1 conduction.",
+  "features": [
+   "Rate exactly ~150",
+   "Sawtooth waves in II, III, aVF",
+   "Two flutter waves per QRS"
+  ],
+  "pearl": "Vagal manoeuvres or adenosine slow AV conduction and can unmask the flutter waves.",
+  "seed": "arx-n27"
+ },
+ {
+  "date": "2027-08-17",
+  "number": 120,
+  "difficulty": "Hard",
+  "vignette": "A 72-year-old woman with heart failure has a pre-op ECG before cataract surgery. No chest pain.",
+  "ecg": {
+   "layout": "12",
+   "preset": "lbbb",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 74
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "label": "broad QS"
+    },
+    {
+     "leads": [
+      "I",
+      "aVL",
+      "V5",
+      "V6"
+     ],
+     "label": "notched R",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "Left bundle branch block",
+  "options": [
+   "Left bundle branch block",
+   "Right bundle branch block",
+   "Anterior STEMI",
+   "Left ventricular hypertrophy",
+   "Wolff-Parkinson-White pattern",
+   "Ventricular paced rhythm"
+  ],
+  "hints": [
+   "Check the QRS width first. Then which way does V1 point?",
+   "Broad and deep in V1, broad notched R in V6, no small septal q waves."
+  ],
+  "explanation": "QRS of 120 ms or more (here about 150), a deep broad QS in V1–V3, broad notched 'M-shaped' R waves in I, aVL, V5 and V6, and no septal q waves. The ST-T changes are discordant, pointing opposite to the QRS; that is expected in LBBB and is not ischaemia on its own.",
+  "features": [
+   "QRS about 150 ms",
+   "Deep, broad QS in V1–V3",
+   "Broad notched R in I, aVL, V5–V6; no septal q",
+   "Discordant ST-T changes"
+  ],
+  "pearl": "WiLLiaM MaRRoW: W in V1 and M in V6 is LBBB; M in V1 and W in V6 is RBBB. LBBB hides ischaemia; the Sgarbossa criteria help in the right setting.",
+  "seed": "2026-11-06"
+ },
+ {
+  "date": "2027-08-19",
+  "number": 121,
+  "difficulty": "Hard",
+  "vignette": "A 72-year-old man has crushing chest pain and is sweaty. BP 98/60.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 102
+   },
+   "tweaks": {
+    "I": {
+     "st": -0.2,
+     "t": 0.1
+    },
+    "II": {
+     "st": -0.3,
+     "t": 0.1
+    },
+    "V3": {
+     "st": -0.18
+    },
+    "V4": {
+     "st": -0.3,
+     "t": 0.15
+    },
+    "V5": {
+     "st": -0.32,
+     "t": 0.12
+    },
+    "V6": {
+     "st": -0.28,
+     "t": 0.1
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "aVR"
+     ],
+     "label": "ST up",
+     "tone": 2
+    },
+    {
+     "leads": [
+      "I",
+      "II",
+      "V4",
+      "V5",
+      "V6"
+     ],
+     "label": "ST down",
+     "tone": 1
+    }
+   ],
+   "marks": []
+  },
+  "answer": "ST elevation in aVR with widespread ST depression",
+  "options": [
+   "ST elevation in aVR with widespread ST depression",
+   "Inferior STEMI",
+   "Acute pericarditis",
+   "Digoxin effect",
+   "Posterior STEMI",
+   "Wellens syndrome"
+  ],
+  "hints": [
+   "Don't ignore aVR.",
+   "Widespread ST depression plus one lead going the other way."
+  ],
+  "explanation": "Widespread ST depression in I, II and V3–V6 with ST elevation in aVR in a patient with ongoing chest pain: a pattern of diffuse subendocardial ischaemia, raising concern for left main or severe three-vessel coronary disease.",
+  "features": [
+   "ST elevation in aVR",
+   "Widespread ST depression (six or more leads)",
+   "Ongoing ischaemic pain"
+  ],
+  "pearl": "This pattern isn't a STEMI by the usual criteria, but with ongoing pain and instability it needs urgent cardiology input and angiography. Other causes include severe anaemia, tachyarrhythmia and aortic dissection.",
+  "seed": "x-avr"
+ },
+ {
+  "date": "2027-08-22",
+  "number": 122,
+  "difficulty": "Hard",
+  "vignette": "A 66-year-old woman on digoxin, recovering from cardiac surgery. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "junctional",
+    "rate": 86
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p",
+    "qrs"
+   ]
+  },
+  "answer": "Accelerated junctional rhythm",
+  "options": [
+   "Accelerated junctional rhythm",
+   "Junctional escape rhythm",
+   "Sinus rhythm",
+   "Supraventricular tachycardia (AVNRT)",
+   "Ectopic atrial rhythm",
+   "Accelerated idioventricular rhythm"
+  ],
+  "hints": [
+   "The QRS is narrow, but look just after it.",
+   "Too fast to be an escape rhythm, too slow to be a tachycardia."
+  ],
+  "explanation": "A regular narrow-complex rhythm at about 86/min with no P wave before the QRS and an inverted (retrograde) P wave just after it: an accelerated junctional rhythm (60–100/min).",
+  "features": [
+   "Narrow QRS, regular, about 86/min",
+   "No P wave before the QRS",
+   "Retrograde P wave after the QRS"
+  ],
+  "pearl": "Junctional escape is 40–60/min; accelerated junctional rhythm 60–100; junctional tachycardia over 100. Think digoxin toxicity, myocarditis, cardiac surgery and ischaemia.",
+  "seed": "x-ajr"
+ },
+ {
+  "date": "2027-08-24",
+  "number": 123,
+  "difficulty": "Hard",
+  "vignette": "An 83-year-old man with a pacemaker had a fall and now feels faint. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "paced",
+    "mode": "vvi",
+    "rate": 70,
+    "fail": [
+     3,
+     4,
+     9
+    ]
+   }
+  },
+  "highlight": {
+   "marks": [
+    "spike",
+    "pause"
+   ]
+  },
+  "answer": "Pacemaker failure to capture",
+  "options": [
+   "Pacemaker failure to capture",
+   "Ventricular paced rhythm",
+   "Complete heart block",
+   "Sinus pause (sinus arrest)",
+   "Pacemaker failure to sense",
+   "Asystole"
+  ],
+  "hints": [
+   "Every spike should be followed by a wide QRS.",
+   "Some spikes are there, but nothing follows them."
+  ],
+  "explanation": "Regular pacing spikes at 70/min, most followed by a wide paced QRS, but some spikes produce no QRS at all: the pacemaker is firing but the ventricle isn't responding. That is failure to capture.",
+  "features": [
+   "Pacing spikes at a fixed rate",
+   "Some spikes not followed by a QRS",
+   "Pauses where capture fails"
+  ],
+  "pearl": "Failure to capture can come from lead displacement or fracture (think: the fall), a raised threshold from electrolyte problems or drugs, or a flat battery. Failure to sense is different: spikes fire when they shouldn't, ignoring the patient's own beats.",
+  "seed": "x-ftc"
+ },
+ {
+  "date": "2027-08-26",
+  "number": 124,
+  "difficulty": "Hard",
+  "vignette": "A 55-year-old man arrives 20 minutes after sudden, severe central chest pain began.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 80
+   },
+   "tweaks": {
+    "I": {
+     "t": 0.38
+    },
+    "V2": {
+     "st": 0.08,
+     "t": 1.0,
+     "ts": [
+      75,
+      55
+     ]
+    },
+    "V3": {
+     "st": 0.1,
+     "t": 1.15,
+     "ts": [
+      75,
+      55
+     ]
+    },
+    "V4": {
+     "st": 0.07,
+     "t": 0.95,
+     "ts": [
+      72,
+      52
+     ]
+    },
+    "V5": {
+     "t": 0.6
+    }
+   }
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "V2",
+      "V3",
+      "V4"
+     ],
+     "label": "huge broad T",
+     "tone": 2
+    }
+   ],
+   "marks": []
+  },
+  "answer": "Hyperacute T waves (early anterior STEMI)",
+  "options": [
+   "Hyperacute T waves (early anterior STEMI)",
+   "Hyperkalaemia",
+   "Benign early repolarisation",
+   "de Winter T waves (STEMI equivalent)",
+   "Wellens syndrome",
+   "Normal sinus rhythm"
+  ],
+  "hints": [
+   "The T waves in V2–V4 are huge. Are they narrow and peaked, or broad-based?",
+   "Twenty minutes into the pain, the ST segments haven't caught up yet."
+  ],
+  "explanation": "Tall, broad-based, symmetrical T waves in V2–V4 out of proportion to the QRS, with only slight ST elevation, 20 minutes into ischaemic pain: hyperacute T waves, the earliest sign of an anterior STEMI.",
+  "features": [
+   "Broad, tall, symmetrical T waves V2–V4",
+   "Disproportionate to the QRS",
+   "Minimal ST elevation so far"
+  ],
+  "pearl": "Hyperacute T waves are broad-based and bulky; hyperkalaemic T waves are narrow and tented. Repeat the ECG every 10–15 minutes. Evolving STEMI changes fast.",
+  "seed": "x-hyperT"
+ },
+ {
+  "date": "2027-08-29",
+  "number": 125,
+  "difficulty": "Hard",
+  "vignette": "A 52-year-old woman with COPD has had a racing heart for a day. Lead II rhythm strip:",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 158,
+    "pr": 130
+   },
+   "tweaks": {
+    "II": {
+     "p": [
+      [
+       50,
+       -0.14,
+       16
+      ]
+     ]
+    },
+    "I": {
+     "p": [
+      [
+       50,
+       0.05,
+       16
+      ]
+     ]
+    }
+   }
+  },
+  "highlight": {
+   "marks": [
+    "p"
+   ]
+  },
+  "answer": "Focal atrial tachycardia",
+  "options": [
+   "Focal atrial tachycardia",
+   "Sinus tachycardia",
+   "Supraventricular tachycardia (AVNRT)",
+   "Atrial flutter with 2:1 block",
+   "Multifocal atrial tachycardia",
+   "Atrial fibrillation"
+  ],
+  "hints": [
+   "There is a P wave before each QRS. Look at which way it points.",
+   "An inverted P wave in lead II means the impulse isn't starting in the sinus node."
+  ],
+  "explanation": "A regular narrow-complex tachycardia at about 160/min with a P wave before every QRS, but the P waves are inverted in lead II. The atria are being driven from a single ectopic focus low in the atrium: focal atrial tachycardia.",
+  "features": [
+   "Regular, about 160/min",
+   "One P wave before each QRS",
+   "P wave inverted in lead II"
+  ],
+  "pearl": "Sinus P waves are always upright in lead II. One abnormal P shape means focal atrial tachycardia; three or more different P shapes at over 100/min means multifocal atrial tachycardia.",
+  "seed": "x-fat"
+ },
+ {
+  "date": "2027-08-31",
+  "number": 126,
+  "difficulty": "Hard",
+  "vignette": "A 58-year-old man two hours after successful stenting for an anterior STEMI. The nurse notices this on the monitor. He feels fine; BP 124/76.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "vt",
+    "rate": 82,
+    "arate": 74
+   }
+  },
+  "highlight": {
+   "marks": [
+    "qrs",
+    "dissoc"
+   ]
+  },
+  "answer": "Accelerated idioventricular rhythm",
+  "options": [
+   "Accelerated idioventricular rhythm",
+   "Ventricular tachycardia",
+   "Complete heart block",
+   "Junctional escape rhythm",
+   "Left bundle branch block",
+   "Ventricular paced rhythm"
+  ],
+  "hints": [
+   "Wide complexes, but count the rate.",
+   "Classically appears after the blocked artery has been reopened."
+  ],
+  "explanation": "A regular wide-complex rhythm at about 80/min, with P waves marching through unrelated to the QRS. Too fast for an escape rhythm and too slow for VT: accelerated idioventricular rhythm (AIVR), a classic reperfusion rhythm.",
+  "features": [
+   "Wide QRS at about 80/min",
+   "Regular",
+   "Dissociated P waves"
+  ],
+  "pearl": "AIVR after reperfusion is usually benign and self-limiting. Don't shock it or suppress it with antiarrhythmics; the ventricles may be all that's keeping the rate up.",
+  "seed": "x-aivr"
  }
 ]

@@ -44,8 +44,11 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function iso(n) { return new Date(n * 864e5).toISOString().slice(0, 10); }
   // Release days: medical = Monday and Thursday (ECG Monday + ECG Thursday); Normie charts = Thursday only.
-  var RD = NORMIE ? [4] : [1, 4], DAYW = NORMIE ? "Thursday" : "Monday and Thursday", NEXTW = NORMIE ? "Thursday" : "release day";
-  function back(n) { var wd = new Date(n * 864e5).getUTCDay(); return Math.min.apply(null, RD.map(function (r) { return (wd - r + 7) % 7; })); }
+  // 3 Dec 2026 (owner): from 1 Jan 2027 medical ECGs come out Tuesday, Thursday and Sunday.
+  var SWITCH = dayNum("2027-01-01"), NEWS = !NORMIE && dayNum(sydToday()) >= SWITCH;
+  function rdFor(n) { return NORMIE ? [4] : n >= SWITCH ? [0, 2, 4] : [1, 4]; }
+  var DAYW = NORMIE ? "Thursday" : NEWS ? "Tuesday, Thursday and Sunday" : "Monday and Thursday", NEXTW = NORMIE ? "Thursday" : "release day";
+  function back(n) { for (var k = 0; k < 7; k++) if (rdFor(n - k).indexOf(new Date((n - k) * 864e5).getUTCDay()) >= 0) return k; return 0; }
   function thu(d) { var n = dayNum(d); return iso(n - back(n)); } // most recent release day <= d
   function prevRel(d) { var n = dayNum(d) - 1; return iso(n - back(n)); }
   var LAUNCH = NORMIE ? "2026-10-29" : "2026-10-19", PRE = sydToday() < LAUNCH;
@@ -234,7 +237,7 @@
     };
   }
   function tick() {
-    var n = dayNum(sydToday()), wd = new Date(n * 864e5).getUTCDay(), days = Math.min.apply(null, RD.map(function (r) { return (r - wd + 7) % 7 || 7; })), t;
+    var n = dayNum(sydToday()), days = 1, t; while (days < 7 && rdFor(n + days).indexOf(new Date((n + days) * 864e5).getUTCDay()) < 0) days++; // days to the next release
     if (days === 1) {
       t = "New " + U + " tonight at midnight, Sydney time.";
       try { var p = new Intl.DateTimeFormat("en-GB", { timeZone: "Australia/Sydney", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date()).split(":").map(Number);
