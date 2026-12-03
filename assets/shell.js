@@ -2033,15 +2033,21 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var ng = pool[0];
       var r0 = todo[0], d0 = r0 ? rowDate(r0) : null;
       var stk = document.getElementById("mw-stuck");
-      if (!done && ng) {
-        var sh = '<span class="mwx-btns mwx-skipbar"><button type="button" class="mwx-stuck mwx-pill2">\u23ed Skip to ' + ng.name + '<small>' + nLeft + ' left today</small></button></span>';
-        if (!stk) { strip.insertAdjacentHTML("beforebegin", '<p id="mw-stuck" class="mwx-stuckp"></p>'); stk = document.getElementById("mw-stuck"); }
-        if (stk.getAttribute("data-h") !== sh) { stk.innerHTML = sh; stk.setAttribute("data-h", sh); stk.querySelector("button").onclick = function () { var l = get(skipK, []) || []; if (l.indexOf(g.id) < 0) l.push(g.id); set(skipK, l); track("stuck-skip/" + g.id, "stuck " + g.name); location.href = "../" + ng.path + "?play"; }; }
-      } else if (stk) stk.remove();
-      if (!done || (!ng && !r0)) { if (tb) tb.remove(); return; }
       var th = '<div class="mwx-btns">' + (ng ? '<a class="mwx-today" href="../' + ng.path + '?play">Next: ' + ng.name + '<small>' + nLeft + ' left today</small></a>' : "") + (r0 ? '<button type="button" class="mwx-more2">More ' + g.name + '<small>' + todo.length + ' unsolved</small></button>' : "") +
         (ng && left.length > 1 ? '<button type="button" class="mwx-skip mwx-pill2">Skip next<small>' + ng.name + '</small></button>' : "") +
         (NORMIE && (g.normie || g.nmode) ? '<button type="button" class="mwx-mode mwx-pill2">' + (NORMIE ? "\ud83e\ude7a Medical version" : "\ud83d\ude42 Normie version") + '<small>of ' + g.name + '</small></button>' : "") + '</div>';
+      // Before finishing (4 Dec 2026): the same Next / More / Skip buttons sit under the puzzle, for when you're stuck or bored.
+      if (!done && (ng || r0)) {
+        if (!stk) { strip.insertAdjacentHTML("beforebegin", '<div id="mw-stuck" class="mwx-nexttop mwx-lead mwx-early"></div>'); stk = document.getElementById("mw-stuck"); }
+        if (stk.getAttribute("data-h") !== th) {
+          stk.innerHTML = th; stk.setAttribute("data-h", th);
+          var et = stk.querySelector(".mwx-today"); if (et) et.onclick = function () { var l = get(skipK, []) || []; if (l.indexOf(g.id) < 0) l.push(g.id); set(skipK, l); track("stuck-skip/" + g.id, "stuck " + g.name); };
+          var em = stk.querySelector(".mwx-more2"); if (em) em.onclick = function () { track("next-unsolved/" + g.id, g.name + " more (early)"); r0.click(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+          var es = stk.querySelector(".mwx-skip"); if (es) es.onclick = function () { var l = get(skipK, []) || []; if (l.indexOf(ng.id) < 0) l.push(ng.id); set(skipK, l); track("next-skip/" + ng.id, "skip " + ng.name); stk.setAttribute("data-h", ""); nextUnsolved(); };
+          var eo = stk.querySelector(".mwx-mode"); if (eo) eo.onclick = function () { setMode(NORMIE ? "medical" : "normie"); };
+        }
+      } else if (stk) stk.remove();
+      if (!done || (!ng && !r0)) { if (tb) tb.remove(); return; }
       if (!tb) { var res = box.querySelector(".mw-sharerow"); if (!res) return; var anc = box.querySelector(".mw-ticket") || box.querySelector('pre[id$="-share"],pre[id$="-sharetext"]') || res; if (anc.compareDocumentPosition(res) & 2) anc = res; anc.insertAdjacentHTML("beforebegin", '<div id="mw-next-top" class="mwx-nexttop"></div>'); tb = document.getElementById("mw-next-top"); }
       // One clear next step (27 Nov 2026): the Next button leads; the full list folds behind "See all".
       if (ng && !strip.getAttribute("data-fold")) {
