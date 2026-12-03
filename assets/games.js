@@ -308,19 +308,31 @@ window.MW_XGAMES = [
       "Beat Uncle Sherlock’s score to win the week. Play as often as you like; a new set arrives every week."
     ],
     accent: "#4A3480", accentDark: "#B9A6E8",
-    icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="11"/><path d="M29 29l11 11"/><path d="M16 21l4 4 7-8"/></svg>' },
-  { id: "toxiquest", extra: true, back: "/", kind: "Poison mysteries", name: "Toxiquest", path: "toxiquest/",
-    tagline: "One poisoning mystery a day through December.",
-    quip: "Hosted by Hana the pufferfish and Fizz the poison dart frog. Please don’t lick either of them.",
-    dailyLine: "A new case opens every day from 1 to 30 December. All 30 open for replays on 31 December.",
+    icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="11"/><path d="M29 29l11 11"/><path d="M16 21l4 4 7-8"/></svg>' }
+];
+
+// ---- 4 Dec 2026: the core 14, one fixed play order (Triviosis last). Archived games keep their pages and archives
+// (they move to MW_XGAMES, so they drop out of the home page, Next, counts and streaks). Toxiquest is now a daily game. ----
+(function () {
+  var ARCH = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1, grandrounds: 1 };
+  window.MW_ARCHIVED = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1, grandrounds: 1, "dxtective-gauntlet": 1, triagic: 1, nomulous: 1, lunicorn: 1, fridaemia: 1 };
+  MW_GAMES.filter(function (g) { return ARCH[g.id]; }).forEach(function (g) { g.archived = true; MW_XGAMES.push(g); });
+  window.MW_GAMES = MW_GAMES.filter(function (g) { return !ARCH[g.id]; });
+  MW_XGAMES.forEach(function (g) { if (MW_ARCHIVED[g.id]) g.archived = true; });
+  MW_GAMES.push({ id: "toxiquest", kind: "Poisoning mystery", name: "Toxiquest", path: "toxiquest/", live: true, from: "2026-12-01",
+    store: { stats: "tq-stats", day: "tq-day-", labels: ["1", "2", "3", "4", "5", "6", "X"], distTitle: " (clues per solve)" },
+    tagline: "One poisoning mystery a day. Name the culprit.",
+    quip: "Hosted by Hana the pufferfish and Fizz the poison dart frog. Please don\u2019t lick either of them.",
     helpQuip: "Fewer clues, more stars. In real life, call the Poisons Information Centre on 13 11 26.",
     help: [
-      "A new poisoning mystery opens every day from 1 to 30 December. Tap today’s case on the calendar.",
-      "Tap the yellow evidence tags to learn about each suspect, and reveal clues one at a time.",
-      "Accuse the culprit. You get three accusations per case.",
-      "Fewer clues and fewer wrong guesses earn more stars, up to 3 a case. Then learn the antidote from the team that cracked it.",
-      "Fictional cases for learning. In an emergency, call 000."
+      "One of our mascots is unwell. Read the first clue and pick the culprit from eight suspects.",
+      "A wrong pick reveals the next clue. Six clues in all, from subtle to obvious. You can also ask for the next clue.",
+      "Solve it on fewer clues for more stars.",
+      "Then read the treatment plan from the team that cracked it, and a tip to stay safe.",
+      "Fictional cases for learning. A new case at midnight, Sydney time."
     ],
     accent: "#2E6B3A", accentDark: "#8FD18A",
-    icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7h10M21 7v12L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L27 19V7"/><path d="M15 31h18"/><circle cx="21" cy="36" r="1.4" fill="#fff"/><circle cx="27" cy="35" r="1.4" fill="#fff"/></svg>' }
-];
+    icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7h10M21 7v12L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L27 19V7"/><path d="M15 31h18"/><circle cx="21" cy="36" r="1.4" fill="#fff"/><circle cx="27" cy="35" r="1.4" fill="#fff"/></svg>' });
+  window.MW_ORDER = ["dx", "wordemic", "glimpsis", "opacitis", "labelosis", "zebritis", "panelysis", "arrhythmix", "comorbix", "linkase", "gridectomy", "morphemia", "toxiquest", "triviosis"];
+  window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["glimpsis", 3]], normie: MW_START.normie };
+})();

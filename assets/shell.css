@@ -1831,3 +1831,8 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .masc-link{display:inline-block;min-width:44px;min-height:44px}
 .mz-nav a{display:inline-flex;align-items:center;min-height:44px} /* design polish 2 Dec 2026: 44px tap targets on sign and mascot prev/next */
 .mw-vis{display:inline-flex;align-items:baseline;padding:3px 10px;border-radius:12px;font-weight:600;line-height:1.35;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2)}
+/* Play all in order (4 Dec 2026) */
+.t3-all{display:flex;flex-direction:column;align-items:center;gap:2px;margin:12px auto 0;max-width:420px;padding:14px 22px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 17px var(--body);text-decoration:none;text-align:center}
+.t3-all small{font:500 12px var(--body);opacity:.8}
+.t3-all.done{background:none;color:var(--muted);font-size:15px;padding:6px}
+.mw-archived{margin:0 0 6px;padding:10px 14px;border-radius:12px;background:var(--card);font-size:14px;text-align:left}
