@@ -475,8 +475,8 @@
       return { cls: "cb-news", html: '<div class="cb-paper"><span class="mast">The Malady Wise Times</span><b>SOLVED</b><span class="sig">in ' + m + ":" + sec + (st.hints ? " \u00b7 " + st.hints + " hints" : " \u00b7 unaided") + "</span></div>" + '<p class="cb-cap">' + (st.hints ? "Signed, sealed, solved." : "Unaided. Hold the front page.") + "</p>" };
     },
     labelosis: function (st) {
-      if (!st.win) return null; var n = st.score || 0, gold = n >= 5;
-      return { cls: "cb-dx" + (gold ? " gold" : ""), html: '<div class="cb-stamp">ANATOMY<br>LABELLED</div><p class="cb-cap">' + (gold ? "Five from five. Textbook." : n + " from 5. Nicely dissected.") + "</p>" };
+      if (!st.win) return null; var n = st.score || 0, gold = (st.picks || []).length === n;
+      return { cls: "cb-dx" + (gold ? " gold" : ""), html: '<div class="cb-stamp">ANATOMY<br>LABELLED</div><p class="cb-cap">' + (gold ? "Spot on. Textbook." : n + " right. Nicely dissected.") + "</p>" };
     },
     toxiquest: function (st) {
       if (!st.win) return null; var n = st.shown || 1, gold = n === 1;
@@ -511,6 +511,7 @@
     zebritis: function (st) {
       if (st.uni) return { cls: "cb-run uni", html: '<div class="cb-trail"></div><div class="cb-runner">\ud83e\udd84</div><p class="cb-cap">A unicorn sighting. Mythical.</p>' };
       if (st.zeb || st.win) return { cls: "cb-run", html: '<div class="cb-runner">\ud83e\udd93</div><p class="cb-cap">' + (st.zeb ? "Stripes earned." : "Solid round.") + "</p>" };
+      if (st.done) return { cls: "cb-run", html: '<div class="cb-runner">\ud83d\udc0e</div><p class="cb-cap">Mostly horses. Hunt for rarer answers tomorrow.</p>' }; // 4 Dec 2026: a low score isn't a loss
       return null;
     }
   };
