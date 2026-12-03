@@ -57,6 +57,12 @@ KW = {
     "pharmacology": r"antibiotic|overdose|antidote|side effect|adverse effect|penicillin|aspirin|paracetamol|ibuprofen|nsaid|opioid|morphine|naloxone|statin|warfarin|digoxin|digitalis|insulin|metformin|beta.blocker|ace inhibitor|diuretic|antidepressant|ssri|lithium|benzodiazepine|antihistamine|steroid|prednisolone|anticoagula|\bdrug (class|interaction)",
     "infectious-diseases": r"infect|bacteri|virus|viral|fung|parasit|malaria|tuberculosis|\btb\b|hiv|aids|measles|cholera|vaccin|antibiotic|penicillin|sepsis|plague|pandemic|outbreak|legionella|pneumonia|influenza|\bflu\b|hepatitis|syphilis|leprosy|rabies|typhoid|polio|smallpox|ebola|covid|mosquito|worm",
     "vitamin-d": r"vitamin d|calciferol|rickets|osteomalacia|sunlight|\buvb\b",
+    "anaemia": r"anaemi|anemi|haemoglobin|hemoglobin|thalassaem|sickle|pernicious|\bmcv\b",
+    "uti": r"\buti\b|urinary tract infection|cystitis|pyelonephritis|nitrofurantoin|bacteriuria",
+    "high-blood-pressure": r"blood pressure|hypertens|systolic|diastolic|pre.?eclampsia|ace inhibitor",
+    "psoriasis": r"psoria|koebner",
+    "kidney-stones": r"kidney stone|renal colic|nephrolith|urolith|staghorn|\bcalculi\b",
+    "shingles": r"shingles|herpes zoster|zoster|post.herpetic|ramsay hunt",
     "kidney-function": r"\begfr\b|kidney function|creatinine|chronic kidney|\bckd\b|dialysis|nephron|glomerul|albuminuria",
     "ecg": r"\becg\b|\bekg\b|qrs|p wave|t wave|qt interval|arrhythm|tachycardia|bradycardia|heart block",
     "anat-bones": r"\bbone\b|skeleton|femur|tibia|humerus|radius|ulna|skull|vertebra|pelvis|clavicle|scapula|hyoid|stapes",
@@ -108,7 +114,7 @@ KW = {
 # quiz's bank when it matches this quiz's topic keywords (same family only: conditions with conditions, anatomy with
 # anatomy, physiology with physiology), and close cousins below share their whole sets.
 RELATED = [("fatty-liver", "high-alt"), ("high-tsh", "hypothyroidism"), ("high-cholesterol", "heart-attack"),
-           ("stroke", "atrial-fibrillation"), ("osteoporosis", "vitamin-d"), ("kidney-function", "high-potassium")]  # near-synonyms only
+           ("stroke", "atrial-fibrillation"), ("osteoporosis", "vitamin-d"), ("kidney-function", "high-potassium"), ("anaemia", "low-ferritin"), ("kidney-stones", "kidney-function")]  # near-synonyms only
 
 
 def family(qid):

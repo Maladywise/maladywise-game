@@ -12,6 +12,7 @@ from conds3 import CONDS3
 from conds4 import CONDS4
 from conds5 import CONDS5
 from conds6 import CONDS6
+from conds7 import CONDS7
 
 ALIAS = {"coeliac-disease": "coeliac", "hypothyroidism": "underactive-thyroid",
          "kawasaki-disease": "health/kawasakis-disease", "marfan-syndrome": "health/marfans-syndrome"}
@@ -21,13 +22,13 @@ A, B = "<!-- quiz-link -->", "<!-- /quiz-link -->"
 
 def run():
     quiz = {}
-    for z in CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6:
+    for z in CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6 + CONDS7:
         slug = z["path"].strip("/").replace("-quiz", "")
         quiz[z["path"]] = (z["h1"].replace(" Quiz", ""), len(z["qs"]))
         fact = (z.get("fact") or "/" + ALIAS.get(slug, slug) + "/").strip("/")
         z["_fact"] = fact
     n = 0
-    for z in CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6:
+    for z in CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6 + CONDS7:
         fp = os.path.join(ROOT, z["_fact"], "index.html")
         if not os.path.exists(fp):
             continue

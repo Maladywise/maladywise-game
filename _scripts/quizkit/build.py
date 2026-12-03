@@ -13,7 +13,8 @@ from conds3 import CONDS3
 from conds4 import CONDS4
 from conds5 import CONDS5
 from conds6 import CONDS6
-CONDS = CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6
+from conds7 import CONDS7
+CONDS = CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6 + CONDS7
 from physio import PHYS
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 from headkit import fix_html  # shared <head> clean-up: self-hosted fonts, deferred scripts, honest JSON-LD
