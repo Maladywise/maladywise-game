@@ -113,6 +113,33 @@ async function goat(days) {
     gcCache[days] = { t: Date.now(), v: out }; return out;
   } catch (e) { return { ok: false, why: String(e.message || e).slice(0, 200) }; }
 }
+// Zebritis rarity data (4 Dec 2026): counts of GoatCounter events under a prefix (zebritis-answer/, zebritis-suggest/, normie/...).
+// Public and read-only: the key stays in Render's environment. Cached 6 hours.
+const evCache = {};
+async function goatEvents(prefix, days) {
+  const tok = process.env.GOATCOUNTER_TOKEN || "", site = process.env.GOATCOUNTER_SITE || "maladywise";
+  if (!tok) return { ok: false, why: "no token" };
+  const ck = prefix + "|" + days, c = evCache[ck]; if (c && Date.now() - c.t < 6 * 3600 * 1000) return c.v;
+  const api = "https://" + site + ".goatcounter.com/api/v0/", H = { headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" } };
+  const getj = async (u) => { const r = await fetch(api + u, H); if (!r.ok) { let b = ""; try { b = (await r.text()).slice(0, 120); } catch (e) {} throw new Error(u.split("?")[0] + " " + r.status + " " + b); } return r.json(); };
+  try {
+    const ids = {}; let after = 0;
+    for (let guard = 0; guard < 200; guard++) {
+      const j = await getj("paths?Limit=200" + (after ? "&After=" + after : ""));
+      for (const x of j.paths || []) { after = Math.max(after, x.id); if (x.event && x.path.indexOf(prefix) === 0) ids[x.id] = x.path; }
+      if (!j.more) break;
+    }
+    const end = new Date(), start = new Date(end.getTime() - days * 864e5), iso = (d) => d.toISOString().slice(0, 13) + ":00:00Z";
+    const list = Object.keys(ids), counts = {};
+    for (let i = 0; i < list.length; i += 50) {
+      const chunk = list.slice(i, i + 50), q = chunk.map((id) => "&include_paths=" + id).join("");
+      const j = await getj("stats/hits?limit=100&start=" + iso(start) + "&end=" + iso(end) + q);
+      for (const h of j.hits || []) if (h.count) counts[h.path] = h.count;
+    }
+    const v = { ok: true, prefix, days, n: Object.keys(counts).length, counts };
+    evCache[ck] = { t: Date.now(), v }; return v;
+  } catch (e) { return { ok: false, why: String(e.message || e).slice(0, 200) }; }
+}
 async function history(days) {
   const key = String(days);
   if (Date.now() - histCache.t < 10 * 60 * 1000 && histCache.k === key && histCache.v) return histCache.v;
@@ -468,6 +495,13 @@ const server = http.createServer(async (req, res) => {
       const days = [7, 30, 90, 365].indexOf(Number(url.searchParams.get("days"))) >= 0 ? Number(url.searchParams.get("days")) : 30;
       res.writeHead(200, { "Content-Type": "application/json" });
       return res.end(JSON.stringify(await goat(days)));
+    }
+    if (url.pathname === "/gcev") {
+      const prefix = String(url.searchParams.get("prefix") || "zebritis-answer/").slice(0, 60);
+      if (!/^(normie\/)?zebritis-(answer|suggest)\//.test(prefix)) { res.writeHead(400, { "Content-Type": "application/json" }); return res.end('{"ok":false,"why":"prefix must start with zebritis-answer/ or zebritis-suggest/"}'); }
+      const days = Math.max(1, Math.min(400, Number(url.searchParams.get("days")) || 120));
+      res.writeHead(200, { "Content-Type": "application/json" });
+      return res.end(JSON.stringify(await goatEvents(prefix, days)));
     }
     if (url.pathname === "/history") {
       const days = Math.max(7, Math.min(365, Number(url.searchParams.get("days")) || 90));
