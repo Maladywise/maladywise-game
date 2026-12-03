@@ -123,10 +123,10 @@ async function goatEvents(prefix, days) {
   const api = "https://" + site + ".goatcounter.com/api/v0/", H = { headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" } };
   const getj = async (u) => { const r = await fetch(api + u, H); if (!r.ok) { let b = ""; try { b = (await r.text()).slice(0, 120); } catch (e) {} throw new Error(u.split("?")[0] + " " + r.status + " " + b); } return r.json(); };
   try {
-    const ids = {}; let after = 0;
+    const ids = {}; let after = 0, scanned = 0; const evs = [];
     for (let guard = 0; guard < 200; guard++) {
       const j = await getj("paths?Limit=200" + (after ? "&After=" + after : ""));
-      for (const x of j.paths || []) { after = Math.max(after, x.id); if (x.event && x.path.indexOf(prefix) === 0) ids[x.id] = x.path; }
+      for (const x of j.paths || []) { scanned++; after = Math.max(after, x.id); const pth = String(x.path || "").replace(/^\//, ""); if (x.event && evs.length < 5) evs.push(pth); if (pth.indexOf(prefix) === 0) ids[x.id] = x.path; }
       if (!j.more) break;
     }
     const end = new Date(), start = new Date(end.getTime() - days * 864e5), iso = (d) => d.toISOString().slice(0, 13) + ":00:00Z";
@@ -134,9 +134,9 @@ async function goatEvents(prefix, days) {
     for (let i = 0; i < list.length; i += 50) {
       const chunk = list.slice(i, i + 50), q = chunk.map((id) => "&include_paths=" + id).join("");
       const j = await getj("stats/hits?limit=100&start=" + iso(start) + "&end=" + iso(end) + q);
-      for (const h of j.hits || []) if (h.count) counts[h.path] = h.count;
+      for (const h of j.hits || []) if (h.count) counts[String(h.path).replace(/^\//, "")] = h.count;
     }
-    const v = { ok: true, prefix, days, n: Object.keys(counts).length, counts };
+    const v = { ok: true, prefix, days, scanned, matched: list.length, sampleEvents: evs, n: Object.keys(counts).length, counts };
     evCache[ck] = { t: Date.now(), v }; return v;
   } catch (e) { return { ok: false, why: String(e.message || e).slice(0, 200) }; }
 }
