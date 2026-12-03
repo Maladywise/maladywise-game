@@ -8,7 +8,7 @@
    Ties share a rank number. Never reorder a: saved picks are indices into it. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "16", TRIES = 3, WIN = 24;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "17", TRIES = 3, WIN = 24;
   var root = document.getElementById("zbr");
   // Normie mode: everyday prompts from puzzles/normie/, stats under "n-" keys (tracking prefixed "normie/" by the shell).
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", FIRST = NORMIE ? "2026-10-24" : "2026-10-18";
@@ -89,7 +89,7 @@
     return d[a.length][b.length];
   }
   // spelling-tolerant key: drop medical endings and normalise sounds (toxoplasma ~ toxoplasmosis, neumonia ~ pneumonia)
-  function phon(w) { return w.replace(/^pn/, "n").replace(/^ps/, "s").replace(/ph/g, "f").replace(/ae|oe/g, "e").replace(/y/g, "i").replace(/ck/g, "k").replace(/c(?=[aoult])/g, "k").replace(/c(?=[eiy])/g, "s").replace(/rh/g, "r").replace(/th/g, "t").replace(/kh/g, "k").replace(/qu/g, "kw").replace(/x/g, "ks").replace(/([a-z])\1+/g, "$1"); }
+  function phon(w) { return w.replace(/^pn/, "n").replace(/^ps/, "s").replace(/ph/g, "f").replace(/ae|oe/g, "e").replace(/y/g, "i").replace(/ck/g, "k").replace(/c(?=[aoult])/g, "k").replace(/c(?=[eiy])/g, "s").replace(/rh/g, "r").replace(/th/g, "t").replace(/kh/g, "k").replace(/qu/g, "kw").replace(/x/g, "ks").replace(/([a-z])\1+/g, "$1").replace(/our$/, "or").replace(/(is|iz)(e|ed|es|ing|ation)$/, "iz$2").replace(/([^aeiou])tre$/, "$1ter").replace(/ogue$/, "og"); } // US/UK: tumour = tumor, centre = center, -ise = -ize (ae/oe already folded)
   function stemw(w) { if (w.length < 6) return w; var r = w.replace(/(iasis|osis|ism|ical|ic|al|ae|ia|us|um|es|a|e|s)$/, ""); return r.length >= 4 ? r : w; }
   function key(s) { return norm(s).replace(STOP, " ").replace(/\s+/g, " ").trim().split(" ").map(function (w) { return stemw(phon(w)); }).join(""); }
   function lev2(a, b) { if (Math.abs(a.length - b.length) > 4) return 9; var d = [], i, j; for (i = 0; i <= a.length; i++) d[i] = [i]; for (j = 1; j <= b.length; j++) d[0][j] = j; for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }

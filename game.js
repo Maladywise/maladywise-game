@@ -6,7 +6,7 @@
   var script = document.currentScript;
   var BASE = new URL(".", script ? script.src : location.href).href;
   var MAX = 6;
-  var BUILD = "2026-11-08a";                 // bump on every release so phones pick up new styles
+  var BUILD = "2026-12-04a";                 // bump on every release so phones pick up new styles
   // Normie mode ("What am I?"): cases from cases/normie/, stats under "n-" keys, no medical wording.
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", CDIR = NORMIE ? "cases/normie/" : "cases/", NAME = NORMIE ? "Dxtective (Normie)" : "Dxtective";
 
@@ -110,6 +110,8 @@
     return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2019']/g, "'")
       .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
   }
+  // US and UK spellings count as the same answer (4 Dec 2026): anemia = anaemia, edema = oedema, tumor = tumour, center = centre, -ize = -ise
+  function usuk(s) { return norm(s).replace(/'/g, "").split(" ").map(function (w) { return w.replace(/ae/g, "e").replace(/oe/g, "e").replace(/our$/, "or").replace(/(is|iz)(e|ed|es|ing|ation|ations)$/, "iz$2").replace(/([^aeiou])tre$/, "$1ter").replace(/ogue$/, "og").replace(/yse$/, "yze"); }).join(" "); }
   function tokens(s) { return norm(s).replace(/'/g, "").split(" ").filter(function (w) { return w.length >= 4 && !STOP[w]; }); }
   function isNonsense(n) {
     var bare = n.replace(/[^a-z]/g, "");
@@ -235,14 +237,14 @@
     var raw = $("guess").value.trim(); if (!raw) { say(NORMIE ? "Type something. Anything. Ideally a guess." : "Type something. Anything. Ideally a diagnosis."); return; }
 var sw0 = window.MW_swear && MW_swear(raw); if (sw0) { $("guess").value = ""; say(sw0); return; }
         var n = norm(raw); $("guess").value = "";
-    if ((C.accept || []).some(function (a) { return norm(a) === n; }) || norm(C.answer) === n) { finish(true); render(); return; }
+    if ((C.accept || []).concat([C.answer]).some(function (a) { return norm(a) === n || usuk(a) === usuk(n); })) { finish(true); render(); return; }
     var tc = typoCands(n);
     if (tc.length) { loadDict(function (D) { if (tc.some(function (ch) { return ch.every(function (w) { return !D[w]; }); })) { finish(true); render(); say("Spelling forgiven \u2713 " + C.answer + "."); } else wrongPath(raw, n); }); return; }
     if (nearly(n)) { finish(true); render(); say("Close enough \u2713 Full answer: " + C.answer + "."); return; } // subtype not needed
     wrongPath(raw, n);
   };
   // Nearly right: the guess matches the answer once brackets and 'type 1' style qualifiers are dropped. Counts as solved.
-  function bare(s) { return norm(s.replace(/\([^)]*\)/g, " ")).replace(/\b(type|grade|stage|class)\b/g, " ").replace(/\b([0-9]+|i{1,3}|iv|v|a|b|c)\b/g, " ").replace(/\s+/g, " ").trim(); }
+  function bare(s) { return usuk(s.replace(/\([^)]*\)/g, " ")).replace(/\b(type|grade|stage|class)\b/g, " ").replace(/\b([0-9]+|i{1,3}|iv|v|a|b|c)\b/g, " ").replace(/\s+/g, " ").trim(); }
   function nearly(n) { var b = bare(n); return b.length > 3 && (C.accept || []).concat([C.answer]).some(function (a) { return bare(a) === b; }); }
   function wrongPath(raw, n) {
     if (st.wrong.some(function (w) { return norm(w) === n; })) { say(pick(SASS.repeat)); return; }
