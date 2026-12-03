@@ -126,7 +126,8 @@ async function goatEvents(prefix, days) {
     const ids = {}; let after = 0, scanned = 0; const evs = [];
     for (let guard = 0; guard < 200; guard++) {
       const j = await getj("paths?Limit=200&limit=200" + (after ? "&After=" + after + "&after=" + after : "")), before = after;
-      for (const x of j.paths || []) { scanned++; after = Math.max(after, x.id); const pth = String(x.path || "").replace(/^\//, ""); if (x.event && evs.length < 5) evs.push(pth); if (pth.indexOf(prefix) === 0) ids[x.id] = x.path; }
+      for (const x of j.paths || []) { scanned++; after = x.id; // cursor = last id on the page (pages may not be in ascending order)
+        const pth = String(x.path || "").replace(/^\//, ""); if (x.event && evs.length < 5) evs.push(pth); if (pth.indexOf(prefix) === 0) ids[x.id] = x.path; }
       if (!(j.paths || []).length || after === before) break; // page until empty (the "more" flag is unreliable)
     }
     const end = new Date(), start = new Date(end.getTime() - days * 864e5), iso = (d) => d.toISOString().slice(0, 13) + ":00:00Z";
