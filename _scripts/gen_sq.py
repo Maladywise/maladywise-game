@@ -245,7 +245,7 @@ LD = [
   "about": [{"@type": "Thing", "name": "Medical specialties"}, {"@type": "Thing", "name": "Medical careers"}],
   "audience": {"@type": "Audience", "audienceType": "Medical students, junior doctors, nurses, allied health students and the curious"},
   "author": {"@type": "Organization", "name": "Malady Wise", "url": "https://maladywise.com/"},
-  "publisher": {"@type": "Organization", "name": "Malady Wise", "url": "https://maladywise.com/"},
+  "publisher": {"@type": "Organization", "@id": "https://maladywise.com/#org", "name": "Malady Wise", "url": "https://maladywise.com/"},
   "dateModified": "2026-11-08"},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQS]},

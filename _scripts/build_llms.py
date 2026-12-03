@@ -7,7 +7,7 @@ SM = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
 urls = re.findall(r"<loc>https://maladywise\.com(/[^<]*)</loc>", SM)
 
 SECTIONS = [
-    ("Daily medical puzzles and games", lambda p: p.count("/") == 2 and os.path.exists(os.path.join(ROOT, p.strip("/"), "puzzles")) or p in ("/medical-games/", "/arcade/") or p.rstrip("/").split("/")[-1] in ("stackulus", "mergeon", "basil-clover")),
+    ("Daily medical puzzles and games", lambda p: p.count("/") == 2 and os.path.exists(os.path.join(ROOT, p.strip("/"), "puzzles")) or p in ("/medical-games/", "/arcade/", "/dxtective/", "/triviosis/") or p.rstrip("/").split("/")[-1] in ("stackulus", "mergeon", "basil-clover")),
     ("Quizzes", lambda p: "quiz" in p and "/archive" not in p),
     ("Blood test results explained", lambda p: p.startswith("/blood-tests/")),
     ("GLP-1 medicines (semaglutide, tirzepatide)", lambda p: p.startswith("/glp-1/")),
@@ -21,6 +21,7 @@ SECTIONS = [
     ("For doctors and GPs", lambda p: p.startswith(("/mbs-billing/", "/gp-school/", "/rare-conditions/"))),
 ]
 SKIP = ("/archive", "/specialists/", "/tag-review/", "/case-1/", "/mental-health-check/")
+ARCHIVED = ("/suturix/", "/sudokrine/", "/sensitosis/", "/cryptoplexy/", "/grand-rounds/", "/dxtective-gauntlet/", "/triagic/", "/nomulous/", "/lunicorn/", "/fridaemia/")  # archived games (4 Dec 2026)
 
 def meta(p):
     f = os.path.join(ROOT, p.strip("/"), "index.html") if p != "/" else os.path.join(ROOT, "index.html")
@@ -35,7 +36,7 @@ def meta(p):
 groups = {name: [] for name, _ in SECTIONS}
 groups["Health fact sheets (conditions)"] = []
 for p in urls:
-    if p == "/" or any(x in p for x in SKIP):
+    if p == "/" or any(x in p for x in SKIP) or p in ARCHIVED:
         continue
     title, desc = meta(p)
     if not title:
@@ -70,8 +71,21 @@ for name in order:
     for p, t, d in items:
         out.append(f"- [{t}](https://maladywise.com{p})" + (f": {d}" if d else ""))
     out.append("")
-open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(out))
-print("llms.txt:", sum(len(v) for v in groups.values()), "pages")
+open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8").write("\n".join(out))
+# Short llms.txt (4 Dec 2026): the essentials an AI assistant needs, with a pointer to the full list.
+HUBS = [("/medical-games/", "All daily medical games"), ("/quizzes/", "All quizzes"), ("/conditions/", "Health fact sheets A to Z"), ("/medicines/", "Medicines explained"),
+        ("/blood-tests/", "Blood test results explained"), ("/tools/", "Calculators and tools"), ("/exercises/", "Exercise handouts"), ("/deep-dives/", "Deep dives for health professionals"),
+        ("/mbs-billing/", "MBS billing guide for Australian GPs"), ("/days/", "World health days calendar"), ("/about/", "About Malady Wise and how pages are made")]
+KEY = ["/mbs-billing/", "/tools/iron-infusion/", "/medicines/dexamfetamine/", "/glp-1/pbs-cost-australia/", "/hiccups/", "/deep-dives/pots/", "/pots/", "/perioral-dermatitis/",
+       "/blood-tests/high-potassium/", "/blood-tests/high-alt/", "/iron/", "/blood-pressure/", "/uti/", "/shingles/", "/anatomy-quiz/", "/ecg-quiz/", "/x-ray-quiz/"]
+short = out[:out.index("## " + order[0])] if ("## " + order[0]) in out else out[:10]
+short += ["## Start here", ""] + ["- [%s](https://maladywise.com%s)" % (t, p) for p, t in HUBS] + [""]
+short += ["## Daily medical games (free, new every day at midnight Sydney time)", ""] + ["- [%s](https://maladywise.com%s)" % (t, p) + (": " + d if d else "") for p, t, d in sorted(groups["Daily medical puzzles and games"], key=lambda x: x[1].lower()) if p.count("/") == 2 and p not in ("/medical-games/", "/arcade/")] + [""]
+allp = {p: (t, d) for v in groups.values() for p, t, d in v}
+short += ["## Popular pages", ""] + ["- [%s](https://maladywise.com%s)" % (allp[p][0], p) + (": " + allp[p][1] if allp[p][1] else "") for p in KEY if p in allp] + [""]
+short += ["## Everything else", "", "- [Full list of every page with a one-line summary](https://maladywise.com/llms-full.txt)", ""]
+open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(short))
+print("llms.txt:", len(short), "lines; llms-full.txt:", sum(len(v) for v in groups.values()), "pages")
 
 # Home page "Read this week" row (data/home-reads.json)
 import subprocess as _sp, sys as _sys
@@ -79,3 +93,6 @@ _sp.run([_sys.executable, __import__("os").path.join(__import__("os").path.dirna
 
 # Site search index (data/search-index.json)
 _sp.run([_sys.executable, __import__("os").path.join(__import__("os").path.dirname(__file__), "build_search.py")])
+
+# Key facts boxes on ladder fact sheets (4 Dec 2026)
+_sp.run([_sys.executable, __import__("os").path.join(__import__("os").path.dirname(__file__), "key_facts.py")])

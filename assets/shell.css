@@ -1836,3 +1836,8 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .t3-all small{font:500 12px var(--body);opacity:.8}
 .t3-all.done{background:none;color:var(--muted);font-size:15px;padding:6px}
 .mw-archived{margin:0 0 6px;padding:10px 14px;border-radius:12px;background:var(--card);font-size:14px;text-align:left}
+/* Key facts box on fact sheets (4 Dec 2026) */
+.keyfacts{margin:14px 0 18px;padding:14px 16px;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;background:var(--card)}
+.keyfacts h2{margin:0 0 6px;font-size:18px}
+.keyfacts ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.keyfacts .kf-src{margin:8px 0 0;font-size:13px;color:var(--muted)}

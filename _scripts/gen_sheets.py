@@ -57,7 +57,7 @@ def head(url, title, desc, faq, name, kind, about_type, crumbs):
                "url": "https://maladywise.com" + url, "inLanguage": "en-AU",
                "audience": {"@type": "MedicalAudience", "audienceType": "Patient"},
                "author": {"@type": "Organization", "name": "Malady Wise", "url": "https://maladywise.com/"},
-               "publisher": {"@type": "Organization", "name": "Malady Wise", "url": "https://maladywise.com/"},
+               "publisher": {"@type": "Organization", "@id": "https://maladywise.com/#org", "name": "Malady Wise", "url": "https://maladywise.com/"},
                "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
                    {"@type": "ListItem", "position": i + 1, "name": n, "item": "https://maladywise.com" + u} for i, (n, u) in enumerate(crumbs)]},
                "about": {"@type": about_type, "name": name}, "dateModified": TODAY.strftime("%Y-%m")}
