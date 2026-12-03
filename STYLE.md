@@ -175,6 +175,7 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 
 **Daily 9am MCQ (29 Nov 2026, after a 72K-view example; scheduled automatically by the evening trends task, owner-approved):**
 - Audience: doctors and health-adjacent professionals (nurses, pharmacists, allied health, students). Write for clinicians, not the public.
+- Hook (4 Dec 2026, owner): when the date has a world/health day or a medical-history anniversary (data/health-days.json, data/events.json), open post 1 with it, e.g. "Today is World Cheetah Day 🐆" or "On this day in 1954…", then the question on a linked medical topic. 1–3 replies: the answer, a "Clinic pearl:" and a "🐧 Penguin pebble:" (weird-but-true fact). Written in chat: 7–27 Dec 2026 are already scheduled.
 - Difficulty ramps through the week: Mon easiest (core textbook) → Sun hardest (registrar/fellowship level). Question stems are short vignettes with real numbers where possible (e.g. "Potassium 7.1, broad QRS"), or "Which is NOT…" for harder days.
 - Post 1: question, four options A to D, plausible distractors (at least one tempting trap), no hints, ends "Answer in the reply 👇". No link, no image.
 - Post 2: "Answer: X) …", the why, and "The trap:" (why the tempting wrong answer is wrong).
@@ -186,7 +187,7 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - Daily rhythm:
   - 7:30am Sydney, every day: a puzzle, answer and teaching point in reply 1. Format by weekday: Mon case puzzle; Tue spot the sign (image if available); Wed zebra case; Thu quick case or Zebritis-style "name one"; Fri sign or eponym; Sat trivia; Sun a harder case for clinicians.
   - 6pm Sydney: Tue and Fri = teaching thread (6–8 numbered posts, one hard number per post, link only in the last post); Mon/Wed/Thu/Sat/Sun = optional single "Pearl 💡" or "Myth or medicine?" (verdict and source in reply).
-  - Launch/promo posts (Toxiquest, Fridaemia, Lunicorn, Triagic) and health-day posts may add a third post on their day.
+  - Health-day posts may add a third post on their day. (Fridaemia, Lunicorn, Triagic and Dx Gauntlet are archived: never post about them.)
 - Every number and claim verified against a current, reputable source; cite it in a few words ("Cochrane 2023", "INBUILD, NEJM 2019"). Australian spelling. No patient advice; doses as general guidance.
 - No "which mascot are you" posts, no "play today's puzzles" filler posts, no Zebra Mail posts. Never link /specialists/.
 - Before adding a post, check Typefully (social set 354708) for the slot: never two posts in one slot.
