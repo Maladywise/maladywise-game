@@ -121,7 +121,8 @@ async function goatEvents(prefix, days) {
   if (!tok) return { ok: false, why: "no token" };
   const ck = prefix + "|" + days, c = evCache[ck]; if (c && Date.now() - c.t < 6 * 3600 * 1000) return c.v;
   const api = "https://" + site + ".goatcounter.com/api/v0/", H = { headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" } };
-  const getj = async (u) => { const r = await fetch(api + u, H); if (!r.ok) { let b = ""; try { b = (await r.text()).slice(0, 120); } catch (e) {} throw new Error(u.split("?")[0] + " " + r.status + " " + b); } return r.json(); };
+  const nap = (ms) => new Promise((ok) => setTimeout(ok, ms));
+  const getj = async (u) => { let r; for (let t = 0; t < 6; t++) { await nap(250); r = await fetch(api + u, H); if (r.status !== 429) break; await nap(1500 * (t + 1)); } if (!r.ok) { let b = ""; try { b = (await r.text()).slice(0, 120); } catch (e) {} throw new Error(u.split("?")[0] + " " + r.status + " " + b); } return r.json(); };
   try {
     const ids = {}; let after = 0, scanned = 0; const evs = [];
     for (let guard = 0; guard < 200; guard++) {
