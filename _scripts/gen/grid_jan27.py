@@ -19,7 +19,7 @@ def medscore(ws):
         if any(k in t for k in MED): n += 1
     return n
 
-def solve(pat, rng, limit=250000):
+def solve(pat, rng, limit=40000):
     g, sl = slots(pat)
     grid = [[None if ch != "#" else "#" for ch in row] for row in g]
     cnt = [0]
@@ -65,7 +65,7 @@ d = datetime.date(2027, 1, 1)
 while d.month == 1:
     sunday = d.weekday() == 6
     best = None
-    for attempt in range(60):
+    for attempt in range(10):
         pat = PAT7 if sunday else PAT5[(len(out) + attempt) % 4]
         grid, sl = solve(pat, rng)
         if not grid: continue
@@ -76,7 +76,7 @@ while d.month == 1:
         if any(wordcount[w] >= 2 for w in ws): continue
         sc = medscore(ws)
         if best is None or sc > best[0]: best = (sc, rows, acr, dwn, ws)
-        if sc >= (6 if sunday else 5): break
+        if sc >= (5 if sunday else 4): break
     if best is None:
         print("could not build", d); sys.exit(1)
     sc, rows, acr, dwn, ws = best
