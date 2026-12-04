@@ -452,21 +452,6 @@ window.MW_secrets = function (checkBadges, esc2, get, set, mwFullNear, root, syd
       ["mousemove", "keydown", "touchstart", "scroll", "click"].forEach(function (ev) { addEventListener(ev, reset, { passive: true }); });
       reset();
     })();
-    // --- full-moon nights (player's local time, 6pm to 6am, within a day of the full moon): Ziggy pops up once a night with a link to Lunicorn ---
-    (function () {
-      if (/^\/lunicorn\//.test(location.pathname)) return;
-      var n = new Date(), fm = mwFullNear(n.getTime());
-      if (new Date(fm).toDateString() !== n.toDateString()) return; // full-moon day, local time
-      var key = "mw-moon-" + new Date(fm).toDateString(); if (get(key, 0)) return; set(key, 1);
-      setTimeout(function () { walker(M("zebritis"), { size: 90, top: 80, hop: 16, wave: 22, steps: 26, ms: 6200 }); pill('🌕 Full moon today. Ziggy has turned into something… <a href="/lunicorn/">Follow her</a>', 9000); }, 2500);
-    })();
-    // --- Friday 4:30 to 7pm local time: Fridaemia inbox is open ---
-    (function () {
-      var n = new Date(), m = n.getHours() * 60 + n.getMinutes();
-      if (n.getDay() !== 5 || m < 16 * 60 + 30 || m >= 19 * 60 || /^\/fridaemia\//.test(location.pathname) || (m >= 16 * 60 + 55 && m <= 17 * 60 + 10)) return;
-      var k = "mw-fridaemia-pill-" + n.toDateString(); if (get(k, 0)) return; set(k, 1);
-      setTimeout(function () { pill('📥 Eight results just landed in your inbox. <a href="/fridaemia/">Fridaemia is open</a> all Friday.', 8000); }, 3000);
-    })();
     // --- Friday 4:55 to 5:10pm local time ---
     (function () {
       var n = new Date(), m = n.getHours() * 60 + n.getMinutes();
