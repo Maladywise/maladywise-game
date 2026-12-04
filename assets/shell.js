@@ -324,9 +324,7 @@
   // Today's 3 (25 Nov 2026): Dxtective and Wordemic always; slot 3 is a special game open right now
   // (Lunicorn on full-moon days, Toxiquest in December, Fridaemia on Fridays, Dx Gauntlet on Sundays),
   // otherwise the most-played daily game (today's live counts, or yesterday's early in the day), with Zebritis as the fallback.
-  var SPECIAL3 = [["lunicorn", "Lunicorn", "Ziggy’s colours", "zebritis", "#5B3A8E", "#C9A3DD", 3],
-    ["toxiquest", "Toxiquest", "Poison mysteries", "allergy", "#2E6B3A", "#8FD18A", 4],
-    ["fridaemia", "Fridaemia", "Friday 5pm results", "layla", "#8A5A00", "#F2C46B", 4],
+  var SPECIAL3 = [["toxiquest", "Toxiquest", "Poison mysteries", "allergy", "#2E6B3A", "#8FD18A", 4],
     ["dxtective-gauntlet", "Dx Gauntlet", "Ten cases, no slips", "sherlock", "#4A3480", "#B9A6E8", 8]];
   function specialNow() {
     if (NORMIE) return null;
@@ -1427,7 +1425,7 @@
     if (!BETA) return;
     var path = location.pathname;
     // new games still in testing; each drops its Beta tag on its launch day (local date)
-    var LAUNCH = { nomulous: "", toxiquest: "2026-12-01", stackulus: "", sudokrine: "", fridaemia: "2026-12-11", lunicorn: "2026-12-24", triagic: "2027-01-11" };
+    var LAUNCH = { nomulous: "", toxiquest: "2026-12-01", stackulus: "", sudokrine: "", fridaemia: "2026-12-01", lunicorn: "2026-12-01", triagic: "2026-12-01" }; // 4 Dec 2026: archived, no launch dates
     var gm = path.match(/^\/(nomulous|triagic|lunicorn|fridaemia|toxiquest|stackulus|sudokrine)\//), dn = new Date();
     var today = dn.getFullYear() + "-" + ("0" + (dn.getMonth() + 1)).slice(-2) + "-" + ("0" + dn.getDate()).slice(-2);
     var betaGame = !!gm && !(LAUNCH[gm[1]] && today >= LAUNCH[gm[1]]);
