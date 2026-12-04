@@ -5,7 +5,7 @@
    Storage: tq-stats, tq-day-YYYY-MM-DD (shell watches tq-day- for "done"). Medical only. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "1", OPEN = "2026-12-01";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "2", OPEN = "2026-12-01";
   var root = document.getElementById("tq");
   if (!document.querySelector("link[data-tq]")) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "tq.css?v=" + BUILD; l.setAttribute("data-tq", ""); document.head.appendChild(l); }
   root.innerHTML =
