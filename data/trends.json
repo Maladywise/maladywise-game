@@ -2327,6 +2327,26 @@
     "pyrosis"
    ],
    "note": "Google Trends file fetched 2026-12-02T15:19Z (about 17 h old); fresh fetch not triggered. Considered but not used: upadacitinib first systemic vitiligo therapy (FDA 23 Nov 2026), finasteride (AU Health), Ebola DRC 2026."
+  },
+  {
+   "date": "2026-12-05",
+   "main_theme": "International Volunteer Day (priority 3) with World Soil Day (priority 5) nod. Already themed by the monthly build across Triviosis, Zebritis, Comorbix, Gridectomy, Wordemic, Morphemia, Linkase, Dxtective, Panelysis, Glimpsis and Anatomegaly: kept.",
+   "source": "world day",
+   "terms_used": [
+    "vitamin B3 and fatty liver disease (GB Health 2K): Triviosis Q3 Goldberger's 1915 Rankin prison volunteers and pellagra, explanation notes the mouse study (Metabolism 2025, niacin lowers miR-93); replaces the Landsteiner question",
+    "new covid variant (US Health 5K) / covid-19 (AU Health): Triviosis Q5 UK COVID-19 human challenge study volunteers, virus first in throat at ~40 h vs nose ~58 h (Imperial, Nature Medicine 2022); replaces the AB plasma question",
+    "decaffeination (GB Health 5K): Triviosis Q7 methylene chloride metabolised to carbon monoxide (CDC ATSDR MMG); FDA petition still pending, 10 ppm decaf limit (Daily Coffee News 18 Nov 2026); replaces the rapamycin question",
+    "9am MCQ: planned hyperkalaemia/IV calcium draft re-checked (UKKA 2026 guideline), Resonium brand name replaced with 'oral potassium binder', scheduled"
+   ],
+   "niche_terms": [
+    "methylene chloride decaf",
+    "Goldberger pellagra prison experiment",
+    "COVID-19 human challenge study"
+   ],
+   "games": [
+    "triviosis"
+   ],
+   "note": "trends-google.json fetched 2026-12-03T19:59Z (about 13 h old); fresh fetch could not be triggered from this run. Not used: UKHSA MenB cluster in south-east London SEND school community (1 Dec 2026; children, sensitive); NHS AI cardiac CT (no new story found, 2025 data); heatwave australia (used 4 Dec)."
   }
  ],
  "suggested_days": [
