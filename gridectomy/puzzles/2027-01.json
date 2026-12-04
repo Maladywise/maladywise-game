@@ -341,7 +341,8 @@
     "len": 3,
     "clue": "Organ checked with a slit lamp"
    }
-  ]
+  ],
+  "big": true
  },
  {
   "date": "2027-01-04",
@@ -604,13 +605,13 @@
  {
   "date": "2027-01-07",
   "number": 83,
-  "difficulty": "Medium",
+  "difficulty": "Einstein",
   "rows": [
-   "##SPA",
-   "MANOR",
-   "ALARM",
-   "SORES",
-   "SEE##"
+   "##ALL",
+   "STRIA",
+   "CAGED",
+   "AXONS",
+   "BAN##"
   ],
   "across": [
    {
@@ -618,35 +619,35 @@
     "r": 0,
     "c": 2,
     "len": 3,
-    "clue": "Place for a soak"
+    "clue": "Every one, or the commonest childhood leukaemia, for short"
    },
    {
     "n": 4,
     "r": 1,
     "c": 0,
     "len": 5,
-    "clue": "Grand house"
+    "clue": "A single stretch mark, or a line in the brain (___ terminalis)"
    },
    {
     "n": 6,
     "r": 2,
     "c": 0,
     "len": 5,
-    "clue": "Smoke ___, or what a bird flu find in wild birds can raise"
+    "clue": "Behind bars, as the heart is by the ribs"
    },
    {
     "n": 7,
     "r": 3,
     "c": 0,
     "len": 5,
-    "clue": "Ulcers"
+    "clue": "Long cables leaving nerve cell bodies"
    },
    {
     "n": 8,
     "r": 4,
     "c": 0,
     "len": 3,
-    "clue": "Visit your GP: '___ a doctor'"
+    "clue": "Prohibition (asbestos got a total one in Australia in 2003)"
    }
   ],
   "down": [
@@ -655,35 +656,35 @@
     "r": 0,
     "c": 2,
     "len": 5,
-    "clue": "Wire loop for removing a polyp, or a trap"
+    "clue": "Noble gas in lasers that weld retinal tears shut"
    },
    {
     "n": 2,
     "r": 0,
     "c": 3,
     "len": 4,
-    "clue": "Skin opening"
+    "clue": "The spleen, to old anatomists (hence 'lienal')"
    },
    {
     "n": 3,
     "r": 0,
     "c": 4,
     "len": 4,
-    "clue": "Where BP cuffs go"
+    "clue": "Young men; or, in cardiology, the 'widowmaker' arteries"
    },
    {
     "n": 4,
     "r": 1,
     "c": 0,
     "len": 4,
-    "clue": "Incidental ___ (the dreaded 'incidentaloma')"
+    "clue": "Crust on a graze; or an old insult for a strike-breaker"
    },
    {
     "n": 5,
     "r": 1,
     "c": 1,
     "len": 4,
-    "clue": "Soothing succulent gel"
+    "clue": "Genera and species, collectively"
    }
   ]
  },
@@ -1029,7 +1030,8 @@
     "len": 3,
     "clue": "So far"
    }
-  ]
+  ],
+  "big": true
  },
  {
   "date": "2027-01-11",
@@ -1717,7 +1719,8 @@
     "len": 3,
     "clue": "___ for resale"
    }
-  ]
+  ],
+  "big": true
  },
  {
   "date": "2027-01-18",
@@ -2405,7 +2408,8 @@
     "len": 3,
     "clue": "Pigs' pen"
    }
-  ]
+  ],
+  "big": true
  },
  {
   "date": "2027-01-25",
@@ -3093,6 +3097,7 @@
     "len": 3,
     "clue": "So far"
    }
-  ]
+  ],
+  "big": true
  }
 ]

@@ -8,36 +8,42 @@
  },
  {
   "date": "2027-01-02",
+  "number": 78,
   "difficulty": "Hard",
-  "word": "CHART",
-  "definition": "A patient’s record. Paper ones used to hang at the end of the hospital bed."
+  "word": "ILEUS",
+  "definition": "Loss of normal gut movement without a physical blockage. Common for a few days after abdominal surgery; the bowel simply goes on strike."
  },
  {
   "date": "2027-01-03",
+  "number": 79,
   "difficulty": "Genius",
   "word": "SELLA",
   "definition": "Saddle-shaped hollow in the skull base that holds the pituitary (sella turcica)."
  },
  {
   "date": "2027-01-04",
+  "number": 80,
   "difficulty": "Easy",
-  "word": "COUGH",
-  "definition": "Reflex that clears the airways."
+  "word": "TOUCH",
+  "definition": "The sense Braille readers use: fingertip receptors can feel a raised dot far smaller than a grain of rice."
  },
  {
   "date": "2027-01-05",
+  "number": 81,
   "difficulty": "Easy",
   "word": "LIVER",
   "definition": "Largest internal organ. Processes nutrients, makes bile, clears drugs and toxins."
  },
  {
   "date": "2027-01-06",
+  "number": 82,
   "difficulty": "Medium",
   "word": "COLON",
   "definition": "Large intestine. Absorbs water and forms stool."
  },
  {
   "date": "2027-01-07",
+  "number": 83,
   "difficulty": "Medium",
   "word": "ULCER",
   "definition": "Break in skin or mucous membrane that fails to heal."
@@ -51,36 +57,42 @@
  },
  {
   "date": "2027-01-09",
+  "number": 85,
   "difficulty": "Hard",
   "word": "UVULA",
   "definition": "Fleshy tag hanging from the back of the soft palate."
  },
  {
   "date": "2027-01-10",
+  "number": 86,
   "difficulty": "Genius",
   "word": "HILUM",
   "definition": "Notch where vessels and nerves enter an organ such as the lung or kidney."
  },
  {
   "date": "2027-01-11",
+  "number": 87,
   "difficulty": "Easy",
   "word": "NERVE",
   "definition": "Bundle of fibres carrying signals between the brain and body."
  },
  {
   "date": "2027-01-12",
+  "number": 88,
   "difficulty": "Easy",
   "word": "ROUND",
   "definition": "The team’s daily visit to every patient on the ward. Juniors write very fast."
  },
  {
   "date": "2027-01-13",
+  "number": 89,
   "difficulty": "Medium",
   "word": "BURPS",
   "definition": "Gas escaping from the stomach. Fizzy drinks and eating quickly cause more of them."
  },
  {
   "date": "2027-01-14",
+  "number": 90,
   "difficulty": "Medium",
   "word": "GLAND",
   "definition": "Organ that makes and releases substances such as hormones."
@@ -94,36 +106,42 @@
  },
  {
   "date": "2027-01-16",
+  "number": 92,
   "difficulty": "Hard",
   "word": "PINNA",
   "definition": "The visible outer ear flap."
  },
  {
   "date": "2027-01-17",
+  "number": 93,
   "difficulty": "Genius",
   "word": "TOPHI",
   "definition": "Chalky urate deposits under the skin in chronic gout."
  },
  {
   "date": "2027-01-18",
+  "number": 94,
   "difficulty": "Easy",
-  "word": "SWEAT",
-  "definition": "Cooling fluid from skin glands. Palms and soles have the most glands."
+  "word": "TEETH",
+  "definition": "Adults have 32, children 20. Enamel is the hardest substance in the human body."
  },
  {
   "date": "2027-01-19",
+  "number": 95,
   "difficulty": "Easy",
   "word": "BONES",
   "definition": "Living tissue that is constantly rebuilt. Your skeleton is replaced roughly every ten years."
  },
  {
   "date": "2027-01-20",
+  "number": 96,
   "difficulty": "Medium",
   "word": "TIBIA",
   "definition": "Shin bone. The larger of the two lower-leg bones."
  },
  {
   "date": "2027-01-21",
+  "number": 97,
   "difficulty": "Medium",
   "word": "MUMPS",
   "definition": "A viral infection that swells the salivary glands by the jaw. Vaccines made it rare."
@@ -137,36 +155,42 @@
  },
  {
   "date": "2027-01-23",
+  "number": 99,
   "difficulty": "Hard",
   "word": "NARES",
   "definition": "The nostrils."
  },
  {
   "date": "2027-01-24",
+  "number": 100,
   "difficulty": "Genius",
-  "word": "TESLA",
-  "definition": "Unit of magnetic field strength. Most MRI scanners run at 1.5 or 3 of them."
+  "word": "RUGAE",
+  "definition": "Folds in the lining of the stomach, vagina or hard palate. They flatten out as the stomach fills."
  },
  {
   "date": "2027-01-25",
+  "number": 101,
   "difficulty": "Easy",
   "word": "SKULL",
   "definition": "Bones of the head that protect the brain."
  },
  {
   "date": "2027-01-26",
+  "number": 102,
   "difficulty": "Easy",
-  "word": "TRIAL",
-  "definition": "A test of a treatment in people. The randomised controlled trial is the gold standard."
+  "word": "SMOKE",
+  "definition": "Household smoke from cooking on open fires and solid fuel harms the lungs of billions of people, mostly women and children."
  },
  {
   "date": "2027-01-27",
+  "number": 103,
   "difficulty": "Medium",
   "word": "POLIO",
   "definition": "A virus that can paralyse. Vaccination has cut cases by more than 99%."
  },
  {
   "date": "2027-01-28",
+  "number": 104,
   "difficulty": "Medium",
   "word": "HIVES",
   "definition": "Itchy, raised welts (urticaria), often from an allergy or infection."
@@ -180,14 +204,16 @@
  },
  {
   "date": "2027-01-30",
+  "number": 106,
   "difficulty": "Hard",
-  "word": "BOLUS",
-  "definition": "A rounded mass of chewed food, or a single large dose of a drug."
+  "word": "FLUKE",
+  "definition": "Flatworm parasite. Schistosoma blood flukes cause schistosomiasis, one of the neglected tropical diseases, spread through freshwater snails."
  },
  {
   "date": "2027-01-31",
+  "number": 107,
   "difficulty": "Genius",
-  "word": "APGAR",
-  "definition": "Newborn score out of 10, checked at 1 and 5 minutes after birth."
+  "word": "ACRAL",
+  "definition": "Relating to the hands and feet. Leprosy damages nerves in acral areas first, so injuries to numb hands and feet go unnoticed."
  }
 ]

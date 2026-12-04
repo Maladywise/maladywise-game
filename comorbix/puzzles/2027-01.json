@@ -268,7 +268,8 @@
     "info": "Each hides ICU: artICUlate, aurICUlar, vesICUlar, retICUlum, follICUlar.",
     "level": 5
    }
-  ]
+  ],
+  "super": true
  },
  {
   "date": "2027-01-06",
@@ -641,7 +642,8 @@
     "info": "Each hides ARCH: reseARCH, mARCH, seARCH, ARCHive, stARCH.",
     "level": 5
    }
-  ]
+  ],
+  "super": true
  },
  {
   "date": "2027-01-13",
@@ -1014,7 +1016,8 @@
     "info": "Each hides CUT: aCUTe, CUTicle, subCUTaneous, exeCUTive, perCUTaneous.",
     "level": 5
    }
-  ]
+  ],
+  "super": true
  },
  {
   "date": "2027-01-20",
@@ -1328,66 +1331,67 @@
   "difficulty": "Hard",
   "groups": [
    {
-    "label": "Australian medical firsts",
+    "label": "Renewable energy sources",
+    "level": 1,
     "words": [
-     "BIONIC EAR",
-     "CERVICAL CANCER VACCINE",
-     "SPRAY-ON SKIN",
-     "ULTRASOUND SCANNER",
-     "PENICILLIN"
+     "SOLAR",
+     "WIND",
+     "HYDRO",
+     "GEOTHERMAL",
+     "BIOMASS"
     ],
-    "info": "Cochlear implant (Graeme Clark), HPV vaccine (Ian Frazer), spray-on skin (Fiona Wood), the Ultrasonic Institute's scanners, and Florey's penicillin.",
-    "level": 1
+    "info": "Sun, wind, water, the Earth's heat and plant matter. TIDAL power is renewable too, but today it was busy in your lungs."
    },
    {
-    "label": "Australian venomous animals",
+    "label": "Air pollutants",
+    "level": 2,
     "words": [
-     "FUNNEL-WEB",
-     "REDBACK",
-     "TAIPAN",
-     "STONEFISH",
-     "BLUE-RINGED OCTOPUS"
-    ],
-    "info": "All have antivenom except the blue-ringed octopus, where the treatment is breathing for the patient until the toxin wears off.",
-    "level": 2
-   },
-   {
-    "label": "Australian health bodies",
-    "words": [
-     "MEDICARE",
-     "PBS",
-     "TGA",
-     "NHMRC",
-     "AIHW"
-    ],
-    "info": "Medicare pays for care, the PBS subsidises medicines, the TGA approves them, the NHMRC funds research, the AIHW counts it all.",
-    "level": 3
-   },
-   {
-    "label": "Bush first aid for a snake bite",
-    "words": [
-     "PRESSURE BANDAGE",
-     "SPLINT",
-     "STAY STILL",
-     "MARK THE BITE",
-     "CALL 000"
-    ],
-    "info": "Don't wash the bite: the venom on the skin helps identify the snake. Don't cut, don't suck, don't use a tourniquet.",
-    "level": 4
-   },
-   {
-    "label": "Hidden OZ",
-    "words": [
-     "LOZENGE",
-     "FROZEN",
      "OZONE",
-     "DOZEN",
-     "BULLDOZER"
+     "SOOT",
+     "SMOG",
+     "RADON",
+     "BENZENE"
     ],
-    "info": "Each hides OZ: lOZenge, frOZen, OZone, dOZen, bulldOZer.",
-    "level": 5
+    "info": "Ground-level ozone, soot (black carbon), smog, radon gas seeping up from rock, and benzene from traffic and cigarette smoke."
+   },
+   {
+    "label": "Made worse by air pollution",
+    "level": 3,
+    "words": [
+     "ASTHMA",
+     "COPD",
+     "EMPHYSEMA",
+     "BRONCHITIS",
+     "STROKE"
+    ],
+    "info": "Fine particles reach deep into the lungs and the bloodstream. WHO counts stroke and heart disease among the biggest killers linked to dirty air."
+   },
+   {
+    "label": "Before 'volume' or 'capacity' in lung tests",
+    "level": 4,
+    "words": [
+     "TIDAL",
+     "VITAL",
+     "RESIDUAL",
+     "INSPIRATORY",
+     "FUNCTIONAL"
+    ],
+    "info": "Tidal volume, vital capacity, residual volume, inspiratory capacity and functional residual capacity."
+   },
+   {
+    "label": "Hidden OIL",
+    "level": 5,
+    "words": [
+     "TOILET",
+     "TURMOIL",
+     "SPOILER",
+     "BROILER",
+     "COILS"
+    ],
+    "info": "tOILet, turmOIL, spOILer, brOILer, cOILs. Burning oil, coal and gas is a big source of the fine particles in city air."
    }
-  ]
+  ],
+  "super": true
  },
  {
   "date": "2027-01-27",

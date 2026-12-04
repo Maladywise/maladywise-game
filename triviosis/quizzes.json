@@ -9518,108 +9518,108 @@
  {
   "date": "2027-01-14",
   "number": 89,
-  "difficulty": "Medium",
-  "theme": "Jungle doctors: tropical medicine",
+  "difficulty": "Einstein",
+  "theme": "Jungle doctors: hard tropical medicine",
   "questions": [
    {
-    "q": "Albert Schweitzer, born on this date in 1875, founded a hospital in?",
-    "a": "Gabon (Lambar\u00e9n\u00e9)",
+    "q": "Albert Schweitzer, born on this date in 1875, built his hospital at Lambar\u00e9n\u00e9 on which river?",
+    "a": "The Ogoou\u00e9",
     "w": [
-     "Congo",
-     "India",
-     "Brazil"
+     "The Congo",
+     "The Niger",
+     "The Zambezi"
     ],
-    "e": "He was also an organist and won the 1952 Nobel Peace Prize."
+    "e": "Lambar\u00e9n\u00e9 sits on the Ogoou\u00e9 (Ogowe) in Gabon. Schweitzer won the 1952 Nobel Peace Prize."
    },
    {
-    "q": "Malaria is caused by a parasite called?",
-    "a": "Plasmodium",
+    "q": "Plasmodium knowlesi, a cause of severe malaria in South-East Asia, naturally lives in?",
+    "a": "Long-tailed macaques",
     "w": [
-     "Trypanosoma",
-     "Leishmania",
-     "Giardia"
+     "Orangutans",
+     "Fruit bats",
+     "Pangolins"
     ],
-    "e": "Plasmodium falciparum is the most dangerous."
+    "e": "Long-tailed and pig-tailed macaques are its reservoir. It multiplies every 24 hours, so parasite counts climb fast."
    },
    {
-    "q": "Which insect spreads sleeping sickness?",
-    "a": "Tsetse fly",
+    "q": "Which two malaria species leave dormant hypnozoites in the liver that cause relapses?",
+    "a": "P. vivax and P. ovale",
     "w": [
-     "Sandfly",
-     "Mosquito",
-     "Kissing bug"
+     "P. falciparum and P. malariae",
+     "P. knowlesi and P. vivax",
+     "P. malariae and P. ovale"
     ],
-    "e": "African trypanosomiasis."
+    "e": "That's why primaquine or tafenoquine is added: to clear the liver stage after the blood stage is treated."
    },
    {
-    "q": "Chagas disease is spread by?",
-    "a": "Kissing bugs",
+    "q": "Roma\u00f1a's sign, painless swelling of one eyelid, marks where which parasite got in?",
+    "a": "Trypanosoma cruzi",
     "w": [
-     "Ticks",
-     "Tsetse flies",
-     "Lice"
+     "Loa loa",
+     "Onchocerca volvulus",
+     "Leishmania braziliensis"
     ],
-    "e": "They bite near the lips at night, hence the name."
+    "e": "The kissing bug's faeces get rubbed into the eye. T. cruzi causes Chagas disease."
    },
    {
-    "q": "Dengue is spread by which mosquito?",
-    "a": "Aedes",
+    "q": "Winterbottom's sign, swollen glands at the back of the neck, is a clue to?",
+    "a": "West African sleeping sickness",
     "w": [
-     "Anopheles",
-     "Culex",
-     "Mansonia"
+     "Visceral leishmaniasis",
+     "Lymphatic filariasis",
+     "Scrub typhus"
     ],
-    "e": "Aedes bite in the daytime."
+    "e": "Described by Thomas Winterbottom in 1803 in Sierra Leone. Slave traders used it to spot sick captives."
    },
    {
-    "q": "Which drug, from cinchona bark, was the first effective malaria treatment?",
-    "a": "Quinine",
+    "q": "Transient, itchy 'Calabar swellings' on the limbs are caused by?",
+    "a": "Loa loa",
     "w": [
-     "Artemisinin",
-     "Chloroquine",
-     "Penicillin"
+     "Onchocerca volvulus",
+     "Wuchereria bancrofti",
+     "Dracunculus medinensis"
     ],
-    "e": "It gives tonic water its bitter taste."
+    "e": "The African eye worm. The adult worm can sometimes be seen crawling across the white of the eye."
    },
    {
-    "q": "Artemisinin, from sweet wormwood, won Tu Youyou a Nobel Prize in?",
-    "a": "2015",
+    "q": "Fexinidazole, approved in 2018, was the first all-oral treatment for?",
+    "a": "Gambiense sleeping sickness",
     "w": [
-     "1975",
-     "1995",
-     "2025"
+     "Chagas disease",
+     "Visceral leishmaniasis",
+     "River blindness"
     ],
-    "e": "She found the method in a 1,600-year-old Chinese text."
+    "e": "Developed by DNDi with Sanofi, it spared many patients the old arsenic drug melarsoprol and hospital infusions."
    },
    {
-    "q": "Leprosy mainly damages the skin and?",
-    "a": "Nerves",
+    "q": "The Mazzotti reaction, intense itch and fever as microfilariae die, was first described with?",
+    "a": "Diethylcarbamazine",
     "w": [
-     "Liver",
-     "Bones only",
-     "Heart"
+     "Ivermectin",
+     "Albendazole",
+     "Praziquantel"
     ],
-    "e": "Loss of feeling leads to unnoticed injuries."
+    "e": "Luis Mazzotti described it in 1948. It's why diethylcarbamazine is avoided in onchocerciasis."
    },
    {
-    "q": "Yellow fever gets its name from?",
-    "a": "Jaundice",
+    "q": "After IV ceftazidime or meropenem, melioidosis 'eradication' therapy is usually months of?",
+    "a": "Co-trimoxazole",
     "w": [
-     "Yellow vomit",
-     "Yellow mosquitoes",
-     "Yellow sweat"
+     "Amoxicillin",
+     "Ciprofloxacin",
+     "Azithromycin"
     ],
-    "e": "It damages the liver."
+    "e": "Burkholderia pseudomallei hides inside cells, so a long oral phase cuts relapse. Diabetes is the biggest risk factor."
    },
    {
-    "q": "Australia\u2019s tropical north has which melioidosis-causing bacterium in its soil?",
-    "a": "Burkholderia pseudomallei",
+    "q": "In the 2021 AWED trial in Yogyakarta, mosquitoes carrying which bacterium cut dengue cases by 77%?",
+    "a": "Wolbachia",
     "w": [
-     "Mycobacterium ulcerans",
-     "Coxiella burnetii",
-     "Leptospira"
+     "Bacillus thuringiensis",
+     "Rickettsia felis",
+     "Spiroplasma"
     ],
-    "e": "Cases spike after heavy wet-season rain."
+    "e": "Wolbachia stops Aedes aegypti passing on dengue. The World Mosquito Program began at Monash University in Australia."
    }
   ]
  },
@@ -10603,107 +10603,107 @@
   "date": "2027-01-24",
   "number": 99,
   "difficulty": "Genius",
-  "theme": "Cranial nerves",
+  "theme": "Lessons in medicine: International Day of Education",
   "questions": [
    {
-    "q": "Moebius Syndrome Awareness Day. Moebius syndrome mainly affects cranial nerves?",
-    "a": "6 and 7",
+    "q": "Whose 1910 report closed many poor-quality North American medical schools?",
+    "a": "Abraham Flexner",
     "w": [
-     "1 and 2",
-     "9 and 10",
-     "11 and 12"
+     "William Osler",
+     "John Shaw Billings",
+     "William Halsted"
     ],
-    "e": "People can\u2019t smile or move their eyes sideways."
+    "e": "The Flexner Report pushed for science-based, university medical schools. It also shut most schools that trained Black and women doctors."
    },
    {
-    "q": "Which cranial nerve has the longest course inside the skull?",
-    "a": "Abducens (6)",
+    "q": "Elizabeth Garrett Anderson qualified in 1865 through a loophole in which body's licence?",
+    "a": "The Society of Apothecaries",
     "w": [
-     "Olfactory (1)",
-     "Vagus (10)",
-     "Hypoglossal (12)"
+     "The Royal College of Physicians",
+     "The Royal College of Surgeons",
+     "The University of London"
     ],
-    "e": "Why it\u2019s often affected by raised pressure."
+    "e": "Its charter didn't exclude women, so she passed its exam. It promptly changed the rules."
    },
    {
-    "q": "Which cranial nerve is the only one to leave the back of the brainstem?",
-    "a": "Trochlear (4)",
+    "q": "Problem-based learning in medical school was pioneered in 1969 at?",
+    "a": "McMaster University",
     "w": [
-     "Oculomotor (3)",
-     "Abducens (6)",
-     "Facial (7)"
+     "Harvard University",
+     "Maastricht University",
+     "University of Newcastle"
     ],
-    "e": "It\u2019s also the thinnest."
+    "e": "Maastricht (1974) and Newcastle, Australia (1978) were early adopters."
    },
    {
-    "q": "Bell\u2019s palsy affects which nerve?",
-    "a": "Facial (7)",
+    "q": "The OSCE, the circuit-of-stations clinical exam, was first described in 1975 by Ronald Harden at?",
+    "a": "Dundee",
     "w": [
-     "Trigeminal (5)",
-     "Vestibulocochlear (8)",
-     "Hypoglossal (12)"
+     "Edinburgh",
+     "Glasgow",
+     "McMaster"
     ],
-    "e": "The forehead is weak too."
+    "e": "Published in the BMJ. Students worldwide have been nervously watching the bell ever since."
    },
    {
-    "q": "Which nerve carries taste from the front two-thirds of the tongue?",
-    "a": "Facial nerve (chorda tympani)",
+    "q": "In Miller's pyramid of clinical competence (1990), the top level is?",
+    "a": "Does",
     "w": [
-     "Glossopharyngeal",
-     "Hypoglossal",
-     "Trigeminal"
+     "Shows how",
+     "Knows how",
+     "Teaches"
     ],
-    "e": "It passes through the middle ear."
+    "e": "Knows, knows how, shows how, does: from book learning to real practice."
    },
    {
-    "q": "Trigeminal neuralgia causes?",
-    "a": "Electric-shock face pain",
+    "q": "In the revised Bloom's taxonomy (2001), the highest level of thinking is?",
+    "a": "Create",
     "w": [
-     "Facial droop",
-     "Loss of smell",
-     "Double vision"
+     "Evaluate",
+     "Analyse",
+     "Apply"
     ],
-    "e": "Carbamazepine is first-line."
+    "e": "Remember, understand, apply, analyse, evaluate, create. The original 1956 version topped out at evaluation."
    },
    {
-    "q": "Which cranial nerve drives saliva from the parotid gland?",
-    "a": "Glossopharyngeal (9)",
+    "q": "The surgical residency system, with its 'see one, do one, teach one' reputation, is most linked to which Johns Hopkins surgeon?",
+    "a": "William Halsted",
     "w": [
-     "Facial (7)",
-     "Trigeminal (5)",
-     "Vagus (10)"
+     "Harvey Cushing",
+     "Joseph Lister",
+     "William Osler"
     ],
-    "e": "Its fibres hitch a ride with a branch of the trigeminal to get there."
+    "e": "Halsted built the first formal surgical residency in the 1890s."
    },
    {
-    "q": "A \u2018down and out\u2019 eye with a droopy lid and big pupil suggests a problem with?",
-    "a": "Oculomotor (3)",
+    "q": "The Hippocratic Oath promises to teach the art of medicine, without fee, to?",
+    "a": "The teacher's own children",
     "w": [
-     "Trochlear (4)",
-     "Abducens (6)",
-     "Optic (2)"
+     "Any patient who asks",
+     "The king's physicians",
+     "Orphans of the city"
     ],
-    "e": "A painful one can mean an aneurysm."
+    "e": "Medicine was a family guild. Modern versions replace this with respect for teachers and sharing knowledge."
    },
    {
-    "q": "Shrugging the shoulders tests cranial nerve?",
-    "a": "11 (accessory)",
+    "q": "Who is regarded as the first M\u0101ori medical doctor, graduating in 1899?",
+    "a": "M\u0101ui P\u014dmare",
     "w": [
-     "10 (vagus)",
-     "12 (hypoglossal)",
-     "9 (glossopharyngeal)"
+     "Peter Buck",
+     "\u0100pirana Ngata",
+     "James Carroll"
     ],
-    "e": "It supplies trapezius and sternocleidomastoid."
+    "e": "He trained in Chicago and became New Zealand's first M\u0101ori health officer. Peter Buck (Te Rangi H\u012broa) graduated from Otago in 1904."
    },
    {
-    "q": "When the hypoglossal nerve is damaged, the tongue points?",
-    "a": "Towards the damaged side",
+    "q": "Avicenna's Canon of Medicine stayed a set textbook in some European universities until roughly?",
+    "a": "The 17th century",
     "w": [
-     "Away from the damaged side",
-     "Straight up",
-     "It can\u2019t move at all"
+     "The 12th century",
+     "The 14th century",
+     "The 20th century"
     ],
-    "e": "The healthy side pushes it over."
+    "e": "Written around 1025, it was still taught at Montpellier and Leuven into the 1600s."
    }
   ]
  },
@@ -10819,107 +10819,107 @@
   "date": "2027-01-26",
   "number": 101,
   "difficulty": "Easy",
-  "theme": "Kids\u2019 hearts",
+  "theme": "Clean air: International Day of Clean Energy",
   "questions": [
    {
-    "q": "Kawasaki Disease Awareness Day. Kawasaki disease mainly affects?",
-    "a": "Children under five",
+    "q": "According to WHO, about what share of the world's people breathe air above its guideline limits?",
+    "a": "99%",
     "w": [
-     "Teenagers",
-     "Older adults",
-     "Newborns only"
+     "50%",
+     "75%",
+     "25%"
     ],
-    "e": "Fever for five days or more is the key feature."
+    "e": "WHO's 2022 data: almost everyone on Earth breathes air that exceeds at least one guideline level."
    },
    {
-    "q": "Kawasaki disease can damage which blood vessels?",
-    "a": "Coronary arteries",
+    "q": "Household air pollution mostly comes from cooking and heating with?",
+    "a": "Wood, coal, dung or kerosene",
     "w": [
-     "Leg veins",
-     "Lung capillaries",
-     "Kidney arteries only"
+     "Gas or electric stoves",
+     "Microwave ovens",
+     "Induction cooktops"
     ],
-    "e": "Early treatment with immunoglobulin protects them."
+    "e": "About 2 billion people still cook on open fires or simple stoves burning polluting fuels, WHO says."
    },
    {
-    "q": "A child\u2019s normal heart rate is?",
-    "a": "Faster than an adult\u2019s",
+    "q": "WHO estimates outdoor and household air pollution together cause about how many deaths a year?",
+    "a": "About 7 million",
     "w": [
-     "Slower than an adult\u2019s",
-     "The same as an adult\u2019s",
-     "Irregular"
+     "About 70,000",
+     "About 700,000",
+     "About 70 million"
     ],
-    "e": "A newborn\u2019s can be 120 to 160."
+    "e": "Mostly from heart disease, stroke, COPD, lung cancer and pneumonia."
    },
    {
-    "q": "A \u2018hole in the heart\u2019 between the lower chambers is a?",
-    "a": "Ventricular septal defect",
+    "q": "PM2.5 is airborne particles smaller than 2.5?",
+    "a": "Micrometres",
     "w": [
-     "Heart attack",
-     "Murmur only",
-     "Valve infection"
+     "Millimetres",
+     "Centimetres",
+     "Nanometres"
     ],
-    "e": "Small ones often close on their own."
+    "e": "About 30 times thinner than a human hair, small enough to reach the alveoli and the bloodstream."
    },
    {
-    "q": "Many children have harmless heart sounds called?",
-    "a": "Innocent murmurs",
+    "q": "The Great Smog of 1952, blamed for thousands of deaths in five days, hit which city?",
+    "a": "London",
     "w": [
-     "Gallops",
-     "Rubs",
-     "Clicks"
+     "Los Angeles",
+     "Beijing",
+     "Manchester"
     ],
-    "e": "They often come and go with fever or exercise."
+    "e": "Coal smoke trapped under cold, still air. It led to the UK's Clean Air Act of 1956."
    },
    {
-    "q": "Which bacterial throat infection can lead to rheumatic heart disease if untreated?",
-    "a": "Strep throat",
+    "q": "Ground-level ozone forms when sunlight acts on nitrogen oxides and?",
+    "a": "Volatile organic compounds",
     "w": [
-     "Common cold",
-     "Tonsil stones",
-     "Glandular fever"
+     "Carbon dioxide",
+     "Water vapour",
+     "Argon"
     ],
-    "e": "Rheumatic heart disease is still common in some Aboriginal and Torres Strait Islander communities."
+    "e": "Good up in the stratosphere, bad at nose height, where it irritates the airways and worsens asthma."
    },
    {
-    "q": "A blue baby may have a heart problem letting?",
-    "a": "Oxygen-poor blood bypass the lungs",
+    "q": "Radon, a gas that seeps out of rock and soil, is the second biggest cause of lung cancer after?",
+    "a": "Smoking",
     "w": [
-     "Too much oxygen in",
-     "Blood clot",
-     "Fast heartbeat"
+     "Asbestos",
+     "Diesel fumes",
+     "Wildfire smoke"
     ],
-    "e": "Tetralogy of Fallot is a classic cause."
+    "e": "It's colourless and odourless. Testing homes in high-radon areas is the only way to know."
    },
    {
-    "q": "Which test uses sound waves to see inside a child\u2019s heart?",
-    "a": "Echocardiogram",
+    "q": "Which colourless, odourless gas from faulty heaters grips haemoglobin about 200 times harder than oxygen?",
+    "a": "Carbon monoxide",
     "w": [
-     "X-ray",
-     "ECG",
-     "Blood test"
+     "Carbon dioxide",
+     "Nitrous oxide",
+     "Ozone"
     ],
-    "e": "Painless, often with a cartoon on the screen."
+    "e": "Headache, nausea and confusion in everyone in the same house, pets included, is a big clue."
    },
    {
-    "q": "Kawasaki disease is named after a doctor from?",
-    "a": "Japan",
+    "q": "For bushfire or wildfire smoke, which mask filters fine particles best if it fits well?",
+    "a": "A P2 or N95 respirator",
     "w": [
-     "Korea",
-     "China",
-     "Thailand"
+     "A surgical mask",
+     "A cloth mask",
+     "A wet bandana"
     ],
-    "e": "Tomisaku Kawasaki described it in 1967."
+    "e": "Fit matters: beards and gaps let smoke in. Staying indoors with windows shut helps most."
    },
    {
-    "q": "Kawasaki disease often causes red eyes, a rash and?",
-    "a": "Red, cracked lips and a \u2018strawberry tongue\u2019",
+    "q": "In 2020, Ella Kissi-Debrah, aged nine, became the first person in the UK to have what listed as a cause of death?",
+    "a": "Air pollution",
     "w": [
-     "Hair loss",
-     "Yellow skin",
-     "Blue nails"
+     "Second-hand smoke",
+     "Pollen",
+     "Mould"
     ],
-    "e": "Hands and feet swell, then peel."
+    "e": "A London coroner found air pollution contributed to her fatal asthma. Her mother's campaign helped push for cleaner air laws."
    }
   ]
  },

@@ -69,13 +69,13 @@
   "date": "2027-01-12",
   "number": 43,
   "difficulty": "Easy",
-  "case": "pippa2"
+  "case": "pippa3"
  },
  {
   "date": "2027-01-13",
   "number": 44,
   "difficulty": "Medium",
-  "case": "mei2"
+  "case": "mei3"
  },
  {
   "date": "2027-01-14",
@@ -87,7 +87,7 @@
   "date": "2027-01-15",
   "number": 46,
   "difficulty": "Hard",
-  "case": "yara2"
+  "case": "yara3"
  },
  {
   "date": "2027-01-16",
@@ -117,7 +117,7 @@
   "date": "2027-01-20",
   "number": 51,
   "difficulty": "Medium",
-  "case": "zola2"
+  "case": "zola3"
  },
  {
   "date": "2027-01-21",
@@ -141,7 +141,7 @@
   "date": "2027-01-24",
   "number": 55,
   "difficulty": "Genius",
-  "case": "bea2"
+  "case": "bea3"
  },
  {
   "date": "2027-01-25",
@@ -153,25 +153,25 @@
   "date": "2027-01-26",
   "number": 57,
   "difficulty": "Easy",
-  "case": "layla2"
+  "case": "layla3"
  },
  {
   "date": "2027-01-27",
   "number": 58,
-  "difficulty": "Medium",
-  "case": "lumo2"
+  "difficulty": "Einstein",
+  "case": "lumo3"
  },
  {
   "date": "2027-01-28",
   "number": 59,
   "difficulty": "Medium",
-  "case": "echo2"
+  "case": "echo3"
  },
  {
   "date": "2027-01-29",
   "number": 60,
   "difficulty": "Hard",
-  "case": "ziggy2"
+  "case": "hazel3"
  },
  {
   "date": "2027-01-30",

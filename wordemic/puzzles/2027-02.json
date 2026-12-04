@@ -1,24 +1,28 @@
 [
  {
   "date": "2027-02-01",
+  "number": 108,
   "difficulty": "Easy",
   "word": "GERMS",
   "definition": "Microbes that cause disease. Twenty seconds of soap and water shifts most of them."
  },
  {
   "date": "2027-02-02",
+  "number": 109,
   "difficulty": "Easy",
   "word": "BIRTH",
   "definition": "The grand finale of labour, usually with a midwife close at hand. \"Any minute now\" is rarely accurate."
  },
  {
   "date": "2027-02-03",
+  "number": 110,
   "difficulty": "Medium",
   "word": "CROUP",
   "definition": "A viral illness in young children with a barking, seal-like cough."
  },
  {
   "date": "2027-02-04",
+  "number": 111,
   "difficulty": "Medium",
   "word": "COLIC",
   "definition": "Long bouts of crying in a healthy young baby. It settles by about 3 to 4 months."
@@ -32,36 +36,42 @@
  },
  {
   "date": "2027-02-06",
+  "number": 113,
   "difficulty": "Hard",
   "word": "CILIA",
   "definition": "Tiny hair-like projections that sweep mucus out of the airways."
  },
  {
   "date": "2027-02-07",
+  "number": 114,
   "difficulty": "Genius",
   "word": "XYLOL",
   "definition": "Old name for xylene, the solvent that clears tissue before wax embedding in histopathology. If you guessed this in one, please step away from the lab."
  },
  {
   "date": "2027-02-08",
+  "number": 115,
   "difficulty": "Easy",
   "word": "AUDIT",
   "definition": "A check of care against a standard, repeated after changes to see if things improved."
  },
  {
   "date": "2027-02-09",
+  "number": 116,
   "difficulty": "Easy",
   "word": "CHEST",
   "definition": "The part of the body between the neck and the belly, holding the heart and lungs."
  },
  {
   "date": "2027-02-10",
+  "number": 117,
   "difficulty": "Medium",
   "word": "GAUZE",
   "definition": "Thin woven fabric used for dressings."
  },
  {
   "date": "2027-02-11",
+  "number": 118,
   "difficulty": "Medium",
   "word": "LUPUS",
   "definition": "An autoimmune disease that can affect skin, joints and kidneys. Its name is Latin for wolf."
@@ -75,36 +85,42 @@
  },
  {
   "date": "2027-02-13",
+  "number": 120,
   "difficulty": "Hard",
   "word": "TALUS",
   "definition": "Ankle bone that links the leg to the foot."
  },
  {
   "date": "2027-02-14",
+  "number": 121,
   "difficulty": "Genius",
   "word": "PSORA",
   "definition": "Archaic term for itchy skin disease, used for scabies and psoriasis alike. From the days when \"it's itchy\" counted as a diagnosis."
  },
  {
   "date": "2027-02-15",
+  "number": 122,
   "difficulty": "Easy",
   "word": "ELBOW",
   "definition": "The hinge joint between the upper arm and forearm. The ‘funny bone’ is really the ulnar nerve."
  },
  {
   "date": "2027-02-16",
+  "number": 123,
   "difficulty": "Easy",
   "word": "THUMB",
   "definition": "The digit with two bones that lets us grip. It has its own big patch of brain."
  },
  {
   "date": "2027-02-17",
+  "number": 124,
   "difficulty": "Medium",
   "word": "NASAL",
   "definition": "Relating to the nose."
  },
  {
   "date": "2027-02-18",
+  "number": 125,
   "difficulty": "Medium",
   "word": "OPTIC",
   "definition": "Relating to the eye or vision, as in the optic nerve."
@@ -118,36 +134,42 @@
  },
  {
   "date": "2027-02-20",
+  "number": 127,
   "difficulty": "Hard",
   "word": "CURIE",
   "definition": "Old unit of radioactivity, named after Marie and Pierre Curie."
  },
  {
   "date": "2027-02-21",
+  "number": 128,
   "difficulty": "Genius",
   "word": "ILIUM",
   "definition": "The large flat pelvic bone. Spelled with an ‘i’; the ileum is the gut."
  },
  {
   "date": "2027-02-22",
+  "number": 129,
   "difficulty": "Easy",
   "word": "WRIST",
   "definition": "The joint between the forearm and the hand, built from eight small carpal bones."
  },
  {
   "date": "2027-02-23",
+  "number": 130,
   "difficulty": "Easy",
   "word": "MOUTH",
   "definition": "Where digestion starts. Saliva begins breaking down starch straight away."
  },
  {
   "date": "2027-02-24",
+  "number": 131,
   "difficulty": "Medium",
   "word": "HEART",
   "definition": "A fist-sized pump that beats about 100,000 times a day."
  },
  {
   "date": "2027-02-25",
+  "number": 132,
   "difficulty": "Medium",
   "word": "OVARY",
   "definition": "One of two organs that release eggs and make oestrogen and progesterone."
@@ -161,12 +183,14 @@
  },
  {
   "date": "2027-02-27",
+  "number": 134,
   "difficulty": "Hard",
   "word": "ILEUM",
   "definition": "The last part of the small intestine, where vitamin B12 is absorbed."
  },
  {
   "date": "2027-02-28",
+  "number": 135,
   "difficulty": "Genius",
   "word": "LUMEN",
   "definition": "The hollow inside of a tube, like a blood vessel or bowel."
