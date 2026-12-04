@@ -1590,8 +1590,8 @@
     function startList() { return startIds(); }
     function homeTop() {
       var H = window.MW_HOME || {}, line = (NORMIE ? H.taglineN : H.tagline) || (NORMIE ? "Free daily puzzles. No medicine required." : "Free daily medical puzzles, made by a GP.");
-      return '<section class="mw-top" id="puzzles"><div class="mt-meta"><span class="mt-day">' + nice(today, { weekday: "short", day: "numeric", month: "short" }) + '</span><span class="pill daypill d-' + DIFF[dow] + '">' + DIFF[dow] + '</span><span class="nextin">New <b id="mw-count">' + countdown() + '</b></span><span class="mw-live" hidden></span></div>' +
-        '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : '<a class="mt-cats" href="/basil-clover/" aria-label="Basil + Clover arcade game"><img src="/assets/mascots/basil.svg?v=2" alt="" width="54" height="70"><img src="/assets/mascots/clover.svg?v=1" alt="" width="52" height="68"></a>') + "</div>" +
+      return '<section class="mw-top" id="puzzles"><div class="mt-meta"><span class="mt-day">' + nice(today, { weekday: "short", day: "numeric", month: "short" }) + '</span><span class="pill daypill d-' + DIFF[dow] + '">' + DIFF[dow] + '</span><span class="nextin">New <b id="mw-count">' + countdown() + '</b></span></div>' +
+        '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : "") + "</div>" +
         "</section>"; // the day's quip line and the Einstein badge count moved off the home page (24 Nov 2026; badges live on My stats)
     }
     // 4 Dec 2026: one hero button (Play all in order) and a row of today's games with ticks, instead of a separate "today's 3" list.
@@ -1939,8 +1939,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var snav = document.querySelector(".static-nav"); // static hub links (static_nav.py): kept in the footer across redraws
     function draw() {
       var t3 = startList();
-      main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + sideGames() + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
+      // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
+      main.innerHTML = homeTop() + healthLinks() + todays3(t3) + progress() +
+        tiles([]) + sideGames() + '<div id="mw-hday" class="hday-slot"></div><p class="mw-live mw-live-low" hidden></p>' + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));

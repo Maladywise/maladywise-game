@@ -405,7 +405,9 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - GP School cases: include red-herring actions (flag "low": wastes time) and harmful ones (flag "harm": costs safety), and curveball patients (rambling, angry, crying, lists, perseverating).
 
 ## Home page (4 Dec 2026)
-- One metadata row above the headline: day, difficulty, countdown, then the live visitor and puzzle counts. It must stay on one line down to 320px; the visitor count hides below 380px.
+- One metadata row above the headline: day, difficulty and the countdown only. It must stay on one line down to 320px.
+- Games come first. The health-day chip and the live site stats sit below the game lists, not above them. No mascot image beside the headline.
+- "Extra games" (Morphemia, Mergeon, Basil + Clover) sit below the daily 12, are not in the daily run or the progress count, and never get heat badges.
 - Today's puzzles: one hero button, then a 7-per-row grid of game icons with ticks. No separate progress bar — the icons are the progress.
 - Progress line is two sentences at most, with the streak and My stats together on its right.
 - "More daily puzzles" is the single list of games. There is no hide-games feature, and no play-order rule about which game comes last.

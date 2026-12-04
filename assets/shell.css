@@ -1880,3 +1880,5 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .ft-tag .ft-brand:hover b,.ft-tag .ft-brand:focus-visible b{text-decoration:underline}
 /* Meta row stays one line on small phones: the visitor count is the first thing to go */
 @media (max-width:379px){.mw-live .mw-vis{display:none}}
+/* Live site stats sit below the games now (5 Dec 2026), on their own quiet line */
+.mw-live-low{margin:10px 0 2px;justify-content:flex-start}
