@@ -1529,7 +1529,7 @@
     var ARC = !g && /^\/(stackulus|mergeon|basil-clover)\//.test(location.pathname); // arcade games get the same back-arrow bar as the daily games
     var sub = window.MW_HOME ? "" : "<span>" + MW_SITE.sub + "</span>";
     var bar = el('<header class="bar"><div class="bar-in">' +
-      (g || ARC ? '<a class="back" href="' + (g ? g.back || "../" : "/") + '" aria-label="Back to ' + MW_SITE.name + '">' + I.back + '<span class="back-t">' + MW_SITE.name + '</span><span class="back-mw" aria-hidden="true">MW</span>' + season() + "</a>" : '<a class="logo" href="' + (home || "./") + '">' + MW_SITE.name + season() + sub + "</a>") +
+      (g || ARC ? '<a class="back" href="' + (g ? g.back || "../" : "/") + '" aria-label="Back to ' + MW_SITE.name + '">' + I.back + '<span class="back-t">' + MW_SITE.name + '</span><span class="back-mw" aria-hidden="true">MW</span>' + season() + "</a>" : '<a class="logo" href="' + (home || "/") + '">' + MW_SITE.name + season() + sub + "</a>") +
       '<nav class="tools" aria-label="Tools">' + modeSwitch() +
       (!g && window.MW_HOME ? '<div class="navwrap" id="mw-nav"><button type="button" class="nav-search" data-a="search">' + I.search + '<span>Search the site</span></button>' + navHTML() +
         '<a class="subpill" href="#newsletter" data-a="sub">Subscribe</a></div><button class="icon-btn burger" data-a="menu" aria-label="Menu" aria-expanded="false" aria-controls="mw-nav">' + I.menu + "</button>" : "") +
@@ -2225,7 +2225,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       f.querySelector(".mw-fbl").onclick = function () { feedback(); };
     }
     // Tagline (Nov 2026: "Curiosity is contagious.", replacing "Think like a doctor.")
-    if (!f.querySelector(".ft-tag")) f.insertAdjacentHTML("afterbegin", '<p class="ft-tag"><b>Malady Wise</b> · Curiosity is contagious.</p>');
+    if (!f.querySelector(".ft-tag")) f.insertAdjacentHTML("afterbegin", '<p class="ft-tag"><a class="ft-brand" href="/"><b>Malady Wise</b></a> · Curiosity is contagious.</p>'); // 4 Dec 2026: the footer wordmark links home
     // 29 Nov 2026 tidy-up: brand + follow on one row, links in three labelled columns, one legal bar, then the acknowledgement
     if (!f.classList.contains("mwf")) {
       f.classList.add("mwf");
