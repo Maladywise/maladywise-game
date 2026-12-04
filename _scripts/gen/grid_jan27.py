@@ -65,7 +65,7 @@ d = datetime.date(2027, 1, 1)
 while d.month == 1:
     sunday = d.weekday() == 6
     best = None
-    for attempt in range(10):
+    for attempt in range(24):
         pat = PAT7 if sunday else PAT5[(len(out) + attempt) % 4]
         grid, sl = solve(pat, rng)
         if not grid: continue
@@ -73,7 +73,8 @@ while d.month == 1:
         if tuple(rows) in seen: continue
         acr, dwn = entries(rows, sl)
         ws = [e["w"] for e in acr + dwn]
-        if any(wordcount[w] >= 2 for w in ws): continue
+        cap = 2 if attempt < 12 else (3 if attempt < 18 else 4)
+        if any(wordcount[w] >= cap for w in ws): continue
         sc = medscore(ws)
         if best is None or sc > best[0]: best = (sc, rows, acr, dwn, ws)
         if sc >= (5 if sunday else 4): break
