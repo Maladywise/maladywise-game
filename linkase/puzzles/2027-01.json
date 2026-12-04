@@ -1,0 +1,421 @@
+[
+ {
+  "date": "2027-01-01",
+  "number": 77,
+  "difficulty": "Hard",
+  "chain": [
+   "FIRST",
+   "AID",
+   "KIT",
+   "BAG",
+   "PIPE",
+   "DREAM"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "number": 78,
+  "difficulty": "Hard",
+  "chain": [
+   "HEART",
+   "BURN",
+   "OUT",
+   "PATIENT",
+   "ZERO",
+   "HOUR"
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "number": 79,
+  "difficulty": "Genius",
+  "chain": [
+   "SPINAL",
+   "CORD",
+   "BLOOD",
+   "PRESSURE",
+   "COOKER",
+   "HOOD"
+  ]
+ },
+ {
+  "date": "2027-01-04",
+  "number": 80,
+  "difficulty": "Easy",
+  "chain": [
+   "SUN",
+   "BURN",
+   "UNIT",
+   "TEST",
+   "TUBE",
+   "STATION"
+  ]
+ },
+ {
+  "date": "2027-01-05",
+  "number": 81,
+  "difficulty": "Easy",
+  "chain": [
+   "EYE",
+   "BALL",
+   "PARK",
+   "BENCH",
+   "PRESS",
+   "RELEASE"
+  ]
+ },
+ {
+  "date": "2027-01-06",
+  "number": 82,
+  "difficulty": "Medium",
+  "chain": [
+   "BLOOD",
+   "BANK",
+   "HOLIDAY",
+   "SEASON",
+   "TICKET",
+   "OFFICE"
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "number": 83,
+  "difficulty": "Medium",
+  "chain": [
+   "SKIN",
+   "DEEP",
+   "FREEZE",
+   "FRAME",
+   "WORK",
+   "BENCH",
+   "MARK",
+   "DOWN",
+   "TOWN"
+  ],
+  "long": true
+ },
+ {
+  "date": "2027-01-08",
+  "number": 84,
+  "difficulty": "Hard",
+  "chain": [
+   "NERVE",
+   "CENTRE",
+   "PIECE",
+   "MEAL",
+   "TIME",
+   "TABLE"
+  ]
+ },
+ {
+  "date": "2027-01-09",
+  "number": 85,
+  "difficulty": "Hard",
+  "chain": [
+   "JOINT",
+   "PAIN",
+   "KILLER",
+   "WHALE",
+   "SONG",
+   "BIRD"
+  ]
+ },
+ {
+  "date": "2027-01-10",
+  "number": 86,
+  "difficulty": "Genius",
+  "chain": [
+   "WHITE",
+   "CELL",
+   "WALL",
+   "FLOWER",
+   "BED",
+   "SIDE"
+  ]
+ },
+ {
+  "date": "2027-01-11",
+  "number": 87,
+  "difficulty": "Easy",
+  "chain": [
+   "FIRE",
+   "ALARM",
+   "CLOCK",
+   "FACE",
+   "PAINT",
+   "BRUSH"
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "number": 88,
+  "difficulty": "Easy",
+  "chain": [
+   "FOOT",
+   "BALL",
+   "GAME",
+   "SHOW",
+   "CASE",
+   "LOAD"
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "number": 89,
+  "difficulty": "Medium",
+  "chain": [
+   "HEAD",
+   "COUNT",
+   "DOWN",
+   "TIME",
+   "LINE",
+   "UP"
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "number": 90,
+  "difficulty": "Medium",
+  "chain": [
+   "HAND",
+   "RAIL",
+   "WAY",
+   "POINT",
+   "BLANK",
+   "SPACE",
+   "SHIP",
+   "SHAPE",
+   "SHIFTER"
+  ],
+  "long": true
+ },
+ {
+  "date": "2027-01-15",
+  "number": 91,
+  "difficulty": "Hard",
+  "chain": [
+   "LUNG",
+   "CAPACITY",
+   "BUILDING",
+   "SITE",
+   "MAP",
+   "READING"
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "number": 92,
+  "difficulty": "Hard",
+  "chain": [
+   "BRAIN",
+   "STEM",
+   "CELL",
+   "PHONE",
+   "CALL",
+   "SIGN"
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "number": 93,
+  "difficulty": "Genius",
+  "chain": [
+   "OPEN",
+   "HEART",
+   "ATTACK",
+   "DOG",
+   "HOUSE",
+   "PLANT"
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "number": 94,
+  "difficulty": "Easy",
+  "chain": [
+   "WATER",
+   "FALL",
+   "OUT",
+   "LINE",
+   "UP",
+   "GRADE"
+  ]
+ },
+ {
+  "date": "2027-01-19",
+  "number": 95,
+  "difficulty": "Easy",
+  "chain": [
+   "TOOTH",
+   "BRUSH",
+   "STROKE",
+   "PATIENT",
+   "RECORD",
+   "PLAYER"
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "number": 96,
+  "difficulty": "Medium",
+  "chain": [
+   "SLEEP",
+   "WALK",
+   "OVER",
+   "DOSE",
+   "RATE",
+   "CARD"
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "number": 97,
+  "difficulty": "Medium",
+  "chain": [
+   "EAR",
+   "DRUM",
+   "ROLL",
+   "CALL",
+   "CENTRE",
+   "PIECE",
+   "WORK",
+   "FORCE",
+   "FIELD"
+  ],
+  "long": true
+ },
+ {
+  "date": "2027-01-22",
+  "number": 98,
+  "difficulty": "Hard",
+  "chain": [
+   "CHEST",
+   "PAIN",
+   "RELIEF",
+   "MAP",
+   "READING",
+   "GLASSES"
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "number": 99,
+  "difficulty": "Hard",
+  "chain": [
+   "NIGHT",
+   "SHIFT",
+   "WORK",
+   "LOAD",
+   "BEARING",
+   "WALL"
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "number": 100,
+  "difficulty": "Genius",
+  "chain": [
+   "GOLDEN",
+   "HOUR",
+   "GLASS",
+   "EYE",
+   "WITNESS",
+   "BOX"
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "number": 101,
+  "difficulty": "Easy",
+  "chain": [
+   "SICK",
+   "NOTE",
+   "BOOK",
+   "SHELF",
+   "LIFE",
+   "GUARD"
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "number": 102,
+  "difficulty": "Easy",
+  "chain": [
+   "DAY",
+   "DREAM",
+   "TEAM",
+   "SHEET",
+   "ANCHOR",
+   "MAN"
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "number": 103,
+  "difficulty": "Medium",
+  "chain": [
+   "BED",
+   "SIDE",
+   "EFFECT",
+   "SIZE",
+   "CHART",
+   "TOPPER"
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "number": 104,
+  "difficulty": "Medium",
+  "chain": [
+   "PILL",
+   "BOX",
+   "OFFICE",
+   "BLOCK",
+   "CHAIN",
+   "SAW",
+   "DUST",
+   "BIN",
+   "MAN"
+  ],
+  "long": true
+ },
+ {
+  "date": "2027-01-29",
+  "number": 105,
+  "difficulty": "Hard",
+  "chain": [
+   "DRUG",
+   "STORE",
+   "ROOM",
+   "SERVICE",
+   "STATION",
+   "WAGON"
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "number": 106,
+  "difficulty": "Hard",
+  "chain": [
+   "CASE",
+   "STUDY",
+   "GROUP",
+   "THERAPY",
+   "DOG",
+   "WALKER"
+  ]
+ },
+ {
+  "date": "2027-01-31",
+  "number": 107,
+  "difficulty": "Genius",
+  "chain": [
+   "IRON",
+   "LUNG",
+   "FUNCTION",
+   "ROOM",
+   "TEMPERATURE",
+   "GAUGE"
+  ]
+ }
+]
