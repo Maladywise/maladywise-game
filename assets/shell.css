@@ -1879,3 +1879,6 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .mw-pop svg{width:18px;height:18px}
 .cb-tiles{flex-wrap:nowrap}
 .cb-tiles i{width:min(46px,calc((90vw - 6px * (var(--n,5) - 1)) / var(--n,5)));height:auto;aspect-ratio:46/52;font-size:min(30px,calc(60vw / var(--n,5)))}
+/* Mascot-image icons (Toxiquest's pufferfish) sit inside the coloured icon tiles */
+.t3d-ic img{width:30px;height:30px;display:block}
+#splash .tile img,.mwx-ic img{width:76%;height:76%;display:block}

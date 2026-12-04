@@ -332,7 +332,7 @@ window.MW_XGAMES = [
       "Fictional cases for learning. A new case at midnight, Sydney time."
     ],
     accent: "#2E6B3A", accentDark: "#8FD18A",
-    icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7h10M21 7v12L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L27 19V7"/><path d="M15 31h18"/><circle cx="21" cy="36" r="1.4" fill="#fff"/><circle cx="27" cy="35" r="1.4" fill="#fff"/></svg>' });
+    icon: '<img src="/assets/mascots/toxiquest.svg" alt="" width="44" height="44" data-nolink>' });
   window.MW_ORDER = ["dx", "wordemic", "glimpsis", "opacitis", "labelosis", "zebritis", "panelysis", "arrhythmix", "comorbix", "linkase", "gridectomy", "morphemia", "toxiquest", "triviosis"];
   window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["glimpsis", 3]], normie: MW_START.normie };
 })();
