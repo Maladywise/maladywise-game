@@ -406,8 +406,8 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 
 ## Home page (4 Dec 2026)
 - One metadata row above the headline: day, difficulty and the countdown only. It must stay on one line down to 320px.
-- Games come first. The health-day chip and the live site stats sit below the game lists, not above them. No mascot image beside the headline.
-- "Extra games" (Morphemia, Mergeon, Basil + Clover) sit below the daily 12, are not in the daily run or the progress count, and never get heat badges.
+- Games come first. The health-day chip and the live site stats sit below the games, not above them. Basil + Clover sits beside the headline.
+- One game list. Mergeon and Basil + Clover are pinned to the end of it (MW_PINNED), never move with the rest, and never take a heat badge. Morphemia is an ordinary daily game.
 - Today's puzzles: one hero button, then a 7-per-row grid of game icons with ticks. No separate progress bar — the icons are the progress.
 - Progress line is two sentences at most, with the streak and My stats together on its right.
 - "More daily puzzles" is the single list of games. There is no hide-games feature, and no play-order rule about which game comes last.

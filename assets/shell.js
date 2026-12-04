@@ -1591,7 +1591,7 @@
     function homeTop() {
       var H = window.MW_HOME || {}, line = (NORMIE ? H.taglineN : H.tagline) || (NORMIE ? "Free daily puzzles. No medicine required." : "Free daily medical puzzles, made by a GP.");
       return '<section class="mw-top" id="puzzles"><div class="mt-meta"><span class="mt-day">' + nice(today, { weekday: "short", day: "numeric", month: "short" }) + '</span><span class="pill daypill d-' + DIFF[dow] + '">' + DIFF[dow] + '</span><span class="nextin">New <b id="mw-count">' + countdown() + '</b></span></div>' +
-        '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : "") + "</div>" +
+        '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : '<a class="mt-cats" href="/basil-clover/" aria-label="Basil + Clover arcade game"><img src="/assets/mascots/basil.svg?v=2" alt="" width="54" height="70"><img src="/assets/mascots/clover.svg?v=1" alt="" width="52" height="68"></a>') + "</div>" +
         "</section>"; // the day's quip line and the Einstein badge count moved off the home page (24 Nov 2026; badges live on My stats)
     }
     // 4 Dec 2026: one hero button (Play all in order) and a row of today's games with ticks, instead of a separate "today's 3" list.
@@ -1698,9 +1698,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     // Games the player has hidden (mw-hide-games). They move to the "Hidden games" section below Arcade and can be shown again.
     // 4 Dec 2026: the hide-games feature was removed. Every daily game shows in the one list.
-    function isSide(id) { return (window.MW_SIDE || []).indexOf(id) > -1; }
+    // 5 Dec 2026: Mergeon and Basil + Clover stay in the one list, pinned to the end, and never rank for a heat badge.
+    function isPinned(id) { return (window.MW_PINNED || []).indexOf(id) > -1; }
     function tiles(skip) {
-      var list = order().filter(function (g) { return !isSide(g.id) && skip.indexOf(g.id) < 0 && !(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); }); // 4 Dec 2026: ECG and weekly games only on their days
+      var list = order().filter(function (g) { return skip.indexOf(g.id) < 0 && !(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); }); // 4 Dec 2026: ECG and weekly games only on their days
       // Popular today (24 Nov 2026): sort by today's finishes in this mode (live counts, cached on this device so the
       // page doesn't jump). Early in the day (under HOT_MIN finishes) use yesterday's ranking; with no data at all,
       // the old order with Zebritis first. Games this player has done still sink to the end.
@@ -1709,9 +1710,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3ids = startIds().map(function (o) { return o.g.id; });
       var items = timedList(true).filter(function (h) { return t3ids.indexOf(h[0]) < 0; }).map(function (h) { return { id: h[0], done: tdone[h[0]] === sydToday(), live: true, h: h }; })
         .concat(list.map(function (g) { return { id: g.id, done: !!(readStats(g) || {}).done, live: !!g.live, g: g, off: !!g.weekly && !relToday(g) }; }));
+      extraList().forEach(function (x) { items.push({ id: x[0], done: !!get("mw-" + x[0] + "-" + sydToday(), null), live: true, x: x }); });
       items.forEach(function (it, i) { it.i = i; });
       var hot = hotRank(), hotId = "", cnt = function (it) { return hot ? hot.c[it.id] || 0 : 0; };
-      items.sort(function (a, b) { return (a.done - b.done) || (a.i - b.i); }); // 4 Dec 2026: fixed play order (MW_ORDER), heat badges still show
+      items.sort(function (a, b) { return (isPinned(a.id) - isPinned(b.id)) || (a.done - b.done) || (a.i - b.i); }); // fixed play order (MW_ORDER); Mergeon and Basil + Clover always last
       // Heat badges (live counts only): the 3 most-finished games get 3, 2 and 1 flames,
       // the 3 least-finished get ice. Ice needs 7+ games so the two ends never meet.
       // 4 Dec 2026: only the hot badges. The cold ones told players that nobody else was playing that game.
@@ -1719,7 +1721,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (hot && hot.live) {
         // Badges follow the games, not this player's progress: a finished game keeps its flames or ice (owner, 24 Nov),
         // so the next game isn't promoted when you finish one. Rank every live game by today's finishes (ties: list order).
-        var ranked = items.filter(function (it) { return it.live; }).sort(function (a, b) { return (cnt(b) - cnt(a)) || (a.i - b.i); });
+        var ranked = items.filter(function (it) { return it.live && !isPinned(it.id); }).sort(function (a, b) { return (cnt(b) - cnt(a)) || (a.i - b.i); });
         for (var k = 0; k < 3 && k < ranked.length; k++) { if (cnt(ranked[k]) < 1) break; BADGE[ranked[k].id] = HEATB[k]; }
       }
       if (!items.length) return "";
@@ -1733,17 +1735,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // Daily games that aren't in MW_GAMES yet (Medical only). Shown at the end of the grid; can be hidden like the rest.
     var EXTRA = [["mergeon", "Mergeon", "mergeon", "Organ merge game", "#5E7A2E", "#A8C77A", "all", "Sea creature merge game"], ["basil-clover", "Basil + Clover", "basil", "Cat chaos", "#2B5E80", "#8EB8E8", "all"]]; // 29 Nov 2026: arcade games are normal tiles now (Nomulous moved to Labs 26 Nov)
     function extraList() { return EXTRA.filter(function (x) { return !(NORMIE && x[6] !== "all"); }); }
-    // 4 Dec 2026: Morphemia, Mergeon and Basil + Clover in their own group below the daily run. No heat badges, not in the rankings.
-    function sideGames() {
-      var G = window.MW_GAMES || [], out = (window.MW_SIDE || []).map(function (id) {
-        var g = G.filter(function (x) { return x.id === id && inMode(x); })[0];
-        if (g) return tile(g, "");
-        var x = extraList().filter(function (e) { return e[0] === id; })[0];
-        return x ? extraTile(x, !!get("mw-" + x[0] + "-" + sydToday(), null), "") : "";
-      }).join("");
-      if (!out) return "";
-      return '<section class="tls" id="g-side"><div class="t3-head"><h2>Extra games</h2><span>Play any time</span></div><div class="tl-grid">' + out + "</div></section>";
-    }
     function extraTile(x, done, chip) {
       var dk = root.getAttribute("data-theme") === "dark";
       return '<a class="tl' + (done ? " done" : "") + '" data-g="' + x[0] + '" href="/' + x[0] + '/" style="--accent:' + (dk ? x[5] : x[4]) + '"><span class="tl-ic"><img src="/assets/mascots/' + x[2] + '.svg" alt="" width="46" height="46" data-nolink>' + (done ? '<span class="tick" aria-label="Done today">\u2713</span>' : "") + '</span><b>' + x[1] + (x[6] === "all" ? "" : ' <i class="mw-beta">Beta</i>') + "</b><small>" + ((NORMIE && x[7]) || x[3]) + "</small>" + (chip || "") +
@@ -1851,8 +1842,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       return '<span class="mwstreak">\ud83d\udd25 <b>' + sk.n + "-day</b> streak" + (sk.n === 0 ? ". Start one today" : sk.today ? "" : ". Play today to keep it") + "</span>";
     }
     function progress() {
-      var SD = window.MW_SIDE || [];
-      var daily = MW_GAMES.filter(function (g) { return g.live && !g.weekly && inMode(g) && SD.indexOf(g.id) < 0; }), n = daily.length;
+      var daily = MW_GAMES.filter(function (g) { return g.live && !g.weekly && inMode(g); }), n = daily.length;
       var d = daily.filter(function (g) { var st = readStats(g); return st && st.done; }).length;
       var q = d === 0 ? (NORMIE ? "Kettle on, let's go." : "The waiting room is full.") : d === n ? "Go outside and touch grass." : d >= n - 2 ? "Nearly there." : d >= n / 2 ? "Over halfway." : "Good start.";
       return '<div class="mwprog">' + installChip() + '<div class="mwline"><p><b>' + d + " of " + n + "</b> done today. " + q + "</p>" + '<span class="mwline-r">' + streakPill() + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a></span>' + "</div></div>";
@@ -1941,7 +1931,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + sideGames() + '<div id="mw-hday" class="hday-slot"></div><p class="mw-live mw-live-low" hidden></p>' + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + '<div id="mw-hday" class="hday-slot"></div><p class="mw-live mw-live-low" hidden></p>' + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
