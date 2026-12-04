@@ -16,7 +16,7 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - Mergeon is LIVE (an arcade game), not parked: treat any "Mergeon (parked)" wording in a prompt as out of date.
 
 ## CORE GAMES ONLY (4 Dec 2026, owner's decision; overrides EVERY task prompt, including their UPDATE blocks)
-- Live games, in play order (Triviosis always last): Dxtective, Wordemic, Glimpsis, Opacitis, Anatomegaly, Zebritis, Panelysis, Arrhythmix, Comorbix, Linkase, Gridectomy, Morphemia, Toxiquest, Triviosis. Arcade games (Mergeon, Basil + Clover) stay.
+- Live games, in play order: Dxtective, Wordemic, Glimpsis, Opacitis, Anatomegaly, Zebritis, Panelysis, Arrhythmix, Comorbix, Linkase, Gridectomy, Morphemia, Toxiquest, Triviosis. Arcade games (Mergeon, Basil + Clover) stay.
 - ARCHIVED (pages and past puzzles stay; write, swap, theme, test and report NOTHING new for them, and never flag their runway): Suturix, Sudokrine, Sensitosis, Cryptoplexy (cryptogenic/), Grand Rounds (grandrounds/), Dx Gauntlet, Triagic, Nomulous, Lunicorn, Fridaemia, and all of Labs (Bunkemia, Gaslitis, Stackulus). Sudokrine "fact" lines no longer matter. Never post about, link or promote archived games on X.
 - TOXIQUEST is a daily game (from 1 Dec 2026), Medical only, built like Dxtective: toxiquest/puzzles/YYYY-MM.json = [{date, number, difficulty, case}] (difficulty by weekday like the other daily games) and toxiquest/bank.json {cases: {id: case}} — read its "_about". Each monthly build writes one NEW case per day through the end of next month: a mascot patient (default female), 6 clues hardest first as [label, text] (Symptoms, Exam, Course, Tests, History, Evidence), 8 suspects [{n, name, src, toxin}] with exactly one culprit "ans", answer/toxin, "win" explanation + pearl, "plan" = the treating team's treatment plan (antidote and supportive care, Australian practice, verified against reputable sources), "recov", a safety "tip", and "why" for each wrong suspect. Reuse an existing case's drawings with "art_from": "<case id>". Educational only: never methods, doses for harm or "how to poison". Global audience; about 1 in 4 cases may be Australian (snakes, spiders, jellyfish, plants). Test with ?date= in Playwright.
 
@@ -403,3 +403,10 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - In every quiz, game and GP School question, the right answer must not be the longest or most detailed option. Keep all options within a few words of each other; put the detail in the explanation.
 - Wrong options must be plausible, not silly. Mix up where the right answer sits.
 - GP School cases: include red-herring actions (flag "low": wastes time) and harmful ones (flag "harm": costs safety), and curveball patients (rambling, angry, crying, lists, perseverating).
+
+## Home page (4 Dec 2026)
+- One metadata row above the headline: day, difficulty, countdown, then the live visitor and puzzle counts. It must stay on one line down to 320px; the visitor count hides below 380px.
+- Today's puzzles: one hero button, then a 7-per-row grid of game icons with ticks. No separate progress bar — the icons are the progress.
+- Progress line is two sentences at most, with the streak and My stats together on its right.
+- "More daily puzzles" is the single list of games. There is no hide-games feature, and no play-order rule about which game comes last.
+- Heat badges on tiles are hot only (Hot today, Sizzling, Warming up). Cold badges were removed: telling players a game is unplayed discourages them from playing it.
