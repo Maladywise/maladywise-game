@@ -1882,3 +1882,16 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 @media (max-width:379px){.mw-live .mw-vis{display:none}}
 /* Live site stats sit below the games now (5 Dec 2026), on their own quiet line */
 .mw-live-low{margin:10px 0 2px;justify-content:flex-start}
+/* ===== Desktop home (5 Dec 2026): the top block was built for a phone and stretched badly on a wide
+   screen. Keep everything in one left-aligned column so the heading, button, icons and progress line
+   read as one group instead of drifting to opposite edges. ===== */
+@media (min-width:760px){
+  .mw-top .mt-head{max-width:640px}
+  .mw-top .mt-head h1{flex:0 1 auto}
+  .t3s .t3-head{justify-content:flex-start;gap:4px 16px}
+  .t3s .t3-head span{align-self:flex-end}
+  .mwprog .mwline{max-width:640px}
+  .t3-all{margin-left:0;margin-right:auto;max-width:360px}
+  .t3-dots{grid-auto-flow:column;grid-template-columns:none;justify-content:start;max-width:none}
+  .t3d{max-width:46px}
+}

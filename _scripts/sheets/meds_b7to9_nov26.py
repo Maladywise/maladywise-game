@@ -6,7 +6,7 @@ COST = ("Cost", "PBS: up to $25 a script ($7.70 concession)")
 BB = ("Beyond Blue", "https://www.beyondblue.org.au/")
 
 # ---------- 7) Mental health and sleep
-med("snris", "Venlafaxine and Desvenlafaxine (SNRIs): Uses, Side Effects and Stopping",
+med("snris", "Venlafaxine and Desvenlafaxine (SNRIs): Uses and Side Effects",
  "SNRI antidepressants venlafaxine (Efexor-XR) and desvenlafaxine (Pristiq) explained: depression, anxiety, hot flushes, side effects, blood pressure and discontinuation symptoms.",
  "Venlafaxine and desvenlafaxine (SNRIs)", "SNRIs",
  [("s", "SNRI antidepressant"), ("l", "Prescription only (S4)")],
@@ -111,7 +111,7 @@ med("zolpidem", "Zolpidem (Stilnox) and Zopiclone: Sleeping Tablets and Their Ri
  [("Sleep", "/sleep/"), ("Melatonin", "/medicines/melatonin/"), ("Benzodiazepines", "/medicines/benzodiazepines/")])
 
 # ---------- 8) Skin and hair
-med("isotretinoin", "Isotretinoin (Roaccutane): Acne Treatment, Side Effects and Pregnancy Rules",
+med("isotretinoin", "Isotretinoin (Roaccutane): Acne, Side Effects, Pregnancy Rules",
  "Isotretinoin (Roaccutane, Oratane) explained: severe acne, how long a course lasts, dry lips and skin, blood tests, mood monitoring, and strict pregnancy prevention.",
  "Isotretinoin", "Isotretinoin",
  [("s", "Oral retinoid"), ("l", "Prescription only (S4), specialist-initiated")],
@@ -163,7 +163,7 @@ med("minoxidil", "Minoxidil for Hair Loss: Foam, Oral Low-Dose and Side Effects"
  [("Australasian College of Dermatologists", "https://www.dermcoll.edu.au/"), ("PBS: Minoxidil", PBS + "minoxidil")],
  [("Hair loss", "/hair-loss/"), ("Finasteride", "/medicines/finasteride/")])
 
-med("finasteride", "Finasteride: Hair Loss and Prostate Uses, Side Effects and Mood Warning",
+med("finasteride", "Finasteride: Hair Loss, Prostate, Side Effects and Mood",
  "Finasteride explained: 1 mg for male pattern hair loss and 5 mg for an enlarged prostate, effectiveness, sexual side effects, the mood warning, PSA effect and pregnancy handling.",
  "Finasteride", "Finasteride",
  [("s", "5-alpha reductase inhibitor"), ("l", "Prescription only (S4)")],
@@ -216,7 +216,7 @@ med("naltrexone", "Naltrexone for Alcohol: Cutting Down Drinking, Dose and Safet
  [("Alcohol and Drug Foundation", "https://adf.org.au/"), ("PBS: Naltrexone", PBS + "naltrexone")],
  [("Alcohol", "/alcohol/"), ("Low-dose naltrexone", "/medicines/low-dose-naltrexone/")])
 
-med("varenicline", "Varenicline (Champix): Quitting Smoking, Side Effects and Success Rates",
+med("varenicline", "Varenicline (Champix): Quit Smoking Pill, Side Effects, Success",
  "Varenicline for quitting smoking explained: the 12-week course, doubling quit rates, nausea and vivid dreams, mental health safety evidence, and use with vaping or nicotine replacement.",
  "Varenicline", "Varenicline",
  [("s", "Smoking cessation medicine"), ("l", "Prescription only (S4)")],

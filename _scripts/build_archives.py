@@ -470,7 +470,7 @@ GAMES = [
      "lede": "Every past theme word search, with the spangram and all the theme words. Newest first."},
     {"id": "morphemia", "folder": "morphemia", "name": "Morphemia",
      "load": lambda: load_months("morphemia/puzzles"), "render": r_morphemia,
-     "title": "Medical Word-Building Game Archive: Past Morphemia Answers", "h1": "Morphemia archive: past medical word-building game answers",
+     "title": "Medical Word Game Archive: Past Morphemia Answers", "h1": "Morphemia archive: past medical word-building game answers",
      "desc": "Every past Morphemia medical word-building game: the seven letters, the pangram and the medical words worth double points.",
      "lede": "Every past letter hive, with its pangram and medical words. Newest first."},
     {"id": "labelosis", "folder": "anatomegaly", "name": "Anatomegaly",

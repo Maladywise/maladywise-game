@@ -5,7 +5,7 @@ HWA = ("HealthyWA: Complex regional pain syndrome", "https://healthywa.wa.gov.au
 NHS = ("NHS: Complex regional pain syndrome", "https://www.nhs.uk/conditions/complex-regional-pain-syndrome/")
 IASP_VITC = ("IASP: Preventing CRPS after wrist fracture", "https://www.iasp-pain.org/publications/relief-news/article/preventing-crps-after-wrist-fracture/")
 
-fact("crps", "Complex Regional Pain Syndrome (CRPS): Symptoms, Diagnosis and Treatment",
+fact("crps", "Complex Regional Pain Syndrome (CRPS): Symptoms and Treatment",
  "Complex regional pain syndrome (CRPS) explained: burning pain out of proportion after an injury, colour, temperature and swelling changes, the Budapest criteria, and the treatments with the best evidence.",
  "Complex regional pain syndrome (CRPS)", "Complex regional pain syndrome",
  "CRPS is severe, ongoing pain in an arm or leg, usually after an injury such as a fracture, sprain or surgery, that is far worse and lasts far longer than the injury itself. It’s a real disorder of the nerves, immune system and brain’s pain processing, not ‘in your head’.",

@@ -35,7 +35,7 @@ med("paracetamol", "Paracetamol (Panadol): Dose, Safety and Overdose",
  [("TGA: Final decision to reduce paracetamol pack sizes", "https://www.tga.gov.au/news/media-releases/tga-makes-final-decision-reduce-paracetamol-pack-sizes"), ("PBS: Paracetamol", PBS + "paracetamol")],
  [("Anti-inflammatories (NSAIDs)", "/medicines/nsaids/"), ("Back pain", "/back-pain/"), ("Chronic pain", "/chronic-pain/")])
 
-med("nsaids", "Anti-Inflammatories (NSAIDs): Ibuprofen, Naproxen, Diclofenac, Celecoxib",
+med("nsaids", "NSAIDs: Ibuprofen, Naproxen, Diclofenac and Celecoxib",
  "Anti-inflammatories (NSAIDs) explained: ibuprofen, naproxen, diclofenac and celecoxib. What they’re good for, stomach, kidney and heart risks, and who should avoid them.",
  "Anti-inflammatories (NSAIDs)", "NSAIDs",
  [("s", "Non-steroidal anti-inflammatory"), ("m", "OTC and prescription")],

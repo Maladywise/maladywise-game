@@ -33,7 +33,7 @@ med("salbutamol", "Salbutamol (Ventolin, Asmol): Reliever Puffer Uses and Side E
  [NAC, ("PBS: Salbutamol", PBS + "salbutamol")],
  [("Asthma", "/asthma/"), ("Preventer inhalers", "/medicines/preventer-inhalers/"), ("COPD", "/copd/")])
 
-med("preventer-inhalers", "Preventer Inhalers: Symbicort, Seretide, Flixotide and Other Steroid Puffers",
+med("preventer-inhalers", "Preventer Inhalers: Symbicort, Seretide and Steroid Puffers",
  "Asthma preventer inhalers explained: inhaled corticosteroids and combination inhalers (Symbicort, Seretide, Breo, Flixotide, QVAR), anti-inflammatory relievers, side effects and technique.",
  "Preventer inhalers (inhaled corticosteroids)", "Preventer inhalers",
  [("s", "Inhaled corticosteroid"), ("l", "Prescription only (S4)")],
@@ -61,7 +61,7 @@ med("preventer-inhalers", "Preventer Inhalers: Symbicort, Seretide, Flixotide an
  [NAC, ("PBS: Budesonide with formoterol", PBS + "budesonide")],
  [("Asthma", "/asthma/"), ("Salbutamol", "/medicines/salbutamol/"), ("Montelukast", "/medicines/montelukast/"), ("COPD", "/copd/")])
 
-med("antihistamines", "Antihistamines: Cetirizine, Loratadine, Fexofenadine and Sedating Types",
+med("antihistamines", "Antihistamines: Cetirizine, Loratadine, Fexofenadine and More",
  "Antihistamines explained: non-drowsy (cetirizine, loratadine, fexofenadine, desloratadine) v sedating (promethazine), for hay fever and hives, children, pregnancy and why they don't treat anaphylaxis.",
  "Antihistamines", "Antihistamines",
  [("s", "H1 antihistamines"), ("l", "Pharmacy medicines (S2/S3)")],
@@ -140,7 +140,7 @@ med("levothyroxine", "Levothyroxine (Eltroxin, Oroxine): How to Take Thyroid Tab
  [("Healthdirect: Hypothyroidism", "https://www.healthdirect.gov.au/hypothyroidism"), ("PBS: Levothyroxine", PBS + "levothyroxine")],
  [("Underactive thyroid", "/underactive-thyroid/"), ("Thyroid", "/thyroid/")])
 
-med("the-pill", "The Combined Pill: How It Works, Side Effects, Clot Risk and Missed Pills",
+med("the-pill", "The Combined Pill: Side Effects, Clot Risk and Missed Pills",
  "The combined oral contraceptive pill explained: how well it works, common brands, side effects, blood clot risk compared with pregnancy, missed-pill rules and who shouldn't take it.",
  "The combined pill", "The combined pill",
  [("s", "Combined hormonal contraceptive"), ("l", "Prescription only (S4)")],

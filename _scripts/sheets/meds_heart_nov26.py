@@ -67,7 +67,7 @@ med("sartans", "Sartans (ARBs): Candesartan, Irbesartan, Telmisartan, Losartan",
  [HF_BP, ("PBS: Candesartan", PBS + "candesartan"), ("PBS: Irbesartan", PBS + "irbesartan")],
  [("ACE inhibitors", "/medicines/ace-inhibitors/"), ("High blood pressure", "/high-blood-pressure/"), ("Chronic kidney disease", "/chronic-kidney-disease/")])
 
-med("diuretics", "Diuretics (Water Tablets): Furosemide, Hydrochlorothiazide, Spironolactone",
+med("diuretics", "Diuretics (Water Tablets): Furosemide and Spironolactone",
  "Diuretics (water tablets) explained: furosemide, hydrochlorothiazide, indapamide, chlortalidone and spironolactone for blood pressure, heart failure and swelling. Side effects and blood tests.",
  "Diuretics (water tablets)", "Diuretics",
  [("m", "Water tablet"), ("l", "Prescription only (S4)")],

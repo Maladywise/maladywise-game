@@ -32,7 +32,7 @@ med("mesalazine", "Mesalazine (Aminosalicylates): Uses in Colitis and Crohn's",
   ("Can I take mesalazine once a day?", "Yes, once-daily dosing works as well as divided doses for most people.")],
  [CCA, ("PBS: Mesalazine", PBS + "mesalazine")], REL)
 
-med("budesonide-ibd", "Budesonide for Crohn's Disease (Entocort, Cortiment): Gut-Targeted Steroid",
+med("budesonide-ibd", "Budesonide for Crohn's (Entocort, Cortiment): Gut Steroid",
  "Oral budesonide for Crohn's disease and colitis explained: a gut-targeted steroid for flares in the ileum and right colon, fewer side effects than prednisolone, and why it's short term.",
  "Budesonide for IBD", "Budesonide (oral)",
  [("s", "Gut-targeted corticosteroid"), ("l", "Prescription only (S4)")],

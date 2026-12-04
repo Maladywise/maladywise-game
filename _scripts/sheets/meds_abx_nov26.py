@@ -5,7 +5,7 @@ PBS = "https://www.pbs.gov.au/pbs/search?term="
 AMR = ("Australian Commission on Safety and Quality in Health Care: Antimicrobial resistance", "https://www.safetyandquality.gov.au/our-work/antimicrobial-resistance")
 REL = [("Antibiotics", "/antibiotics/"), ("Antibiotic resistance deep dive", "/deep-dives/")]
 
-med("amoxicillin", "Amoxicillin and Amoxicillin-Clavulanate (Augmentin): Uses and Side Effects",
+med("amoxicillin", "Amoxicillin and Augmentin: Uses, Doses and Side Effects",
  "Amoxicillin and amoxicillin with clavulanic acid (Augmentin) explained: what infections they treat, dose, diarrhoea and rash, penicillin allergy and why they don’t help colds.",
  "Amoxicillin and Augmentin", "Amoxicillin",
  [("s", "Penicillin antibiotic"), ("l", "Prescription only (S4)")],
@@ -101,7 +101,7 @@ med("doxycycline", "Doxycycline: Uses, Side Effects, Sun Sensitivity and How to 
  [AMR, ("PBS: Doxycycline", PBS + "doxycycline"), ("Australian Immunisation Handbook / travel: Malaria prevention (Healthdirect)", "https://www.healthdirect.gov.au/malaria")],
  REL + [("Acne", "/acne/"), ("Rosacea", "/rosacea/")])
 
-med("uti-antibiotics", "UTI Antibiotics: Trimethoprim, Nitrofurantoin, Cefalexin and Fosfomycin",
+med("uti-antibiotics", "UTI Antibiotics: Trimethoprim, Nitrofurantoin and Cefalexin",
  "Antibiotics for urine infections (UTI) explained: trimethoprim, nitrofurantoin, cefalexin and fosfomycin. Course length, side effects, pregnancy and recurrent UTIs.",
  "Antibiotics for urine infections (UTI)", "UTI antibiotics",
  [("s", "Antibiotics"), ("l", "Prescription only (S4); some pharmacist-supplied")],

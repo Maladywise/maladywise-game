@@ -12,7 +12,7 @@ STAGE = ("Brantigan CO et al. Beta blockade and stage fright in musicians. Am J 
 LDN = ("Bruun KD et al. Low-dose naltrexone vs placebo in fibromyalgia: RCT. Lancet Rheumatol 2024", "https://pubmed.ncbi.nlm.nih.gov/38258677/")
 ATL = ("Ford AC et al. Low-dose amitriptyline for IBS in primary care (ATLANTIS). Lancet 2023", "https://doi.org/10.1016/S0140-6736(23)01523-4")
 
-fact("off-label-medicines", "Off-Label Medicines: Surprising Second Uses, and What the Evidence Says",
+fact("off-label-medicines", "Off-Label Medicines: Second Uses and What the Evidence Says",
  "Off-label prescribing explained: why doctors use medicines outside their approved uses, surprising second lives (heroin for pain, blood pressure pills for hair), and which ones failed proper trials.",
  "Off-label medicines: surprising second lives", "Off-label medicine use",
  "‘Off-label’ means using a medicine for a condition, dose, age group or route that isn’t in its official approved information. It’s legal, common and often sensible, but the evidence ranges from rock-solid to wishful thinking.",

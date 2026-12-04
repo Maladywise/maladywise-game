@@ -58,7 +58,7 @@ BODY = (CSS +
  "<li>Autistic and ADHD patients often have more chronic pain, POTS, hypermobility and gut symptoms. Investigate them properly.</li>"
  "<li>Adapt the consult: written plans, longer appointments, a quieter room, fewer surprises.</li></ul>\n")
 
-fact("neurodiversity", "Neurodiversity Explained: Neurotypical vs ADHD vs Autism vs AuDHD and More",
+fact("neurodiversity", "Neurodiversity Explained: Neurotypical, ADHD, Autism and AuDHD",
  "Neurodiversity explained, strengths first: neurotypical (‘neurobasic’), ADHD, autism, AuDHD, bipolar disorder, schizophrenia and more, with what helps each brain thrive.",
  "Neurodiversity: every brain, strengths first", "Neurodiversity",
  "Every brain is different. Neurodiversity means seeing ADHD, autism and other brain differences as natural variation with real strengths and real challenges, rather than only as faults to fix.",

@@ -7,7 +7,7 @@ NHS = ("NHS: Cyclical vomiting syndrome", "https://www.nhs.uk/conditions/cyclica
 GESA = ("Gastroenterological Society of Australia: patient information", "https://www.gesa.org.au/resources/patients/")
 
 fact("cyclical-vomiting-syndrome",
- "Cyclical Vomiting Syndrome: Attacks, Triggers and Treatment",
+ "Cyclical Vomiting Syndrome: Triggers and Treatment",
  "Cyclical vomiting syndrome: repeated attacks of severe vomiting with completely well periods in between. Triggers, the four phases, hot showers, cannabis, and the medicines that prevent and stop attacks.",
  "Cyclical Vomiting Syndrome", "cyclical vomiting syndrome",
  "Repeated bouts of intense vomiting, each lasting hours to days, with completely normal health in between. The attacks are often so alike that people can set their watch by them. It is a real, recognised disorder of the gut–brain axis, not anxiety and not put on, and it is often mistaken for gastroenteritis for years before anyone joins the dots.",

@@ -10,7 +10,7 @@ ACSQHC = ("Australian Commission on Safety and Quality in Health Care: Sepsis Cl
 AIHW = ("AIHW: Heart, stroke and vascular disease, First Nations people", "https://www.aihw.gov.au/reports/heart-stroke-vascular-diseases/hsvd-facts/contents/first-nations-australians")
 SPO2 = ("Sjoding MW et al. Racial bias in pulse oximetry measurement. NEJM 2020 (PubMed)", "https://doi.org/10.1056/NEJMc2029240")
 
-fact("atypical-presentations", "Atypical Symptoms: Heart Attack, Stroke and Sepsis Without the Textbook Signs",
+fact("atypical-presentations", "Atypical Symptoms: Heart Attack, Stroke and Sepsis",
  "Heart attacks without chest pain, strokes that look like confusion, sepsis without a fever: how emergencies often look in women, older people, people with diabetes and First Nations people.",
  "Not textbook: emergencies that don’t look like the poster", "Atypical presentations of emergencies",
  "The ‘classic’ heart attack is a middle-aged man clutching his chest. Plenty of real ones look nothing like that. Women, older people, people with diabetes and others often have quieter or different symptoms, wait longer for help, and get treated later.",
