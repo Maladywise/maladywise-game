@@ -2323,7 +2323,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     // Tagline (Nov 2026: "Curiosity is contagious.", replacing "Think like a doctor.")
     if (!f.querySelector(".ft-tag")) f.insertAdjacentHTML("afterbegin", '<p class="ft-tag"><a class="ft-brand" href="/"><b>Malady Wise</b></a> · Curiosity is contagious.</p>'); // 4 Dec 2026: the footer wordmark links home
-    // 29 Nov 2026 tidy-up: brand + follow on one row, links in three labelled columns, one legal bar, then the acknowledgement
+    // 5 Dec 2026 (owner): the footer was a mess. Three rows now: brand and follow; every site link
+    // in one wrapped line with no column headings; the legal links and one short legal line.
     if (!f.classList.contains("mwf")) {
       f.classList.add("mwf");
       var tag = f.querySelector(".ft-tag"), soc = f.querySelector(".soc");
@@ -2331,19 +2332,19 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var nav = f.querySelector(".static-nav");
       if (nav) {
         var A = {}; [].forEach.call(nav.querySelectorAll("a"), function (x) { A[x.getAttribute("href")] = x; });
-        var G = [["Play", ["/medical-games/", "/quizzes/", "/days/"]], ["Health info", ["/conditions/", "/medicines/", "/blood-tests/", "/exercises/"]], ["For doctors", ["/tools/", "/specialists/", "/gp-school/"]]];
-        var cols = document.createElement("nav"); cols.className = "mwf-cols"; cols.setAttribute("aria-label", "Site");
-        cols.innerHTML = G.map(function (g) {
-          return '<div class="mwf-col"><b>' + g[0] + "</b>" + g[1].map(function (h) {
-            var x = A[h], t = x ? x.textContent : h === "/gp-school/" ? "GP School" : ""; if (h === "/medical-games/") t = "Puzzles";
-            return t ? '<a href="' + h + '">' + t + "</a>" : "";
-          }).join("") + "</div>";
+        var L = [["/medical-games/", "Puzzles"], ["/quizzes/", ""], ["/days/", ""], ["/conditions/", ""],
+                 ["/medicines/", ""], ["/blood-tests/", ""], ["/exercises/", ""], ["/tools/", ""],
+                 ["/specialists/", ""], ["/gp-school/", "GP School"]];
+        var row = document.createElement("nav"); row.className = "mwf-row"; row.setAttribute("aria-label", "Site");
+        row.innerHTML = L.map(function (g) {
+          var x = A[g[0]], t = g[1] || (x ? x.textContent : "");
+          return t ? '<a href="' + g[0] + '">' + t + "</a>" : "";
         }).join("");
-        nav.parentNode.replaceChild(cols, nav);
+        nav.parentNode.replaceChild(row, nav);
       }
     }
-    // Acknowledgement of Country (Newcastle: Awabakal and Worimi peoples).
-    if (!f.querySelector(".ft-ack")) f.insertAdjacentHTML("beforeend", '<p class="ft-ack">Malady Wise is made in Newcastle, on the land of the Awabakal and Worimi peoples. We acknowledge them as the Traditional Custodians and pay our respects to Elders past and present.</p>');
+    // Acknowledgement of Country (Newcastle: Awabakal and Worimi peoples), kept short.
+    if (!f.querySelector(".ft-ack")) f.insertAdjacentHTML("beforeend", '<p class="ft-ack">Made in Newcastle, on Awabakal and Worimi land. We pay our respects to Elders past and present.</p>');
   }
   // Auto search box for list pages (medicines, deep dives, …) that don't have one yet.
   function listSearch() {
