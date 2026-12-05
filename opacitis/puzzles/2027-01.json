@@ -1,0 +1,1180 @@
+[
+ {
+  "date": "2027-01-01",
+  "number": 69,
+  "difficulty": "Hard",
+  "title": "Missed step at netball",
+  "context": "A 34-year-old woman landed awkwardly on a pointed foot at netball. She can't bear weight and has bruising on the sole of her foot.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LisFrancArrow.png",
+   "file": "LisFrancArrow.png",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "img/2027-01-01.jpg",
+   "alt": "Frontal X-ray of the left foot with an arrow pointing to the midfoot"
+  },
+  "answer": "Lisfranc injury",
+  "wrong": [
+   "Jones fracture",
+   "Navicular stress fracture",
+   "Cuboid fracture",
+   "Second metatarsal stress fracture",
+   "Fifth metatarsal avulsion fracture"
+  ],
+  "hints": [
+   "Look at the midfoot, where the metatarsals meet the tarsal bones.",
+   "Check whether the base of the second metatarsal still lines up with the middle cuneiform."
+  ],
+  "why": "There is widening between the bases of the first and second metatarsals, and the second metatarsal base no longer lines up with the middle cuneiform (arrow): a disrupted tarsometatarsal joint complex.",
+  "assoc": [
+   "Plantar bruising sign",
+   "Fleck sign",
+   "Weight-bearing views",
+   "Midfoot sprain"
+  ],
+  "pearl": "Up to about one in five of these injuries is missed at first presentation. Bruising on the sole of the midfoot after a twist is a red flag, and weight-bearing films or CT help when the first X-ray looks normal. Missed injuries can lead to lasting midfoot arthritis."
+ },
+ {
+  "date": "2027-01-02",
+  "number": 70,
+  "difficulty": "Hard",
+  "title": "After the seizure",
+  "context": "A 41-year-old man had a generalised seizure overnight. This morning he holds his arm against his body and can't turn it outwards.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Lightbulb_sign_-_posterior_shoulder_dislocation_-_Roe_vor_und_nach_Reposition_001.jpg",
+   "file": "Lightbulb sign - posterior shoulder dislocation - Roe vor und nach Reposition 001.jpg",
+   "author": "Hellerhoff (cropped)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-02.jpg",
+   "alt": "Frontal shoulder X-ray showing a rounded, symmetrical humeral head"
+  },
+  "answer": "Posterior shoulder dislocation",
+  "wrong": [
+   "Anterior shoulder dislocation",
+   "Inferior shoulder dislocation",
+   "Proximal humerus fracture-dislocation",
+   "Calcific tendinitis",
+   "Rotator cuff tear"
+  ],
+  "hints": [
+   "Look at the shape of the humeral head and how it sits against the glenoid.",
+   "The head looks round and symmetrical, like a light bulb, because it's locked in internal rotation."
+  ],
+  "why": "The humeral head is fixed in internal rotation, giving a symmetrical rounded 'light bulb' outline, and it no longer sits congruently against the glenoid.",
+  "assoc": [
+   "Light bulb sign",
+   "Seizures",
+   "Electric shock",
+   "Reverse Hill–Sachs lesion"
+  ],
+  "pearl": "Only about 2–4% of shoulder dislocations are posterior, and they are often missed on a single front-on view. Think of them after seizures and electric shocks, and always get an axillary or scapular Y view."
+ },
+ {
+  "date": "2027-01-03",
+  "number": 71,
+  "difficulty": "Genius",
+  "title": "Before the cataract",
+  "context": "A 72-year-old woman with long-standing constipation has a pre-operative chest X-ray. She feels well and her abdomen is soft.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Chilaiditi_obvious.jpg",
+   "file": "Chilaiditi obvious.jpg",
+   "author": "Steven Fruitsmaak",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-03.jpg",
+   "alt": "Frontal chest X-ray with a gas-filled structure under the right hemidiaphragm"
+  },
+  "answer": "Chilaiditi sign",
+  "wrong": [
+   "Pneumoperitoneum",
+   "Subphrenic abscess",
+   "Right diaphragmatic hernia",
+   "Eventration of the diaphragm",
+   "Pneumatosis intestinalis"
+  ],
+  "hints": [
+   "Look under the right hemidiaphragm.",
+   "The gas there has folds running across it, and she is well."
+  ],
+  "why": "Gas lies beneath the right hemidiaphragm, between the liver and the diaphragm, and it contains haustral folds: colon sitting in front of the liver rather than free air.",
+  "assoc": [
+   "Hepatodiaphragmatic interposition",
+   "Pseudopneumoperitoneum",
+   "Haustra",
+   "Chronic constipation"
+  ],
+  "pearl": "It turns up on well under 1% of chest and abdominal films and is usually harmless. Spotting the haustral folds in a well person avoids an unnecessary operation for 'free air'. When the interposed bowel causes symptoms, it's called Chilaiditi syndrome."
+ },
+ {
+  "date": "2027-01-04",
+  "number": 72,
+  "difficulty": "Easy",
+  "title": "Fall at the rink",
+  "context": "A 29-year-old woman fell onto her outstretched hand while ice skating. Her elbow is swollen, deformed and held slightly bent.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Radiographie_d%E2%80%99une_luxation_post%C3%A9rieur_du_coude_gauche_sans_fracture.jpg",
+   "file": "Radiographie d’une luxation postérieur du coude gauche sans fracture.jpg",
+   "author": "Flibust1er",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "img/2027-01-04.jpg",
+   "alt": "Lateral elbow X-ray with the forearm bones displaced behind the humerus"
+  },
+  "answer": "Posterior elbow dislocation",
+  "wrong": [
+   "Supracondylar fracture",
+   "Radial head fracture",
+   "Olecranon fracture",
+   "Monteggia fracture-dislocation",
+   "Anterior elbow dislocation"
+  ],
+  "hints": [
+   "Look at where the forearm bones sit compared with the end of the humerus.",
+   "Both forearm bones have moved backwards off the humerus, and no fracture is seen."
+  ],
+  "why": "On this side view the radius and ulna are displaced behind the distal humerus, with no visible fracture.",
+  "assoc": [
+   "Fall on outstretched hand",
+   "Brachial artery",
+   "Terrible triad",
+   "Coronoid fracture"
+  ],
+  "pearl": "The elbow is the second most commonly dislocated large joint in adults, after the shoulder, and most dislocations are posterior. Check the pulse and the median and ulnar nerves before and after reduction, and look hard for associated fractures."
+ },
+ {
+  "date": "2027-01-05",
+  "number": 73,
+  "difficulty": "Easy",
+  "title": "After the fish and chips",
+  "context": "A 46-year-old woman has had several bouts of upper right abdominal pain after fatty meals over the last few months.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ultrasound_image_of_gallbladder_stone_Gallstone_091937515.jpg",
+   "file": "Ultrasound image of gallbladder stone Gallstone 091937515.jpg",
+   "author": "Nevit Dilmen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-05.jpg",
+   "alt": "Ultrasound of the gallbladder with a bright rounded object casting a shadow"
+  },
+  "answer": "Gallstones",
+  "wrong": [
+   "Gallbladder polyp",
+   "Acute cholecystitis",
+   "Biliary sludge",
+   "Adenomyomatosis",
+   "Gallbladder cancer"
+  ],
+  "hints": [
+   "Look inside the dark, fluid-filled gallbladder.",
+   "There's a bright object with a dark shadow streaming behind it."
+  ],
+  "why": "A bright (echogenic) structure sits in the dependent part of the gallbladder with a clean acoustic shadow behind it. The gallbladder wall isn't thickened.",
+  "assoc": [
+   "Biliary colic",
+   "Acoustic shadow",
+   "Murphy's sign",
+   "Cholecystectomy"
+  ],
+  "pearl": "Ultrasound is the first test for suspected gallstones. Many people have silent stones that never need treatment, and surgery is usually offered once they cause symptoms. Polyps don't cast a shadow and don't move when the person rolls over; stones usually do both."
+ },
+ {
+  "date": "2027-01-06",
+  "number": 74,
+  "difficulty": "Medium",
+  "title": "Heartburn and fullness",
+  "context": "A 68-year-old woman has heartburn and feels full early after meals. Her doctor orders a chest X-ray.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiatus_hernia_with_air-fluid_level.jpg",
+   "file": "Hiatus hernia with air-fluid level.jpg",
+   "author": "Hellerhoff, labelled by Mikael Häggström",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-06.jpg",
+   "alt": "Frontal chest X-ray with arrows marking a fluid level behind the heart"
+  },
+  "answer": "Hiatus hernia",
+  "wrong": [
+   "Bochdalek hernia",
+   "Pericardial cyst",
+   "Oesophageal diverticulum",
+   "Left lower lobe collapse",
+   "Pneumomediastinum"
+  ],
+  "hints": [
+   "Look behind the heart.",
+   "There's a gas-filled pocket with a flat fluid level above the diaphragm."
+  ],
+  "why": "A rounded opacity projects behind the heart and contains gas with an air-fluid level (arrows): stomach that has slid up through the oesophageal hiatus.",
+  "assoc": [
+   "Retrocardiac air-fluid level",
+   "Reflux",
+   "Gastric volvulus",
+   "Barium swallow"
+  ],
+  "pearl": "Sliding hiatus hernias are common and become more so with age. Most need only reflux treatment, but large para-oesophageal hernias can twist (gastric volvulus) and may need surgery."
+ },
+ {
+  "date": "2027-01-07",
+  "number": 75,
+  "difficulty": "Medium",
+  "title": "Pain and spotting",
+  "context": "A 27-year-old woman has lower abdominal pain and light bleeding. Her pregnancy test is positive and her last period was seven weeks ago.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ectopic_pregnancy.JPG",
+   "file": "Ectopic pregnancy.JPG",
+   "author": "X.Compagnion (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "url": "img/2027-01-07.jpg",
+   "alt": "Transvaginal ultrasound with a small ring-shaped structure beside the uterus"
+  },
+  "answer": "Ectopic pregnancy",
+  "wrong": [
+   "Corpus luteum cyst",
+   "Miscarriage in progress",
+   "Ovarian torsion",
+   "Tubo-ovarian abscess",
+   "Endometrioma"
+  ],
+  "hints": [
+   "Look beside the uterus, not inside it.",
+   "There's a small ring-shaped structure out in the adnexa."
+  ],
+  "why": "The transvaginal scan shows a small, thick, bright ring (the 'tubal ring' or bagel sign) outside the uterine cavity.",
+  "assoc": [
+   "Bagel sign",
+   "Beta-hCG",
+   "Methotrexate",
+   "Pelvic inflammatory disease"
+  ],
+  "pearl": "About 1–2% of pregnancies are ectopic, nearly all in a fallopian tube. Anyone who could be pregnant and has abdominal pain or bleeding needs a pregnancy test. Rupture can cause life-threatening bleeding, so shoulder-tip pain, fainting or shock need emergency care."
+ },
+ {
+  "date": "2027-01-08",
+  "number": 76,
+  "difficulty": "Hard",
+  "title": "Trouble swallowing",
+  "context": "A 39-year-old man has had trouble swallowing both solids and liquids for two years, and brings up undigested food at night.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Acha.JPG",
+   "file": "Acha.JPG",
+   "author": "Farnoosh Farrokhi, Michael F. Vaezi",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "url": "img/2027-01-08.jpg",
+   "alt": "Barium swallow showing a wide oesophagus that narrows to a point at the bottom"
+  },
+  "answer": "Achalasia",
+  "wrong": [
+   "Oesophageal cancer",
+   "Peptic stricture",
+   "Diffuse oesophageal spasm",
+   "Zenker's diverticulum",
+   "Eosinophilic oesophagitis"
+  ],
+  "hints": [
+   "Follow the barium down the oesophagus to where it meets the stomach.",
+   "The oesophagus is wide and full, and ends in a smooth, tapering point."
+  ],
+  "why": "The barium swallow shows a markedly dilated oesophagus holding a column of barium, tapering smoothly to a narrow 'bird's beak' at the junction with the stomach.",
+  "assoc": [
+   "Bird's beak sign",
+   "Chagas disease",
+   "Manometry",
+   "Pneumatic dilation"
+  ],
+  "pearl": "The lower oesophageal sphincter fails to relax because nerve cells in the oesophageal wall are lost. Manometry confirms it. Chagas disease, a neglected tropical disease of Latin America, can cause an identical picture, and a cancer at the junction can mimic it, so a scope is always needed."
+ },
+ {
+  "date": "2027-01-09",
+  "number": 77,
+  "difficulty": "Hard",
+  "title": "Years of sputum",
+  "context": "A 75-year-old man has coughed up large amounts of sputum every day for years and has had many chest infections.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+   "file": "Massive Bronchiektasen - CT LF axial 001.jpg",
+   "author": "Hellerhoff",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-09.jpg",
+   "alt": "Axial chest CT in lung window with many dilated, cyst-like airways in both lower lobes"
+  },
+  "answer": "Bronchiectasis",
+  "wrong": [
+   "Emphysema",
+   "Pulmonary fibrosis",
+   "Lymphangioleiomyomatosis",
+   "Pneumocystis pneumonia",
+   "Cystic lung metastases"
+  ],
+  "hints": [
+   "Look at the airways in both lower lobes.",
+   "They're far wider than the blood vessels beside them, with thick walls, and they don't taper."
+  ],
+  "why": "CT in lung window shows markedly dilated, thick-walled, cyst-like airways in both lower lobes, worse on the right, with a right pleural effusion.",
+  "assoc": [
+   "Signet ring sign",
+   "Cystic fibrosis",
+   "Primary ciliary dyskinesia",
+   "Airway clearance"
+  ],
+  "pearl": "This is permanent widening of the airways from a cycle of infection and inflammation. Rates are especially high in Aboriginal and Torres Strait Islander children and in Māori and Pacific children, often after early chest infections. Daily airway clearance with a physiotherapist's plan is a cornerstone of care."
+ },
+ {
+  "date": "2027-01-10",
+  "number": 78,
+  "difficulty": "Genius",
+  "title": "Ten days old",
+  "context": "A baby born at 29 weeks, now 10 days old, has a swollen abdomen.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Pneumatosis_intestinalis_und_hepatis_bei_NEC_0W_-_CR_ap_-_001.jpg",
+   "file": "Pneumatosis intestinalis und hepatis bei NEC 0W - CR ap - 001.jpg",
+   "author": "Hellerhoff",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "img/2027-01-10.jpg",
+   "alt": "Frontal abdominal X-ray of a newborn with distended, bubbly bowel loops"
+  },
+  "answer": "Necrotising enterocolitis",
+  "wrong": [
+   "Hirschsprung disease",
+   "Meconium ileus",
+   "Malrotation with midgut volvulus",
+   "Duodenal atresia",
+   "Sepsis with ileus"
+  ],
+  "hints": [
+   "Look closely at the walls of the bowel loops, and over the liver.",
+   "There are bubbly and line-like gas collections inside the bowel wall, and branching gas over the liver."
+  ],
+  "why": "Distended bowel loops contain bubbly and curved lines of gas within the bowel wall (pneumatosis intestinalis), with branching lucencies over the liver from portal venous gas.",
+  "assoc": [
+   "Pneumatosis intestinalis",
+   "Portal venous gas",
+   "Prematurity",
+   "Breast milk"
+  ],
+  "pearl": "It mainly affects premature babies and is a leading cause of emergency surgery in newborn intensive care. Feeding with breast milk, the mother's own or donor milk, lowers the risk. Free air on a film means perforation."
+ },
+ {
+  "date": "2027-01-11",
+  "number": 79,
+  "difficulty": "Easy",
+  "title": "Tackled onto the shoulder",
+  "context": "A 22-year-old rugby player was driven into the ground onto the point of his shoulder. There's a step at the top of the shoulder.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:AC_Separation_XRAY_(enhanced).png",
+   "file": "AC Separation XRAY (enhanced).png",
+   "author": "Root4(one), English Wikipedia",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "url": "img/2027-01-11.jpg",
+   "alt": "Frontal shoulder X-ray with an arrow over the end of the collarbone"
+  },
+  "answer": "Acromioclavicular joint dislocation",
+  "wrong": [
+   "Clavicle fracture",
+   "Anterior shoulder dislocation",
+   "Sternoclavicular joint dislocation",
+   "Posterior sternoclavicular joint dislocation",
+   "Proximal humerus fracture"
+  ],
+  "hints": [
+   "Look at the top of the shoulder, where the collarbone meets the acromion.",
+   "The outer end of the collarbone sits well above the acromion."
+  ],
+  "why": "The outer end of the clavicle has ridden up above the acromion (arrow), with a widened gap between the clavicle and the coracoid.",
+  "assoc": [
+   "Rockwood classification",
+   "Coracoclavicular ligaments",
+   "Step deformity",
+   "Contact sport"
+  ],
+  "pearl": "It usually follows a fall onto the point of the shoulder. Most low-grade injuries do well with a sling for comfort and early movement; surgery is mainly considered for severe displacement."
+ },
+ {
+  "date": "2027-01-12",
+  "number": 80,
+  "difficulty": "Easy",
+  "title": "Off the climbing frame",
+  "context": "A 7-year-old boy fell off a climbing frame onto his hand. His wrist is sore but looks straight.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Bucklefracture.png",
+   "file": "Bucklefracture.png",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-12.jpg",
+   "alt": "Frontal wrist X-ray of a child with an arrow pointing at the distal radius"
+  },
+  "answer": "Buckle fracture",
+  "wrong": [
+   "Greenstick fracture",
+   "Salter–Harris II fracture",
+   "Colles fracture",
+   "Scaphoid fracture",
+   "Normal growth plate"
+  ],
+  "hints": [
+   "Look at the radius just above the growth plate.",
+   "The cortex bulges out a little, with no break running across the bone."
+  ],
+  "why": "There's subtle bulging of the cortex of the distal radial metaphysis (arrow), with no fracture line crossing the bone.",
+  "assoc": [
+   "Torus fracture",
+   "Fall on outstretched hand",
+   "Removable splint",
+   "Soft bones in children"
+  ],
+  "pearl": "These stable childhood fractures heal well in a removable splint or soft bandage for about three weeks. Most children don't need a plaster cast or follow-up X-rays."
+ },
+ {
+  "date": "2027-01-13",
+  "number": 81,
+  "difficulty": "Medium",
+  "title": "Ten weeks and unwell",
+  "context": "A 24-year-old woman is about 10 weeks pregnant with severe vomiting and vaginal bleeding. Her uterus feels larger than her dates.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Molar_pregnancy.jpg",
+   "file": "Molar pregnancy.jpg",
+   "author": "Mikael Häggström",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "img/2027-01-13.jpg",
+   "alt": "Transvaginal ultrasound of the uterus filled with tissue containing many small dark spaces"
+  },
+  "answer": "Molar pregnancy",
+  "wrong": [
+   "Missed miscarriage",
+   "Retained products of conception",
+   "Degenerating fibroid",
+   "Twin pregnancy",
+   "Endometrial hyperplasia"
+  ],
+  "hints": [
+   "Look at what's filling the uterus.",
+   "Instead of a pregnancy sac, there are many small fluid spaces scattered through bright tissue."
+  ],
+  "why": "Transvaginal ultrasound shows the uterus filled with bright tissue containing many small cystic spaces (the 'snowstorm' or 'cluster of grapes' pattern), with no normal fetus.",
+  "assoc": [
+   "Hydatidiform mole",
+   "Very high hCG",
+   "Hyperemesis",
+   "Gestational trophoblastic disease"
+  ],
+  "pearl": "Complete moles contain no fetal tissue and produce very high hCG levels. After the uterus is emptied, hCG is checked until it returns to normal, because a small proportion develop persistent trophoblastic disease, which responds very well to treatment."
+ },
+ {
+  "date": "2027-01-14",
+  "number": 82,
+  "difficulty": "Medium",
+  "title": "Her father's kidneys",
+  "context": "A 44-year-old woman has high blood pressure and a dull ache in both flanks. Her father started dialysis in his fifties.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:CT_scan_autosomal_dominant_polycystic_kidney_disease.jpg",
+   "file": "CT scan autosomal dominant polycystic kidney disease.jpg",
+   "author": "Steven Fruitsmaak",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-14.jpg",
+   "alt": "Coronal abdominal CT with both kidneys enlarged and full of cysts"
+  },
+  "answer": "Polycystic kidney disease",
+  "wrong": [
+   "Multiple simple renal cysts",
+   "Hydronephrosis",
+   "Renal cell carcinoma",
+   "Tuberous sclerosis",
+   "Medullary sponge kidney"
+  ],
+  "hints": [
+   "Look at both kidneys, then at the liver.",
+   "Both kidneys are enlarged and replaced by many fluid-filled cysts."
+  ],
+  "why": "Coronal contrast CT shows both kidneys enlarged and replaced by countless cysts, with a few cysts in the liver.",
+  "assoc": [
+   "Autosomal dominant inheritance",
+   "Berry aneurysms",
+   "Liver cysts",
+   "PKD1 and PKD2"
+  ],
+  "pearl": "It's the commonest inherited kidney disease. Roughly half of people with it reach kidney failure by around age 60. Good blood pressure control matters, and some people benefit from a medicine that slows cyst growth."
+ },
+ {
+  "date": "2027-01-15",
+  "number": 83,
+  "difficulty": "Hard",
+  "title": "Foul sputum",
+  "context": "A 58-year-old man who drinks heavily has had fevers, foul-tasting sputum and weight loss for three weeks.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:PulmonaryabsCXRNo.png",
+   "file": "PulmonaryabsCXRNo.png",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "img/2027-01-15.jpg",
+   "alt": "Frontal chest X-ray with a cavity containing a fluid level in the right lower zone"
+  },
+  "answer": "Lung abscess",
+  "wrong": [
+   "Cavitating lung cancer",
+   "Empyema",
+   "Tuberculosis",
+   "Infected bulla",
+   "Granulomatosis with polyangiitis"
+  ],
+  "hints": [
+   "Look at the right lung, below the hilum.",
+   "There's a rounded cavity with a flat fluid level inside it."
+  ],
+  "why": "There's a cavity with a fluid level in the right lower zone, within surrounding consolidation.",
+  "assoc": [
+   "Aspiration",
+   "Anaerobes",
+   "Poor dental health",
+   "Air-fluid level"
+  ],
+  "pearl": "Most abscesses follow aspiration of mouth bacteria, so risks include heavy drinking, reduced consciousness, swallowing problems and poor dental health. Most settle with a long course of antibiotics. A cavity that doesn't improve needs checking for cancer or TB."
+ },
+ {
+  "date": "2027-01-16",
+  "number": 84,
+  "difficulty": "Hard",
+  "title": "Squatting to rest",
+  "context": "A 4-year-old girl who recently arrived in the country as a refugee has blue lips and squats down to rest after running.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Boot-shaped_heart.jpg",
+   "file": "Boot-shaped heart.jpg",
+   "author": "Medicalpal",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "img/2027-01-16.jpg",
+   "alt": "Frontal chest X-ray of a child with an upturned heart apex"
+  },
+  "answer": "Tetralogy of Fallot",
+  "wrong": [
+   "Transposition of the great arteries",
+   "Ebstein anomaly",
+   "Atrial septal defect",
+   "Total anomalous pulmonary venous return",
+   "Coarctation of the aorta"
+  ],
+  "hints": [
+   "Look at the overall shape of the heart shadow.",
+   "The apex is tipped upwards, the pulmonary artery segment is hollowed out and the lungs look dark."
+  ],
+  "why": "The heart is 'boot-shaped', with an upturned apex from right ventricular hypertrophy and a concave pulmonary artery segment, and the lung vessels are reduced.",
+  "assoc": [
+   "Boot-shaped heart",
+   "Tet spells",
+   "Squatting",
+   "Blalock–Thomas–Taussig shunt"
+  ],
+  "pearl": "It's the commonest cyanotic congenital heart disease, made up of a VSD, an overriding aorta, right ventricular outflow obstruction and right ventricular hypertrophy. Vivien Thomas, a Black surgical technician, developed the first shunt operation with Alfred Blalock and Helen Taussig in 1944."
+ },
+ {
+  "date": "2027-01-17",
+  "number": 85,
+  "difficulty": "Genius",
+  "title": "A nodule after transplant",
+  "context": "A 59-year-old woman on long-term immunosuppression has a lung nodule on a routine chest film.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:CT_of_an_aspergilloma.png",
+   "file": "CT of an aspergilloma.png",
+   "author": "Snoeckx A et al., Insights into Imaging 2018",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "url": "img/2027-01-17.jpg",
+   "alt": "Axial chest CT in lung window with a thick-walled cavitating nodule"
+  },
+  "answer": "Aspergilloma",
+  "wrong": [
+   "Cavitating lung cancer",
+   "Tuberculoma",
+   "Lung abscess",
+   "Septic embolus",
+   "Granulomatosis with polyangiitis"
+  ],
+  "hints": [
+   "Look at the nodule in the right upper lobe.",
+   "It has a thick wall and a hollow centre, in a person whose immune system is suppressed. Think beyond bacteria."
+  ],
+  "why": "Axial CT in lung window shows a 2.4 cm nodule in the right upper lobe with a thick wall and central cavitation. It was removed, and the tissue showed an aspergilloma.",
+  "assoc": [
+   "Aspergillus",
+   "Air crescent sign",
+   "Old TB cavities",
+   "Haemoptysis"
+  ],
+  "pearl": "An aspergilloma is a ball of fungus growing in a lung cavity, classically an old TB cavity. Many cause no symptoms, but they can bleed, and coughing up blood is the main danger. Cavitating nodules always need cancer considered too."
+ },
+ {
+  "date": "2027-01-18",
+  "number": 86,
+  "difficulty": "Easy",
+  "title": "Jammed fingertip",
+  "context": "A 15-year-old footballer jammed his fingertip catching the ball. Now he can't straighten the very end of the finger.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mallet_Finger_with_fracture_fragment.jpg",
+   "file": "Mallet Finger with fracture fragment.jpg",
+   "author": "Bobjgalindo (cropped)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "img/2027-01-18.jpg",
+   "alt": "Lateral X-ray of a finger with a small fragment at the back of the last joint"
+  },
+  "answer": "Mallet finger",
+  "wrong": [
+   "Jersey finger",
+   "Boutonnière deformity",
+   "Volar plate injury",
+   "Tuft fracture",
+   "Swan-neck deformity"
+  ],
+  "hints": [
+   "Look at the back of the last joint of the finger.",
+   "A small piece of bone has pulled off where the extensor tendon attaches."
+  ],
+  "why": "This side view shows a small bony fragment pulled off the back of the base of the distal phalanx, where the extensor tendon inserts.",
+  "assoc": [
+   "Extensor tendon",
+   "Bony mallet",
+   "Splint in extension",
+   "Ball sports"
+  ],
+  "pearl": "Most are treated with a splint holding the fingertip straight, full-time, for about six to eight weeks. Even one bend of the tip during that time can set healing back."
+ },
+ {
+  "date": "2027-01-19",
+  "number": 87,
+  "difficulty": "Easy",
+  "title": "Netball knees",
+  "context": "A 12-year-old girl who plays netball has a sore, bony lump just below her kneecap that hurts after jumping and kneeling.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Radiograph_of_human_knee_with_Osgood%E2%80%93Schlatter_disease.png",
+   "file": "Radiograph of human knee with Osgood–Schlatter disease.png",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-19.jpg",
+   "alt": "Lateral knee X-ray with an arrow pointing to the front of the upper tibia"
+  },
+  "answer": "Osgood–Schlatter disease",
+  "wrong": [
+   "Sinding-Larsen–Johansson syndrome",
+   "Patellar tendinopathy",
+   "Osteosarcoma",
+   "Tibial tubercle avulsion fracture",
+   "Prepatellar bursitis"
+  ],
+  "hints": [
+   "Look at the front of the upper tibia, where the patellar tendon attaches.",
+   "That bony bump is fragmented, with a separate piece of bone and soft-tissue swelling."
+  ],
+  "why": "The lateral knee view shows fragmentation of the tibial tuberosity with a separate ossicle (arrow) and swelling of the soft tissue over it.",
+  "assoc": [
+   "Traction apophysitis",
+   "Growth spurt",
+   "Jumping sports",
+   "Tibial tuberosity"
+  ],
+  "pearl": "It's a traction problem at the growth plate under the patellar tendon during growth spurts. It settles with load management, ice and time, usually by the end of growth, though a bony lump may remain. Girls tend to get it a couple of years younger than boys."
+ },
+ {
+  "date": "2027-01-20",
+  "number": 88,
+  "difficulty": "Medium",
+  "title": "Off the ladder",
+  "context": "A 30-year-old woman fell from a ladder onto her outstretched hand. Her wrist is swollen and her thumb and index finger are tingling.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LunatedislocationL.jpg",
+   "file": "LunatedislocationL.jpg",
+   "author": "James Heilman, MD",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-20.jpg",
+   "alt": "Lateral wrist X-ray with an arrow pointing at a carpal bone tipped towards the palm"
+  },
+  "answer": "Lunate dislocation",
+  "wrong": [
+   "Perilunate dislocation",
+   "Scaphoid fracture",
+   "Scapholunate dissociation",
+   "Distal radius fracture",
+   "Kienböck disease"
+  ],
+  "hints": [
+   "Follow the line of the radius, then the carpal bones, then the capitate on this side view.",
+   "One carpal bone has tipped forwards out of line, like a spilled teacup."
+  ],
+  "why": "On the lateral view one carpal bone has rotated and slipped forwards towards the palm (arrow), out of its cup on the radius, while the capitate stays roughly in line with the radius.",
+  "assoc": [
+   "Spilled teacup sign",
+   "Median nerve",
+   "Mayfield classification",
+   "Urgent reduction"
+  ],
+  "pearl": "This is the last stage of a spectrum of carpal ligament injuries and is easily missed on the front-on view. The displaced bone can press on the median nerve, so it needs urgent reduction and usually surgery."
+ },
+ {
+  "date": "2027-01-21",
+  "number": 89,
+  "difficulty": "Medium",
+  "title": "Ankle, then knee",
+  "context": "A 35-year-old woman twisted her ankle playing soccer. The inside of the ankle is sore, and so is the outer side of her leg just below the knee.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Maisonneuve_fracture_Fibula.JPG",
+   "file": "Maisonneuve fracture Fibula.JPG",
+   "author": "RotorMotor2",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-21.jpg",
+   "alt": "Lateral X-ray of the knee and upper leg with a break in the upper fibula"
+  },
+  "answer": "Maisonneuve fracture",
+  "wrong": [
+   "Tibial plateau fracture",
+   "Fibular stress fracture",
+   "Proximal tibiofibular dislocation",
+   "Segond fracture",
+   "Tibial shaft fracture"
+  ],
+  "hints": [
+   "Look away from the ankle, up towards the knee.",
+   "There's a break in the upper shaft of the fibula."
+  ],
+  "why": "There's an oblique fracture of the upper fibula. With an ankle injury, this means the ligaments joining the tibia and fibula and the inner ankle ligament (or medial malleolus) are probably injured too.",
+  "assoc": [
+   "Syndesmosis",
+   "Deltoid ligament",
+   "Feel the whole fibula",
+   "Common peroneal nerve"
+  ],
+  "pearl": "A twisting ankle injury can tear the ligaments between the tibia and fibula and break the fibula right up near the knee. Always examine the whole fibula after an ankle injury. This injury is unstable and usually needs surgery."
+ },
+ {
+  "date": "2027-01-22",
+  "number": 90,
+  "difficulty": "Hard",
+  "title": "Fell backwards",
+  "context": "A 57-year-old woman slipped, fell backwards and landed on the back of her bent wrist.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Smith_Fracture_links_extraartikulaer_57W_-_CR_2_Ebenen_-_001.jpg",
+   "file": "Smith Fracture links extraartikulaer 57W - CR 2 Ebenen - 001.jpg",
+   "author": "Hellerhoff (cropped)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "img/2027-01-22.jpg",
+   "alt": "Lateral wrist X-ray with a distal radius fracture tilted towards the palm"
+  },
+  "answer": "Smith fracture",
+  "wrong": [
+   "Colles fracture",
+   "Barton fracture",
+   "Chauffeur's fracture",
+   "Galeazzi fracture-dislocation",
+   "Scaphoid fracture"
+  ],
+  "hints": [
+   "Look at the end of the radius on this side view.",
+   "The broken end has tipped towards the palm, not the back of the hand."
+  ],
+  "why": "The lateral view shows a fracture of the distal radius that doesn't enter the joint, with the end fragment angled and shifted towards the palm.",
+  "assoc": [
+   "Reverse Colles",
+   "Volar displacement",
+   "Osteoporosis",
+   "Volar plate fixation"
+  ],
+  "pearl": "Often called a 'reverse Colles', it's much less common than the Colles type and is usually unstable, so it often needs surgery. A wrist fracture from a minor fall after 50 should prompt a check for osteoporosis."
+ },
+ {
+  "date": "2027-01-23",
+  "number": 91,
+  "difficulty": "Einstein",
+  "title": "A hard lump",
+  "context": "A 72-year-old woman has a hard lump in the pad of her thumb.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Calcinosis_of_CREST_syndrome.jpg",
+   "file": "Calcinosis of CREST syndrome.jpg",
+   "author": "Mikael Häggström (cropped)",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "img/2027-01-23.jpg",
+   "alt": "Oblique X-ray of a thumb tip with cloud-like dense material in the soft tissue"
+  },
+  "answer": "Calcinosis cutis",
+  "wrong": [
+   "Gouty tophus",
+   "Myositis ossificans",
+   "Retained foreign body",
+   "Tumoral calcinosis",
+   "Subungual exostosis"
+  ],
+  "hints": [
+   "The bone is intact. Look at the soft tissue of the fingertip.",
+   "The dense material is clumped and cloud-like, separate from bone and joint. Ask about cold, colour-changing fingers."
+  ],
+  "why": "Dense, amorphous, cloud-like calcification sits in the soft tissue of the thumb pad, separate from the bone, with no erosion.",
+  "assoc": [
+   "Systemic sclerosis",
+   "CREST syndrome",
+   "Raynaud's phenomenon",
+   "Anti-centromere antibodies"
+  ],
+  "pearl": "Calcium deposits in the skin are a hallmark of limited cutaneous systemic sclerosis (the C in CREST: calcinosis, Raynaud's, oesophageal dysmotility, sclerodactyly, telangiectasia). Systemic sclerosis is several times more common in women. Deposits can ulcerate and leak chalky material."
+ },
+ {
+  "date": "2027-01-24",
+  "number": 92,
+  "difficulty": "Genius",
+  "title": "A mining-town childhood",
+  "context": "A 71-year-old woman who grew up in a Western Australian mining town is increasingly breathless.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Pleuramesotheliom_CT_axial_WT.jpg",
+   "file": "Pleuramesotheliom CT axial WT.jpg",
+   "author": "Hellerhoff",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-24.jpg",
+   "alt": "Axial chest CT with thick pleura wrapping around the left lung"
+  },
+  "answer": "Pleural mesothelioma",
+  "wrong": [
+   "Benign pleural plaques",
+   "Empyema",
+   "Pleural metastases",
+   "Tuberculous pleurisy",
+   "Fibrothorax"
+  ],
+  "hints": [
+   "Compare the lining around each lung, including the side facing the mediastinum.",
+   "On the left, the pleura forms a thick rind wrapping right round the lung, with some fluid."
+  ],
+  "why": "Contrast CT shows mantle-like thickening of the left pleura, extending onto the mediastinal surface, with a pleural effusion.",
+  "assoc": [
+   "Asbestos",
+   "Wittenoom",
+   "Decades-long latency",
+   "Pleural biopsy"
+  ],
+  "pearl": "Australia has one of the world's highest rates, linked to past asbestos mining and building use; blue asbestos was mined at Wittenoom until 1966, and residents were exposed as well as miners. It usually appears decades after exposure. Pleural thickening that wraps around the lung, including the mediastinal surface, strongly suggests cancer."
+ },
+ {
+  "date": "2027-01-25",
+  "number": 93,
+  "difficulty": "Easy",
+  "title": "Trouble with socks",
+  "context": "A 65-year-old man has groin pain when walking and now struggles to put on his socks.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Severe_(T%C3%B6nnis_grade_3)_osteoarthritis_of_the_hip.jpg",
+   "file": "Severe (Tönnis grade 3) osteoarthritis of the hip.jpg",
+   "author": "Mikael Häggström",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "img/2027-01-25.jpg",
+   "alt": "Close-up X-ray of a hip joint with a narrowed joint space and bony spurs"
+  },
+  "answer": "Hip osteoarthritis",
+  "wrong": [
+   "Avascular necrosis of the femoral head",
+   "Rheumatoid arthritis",
+   "Septic arthritis",
+   "Neck of femur fracture",
+   "Transient osteoporosis of the hip"
+  ],
+  "hints": [
+   "Look at the space between the ball and the socket.",
+   "The joint space has almost gone, with bony spurs, dense bone and cysts."
+  ],
+  "why": "There's severe loss of joint space, with dense (sclerotic) bone, cysts under the joint surfaces and osteophytes at the joint margins.",
+  "assoc": [
+   "Joint space narrowing",
+   "Osteophytes",
+   "Subchondral cysts",
+   "Hip replacement"
+  ],
+  "pearl": "Hip pain from osteoarthritis is often felt in the groin, and sometimes only in the knee. Exercise, weight management and education come first; joint replacement is very effective for severe disease."
+ },
+ {
+  "date": "2027-01-26",
+  "number": 94,
+  "difficulty": "Easy",
+  "title": "Courtside catch",
+  "context": "A 26-year-old wheelchair basketball player caught a fast pass on the end of her little finger. The finger is visibly crooked.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Dislocated_Finger_XRay.png",
+   "file": "Dislocated Finger XRay.png",
+   "author": "Mdumont01",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-26.jpg",
+   "alt": "X-ray of a little finger with an arrow at a displaced middle joint"
+  },
+  "answer": "PIP joint dislocation",
+  "wrong": [
+   "DIP joint dislocation",
+   "Volar plate avulsion fracture",
+   "Proximal phalanx fracture",
+   "Boutonnière deformity",
+   "MCP joint dislocation"
+  ],
+  "hints": [
+   "Look at the middle joint of the little finger.",
+   "The middle phalanx no longer lines up with the end of the proximal phalanx."
+  ],
+  "why": "The middle phalanx of the little finger has slipped off the head of the proximal phalanx at the proximal interphalangeal joint (arrow), without an obvious fracture.",
+  "assoc": [
+   "Volar plate",
+   "Buddy strapping",
+   "Post-reduction X-ray",
+   "Ball sports"
+  ],
+  "pearl": "Most of these reduce easily, often courtside. Always X-ray after reduction to check for a small volar plate fracture, then buddy-strap and keep the finger moving to prevent stiffness."
+ },
+ {
+  "date": "2027-01-27",
+  "number": 95,
+  "difficulty": "Medium",
+  "title": "An incidental shell",
+  "context": "A 70-year-old woman has a plain abdominal X-ray for constipation. She has no abdominal pain.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Porcelain_gallbladder.png",
+   "file": "Porcelain gallbladder.png",
+   "author": "Herbert L. Fred, MD, and Hendrik A. van Dijk; labelling by Mikael Häggström",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "url": "img/2027-01-27.jpg",
+   "alt": "Abdominal X-ray with a red circle in the right upper quadrant"
+  },
+  "answer": "Porcelain gallbladder",
+  "wrong": [
+   "Gallstones",
+   "Calcified hydatid cyst",
+   "Calcified renal cyst",
+   "Staghorn calculus",
+   "Calcified adrenal gland"
+  ],
+  "hints": [
+   "Look in the right upper quadrant.",
+   "A curved, egg-shaped rim of calcium outlines an organ under the liver."
+  ],
+  "why": "A curved rim of calcification outlines the wall of the gallbladder in the right upper quadrant (circled).",
+  "assoc": [
+   "Gallbladder wall calcification",
+   "Chronic cholecystitis",
+   "Gallbladder cancer",
+   "Cholecystectomy"
+  ],
+  "pearl": "It's linked to long-standing gallbladder inflammation. The cancer risk is now thought to be far lower than older estimates suggested, but many surgeons still advise removal in people fit for surgery."
+ },
+ {
+  "date": "2027-01-28",
+  "number": 96,
+  "difficulty": "Medium",
+  "title": "Arms overhead",
+  "context": "A 31-year-old woman has tingling in her inner forearm and little finger that gets worse when she works with her arms above her head.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:CervicalRibs.png",
+   "file": "CervicalRibs.png",
+   "author": "Huntsville Hospital Imaging",
+   "licence": "Public domain",
+   "licence_url": "",
+   "url": "img/2027-01-28.jpg",
+   "alt": "Frontal X-ray of the lower neck and upper chest"
+  },
+  "answer": "Cervical ribs",
+  "wrong": [
+   "Pancoast tumour",
+   "Elongated C7 transverse processes",
+   "Healed first rib fractures",
+   "Klippel–Feil syndrome",
+   "Cervical spondylosis"
+  ],
+  "hints": [
+   "Look just above the first ribs, at the lowest neck vertebra.",
+   "Count the vertebrae: rib-like bones come off the bottom vertebra of the neck on both sides."
+  ],
+  "why": "This frontal view of the lower neck shows well-formed extra ribs arising from the seventh cervical vertebra on both sides.",
+  "assoc": [
+   "Thoracic outlet syndrome",
+   "C7",
+   "Subclavian artery",
+   "Lower brachial plexus"
+  ],
+  "pearl": "Found in roughly 0.5–1% of people, most never cause trouble. They can compress the lower brachial plexus or the subclavian vessels (thoracic outlet syndrome), which is diagnosed more often in women."
+ },
+ {
+  "date": "2027-01-29",
+  "number": 97,
+  "difficulty": "Hard",
+  "title": "A hot, swollen foot",
+  "context": "A 45-year-old Aboriginal man with long-standing diabetes and numb feet has a warm, swollen midfoot. He can't recall any injury.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Charcot_arthropathy_X-ray.jpg",
+   "file": "Charcot arthropathy X-ray.jpg",
+   "author": "J. Terrence Jose Jerome",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "url": "img/2027-01-29.jpg",
+   "alt": "Oblique foot X-ray with disrupted midfoot joints"
+  },
+  "answer": "Charcot foot",
+  "wrong": [
+   "Lisfranc injury",
+   "Osteomyelitis",
+   "Gout",
+   "Septic arthritis",
+   "Metatarsal stress fracture"
+  ],
+  "hints": [
+   "Look at the midfoot joints, and remember he can't feel his feet.",
+   "The first metatarsal has moved away from the others and there are fractures, yet there was no real injury."
+  ],
+  "why": "This oblique view shows the first metatarsal dislocated away from the others at the tarsometatarsal joints, with fractures of the lesser metatarsals, in a foot without sensation: active Charcot neuroarthropathy.",
+  "assoc": [
+   "Peripheral neuropathy",
+   "Total contact cast",
+   "Rocker-bottom foot",
+   "Diabetes foot checks"
+  ],
+  "pearl": "Think of it in anyone with neuropathy and a hot, swollen foot, even without pain, and offload it early (often in a total contact cast) to prevent collapse into a rocker-bottom foot. Diabetes and its foot complications affect Aboriginal and Torres Strait Islander people at much higher rates, so regular foot checks matter."
+ },
+ {
+  "date": "2027-01-30",
+  "number": 98,
+  "difficulty": "Hard",
+  "title": "A first seizure",
+  "context": "A 26-year-old woman who grew up in a rural pig-farming area of Uganda has had her first seizure.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Neurocysticercosis_brain_CT.jpg",
+   "file": "Neurocysticercosis brain CT.jpg",
+   "author": "Innocent Lule Segamwenge (cropped)",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "url": "img/2027-01-30.jpg",
+   "alt": "Axial head CT with many small bright dots and cysts throughout the brain"
+  },
+  "answer": "Neurocysticercosis",
+  "wrong": [
+   "Multiple brain metastases",
+   "Toxoplasmosis",
+   "Tuberculomas",
+   "Tuberous sclerosis",
+   "Cerebral malaria"
+  ],
+  "hints": [
+   "Look at the many small spots scattered through the brain.",
+   "Some are tiny bright calcified dots; others are small cysts with a dot inside."
+  ],
+  "why": "Axial CT shows many small cysts and calcified nodules scattered through both cerebral hemispheres.",
+  "assoc": [
+   "Taenia solium",
+   "Pork tapeworm",
+   "Epilepsy",
+   "Albendazole"
+  ],
+  "pearl": "It's a leading preventable cause of epilepsy in many low- and middle-income countries. People catch it by swallowing eggs shed by someone carrying the pork tapeworm, not from eating pork itself. It's on the WHO list of neglected tropical diseases."
+ },
+ {
+  "date": "2027-01-31",
+  "number": 99,
+  "difficulty": "Genius",
+  "title": "Sports medical",
+  "context": "A 17-year-old has a routine chest X-ray before a sports medical.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Trichterbrust_im_Roentgenbild_des_Thorax_pa.jpg",
+   "file": "Trichterbrust im Roentgenbild des Thorax pa.jpg",
+   "author": "Hellerhoff",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "img/2027-01-31.jpg",
+   "alt": "Frontal chest X-ray with the heart shifted to the left"
+  },
+  "answer": "Pectus excavatum",
+  "wrong": [
+   "Right middle lobe pneumonia",
+   "Right middle lobe collapse",
+   "Pectus carinatum",
+   "Poland syndrome",
+   "Pericardial effusion"
+  ],
+  "hints": [
+   "Look at the heart's position and the right heart border.",
+   "The heart is pushed to the left and the right heart border is blurred, but the lungs are clear. Think about the front of the chest."
+  ],
+  "why": "The heart is displaced to the left and the right heart border is indistinct, with crowded vessels at the right base, which can mimic right middle lobe disease. A lateral film would show the sternum pushed inwards.",
+  "assoc": [
+   "Funnel chest",
+   "Marfan syndrome",
+   "Haller index",
+   "Nuss procedure"
+  ],
+  "pearl": "It's the commonest chest wall shape difference, affecting very roughly 1 in 300 to 1 in 1000 people, more often males. Many people need nothing done; surgery is considered for heart or lung effects or significant distress about appearance."
+ }
+]
