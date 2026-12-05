@@ -58,7 +58,10 @@ def main(plan_path):
                  "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "1024"})
         for pg in (j.get("query", {}).get("pages") or []):
             meta[pg["title"].split("File:")[-1].replace("_", " ")] = pg
-    for p in todo:
+    pace = float(os.environ.get("GLIM_PACE", "0"))  # seconds between downloads
+    for k, p in enumerate(todo):
+        if pace and k:
+            time.sleep(pace)
         d = p["date"]
         pg = meta.get(p["file"].replace("_", " "))
         ii = (pg or {}).get("imageinfo")
