@@ -9,6 +9,7 @@ For each one this reads the licence, author and licence URL from the Commons API
 writes /tmp/claude-0/glim_img.json: {date: <img block>} ready to merge into the
 month file. Already-downloaded dates are skipped, so it is safe to re-run."""
 import json, os, sys, io, time, random, urllib.parse, urllib.request, urllib.error
+from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(ROOT, "glimpsis", "img")
@@ -70,11 +71,23 @@ def main(plan_path):
         if not OK.match(lic or "") or BAD.search(json.dumps(m)[:4000]):
             print("LICENCE", d, p["file"], "->", lic)
             continue
-        data = get(ii.get("thumburl") or ii["url"])
+        try:  # the original is a cached file; thumbnail renders get rate limited hard
+            data = get(ii["url"])
+        except Exception as e:
+            print("FAIL", d, p["file"], e)
+            continue
         if not data or len(data) < 5000:
             print("SMALL", d, p["file"])
             continue
-        open(os.path.join(IMG, d + ".jpg"), "wb").write(data)
+        try:
+            im = Image.open(io.BytesIO(data))
+            im = im.convert("RGB")
+            if im.width > 1024:
+                im = im.resize((1024, round(im.height * 1024 / im.width)), Image.LANCZOS)
+            im.save(os.path.join(IMG, d + ".jpg"), "JPEG", quality=85, optimize=True)
+        except Exception as e:
+            print("IMG", d, p["file"], e)
+            continue
         done[d] = {
             "url": "img/%s.jpg" % d,
             "source": "Wikimedia Commons",
@@ -85,7 +98,8 @@ def main(plan_path):
             "licence_url": strip(m.get("LicenseUrl", {}).get("value")),
             "alt": p["alt"],
         }
-        print("ok %s  %-46s %-14s %d KB" % (d, p["file"][:46], lic[:14], len(data) // 1024))
+        print("ok %s  %-46s %-14s %d KB" % (d, p["file"][:46], lic[:14],
+                                            os.path.getsize(os.path.join(IMG, d + ".jpg")) // 1024))
         json.dump(done, open(OUT, "w"), indent=1, ensure_ascii=False)
     json.dump(done, open(OUT, "w"), indent=1, ensure_ascii=False)
     print("\n%d/%d images ready -> %s" % (len(done), len(plan), OUT))
