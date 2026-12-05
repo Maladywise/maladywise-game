@@ -2347,6 +2347,29 @@
     "triviosis"
    ],
    "note": "trends-google.json fetched 2026-12-03T19:59Z (about 13 h old); fresh fetch could not be triggered from this run. Not used: UKHSA MenB cluster in south-east London SEND school community (1 Dec 2026; children, sensitive); NHS AI cardiac CT (no new story found, 2025 data); heatwave australia (used 4 Dec)."
+  },
+  {
+   "date": "2026-12-06",
+   "main_theme": "Finland's Independence Day (priority 3, country). Already themed by the monthly build across Triviosis, Comorbix, Dxtective, Panelysis and Zebritis (xylitol prompt): kept.",
+   "source": "world day",
+   "terms_used": [
+    "alpha-gal syndrome (US Health 5K; omalizumab case series of 64 patients, ACAAI Nov 2026, Healio 14 Nov): Zebritis prompt 'Name a product that may contain alpha-gal' (CDC list) replaces the Finnish disease heritage prompt, whose answer list revealed the Panelysis answer (congenital chloride diarrhoea) and the Dxtective answer",
+    "ticks / tick-borne encephalitis: Triviosis Q2 'Kumlinge disease' (Åland, first studied 1959; Sindbis fever local names as distractors) replaces the terveyskeskus question, which repeated a Comorbix word",
+    "flu symptoms / flu cases (US, GB Health): Gridectomy NEEDLES clue 'Flu season supplies at the clinic'",
+    "Finland nod: Gridectomy ICE clue 'Finns cut a hole in it for a winter swim'",
+    "9am MCQ: planned Mycoplasma pneumonia draft re-checked (CDC: beta-lactam resistant, no cell wall), line naming S. pneumoniae as commonest cause removed because it gave away the 9 Dec MCQ answer, scheduled"
+   ],
+   "niche_terms": [
+    "alpha-gal in heparin, antivenom, bioprosthetic valves, magnesium stearate",
+    "Kumlinge disease",
+    "Pogosta/Ockelbo/Karelian fever (Sindbis)"
+   ],
+   "games": [
+    "zebritis",
+    "triviosis",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-05T08:44Z via workflow dispatch. Considered but not used: hypermobile EDS (no fitting slot), Maine vaccine laws (political), perijove COVID variant and decaffeination and vitamin B3/fatty liver (used 4-5 Dec), baby brain (no new verifiable study found)."
   }
  ],
  "suggested_days": [
