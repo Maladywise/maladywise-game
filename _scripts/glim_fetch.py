@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Download the chosen Commons images for a Glimpsis month and write the img blocks.
+
+  python3 _scripts/glim_fetch.py <plan.json>
+
+plan.json is a list of {"date", "file", "alt"} (file = the Commons File: name).
+For each one this reads the licence, author and licence URL from the Commons API
+(never from the plan), downloads the 1200px JPEG to glimpsis/img/<date>.jpg, and
+writes /tmp/claude-0/glim_img.json: {date: <img block>} ready to merge into the
+month file. Already-downloaded dates are skipped, so it is safe to re-run."""
+import json, os, sys, io, time, random, urllib.parse, urllib.request, urllib.error
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+IMG = os.path.join(ROOT, "glimpsis", "img")
+UA = "MaladyWiseBot/1.0 (https://www.maladywise.com; maladywise@gmail.com)"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from glim_find import api, strip, OK, BAD  # noqa: E402
+
+OUT = "/tmp/claude-0/glim_img.json"
+
+
+def get(url, tries=4):
+    for i in range(tries):
+        try:
+            r = urllib.request.Request(url, headers={"User-Agent": UA})
+            return urllib.request.urlopen(r, timeout=60).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == tries - 1:
+                raise
+            time.sleep(20 * (i + 1))
+
+
+def main(plan_path):
+    plan = json.load(open(plan_path, encoding="utf-8"))
+    done = json.load(open(OUT)) if os.path.exists(OUT) else {}
+    for p in plan:
+        d = p["date"]
+        if d in done and os.path.exists(os.path.join(IMG, d + ".jpg")):
+            continue
+        title = "File:" + p["file"]
+        j = api({"action": "query", "titles": title, "prop": "imageinfo",
+                 "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
+        pg = (j.get("query", {}).get("pages") or [{}])[0]
+        ii = (pg.get("imageinfo") or [None])[0]
+        if not ii:
+            print("MISSING", d, p["file"])
+            continue
+        m = ii.get("extmetadata", {})
+        lic = strip(m.get("LicenseShortName", {}).get("value"))
+        if not OK.match(lic or "") or BAD.search(json.dumps(m)[:4000]):
+            print("LICENCE", d, p["file"], "->", lic)
+            continue
+        data = get(ii.get("thumburl") or ii["url"])
+        if not data or len(data) < 5000:
+            print("SMALL", d, p["file"])
+            continue
+        open(os.path.join(IMG, d + ".jpg"), "wb").write(data)
+        done[d] = {
+            "url": "img/%s.jpg" % d,
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"), safe=":/"),
+            "author": strip(m.get("Artist", {}).get("value"))[:120],
+            "licence": lic,
+            "licence_url": strip(m.get("LicenseUrl", {}).get("value")),
+            "alt": p["alt"],
+        }
+        print("ok %s  %-46s %-14s %d KB" % (d, p["file"][:46], lic[:14], len(data) // 1024))
+        json.dump(done, open(OUT, "w"), indent=1, ensure_ascii=False)
+    json.dump(done, open(OUT, "w"), indent=1, ensure_ascii=False)
+    print("\n%d/%d images ready -> %s" % (len(done), len(plan), OUT))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
