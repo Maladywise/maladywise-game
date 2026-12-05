@@ -1,0 +1,236 @@
+{
+ "date": "2027-01-12",
+ "number": 9,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "A 70-year-old woman in Brisbane has a burning, blistering band on one side of her back.",
+   "img": {
+    "url": "img/athon/2027-01-12-01.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=21507",
+    "author": "CDC/ K.L. Herrmann (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A back with a band of clustered red spots and small blisters on one side, stopping short of the midline."
+   },
+   "answer": "Shingles",
+   "wrong": [
+    "Contact dermatitis",
+    "Chickenpox",
+    "Insect bites",
+    "Impetigo",
+    "Dermatitis herpetiformis"
+   ],
+   "why": "Grouped vesicles in a band following one dermatome, on one side only.",
+   "pearl": "It is reactivated chickenpox virus. Pain can start days before the rash, and vaccination lowers the risk of nerve pain afterwards."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A man with advanced HIV finds swallowing painful and his mouth coated.",
+   "img": {
+    "url": "img/athon/2027-01-12-02.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1217",
+    "author": "CDC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "An open mouth with thick creamy-yellow plaques over a red palate and throat."
+   },
+   "answer": "Oral thrush",
+   "wrong": [
+    "Leukoplakia",
+    "Diphtheria",
+    "Oral lichen planus",
+    "Tonsillitis",
+    "Aphthous ulcers"
+   ],
+   "why": "Creamy white-yellow plaques on red mucosa that can be wiped off.",
+   "pearl": "Thrush is a Candida yeast overgrowth. Extensive thrush in an adult with no clear cause should prompt a check for HIV, diabetes or inhaled steroid use."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A 68-year-old ex-smoker in Fiji is being checked for weight loss and a cough.",
+   "img": {
+    "url": "img/athon/2027-01-12-03.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Clubbing_fingers_2.jpg",
+    "author": "Wesalius (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A side view of an older person's fingers with rounded, bulbous tips and curved nails."
+   },
+   "answer": "Finger clubbing",
+   "wrong": [
+    "Normal fingers",
+    "Heberden's nodes",
+    "Acromegaly",
+    "Koilonychia",
+    "Paronychia"
+   ],
+   "why": "Bulbous fingertips with loss of the normal angle where the nail meets the skin.",
+   "pearl": "Clubbing in an adult should prompt a search for lung cancer, chronic lung infection, or heart and bowel disease. Loss of the diamond-shaped gap between back-to-back nails is a quick bedside test."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A boy in the Solomon Islands has one swollen, painless finger; others in his village have skin sores.",
+   "img": {
+    "url": "img/athon/2027-01-12-04.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:10.1177_0956462414549036-fig6-Secondary_yaws-_dactylitis.jpg",
+    "author": "Oriol Mitjà",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The back of a child's hand with darker skin; one finger is evenly swollen along its whole length."
+   },
+   "answer": "Dactylitis",
+   "wrong": [
+    "Felon",
+    "Finger fracture",
+    "Enchondroma",
+    "Ganglion cyst",
+    "Paronychia"
+   ],
+   "why": "Diffuse 'sausage' swelling of a whole digit rather than a single joint.",
+   "pearl": "Causes include sickle cell disease, psoriatic arthritis, tuberculosis and yaws, which can inflame the bone of the finger. Yaws is cured by a single dose of an antibiotic."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A girl in Cape Town with a weeks-long cough now has tender red lumps on both shins.",
+   "img": {
+    "url": "img/athon/2027-01-12-05.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24342",
+    "author": "CDC/ Dr. Hudson (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Two lower legs with several blurry-edged red patches over the shins."
+   },
+   "answer": "Erythema nodosum",
+   "wrong": [
+    "Cellulitis",
+    "Insect bites",
+    "Erythema induratum",
+    "Bruising",
+    "Henoch–Schönlein purpura"
+   ],
+   "why": "Tender, poorly defined red nodules on both shins.",
+   "pearl": "It is a reaction in the fat under the skin. Triggers include streptococcal throat infection, tuberculosis, sarcoidosis, bowel disease, pregnancy and some drugs, and the lumps heal without scarring."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A boy was hit in the eye by a cricket ball an hour ago; his vision is blurred.",
+   "img": {
+    "url": "img/athon/2027-01-12-06.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Hyphema_-_occupying_half_of_anterior_chamber_of_eye.jpg",
+    "author": "Rakesh Ahuja, MD",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "alt": "A close view of a red eye with a dark layer filling the lower half of the clear front part of the eye."
+   },
+   "answer": "Hyphaema",
+   "wrong": [
+    "Subconjunctival haemorrhage",
+    "Acute angle-closure glaucoma",
+    "Hypopyon",
+    "Iritis",
+    "Corneal abrasion"
+   ],
+   "why": "Blood settled in the lower anterior chamber with a flat upper level.",
+   "pearl": "Blood in the front chamber after trauma needs same-day eye review. Rebleeding and raised eye pressure are the main risks, especially in sickle cell disease."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A young man in Manila has a non-itchy rash on both palms a few weeks after a sore healed.",
+   "img": {
+    "url": "img/athon/2027-01-12-07.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=32208",
+    "author": "CDC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Two open palms with scattered round, scaly spots."
+   },
+   "answer": "Secondary syphilis",
+   "wrong": [
+    "Hand eczema",
+    "Erythema multiforme",
+    "Palmar psoriasis",
+    "Hand, foot and mouth disease",
+    "Tinea manuum"
+   ],
+   "why": "Scattered round papules with collars of scale over both palms.",
+   "pearl": "A rash on the palms and soles should always raise syphilis. It is easy to test for and cured with penicillin."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "An 18-year-old in Chennai has firm lumps over the knuckles; a parent had a heart attack at 40.",
+   "img": {
+    "url": "img/athon/2027-01-12-08.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Multiple_hand_xanthomas_18_yo_case_report.jpg",
+    "author": "Anita A Kumar et al. (cropped)",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Two hands with darker skin showing firm, rounded yellowish lumps over several knuckles and fingers."
+   },
+   "answer": "Tendon xanthoma",
+   "wrong": [
+    "Rheumatoid nodules",
+    "Gouty tophi",
+    "Heberden's nodes",
+    "Giant cell tumour of tendon sheath",
+    "Ganglion cysts"
+   ],
+   "why": "Smooth, firm nodules over the finger extensor tendons and knuckles in a young person.",
+   "pearl": "Tendon xanthomas (knuckles, Achilles) strongly suggest familial hypercholesterolaemia. Close relatives should have their cholesterol checked too."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A 1960s field team photographs a feverish patient whose spots all look the same.",
+   "img": {
+    "url": "img/athon/2027-01-12-09.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2009",
+    "author": "Courtesy of World Health Organization Diagnosis of Smallpox Slide Series.",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Dark skin covered with many firm, round, raised pustules of similar size."
+   },
+   "answer": "Smallpox",
+   "wrong": [
+    "Chickenpox",
+    "Mpox",
+    "Molluscum contagiosum",
+    "Disseminated herpes",
+    "Scabies"
+   ],
+   "why": "Deep, firm, round pustules all at the same stage of development.",
+   "pearl": "Smallpox was declared eradicated in 1980 after a global vaccination campaign. Mpox can look similar, so lesion stage and history matter."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A woman has had a slowly spreading red-brown plaque on her cheek for years.",
+   "img": {
+    "url": "img/athon/2027-01-12-10.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Lupus_vulgaris_2.jpg",
+    "author": "George Henry Fox (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Close view of a cheek with a ring-shaped, red-brown, bumpy plaque with paler skin in the centre."
+   },
+   "answer": "Lupus vulgaris",
+   "wrong": [
+    "Discoid lupus",
+    "Sarcoidosis",
+    "Basal cell carcinoma",
+    "Cutaneous leishmaniasis",
+    "Leprosy"
+   ],
+   "why": "A slowly enlarging red-brown nodular plaque on the face with central scarring.",
+   "pearl": "This is a chronic form of skin tuberculosis. Pressing with a glass slide shows 'apple-jelly' nodules, and untreated plaques leave scars."
+  }
+ ]
+}

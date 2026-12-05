@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-15",
+ "number": 5,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "A smooth, rubbery bump on the inside of the wrist that comes and goes.",
+   "img": {
+    "url": "img/athon/2026-12-15-01.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Ganglion_Cyst_on_the_palmar_side_of_the_left_wrist.jpg",
+    "author": "Romina24 (cropped)",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The palm side of a wrist with a smooth, rounded swelling under the skin."
+   },
+   "answer": "Ganglion cyst",
+   "wrong": [
+    "Lipoma",
+    "Radial artery aneurysm",
+    "Giant cell tumour of tendon sheath",
+    "Rheumatoid nodule",
+    "Epidermoid cyst"
+   ],
+   "why": "A smooth, dome-shaped swelling at the wrist crease, arising from a joint or tendon sheath.",
+   "pearl": "Filled with thick jelly-like fluid; it lights up when a torch is held against it. Many go away on their own, and they can come back after draining."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A painless, firm swelling in the upper eyelid for three weeks.",
+   "img": {
+    "url": "img/athon/2026-12-15-02.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Chalazion.JPG",
+    "author": "jd (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A closed upper eyelid with a smooth, pink, rounded swelling."
+   },
+   "answer": "Chalazion",
+   "wrong": [
+    "Stye",
+    "Preseptal cellulitis",
+    "Basal cell carcinoma",
+    "Xanthelasma",
+    "Dacryocystitis"
+   ],
+   "why": "A firm, rounded swelling within the eyelid from a blocked oil (meibomian) gland.",
+   "pearl": "Unlike a stye, it is usually painless and sits away from the lash line. A chalazion that keeps coming back in the same spot in an older adult should be biopsied."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A painful spot on the ball of the foot that feels like a stone in the shoe.",
+   "img": {
+    "url": "img/athon/2026-12-15-03.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Plantar_wart.jpg",
+    "author": "Marionette (cropped)",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "The sole of a foot with a raised, rough, yellowish growth near the base of the big toe."
+   },
+   "answer": "Plantar wart",
+   "wrong": [
+    "Corn",
+    "Callus",
+    "Foreign body granuloma",
+    "Pitted keratolysis",
+    "Amelanotic melanoma"
+   ],
+   "why": "A rough, thickened growth on a pressure point of the sole, caused by HPV.",
+   "pearl": "Paring reveals tiny black dots, which are clotted capillaries, and the skin lines go around it, not through it as with a corn. Most clear by themselves in time."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A retired Norwegian fisherman can no longer lay his hand flat on the table.",
+   "img": {
+    "url": "img/athon/2026-12-15-04.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Hand_of_Morbus_Dupuytren_Patient.jpg",
+    "author": "Markbenecke (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "An open palm with thick cords and lumps running from the palm into the ring finger."
+   },
+   "answer": "Dupuytren's contracture",
+   "wrong": [
+    "Trigger finger",
+    "Camptodactyly",
+    "Ulnar nerve palsy",
+    "Palmar fasciitis",
+    "Flexor tendon rupture"
+   ],
+   "why": "Thickened cords and nodules in the palm pulling the fingers into a bent position.",
+   "pearl": "Most common in men of northern European descent. Ring and little fingers are hit hardest; the 'tabletop test' fails when the palm can't lie flat."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A smoker finishing a course of antibiotics notices his tongue has changed colour.",
+   "img": {
+    "url": "img/athon/2026-12-15-05.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_hairy_tounge.jpg",
+    "author": "Mohammad2018 (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "An open mouth showing a tongue with a thick black, furry coating in the middle."
+   },
+   "answer": "Black hairy tongue",
+   "wrong": [
+    "Oral candidiasis",
+    "Oral hairy leukoplakia",
+    "Acanthosis nigricans",
+    "Oral melanoma",
+    "Bismuth staining"
+   ],
+   "why": "Elongated, stained papillae give a black furry coat on the top of the tongue.",
+   "pearl": "Harmless. Linked to smoking, antibiotics, poor oral hygiene and a soft diet; gentle tongue brushing usually clears it."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "An older man with a painful, pus-studded lump on his forehead.",
+   "img": {
+    "url": "img/athon/2026-12-15-06.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=25645",
+    "author": "CDC/ Dr. J. Mason (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A forehead with a raised, crusted lump with several pus points, and a smaller one beside it."
+   },
+   "answer": "Carbuncle",
+   "wrong": [
+    "Furuncle",
+    "Infected epidermoid cyst",
+    "Keratoacanthoma",
+    "Cutaneous anthrax",
+    "Kerion"
+   ],
+   "why": "A swollen, crusted nodule with several draining pus points: a cluster of joined boils.",
+   "pearl": "A carbuncle is several neighbouring infected hair follicles joined under the skin, usually by Staphylococcus aureus. It drains through many openings, unlike a single boil. Diabetes is a common link."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A man in Tehran with three years of painful mouth sores. The lip skin peels with light rubbing.",
+   "img": {
+    "url": "img/athon/2026-12-15-07.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=12574",
+    "author": "CDC/ Dr. J. Lieberman; Dr. Freideen Farzin, Univ. of Tehran (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A lower lip turned out to show raw, red, eroded areas on its inner surface."
+   },
+   "answer": "Pemphigus vulgaris",
+   "wrong": [
+    "Bullous pemphigoid",
+    "Erythema multiforme",
+    "Oral lichen planus",
+    "Aphthous ulcers",
+    "Herpetic gingivostomatitis"
+   ],
+   "why": "Raw erosions on the lip lining where fragile blisters have broken.",
+   "pearl": "Autoantibodies against desmoglein split the upper skin, so blisters are flaccid and break easily (positive Nikolsky sign). The mouth is often affected first, sometimes months before the skin."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A young man with sore knees, gritty eyes and painful spots on his palms a few weeks after a urethral infection.",
+   "img": {
+    "url": "img/athon/2026-12-15-08.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=16973",
+    "author": "CDC/ Dr. M.F. Rein",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Palms and fingers with small, round, scaly and crusted spots, some with a pale rim."
+   },
+   "answer": "Keratoderma blennorrhagicum",
+   "wrong": [
+    "Pustular psoriasis",
+    "Secondary syphilis",
+    "Pompholyx",
+    "Hand, foot and mouth disease",
+    "Tinea manuum"
+   ],
+   "why": "Round, crusted, scaly papules on the palm, part of reactive arthritis.",
+   "pearl": "Seen in reactive arthritis after a genitourinary or gut infection, with arthritis, conjunctivitis and urethritis. The skin lesions look very like pustular psoriasis, both clinically and under the microscope."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A dairy farmer with a boggy, crusted, pustular patch in his beard that hasn't settled with antibiotics.",
+   "img": {
+    "url": "img/athon/2026-12-15-09.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=28315",
+    "author": "CDC/ Dr. Lucille K. Georg (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The beard area of a man's jaw, with a raised, crusted, inflamed patch among the hairs."
+   },
+   "answer": "Tinea barbae",
+   "wrong": [
+    "Bacterial folliculitis",
+    "Pseudofolliculitis barbae",
+    "Impetigo",
+    "Herpes simplex",
+    "Seborrhoeic dermatitis"
+   ],
+   "why": "An inflamed, crusted, pustular plaque confined to the beard, here from a cattle ringworm fungus.",
+   "pearl": "Ringworm of the beard is often caught from cattle or other animals, so farmers and vets are at risk. It is easily mistaken for bacterial folliculitis; plucked hairs can be examined and cultured for fungus."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A man in rural Liberia whose little toe slowly constricted and dropped off, painlessly, over several years.",
+   "img": {
+    "url": "img/athon/2026-12-15-10.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=21336",
+    "author": "CDC/ Dr. Henny Gelfand (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A pair of bare feet from above; one foot has only four toes, the smallest one missing."
+   },
+   "answer": "Ainhum",
+   "wrong": [
+    "Leprosy",
+    "Amniotic band constriction",
+    "Frostbite",
+    "Dry gangrene",
+    "Mycetoma"
+   ],
+   "why": "The fifth toe is missing after spontaneous, painless autoamputation (dactylolysis spontanea).",
+   "pearl": "Ainhum is a tight fibrous band that forms at the base of the little toe and gradually strangles it. It mostly affects adults of African descent in tropical regions who walk barefoot; the cause is unknown."
+  }
+ ]
+}

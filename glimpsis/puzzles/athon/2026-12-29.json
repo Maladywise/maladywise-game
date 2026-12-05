@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-29",
+ "number": 7,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "A retired miner with thick, yellow, crumbly big toenails.",
+   "img": {
+    "url": "img/athon/2026-12-29-01.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=16657",
+    "author": "CDC/ Dr. Lucille K. Georg",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Two big toes with thickened, yellow-brown, crumbling nails lifting from the nail bed."
+   },
+   "answer": "Onychomycosis (fungal nail infection)",
+   "wrong": [
+    "Nail psoriasis (pitting and lifting)",
+    "Subungual haematoma",
+    "Onychogryphosis (ram's horn nail deformity)",
+    "Yellow nail syndrome",
+    "Lichen planus of the nails"
+   ],
+   "why": "Thick, yellowed, crumbly nails lifting off the nail bed, starting from the tip.",
+   "pearl": "Fungi that cause athlete's foot often spread to the toenails. Nail clippings should be tested before long treatment, because psoriasis can look the same."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A cook splashed with boiling oil on the forearm an hour ago. It is very painful.",
+   "img": {
+    "url": "img/athon/2026-12-29-02.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=22127",
+    "author": "CDC/ R. Turnball",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A forearm with a band of red skin and several shiny, fluid-filled blisters."
+   },
+   "answer": "Partial-thickness burn",
+   "wrong": [
+    "Full-thickness burn",
+    "Superficial (sunburn-type) burn",
+    "Bullous impetigo",
+    "Phytophotodermatitis",
+    "Friction blisters"
+   ],
+   "why": "Red, wet, blistered skin that is painful: the burn has gone into the dermis but not through it.",
+   "pearl": "Blisters and pain mean partial thickness. Full-thickness burns look white, leathery or charred and are often painless because the nerves are destroyed. Cool running water for 20 minutes helps."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "An unvaccinated child with high fever, cough, red eyes and a rash that started on the face.",
+   "img": {
+    "url": "img/athon/2026-12-29-03.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24437",
+    "author": "CDC/ Heinz F. Eichenwald, MD",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A child's chest and belly covered in a dense, blotchy, dusky red rash that runs together in patches."
+   },
+   "answer": "Measles",
+   "wrong": [
+    "Rubella",
+    "Scarlet fever",
+    "Roseola",
+    "Drug eruption",
+    "Kawasaki disease"
+   ],
+   "why": "A blotchy red-brown rash that has merged into large patches over the trunk.",
+   "pearl": "The rash spreads from the face downwards after days of fever, cough, runny nose and sore eyes. Two doses of vaccine give about 97% protection."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "Very itchy red bumps along the belt line after a hike through long grass.",
+   "img": {
+    "url": "img/athon/2026-12-29-04.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=20203",
+    "author": "CDC/ P. Parsons (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A lower belly with many small red bumps and streaks clustered along the waistband area."
+   },
+   "answer": "Chigger bites",
+   "wrong": [
+    "Bed bug bites",
+    "Scabies",
+    "Flea bites",
+    "Contact dermatitis",
+    "Folliculitis"
+   ],
+   "why": "Clusters of intensely itchy red papules where clothing is tight, such as the waistband.",
+   "pearl": "Larval mites crawl up from grass and bite where clothes press on the skin. They do not burrow or stay in the skin, despite the myth."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A man with long-standing diabetes and numb feet, who did not notice this sore.",
+   "img": {
+    "url": "img/athon/2026-12-29-05.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Diabetic_Foot_Ulcer.jpg",
+    "author": "Mark A. Dreyer, DPM, FACFAS (cropped)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "The sole of a foot with a round, deep, punched-out wound under the ball of the big toe, ringed by thick white callus."
+   },
+   "answer": "Diabetic foot ulcer",
+   "wrong": [
+    "Plantar wart",
+    "Venous ulcer",
+    "Pressure injury of the heel",
+    "Squamous cell carcinoma",
+    "Corn (heloma)"
+   ],
+   "why": "A deep, punched-out ulcer ringed by callus over a pressure point on the sole.",
+   "pearl": "Nerve damage means the injury is not felt, and poor blood flow slows healing. Daily foot checks and well-fitting shoes prevent many amputations."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A long-time smoker and betel-nut chewer with a painless white patch inside his cheek.",
+   "img": {
+    "url": "img/athon/2026-12-29-06.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Leukoplakia02-04-06.jpg",
+    "author": "Photo uploaded by: dozenist . (cropped)",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "The inside of a cheek with a flat, white, slightly wrinkled patch on the pink lining."
+   },
+   "answer": "Leukoplakia",
+   "wrong": [
+    "Oral candidiasis",
+    "Oral lichen planus",
+    "Linea alba",
+    "Frictional keratosis",
+    "White sponge naevus"
+   ],
+   "why": "A white patch on the cheek lining that does not wipe off.",
+   "pearl": "Leukoplakia can turn into mouth cancer, especially if it is speckled red or in someone who smokes or chews tobacco or betel. Any white patch that persists should be biopsied."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A woman with a new purple rash on her legs a week after starting an antibiotic.",
+   "img": {
+    "url": "img/athon/2026-12-29-07.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasculitis_on_legs_3.jpg",
+    "author": "Diasbuenasio",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "A lower leg covered in many raised, dark purple-red spots and blotches."
+   },
+   "answer": "Leukocytoclastic vasculitis",
+   "wrong": [
+    "Immune thrombocytopenia",
+    "Meningococcal septicaemia",
+    "Pigmented purpura (Schamberg's disease)",
+    "Erythema multiforme",
+    "Senile purpura"
+   ],
+   "why": "Palpable purpura: raised purple spots on the lower legs that do not blanch when pressed.",
+   "pearl": "Inflamed small blood vessels leak red cells into the skin, so the spots can be felt. Drugs and infections are common triggers, but the kidneys and gut should be checked too."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A rice farmer in Vietnam with high fever and a very painful swelling in the groin.",
+   "img": {
+    "url": "img/athon/2026-12-29-08.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=20551",
+    "author": "CDC/ Dr. H.G. Scott (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The top of a thigh beside the groin crease with a swollen, shiny, peeling area of skin."
+   },
+   "answer": "Bubonic plague",
+   "wrong": [
+    "Lymphogranuloma venereum",
+    "Tularaemia",
+    "Cat scratch disease",
+    "Inguinal hernia",
+    "Femoral abscess"
+   ],
+   "why": "A tense, very tender swollen lymph node (a bubo) in the groin.",
+   "pearl": "Yersinia pestis spreads by flea bites from rodents and drains to the nearest lymph nodes. It still occurs in Madagascar, the DR Congo, Peru and the western USA, and responds to early antibiotics."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A farm worker from Central America with crusted sores on his arm that have grown slowly for three months.",
+   "img": {
+    "url": "img/athon/2026-12-29-09.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=28881",
+    "author": "CDC (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "An outstretched arm with several crusted, dark-rimmed sores along the forearm and near the elbow."
+   },
+   "answer": "Cutaneous leishmaniasis",
+   "wrong": [
+    "Sporotrichosis",
+    "Ecthyma",
+    "Cutaneous tuberculosis",
+    "Blastomycosis of the skin",
+    "Pyoderma gangrenosum"
+   ],
+   "why": "Painless, slowly enlarging crusted ulcers with raised edges on exposed skin.",
+   "pearl": "Sandfly bites pass on Leishmania parasites. The sores often heal on their own over months but leave scars, and some American species can later spread to the nose and mouth."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A rubber tapper from the Amazon with slow-growing, smooth lumps on his lower leg for 20 years.",
+   "img": {
+    "url": "img/athon/2026-12-29-10.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=28775",
+    "author": "CDC/ Dr. Lucille K. Georg (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "An old black-and-white photo of a lower leg and ankle covered in clustered, smooth, shiny nodules."
+   },
+   "answer": "Lobomycosis",
+   "wrong": [
+    "Keloid",
+    "Chromoblastomycosis",
+    "Lepromatous leprosy",
+    "Kaposi sarcoma",
+    "Mycetoma"
+   ],
+   "why": "Clustered, smooth, keloid-like nodules on the leg that have grown over many years.",
+   "pearl": "Caused by the fungus Lacazia loboi in the Amazon basin. It is also seen in dolphins, and surgery is the main treatment."
+  }
+ ]
+}

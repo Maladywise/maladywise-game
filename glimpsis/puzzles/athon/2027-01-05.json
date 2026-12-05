@@ -1,0 +1,236 @@
+{
+ "date": "2027-01-05",
+ "number": 8,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "A nurse in Kumasi has had fever and an itchy rash spreading over her back for two days.",
+   "img": {
+    "url": "img/athon/2027-01-05-01.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=25240",
+    "author": "CDC/ Dr. J.D. Millar (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The upper back and shoulder of a woman with darker skin, dotted with many small scattered spots and blisters."
+   },
+   "answer": "Chickenpox",
+   "wrong": [
+    "Measles",
+    "Mpox",
+    "Smallpox",
+    "Hand, foot and mouth disease",
+    "Insect bites"
+   ],
+   "why": "Crops of spots at different stages (red papules, blisters, crusts) scattered over the trunk.",
+   "pearl": "Lesions at mixed stages in one area is the classic clue, unlike smallpox where they all match. Adults often have a rougher illness than children."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A teenager in a crowded boarding school has itched for weeks, worst at night, and so has her roommate.",
+   "img": {
+    "url": "img/athon/2027-01-05-02.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Scabies_hand_and_fingers_1.jpg",
+    "author": "Gzzz (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The palm side of a hand with small red bumps and tiny scratched spots in the finger webs and along the fingers."
+   },
+   "answer": "Scabies",
+   "wrong": [
+    "Pompholyx",
+    "Contact dermatitis",
+    "Insect bites",
+    "Dermatitis herpetiformis",
+    "Hand, foot and mouth disease"
+   ],
+   "why": "Small papules and excoriations clustered in the finger webs, a favourite spot for the mite.",
+   "pearl": "Intense itch that is worse at night, plus itchy contacts, is the giveaway. Everyone in the household is treated at the same time to stop reinfection."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A young man in Cebu has a sore, red, swollen edge to his big toenail after trimming it short.",
+   "img": {
+    "url": "img/athon/2027-01-05-03.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Ingrown_nail_in_hallux_toe.jpg",
+    "author": "Julan Shirwod Nueva (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A big toe with red, puffy skin folds pressing against both sides of the nail."
+   },
+   "answer": "Ingrown toenail",
+   "wrong": [
+    "Paronychia",
+    "Onychomycosis",
+    "Subungual exostosis",
+    "Gout",
+    "Pyogenic granuloma"
+   ],
+   "why": "Red, swollen nail folds overlapping the nail edges of the big toe.",
+   "pearl": "Cutting nails short and curved, and tight shoes, push the nail edge into the skin. Cutting straight across helps prevent it."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A 30-year-old woman in Singapore found a smooth bald patch while having her hair cut.",
+   "img": {
+    "url": "img/athon/2027-01-05-04.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=19251",
+    "author": "CDC/ Dr. N.J. Fiumara",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A close view of a scalp with dark hair and a ring-shaped patch of smooth, hairless skin."
+   },
+   "answer": "Alopecia areata",
+   "wrong": [
+    "Tinea capitis",
+    "Traction alopecia",
+    "Trichotillomania",
+    "Discoid lupus",
+    "Syphilitic alopecia"
+   ],
+   "why": "A sharply defined bald patch with smooth, normal-looking skin: no scale, redness or scarring.",
+   "pearl": "It is autoimmune, and hair usually regrows, sometimes white at first. Short broken 'exclamation mark' hairs at the edge are a helpful clue."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A man in Lagos has a greasy, flaky rash spreading down from his hairline onto his neck.",
+   "img": {
+    "url": "img/athon/2027-01-05-05.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=16474",
+    "author": "CDC/ Susan Lindsley (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The back of a neck with darker skin covered in fine greasy flakes, worst near the hairline."
+   },
+   "answer": "Seborrhoeic dermatitis",
+   "wrong": [
+    "Psoriasis",
+    "Secondary syphilis",
+    "Tinea corporis",
+    "Lichen simplex chronicus",
+    "Pityriasis versicolor"
+   ],
+   "why": "Greasy yellow-white scale on the nape and hair margin, an oily 'seborrhoeic' area.",
+   "pearl": "It is linked to Malassezia yeast and favours the scalp, eyebrows, nose folds and chest. Severe or sudden cases can be a sign of HIV."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A boy on long-term seizure medicine has gums that keep swelling over his teeth.",
+   "img": {
+    "url": "img/athon/2027-01-05-06.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=17313",
+    "author": "CDC (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "An open mouth held by retractors, with thick, swollen gums bulging over the front teeth."
+   },
+   "answer": "Gingival overgrowth",
+   "wrong": [
+    "Gingivitis",
+    "Scorbutic gums",
+    "Leukaemic gum infiltration",
+    "Pregnancy epulis",
+    "Periodontal abscess"
+   ],
+   "why": "Firm, thickened gum tissue creeping over the crowns of the teeth.",
+   "pearl": "Phenytoin, ciclosporin and calcium-channel blockers are classic drug causes. Good oral hygiene limits it, and it can regress if the drug is changed."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A man living with untreated HIV has painless purple patches on his heel.",
+   "img": {
+    "url": "img/athon/2027-01-05-07.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=14430",
+    "author": "CDC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The inner side of a heel with several flat to slightly raised purple-brown patches."
+   },
+   "answer": "Kaposi sarcoma",
+   "wrong": [
+    "Bruising",
+    "Bacillary angiomatosis",
+    "Acral melanoma",
+    "Pyogenic granuloma",
+    "Lichen planus"
+   ],
+   "why": "Violaceous macules and plaques on the foot, a favourite site for this tumour.",
+   "pearl": "It is driven by human herpesvirus 8 and is an AIDS-defining illness. Lesions often shrink once antiretroviral therapy restores immunity."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A teenager's thigh skin has slowly become hard, shiny and pale in a band down to the knee.",
+   "img": {
+    "url": "img/athon/2027-01-05-08.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24354",
+    "author": "CDC/ Dr. Hudson (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A thigh and knee with a long band of pale, shiny, scarred-looking skin."
+   },
+   "answer": "Morphoea",
+   "wrong": [
+    "Vitiligo",
+    "Lichen sclerosus",
+    "Burn scar",
+    "Necrobiosis lipoidica",
+    "Eosinophilic fasciitis"
+   ],
+   "why": "A linear band of thickened, depigmented, shiny skin running along the limb.",
+   "pearl": "Morphoea is localised scleroderma: skin hardens, but internal organs are spared. Linear forms crossing joints can limit movement, so early care matters."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A woman on dialysis for years has an exquisitely painful, dark patch spreading on her belly.",
+   "img": {
+    "url": "img/athon/2027-01-05-09.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Calciphylaxis.png",
+    "author": "Niels Olson (cropped)",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Skin of the abdomen with a net-like purple rash around a dark, dusky, dying patch."
+   },
+   "answer": "Calciphylaxis",
+   "wrong": [
+    "Warfarin skin necrosis",
+    "Pyoderma gangrenosum",
+    "Cholesterol emboli",
+    "Necrotising fasciitis",
+    "Bruising"
+   ],
+   "why": "Lacy purple (retiform) purpura with a central black area of skin necrosis in fatty skin.",
+   "pearl": "It mostly affects people with kidney failure on dialysis: calcium builds up in tiny skin vessels and blocks them. The pain is severe and the outlook is serious, often because of infection."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A pig farmer in rural Peru notices something floating in his vision.",
+   "img": {
+    "url": "img/athon/2027-01-05-10.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=14629",
+    "author": "CDC/ Dr. H. Zaiman, Dr. Myron G. Schultz (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A close view of one eye with a pale round cyst sitting in the pupil, with a small white spot on it."
+   },
+   "answer": "Cysticercosis",
+   "wrong": [
+    "Cataract",
+    "Iris cyst",
+    "Toxocariasis",
+    "Retinoblastoma",
+    "Onchocerciasis"
+   ],
+   "why": "A translucent larval cyst with a white scolex inside the eye.",
+   "pearl": "It comes from swallowing pork tapeworm eggs, passed on by people who carry the adult worm. Cysts also form under the skin, in muscle and, most seriously, in the brain."
+  }
+ ]
+}

@@ -1,0 +1,1149 @@
+[
+ {
+  "date": "2027-01-01",
+  "number": 69,
+  "difficulty": "Hard",
+  "title": "Getting better, itching more",
+  "context": "Tropical January: a 34-year-old man in Colombo, Sri Lanka, a week after a high fever with severe aches behind the eyes, now recovering but with an itchy flushed trunk.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-01.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Dengue_recovery_rash_(White_islands_in_red_sea).jpg",
+   "author": "Ranjan Premaratna, University of Kelaniya, Sri Lanka",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A man's chest and abdomen flushed red, dotted with many small round pale patches of normal skin."
+  },
+  "answer": "Dengue",
+  "wrong": [
+   "Measles",
+   "Chikungunya",
+   "Zika virus infection",
+   "Scarlet fever",
+   "Drug eruption"
+  ],
+  "hints": [
+   "Look at the pale spots: small islands of normal skin left in a sea of red.",
+   "The fever came from a day-biting Aedes mosquito, and the platelets fell before he improved."
+  ],
+  "why": "Widespread redness over the chest and abdomen with many small, round islands of spared pale skin: the classic recovery-phase rash.",
+  "assoc": [
+   "Aedes aegypti mosquito",
+   "Low platelets",
+   "Pain behind the eyes",
+   "Severe dengue in second infections"
+  ],
+  "pearl": "This 'white islands in a sea of red' rash often appears as the fever settles and is usually itchy. The days just after the fever breaks are also when severe dengue, with plasma leakage and bleeding, can develop, so warning signs like abdominal pain and persistent vomiting matter."
+ },
+ {
+  "date": "2027-01-02",
+  "number": 70,
+  "difficulty": "Hard",
+  "title": "Over the knuckles",
+  "context": "A 46-year-old woman in Tehran with six weeks of trouble climbing stairs and lifting her arms to brush her hair.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-02.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Gottron_papules_.dermatomyocitis.jpg",
+   "author": "Mohammad2018",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "The back of a hand with raised, pink-violet, scaly bumps over the knuckles and finger joints."
+  },
+  "answer": "Gottron's papules",
+  "wrong": [
+   "Psoriasis of the hands",
+   "Lupus hand rash",
+   "Lichen planus",
+   "Knuckle pads",
+   "Chronic hand eczema"
+  ],
+  "hints": [
+   "The rash sits exactly over the joints and spares the skin between them.",
+   "Pair it with weakness of the shoulder and hip muscles."
+  ],
+  "why": "Pink-violet, flat-topped, scaly bumps sitting over the knuckles and finger joints, with redness tracking along the back of the hand.",
+  "assoc": [
+   "Dermatomyositis",
+   "Proximal muscle weakness",
+   "Heliotrope rash",
+   "Underlying cancer in adults"
+  ],
+  "pearl": "These papules over the knuckles are a hallmark of dermatomyositis. In lupus, the rash tends to fall between the knuckles instead. Adults with new dermatomyositis need screening for an underlying cancer."
+ },
+ {
+  "date": "2027-01-03",
+  "number": 71,
+  "difficulty": "Einstein",
+  "title": "Bands that don't move",
+  "context": "A 28-year-old woman partway through chemotherapy noticed these on her fingernails.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-03.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Muehrcke's_lines.JPG",
+   "author": "Lyrl",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "Four fingernails, each with paired pale bands running across the nail bed, parallel to the moon."
+  },
+  "answer": "Muehrcke's lines",
+  "wrong": [
+   "Mees' lines",
+   "Beau's lines",
+   "Half-and-half nails",
+   "Terry's nails",
+   "Transverse leukonychia"
+  ],
+  "hints": [
+   "Press on the nail: these pale bands fade, and they never grow out with the nail.",
+   "The colour change is in the nail bed, not the nail plate, and it goes with a low blood protein level."
+  ],
+  "why": "Paired, pale, smooth bands running across several nails, parallel to the lunula, with pink nail bed between them.",
+  "assoc": [
+   "Low albumin",
+   "Nephrotic syndrome",
+   "Chemotherapy",
+   "Liver disease"
+  ],
+  "pearl": "Muehrcke's lines lie in the nail bed, so they blanch with pressure and stay put as the nail grows. Mees' lines are in the nail plate itself, don't blanch and grow out. Muehrcke's lines often fade once the albumin level recovers."
+ },
+ {
+  "date": "2027-01-04",
+  "number": 72,
+  "difficulty": "Easy",
+  "title": "A cloudy window",
+  "context": "World Braille Day: a 72-year-old retired farmer in rural India says the world has slowly gone foggy, with glare from headlights at night.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-04.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Cataract_in_human_eye.png",
+   "author": "Rakesh Ahuja, MD (cropped)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "A close view of an eye with a brown iris and a grey-white, cloudy pupil."
+  },
+  "answer": "Cataract",
+  "wrong": [
+   "Acute angle-closure glaucoma",
+   "Corneal scar",
+   "Arcus senilis",
+   "Retinoblastoma",
+   "Corneal oedema"
+  ],
+  "hints": [
+   "The cloudiness is behind the iris, filling the pupil.",
+   "It is the lens that has turned opaque, usually with age."
+  ],
+  "why": "The pupil is filled with grey-white haze from an opaque lens behind a clear cornea.",
+  "assoc": [
+   "Ageing",
+   "Diabetes",
+   "Steroid use",
+   "Sunlight (UV) exposure"
+  ],
+  "pearl": "Cataract is the leading cause of blindness worldwide, and one of the most curable: a short operation can restore sight. Access to surgery, not the condition itself, is what keeps millions blind."
+ },
+ {
+  "date": "2027-01-05",
+  "number": 73,
+  "difficulty": "Easy",
+  "title": "Here today, gone tomorrow",
+  "context": "A 25-year-old woman in Auckland broke out in very itchy raised blotches an hour after a new antibiotic; each one fades within a day.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-05.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Hives_urticaria.jpg",
+   "author": "Psixtras",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "alt": "Skin covered in many raised pink blotches, some joining into larger patches, with pale skin between."
+  },
+  "answer": "Urticaria (hives)",
+  "wrong": [
+   "Erythema multiforme",
+   "Measles",
+   "Insect bites",
+   "Pityriasis rosea",
+   "Contact dermatitis"
+  ],
+  "hints": [
+   "Raised, itchy weals that come and go within hours.",
+   "Histamine released from mast cells is the main driver."
+  ],
+  "why": "Many raised pink weals of varying sizes, merging into larger plaques, with no scale or blistering.",
+  "assoc": [
+   "Drugs",
+   "Foods",
+   "Viral infections",
+   "Angioedema"
+  ],
+  "pearl": "Each weal of urticaria usually lasts less than 24 hours and leaves no mark. Lip or tongue swelling, wheeze or faintness with hives means possible anaphylaxis, which is an emergency."
+ },
+ {
+  "date": "2027-01-06",
+  "number": 74,
+  "difficulty": "Medium",
+  "title": "A sore fingertip",
+  "context": "A 23-year-old dental nurse in Manila with a throbbing fingertip that tingled a day before these appeared.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-06.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Herpetic_Whitlow.jpg",
+   "author": "Babydog50 (cropped)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A red, swollen fingertip with a cluster of cloudy white blisters."
+  },
+  "answer": "Herpetic whitlow",
+  "wrong": [
+   "Paronychia",
+   "Felon (pulp abscess)",
+   "Blistering distal dactylitis",
+   "Hand, foot and mouth disease",
+   "Orf"
+  ],
+  "hints": [
+   "Look closely: a cluster of small, cloudy blisters, not one pocket of pus.",
+   "The same virus causes cold sores."
+  ],
+  "why": "Grouped, cloudy white vesicles on a red, swollen fingertip.",
+  "assoc": [
+   "Herpes simplex virus",
+   "Healthcare workers",
+   "Thumb-sucking children",
+   "Cold sores"
+  ],
+  "pearl": "Herpetic whitlow can look like a bacterial finger infection, but cutting it open does not help and can spread the virus. Health workers who touch mouths without gloves are at particular risk."
+ },
+ {
+  "date": "2027-01-07",
+  "number": 75,
+  "difficulty": "Medium",
+  "title": "One big patch first",
+  "context": "A 19-year-old university student in Nairobi with a mildly itchy rash on the trunk; a single larger patch appeared a week before the rest.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-07.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=4812",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "Skin of the chest and abdomen with one larger oval ring-like patch and many smaller oval, scaly pink spots."
+  },
+  "answer": "Pityriasis rosea",
+  "wrong": [
+   "Secondary syphilis",
+   "Tinea corporis",
+   "Guttate psoriasis",
+   "Pityriasis versicolor",
+   "Discoid eczema"
+  ],
+  "hints": [
+   "Find the larger oval patch: the herald patch.",
+   "The smaller ovals line up along skin creases like the branches of a Christmas tree."
+  ],
+  "why": "A larger oval patch with a scaly edge, then many smaller oval pink spots spread over the trunk.",
+  "assoc": [
+   "Herald patch",
+   "Christmas-tree pattern",
+   "Human herpesviruses 6 and 7",
+   "Self-limiting"
+  ],
+  "pearl": "Pityriasis rosea usually clears on its own in six to eight weeks. Secondary syphilis can look very similar, so a syphilis test is wise if the palms and soles are involved or the person is sexually active."
+ },
+ {
+  "date": "2027-01-08",
+  "number": 76,
+  "difficulty": "Hard",
+  "title": "Ulcers that keep growing",
+  "context": "A 62-year-old man with long-standing Crohn's disease has painful ulcers on his back that grew larger after a doctor tried to clean them.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-08.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Pyoderma_gangrenosum_01.jpg",
+   "author": "Monopol",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "A back and shoulder with several large round ulcers, each with a purple, raised edge and a yellow and red base."
+  },
+  "answer": "Pyoderma gangrenosum",
+  "wrong": [
+   "Ecthyma",
+   "Cutaneous anthrax",
+   "Necrotising fasciitis",
+   "Pressure ulcers",
+   "Calciphylaxis"
+  ],
+  "hints": [
+   "Look at the edges: purple, overhanging and undermined.",
+   "Picking or surgery makes it worse (pathergy)."
+  ],
+  "why": "Several large, round ulcers with violet, undermined borders and a sloughy yellow and red base.",
+  "assoc": [
+   "Inflammatory bowel disease",
+   "Rheumatoid arthritis",
+   "Blood cancers",
+   "Pathergy"
+  ],
+  "pearl": "Despite the name it is not an infection and not gangrene; it is inflammatory. It is often mistaken for an infected wound, and debridement can make it spread, so recognising it early matters."
+ },
+ {
+  "date": "2027-01-09",
+  "number": 77,
+  "difficulty": "Hard",
+  "title": "A boil that moved",
+  "context": "Tropical January: a 30-year-old woman back from Costa Rica with a painful 'boil' under the arm that wouldn't heal; she felt something wriggle inside it.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-09.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=23346",
+   "author": "CDC/ Margaret A. Parsons; Armand Solé (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "Skin near the armpit with a red, inflamed area around a small central crusted opening."
+  },
+  "answer": "Furuncular myiasis",
+  "wrong": [
+   "Furuncle (boil)",
+   "Tungiasis",
+   "Infected insect bite",
+   "Cutaneous leishmaniasis",
+   "Sporotrichosis"
+  ],
+  "hints": [
+   "Look for the tiny central hole: something inside needs to breathe through it.",
+   "A fly larva, often delivered by a mosquito that carried the fly's eggs."
+  ],
+  "why": "A red, inflamed, boil-like lesion with a small central crusted opening: the breathing hole of a fly larva, extracted shortly before this photo.",
+  "assoc": [
+   "Human botfly (Dermatobia hominis)",
+   "Central and South America",
+   "Tumbu fly in Africa",
+   "Wriggling sensation"
+  ],
+  "pearl": "The human botfly glues its eggs to a mosquito, which drops them on the skin when it feeds. A 'boil' that won't heal after travel, with a central hole and a feeling of movement, should prompt the question. The larva breathes through that hole."
+ },
+ {
+  "date": "2027-01-10",
+  "number": 78,
+  "difficulty": "Genius",
+  "title": "A net on the thigh",
+  "context": "A 33-year-old woman in Buenos Aires with two miscarriages and a past clot in her leg; this pattern on her thighs doesn't go away when she warms up.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-10.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Livedo_reticularis.jpg",
+   "author": "డా. గన్నవరపు నరసింహమూర్తి",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "alt": "A thigh with a lacy, net-like pattern of purplish rings around paler skin."
+  },
+  "answer": "Livedo reticularis",
+  "wrong": [
+   "Cutis marmorata",
+   "Erythema ab igne",
+   "Livedo racemosa",
+   "Retiform purpura",
+   "Reticulated erythematous mucinosis"
+  ],
+  "hints": [
+   "A regular, unbroken violet net around pale centres, from sluggish blood flow in the skin's vessels.",
+   "If it persists in warmth with clots and pregnancy loss, think of an antibody that makes blood sticky."
+  ],
+  "why": "A lacy, violet net of complete rings surrounding pale skin over the thigh, with no scale, pigment or purpura.",
+  "assoc": [
+   "Antiphospholipid syndrome",
+   "Sneddon syndrome",
+   "Lupus",
+   "Cholesterol emboli"
+  ],
+  "pearl": "A mottled net that comes with cold and fades with warmth is usually harmless (cutis marmorata). When it persists, or the rings are broken and irregular (livedo racemosa), look for a cause such as antiphospholipid syndrome, vasculitis or emboli."
+ },
+ {
+  "date": "2027-01-11",
+  "number": 79,
+  "difficulty": "Easy",
+  "title": "Pearly bumps",
+  "context": "A 4-year-old girl in Melbourne with small painless bumps on her thigh; her brother had the same after swimming lessons.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-11.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Molluscum_contagiosum.jpg",
+   "author": "Gzzz (cropped)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "Skin with several small, round, shiny pink bumps, some with a tiny central dimple."
+  },
+  "answer": "Molluscum contagiosum",
+  "wrong": [
+   "Common warts",
+   "Chickenpox",
+   "Insect bites",
+   "Milia",
+   "Folliculitis"
+  ],
+  "hints": [
+   "Shiny, dome-shaped bumps with a tiny dip in the middle.",
+   "A poxvirus, common in young children and spread by skin contact or shared towels."
+  ],
+  "why": "Small, smooth, dome-shaped, pearly pink papules, several with a central dimple (umbilication).",
+  "assoc": [
+   "Poxvirus",
+   "Children",
+   "Eczema",
+   "Swimming pools and shared towels"
+  ],
+  "pearl": "Molluscum is harmless and usually clears on its own within months to a year or two, though it can spread by scratching. Very large or widespread lesions in an adult can be a sign of a weakened immune system."
+ },
+ {
+  "date": "2027-01-12",
+  "number": 80,
+  "difficulty": "Easy",
+  "title": "Creeping across",
+  "context": "A 50-year-old fisherman from Tonga with years of sun and sea glare and a growth on the white of his eye.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-12.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Large_Pterygium.jpg",
+   "author": "Jmvaras",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "An eye with a brown iris and a pink, wedge-shaped fleshy growth spreading from the inner corner across onto the cornea."
+  },
+  "answer": "Pterygium",
+  "wrong": [
+   "Pinguecula",
+   "Conjunctivitis",
+   "Conjunctival tumour",
+   "Episcleritis",
+   "Arcus senilis"
+  ],
+  "hints": [
+   "A wedge of fleshy tissue that has grown from the white of the eye onto the clear cornea.",
+   "Ultraviolet light is the main culprit: it's sometimes called surfer's eye."
+  ],
+  "why": "A triangular, vascular, fleshy growth from the inner (nasal) side of the eye extending onto the cornea towards the pupil.",
+  "assoc": [
+   "Ultraviolet exposure",
+   "Outdoor work",
+   "Dust and wind",
+   "Tropical latitudes"
+  ],
+  "pearl": "Unlike a pinguecula, which stays on the white of the eye, a pterygium grows onto the cornea and can blur vision if it reaches the pupil. Sunglasses and hats help prevent it."
+ },
+ {
+  "date": "2027-01-13",
+  "number": 81,
+  "difficulty": "Medium",
+  "title": "Velvety and dark",
+  "context": "A 17-year-old girl in Mexico City with weight gain and irregular periods; she can't scrub away the dark skin in her armpits.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-13.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Acanthosis-nigricans4.jpg",
+   "author": "Madhero88",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "alt": "An armpit with a patch of darker, thickened, velvety skin with fine creases."
+  },
+  "answer": "Acanthosis nigricans",
+  "wrong": [
+   "Post-inflammatory hyperpigmentation",
+   "Erythrasma",
+   "Tinea versicolor",
+   "Confluent and reticulated papillomatosis",
+   "Addison's disease"
+  ],
+  "hints": [
+   "Dark, velvety thickening in a skin fold that won't wash off.",
+   "It points to high insulin levels."
+  ],
+  "why": "Darker, thickened, velvety skin with accentuated creases in the armpit fold.",
+  "assoc": [
+   "Insulin resistance",
+   "Type 2 diabetes",
+   "Polycystic ovary syndrome",
+   "Rarely, stomach cancer"
+  ],
+  "pearl": "It is a visible marker of insulin resistance and a prompt to check for diabetes. A sudden, widespread onset in an older, slim adult is different and can signal an internal cancer."
+ },
+ {
+  "date": "2027-01-14",
+  "number": 82,
+  "difficulty": "Medium",
+  "title": "Yellow on the lid",
+  "context": "A 52-year-old man in Lagos noticed soft, painless yellow patches near the inner corners of his eyelids.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-14.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Xanthelasma.jpg",
+   "author": "Klaus D. Peter, Wiehl, Germany (cropped)",
+   "licence": "CC BY 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "alt": "A closed eyelid with a soft, yellow, raised plaque near the inner corner."
+  },
+  "answer": "Xanthelasma",
+  "wrong": [
+   "Chalazion",
+   "Milia",
+   "Syringoma",
+   "Sebaceous hyperplasia",
+   "Stye"
+  ],
+  "hints": [
+   "Soft, flat-topped yellow plaques near the inner corner of the lids.",
+   "They are cholesterol-laden cells in the skin, so check the blood fats."
+  ],
+  "why": "A soft, yellow, slightly raised plaque on the upper eyelid near the inner corner, with a smaller one on the lower lid.",
+  "assoc": [
+   "High cholesterol",
+   "Heart disease risk",
+   "Primary biliary cholangitis",
+   "Familial hypercholesterolaemia"
+  ],
+  "pearl": "About half of people with these plaques have normal cholesterol levels, but they are still worth a lipid check because they can flag a raised risk of heart disease."
+ },
+ {
+  "date": "2027-01-15",
+  "number": 83,
+  "difficulty": "Hard",
+  "title": "Fever and dark spots",
+  "context": "A 19-year-old student in a Cape Town residence with fever, vomiting and cold hands; these spots appeared within hours and don't fade under a pressed glass.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-15.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B8%D0%BF%D0%BE%D0%B2%D0%B8%D0%B9_%D0%B2%D0%B8%D1%81%D0%B8%D0%BF_%D0%BD%D0%B0_%D0%BA%D0%B8%D1%81%D1%82%D1%96_%D0%BF%D1%80%D0%B8_%D0%BC%D0%B5%D0%BD%D1%96%D0%BD%D0%B3%D0%BE%D0%BA%D0%BE%D0%BA%D1%86%D0%B5%D0%BC%D1%96%D1%97.jpg",
+   "author": "Глей А.І., Шкурба А.В.",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The back of a hand covered in irregular, dark purple, star-shaped blotches."
+  },
+  "answer": "Meningococcal septicaemia",
+  "wrong": [
+   "Henoch-Schönlein purpura",
+   "Immune thrombocytopenia",
+   "Rocky Mountain spotted fever",
+   "Dengue haemorrhagic fever",
+   "Drug-induced vasculitis"
+  ],
+  "hints": [
+   "Non-blanching, irregular, star-shaped purple blotches in someone who is unwell with a fever.",
+   "The bacterium spreads in crowded student and military housing."
+  ],
+  "why": "Irregular, star-shaped, dark purple blotches (purpura) across the back of the hand that do not blanch.",
+  "assoc": [
+   "Neisseria meningitidis",
+   "Non-blanching rash",
+   "Students and military recruits",
+   "Vaccine-preventable"
+  ],
+  "pearl": "Fever with a non-blanching rash is meningococcal disease until proven otherwise and needs emergency treatment within minutes, not hours. Cold hands, leg pain and mottled skin can come before the rash."
+ },
+ {
+  "date": "2027-01-16",
+  "number": 84,
+  "difficulty": "Hard",
+  "title": "Close to the heater",
+  "context": "A 70-year-old woman in a cold mountain village in Lesotho who sits by a charcoal brazier every evening has this mottled pattern on her shins.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-16.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Erythema_ab_igne.jpg",
+   "author": "Kristen Miller MD, Raegan Hunt MD PhD, Julie Chu MD, Shane Meehan MD, Jennifer Stein MD PhD",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "alt": "The fronts of both lower legs with a dark brown, lacy, net-like pattern of pigmentation."
+  },
+  "answer": "Erythema ab igne",
+  "wrong": [
+   "Livedo reticularis",
+   "Cutis marmorata",
+   "Poikiloderma",
+   "Pretibial myxoedema",
+   "Venous stasis dermatitis"
+  ],
+  "hints": [
+   "A net-like brown pattern that stays put, on the side of the body facing a heat source.",
+   "The Latin name means 'redness from fire'."
+  ],
+  "why": "A reticulated, net-like pattern of dark brown pigmentation on the fronts of both shins.",
+  "assoc": [
+   "Heaters and open fires",
+   "Hot water bottles and heat packs",
+   "Laptops on the thighs",
+   "Chronic pain"
+  ],
+  "pearl": "Repeated heat too mild to burn causes this pattern, which can fade slowly once the heat source is removed. In someone using a hot water bottle on the abdomen or back, ask why: it can be a clue to chronic pain from an underlying illness."
+ },
+ {
+  "date": "2027-01-17",
+  "number": 85,
+  "difficulty": "Genius",
+  "title": "Thick shins",
+  "context": "A 38-year-old woman in Manila with weight loss, a racing heart and staring eyes, now with firm, painless swelling over both shins.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-17.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Myxedema.jpg",
+   "author": "Herbert L. Fred, MD and Hendrik A. van Dijk (cropped)",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": "Two lower legs with firm, shiny, reddish swelling over the shins and lumpy raised plaques above the ankles."
+  },
+  "answer": "Pretibial myxoedema",
+  "wrong": [
+   "Lipodermatosclerosis",
+   "Chronic lymphoedema",
+   "Necrobiosis lipoidica",
+   "Stasis dermatitis",
+   "Erythema nodosum"
+  ],
+  "hints": [
+   "Firm, non-pitting thickening over the shins, not soft fluid you can press away.",
+   "Think of the eyes and the racing heart: the same autoimmune thyroid process is behind the skin."
+  ],
+  "why": "Both shins are thickened and shiny, with firm raised plaques and nodules above the ankles. In a woman with features of an overactive thyroid and eye signs, this is thyroid dermopathy of Graves' disease.",
+  "assoc": [
+   "Graves' disease",
+   "Thyroid eye disease",
+   "Thyroid acropachy",
+   "Smoking"
+  ],
+  "pearl": "Thyroid dermopathy affects a small minority of people with Graves' disease, nearly always those who also have eye disease. Glycosaminoglycans build up in the skin, making it thick, non-pitting and sometimes 'orange-peel' textured. Despite the old name 'myxoedema', it is a sign of Graves' disease, not of an underactive thyroid."
+ },
+ {
+  "date": "2027-01-18",
+  "number": 86,
+  "difficulty": "Easy",
+  "title": "A throbbing fingertip",
+  "context": "A 29-year-old kitchen hand in Melbourne who picked at a hangnail three days ago, now with a hot, throbbing finger beside the nail.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-18.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Paronychia.jpg",
+   "author": "Chris Craig (Ciotog) (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A loosely closed hand with one finger red and swollen around the side of the nail."
+  },
+  "answer": "Acute paronychia",
+  "wrong": [
+   "Herpetic whitlow",
+   "Felon (pulp abscess)",
+   "Ingrown nail",
+   "Chronic paronychia",
+   "Gouty tophus"
+  ],
+  "hints": [
+   "Look at the skin fold around the nail, not the fingertip pad.",
+   "A break in the skin from a hangnail or nail-biting lets bacteria in."
+  ],
+  "why": "Red, shiny swelling of the nail fold on one finger, a few days after picking at a hangnail. The fingertip pad is not involved.",
+  "assoc": [
+   "Staphylococcus aureus",
+   "Hangnails and nail-biting",
+   "Wet work",
+   "Abscess"
+  ],
+  "pearl": "Acute infection of the nail fold usually comes on over a few days after minor trauma and is mostly due to staphylococci or streptococci. If pus collects it may need draining. Grouped small blisters instead suggest herpetic whitlow, which should not be cut open."
+ },
+ {
+  "date": "2027-01-19",
+  "number": 87,
+  "difficulty": "Easy",
+  "title": "Ropes under the skin",
+  "context": "A 49-year-old man in Buenos Aires who stands all day as a shop assistant, with aching, heavy legs by evening.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-19.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Leg_Before_1.jpg",
+   "author": "Lakeland1999 (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A lower leg and foot with twisting, bulging lumps under the skin around the ankle and calf, and fine purple vessels near the heel."
+  },
+  "answer": "Varicose veins",
+  "wrong": [
+   "Superficial thrombophlebitis",
+   "Lipomas",
+   "Lymphoedema",
+   "Deep vein thrombosis",
+   "Spider naevi"
+  ],
+  "hints": [
+   "Twisting, rope-like bulges under the skin of the lower leg.",
+   "Faulty valves let blood pool when standing."
+  ],
+  "why": "Tortuous, bulging superficial veins over the calf and ankle, with a fan of small purple veins near the heel (an ankle flare), in a man who stands for long hours.",
+  "assoc": [
+   "Prolonged standing",
+   "Pregnancy",
+   "Family history",
+   "Venous ulcers"
+  ],
+  "pearl": "Weak or leaky valves in the leg veins let blood flow backwards and pool, stretching the veins into twisting cords. They are very common and often harmless, but skin changes, eczema or ulcers around the ankle show that venous pressure is causing damage. A sudden hot, painful, hard vein suggests a clot in a superficial vein."
+ },
+ {
+  "date": "2027-01-20",
+  "number": 88,
+  "difficulty": "Medium",
+  "title": "Knobbly knuckles",
+  "context": "A 68-year-old woman in Sydney with years of aching fingers. Her mother's hands looked the same.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-20.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Heberden-Arthrose.JPG",
+   "author": "Drahreg01",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "Older hands with hard, knobbly swellings at the joints nearest the fingernails, and some fingers bent sideways."
+  },
+  "answer": "Heberden's nodes",
+  "wrong": [
+   "Bouchard's nodes",
+   "Gouty tophi",
+   "Rheumatoid nodules",
+   "Mucous cysts",
+   "Swan-neck deformity"
+  ],
+  "hints": [
+   "Which joint is swollen? Look at the ones closest to the nails.",
+   "Bony lumps from wear-and-tear arthritis; the same lumps in the middle finger joints have a different name."
+  ],
+  "why": "Hard, bony swellings at the distal interphalangeal joints (closest to the nails), with sideways angulation of some fingers: the typical picture of hand osteoarthritis.",
+  "assoc": [
+   "Osteoarthritis",
+   "Older women",
+   "Family history",
+   "Bouchard's nodes"
+  ],
+  "pearl": "These are bony outgrowths (osteophytes) at the end finger joints, the hallmark of hand osteoarthritis. The same swellings at the middle finger joints are Bouchard's nodes. Rheumatoid arthritis usually spares the end joints, which helps tell the two apart."
+ },
+ {
+  "date": "2027-01-21",
+  "number": 89,
+  "difficulty": "Medium",
+  "title": "A bump that bleeds",
+  "context": "A 34-year-old man in Bangkok who nicked his finger three weeks ago. A shiny red bump has grown there quickly and bleeds whenever he knocks it.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-21.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Pyogenic_granuloma_on_a_finger-1.jpg",
+   "author": "kilbad (cropped)",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "alt": "A small, shiny, bright red dome-shaped bump on the skin of a finger, with a thin collar of skin around it, next to a ruler."
+  },
+  "answer": "Pyogenic granuloma",
+  "wrong": [
+   "Cherry angioma",
+   "Amelanotic melanoma",
+   "Common wart",
+   "Bacillary angiomatosis",
+   "Kaposi sarcoma"
+  ],
+  "hints": [
+   "A raw-looking, raspberry-red papule with a collar of skin at its base.",
+   "Fast-growing and bleeds easily; it often follows minor injury and is common in pregnancy."
+  ],
+  "why": "A small, moist, bright red papule with a collar of scale at its base, a few millimetres across, appearing weeks after a minor cut on the finger.",
+  "assoc": [
+   "Minor trauma",
+   "Pregnancy",
+   "Some medicines",
+   "Gums and fingers"
+  ],
+  "pearl": "The name is misleading: it is neither infected nor a true granuloma, but a fast-growing lump of small blood vessels. It bleeds easily and often appears after minor injury or in pregnancy. Removed lesions are usually checked under the microscope because amelanotic melanoma can look similar."
+ },
+ {
+  "date": "2027-01-22",
+  "number": 90,
+  "difficulty": "Hard",
+  "title": "Black toes",
+  "context": "A 45-year-old man in rural Madagascar recovering from a severe fever with shock. His toes have turned black, hard and numb.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-22.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=17958",
+   "author": "CDC/ William Archibald (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The top of a foot with the tips of all the toes shrivelled and black, sharply separated from pale skin above."
+  },
+  "answer": "Dry gangrene",
+  "wrong": [
+   "Frostbite blisters",
+   "Wet gangrene",
+   "Acral melanoma",
+   "Chilblains",
+   "Necrotising fasciitis"
+  ],
+  "hints": [
+   "Dry, shrunken, black tissue with a clear line where living skin begins.",
+   "Tissue death from lost blood supply, without pus or swelling."
+  ],
+  "why": "The ends of the toes are black, shrivelled and dry, with a sharp line of demarcation from living skin. There is no swelling or pus, which points to dry rather than wet gangrene. In this case it followed septic shock with clotting in small vessels (here, from plague).",
+  "assoc": [
+   "Peripheral arterial disease",
+   "Diabetes",
+   "Sepsis and DIC",
+   "Frostbite"
+  ],
+  "pearl": "Dry gangrene is tissue death from loss of blood supply: the part mummifies and a line of demarcation forms. Sepsis with widespread clotting (for example plague or meningococcal disease) can do this to fingers and toes, sometimes called acral gangrene. Wet gangrene, with infection and swelling, is the more urgent emergency."
+ },
+ {
+  "date": "2027-01-23",
+  "number": 91,
+  "difficulty": "Hard",
+  "title": "Blisters that held",
+  "context": "A 72-year-old bedbound woman recovering from a hip fracture, with weeks of intense itch followed by large, firm blisters on her arms that later burst. Her mouth is clear.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-23.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Bullous_pemphgoid_in_a_72_year_old_bedridden_female.JPG",
+   "author": "Ashashyou (cropped)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "An older woman's forearm and hand resting on a bedsheet, with several raw, crusted, dark-red patches where the skin has come away."
+  },
+  "answer": "Bullous pemphigoid",
+  "wrong": [
+   "Pemphigus vulgaris",
+   "Bullous impetigo",
+   "Stevens–Johnson syndrome",
+   "Dermatitis herpetiformis",
+   "Porphyria cutanea tarda"
+  ],
+  "hints": [
+   "Raw, crusted patches where large, tense blisters have burst, in an older person, with little mouth involvement.",
+   "An autoimmune blistering disease where the split is below the epidermis, so blisters are firm and last longer."
+  ],
+  "why": "Crusted erosions and remnants of ruptured blisters on the forearm and elbow of an elderly woman, after a long itchy phase, with the mouth spared: a pattern typical of bullous pemphigoid.",
+  "assoc": [
+   "Older age",
+   "Dementia and stroke",
+   "Some diabetes medicines (gliptins)",
+   "Itchy urticarial phase"
+  ],
+  "pearl": "The most common autoimmune blistering disease, mostly affecting people over 70. Antibodies attack the anchor between the epidermis and dermis, so blisters are deep, tense and do not break easily, and the mouth is usually spared. In pemphigus vulgaris the split is higher, blisters are flaccid and mouth ulcers are common."
+ },
+ {
+  "date": "2027-01-24",
+  "number": 92,
+  "difficulty": "Genius",
+  "title": "Lashes that scratch",
+  "context": "A 70-year-old grandmother from a dry rural district in Ethiopia, with years of a gritty, painful eye that has slowly gone blind. As a child she often had sticky eyes.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-24.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Trachoma_1.png",
+   "author": "Hu VH, Harding-Esch EM, Burton MJ, Bailey RL, Kadimpeul J, Mabey DC (cropped)",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "alt": "A close-up of an older person's eye, with pale eyelashes turned inwards against a cloudy grey-white cornea."
+  },
+  "answer": "Trachoma",
+  "wrong": [
+   "Xerophthalmia",
+   "Onchocerciasis",
+   "Herpes simplex keratitis",
+   "Ocular leprosy",
+   "Involutional entropion"
+  ],
+  "hints": [
+   "The eyelashes are turned inwards and scrape across a scarred, clouded cornea.",
+   "The end result of repeated childhood eye infections with a bacterium spread by flies, hands and shared cloths."
+  ],
+  "why": "In-turned eyelashes (trichiasis) rub on the cornea, which is scarred and opaque. In an older woman from a rural endemic area with years of childhood eye infections, this is blinding trachoma.",
+  "assoc": [
+   "Chlamydia trachomatis",
+   "Flies and crowding",
+   "Women and children",
+   "Remote Aboriginal communities"
+  ],
+  "pearl": "Repeated childhood infections with Chlamydia trachomatis scar the inside of the upper eyelid, which slowly turns inwards until the lashes scratch the cornea and cause blindness. It is the leading infectious cause of blindness worldwide, affects women more than men, and persists in some remote Aboriginal communities in Australia. The WHO SAFE strategy (Surgery, Antibiotics, Facial cleanliness, Environmental improvement) has eliminated it in many countries."
+ },
+ {
+  "date": "2027-01-25",
+  "number": 93,
+  "difficulty": "Easy",
+  "title": "Stuck on",
+  "context": "A 72-year-old retired farmer in rural Victoria with a brown, rough spot on his back that looks as if it could be picked off.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-25.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Seborrheic_keratosis_closup.jpg",
+   "author": "Assafn (cropped)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": "A small oval, light-brown raised spot with a rough, warty surface on pale skin."
+  },
+  "answer": "Seborrhoeic keratosis",
+  "wrong": [
+   "Superficial spreading melanoma",
+   "Solar lentigo",
+   "Actinic keratosis",
+   "Common wart",
+   "Dermatofibroma"
+  ],
+  "hints": [
+   "A waxy, warty surface that looks 'stuck on' to the skin.",
+   "Very common and harmless in older adults; often many on the trunk."
+  ],
+  "why": "A well-defined, oval, light-brown plaque with a rough, crumbly warty surface that sits on top of the skin like a blob of wax.",
+  "assoc": [
+   "Ageing",
+   "Family history",
+   "Leser–Trélat sign (rare)",
+   "Horn cysts"
+  ],
+  "pearl": "These harmless growths become very common with age and look 'stuck on', often with tiny pale horn cysts on the surface. A sudden eruption of many can rarely be a sign of internal cancer (the Leser–Trélat sign). Any spot that is changing or looks unusual should still be checked, because melanoma can mimic one."
+ },
+ {
+  "date": "2027-01-26",
+  "number": 94,
+  "difficulty": "Easy",
+  "title": "Spotty palms",
+  "context": "A 30-year-old father in Kuala Lumpur whose toddler had a fever and mouth sores last week. Now he has sore spots on his hands.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-26.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Hand,_Foot_and_Mouth_Disease_Blisters.jpeg",
+   "author": "Mrradiostar82 (cropped)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "An open palm and fingers covered in small red spots and oval blisters."
+  },
+  "answer": "Hand, foot and mouth disease",
+  "wrong": [
+   "Secondary syphilis",
+   "Erythema multiforme",
+   "Scabies",
+   "Dyshidrotic eczema (pompholyx)",
+   "Chickenpox"
+  ],
+  "hints": [
+   "Small oval blisters with red rims on the palm and fingers, caught from a sick child.",
+   "Look in the mouth and at the soles of the feet as well."
+  ],
+  "why": "Many small red papules and oval, grey-centred blisters with red rims scattered over the palm and fingers, after contact with a child with fever and mouth sores.",
+  "assoc": [
+   "Coxsackievirus A16",
+   "Enterovirus 71",
+   "Childcare settings",
+   "Nail shedding afterwards"
+  ],
+  "pearl": "Usually a mild illness of young children caused by enteroviruses, but adults caring for them can catch it too. Enterovirus 71 outbreaks in Asia can rarely cause brain or heart complications. Good handwashing, especially after nappy changes, helps limit spread."
+ },
+ {
+  "date": "2027-01-27",
+  "number": 95,
+  "difficulty": "Medium",
+  "title": "Cold snap",
+  "context": "A 27-year-old woman in Dunedin whose fingers go dead white and numb when she reaches into the freezer, then turn blue and finally red and tingly.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-27.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mains_atteintes_du_syndrome_de_Raynaud_en_phase_blanche.jpg",
+   "author": "Banane.c.l (cropped)",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "alt": "Two open hands; several fingers are sharply pale white from the tips down, while the rest of the skin is pink."
+  },
+  "answer": "Raynaud's phenomenon",
+  "wrong": [
+   "Chilblains (pernio)",
+   "Acrocyanosis",
+   "Frostnip",
+   "Erythromelalgia",
+   "Thromboangiitis obliterans"
+  ],
+  "hints": [
+   "Sharply marked white fingers triggered by cold, with a clear line against normal pink skin.",
+   "White, then blue, then red as blood flow returns."
+  ],
+  "why": "Several fingers are sharply blanched white from the tips, with a clear border against normal pink skin, after cold exposure. The rest of the hand looks normal.",
+  "assoc": [
+   "Cold and stress",
+   "Systemic sclerosis",
+   "Lupus",
+   "Vibrating tools"
+  ],
+  "pearl": "Cold or stress makes the small arteries of the fingers clamp down, turning them white, then blue, then red as blood returns. Most cases in young women are primary and harmless. Onset after 30, finger ulcers, abnormal nailfold vessels or other symptoms such as tight skin or joint pain suggest a secondary cause such as systemic sclerosis or lupus."
+ },
+ {
+  "date": "2027-01-28",
+  "number": 96,
+  "difficulty": "Medium",
+  "title": "Tiny dents",
+  "context": "A 41-year-old woman in Auckland with scaly patches on her elbows and a stiff, swollen finger joint, showing her thumbnail.",
+  "question": "What's the sign?",
+  "img": {
+   "url": "img/2027-01-28.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Luszczyca_paznokcia.jpg",
+   "author": "Seenms (cropped)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "A close-up of a thumbnail with a cluster of small, pinpoint dents on its surface."
+  },
+  "answer": "Psoriatic nail pitting",
+  "wrong": [
+   "Fungal nail infection",
+   "Beau's lines",
+   "Trachyonychia (rough nails)",
+   "Habit-tic deformity",
+   "Median nail dystrophy"
+  ],
+  "hints": [
+   "Look closely at the nail surface: small pinpoint depressions, like a thimble.",
+   "Think about the scaly elbows and the sore joint."
+  ],
+  "why": "A cluster of small, irregular pinpoint pits on the surface of the thumbnail, in someone with scaly elbow plaques and joint swelling.",
+  "assoc": [
+   "Psoriasis",
+   "Psoriatic arthritis",
+   "Alopecia areata",
+   "Eczema"
+  ],
+  "pearl": "Pits form when patches of the nail matrix shed faulty nail cells, leaving tiny dents as the nail grows out. Nail changes are common in psoriasis and even more common in psoriatic arthritis, especially when the end finger joints are involved. A few pits can be normal, but many pits on several nails is a useful clue."
+ },
+ {
+  "date": "2027-01-29",
+  "number": 97,
+  "difficulty": "Hard",
+  "title": "A shiny shin",
+  "context": "A 36-year-old woman in Santiago with long-standing type 1 diabetes and a slowly spreading, painless patch on her shin.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-29.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Necrobiosislipoidica.jpg",
+   "author": "Warfieldian",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": "A lower leg with large oval plaques that have a red-brown raised rim and a shiny, yellowish, thin centre with visible small vessels."
+  },
+  "answer": "Necrobiosis lipoidica",
+  "wrong": [
+   "Granuloma annulare",
+   "Pretibial myxoedema",
+   "Plaque morphoea",
+   "Erythema induratum (Bazin)",
+   "Stasis dermatitis"
+  ],
+  "hints": [
+   "Shiny, yellowish, thinned centres with tiny visible vessels and a red-brown rim.",
+   "Usually on the shins, and strongly linked with one long-term condition."
+  ],
+  "why": "Large oval plaques on the shin with a raised red-brown border and a waxy, yellow-brown, atrophic centre showing small blood vessels.",
+  "assoc": [
+   "Diabetes",
+   "Women",
+   "Ulceration after minor knocks",
+   "Smoking"
+  ],
+  "pearl": "These plaques usually appear on the shins and are strongly associated with diabetes, although not everyone with them has it. The centre becomes thin and shiny with visible vessels, and minor knocks can cause slow-healing ulcers. It often does not match how well the diabetes is controlled."
+ },
+ {
+  "date": "2027-01-30",
+  "number": 98,
+  "difficulty": "Hard",
+  "title": "A dot in a halo",
+  "context": "World NTD Day: a 52-year-old woman in a coastal village in Brazil who walks barefoot on sandy ground, with an itchy, painful toe.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-30.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Tungiasis_-_Tunga_penetrans_-_Skin_(51912582184).jpg",
+   "author": "Atlas of Medical Foreign Bodies (cropped)",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": "A swollen big toe with a pale, round swelling beside the nail and a small black dot at its centre."
+  },
+  "answer": "Tungiasis",
+  "wrong": [
+   "Plantar wart",
+   "Myiasis",
+   "Ingrown toenail",
+   "Paronychia",
+   "Subungual abscess"
+  ],
+  "hints": [
+   "A white, swollen nodule with a central black dot beside the toenail.",
+   "A tiny female flea from sandy soil has burrowed into the skin."
+  ],
+  "why": "A pale, round swelling at the edge of the toenail with a black central dot (the flea's rear opening), on a red, swollen toe.",
+  "assoc": [
+   "Sandy soil",
+   "Barefoot walking",
+   "Poverty",
+   "Secondary infection"
+  ],
+  "pearl": "The female sand flea (Tunga penetrans) burrows into skin, usually around the toenails, and swells with eggs. It is common in poor communities in Latin America, the Caribbean and sub-Saharan Africa, and repeated infestations cause pain, infection and difficulty walking. Closed footwear and improving floors and housing help prevent it."
+ },
+ {
+  "date": "2027-01-31",
+  "number": 99,
+  "difficulty": "Genius",
+  "title": "Painless but deep",
+  "context": "World Leprosy Day: a 40-year-old farmer from a riverside village in Ghana with a sore on his ankle that began as a painless lump months ago.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-01-31.jpg",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Buruli_ulcer_left_ankle_EID.jpg",
+   "author": "George Amofah, Frank Bonsu, Christopher Tetteh, Jane Okrah, Kwame Asamoa, Kingsley Asiedu and Jonathan Addy (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The ankle of a person with dark skin, with a large ulcer with a yellowish, sloughy base and overhanging edges, beside a gauze dressing."
+  },
+  "answer": "Buruli ulcer",
+  "wrong": [
+   "Tropical ulcer",
+   "Neuropathic leprosy ulcer",
+   "Cutaneous leishmaniasis",
+   "Venous leg ulcer",
+   "Pyoderma gangrenosum"
+  ],
+  "hints": [
+   "A large, surprisingly painless ulcer with deeply undermined edges, near slow-moving water.",
+   "Caused by a slow-growing relative of the bacteria behind TB and leprosy."
+  ],
+  "why": "A large ulcer above the ankle with a yellowish necrotic base and undermined edges, which began as a painless lump in someone from a riverside farming area of West Africa.",
+  "assoc": [
+   "Mycobacterium ulcerans",
+   "West and Central Africa",
+   "Victoria, Australia",
+   "Mycolactone toxin"
+  ],
+  "pearl": "Buruli ulcer is caused by Mycobacterium ulcerans, a cousin of the leprosy and TB bacteria, which makes a toxin (mycolactone) that destroys tissue and blocks pain. It occurs mostly in West and Central Africa, and also in parts of Australia. It is usually curable with antibiotics, and early diagnosis prevents disabling scars."
+ }
+]

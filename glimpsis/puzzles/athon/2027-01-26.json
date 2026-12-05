@@ -1,0 +1,236 @@
+{
+ "date": "2027-01-26",
+ "number": 11,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "Thick, silvery plaques on the arm of a man in Ghana that flare whenever he is stressed.",
+   "img": {
+    "url": "img/athon/2027-01-26-01.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=4051",
+    "author": "CDC/ Renelle Woodall",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Dark skin of the arm and elbow with several round plaques covered in silvery-white scale."
+   },
+   "answer": "Psoriasis",
+   "wrong": [
+    "Discoid eczema",
+    "Lichen planus",
+    "Tinea corporis",
+    "Secondary syphilis",
+    "Pityriasis rosea"
+   ],
+   "why": "Sharply outlined plaques topped with thick, silvery-white scale on the arm and elbow.",
+   "pearl": "It is an immune condition, not an infection, so it can't be caught. It is linked with arthritis and heart disease, so it is more than skin deep."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A man in Brazil with smooth, milk-white patches on his shoulders and chest that have spread over several years.",
+   "img": {
+    "url": "img/athon/2027-01-26-02.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitiligo_misto.jpg",
+    "author": "Ahmed; Tamara Abrantes; John E. Harris, MD, PhD; Vitiligo Cover (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Brown skin of the shoulders and upper chest with scattered milk-white patches."
+   },
+   "answer": "Vitiligo",
+   "wrong": [
+    "Pityriasis versicolor",
+    "Pityriasis alba",
+    "Leprosy (Hansen's disease)",
+    "Post-inflammatory hypopigmentation",
+    "Idiopathic guttate hypomelanosis"
+   ],
+   "why": "Sharp-edged, completely white patches of many sizes on the shoulders and chest, very visible on darker skin.",
+   "pearl": "It is an autoimmune loss of pigment cells; it is not infectious and feeling in the patches is normal. It often runs alongside thyroid disease."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A woman from a mountain village in northern Thailand with a lump in the front of her neck that has grown over years.",
+   "img": {
+    "url": "img/athon/2027-01-26-03.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=21243",
+    "author": "CDC (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Front of a neck below the chin with a large, rounded swelling."
+   },
+   "answer": "Goitre",
+   "wrong": [
+    "Thyroglossal cyst",
+    "Cervical lymphadenopathy",
+    "Branchial cyst",
+    "Lipoma",
+    "Mumps (parotitis)"
+   ],
+   "why": "A large, smooth swelling in the front of the neck where the thyroid sits.",
+   "pearl": "Worldwide, too little iodine in the diet is still the commonest cause. Iodised salt has made it much rarer, but it persists in some mountain and inland areas."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A 60-year-old woman with years of morning stiffness in both hands that lasts over an hour.",
+   "img": {
+    "url": "img/athon/2027-01-26-04.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Rheumatoid_Arthritis.JPG",
+    "author": "James Heilman, MD",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Back of an older person's hand with swollen knuckles and fingers angled outwards."
+   },
+   "answer": "Rheumatoid arthritis (hands)",
+   "wrong": [
+    "Osteoarthritis",
+    "Psoriatic arthritis",
+    "Chronic tophaceous gout",
+    "Systemic lupus (Jaccoud's arthropathy)",
+    "Dupuytren's contracture"
+   ],
+   "why": "Swollen knuckle joints with the fingers drifting towards the little-finger side (ulnar deviation).",
+   "pearl": "It usually affects the small joints of both hands evenly and spares the joints nearest the fingertips. Early treatment can prevent the joint damage behind deformities like these."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A labourer working through a hot, humid Darwin summer has a raw, sore red rash where his skin rubs together.",
+   "img": {
+    "url": "img/athon/2027-01-26-05.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:%C4%B0ntertrigo.jpg",
+    "author": "Pixel0525 (cropped)",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Close view of skin with a bright red, blotchy rash and a few pale spots near its edge."
+   },
+   "answer": "Intertrigo",
+   "wrong": [
+    "Tinea cruris",
+    "Erythrasma",
+    "Inverse psoriasis",
+    "Seborrhoeic dermatitis",
+    "Contact dermatitis"
+   ],
+   "why": "A bright red, moist-looking rash in a skin fold with small separate spots near the edge, hinting at yeast on top.",
+   "pearl": "Heat, sweat and friction in skin folds break the skin down, and Candida or bacteria often move in. Keeping folds cool and dry is the mainstay."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A fisherman in north Queensland with a small yellowish bump on the white of his eye.",
+   "img": {
+    "url": "img/athon/2027-01-26-06.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=15694",
+    "author": "CDC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Close view of an eye with a small, raised, yellowish spot on the white beside the coloured part."
+   },
+   "answer": "Pinguecula",
+   "wrong": [
+    "Pterygium",
+    "Conjunctival naevus",
+    "Phlyctenule",
+    "Bitot's spots",
+    "Episcleritis"
+   ],
+   "why": "A raised, yellowish-white nodule on the conjunctiva beside the cornea that does not grow onto it.",
+   "pearl": "It is linked with years of sun, wind and dust. Unlike a pterygium it does not grow across the cornea; sunglasses and hats help prevent both."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A man in a forest village in the Congo basin with fever, swollen glands and sores on his palms.",
+   "img": {
+    "url": "img/athon/2027-01-26-07.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=12761",
+    "author": "CDC/ Brian W.J. Mahy, BSc, MA, PhD, ScD, DSc",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Two palms held up showing many round, raised spots, some with pale or dipped centres."
+   },
+   "answer": "Mpox",
+   "wrong": [
+    "Chickenpox (varicella)",
+    "Smallpox",
+    "Hand, foot and mouth disease",
+    "Secondary syphilis",
+    "Erythema multiforme"
+   ],
+   "why": "Firm, round, deep-set lesions, some with a central dip, scattered over both palms.",
+   "pearl": "Unlike chickenpox, it often involves the palms and soles and causes swollen lymph nodes. Lesions in one area tend to be at the same stage."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "Fever, night sweats and painless red spots on the palm of a man who injects drugs.",
+   "img": {
+    "url": "img/athon/2027-01-26-08.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Janeway_lesion.JPG",
+    "author": "Warfieldian (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The palm and base of the thumb with scattered flat, pink-red spots."
+   },
+   "answer": "Janeway lesions",
+   "wrong": [
+    "Osler's nodes",
+    "Palmar erythema",
+    "Hand, foot and mouth disease",
+    "Secondary syphilis",
+    "Erythema multiforme"
+   ],
+   "why": "Flat, painless red macules on the palm near the thumb, from tiny septic emboli.",
+   "pearl": "Janeway lesions are painless; Osler's nodes are tender lumps on the finger pads. Both point to infected heart valves, so blood cultures and a heart scan are needed."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "Firm yellowish lumps over both elbows of a man whose father died young of a heart attack.",
+   "img": {
+    "url": "img/athon/2027-01-26-09.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=16376",
+    "author": "CDC/ Richard S. Hibbets",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Two elbows with smooth, round, yellowish lumps."
+   },
+   "answer": "Tuberous xanthomas",
+   "wrong": [
+    "Rheumatoid nodules",
+    "Gouty tophi",
+    "Olecranon bursitis",
+    "Lipoma",
+    "Subcutaneous granuloma annulare"
+   ],
+   "why": "Smooth, firm, yellow-pink nodules over the elbows, a typical site for fatty deposits.",
+   "pearl": "They point to very high blood fats, often inherited. Checking cholesterol in the patient and family matters, because the risk of early heart disease is high."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A coffee farm worker in Brazil with a long cough and granular, crusted sores around the mouth.",
+   "img": {
+    "url": "img/athon/2027-01-26-10.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24749",
+    "author": "CDC/ Dr. Lucille K. Georg (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Lower face of a man with crusted, granular plaques around the lips and chin."
+   },
+   "answer": "Paracoccidioidomycosis",
+   "wrong": [
+    "Mucocutaneous leishmaniasis",
+    "Chromoblastomycosis",
+    "Sporotrichosis",
+    "Lupus vulgaris",
+    "Histoplasmosis"
+   ],
+   "why": "Infiltrated, granular, crusted plaques around the lips and on the chin in a Latin American farm worker.",
+   "pearl": "This fungus is breathed in from soil in rural Latin America, mostly by farm workers. Mouth sores have a granular, mulberry-like surface dotted with tiny red points."
+  }
+ ]
+}

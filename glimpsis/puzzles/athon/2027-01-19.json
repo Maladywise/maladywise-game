@@ -1,0 +1,236 @@
+{
+ "date": "2027-01-19",
+ "number": 10,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "Weeping sores with thick crusts spreading across the forehead of a teenager in a humid coastal town.",
+   "img": {
+    "url": "img/athon/2027-01-19-01.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=14922",
+    "author": "CDC/ Dr. Thomas F. Sellers; Emory University (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Dark skin of the forehead with thick, golden-yellow crusts over raw, moist patches."
+   },
+   "answer": "Impetigo",
+   "wrong": [
+    "Eczema herpeticum",
+    "Cold sore (herpes labialis)",
+    "Seborrhoeic dermatitis",
+    "Contact dermatitis",
+    "Tinea faciei"
+   ],
+   "why": "Golden, honey-coloured crusts over moist, eroded skin: the classic look of this staph or strep skin infection.",
+   "pearl": "It spreads easily by touch, especially in hot, humid weather and crowded homes. Covering the sores and handwashing help stop it passing to others."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "An itchy round patch on the inner arm of a boy whose family has just adopted a kitten.",
+   "img": {
+    "url": "img/athon/2027-01-19-02.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24727",
+    "author": "CDC/ Dr. Lucille K. Georg (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Upper arm with a round, pink, scaly patch that has a slightly raised edge."
+   },
+   "answer": "Tinea corporis (ringworm)",
+   "wrong": [
+    "Nummular eczema",
+    "Psoriasis",
+    "Granuloma annulare",
+    "Pityriasis rosea",
+    "Erythema annulare centrifugum"
+   ],
+   "why": "A round, scaly patch with a redder, slightly raised edge and a calmer centre.",
+   "pearl": "Despite the name, no worm is involved: it is a fungal infection of the skin. Kittens, puppies and contact sports are common sources."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A rice farmer in the Philippines with fever, aching calves and a strange colour to his eyes after the floods.",
+   "img": {
+    "url": "img/athon/2027-01-19-03.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaundice_of_the_sclerotic.JPG",
+    "author": "Bobjgalindo (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Close view of one eye; the white of the eye is a clear yellow colour."
+   },
+   "answer": "Jaundice (scleral icterus)",
+   "wrong": [
+    "Pinguecula",
+    "Subconjunctival haemorrhage",
+    "Conjunctivitis",
+    "Arcus senilis",
+    "Episcleritis"
+   ],
+   "why": "The white of the eye is evenly yellow: bilirubin building up in the conjunctiva over the sclera.",
+   "pearl": "The eye whites often turn yellow before the skin does, and are easiest to check in daylight. In the tropics, think of hepatitis, malaria and, after flooding, leptospirosis."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A cleaner whose hands are in water all day notices one fingernail turning a dark greenish colour at its edge.",
+   "img": {
+    "url": "img/athon/2027-01-19-04.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Chloronychia1.jpg",
+    "author": "Ekem (cropped)",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "A fingertip with a dark greenish-brown band of discolouration along one side of the nail."
+   },
+   "answer": "Green nail syndrome",
+   "wrong": [
+    "Subungual haematoma",
+    "Subungual melanoma",
+    "Onychomycosis",
+    "Paronychia",
+    "Longitudinal melanonychia"
+   ],
+   "why": "A dark green-black discolouration under the side of the nail, from pigment made by Pseudomonas bacteria.",
+   "pearl": "Wet hands and a slightly lifted nail let Pseudomonas settle underneath. The colour is a bacterial pigment (pyocyanin), and it grows out as the nail is kept dry."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A woman notices ridges across her thumbnail a couple of months after a severe bout of dengue fever.",
+   "img": {
+    "url": "img/athon/2027-01-19-05.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Beau's_lines.JPG",
+    "author": "LynnMcCleary (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Close view of a thumbnail with horizontal grooves running across the nail plate."
+   },
+   "answer": "Beau's lines",
+   "wrong": [
+    "Mees' lines",
+    "Muehrcke's lines",
+    "Habit-tic deformity",
+    "Nail pitting",
+    "Onychorrhexis"
+   ],
+   "why": "Horizontal grooves running right across the nail: a pause in nail growth during an illness.",
+   "pearl": "Nails grow about 3 mm a month, so the distance from the cuticle to the groove tells you roughly when the illness happened. Fever, severe infection and chemotherapy are common causes."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A backpacker wakes up in a cheap hostel with itchy red bumps in a line along the forearm.",
+   "img": {
+    "url": "img/athon/2027-01-19-06.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Bed_bug_bites_around_left_wrist.jpg",
+    "author": "Oliver Arend (cropped)",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A forearm and wrist with many small red bumps, several lined up in rows."
+   },
+   "answer": "Bed bug bites",
+   "wrong": [
+    "Scabies",
+    "Flea bites",
+    "Mosquito bites",
+    "Chickenpox (varicella)",
+    "Allergic contact dermatitis"
+   ],
+   "why": "Clusters and rows of small itchy red papules on skin left uncovered during sleep.",
+   "pearl": "The bugs often feed several times in a row, giving the 'breakfast, lunch and dinner' line of bites. Look for tiny blood spots on sheets and check mattress seams."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A slightly paler, dry patch on the back of the hand that the man can't feel when he touches a hot pot.",
+   "img": {
+    "url": "img/athon/2027-01-19-07.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=15501",
+    "author": "CDC/ Dr. Andre J. Lebrun (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Back of a dark-skinned hand with a dry, slightly scaly, lighter patch."
+   },
+   "answer": "Leprosy (Hansen's disease)",
+   "wrong": [
+    "Tinea manuum",
+    "Granuloma annulare",
+    "Pityriasis versicolor",
+    "Post-inflammatory hypopigmentation",
+    "Discoid eczema"
+   ],
+   "why": "A dry, scaly, slightly lighter plaque on the hand; loss of feeling in such a patch is the key clue.",
+   "pearl": "A skin patch with reduced feeling, or thickened nerves, should prompt testing. It is curable with a combination of antibiotics, and early treatment prevents nerve damage and disability."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A sore on the shin that won't heal in a man who has come from a crowded camp where vaccination has lapsed.",
+   "img": {
+    "url": "img/athon/2027-01-19-08.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1941",
+    "author": "CDC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Lower leg with a round, punched-out ulcer with a dark crusted centre and a pink rim."
+   },
+   "answer": "Diphtheria",
+   "wrong": [
+    "Tropical ulcer",
+    "Ecthyma",
+    "Cutaneous leishmaniasis",
+    "Pyoderma gangrenosum",
+    "Buruli ulcer"
+   ],
+   "why": "A sharply edged, punched-out ulcer with a dark, sloughy base: the skin form of this infection.",
+   "pearl": "Skin diphtheria is mostly seen in the tropics and in crowded, poor living conditions. The sores can pass the bacterium on to others, so cases are reported and vaccination is checked."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A rice farmer in Sri Lanka with diabetes has had fever for weeks after the monsoon and now has a tender lump on his belly.",
+   "img": {
+    "url": "img/athon/2027-01-19-09.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:One_of_the_melioidosis_abscesses_on_the_abdomen.jpg",
+    "author": "Kahandawaarachchi et al. (cropped)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Skin of the side of the abdomen with a dusky, slightly raised, round swelling."
+   },
+   "answer": "Melioidosis",
+   "wrong": [
+    "Tuberculosis (cold abscess)",
+    "Staphylococcal abscess",
+    "Amoebic abscess",
+    "Actinomycosis",
+    "Lipoma"
+   ],
+   "why": "A deep, dusky abscess in a diabetic rice farmer with long fever: classic soil-borne infection of the wet tropics.",
+   "pearl": "Caused by Burkholderia pseudomallei in wet soil and water across South and South-East Asia and northern Australia. Diabetes is the biggest risk factor, and cases peak in the rainy season."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A child in a remote Northern Territory community, weeks after a sore throat, has painful joints and a faint ring-shaped rash after a warm bath.",
+   "img": {
+    "url": "img/athon/2027-01-19-10.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Erythema_marginatum.jpg",
+    "author": "Adsie (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A child's arm with faint pink rings and wavy lines on the skin."
+   },
+   "answer": "Erythema marginatum",
+   "wrong": [
+    "Erythema multiforme",
+    "Urticaria",
+    "Erythema annulare centrifugum",
+    "Tinea corporis",
+    "Erythema migrans"
+   ],
+   "why": "Faint pink rings and arcs with pale centres on the arm, more obvious when the skin is warm.",
+   "pearl": "A major sign of acute rheumatic fever, which can follow strep throat or skin sores. The rash doesn't itch, comes and goes, and spares the face; Aboriginal, Torres Strait Islander and Pacific communities have some of the world's highest rates of rheumatic fever."
+  }
+ ]
+}

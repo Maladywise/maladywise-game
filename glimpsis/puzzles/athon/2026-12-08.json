@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-08",
+ "number": 4,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "Itchy bites clustered around her ankles after the cat came back from the shed.",
+   "img": {
+    "url": "img/athon/2026-12-08-01.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=23565",
+    "author": "CDC/ H.E. Stark (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A lower leg just above a white sock with several small red spots."
+   },
+   "answer": "Flea bites",
+   "wrong": [
+    "Bed bug bites",
+    "Scabies",
+    "Chigger bites",
+    "Papular urticaria",
+    "Mosquito bites"
+   ],
+   "why": "Small, itchy red bumps grouped on the lower legs and ankles, the height a flea can jump to.",
+   "pearl": "Cat and dog fleas bite people when an infested pet is away or the house is empty for a while. Treating the pet and the home, not just the skin, stops the bites."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "Fever and a hot, tender, spreading red leg. The doctor has drawn round the edge.",
+   "img": {
+    "url": "img/athon/2026-12-08-02.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Cellulitis_leg_(44699140442).jpg",
+    "author": "John Campbell (cropped)",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "A lower leg and foot that are swollen and red, with a pen line drawn across the shin."
+   },
+   "answer": "Cellulitis",
+   "wrong": [
+    "Deep vein thrombosis",
+    "Venous eczema",
+    "Gout",
+    "Necrotising fasciitis",
+    "Contact dermatitis"
+   ],
+   "why": "A swollen, red, warm leg, with the margin marked in pen to track spread: a bacterial skin infection.",
+   "pearl": "Usually streptococci or staphylococci entering through cracked skin, such as tinea between the toes. Red legs on both sides are rarely cellulitis; think of venous eczema first."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "Shut her finger in a car door yesterday. Now it throbs.",
+   "img": {
+    "url": "img/athon/2026-12-08-03.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Subungal_hematoma_of_the_finger.jpg",
+    "author": "Callaleo (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A fingertip with a dark purple-black patch under the nail."
+   },
+   "answer": "Subungual haematoma",
+   "wrong": [
+    "Subungual melanoma",
+    "Glomus tumour",
+    "Paronychia",
+    "Splinter haemorrhage",
+    "Nail fungal infection"
+   ],
+   "why": "Blood trapped under the nail plate after a crush injury, seen as a purple-black patch.",
+   "pearl": "Releasing the blood through a small hole in the nail eases the pressure pain. A dark patch with no injury that doesn't grow out with the nail needs checking for melanoma."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "Itchy bites on the wrist after a hostel stay; next day a red line ran up the arm.",
+   "img": {
+    "url": "img/athon/2026-12-08-04.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Lymphangitis_after_bed_bug_bites.jpg",
+    "author": "Akinerov (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A forearm with faint red streaks running from the wrist towards the elbow."
+   },
+   "answer": "Lymphangitis",
+   "wrong": [
+    "Superficial thrombophlebitis",
+    "Cellulitis",
+    "Contact dermatitis",
+    "Sporotrichosis",
+    "Dermatographism"
+   ],
+   "why": "Red streaks tracking up the forearm from bites at the wrist: inflamed lymph vessels.",
+   "pearl": "Infection is spreading along the lymphatics towards the nodes, most often streptococcal. Fever or fast-moving streaks need prompt antibiotics."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A Jakarta security guard in rubber boots all day. Sweaty, smelly soles.",
+   "img": {
+    "url": "img/athon/2026-12-08-05.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Pitted_keratolysis_3.jpg",
+    "author": "Evan Saap (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The sole of a foot covered in many small, crater-like pits in white, soggy skin."
+   },
+   "answer": "Pitted keratolysis",
+   "wrong": [
+    "Plantar warts",
+    "Tinea pedis",
+    "Palmoplantar keratoderma",
+    "Arsenical keratoses",
+    "Pompholyx"
+   ],
+   "why": "Many shallow punched-out pits in moist, white skin of the sole.",
+   "pearl": "A superficial bacterial infection (often Kytococcus or Corynebacterium) that thrives on sweaty, occluded feet. The strong smell is a clue; keeping feet dry is key."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "An older woman in Chiang Mai with years of painful flares in her big toe.",
+   "img": {
+    "url": "img/athon/2026-12-08-06.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Tophaceous_gout_of_Lt_MTP_joint,_elder_female_patient,_Thailand.jpg",
+    "author": "Chainwit. (cropped)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A foot with a firm lump over the big toe joint and the big toe angled outwards."
+   },
+   "answer": "Tophaceous gout",
+   "wrong": [
+    "Bunion",
+    "Rheumatoid nodule",
+    "Septic arthritis",
+    "Pseudogout",
+    "Osteoarthritis"
+   ],
+   "why": "A firm lump over the first toe joint from urate crystal deposits, after years of flares.",
+   "pearl": "Tophi form when uric acid stays high for years. Lowering urate long term can shrink them; they can ulcerate and ooze chalky white material."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A man with advanced HIV, headache and new skin bumps.",
+   "img": {
+    "url": "img/athon/2026-12-08-07.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=28494",
+    "author": "CDC (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Skin with a single raised papule with a central dip and crust."
+   },
+   "answer": "Cryptococcosis (skin)",
+   "wrong": [
+    "Molluscum contagiosum",
+    "Histoplasmosis",
+    "Basal cell carcinoma",
+    "Talaromycosis",
+    "Keratoacanthoma"
+   ],
+   "why": "An umbilicated papule from spread of a yeast through the blood in a person with low immunity.",
+   "pearl": "Molluscum-like skin papules in advanced HIV can be disseminated Cryptococcus. Always check for meningitis, which is the main killer."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A farm worker from California's Central Valley with a cough, then a sore that won't heal.",
+   "img": {
+    "url": "img/athon/2026-12-08-08.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Coccidiodes_lesion_1.jpg",
+    "author": "CDC/ Dr. Lucille K. Georg (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The side of a neck with an oval, crusted ulcer surrounded by darker skin."
+   },
+   "answer": "Coccidioidomycosis",
+   "wrong": [
+    "Scrofula",
+    "Paracoccidioidomycosis",
+    "Sporotrichosis",
+    "Cutaneous anthrax",
+    "Pyoderma gangrenosum"
+   ],
+   "why": "An ulcerated skin lesion from a soil fungus spread from the lungs.",
+   "pearl": "Valley fever is caught by breathing dust in the deserts of the south-western USA and parts of Latin America. People of African or Filipino descent and pregnant women have a higher risk of spread beyond the lungs."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A Wisconsin logger with a cough for months and now skin lumps.",
+   "img": {
+    "url": "img/athon/2026-12-08-09.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=492",
+    "author": "CDC (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Pale skin with several red nodules, one with a central blister."
+   },
+   "answer": "Blastomycosis",
+   "wrong": [
+    "Sporotrichosis",
+    "Erythema nodosum",
+    "Cutaneous tuberculosis",
+    "Squamous cell carcinoma",
+    "Pyoderma gangrenosum"
+   ],
+   "why": "Red skin nodules, one blistered, from a fungus spread from the lungs.",
+   "pearl": "Blastomyces lives in damp soil near rivers and lakes in North America. Skin lesions classically become warty plaques with a raised edge and are often mistaken for cancer."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A dairy farmer with two firm bumps on her finger after milking a cow with sore teats.",
+   "img": {
+    "url": "img/athon/2026-12-08-10.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=12609",
+    "author": "CDC/ Dr. John Noble (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The side of an index finger with two raised, round, reddish-brown bumps."
+   },
+   "answer": "Milker's nodules",
+   "wrong": [
+    "Orf",
+    "Cowpox",
+    "Pyogenic granuloma",
+    "Erysipeloid",
+    "Cutaneous anthrax"
+   ],
+   "why": "Firm reddish-purple nodules on the fingers, caught from cattle udders.",
+   "pearl": "Caused by pseudocowpox, a parapoxvirus closely related to orf. It heals by itself in about six weeks and leaves lasting immunity."
+  }
+ ]
+}

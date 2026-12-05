@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-22",
+ "number": 6,
+ "items": [
+  {
+   "difficulty": "Easy",
+   "context": "A woman in her 20s whose shoes now rub on the side of her foot.",
+   "img": {
+    "url": "img/athon/2026-12-22-01.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Hallux_valgus_or_bunion_01.jpg",
+    "author": "Lamiot",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The inner side of a bare foot, with the big toe angled towards the smaller toes and a bony bump at its base."
+   },
+   "answer": "Bunion (hallux valgus)",
+   "wrong": [
+    "Hallux rigidus (stiff big toe)",
+    "Gout (podagra)",
+    "Ganglion cyst",
+    "Morton's neuroma",
+    "First MTP joint bursitis"
+   ],
+   "why": "The big toe drifts towards the second toe, leaving the first metatarsal head jutting out as a bump.",
+   "pearl": "Bunions run in families and are much more common in women. Narrow, pointed shoes make the rubbing and pain worse."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A young man with lifelong itchy skin, asthma and hay fever.",
+   "img": {
+    "url": "img/athon/2026-12-22-02.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=4506",
+    "author": "CDC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Skin over the front of a knee that is red, thickened and crusted, with scratch marks."
+   },
+   "answer": "Atopic eczema",
+   "wrong": [
+    "Plaque psoriasis",
+    "Tinea corporis",
+    "Lichen planus",
+    "Scabies",
+    "Contact dermatitis"
+   ],
+   "why": "Red, thickened, scratched and crusted skin in someone with an allergic background.",
+   "pearl": "Asthma, hay fever and eczema often travel together. A faulty skin barrier lets moisture out and irritants in, so regular moisturiser is the base of care."
+  },
+  {
+   "difficulty": "Easy",
+   "context": "A young adult with toothache when eating sweets.",
+   "img": {
+    "url": "img/athon/2026-12-22-03.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=19463",
+    "author": "CDC (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Front teeth with dark brown holes and grey patches between them."
+   },
+   "answer": "Dental caries",
+   "wrong": [
+    "Dental fluorosis",
+    "Enamel hypoplasia",
+    "Tetracycline staining",
+    "Tooth erosion",
+    "Tartar build-up"
+   ],
+   "why": "Dark cavities eating into the enamel between the front teeth.",
+   "pearl": "Mouth bacteria turn sugar into acid that dissolves enamel. Fluoride and cutting down on how often you have sugary food and drink both protect teeth."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "A man with heavy alcohol use notices a red spot on his nose that blanches when pressed.",
+   "img": {
+    "url": "img/athon/2026-12-22-04.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Nevus_araneus_01.jpg",
+    "author": "M. Sand, D. Sand, C. Thrandorf, V. Paech, P. Altmeyer, F. G. Bechara (cropped)",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Skin of the nose with a tiny red central dot and fine red vessels spreading out from it."
+   },
+   "answer": "Spider naevus",
+   "wrong": [
+    "Cherry angioma",
+    "Pyogenic granuloma",
+    "Petechia",
+    "Rosacea papule",
+    "Campbell de Morgan spot"
+   ],
+   "why": "A central red dot (an arteriole) with fine vessels radiating out like the legs of a spider.",
+   "pearl": "A few are normal, especially in children and pregnancy. Many of them, mostly on the face, neck and upper chest, suggest liver disease."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "An 83-year-old woman with varicose veins and a sore above the ankle that has not healed for months.",
+   "img": {
+    "url": "img/athon/2026-12-22-05.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Venous_Ulcer.jpg",
+    "author": "Gusini1000 (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The inner lower leg and ankle with a large, shallow, red wound surrounded by shiny, discoloured skin."
+   },
+   "answer": "Venous leg ulcer",
+   "wrong": [
+    "Arterial ulcer",
+    "Pyoderma gangrenosum",
+    "Neuropathic ulcer",
+    "Squamous cell carcinoma",
+    "Cellulitis"
+   ],
+   "why": "A large, shallow, moist ulcer over the inner ankle (the 'gaiter area') with stained, damaged skin around it.",
+   "pearl": "High pressure in the leg veins slowly damages the skin. Arterial ulcers are deeper and punched-out on the toes or shin, so leg pulses are checked before compression bandaging."
+  },
+  {
+   "difficulty": "Medium",
+   "context": "Itchy red spots on the arms the day after a swim in a lake full of ducks.",
+   "img": {
+    "url": "img/athon/2026-12-22-06.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=5249",
+    "author": "CDC/ Dr. Mae Mekvin",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The inner forearm with several scattered small red bumps."
+   },
+   "answer": "Swimmer's itch (cercarial dermatitis)",
+   "wrong": [
+    "Seabather's eruption (sea lice)",
+    "Hot tub folliculitis (Pseudomonas)",
+    "Mosquito bites",
+    "Flea bites",
+    "Insect bite hypersensitivity (papular urticaria)"
+   ],
+   "why": "Scattered itchy red papules on skin that was exposed to fresh water.",
+   "pearl": "Tiny larvae of bird parasites burrow into the skin and die there, so the rash settles by itself. Seabather's eruption, by contrast, is under the swimsuit."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A woman in Pakistan with months of draining lumps on her neck and weight loss.",
+   "img": {
+    "url": "img/athon/2026-12-22-07.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Scrofuloderma.jpg",
+    "author": "Mohammad2018 (cropped)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The side of the neck with lumpy, scarred and crusted skin, small openings and puckered bands of scar."
+   },
+   "answer": "Scrofuloderma",
+   "wrong": [
+    "Hidradenitis suppurativa",
+    "Actinomycosis",
+    "Lupus vulgaris",
+    "Infected sebaceous cyst",
+    "Sporotrichosis"
+   ],
+   "why": "Breakdown of the skin over neck lymph nodes, with sinuses and rope-like scars.",
+   "pearl": "This is tuberculosis spreading to the skin from an infected lymph node or bone underneath. It heals with typical puckered, cord-like scars."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A man with hepatitis C and heavy drinking whose hands blister after minor knocks.",
+   "img": {
+    "url": "img/athon/2026-12-22-08.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Blister_in_porphyria_cutanea_tarda.jpg",
+    "author": "Nicolás Hermosilla B.; Gonzalo de Toro; Montserrat Molgó (cropped)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "The back of a hand with a small clear blister, a crusted spot and faint marks over the knuckles."
+   },
+   "answer": "Porphyria cutanea tarda",
+   "wrong": [
+    "Bullous pemphigoid",
+    "Epidermolysis bullosa",
+    "Bullous impetigo",
+    "Fixed drug eruption",
+    "Dermatitis herpetiformis"
+   ],
+   "why": "Blisters and crusts on fragile, sun-exposed skin on the back of the hand.",
+   "pearl": "The commonest porphyria: a liver enzyme problem lets light-sensitive porphyrins build up. Alcohol, hepatitis C, iron overload and oestrogen are triggers, and the urine can glow pink under UV light."
+  },
+  {
+   "difficulty": "Hard",
+   "context": "A New York apartment dweller with fever a week after mice were found in the building.",
+   "img": {
+    "url": "img/athon/2026-12-22-09.jpg",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Rickettsialpox_lesion.jpg",
+    "author": "Krusell A, Comer JA, Sexton DJ",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "Hairy skin with a single small black crust surrounded by a ring of purple-red."
+   },
+   "answer": "Rickettsialpox",
+   "wrong": [
+    "Brown recluse bite",
+    "Cutaneous anthrax",
+    "Scrub typhus",
+    "Chickenpox",
+    "Ecthyma"
+   ],
+   "why": "A black eschar at the site of a mite bite, which comes before fever and a spotty rash.",
+   "pearl": "Caused by Rickettsia akari, spread by house-mouse mites. The later rash has small blisters and can be mistaken for chickenpox."
+  },
+  {
+   "difficulty": "Genius",
+   "context": "A former soldier who served in Southeast Asia gets an itchy, fast-moving line on his lower back.",
+   "img": {
+    "url": "img/athon/2026-12-22-10.jpg",
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=5224",
+    "author": "CDC/ Dr. Mae Melvin (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "The lower back with a faint, raised, wavy pale line running across the skin."
+   },
+   "answer": "Larva currens (strongyloidiasis)",
+   "wrong": [
+    "Cutaneous larva migrans (hookworm)",
+    "Gnathostomiasis (migratory swelling)",
+    "Dermatographism",
+    "Scabies burrow",
+    "Loiasis (Loa loa)"
+   ],
+   "why": "A faint, wavy, raised track on the lower trunk from larvae racing through the skin.",
+   "pearl": "Strongyloides can re-infect its host for decades. The track moves centimetres per hour, far faster than hookworm larva migrans, and steroids can trigger a deadly hyperinfection."
+  }
+ ]
+}
