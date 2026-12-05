@@ -25,7 +25,13 @@ SET_SIZE = 8           # puzzles shown at a time; the rest load as the player wo
 MIN_POOL = 8           # a run needs at least one full set
 MIN_GAMES = 4          # ...spanning at least this many different games
 TOP_N = 8              # 5 Dec 2026 (owner): only the most popular specialties get a run,
-                       # rather than sixteen tiles of which half are thin.
+                       # rather than sixteen tiles of which half are thin. "Most popular"
+                       # means the ones people actually revise, in this order, not simply
+                       # whichever happens to have the biggest pool this month.
+PREFERRED = ["cardiology", "dermatology", "neurology", "respiratory", "gastroenterology",
+             "endocrinology", "infectious-disease", "haematology", "renal-urology",
+             "paediatrics", "rheumatology", "womens-health", "oncology", "ophthalmology",
+             "toxicology", "mental-health"]
 
 # Specialty: (name, slug, icon key, strong terms, supporting terms)
 # Strong terms score 3 anywhere and 5 in the answer or title; supporting score 1.
@@ -38,7 +44,7 @@ SPECIALTIES = [
      r"stent|bypass|pacemaker|defibrillat|warfarin|anticoagul|clot|embol"),
 
     ("Neurology", "neurology", "brain",
-     r"brain|neurolog|neuron|cerebr|cortex|cranial nerve|stroke|seizure|epilep|migraine|headache|"
+     r"brain|neurolog|neuron|cerebr|cortex|cranial nerve|(?<!heat )(?<!sun)stroke|seizure|epilep|migraine|headache|"
      r"parkinson|alzheimer|dementia|multiple sclerosis|myasthenia|neuropath|meningit|encephalit|"
      r"spinal cord|\bCSF\b|aphasia|ataxia|tremor|palsy|myelin|hydrocephal",
      r"weakness|numbness|paraesthes|reflex|nystagmus|vertigo|consciousness|coma|\bGCS\b|"
@@ -150,6 +156,70 @@ def text_of(obj, depth=0):
     return ""
 
 
+# Games where one day is ONE topic, so the whole puzzle belongs to a specialty.
+SOLO = {"dx", "wordemic", "glimpsis", "opacitis", "panelysis", "toxiquest"}
+# Letter and grid games are about making words, not about a specialty, so they never
+# belong in a run however medical their word list happens to be (owner, 5 Dec 2026).
+NO_RUN = {"morphemia", "gridectomy", "linkase"}
+# ...and where a day is several unrelated parts. One cardiac round does not make an
+# Anatomegaly day cardiology (owner spotted a brain image opening the cardiology run,
+# 5 Dec 2026), so a multi-part day only joins a run when most of its parts are on topic.
+PARTS = ["rounds", "questions", "prompts", "groups", "chain", "across", "down", "panels"]
+PART_FRAC = 0.6
+
+
+def part_texts(p):
+    """One string per part, built from what the part ASKS and its right answer only.
+    The wrong options are deliberately left out: a cheetah question whose distractors
+    include "blood groups" is not a haematology question (owner, 5 Dec 2026)."""
+    out = []
+    for k in PARTS:
+        v = p.get(k)
+        if isinstance(v, list):
+            out += [strip(core_text(x) if isinstance(x, (dict, list)) else text_of(x)).lower()
+                    for x in v if x not in (None, "")]
+        elif isinstance(v, dict):
+            out += [strip(core_text(x) if isinstance(x, (dict, list)) else text_of(x)).lower()
+                    for x in v.values()]
+    return [t for t in out if t.strip()]
+
+
+# The fields that say what a puzzle is ABOUT. Scoring the whole entry let a passing
+# mention in a pearl ("...unlike heart failure") drag a puzzle into the wrong run, so a
+# specialty must appear here, not merely somewhere in the text (owner, 5 Dec 2026).
+CORE = ("answer", "title", "word", "definition", "theme", "q", "a", "why", "question",
+        "clues", "story", "patient", "key", "name", "label", "prompt", "chain", "hl")
+# Tighter still for the OPENER: what the player is asked, and the right answer. The
+# explanation often name-drops neighbouring specialties.
+ASKED = ("q", "question", "answer", "a", "word", "title", "name", "label", "prompt")
+
+
+def asked_text(p, depth=0):
+    out = ""
+    if isinstance(p, dict):
+        for k, v in p.items():
+            if k in ASKED:
+                out += text_of(v, depth + 1)
+    elif isinstance(p, list) and depth < 2:
+        for x in p:
+            out += asked_text(x, depth + 1)
+    return out
+
+
+def core_text(p, depth=0):
+    out = ""
+    if isinstance(p, dict):
+        for k, v in p.items():
+            if k in CORE:
+                out += text_of(v, depth + 1)
+            elif k in PARTS and depth < 2:
+                out += core_text(v, depth + 1)
+    elif isinstance(p, list) and depth < 3:
+        for x in p:
+            out += core_text(x, depth + 1)
+    return out
+
+
 def headline_of(p):
     for k in ("answer", "title", "theme", "word", "prompt", "q"):
         v = p.get(k)
@@ -190,6 +260,8 @@ def entries():
                 data.get("days") or data.get("quizzes") or data.get("puzzles") or [])
             if isinstance(items, dict):
                 items = list(items.values())
+            if gid in NO_RUN:
+                continue
             for p in items:
                 if not isinstance(p, dict):
                     continue
@@ -200,6 +272,11 @@ def entries():
                     "game": gid, "gameName": name, "date": d, "path": path,
                     "head": headline_of(p), "diff": p.get("difficulty", ""),
                     "text": strip(text_of(p)).lower(),
+                    "core": strip(core_text(p)).lower(),
+                    "theme": (p.get("theme") or "").lower(),
+                    "parts": [] if gid in SOLO else part_texts(p),
+                    "opener": "" if gid in SOLO else strip(asked_text(
+                        next((x for k in PARTS for x in (p.get(k) or []) if x), {}))).lower(),
                 })
     return out
 
@@ -210,26 +287,53 @@ def entries():
 CROSS = {"paediatrics", "womens-health", "mental-health", "toxicology"}
 
 
+def score_text(txt, head, strong, soft):
+    n = 0
+    hits = re.findall(strong, txt, re.I)
+    if hits:
+        n += 3
+        if re.search(strong, head, re.I):
+            n += 5
+        n += min(len(set(h.lower() for h in hits)) - 1, 3)
+    n += min(len(set(h.lower() for h in re.findall(soft, txt, re.I))), 3)
+    return n
+
+
+def on_topic(e, strong, soft):
+    """A multi-part day counts only if most of its parts are about this specialty
+    (or the day's own theme says so)."""
+    if not e["parts"]:
+        return True
+    # The part the player sees FIRST has to be on topic: a cardiology run that opens on a
+    # brain image is the bug this whole rule exists to stop. A matching day theme is not
+    # enough on its own, because a themed quiz can still open on the week's news.
+    if not re.search(strong, e["opener"] or e["parts"][0], re.I):
+        return False
+    if e["theme"] and re.search(strong, e["theme"], re.I):
+        return True
+    hit = sum(1 for t in e["parts"] if score_text(t, "", strong, soft) >= MIN_SCORE)
+    return hit >= max(2, int(round(len(e["parts"]) * PART_FRAC)))
+
+
 def score(e):
     best, scores = None, {}
     head = (e["head"] or "").lower()
     for (name, slug, icon, strong, soft) in SPECIALTIES:
-        s = 0
-        hits = re.findall(strong, e["text"], re.I)
-        if hits:
-            s += 3
-            if re.search(strong, head, re.I):
-                s += 5
-            s += min(len(set(h.lower() for h in hits)) - 1, 3)
-        s += min(len(set(h.lower() for h in re.findall(soft, e["text"], re.I))), 3)
-        if s:
-            scores[slug] = s
+        if not re.search(strong, e["core"] or e["text"], re.I):
+            continue                      # the specialty has to be what the puzzle is about
+        n = score_text(e["text"], head, strong, soft)
+        if n and on_topic(e, strong, soft):
+            scores[slug] = n
     if scores:
         slug = max(scores, key=lambda k: scores[k])
         if scores[slug] >= MIN_SCORE:
             best = (slug, scores[slug])
     also = {k: v for k, v in scores.items() if k in CROSS and v >= MIN_SCORE and (not best or k != best[0])}
     return best, also
+
+
+def pool_len(by_game):
+    return [e for v in by_game.values() for e in v]
 
 
 def interleave(pool):
@@ -259,6 +363,14 @@ def interleave(pool):
                 break
         out += [e for b in buckets.values() for e in b]
         by_game[g] = out
+    # No game may be more than CAP of a run: a dermatology trail that is twenty Glimpsis
+    # photos in a row stops feeling like a run (5 Dec 2026).
+    CAP = 0.45
+    if len(by_game) > 1:
+        lim = max(SET_SIZE, int(len(pool_len(by_game)) * CAP))
+        for g in by_game:
+            if len(by_game[g]) > lim:
+                by_game[g] = by_game[g][:lim]
     games = sorted(by_game, key=lambda g: -len(by_game[g]))   # round robin across games
     out = []
     while any(by_game[g] for g in games):
@@ -307,7 +419,9 @@ if __name__ == "__main__":
             good[slug] = r
         print("  %-20s pool %3d  sets %d  games %2d  %s"
               % (r["name"], r["pool"], -(-r["pool"] // SET_SIZE), games, "" if ok else "** dropped **"))
-    top = dict(sorted(good.items(), key=lambda kv: -kv[1]["pool"])[:TOP_N])
+    picked = [s2 for s2 in PREFERRED if s2 in good][:TOP_N]
+    picked += [s2 for s2 in good if s2 not in picked][:max(0, TOP_N - len(picked))]
+    top = {s2: good[s2] for s2 in picked}
     for slug in good:
         if slug not in top:
             print("     (not in the top %d: %s)" % (TOP_N, good[slug]["name"]))
