@@ -1191,10 +1191,11 @@
   window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvt = e; var c = document.getElementById("mw-install"); if (c) c.hidden = false; });
   function standalone() { return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone; }
   function isIOS() { return /iphone|ipad|ipod/i.test(navigator.userAgent); }
+  // 5 Dec 2026 (owner): never hidden on a desktop that can't install. It sits on the one stats line
+  // with the streak and My stats, and explains the steps by hand when there's no install prompt.
   function installChip() {
     if (standalone() || get("mw-install-x", 0)) return "";
-    var phone = /android|iphone|ipad|ipod|mobile/i.test(navigator.userAgent);
-    return '<p class="mw-install" id="mw-install"' + (installEvt || phone ? "" : " hidden") + '><button type="button" id="mw-install-go">\ud83d\udcf2 Add Malady Wise to home screen</button><button type="button" class="nl-x" id="mw-install-x" aria-label="Hide">\u2715</button></p>';
+    return '<span class="mw-install" id="mw-install"><button type="button" id="mw-install-go">\ud83d\udcf2 Add to home screen</button><button type="button" class="nl-x" id="mw-install-x" aria-label="Hide">\u2715</button></span>';
   }
   document.addEventListener("click", function (e) {
     var t = e.target.closest && e.target.closest("#mw-install-go, #mw-install-go2, #mw-install-x"); if (!t) return;
@@ -1742,9 +1743,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function shortDay(r) { return r.split(/\s*[&,]\s*/).map(function (x) { return x.slice(0, 3); }).join(" + "); }
     function tile(g, chip) {
       var st = g.live ? readStats(g) : null, dn = st && st.done, sp = g.special && g.live && g.special.dow === dow && !(g.special.from && today < g.special.from);
+      var off = !!(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); // weekly game, not its day
       var tag = sp ? g.special.short : g.weekly ? (g.relday ? shortDay(g.relday) : "Weekly") : g.live && !g.dailyLine && diffFor(g, today, dow) === "Einstein" ? EIN : !g.live ? "Soon" : "";
       var t = g.live ? "a" : "div";
-      return "<" + t + ' class="tl' + (dn ? " done" : "") + (g.live ? "" : " soon") + '" data-g="' + g.id + '" style="--accent:' + accentOf(g) + '"' + (g.live ? ' href="' + g.path + '"' : "") + ">" +
+      return "<" + t + ' class="tl' + (dn ? " done" : "") + (off ? " tl-off" : "") + (g.live ? "" : " soon") + '" data-g="' + g.id + '" style="--accent:' + accentOf(g) + '"' + (g.live ? ' href="' + g.path + '"' : "") + ">" +
         (tag ? '<span class="tl-tag">' + tag + "</span>" : "") + '<span class="tl-ic">' + ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest" ? mascImg(g.id, "", 46) : g.icon) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : "") + "</span>" +
         "<b>" + g.name + "</b><small>" + (g.kind || "") + "</small>" + (chip || "") + "</" + t + ">";
     }
@@ -1774,7 +1776,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         .then(function (j) { RUNS = (j && j.runs) || []; runsDraw(); }).catch(function () {});
     }
     function tiles(skip) {
-      var list = order().filter(function (g) { return skip.indexOf(g.id) < 0 && !(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); }); // 4 Dec 2026: ECG and weekly games only on their days
+      // 5 Dec 2026 (owner): weekly games (Arrhythmix and friends) stay on the grid every day, dimmed
+      // and tagged with the days they run, instead of vanishing. Players asked where the ECG went.
+      var list = order().filter(function (g) { return skip.indexOf(g.id) < 0; });
       // Popular today (24 Nov 2026): sort by today's finishes in this mode (live counts, cached on this device so the
       // page doesn't jump). Early in the day (under HOT_MIN finishes) use yesterday's ranking; with no data at all,
       // the old order with Zebritis first. Games this player has done still sink to the end.
@@ -1917,8 +1921,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var daily = MW_GAMES.filter(function (g) { return g.live && !g.weekly && inMode(g); }), n = daily.length;
       var d = daily.filter(function (g) { var st = readStats(g); return st && st.done; }).length;
       // 5 Dec 2026: one line of numbers. The visitor and puzzle counts drop in from the live stats.
-      return '<div class="mwprog">' + installChip() + '<div class="mwline"><p class="mw-live" hidden></p>' +
-        '<span class="mwline-r">' + streakPill() + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a></span>' + "</div></div>";
+      return '<div class="mwprog"><div class="mwline"><p class="mw-live" hidden></p>' +
+        '<span class="mwline-r">' + streakPill() + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a>' + installChip() + '</span>' + "</div></div>";
     }
     // Health days chip (data/health-days.json). Days and weeks only; months are background themes.
     // Region-specific events show only in that region: tag "au" or a name ending "(Australia)"/"(NSW)" = Australia (time zone or en-AU);
@@ -2491,7 +2495,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   }
   function puzzlesPanel(foot) { // "Take a break: today's puzzles" box above the footer
     if (!window.MW_GAMES || !foot || document.querySelector(".mwx")) return;
-      var bl = breakList("", 5), gl = bl.list, left2 = bl.left;
+      var bl = breakList("", 99), gl = bl.list, left2 = bl.left; // 5 Dec 2026 (owner): the whole day’s list, not the first five
       foot.insertAdjacentHTML("beforebegin", '<section class="mwx mwx-info"><div class="mwx-head"><b>Take a break: today’s puzzles</b><span>' + (left2 ? left2 + " to play today" : "All done today. Impressive.") + '</span></div><div class="mwx-list">' +
         gl.map(function (o) { var dn = o.st && o.st.done; return '<a class="mwx-row' + (dn ? " done" : "") + (o.m ? " medonly" : "") + '" href="/' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '">' + mascImg(o.g.id, "", 34, "mwx-masc") + '<span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (dn ? "✓" : "›") + "</span></a>"; }).join("") +
         '</div><a class="mwx-all" href="/">All puzzles</a></section>');

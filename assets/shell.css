@@ -275,12 +275,16 @@ html[data-theme="dark"] .subpill{color:#16121F}
 .card .pill.wk{margin:8px 0 0;justify-self:start;align-self:start}
 
 .mwstreak{display:inline-block;font-size:14px;color:var(--muted);white-space:nowrap}
-.mwline{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap}
+/* 5 Dec 2026 (owner): one cohesive line. Visitor and puzzle counts, streak, My stats and the
+   install chip all flow from the left at the same size, and wrap together on a narrow phone. */
+.mwline{display:flex;justify-content:flex-start;align-items:center;gap:8px 14px;flex-wrap:wrap;font-size:14px}
 .mwline p{flex:0 1 auto;margin:0}
 .mwline .mw-live{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.mwline-r{display:flex;align-items:baseline;gap:14px;margin-left:auto;white-space:nowrap}
-.mwprog .mw-install{justify-content:flex-end;margin:0 0 2px}
-.mwline .mwstreak{margin-left:auto}
+.mwline-r{display:flex;align-items:center;gap:8px 14px;white-space:nowrap;flex-wrap:wrap}
+.mwline .mw-mestat,.mwline .mwstreak{margin-left:0}
+.mwline .mw-install{display:inline-flex;align-items:center;gap:6px;margin:0;font-size:14px}
+.mwline .mw-install button#mw-install-go{font:inherit;font-weight:600}
+
 .mast-r{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 @media (max-width:620px){.mast-r{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:8px 10px;padding-top:0;grid-auto-flow:unset}}
 .mwstreak b{color:#B4472F}
@@ -634,7 +638,7 @@ main .stats,main .dist{display:none!important}
 /* My stats links + badge toast */
 .mw-melink{display:block;margin-top:10px;font-weight:600;font-size:14px;color:var(--brand);text-decoration:none}
 .mw-melink:hover{text-decoration:underline}
-.mw-mestat{margin-left:auto;font-size:14px;font-weight:600;color:var(--brand);text-decoration:none;white-space:nowrap}
+.mw-mestat{font-size:14px;font-weight:600;color:var(--brand);text-decoration:none;white-space:nowrap}
 .mw-mestat:hover{text-decoration:underline}
 .mw-btoast{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;width:min(420px,calc(100vw - 32px));display:flex;align-items:center;gap:6px;background:var(--card);color:var(--ink);border:2px solid var(--brand);border-radius:16px;box-shadow:0 10px 30px rgba(30,22,45,.28);padding:8px 8px 8px 12px;animation:mwbt .45s cubic-bezier(.2,1.4,.4,1)}
 .mw-btoast a{flex:1;display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-size:14px;line-height:1.35}
@@ -1603,6 +1607,8 @@ html[data-theme=dark] .mw-crowd{background:#1E1A2B;color:#F1ECFA;border-color:#9
 .tl-hot.h2,.tl-hot.h3{background:#FFF1E3;color:#9A3412}
 .tl.tl-h1{border-color:#F59E0B}.tl.tl-h2{border-color:#FBBF77}
 .tl-hot.gotd{background:#EDE7FB;color:#4A3480}.tl.tl-gotd{border-color:#7C5CD6}
+.tl.tl-off{opacity:.62}.tl.tl-off .tl-tag{background:var(--line);color:var(--muted)}
+.tl.tl-off:hover,.tl.tl-off:focus-visible{opacity:1}
 .tl.tl-c1{border-color:#90CAF9}
 [data-theme="dark"] .tl-hot{background:#4A2A12;color:#FDBA74}[data-theme="dark"] .tl-hot.h2,[data-theme="dark"] .tl-hot.h3{background:#3A2414;color:#FDBA74}[data-theme="dark"] .tl-hot.c1,[data-theme="dark"] .tl-hot.c2,[data-theme="dark"] .tl-hot.c3{background:#14304A;color:#9CCBF2}
 [data-theme="dark"] .tl-hot.gotd{background:#2E2448;color:#C9B8F2}[data-theme="dark"] .tl.tl-gotd{border-color:#7C5CD6}[data-theme="dark"] .tl.tl-h1{border-color:#C2410C}[data-theme="dark"] .tl.tl-h2{border-color:#8A3A14}[data-theme="dark"] .tl.tl-c1{border-color:#2F6B9E}
@@ -1891,11 +1897,12 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
    screen. Keep everything in one left-aligned column so the heading, button, icons and progress line
    read as one group instead of drifting to opposite edges. ===== */
 @media (min-width:760px){
-  .mw-top .mt-head{max-width:640px}
-  .mw-top .mt-head h1{flex:0 1 auto}
+  .mw-top .mt-head{max-width:none}
+  .mw-top .mt-head h1{flex:1 1 auto;text-wrap:pretty}
+  .mw-top .mt-cats{margin-left:auto}
   .t3s .t3-head{justify-content:flex-start;gap:4px 16px}
   .t3s .t3-head span{align-self:flex-end}
-  .mwprog .mwline{max-width:640px}
+  .mwprog .mwline{max-width:none}
   .t3-all{margin-left:0;margin-right:auto;max-width:360px}
   .t3-dots{grid-auto-flow:column;grid-template-columns:none;justify-content:start;max-width:none}
   .t3d{max-width:46px}
