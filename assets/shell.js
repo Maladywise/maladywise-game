@@ -1904,6 +1904,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       });
       var lead = normal[0] || on.filter(sens)[0], first = lead.dates[yr].start === today, quiet = sens(lead) || (lead.priority || 9) >= 4; // priority 4+ = a small nod, never the main day
       var themed = !NORMIE && !quiet && lead.puzzle_theme && (lead.kind === "day" || first) && !/puzzle/i.test(lead.blurb || "");
+      var one = function (t) { var m = /^[\s\S]*?[.!?](?=\s|$)/.exec(t || ""); return m ? m[0] : (t || ""); }; // first sentence only (5 Dec 2026)
       var nm = function (x) { return esc2(regionOf(x) ? x.name.replace(/\s*\([^()]+\)\s*$/, "") : x.name); };
       var also = normal.filter(function (x) { return x !== lead && (x.priority || 9) <= 4; }).slice(0, 5); // several other days, most important first
       var html = quiet ? '<section class="hday quiet"><p><b>' + nm(lead) + ".</b> " + esc2(lead.blurb || "") + (lead.page && !NORMIE ? ' <a href="' + esc2(lead.page) + '">Fact sheet</a>' : "") + "</p></section>" :
@@ -1916,7 +1917,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (!headline) {
         var go = lead.page && !NORMIE ? '<a href="' + esc2(lead.page) + '">Fact sheet ›</a>' : "";
         html = '<section class="hday-slim">' + (lead.icon ? '<img src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="30" height="30">' : "") +
-          '<span class="hs-t"><span class="rd-k">' + (lead.kind === "week" ? "This week" : lead.kind === "month" ? "This month" : "Today") + "</span> <b>" + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(lead.blurb) + "</span>" : "") + (themed ? '<span class="hs-th"><b>Today\'s puzzle theme:</b> ' + esc2(lead.puzzle_theme) + "</span>" : "") +
+          '<span class="hs-t"><span class="rd-k">' + (lead.kind === "week" ? "This week" : lead.kind === "month" ? "This month" : "Today") + "</span> <b>" + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(one(lead.blurb)) + "</span>" : "") + (themed ? '<span class="hs-th"><b>Today\'s puzzle theme:</b> ' + esc2(lead.puzzle_theme) + "</span>" : "") +
           // a few other days and months alongside (27 Nov 2026)
           (also.length ? '<span class="hs-also">Also today: ' + also.map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t; }).join(" · ") + "</span>" : "") + "</span>" +
           (go ? '<span class="hs-l">' + go + "</span>" : "") + "</section>";
