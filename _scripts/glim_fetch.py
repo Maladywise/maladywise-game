@@ -31,20 +31,33 @@ def get(url, tries=4):
 
 
 def main(plan_path):
+    """One batched metadata call for every file, then the image downloads.
+
+    Commons rate-limits its API hard, so this asks once for all the licences
+    (titles= takes up to 50) and then pulls the pictures from upload.wikimedia.org,
+    which is a different, far more generous host."""
     plan = json.load(open(plan_path, encoding="utf-8"))
     done = json.load(open(OUT)) if os.path.exists(OUT) else {}
-    for p in plan:
+    todo = [p for p in plan if p["date"] not in done
+            or not os.path.exists(os.path.join(IMG, p["date"] + ".jpg"))]
+    if not todo:
+        print("nothing to do")
+        return
+    meta = {}
+    for i in range(0, len(todo), 40):
+        chunk = todo[i:i + 40]
+        j = api({"action": "query", "titles": "|".join("File:" + p["file"] for p in chunk),
+                 "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
+        for pg in (j.get("query", {}).get("pages") or []):
+            meta[pg["title"].split("File:")[-1].replace("_", " ")] = pg
+    for p in todo:
         d = p["date"]
-        if d in done and os.path.exists(os.path.join(IMG, d + ".jpg")):
-            continue
-        title = "File:" + p["file"]
-        j = api({"action": "query", "titles": title, "prop": "imageinfo",
-                 "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
-        pg = (j.get("query", {}).get("pages") or [{}])[0]
-        ii = (pg.get("imageinfo") or [None])[0]
+        pg = meta.get(p["file"].replace("_", " "))
+        ii = (pg or {}).get("imageinfo")
         if not ii:
             print("MISSING", d, p["file"])
             continue
+        ii = ii[0]
         m = ii.get("extmetadata", {})
         lic = strip(m.get("LicenseShortName", {}).get("value"))
         if not OK.match(lic or "") or BAD.search(json.dumps(m)[:4000]):
@@ -58,7 +71,8 @@ def main(plan_path):
         done[d] = {
             "url": "img/%s.jpg" % d,
             "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"), safe=":/"),
+            "page": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(
+                ("File:" + p["file"]).replace(" ", "_"), safe=":/"),
             "author": strip(m.get("Artist", {}).get("value"))[:120],
             "licence": lic,
             "licence_url": strip(m.get("LicenseUrl", {}).get("value")),
