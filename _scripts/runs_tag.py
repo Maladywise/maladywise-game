@@ -229,7 +229,7 @@ def headline_of(p):
 
 
 GAMES = {
-    "dx": ("Dxtective", "cases/*.json", "/dx/"),
+    "dx": ("Dxtective", "cases/*.json", "/dxtective/"),   # the game id is dx, the folder is /dxtective/
     "wordemic": ("Wordemic", "wordemic/puzzles/*.json", "/wordemic/"),
     "glimpsis": ("Glimpsis", "glimpsis/puzzles/*.json", "/glimpsis/"),
     "opacitis": ("Opacitis", "opacitis/puzzles/*.json", "/opacitis/"),

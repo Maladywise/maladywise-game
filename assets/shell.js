@@ -2154,8 +2154,14 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       try { done = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) {}
       var here = "";
       try { here = (new URLSearchParams(location.search)).get("date") || ""; } catch (e) {}
-      // mark the one being played now
-      j.q.forEach(function (q) { if (q[1] === here && location.pathname.indexOf(q[0]) === 0) { done[q[1] + q[0]] = 1; } });
+      // Mark the one being played now. Match on the date and the folder; if the trail and the
+      // page disagree about the folder, the date alone is enough, so the trail can never stall.
+      var at = -1;
+      j.q.forEach(function (q, i) {
+        if (q[1] !== here) return;
+        if (location.pathname.indexOf(q[0]) === 0 || at < 0) at = i;
+      });
+      if (at >= 0) done[j.q[at][1] + j.q[at][0]] = 1;
       try { localStorage.setItem(key, JSON.stringify(done)); } catch (e) {}
       var left = j.q.filter(function (q) { return !done[q[1] + q[0]]; });
       var played = j.q.length - left.length;
