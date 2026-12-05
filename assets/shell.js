@@ -1653,7 +1653,8 @@
       if (!all.length) return "";
       var dots = all.map(function (g, i) { var st = readStats(g), dn = st && st.done;
         return '<a class="t3d' + (dn ? " done" : "") + '" href="' + g.path + '" style="--accent:' + accentOf(g) + '" title="' + g.name + (dn ? " (done)" : "") + '" aria-label="' + (i + 1) + ". " + g.name + (dn ? ", done" : "") + '"><span class="t3d-ic">' + g.icon + "</span>" + (dn ? '<span class="tick" aria-hidden="true">\u2713</span>' : "") + "</a>"; }).join("");
-      return '<section class="t3s" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s puzzles</h2><span>~3 min each</span></div>' + playAll() + '<div class="t3-dots">' + dots + "</div></section>";
+      return '<section class="t3s" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s puzzles</h2><span>~3 min each</span></div>' +
+        '<div class="t3-body">' + playAll() + '<div class="t3-dots">' + dots + "</div></div></section>";
     }
     // One tap into the whole run (4 Dec 2026): first unfinished game in play order; Next on each game walks the rest.
     function playAll() {
@@ -1801,7 +1802,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (dgid && items.some(function (it) { return it.id === dgid && it.live; })) BADGE[dgid] = ["\u2b50", "Game of the day", "gotd"];
       if (!items.length) return "";
       function chip(b) { return '<span class="tl-hot ' + b[2] + '" title="Today\u2019s headline puzzle">' + b[0] + " " + b[1] + "</span>"; }
-      return '<section class="tls" id="g-more"><div class="t3-head"><h2>More daily puzzles</h2><span>' + (NORMIE ? "All free. No medicine required." : "All free") + '</span></div>' +
+      return '<section class="tls" id="g-more"><div class="t3-head"><h2>More daily puzzles</h2>' + (NORMIE ? '<span>No medicine required.</span>' : "") + '</div>' +
         '<div class="tl-grid">' + items.map(function (it) {
           var bd = BADGE[it.id], c = bd ? chip(bd) : "", h = it.g ? tile(it.g, c) : it.h ? timedTile(it.h, true, it.done, c) : extraTile(it.x, it.done, c);
           return bd ? h.replace('class="tl', 'class="tl tl-' + bd[2]) : h;

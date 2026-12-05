@@ -1858,6 +1858,7 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .mw-rule1-more{border:0;background:none;padding:0;color:var(--brand);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 /* Home: game row under Play all (4 Dec 2026) */
 .t3-dots{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:14px 0 0;max-width:392px;justify-items:start}
+.t3-body{display:grid;gap:0}
 .t3d{position:relative;width:100%;max-width:40px;aspect-ratio:1;border-radius:12px;background:var(--accent);display:grid;place-items:center;opacity:.9}
 .t3d-ic svg{width:22px;height:22px}
 .t3d.done{opacity:.45}
@@ -1901,8 +1902,11 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
   .t3s .t3-head{justify-content:flex-start;gap:4px 16px}
   .t3s .t3-head span{align-self:flex-end}
   .mwprog .mwline{max-width:none}
-  .t3-all{margin-left:0;margin-right:auto;max-width:360px}
-  .t3-dots{grid-auto-flow:column;grid-template-columns:none;justify-content:start;max-width:none}
+  /* 5 Dec 2026 (owner): the button and the icon row sat in a narrow left column with half the
+     width empty beside them. On desktop they share one row, so the block fills its width. */
+  .t3s .t3-body{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+  .t3-all{margin:0;max-width:360px;flex:0 0 auto}
+  .t3-dots{grid-auto-flow:column;grid-template-columns:none;justify-content:start;max-width:none;margin:0;flex:1 1 320px}
   .t3d{max-width:46px}
 }
 /* The site stats, streak and My stats sit on one row; the streak nudge goes first when space runs out */
