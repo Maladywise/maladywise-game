@@ -1906,20 +1906,20 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var themed = !NORMIE && !quiet && lead.puzzle_theme && (lead.kind === "day" || first) && !/puzzle/i.test(lead.blurb || "");
       var nm = function (x) { return esc2(regionOf(x) ? x.name.replace(/\s*\([^()]+\)\s*$/, "") : x.name); };
       var also = normal.filter(function (x) { return x !== lead && (x.priority || 9) <= 4; }).slice(0, 5); // several other days, most important first
-      var html = quiet ? '<section class="hday quiet"><p><b>' + nm(lead) + ".</b> " + esc2(lead.blurb || "") + (lead.page && !NORMIE ? ' <a href="' + esc2(lead.page) + '">Fact sheet</a>' : lead.link ? ' <a href="' + esc2(lead.link) + '" target="_blank" rel="noopener">More</a>' : "") + "</p></section>" :
+      var html = quiet ? '<section class="hday quiet"><p><b>' + nm(lead) + ".</b> " + esc2(lead.blurb || "") + (lead.page && !NORMIE ? ' <a href="' + esc2(lead.page) + '">Fact sheet</a>' : "") + "</p></section>" :
         '<section class="hday' + (lead.icon ? " has-ic" : "") + '">' + (lead.icon ? '<img class="hday-ic" src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="84" height="84">' : "") + '<span class="hday-k">' + (lead.kind === "week" ? "This week" : "Today") + "</span>" +
-        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") + (themed ? " <b>Look out for themed puzzles today.</b>" : "") +
-        (also.length ? ' <span class="hday-also">Also: ' + also.map(function (x) { return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : x.link ? '<a href="' + esc2(x.link) + '" target="_blank" rel="noopener">' + nm(x) + "</a>" : nm(x); }).join(", ") + "</span>" : "") + "</p>" +
-        '<div class="hday-row"><span class="hday-btns">' + (lead.page && !NORMIE ? '<a class="hday-go" href="' + esc2(lead.page) + '">Read our fact sheet</a>' : "") + (lead.link ? '<a class="' + (lead.page && !NORMIE ? "hday-off" : "hday-go") + '" href="' + esc2(lead.link) + '" target="_blank" rel="noopener">' + (lead.page && !NORMIE ? "Official site \u2197" : "Learn more \u2197") + "</a>" : "") + '</span><a class="hday-up" href="/days/">Coming up \u203a</a></div>' + "</section>";
+        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") + (themed ? ' <b>Today\'s puzzle theme:</b> ' + esc2(lead.puzzle_theme) + "." : "") +
+        (also.length ? ' <span class="hday-also">Also today: ' + also.map(function (x) { return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : nm(x); }).join(", ") + "</span>" : "") + "</p>" +
+        (lead.page && !NORMIE ? '<div class="hday-row"><span class="hday-btns"><a class="hday-go" href="' + esc2(lead.page) + '">Read our fact sheet</a></span></div>' : "") + "</section>";
       // Slim one-line version (24 Nov 2026) unless it's a headline day: a single day (not a week), today, priority 1-2.
       var headline = !quiet && lead.kind !== "week" && first && (lead.priority || 9) <= 2;
       if (!headline) {
-        var go = lead.page && !NORMIE ? '<a href="' + esc2(lead.page) + '">Fact sheet ›</a>' : lead.link ? '<a href="' + esc2(lead.link) + '" target="_blank" rel="noopener">More ↗</a>' : "";
+        var go = lead.page && !NORMIE ? '<a href="' + esc2(lead.page) + '">Fact sheet ›</a>' : "";
         html = '<section class="hday-slim">' + (lead.icon ? '<img src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="30" height="30">' : "") +
-          '<span class="hs-t"><span class="rd-k">' + (lead.kind === "week" ? "This week" : lead.kind === "month" ? "This month" : "Today") + "</span> <b>" + nm(lead) + "</b>" + (themed ? " · themed puzzles" : "") +
+          '<span class="hs-t"><span class="rd-k">' + (lead.kind === "week" ? "This week" : lead.kind === "month" ? "This month" : "Today") + "</span> <b>" + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(lead.blurb) + "</span>" : "") + (themed ? '<span class="hs-th"><b>Today\'s puzzle theme:</b> ' + esc2(lead.puzzle_theme) + "</span>" : "") +
           // a few other days and months alongside (27 Nov 2026)
-          (also.length ? '<span class="hs-also">' + also.slice(0, 3).map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : x.link ? '<a href="' + esc2(x.link) + '" target="_blank" rel="noopener">' + t + "</a>" : t; }).join(" · ") + "</span>" : "") + "</span>" +
-          '<span class="hs-l">' + go + ' <a href="/days/">Coming up ›</a></span></section>';
+          (also.length ? '<span class="hs-also">Also today: ' + also.map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t; }).join(" · ") + "</span>" : "") + "</span>" +
+          (go ? '<span class="hs-l">' + go + "</span>" : "") + "</section>";
       }
       slot.innerHTML = html;
     }
@@ -1932,8 +1932,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function draw() {
       var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
-      main.innerHTML = homeTop() + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + '<div id="mw-hday" class="hday-slot"></div>' + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
+      main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
+        tiles([]) + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
