@@ -28,12 +28,14 @@ def used():
 _last = [0.0]
 
 
-def api(params, tries=5):
-    """Commons rate-limits search hard: space the calls out and back off on 429."""
+def api(params, tries=40):
+    """Commons answers 429 often from a shared cloud IP, but its Retry-After is
+    only a few seconds: honour it and keep trying rather than backing off for
+    minutes."""
     params = dict(params, format="json", formatversion="2")
     url = API + "?" + urllib.parse.urlencode(params)
     for i in range(tries):
-        gap = 6 + random.random() * 3 - (time.time() - _last[0])
+        gap = 1.5 + random.random() - (time.time() - _last[0])
         if gap > 0:
             time.sleep(gap)
         _last[0] = time.time()
@@ -43,7 +45,11 @@ def api(params, tries=5):
         except urllib.error.HTTPError as e:
             if e.code != 429 or i == tries - 1:
                 raise
-            time.sleep(20 * (i + 1))
+            try:
+                wait = float(e.headers.get("Retry-After") or 5)
+            except ValueError:
+                wait = 5
+            time.sleep(min(max(wait, 2), 30) + random.random() * 2)
     raise RuntimeError("unreachable")
 
 
