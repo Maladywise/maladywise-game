@@ -1,0 +1,1141 @@
+{
+ "built": "2026-12-05",
+ "runs": {
+  "cardiology": {
+   "name": "Cardiology",
+   "icon": "heart",
+   "pool": 65,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-22",
+     "path": "/dx/",
+     "head": "POTS (postural orthostatic tachycardia syndrome)",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-12-02",
+     "path": "/wordemic/",
+     "head": "VALVE",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-12-02",
+     "path": "/opacitis/",
+     "head": "Cardiomegaly",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-16",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-10-29",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-05",
+     "path": "/panelysis/",
+     "head": "NSTEMI (heart attack)",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-23",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-21",
+     "path": "/triviosis/",
+     "head": "Cardiology",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "neurology": {
+   "name": "Neurology",
+   "icon": "brain",
+   "pool": 47,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-13",
+     "path": "/dx/",
+     "head": "Normal pressure hydrocephalus",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-10-26",
+     "path": "/wordemic/",
+     "head": "SPINE",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-26",
+     "path": "/opacitis/",
+     "head": "Intracerebral haemorrhage",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-23",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-19",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-15",
+     "path": "/panelysis/",
+     "head": "Cerebral salt wasting",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-29",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-23",
+     "path": "/triviosis/",
+     "head": "Neurology",
+     "difficulty": "Hard"
+    }
+   ]
+  },
+  "dermatology": {
+   "name": "Dermatology",
+   "icon": "skin",
+   "pool": 60,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-17",
+     "path": "/dx/",
+     "head": "Erythema ab igne",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-07",
+     "path": "/wordemic/",
+     "head": "LASER",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-24",
+     "path": "/glimpsis/",
+     "head": "Vitiligo",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-10-29",
+     "path": "/opacitis/",
+     "head": "Fifth metacarpal neck fracture (boxer's fracture)",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-20",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-28",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-10-29",
+     "path": "/gridectomy/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-12-04",
+     "path": "/triviosis/",
+     "head": "Funny animal medicine",
+     "difficulty": "Hard"
+    }
+   ]
+  },
+  "respiratory": {
+   "name": "Respiratory",
+   "icon": "lungs",
+   "pool": 40,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-12",
+     "path": "/dx/",
+     "head": "Pulmonary alveolar proteinosis",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-12",
+     "path": "/glimpsis/",
+     "head": "Finger clubbing",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-11",
+     "path": "/opacitis/",
+     "head": "Emphysema",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-18",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-12",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-18",
+     "path": "/panelysis/",
+     "head": "Acute-on-chronic respiratory acidosis",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-25",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-20",
+     "path": "/triviosis/",
+     "head": "TB, and the week’s health news",
+     "difficulty": "Hard"
+    }
+   ]
+  },
+  "gastroenterology": {
+   "name": "Gastroenterology",
+   "icon": "gut",
+   "pool": 40,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-19",
+     "path": "/dx/",
+     "head": "Coeliac disease",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-19",
+     "path": "/wordemic/",
+     "head": "BOWEL",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-17",
+     "path": "/glimpsis/",
+     "head": "Jaundice (scleral icterus)",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-06",
+     "path": "/opacitis/",
+     "head": "Toxic megacolon",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-03",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-07",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-09",
+     "path": "/panelysis/",
+     "head": "Acute pancreatitis",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-19",
+     "path": "/triviosis/",
+     "head": "Plumbing, inside and out",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "endocrinology": {
+   "name": "Endocrinology",
+   "icon": "thyroid",
+   "pool": 38,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-22",
+     "path": "/dx/",
+     "head": "Autoimmune polyendocrine syndrome type 1 (APECED)",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-10",
+     "path": "/wordemic/",
+     "head": "FLUSH",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-23",
+     "path": "/glimpsis/",
+     "head": "Goitre",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-03",
+     "path": "/opacitis/",
+     "head": "Colles fracture",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-10",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-07",
+     "path": "/panelysis/",
+     "head": "Addison's disease (primary adrenal insufficiency)",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-17",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-28",
+     "path": "/triviosis/",
+     "head": "Hormones",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "infectious-disease": {
+   "name": "Infectious disease",
+   "icon": "microbe",
+   "pool": 49,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-04",
+     "path": "/dx/",
+     "head": "Ross River virus",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-10-29",
+     "path": "/glimpsis/",
+     "head": "Measles",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-12-01",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-11",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-12-01",
+     "path": "/panelysis/",
+     "head": "Chronic hepatitis C",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-11",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-12-01",
+     "path": "/gridectomy/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-19",
+     "path": "/triviosis/",
+     "head": "Infectious diseases",
+     "difficulty": "Easy"
+    }
+   ]
+  },
+  "rheumatology": {
+   "name": "Rheumatology",
+   "icon": "joint",
+   "pool": 20,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-24",
+     "path": "/dx/",
+     "head": "Hypermobile Ehlers-Danlos syndrome (hEDS)",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-10-30",
+     "path": "/wordemic/",
+     "head": "BURSA",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-12-03",
+     "path": "/opacitis/",
+     "head": "Rheumatoid arthritis",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-26",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-27",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-16",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-15",
+     "path": "/gridectomy/",
+     "head": "",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-06",
+     "path": "/triviosis/",
+     "head": "Doctor on the court",
+     "difficulty": "Hard"
+    }
+   ]
+  },
+  "haematology": {
+   "name": "Haematology",
+   "icon": "blood",
+   "pool": 38,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-12-02",
+     "path": "/dx/",
+     "head": "Heparin-induced thrombocytopenia",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-03",
+     "path": "/wordemic/",
+     "head": "BLOOD",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-20",
+     "path": "/glimpsis/",
+     "head": "Perifollicular haemorrhages (scurvy)",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-20",
+     "path": "/opacitis/",
+     "head": "Multiple myeloma",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-10-25",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-10-26",
+     "path": "/panelysis/",
+     "head": "Iron deficiency anaemia",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-23",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-26",
+     "path": "/triviosis/",
+     "head": "Clotting from day one",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "oncology": {
+   "name": "Oncology",
+   "icon": "cell",
+   "pool": 10,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-28",
+     "path": "/dx/",
+     "head": "Malignant hyperthermia",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-10-31",
+     "path": "/glimpsis/",
+     "head": "Kaposi sarcoma",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-12-04",
+     "path": "/opacitis/",
+     "head": "Osteosarcoma",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-02",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-20",
+     "path": "/panelysis/",
+     "head": "Non-seminomatous germ cell tumour",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-10-30",
+     "path": "/panelysis/",
+     "head": "Hypercalcaemia of malignancy",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-13",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "morphemia",
+     "gameName": "Morphemia",
+     "date": "2026-10-22",
+     "path": "/morphemia/",
+     "head": "",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "renal-urology": {
+   "name": "Renal and urology",
+   "icon": "kidney",
+   "pool": 19,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-01",
+     "path": "/dx/",
+     "head": "Fabry disease",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-10-25",
+     "path": "/wordemic/",
+     "head": "CALYX",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-08",
+     "path": "/opacitis/",
+     "head": "Post-streptococcal glomerulonephritis with fluid overload",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-04",
+     "path": "/opacitis/",
+     "head": "Staghorn calculus",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-30",
+     "path": "/panelysis/",
+     "head": "Pre-renal AKI from dehydration",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-10-30",
+     "path": "/gridectomy/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "morphemia",
+     "gameName": "Morphemia",
+     "date": "2026-10-24",
+     "path": "/morphemia/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-04",
+     "path": "/triviosis/",
+     "head": "Kidneys",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "ophthalmology": {
+   "name": "Ophthalmology",
+   "icon": "eye",
+   "pool": 19,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-10",
+     "path": "/dx/",
+     "head": "Corneal abrasion",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-28",
+     "path": "/wordemic/",
+     "head": "FOVEA",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-01",
+     "path": "/glimpsis/",
+     "head": "Bitot's spots",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-15",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-12-03",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-19",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-29",
+     "path": "/gridectomy/",
+     "head": "",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "morphemia",
+     "gameName": "Morphemia",
+     "date": "2026-10-28",
+     "path": "/morphemia/",
+     "head": "",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "paediatrics": {
+   "name": "Paediatrics",
+   "icon": "child",
+   "pool": 74,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-05",
+     "path": "/dx/",
+     "head": "Benign acute childhood myositis",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-26",
+     "path": "/wordemic/",
+     "head": "CLOTS",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-25",
+     "path": "/glimpsis/",
+     "head": "Head lice eggs (nits)",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-17",
+     "path": "/opacitis/",
+     "head": "Duodenal atresia",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-12-02",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-15",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-17",
+     "path": "/panelysis/",
+     "head": "Pre-eclampsia with severe features",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-26",
+     "path": "/triviosis/",
+     "head": "Clotting from day one",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "mental-health": {
+   "name": "Mental health",
+   "icon": "mind",
+   "pool": 16,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-23",
+     "path": "/dx/",
+     "head": "Wilson disease",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-20",
+     "path": "/glimpsis/",
+     "head": "Perifollicular haemorrhages (scurvy)",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-09",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-19",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-19",
+     "path": "/gridectomy/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-16",
+     "path": "/triviosis/",
+     "head": "Mind games for Psychology Week",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-21",
+     "path": "/triviosis/",
+     "head": "Cardiology",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-22",
+     "path": "/triviosis/",
+     "head": "Pharmacology",
+     "difficulty": "Medium"
+    }
+   ]
+  },
+  "womens-health": {
+   "name": "Women's health",
+   "icon": "venus",
+   "pool": 66,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-29",
+     "path": "/dx/",
+     "head": "Twin-to-twin transfusion syndrome",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-17",
+     "path": "/wordemic/",
+     "head": "WARTS",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-04",
+     "path": "/glimpsis/",
+     "head": "Erythema nodosum",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-11",
+     "path": "/opacitis/",
+     "head": "Emphysema",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-12-04",
+     "path": "/anatomegaly/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-10-30",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-17",
+     "path": "/panelysis/",
+     "head": "Pre-eclampsia with severe features",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-03",
+     "path": "/triviosis/",
+     "head": "Horses, not zebras (Melbourne Cup day)",
+     "difficulty": "Easy"
+    }
+   ]
+  },
+  "toxicology": {
+   "name": "Toxicology",
+   "icon": "flask",
+   "pool": 42,
+   "items": [
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-23",
+     "path": "/dx/",
+     "head": "Paracetamol (acetaminophen) overdose",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-13",
+     "path": "/glimpsis/",
+     "head": "Diphtheria",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-06",
+     "path": "/opacitis/",
+     "head": "Toxic megacolon",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-25",
+     "path": "/zebritis/",
+     "head": "",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-22",
+     "path": "/panelysis/",
+     "head": "Sick euthyroid syndrome",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-31",
+     "path": "/comorbix/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-12-04",
+     "path": "/gridectomy/",
+     "head": "",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-27",
+     "path": "/triviosis/",
+     "head": "Prizes, painkillers and poisons",
+     "difficulty": "Hard"
+    }
+   ]
+  }
+ }
+}

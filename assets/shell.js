@@ -234,6 +234,39 @@
     Array.prototype.forEach.call(document.querySelectorAll(".card[data-g]"), function (c) { var n = sv[c.getAttribute("data-g") + (NORMIE ? "-n" : "")] || 0, el = c.querySelector(".solvedn"); if (n < LIVE.MIN_SOLVED) { if (el) el.remove(); return; } if (!el) { el = document.createElement("span"); el.className = "solvedn"; var b = c.querySelector(".cfoot .play,.t3-tx small"); if (b) b.insertAdjacentElement("afterend", el); else return; } el.textContent = (n >= 1000 ? (Math.round(n / 100) / 10) + "k" : n) + " solved today"; });
     Array.prototype.forEach.call(document.querySelectorAll(".mw-live"), function (el) { if (!homeOnly) { el.hidden = true; el.innerHTML = ""; return; } el.innerHTML = bits.length ? '<a class="mw-live-a" href="/site-stats/" title="See games played over time">' + bits.join(" ") + "</a>" : ""; el.hidden = !bits.length; });
   }
+  // Popularity over the last week and month (5 Dec 2026, owner): the grid is ordered by how
+  // much each game is actually played, not by the fixed list order. Fetched once a Sydney day
+  // and cached, so the order doesn't jump about while someone is reading the page.
+  function histKey() { return "mw-hot-h" + (NORMIE ? "n" : "m"); }
+  function histGet() { var o = get(histKey(), null); return o && o.d === sydToday() ? o : null; }
+  function histFetch() {
+    if (histGet() || PRIVATE_PAGE) return;
+    try {
+      fetch(LIVE.url + "/history?days=28", { mode: "cors" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        var days = j && j.days; if (!days || !days.length) return;
+        var m = {}, w = {}, td = sydToday();
+        days.forEach(function (x) {
+          var g = x && x.g; if (!g) return;
+          var recent = x.d && dayNum(td) - dayNum(x.d) <= 7;
+          Object.keys(g).forEach(function (k) {
+            var isN = /-n$/.test(k), id = isN ? k.slice(0, -2) : k, n = Number(g[k]) || 0;
+            if (isN !== NORMIE || !n) return;
+            m[id] = (m[id] || 0) + n;
+            if (recent) w[id] = (w[id] || 0) + n;
+          });
+        });
+        set(histKey(), { d: td, m: m, w: w });
+        if (window.MW_hotRedraw) window.MW_hotRedraw();
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  function popRank() {
+    var o = histGet(); if (!o) return null;
+    var w = o.w || {}, m = o.m || {};
+    var useW = Object.keys(w).reduce(function (a, k) { return a + w[k]; }, 0) >= 50; // a week only counts once it has some volume
+    var c = useW ? w : m;
+    return Object.keys(c).length ? c : null;
+  }
   function liveStats() { if (document.hidden) return; try { fetch(LIVE.url + "/stats", { mode: "cors" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (d) { LIVE.last = d; liveShow(); } }).catch(function () {}); } catch (e) {} }
   function liveDone(id, w) { try { fetch(LIVE.url + "/done?g=" + encodeURIComponent(id) + (w == null ? "" : "&w=" + (w ? 1 : 0)), { method: "POST", mode: "cors", keepalive: true }).catch(function () {}); } catch (e) {} }
   // After today's puzzle: how many players solved it today (shown once 10+ results are in)
@@ -286,7 +319,7 @@
   // Timed and extra games (Triagic, Fridaemia, Lunicorn, Toxiquest, Dx Gauntlet): count one finish a day per device,
   // and remember it so the home page can grey the tile out (mw-tdone = {gameId: Sydney day}).
   window.MW_timedDone = function (id) { var t = get("mw-tdone", {}) || {}, d = sydToday(); if (t[id] === d) return; t[id] = d; set("mw-tdone", t); liveDone(id); }; // MW_liveDone: lets extra games (Nomulous) count a finish
-  setTimeout(function () { livePing(); liveStats(); }, 1200);
+  setTimeout(function () { livePing(); liveStats(); histFetch(); }, 1200);
   setInterval(livePing, 30000); setInterval(liveStats, 60000);
   document.addEventListener("visibilitychange", function () { if (!document.hidden) { livePing(); liveStats(); } });
   // Fire a "finished" event the first time a game saves today's result as done.
@@ -1713,6 +1746,27 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // 4 Dec 2026: the hide-games feature was removed. Every daily game shows in the one list.
     // 5 Dec 2026: Mergeon and Basil + Clover stay in the one list, pinned to the end, and never rank for a heat badge.
     function isPinned(id) { return (window.MW_PINNED || []).indexOf(id) > -1; }
+    // Puzzle runs (5 Dec 2026, owner): a row of specialty icons under the games. The list is a
+    // small file so other pages don't carry it; drawn once it arrives, so it never blocks the grid.
+    var RUNS = null;
+    function runsDraw() {
+      var slot = document.getElementById("mw-runs");
+      if (!slot || !RUNS || !RUNS.length) return;
+      slot.innerHTML = '<section class="rnrow" id="g-runs"><div class="t3-head"><h2>Puzzle runs</h2>' +
+        '<span><a href="/runs/">All ' + RUNS.length + " \u203a</a></span></div>" +
+        '<p class="rnrow-l">Play a whole specialty back to back, from the archive.</p><div class="rnrow-g">' +
+        RUNS.map(function (r) {
+          return '<a class="rnr" href="/runs/' + esc2(r.slug) + '/"><span class="rnr-ic" style="background:' +
+            esc2(r.colour) + '"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" ' +
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + r.icon + "</svg></span>" +
+            "<b>" + esc2(r.name) + "</b></a>";
+        }).join("") + "</div></section>";
+    }
+    function runsLoad() {
+      if (RUNS || NORMIE) return;
+      fetch("/data/runs-lite.json", { cache: "default" }).then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { RUNS = (j && j.runs) || []; runsDraw(); }).catch(function () {});
+    }
     function tiles(skip) {
       var list = order().filter(function (g) { return skip.indexOf(g.id) < 0 && !(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); }); // 4 Dec 2026: ECG and weekly games only on their days
       // Popular today (24 Nov 2026): sort by today's finishes in this mode (live counts, cached on this device so the
@@ -1726,16 +1780,23 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       extraList().forEach(function (x) { items.push({ id: x[0], done: !!get("mw-" + x[0] + "-" + sydToday(), null), live: true, x: x }); });
       items.forEach(function (it, i) { it.i = i; });
       var hot = hotRank(), hotId = "", cnt = function (it) { return hot ? hot.c[it.id] || 0 : 0; };
-      items.sort(function (a, b) { return (isPinned(a.id) - isPinned(b.id)) || (a.done - b.done) || (a.i - b.i); }); // fixed play order (MW_ORDER); Mergeon and Basil + Clover always last
+      // 5 Dec 2026 (owner): order by how popular each game has been over the past week (or month
+      // before a week has enough volume). No data yet: the fixed MW_ORDER play order.
+      var pop = popRank(), pc = function (it) { return pop ? pop[it.id] || 0 : 0; };
+      items.sort(function (a, b) {
+        return (isPinned(a.id) - isPinned(b.id)) || (a.done - b.done) ||
+               (pop ? pc(b) - pc(a) : 0) || (a.i - b.i);
+      }); // Mergeon and Basil + Clover always last
       // Heat badges (live counts only): the 3 most-finished games get 3, 2 and 1 flames,
       // the 3 least-finished get ice. Ice needs 7+ games so the two ends never meet.
       // 4 Dec 2026: only the hot badges. The cold ones told players that nobody else was playing that game.
-      var BADGE = {}, HEATB = [["\ud83d\udd25\ud83d\udd25\ud83d\udd25", "Hot today", "h1"], ["\ud83d\udd25\ud83d\udd25", "Sizzling", "h2"], ["\ud83d\udd25", "Warming up", "h3"]];
+      // 5 Dec 2026 (owner): one badge only, on the single most-played game today.
+      var BADGE = {}, HEATB = [["\ud83d\udd25\ud83d\udd25\ud83d\udd25", "Hot today", "h1"]];
       if (hot && hot.live) {
         // Badges follow the games, not this player's progress: a finished game keeps its flames or ice (owner, 24 Nov),
         // so the next game isn't promoted when you finish one. Rank every live game by today's finishes (ties: list order).
         var ranked = items.filter(function (it) { return it.live && !isPinned(it.id); }).sort(function (a, b) { return (cnt(b) - cnt(a)) || (a.i - b.i); });
-        for (var k = 0; k < 3 && k < ranked.length; k++) { if (cnt(ranked[k]) < 1) break; BADGE[ranked[k].id] = HEATB[k]; }
+        if (ranked.length && cnt(ranked[0]) >= 1) BADGE[ranked[0].id] = HEATB[0];
       }
       if (!items.length) return "";
       function chip(b) { return '<span class="tl-hot ' + b[2] + '" title="One of today\u2019s most-played games">' + b[0] + " " + b[1] + "</span>"; }
@@ -1922,17 +1983,17 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var also = normal.filter(function (x) { return x !== lead && (x.priority || 9) <= 4; }).slice(0, 5); // several other days, most important first
       var html = quiet ? '<section class="hday quiet"><p><b>' + nm(lead) + ".</b> " + esc2(lead.blurb || "") + (lead.page && !NORMIE ? ' <a href="' + esc2(lead.page) + '">Fact sheet</a>' : "") + "</p></section>" :
         '<section class="hday' + (lead.icon ? " has-ic" : "") + '">' + (lead.icon ? '<img class="hday-ic" src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="84" height="84">' : "") + '<span class="hday-k">' + (lead.kind === "week" ? "This week" : "Today") + "</span>" +
-        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") + (themed ? ' <b>Today\'s puzzle theme:</b> ' + esc2(lead.puzzle_theme) + "." : "") +
-        (also.length ? ' <span class="hday-also">Also today: ' + also.map(function (x) { return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : nm(x); }).join(", ") + "</span>" : "") + "</p>" +
+        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") + "" +
+        (also.length ? ' <span class="hday-also">Also: ' + also.slice(0, 2).map(function (x) { return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : nm(x); }).join(", ") + "</span>" : "") + "</p>" +
         (lead.page && !NORMIE ? '<div class="hday-row"><span class="hday-btns"><a class="hday-go" href="' + esc2(lead.page) + '">Read our fact sheet</a></span></div>' : "") + "</section>";
       // Slim one-line version (24 Nov 2026) unless it's a headline day: a single day (not a week), today, priority 1-2.
       var headline = !quiet && lead.kind !== "week" && first && (lead.priority || 9) <= 2;
       if (!headline) {
         var go = lead.page && !NORMIE ? '<a href="' + esc2(lead.page) + '">Fact sheet ›</a>' : "";
         html = '<section class="hday-slim">' + (lead.icon ? '<img src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="30" height="30">' : "") +
-          '<span class="hs-t"><span class="rd-k">' + (lead.kind === "week" ? "This week" : lead.kind === "month" ? "This month" : "Today") + "</span> <b>" + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(one(lead.blurb)) + "</span>" : "") + (themed ? '<span class="hs-th"><b>Today\'s puzzle theme:</b> ' + esc2(lead.puzzle_theme) + "</span>" : "") +
+          '<span class="hs-t"><span class="rd-k">' + (lead.kind === "week" ? "This week" : lead.kind === "month" ? "This month" : "Today") + "</span> <b>" + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(one(lead.blurb)) + "</span>" : "") + "" +
           // a few other days and months alongside (27 Nov 2026)
-          (also.length ? '<span class="hs-also">Also today: ' + also.map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t; }).join(" · ") + "</span>" : "") + "</span>" +
+          (also.length ? '<span class="hs-also">Also: ' + also.slice(0, 2).map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t; }).join(" · ") + "</span>" : "") + "</span>" +
           (go ? '<span class="hs-l">' + go + "</span>" : "") + "</section>";
       }
       slot.innerHTML = html;
@@ -1947,7 +2008,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + '<div id="mw-runs"></div>' + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
@@ -1968,7 +2029,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var box = document.createElement("div"); box.innerHTML = tiles([]);
       var nu = box.firstElementChild; if (nu && nu.outerHTML !== el.outerHTML) el.parentNode.replaceChild(nu, el);
     };
-    draw(); liveShow(); window.MW_onTheme = function () { draw(); healthDay(); liveShow(); };
+    draw(); liveShow(); window.MW_onTheme = function () { draw(); healthDay(); liveShow(); runsDraw(); };
+    runsLoad(); runsDraw();
     setTimeout(function () { try { installAsk(); } catch (e) {} }, 2500);
     healthDay();
     if (!window.MW_tick) window.MW_tick = setInterval(function () {

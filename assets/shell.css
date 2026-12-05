@@ -1903,3 +1903,14 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .mwstreak .mws-n{font-style:normal}
 @media (max-width:460px){.mwstreak .mws-n{display:none}.mwline{gap:4px 9px;font-size:12.5px}.mwline .mw-live{gap:9px}}
 @media (max-width:339px){.mwline .mw-heat small,.mwstreak b + *{font-size:0}.mw-mestat{font-size:12px}}
+/* Puzzle runs row on the home page (5 Dec 2026): a specialty trail through the archive. */
+.rnrow{margin:22px 0 4px}
+.rnrow-l{margin:-2px 0 10px;color:var(--muted);font-size:13.5px}
+.rnrow-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.rnr{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;min-height:44px}
+.rnr:hover,.rnr:focus-visible{border-color:var(--brand)}
+.rnr-ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
+.rnr-ic svg{width:22px;height:22px}
+.rnr b{font-size:12.5px;line-height:1.25;font-weight:600}
+@media (max-width:420px){.rnrow-g{grid-template-columns:repeat(3,1fr);gap:7px}.rnr b{font-size:11.5px}}
+@media (min-width:760px){.rnrow-g{grid-template-columns:repeat(8,1fr)}}

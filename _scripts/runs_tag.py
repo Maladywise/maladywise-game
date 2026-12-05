@@ -1,0 +1,275 @@
+#!/usr/bin/env python3
+"""Tag every past puzzle with a specialty, and write data/runs.json.
+
+A "run" is a themed trail through past puzzles from several different games,
+so the archive gets a second life: a doctor revising dermatology plays eight
+puzzles instead of one.
+
+  python3 _scripts/runs_tag.py            tag and write data/runs.json
+  python3 _scripts/runs_tag.py --report   print the counts and stop
+
+Tagging is keyword scoring over each puzzle's own text (answer, title, clues,
+explanation, associations, pearl). A puzzle keeps only its best specialty, and
+only if it clears MIN_SCORE, so weak matches are left untagged rather than
+padding a run with something that isn't really about the topic.
+"""
+import json, os, re, sys, glob, datetime, unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "data", "runs.json")
+MIN_SCORE = 3          # a title/answer hit plus one body hit, or two body hits
+PER_RUN = 8            # puzzles in a run
+MIN_GAMES = 4          # a run must span at least this many different games
+
+# Specialty: (name, slug, icon key, strong terms, supporting terms)
+# Strong terms score 3 anywhere and 5 in the answer or title; supporting score 1.
+SPECIALTIES = [
+    ("Cardiology", "cardiology", "heart",
+     r"heart|cardia?c|cardio|myocard|pericard|endocard|angina|infarct|atrial|ventric|arrhythm|"
+     r"tachycard|bradycard|fibrillat|flutter|\bECG\b|\bEKG\b|murmur|valve|aortic|mitral|tricuspid|"
+     r"pulmonary stenosis|heart failure|cardiomyopath|\bQT\b|\bST elevation\b|troponin",
+     r"blood pressure|hypertens|cholesterol|statin|lipid|oedema|palpitat|syncope|chest pain|"
+     r"stent|bypass|pacemaker|defibrillat|warfarin|anticoagul|clot|embol"),
+
+    ("Neurology", "neurology", "brain",
+     r"brain|neurolog|neuron|cerebr|cortex|cranial nerve|stroke|seizure|epilep|migraine|headache|"
+     r"parkinson|alzheimer|dementia|multiple sclerosis|myasthenia|neuropath|meningit|encephalit|"
+     r"spinal cord|\bCSF\b|aphasia|ataxia|tremor|palsy|myelin|hydrocephal",
+     r"weakness|numbness|paraesthes|reflex|nystagmus|vertigo|consciousness|coma|\bGCS\b|"
+     r"dizzi|memory|cognit|gait"),
+
+    ("Dermatology", "dermatology", "skin",
+     r"skin|dermat|rash|eczema|psoriasis|acne|urticaria|melanoma|naevus|mole\b|keratosis|"
+     r"cellulitis|impetigo|tinea|scabies|vitiligo|alopecia|nail|erythema|pigment|blister|"
+     r"vesicle|pustule|papule|plaque|lesion|pruritus|itch",
+     r"sun|\bUV\b|biopsy|steroid cream|emollient|moisturis|scaly|scale|ulcer"),
+
+    ("Respiratory", "respiratory", "lungs",
+     r"lung|respirat|pulmonar|asthma|\bCOPD\b|emphysema|bronchi|pneumon|pleura|pneumothorax|"
+     r"tuberculosis|\bTB\b|cystic fibrosis|bronchiectasis|sleep apnoea|sarcoidosis|spirometr",
+     r"cough|breathless|dyspnoea|wheeze|sputum|oxygen|smoking|smoker|inhaler|chest x-ray|crackle"),
+
+    ("Gastroenterology", "gastroenterology", "gut",
+     r"bowel|gastro|stomach|intestin|colon|liver|hepat|pancrea|gallbladder|biliary|oesophag|"
+     r"coeliac|crohn|colitis|\bIBS\b|\bIBD\b|cirrhosis|ulcer\b|reflux|jaundice|ascites|"
+     r"diverticul|haemorrhoid|appendicitis",
+     r"diarrhoea|constipat|vomit|nausea|abdominal|abdomen|stool|faecal|endoscop|colonoscop|"
+     r"swallow|bloating|melaena"),
+
+    ("Endocrinology", "endocrinology", "thyroid",
+     r"thyroid|diabet|insulin|endocrin|hormone|pituitary|adrenal|cortisol|cushing|addison|"
+     r"acromegal|parathyroid|calcium|osteoporos|testosterone|oestrogen|menopaus|\bPCOS\b|"
+     r"hypoglycaem|hyperglycaem|\bHbA1c\b|metformin|graves|hashimoto",
+     r"weight|obesity|glucose|sugar|fatigue|goitre|sweating|thirst|polyuria"),
+
+    ("Infectious disease", "infectious-disease", "microbe",
+     r"infect|bacteri|virus|viral|fungal|parasit|sepsis|antibiotic|antiviral|vaccin|immunis|"
+     r"malaria|\bHIV\b|hepatitis|influenza|covid|measles|dengue|cholera|typhoid|leprosy|"
+     r"meningococc|streptococc|staphylococc|\bMRSA\b|resistance|outbreak|epidemic|pandemic",
+     r"fever|febrile|rigors|culture|swab|isolation|contagious|incubation|notifiable"),
+
+    ("Rheumatology", "rheumatology", "joint",
+     r"arthrit|rheumat|joint|lupus|\bSLE\b|gout|vasculit|scleroderma|sjogren|sjögren|"
+     r"ankylosing|fibromyalgia|polymyalgia|myositis|tendon|ligament|bursitis|hypermobil|"
+     r"\bEDS\b|ehlers",
+     r"swelling|stiffness|inflammat|\bESR\b|\bCRP\b|autoantibod|\bANA\b|methotrexate|biologic"),
+
+    ("Haematology", "haematology", "blood",
+     r"blood|anaemia|haemo|leukaem|lymphoma|myeloma|platelet|clott|thrombo|bleeding|"
+     r"sickle|thalassaem|neutropen|transfus|ferritin|\bINR\b|marrow|coagul|haemophil",
+     r"bruis|pallor|iron|\bB12\b|folate|spleen|fatigue|petechi"),
+
+    ("Oncology", "oncology", "cell",
+     r"cancer|tumou?r|oncolog|malignan|carcinoma|sarcoma|metasta|chemotherap|radiotherap|"
+     r"melanoma|leukaem|lymphoma|myeloma|biopsy|staging|screening programme|palliative",
+     r"lump|mass|weight loss|night sweats|lymph node|\bPSA\b|mammogram|remission"),
+
+    ("Renal and urology", "renal-urology", "kidney",
+     r"kidney|renal|nephr|urin|bladder|prostate|ureter|urethra|dialysis|\beGFR\b|creatinine|"
+     r"\bUTI\b|incontinence|calculus|kidney stone|glomerul|polycystic kidney",
+     r"frequency|dysuria|haematuria|catheter|potassium|sodium|electrolyte|fluid"),
+
+    ("Ophthalmology", "ophthalmology", "eye",
+     r"\beye\b|eyes|ocular|ophthalm|retina|cornea|conjunctiv|glaucoma|cataract|uveitis|iris\b|"
+     r"pupil|macula|optic nerve|vision|visual field|blind|lens\b|sclera|eyelid|pterygium",
+     r"blurred|photophobia|floaters|red eye|watering|squint|spectacles"),
+
+    ("Paediatrics", "paediatrics", "child",
+     r"child|children|paediatr|infant|baby|babies|newborn|neonat|toddler|adolescen|teenager|"
+     r"immunisation schedule|croup|bronchiolitis|kawasaki|febrile convulsion|developmental|"
+     r"growth chart|milestone",
+     r"school|parent|mother|nappy|feeding|weaning|crying|vaccination"),
+
+    ("Mental health", "mental-health", "mind",
+     r"depress|anxiet|anxious|psychiatr|mental health|bipolar|schizophren|psychosis|psychotic|"
+     r"\bADHD\b|autis|\bPTSD\b|\bOCD\b|eating disorder|addiction|dependence|withdrawal|"
+     r"antidepress|antipsychot|\bSSRI\b|lithium",
+     r"mood|sleep|insomnia|stress|therapy|counselling|cognitive behaviour|alcohol|substance"),
+
+    ("Women's health", "womens-health", "venus",
+     r"pregnan|obstetric|gynaecolog|uterus|uterine|ovary|ovarian|cervix|cervical|endometri|"
+     r"menstrual|period pain|menopaus|contracept|fertility|\bIVF\b|breast|vulva|vagina|"
+     r"pre-?eclampsia|postnatal|labour|miscarriage",
+     r"pelvic|bleeding|smear|mammogram|hormone|oestrogen|midwife|antenatal"),
+
+    ("Toxicology", "toxicology", "flask",
+     r"poison|toxic|toxin|overdose|envenom|antidote|snakebite|venom|paraquat|paracetamol overdose|"
+     r"carbon monoxide|organophosphate|methanol|ethylene glycol|heavy metal|lead poisoning|"
+     r"mushroom|belladonna|digoxin toxicity|salicylate|naloxone|acetylcysteine|activated charcoal",
+     r"ingestion|accidental|deliberate|exposure|\bICU\b|emergency department|antivenom|chelation"),
+]
+
+
+def strip(s):
+    return unicodedata.normalize("NFKD", s or "")
+
+
+def text_of(obj, depth=0):
+    """Flatten any puzzle entry into one searchable string."""
+    if depth > 4:
+        return ""
+    if isinstance(obj, str):
+        return obj + " "
+    if isinstance(obj, (int, float)):
+        return ""
+    if isinstance(obj, list):
+        return "".join(text_of(x, depth + 1) for x in obj)
+    if isinstance(obj, dict):
+        out = ""
+        for k, v in obj.items():
+            if k in ("img", "url", "page", "licence", "licence_url", "author", "source", "file", "art"):
+                continue
+            out += text_of(v, depth + 1)
+        return out
+    return ""
+
+
+def headline_of(p):
+    for k in ("answer", "title", "theme", "word", "prompt", "q"):
+        v = p.get(k)
+        if isinstance(v, str) and v.strip():
+            return v.strip()
+    return ""
+
+
+GAMES = {
+    "dx": ("Dxtective", "cases/*.json", "/dx/"),
+    "wordemic": ("Wordemic", "wordemic/puzzles/*.json", "/wordemic/"),
+    "glimpsis": ("Glimpsis", "glimpsis/puzzles/*.json", "/glimpsis/"),
+    "opacitis": ("Opacitis", "opacitis/puzzles/*.json", "/opacitis/"),
+    "anatomegaly": ("Anatomegaly", "anatomegaly/puzzles/*.json", "/anatomegaly/"),
+    "zebritis": ("Zebritis", "zebritis/puzzles/*.json", "/zebritis/"),
+    "panelysis": ("Panelysis", "panelysis/puzzles/*.json", "/panelysis/"),
+    "comorbix": ("Comorbix", "comorbix/puzzles/*.json", "/comorbix/"),
+    "linkase": ("Linkase", "linkase/puzzles/*.json", "/linkase/"),
+    "gridectomy": ("Gridectomy", "gridectomy/puzzles/*.json", "/gridectomy/"),
+    "morphemia": ("Morphemia", "morphemia/puzzles/*.json", "/morphemia/"),
+    "toxiquest": ("Toxiquest", "toxiquest/puzzles/*.json", "/toxiquest/"),
+    "triviosis": ("Triviosis", "triviosis/quizzes.json", "/triviosis/"),
+}
+
+
+def entries():
+    today = datetime.date.today().isoformat()
+    out = []
+    for gid, (name, pat, path) in GAMES.items():
+        for f in glob.glob(os.path.join(ROOT, pat)):
+            if "normie" in f or "reserve" in f or "sample" in f:
+                continue
+            try:
+                data = json.load(open(f, encoding="utf-8"))
+            except Exception:
+                continue
+            items = data if isinstance(data, list) else (
+                data.get("days") or data.get("quizzes") or data.get("puzzles") or [])
+            if isinstance(items, dict):
+                items = list(items.values())
+            for p in items:
+                if not isinstance(p, dict):
+                    continue
+                d = p.get("date")
+                if not d or d >= today:
+                    continue
+                out.append({
+                    "game": gid, "gameName": name, "date": d, "path": path,
+                    "head": headline_of(p), "diff": p.get("difficulty", ""),
+                    "text": strip(text_of(p)).lower(),
+                })
+    return out
+
+
+# Cross-cutting runs: these describe WHO the patient is, not which organ, so they
+# always lose the top slot to an organ specialty. They may claim a puzzle as a
+# second tag instead (5 Dec 2026).
+CROSS = {"paediatrics", "womens-health", "mental-health", "toxicology"}
+
+
+def score(e):
+    best, scores = None, {}
+    head = (e["head"] or "").lower()
+    for (name, slug, icon, strong, soft) in SPECIALTIES:
+        s = 0
+        hits = re.findall(strong, e["text"], re.I)
+        if hits:
+            s += 3
+            if re.search(strong, head, re.I):
+                s += 5
+            s += min(len(set(h.lower() for h in hits)) - 1, 3)
+        s += min(len(set(h.lower() for h in re.findall(soft, e["text"], re.I))), 3)
+        if s:
+            scores[slug] = s
+    if scores:
+        slug = max(scores, key=lambda k: scores[k])
+        if scores[slug] >= MIN_SCORE:
+            best = (slug, scores[slug])
+    also = {k: v for k, v in scores.items() if k in CROSS and v >= MIN_SCORE and (not best or k != best[0])}
+    return best, also
+
+
+def build():
+    es = entries()
+    for e in es:
+        b, also = score(e)
+        e["spec"], e["score"] = (b[0], b[1]) if b else (None, 0)
+        e["also"] = also
+    runs = {}
+    for (name, slug, icon, _s, _t) in SPECIALTIES:
+        pool = sorted([e for e in es if e["spec"] == slug or slug in e.get("also", {})],
+                      key=lambda e: -(e["score"] if e["spec"] == slug else e["also"][slug]))
+        # one puzzle per game first, best-scoring, then top up; variety beats raw score
+        picked, used = [], set()
+        for e in pool:
+            if e["game"] not in used:
+                picked.append(e)
+                used.add(e["game"])
+            if len(picked) >= PER_RUN:
+                break
+        for e in pool:
+            if len(picked) >= PER_RUN:
+                break
+            if e not in picked:
+                picked.append(e)
+        picked.sort(key=lambda e: (list(GAMES).index(e["game"])))
+        runs[slug] = {
+            "name": name, "icon": icon, "pool": len(pool),
+            "items": [{"game": e["game"], "gameName": e["gameName"], "date": e["date"],
+                       "path": e["path"], "head": e["head"], "difficulty": e["diff"]} for e in picked],
+        }
+    return es, runs
+
+
+if __name__ == "__main__":
+    es, runs = build()
+    tagged = sum(1 for e in es if e["spec"])
+    print("%d past puzzles, %d tagged (%.0f%%)" % (len(es), tagged, 100 * tagged / max(len(es), 1)))
+    for slug, r in runs.items():
+        ok = len(r["items"]) >= PER_RUN and len({i["game"] for i in r["items"]}) >= MIN_GAMES
+        print("  %-20s pool %3d  run %d  games %d  %s"
+              % (r["name"], r["pool"], len(r["items"]), len({i["game"] for i in r["items"]}),
+                 "" if ok else "** thin **"))
+    if "--report" not in sys.argv:
+        good = {k: v for k, v in runs.items()
+                if len(v["items"]) >= PER_RUN and len({i["game"] for i in v["items"]}) >= MIN_GAMES}
+        json.dump({"built": datetime.date.today().isoformat(), "runs": good},
+                  open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("\nwrote", OUT, "with", len(good), "runs")
