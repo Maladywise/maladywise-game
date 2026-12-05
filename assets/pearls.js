@@ -19,7 +19,7 @@ window.MW_PEARLS = {
     ["Blood pressure", "Measure it seated, after 5 minutes’ rest, arm at heart level, no talking. A home monitor average beats one clinic reading.", "", "/blood-pressure/"],
     ["Sleep", "The same wake-up time every day does more for insomnia than any sleeping tablet.", "", "/sleep/"],
     ["Shingles vaccine", "Shingrix is free in Australia for people 65 and over, First Nations people 50 and over, and some immunocompromised adults.", "", "/shingles/"],
-    ["Hypo", "Shaky, sweaty, confused and on insulin? 15 g of fast sugar (about 6 jelly beans or half a can of soft drink), then recheck in 15 minutes.", "/type-2-diabetes-quiz/", "/diabetes/"],
+    ["Hypo", "Shaky, sweaty, confused and on insulin? 15 g of fast sugar (about 6 jelly beans or half a can of soft drink), then recheck in 15 minutes.", "/type-2-diabetes-quiz/", "/type-2-diabetes/"],
     ["Gout", "Allopurinol should be started low and increased until uric acid is under 0.36 mmol/L. It can be started during a flare.", "", "/medicines/allopurinol/"],
     ["Anaphylaxis", "Adrenaline first, into the outer thigh. Then lie flat: standing up suddenly can be fatal. Call 000.", "", "/anaphylaxis/"],
     ["Febrile convulsions", "Most stop within 5 minutes. Lie the child on their side, time it, and call 000 if it lasts longer than 5 minutes.", "", "/febrile-seizures/"],

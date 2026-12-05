@@ -144,17 +144,24 @@ D.update({
 })
 
 ORDER = list(D.keys())
-def slug(n): return re.sub(r"[^a-z0-9]+", "-", n.lower().replace("’s", "s").replace("ń", "n").replace("(faber) ", "")).strip("-")
+def slug(n): return re.sub(r"[^a-z0-9]+", "-", n.lower().replace("\u2019s", "s").replace("\u0144", "n").replace("(faber) ", "")).strip("-")
+
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from signs_groups import GROUPS
 
 TPL = open(ROOT + "tools/ace-score/index.html", encoding="utf-8").read()
 HEAD = TPL[:TPL.index("<main")]
 HEAD = re.sub(r'<meta property="og:image[^>]*>\n?|<meta name="twitter:image[^>]*>\n?', "", HEAD)
 HEAD = re.sub(r'<script type="application/ld\+json".*?</script>\n?', "", HEAD, flags=re.S)
 HEAD = HEAD.replace('<link rel="stylesheet" href="/tools/calckit/calc.css?v=2">\n', "")
-CSS = """<style>.sg-fig{margin:10px 0 18px;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:16px;padding:8px}.sg-fig svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}.sg-fig figcaption{max-width:520px;margin:10px auto 4px;padding:0 8px;text-align:center;font:600 15px/1.4 var(--body);color:var(--ink,#2B2340)}
-.sg-facts{display:grid;gap:10px;margin:0 0 16px}.sg-facts div{background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:12px 14px}.sg-facts dt{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brand,#4A3480)}.sg-facts dd{margin:3px 0 0;font-size:16px;line-height:1.5}
-.sg-hub{list-style:none!important;padding:0!important;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.sg-hub li{margin:0!important}.sg-hub a{display:block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;text-align:center}.sg-hub svg{display:block;width:100%;height:auto;margin-bottom:4px}
-.sg-play{display:inline-block;margin:6px 0 14px;font-weight:600}\n.sg-acc{position:relative;margin:4px 0 22px;padding:14px 16px 12px;border-radius:18px;background:var(--brand,#4A3480);color:#fff;box-shadow:0 4px 14px rgba(40,20,80,.18)}.sg-acc:after{content:"";position:absolute;left:28px;bottom:-9px;width:18px;height:18px;background:inherit;transform:rotate(45deg);border-radius:0 0 4px 0}.sg-acc-k{display:block;font:700 12px/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:8px}.sg-acc-n{display:flex;gap:10px;margin:0 0 10px}.sg-n{flex:1;background:rgba(255,255,255,.14);border-radius:12px;padding:8px 10px;text-align:center}.sg-n b{display:block;font:700 28px/1.1 var(--title,inherit)}.sg-n small{display:block;font-size:13px;opacity:.9;margin-top:2px}.sg-acc p{margin:0 0 6px;font-size:15px;line-height:1.5;color:#fff}.sg-acc .sg-acc-src{font-size:13px;opacity:.85;margin:0}.sg-acc a{color:#fff}html[data-theme="dark"] .sg-acc{color:#16121F}html[data-theme="dark"] .sg-acc p,html[data-theme="dark"] .sg-acc a{color:#16121F}html[data-theme="dark"] .sg-n{background:rgba(0,0,0,.08)}@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .sg-acc,html:not([data-theme="light"]) .sg-acc p,html:not([data-theme="light"]) .sg-acc a{color:#16121F}html:not([data-theme="light"]) .sg-n{background:rgba(0,0,0,.08)}}@media print{.sg-acc{background:none;color:#000;border:1px solid #999;box-shadow:none}.sg-acc p,.sg-acc a{color:#000}.sg-acc:after{display:none}}</style>"""
+CSS = """<style>.sg-fig{margin:10px 0 14px;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:16px;padding:8px}.sg-fig svg{display:block;width:100%;height:auto;max-width:460px;margin:0 auto}.sg-fig figcaption{text-align:center;font-size:13px;color:var(--muted,#6B5A93);padding:6px 4px 2px}
+.sg-facts{display:grid;gap:8px;margin:0 0 10px}.sg-facts div{background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:10px 12px}.sg-facts dt{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted,#6B5A93)}.sg-facts dd{margin:2px 0 0}
+.sg-hub{list-style:none!important;padding:0!important;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}.sg-hub li{margin:0!important}.sg-hub a{display:block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:12px 14px;text-decoration:none;font-weight:600}.sg-hub small{display:block;font-weight:400;color:var(--muted,#6B5A93);margin-top:3px}
+.sg-play{display:inline-block;margin:6px 0 14px;font-weight:600}
+.sg-acc{position:relative;margin:4px 0 16px;padding:12px 14px 10px;border-radius:16px;background:var(--brand,#4A3480);color:#fff}.sg-acc-k{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.85}.sg-acc-n{display:flex;gap:18px;margin:6px 0}.sg-n b{display:block;font-size:24px;line-height:1}.sg-n small{opacity:.85;font-size:11px}.sg-acc p{margin:4px 0 0;font-size:14px}.sg-acc-src{opacity:.8;font-size:12px}.sg-acc a{color:#fff}
+.sg-item{scroll-margin-top:96px;border-top:1px solid var(--line,#E7E0F2);padding-top:18px;margin-top:22px}.sg-item:first-of-type{border-top:0;padding-top:0}
+.sg-toc{list-style:none!important;padding:0!important;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}.sg-toc li{margin:0!important}.sg-toc a{display:inline-block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:999px;padding:6px 12px;text-decoration:none;font-size:14px}</style>"""
 
 def page(path, title, desc, main):
     url = "https://maladywise.com/" + path
@@ -169,9 +176,10 @@ def page(path, title, desc, main):
     out = h + '<main class="wrap doc">\n' + main + "\n" + CSS + '\n<p class="meta">Updated %s.</p>\n' % TODAY + foot + '</main>\n<script defer src="/assets/boot.js?v=1" data-mw="page"></script>\n</body>\n</html>\n'
     os.makedirs(ROOT + path, exist_ok=True); open(ROOT + path + "index.html", "w", encoding="utf-8").write(out)
 
-for n in ORDER:
-    it = NOM[n]; s = slug(n); acc = SENK.get(key(n))
-    rows = [("How it’s done", it[2]), ("What a positive result points to", it[3]), ("Who it’s named after", it[4])]
+def block(n):
+    """One sign: diagram, the facts, and the accuracy panel when we have figures for it."""
+    it = NOM[n]; acc = SENK.get(key(n))
+    rows = [("How it\u2019s done", it[2]), ("What a positive result points to", it[3]), ("Who it\u2019s named after", it[4])]
     if FACT.get(n): rows.append(("Good to know", FACT[n]))
     dl = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (E(a), E(b)) for a, b in rows)
     accp = ""
@@ -181,17 +189,38 @@ for n in ORDER:
         accp = ('<aside class="sg-acc" aria-label="How accurate is it?"><span class="sg-acc-k">How accurate is it?</span><div class="sg-acc-n">%s</div>'
                 '<p>In studies, it picks up about %d%% of people with %s%s. %s</p><p class="sg-acc-src">Source: <a href="%s" rel="noopener">%s</a></p></aside>') % (
             st, acc["sens"]["v"], E(acc["condition"]), (", and correctly clears about %d%% of people without it" % acc["spec"]["v"]) if acc.get("spec") else "", E(acc["says"]), E(acc["src"][0][1]), E(acc["src"][0][0]))
-    i = ORDER.index(n); prv, nxt = ORDER[i - 1], ORDER[(i + 1) % len(ORDER)]
-    main = ('<p class="meta"><a href="/signs/">Eponymous signs</a> · %s</p>\n<h1>%s</h1>\n<p class="lede">%s points to %s.</p>\n%s\n<figure class="sg-fig">%s</figure>\n<dl class="sg-facts">%s</dl>\n'
-            '<p><a class="sg-play" href="/nomulous/">&#129408; Test yourself: play Nomulous, the daily eponym quiz</a></p>\n'
-            '<p class="meta">Signs are clues, not diagnoses on their own. A doctor puts them together with the whole story.</p>\n'
-            '<nav class="mz-nav" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:18px 0"><a href="/signs/%s/">&larr; %s</a><a href="/signs/%s/">%s &rarr;</a></nav>') % (
-        E(it[1].capitalize()), E(n), E(n), E(it[3][0].lower() + it[3][1:] if not it[3][:2].isupper() else it[3]), accp, svg(D[n], "Diagram of " + n), dl, slug(prv), E(prv), slug(nxt), E(nxt))
-    page("signs/%s/" % s, "%s: What It Is, How It’s Done and What It Means" % n, "%s, explained simply with a diagram: how it’s done, what a positive result points to (%s), who it’s named after and how accurate it is." % (n, it[3].lower()), main)
+    return ('<section class="sg-item" id="%s">\n<h2>%s</h2>\n<p>%s points to %s.</p>\n<figure class="sg-fig">%s</figure>\n<dl class="sg-facts">%s</dl>\n%s</section>\n'
+            % (slug(n), E(n), E(n), E(it[3][0].lower() + it[3][1:] if not it[3][:2].isupper() else it[3]), svg(D[n], "Diagram of " + n), dl, accp))
 
-hub = ('<p class="meta"><a href="/medical-games/">Learn</a> · Eponymous signs</p>\n<h1>Eponymous signs</h1>\n'
-       '<p class="lede">Medicine’s famous named signs and tests, each with a simple diagram, what it means, who it’s named after and how accurate it really is.</p>\n'
+STUB = ('<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><title>Moved | Malady Wise</title>'
+        '<meta name="robots" content="noindex"><meta name="description" content="This page has moved. You are being redirected to its new address on Malady Wise.">'
+        '<link rel="canonical" href="https://maladywise.com/signs/%s/#%s">'
+        '<meta http-equiv="refresh" content="0;url=/signs/%s/#%s"></head>'
+        '<body><h1>This page has moved</h1><p>Continue to <a href="/signs/%s/#%s">%s</a>.</p></body></html>\n')
+
+made = 0
+for folder, title, desc, lede, signs in GROUPS:
+    toc = "".join('<li><a href="#%s">%s</a></li>' % (slug(n), E(n)) for n in signs)
+    body = "".join(block(n) for n in signs)
+    other = "".join('<li><a href="/signs/%s/">%s</a><small>%s</small></li>' % (f, E(t), E(l)) for f, t, _d, l, _s in GROUPS if f != folder)
+    main = ('<p class="meta"><a href="/signs/">Eponymous signs</a> \u00b7 %s</p>\n<h1>%s</h1>\n<p class="lede">%s</p>\n'
+            '<p><a class="sg-play" href="/nomulous/">&#129408; Test yourself with Nomulous, the daily eponym quiz</a></p>\n'
+            '<ul class="sg-toc">%s</ul>\n%s\n'
+            '<p class="meta">Signs are clues, not diagnoses on their own. A doctor puts them together with the whole story.</p>\n'
+            '<h2>More signs</h2>\n<ul class="sg-hub">%s</ul>') % (E(title), E(title), E(lede), toc, body, other)
+    page("signs/%s/" % folder, title + " Explained, with Diagrams", desc, main)
+    made += 1
+    for n in signs:
+        s2 = slug(n)
+        os.makedirs(ROOT + "signs/" + s2, exist_ok=True)
+        open(ROOT + "signs/" + s2 + "/index.html", "w", encoding="utf-8").write(STUB % (folder, s2, folder, s2, folder, s2, E(n)))
+
+hub = ('<p class="meta"><a href="/medical-games/">Learn</a> \u00b7 Eponymous signs</p>\n<h1>Eponymous signs</h1>\n'
+       '<p class="lede">Medicine\u2019s famous named signs and tests, each with a simple diagram, what it means, who it\u2019s named after and how accurate it really is. Grouped by where they are examined.</p>\n'
        '<p><a class="sg-play" href="/nomulous/">&#129408; Test yourself with Nomulous</a></p>\n<ul class="sg-hub">' +
-       "".join('<li><a href="/signs/%s/">%s%s</a></li>' % (slug(n), svg(D[n], n, False), E(n)) for n in ORDER) + "</ul>")
-page("signs/", "Eponymous Medical Signs Explained, with Diagrams", "Murphy’s, McBurney’s, Babinski, Kernig, Spurling, Allen’s and more: famous medical signs explained simply with diagrams, history and accuracy.", hub)
-print("signs pages:", len(ORDER) + 1)
+       "".join('<li><a href="/signs/%s/">%s</a><small>%s</small></li>' % (f, E(t), E(l)) for f, t, _d, l, _s in GROUPS) + "</ul>\n" +
+       '<h2>Every sign</h2>\n<ul class="sg-toc">' +
+       "".join('<li><a href="/signs/%s/#%s">%s</a></li>' % (f, slug(n), E(n)) for f, _t, _d, _l, ss in GROUPS for n in ss) + "</ul>")
+page("signs/", "Eponymous Medical Signs Explained, with Diagrams",
+     "Murphy\u2019s, McBurney\u2019s, Babinski, Kernig, Spurling, Allen\u2019s and more: famous medical signs explained simply with diagrams, history and accuracy.", hub)
+print("signs: %d regional pages, 1 hub, %d redirects" % (made, sum(len(g[4]) for g in GROUPS)))

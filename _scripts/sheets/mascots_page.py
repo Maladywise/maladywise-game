@@ -58,57 +58,80 @@ def _tile(a):
     return ('<li><a href="/mascots/%s/"><img src="/assets/mascots/%s.svg" alt="" width="84" height="84" loading="lazy"><b>%s</b><i>%s</i><span>%s</span></a></li>'
             % (slug, k, _e(name), _e(role), _e(what[:1].upper() + what[1:])))
 games = [a for a in ALL if a[8] == "game"]; hosts = [a for a in ALL if a[8] == "host"]; cats = [a for a in ALL if a[8] == "cat"]
-body = ('<p class="lede">Every Malady Wise puzzle has a mascot, and every part of the site has a host. Tap one to read her story.</p>\n'
+
+# 5 Dec 2026: 51 pages of about 200 words each were the thinnest cluster on the site and nobody searches
+# for them, so every mascot now lives in one page as an anchored card. The old URLs redirect to the anchor.
+_PZ = [("happy", "Happy"), ("celebrate", "Celebrating"), ("wink", "Wink"), ("surprised", "Surprised"),
+       ("thinking", "Thinking"), ("sad", "Sad"), ("angry", "Cross"), ("frustrated", "Frustrated")]
+_HE2 = _HE
+
+def _card(a):
+    k, name, role, href, what, vibe, story, cheer, kind, slug = a
+    he = name in _HE2
+    pr, pv = ("he", "his") if he else ("she", "her")
+    pf = _PF.get(name)
+    facts = ""
+    if pf:
+        rows = [("Job", "job"), ("From", "from"), ("Personality", "style"), ("Health quirk", "health")]
+        facts = ('<dl class="mz-facts">' + "".join('<div><dt>%s</dt><dd>%s</dd></div>' % (lab, _e(pf[key])) for lab, key in rows if pf.get(key))
+                 + ('<div><dt>Medical condition</dt><dd>%s</dd></div>' % (_e(pf["condition"]) + (' <a href="%s">Read more</a>' % pf["condition_url"] if pf.get("condition_url") else "")) if pf.get("condition") else "")
+                 + "</dl>")
+    sents = _re.split(r"(?<=[.!?])\s+", story)
+    paras = [" ".join(sents[j:j + 3]) for j in range(0, len(sents), 3)] if story else []
+    vid = (('<video controls playsinline preload="none" poster="/assets/video/mascots/%s.jpg" width="320" height="568">'
+            '<source src="/assets/video/mascots/%s.mp4" type="video/mp4"></video>') % (slug, slug)) if _os.path.exists("assets/video/mascots/%s.mp4" % slug) else ""
+    cheers = (('<p class="mz-ck">What %s says when you win</p><ul class="mz-cheer">' % pr) + "".join("<li>\u201c%s\u201d</li>" % _e(c) for c in cheer[:4]) + "</ul>") if cheer else ""
+    moods = ('<p class="mz-ck">Moods</p><ul class="mz-moods">' + "".join(
+        '<li><img src="/assets/mascots/poses/%s-%s.svg" alt="%s looking %s" width="64" height="64" loading="lazy"><span>%s</span></li>' % (k, pz, _e(name), lab.lower(), lab)
+        for pz, lab in _PZ if _os.path.exists("assets/mascots/poses/%s-%s.svg" % (k, pz))) + "</ul>")
+    inner = facts + "".join("<p>%s</p>" % _e(x) for x in paras) + cheers + moods + vid
+    link = (' <a class="mz-go" href="%s">Play %s</a>' % (href, _e(role.replace(" mascot", "")))) if href else ""
+    return ('<section class="mz-card" id="%s">\n<div class="mz-hd"><img src="/assets/mascots/%s.svg" alt="%s, %s" width="96" height="96" loading="lazy">'
+            '<div><h3>%s</h3><p class="mz-role">%s</p><p class="mz-vibe">%s</p>%s</div></div>\n'
+            '<details class="mz-more"><summary>%s\u2019s story</summary>%s</details>\n</section>\n'
+            % (slug, k, _e(name), _e(what), _e(name), _e(role), _e(vibe), link, _e(name), inner))
+
+def _sec(title, intro, items):
+    return "<h2>%s</h2>\n%s<div class=\"mz-grid\">%s</div>\n" % (_e(title), ("<p>%s</p>\n" % intro) if intro else "", "".join(_card(a) for a in items))
+
+_MCSS = ('<style>.mz-grid{display:grid;gap:14px;margin:12px 0 26px}'
+         '.mz-card{background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:16px;padding:12px 14px;scroll-margin-top:96px}'
+         '.mz-hd{display:flex;gap:14px;align-items:flex-start}.mz-hd img{flex:none;width:96px;height:96px}'
+         '.mz-hd h3{margin:0;font-size:21px}.mz-role{margin:1px 0 0;font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4A3480)}'
+         '.mz-vibe{margin:5px 0 0;font-size:15px}.mz-go{display:inline-block;margin-top:7px;font-weight:600;font-size:14px}'
+         '.mz-more{margin-top:10px}.mz-more summary{cursor:pointer;font-weight:600;color:var(--accent,#4A3480);font-size:14px}'
+         '.mz-more p{font-size:15px;line-height:1.6}.mz-ck{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6B5A93);margin:14px 0 4px}'
+         '.mz-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:10px 0 12px}'
+         '.mz-facts div{background:var(--bg,#FAF7F2);border-radius:11px;padding:8px 10px}.mz-facts dt{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#4A3480)}'
+         '.mz-facts dd{margin:2px 0 0;font-size:14.5px;line-height:1.4}'
+         '.mz-cheer{list-style:none!important;padding:0!important;display:grid;gap:6px;margin:0 0 4px!important}.mz-cheer li{margin:0!important;background:var(--bg,#FAF7F2);border-radius:10px;padding:7px 10px;font-style:italic;font-size:14px}'
+         '.mz-moods{list-style:none!important;padding:0!important;margin:4px 0 10px!important;display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(74px,1fr))}'
+         '.mz-moods li{margin:0!important;text-align:center;font-size:11.5px;color:var(--muted,#6B5A93)}.mz-moods img{display:block;margin:0 auto}'
+         '.mz-more video{display:block;margin:8px auto 0;width:min(100%,320px);height:auto;border-radius:14px;background:#1B1430}'
+         '.mz-jump{list-style:none!important;padding:0!important;display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px!important}.mz-jump li{margin:0!important}'
+         '.mz-jump a{display:inline-block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:999px;padding:5px 11px;text-decoration:none;font-size:13.5px}'
+         '@media(max-width:520px){.mz-hd img{width:76px;height:76px}.mz-hd h3{font-size:19px}}</style>\n')
+
+body = ('<p class="lede">Every Malady Wise puzzle has a mascot, and every part of the site has a host. Open a card to read her story.</p>\n'
         '<p class="sass">All characters are fictional. Any resemblance to your registrar is a coincidence.</p>\n'
-        '<h2>Game mascots</h2>\n<ul class="mcg">' + "".join(_tile(a) for a in games) + '</ul>\n'
-        '<h2>Hosts and topic mascots</h2>\n<p>They look after hubs, sections and health topics.</p>\n<ul class="mcg">' + "".join(_tile(a) for a in hosts) + '</ul>\n'
-        '<h2>Basil and Clover</h2>\n<p>The two real cats who started it all, drawn as cartoons. They star in the <a href="/basil-clover/">Basil + Clover</a> arcade game and most of the <a href="/shop/">stickers</a>.</p>\n<ul class="mcg">' + "".join(_tile(a) for a in cats) + '</ul>\n' + _CSS)
+        '<ul class="mz-jump">' + "".join('<li><a href="#%s">%s</a></li>' % (a[9], _e(a[1])) for a in ALL) + "</ul>\n"
+        + _sec("Game mascots", "", games)
+        + _sec("Hosts and topic mascots", "They look after hubs, sections and health topics.", hosts)
+        + _sec("Basil and Clover", 'The two real cats who started it all, drawn as cartoons. They star in the <a href="/basil-clover/">Basil + Clover</a> arcade game and most of the <a href="/shop/">stickers</a>.', cats)
+        + _MCSS)
 page("/mascots/", "Meet the Malady Wise Mascots: Back Stories and Win Lines",
      "Meet the mascots behind every Malady Wise puzzle and section: Dex the fox detective, Lumo the see-through jellyfish, Pippa the elephant and the rest, each with a back story.",
      "Meet the mascots", "Malady Wise mascots", "About", [("Malady Wise", "/"), ("Mascots", "/mascots/")], body, [], [],
      [("All puzzles", "/medical-games/"), ("Stickers", "/shop/"), ("About", "/about/")], audience="Patient", about_type="WebPage")
 _fix("/mascots/", None)
 
-# one page per mascot
-_PCSS = ('<style>.mz-hero{display:flex;align-items:center;gap:16px;margin:8px 0 6px}.mz-hero img{flex:none;width:120px;height:120px}.mz-hero h1{margin:0}'
-         '.mz-role{margin:2px 0 0;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#4A3480)}'
-         '.mz-story p{font-size:17px;line-height:1.65}.mz-cheer{list-style:none!important;padding:0!important;display:grid;gap:8px}'
-         '.mz-cheer li{margin:0!important;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:12px;padding:10px 12px;font-style:italic}'
-         '.mz-nav{display:flex;justify-content:space-between;gap:10px;margin:22px 0 6px;flex-wrap:wrap}.mz-nav a{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600}'
-         '.mz-vid{margin:6px 0 18px}.mz-vid summary{cursor:pointer;font-weight:600;color:var(--accent,#4A3480)}.mz-vid video{display:block;margin:10px auto 0;width:min(100%,360px);height:auto;border-radius:14px;background:#1B1430}'
-         '.mz-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:10px 0 18px}.mz-facts div{background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:12px;padding:9px 12px}'
-         '.mz-facts dt{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#4A3480)}.mz-facts dd{margin:2px 0 0;font-size:15px;line-height:1.4}'
-         '.mz-moods{list-style:none!important;padding:0!important;margin:8px 0 18px!important;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(88px,1fr))}.mz-moods li{margin:0!important;text-align:center;font-size:12.5px;color:var(--muted,#5C4E7E)}.mz-moods img{display:block;margin:0 auto 2px;width:76px;height:76px}'
-         '.mz-stk{list-style:none!important;padding:0!important;margin:8px 0 6px!important;display:flex;flex-wrap:wrap;gap:10px}.mz-stk li{margin:0!important}.mz-stk a{display:flex;flex-direction:column;align-items:center;gap:4px;width:140px;padding:8px;border:1px solid var(--line,#E7E0F2);border-radius:14px;background:var(--card,#fff);text-decoration:none;color:var(--ink);font-size:13px;text-align:center}.mz-stk img{width:120px;height:120px}.mz-stk-more{font-size:14px;margin:0 0 18px}'
-         '.mz-nav img{width:40px;height:40px}@media(max-width:520px){.mz-hero img{width:92px;height:92px}}</style>\n')
-for i, a in enumerate(ALL):
-    k, name, role, href, what, vibe, story, cheer, kind, slug = a
-    pr, pv = ("him", "his") if name in _HE else ("her", "her")
-    prv, nxt = ALL[i - 1], ALL[(i + 1) % len(ALL)]
-    sents = _re.split(r"(?<=[.!?])\s+", story)
-    paras = [" ".join(sents[j:j + 3]) for j in range(0, len(sents), 3)] if story else []
-    pf = _PF.get(name)
-    facts = ('<dl class="mz-facts">' + "".join('<div><dt>%s</dt><dd>%s</dd></div>' % (lab, _e(pf[key])) for lab, key in
-             (("Job", "job"), ("From", "from"), ("Personality", "style"), ("Health quirk", "health"))) + ('<div><dt>Medical condition</dt><dd>%s</dd></div>' % ((_e(pf["condition"]) + (' <a href="%s">Read more</a>' % pf["condition_url"] if pf.get("condition_url") else "")) if pf.get("condition") else "")) + '</dl>\n') if pf else ""
-    _PZ = [("happy", "Happy"), ("celebrate", "Celebrating"), ("wink", "Wink"), ("surprised", "Surprised"), ("thinking", "Thinking"), ("sad", "Sad"), ("angry", "Cross"), ("frustrated", "Frustrated")]
-    moods = ('<h2>Moods</h2>\n<ul class="mz-moods">' + "".join('<li><img src="/assets/mascots/poses/%s-%s.svg" alt="%s looking %s" width="84" height="84" loading="lazy"><span>%s</span></li>' % (k, pz, _e(name), lab.lower(), lab) for pz, lab in _PZ) + '</ul>\n') if _os.path.exists("assets/mascots/poses/%s-happy.svg" % k) else ""
-    stk = _SHOP.get(name, [])
-    stk = sorted(stk, key=lambda s: "-b3-" not in s[1])[:4]
-    stickers = ('<h2>Get %s sticker</h2>\n<ul class="mz-stk">' % ("his" if name in _HE else "her") + "".join('<li><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s sticker: %s" width="120" height="120" loading="lazy"><span>“%s”</span></a></li>' % (_e(s[4]), _e(s[1]), _e(name), _e(s[2]), _e(s[2])) for s in stk) + '</ul>\n<p class="mz-stk-more"><a href="/shop/">All stickers</a> · printed and shipped by Redbubble</p>\n') if stk else ""
-    b = ('<p class="lede">%s</p>\n' % _e(vibe) + facts + stickers + moods
-         + '<h2>%s story</h2>\n<div class="mz-story">%s</div>\n' % (("His" if pv == "his" else "Her"), "".join("<p>%s</p>" % _e(p) for p in paras))
-         + (('<details class="mz-vid"><summary>▶ Watch %s story (short video)</summary><video controls playsinline preload="none" poster="/assets/video/mascots/%s.jpg" width="360" height="640">'
-             '<source src="/assets/video/mascots/%s.mp4" type="video/mp4"></video></details>\n') % (pv, slug, slug) if _os.path.exists("assets/video/mascots/%s.mp4" % slug) else "")
-         + (('<h2>What %s says when you win</h2>\n<ul class="mz-cheer">' % ("he" if pr == "him" else "she")) + "".join("<li>“%s”</li>" % _e(c) for c in cheer[:6]) + "</ul>\n" if cheer else "")
-         + (('<p>Find %s in <a href="%s">%s</a>.</p>\n' % (pr, href, _e(role.replace(" mascot", "")))) if href else ""))
-    b += ('<nav class="mz-nav" aria-label="More mascots"><a href="/mascots/%s/"><img src="/assets/mascots/%s.svg" alt="" width="40" height="40" loading="lazy">← %s</a>'
-          '<a href="/mascots/">All mascots</a><a href="/mascots/%s/">%s → <img src="/assets/mascots/%s.svg" alt="" width="40" height="40" loading="lazy"></a></nav>\n'
-          % (prv[9], prv[0], _e(prv[1]), nxt[9], _e(nxt[1]), nxt[0])) + _PCSS
-    url = "/mascots/%s/" % slug
-    what1 = what[:1].upper() + what[1:]
-    page(url, "%s: %s | Malady Wise Mascots" % (name, what1[:60]),
-         "Meet %s, %s, the %s at Malady Wise. %s" % (name, what, role[:1].lower() + role[1:], vibe)[:160],
-         name, name, "About", [("Malady Wise", "/"), ("Mascots", "/mascots/"), (name, url)], b, [], [],
-         [("All mascots", "/mascots/")] + ([(role.replace(" mascot", ""), href)] if href else []), audience="Patient", about_type="WebPage")
-    _fix(url, '<div class="mz-hero"><img src="/assets/mascots/%s.svg" width="120" height="120" alt="%s, %s"><div><h1>%s</h1><p class="mz-role">%s</p></div></div>'
-         % (k, _e(name), _e(what), _e(name), _e(role)))
+_STUB = ('<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><title>Moved | Malady Wise</title>'
+         '<meta name="robots" content="noindex"><meta name="description" content="This page has moved. You are being redirected to its new address on Malady Wise.">'
+         '<link rel="canonical" href="https://maladywise.com/mascots/#%s">'
+         '<meta http-equiv="refresh" content="0;url=/mascots/#%s"></head>'
+         '<body><h1>This page has moved</h1><p>Continue to <a href="/mascots/#%s">%s on the mascots page</a>.</p></body></html>\n')
+for a in ALL:
+    d = "mascots/" + a[9]
+    _os.makedirs(d, exist_ok=True)
+    open(d + "/index.html", "w", encoding="utf-8").write(_STUB % (a[9], a[9], a[9], _e(a[1])))
+print("mascots: 1 page with %d cards, %d redirects" % (len(ALL), len(ALL)))
