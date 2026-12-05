@@ -5,7 +5,7 @@
    Storage: tq-stats, tq-day-YYYY-MM-DD (shell watches tq-day- for "done"). Medical only. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "3", OPEN = "2026-12-01";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "4", OPEN = "2026-12-01";
   var root = document.getElementById("tq");
   if (!document.querySelector("link[data-tq]")) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "tq.css?v=" + BUILD; l.setAttribute("data-tq", ""); document.head.appendChild(l); }
   root.innerHTML =
@@ -57,7 +57,65 @@
   };
   function moodMark(m) { var x = MOODS[m] || MOODS.queasy; return x[0]; }
   function moodWord(m) { return (MOODS[m] || MOODS.queasy)[1]; }
-  function art(i) { var a = C.art || (C.art_from && BANK[C.art_from] && BANK[C.art_from].art) || ["", ""]; return '<svg viewBox="0 0 120 120" aria-hidden="true">' + (a[i] || a[0] || "") + "</svg>"; }
+  // 5 Dec 2026: the sick drawing wore the same shut-eyed, contented face on every case. The mascots all
+  // use one idiom for a closed eye (a lower-lid bowl plus a lash line) and one for the mouth (a short
+  // quadratic curve), so both can be restyled here to match the case's mood. Drawings are shared between
+  // cases, so this runs per case at render time rather than being baked into the art.
+  var EYE_RE = /<path d="M([\d.]+) ([\d.]+) a([\d.]+) \3 0 0 0 ([\d.]+) 0z" fill="(#[0-9A-Fa-f]{6})"\/>\s*<path d="M([\d.]+) \2 h([\d.]+)" stroke="\5" stroke-width="([\d.]+)"[^>]*\/>/g;
+  var MOUTH_RE = /<path d="M([\d.]+) ([\d.]+)q([-\d.]+) ([-\d.]+) ([-\d.]+) 0" fill="none" stroke="(#[0-9A-Fa-f]{6})" stroke-width="([\d.]+)"[^>]*\/>/g;
+  function f(x) { return (Math.round(x * 10) / 10) + ""; }
+  var CAP = ' stroke-linecap="round" stroke-linejoin="round"';
+  function eyeFor(mood, cx, cy, r, ink, w) {
+    if (mood === "pain")
+      return '<path d="M' + f(cx - r) + " " + f(cy - r * .75) + " L" + f(cx) + " " + f(cy) + " L" + f(cx + r) + " " + f(cy - r * .75) +
+        '" fill="none" stroke="' + ink + '" stroke-width="' + f(w) + '"' + CAP + "/>" +
+        '<path d="M' + f(cx - r) + " " + f(cy + r * .75) + " L" + f(cx) + " " + f(cy) + " L" + f(cx + r) + " " + f(cy + r * .75) +
+        '" fill="none" stroke="' + ink + '" stroke-width="' + f(w) + '"' + CAP + "/>";
+    if (mood === "fever" || mood === "sweaty" || mood === "queasy")
+      return '<path d="M' + f(cx - r * .62) + " " + f(cy) + " a" + f(r * .62) + " " + f(r * .62) + " 0 0 0 " + f(r * 1.24) + ' 0z" fill="' + ink + '"/>' +
+        '<path d="M' + f(cx - r * 1.05) + " " + f(cy) + " h" + f(r * 2.1) + '" stroke="' + ink + '" stroke-width="' + f(w) + '" fill="none"' + CAP + "/>" +
+        '<path d="M' + f(cx - r) + " " + f(cy - r * 1.05) + "q" + f(r) + " " + f(-r * .55) + " " + f(r * 2) + ' 0" fill="none" stroke="' + ink + '" stroke-width="' + f(w * .7) + '"' + CAP + "/>";
+    if (mood === "agitated")
+      return '<circle cx="' + f(cx) + '" cy="' + f(cy - r * .1) + '" r="' + f(r * .95) + '" fill="#fff" stroke="' + ink + '" stroke-width="' + f(w * .55) + '"/>' +
+        '<circle cx="' + f(cx) + '" cy="' + f(cy - r * .1) + '" r="' + f(r * .4) + '" fill="' + ink + '"/>' +
+        '<path d="M' + f(cx - r) + " " + f(cy - r * 1.6) + " L" + f(cx + r) + " " + f(cy - r * 1.2) + '" stroke="' + ink + '" stroke-width="' + f(w * .7) + '" fill="none"' + CAP + "/>";
+    if (mood === "confused")
+      return '<path d="M' + f(cx + r * .1) + " " + f(cy - r * .35) + " a" + f(r * .35) + " " + f(r * .35) + " 0 1 1 " + f(-r * .35) + " " + f(r * .35) +
+        " a" + f(r * .8) + " " + f(r * .8) + " 0 1 1 " + f(r * 1.2) + " " + f(-r * .7) +
+        '" fill="none" stroke="' + ink + '" stroke-width="' + f(w * .78) + '"' + CAP + "/>";
+    return null;
+  }
+  function mouthFor(mood, x, y, span, ink, w) {
+    var a = Math.abs(span), q = a / 4;
+    if (mood === "pain")
+      return '<ellipse cx="' + f(x + span / 2) + '" cy="' + f(y + 1) + '" rx="' + f(a * .42) + '" ry="' + f(a * .34) + '" fill="' + ink + '"/>';
+    if (mood === "queasy" || mood === "fever" || mood === "sweaty")
+      return '<path d="M' + f(x) + " " + f(y) + "q" + f(q / 2) + " " + f(-q) + " " + f(q * 2) + " 0q" + f(q / 2) + " " + f(q) + " " + f(q * 2) +
+        ' 0" fill="none" stroke="' + ink + '" stroke-width="' + f(w) + '"' + CAP + "/>";
+    if (mood === "agitated")
+      return '<path d="M' + f(x) + " " + f(y) + " l" + f(q) + " " + f(-q * .6) + " l" + f(q) + " " + f(q * .6) + " l" + f(q) + " " + f(-q * .6) +
+        " l" + f(q) + " " + f(q * .6) + '" fill="none" stroke="' + ink + '" stroke-width="' + f(w) + '"' + CAP + "/>";
+    if (mood === "confused")
+      return '<path d="M' + f(x + a * .15) + " " + f(y) + "q" + f(a * .35) + " " + f(-a * .3) + " " + f(a * .7) + ' 0" fill="none" stroke="' + ink + '" stroke-width="' + f(w) + '"' + CAP + "/>";
+    return null;
+  }
+  function face(svg, mood) {
+    if (!mood || mood === "sleepy") return svg;
+    svg = svg.replace(EYE_RE, function (m, x0, cy, r, _w2, ink, _lx, _lw, sw) {
+      var out = eyeFor(mood, parseFloat(x0) + parseFloat(r), parseFloat(cy), parseFloat(r), ink, parseFloat(sw));
+      return out || m;
+    });
+    return svg.replace(MOUTH_RE, function (m, x, y, _dx, _dy, span, ink, w) {
+      var out = mouthFor(mood, parseFloat(x), parseFloat(y), parseFloat(span), ink, parseFloat(w));
+      return out || m;
+    });
+  }
+  function art(i) {
+    var a = C.art || (C.art_from && BANK[C.art_from] && BANK[C.art_from].art) || ["", ""];
+    var svg = a[i] || a[0] || "";
+    if (i === 0) svg = face(svg, C.mood);
+    return '<svg viewBox="0 0 120 120" aria-hidden="true">' + svg + "</svg>";
+  }
 
   function render() {
     var solved = st.done && st.win;
