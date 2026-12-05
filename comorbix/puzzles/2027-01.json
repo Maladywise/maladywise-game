@@ -206,6 +206,108 @@
  {
   "date": "2027-01-05",
   "number": 81,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Causes of a red eye",
+    "words": [
+     "CONJUNCTIVITIS",
+     "UVEITIS",
+     "SCLERITIS",
+     "SUBCONJUNCTIVAL HAEMORRHAGE"
+    ],
+    "info": "Pain and light sensitivity point away from simple conjunctivitis. A subconjunctival haemorrhage looks dramatic and is harmless.",
+    "level": 1
+   },
+   {
+    "label": "Eye drops, by job",
+    "words": [
+     "LUBRICANT",
+     "ANTIBIOTIC",
+     "STEROID",
+     "DILATING"
+    ],
+    "info": "Steroid drops need an eye specialist: used on the wrong eye they can worsen a herpes ulcer or raise the pressure.",
+    "level": 2
+   },
+   {
+    "label": "Visual field defects",
+    "words": [
+     "HEMIANOPIA",
+     "QUADRANTANOPIA",
+     "SCOTOMA",
+     "TUNNEL VISION"
+    ],
+    "info": "Where the field is lost tells you where the problem is, from the retina to the back of the brain.",
+    "level": 3
+   },
+   {
+    "label": "___ vision",
+    "words": [
+     "DOUBLE",
+     "TUNNEL",
+     "NIGHT",
+     "COLOUR"
+    ],
+    "info": "Double vision, tunnel vision, night vision, colour vision. Sudden double vision is never something to sleep on.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-06",
+  "number": 82,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Types of headache",
+    "words": [
+     "MIGRAINE",
+     "TENSION",
+     "CLUSTER",
+     "SINUS"
+    ],
+    "info": "Cluster headache is the one that wakes you at the same time each night, with a red watering eye.",
+    "level": 1
+   },
+   {
+    "label": "Common migraine triggers",
+    "words": [
+     "SKIPPED MEALS",
+     "RED WINE",
+     "POOR SLEEP",
+     "BRIGHT LIGHT"
+    ],
+    "info": "Triggers usually stack: one alone is often fine, three together is a migraine.",
+    "level": 2
+   },
+   {
+    "label": "Headache red flags",
+    "words": [
+     "THUNDERCLAP",
+     "FEVER",
+     "NEW AFTER 50",
+     "WAKES FROM SLEEP"
+    ],
+    "info": "Thunderclap means worst-ever pain peaking within a minute. That is a scan today, not a wait and see.",
+    "level": 3
+   },
+   {
+    "label": "Can cause medication-overuse headache",
+    "words": [
+     "CODEINE",
+     "TRIPTANS",
+     "IBUPROFEN",
+     "PARACETAMOL"
+    ],
+    "info": "Taking painkillers on more than 10 to 15 days a month can keep the headache going. Codeine is the worst offender.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "number": 83,
   "difficulty": "Hard",
   "groups": [
    {
@@ -270,108 +372,6 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2027-01-06",
-  "number": 82,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Causes of a red eye",
-    "words": [
-     "CONJUNCTIVITIS",
-     "UVEITIS",
-     "SCLERITIS",
-     "SUBCONJUNCTIVAL HAEMORRHAGE"
-    ],
-    "info": "Pain and light sensitivity point away from simple conjunctivitis. A subconjunctival haemorrhage looks dramatic and is harmless.",
-    "level": 1
-   },
-   {
-    "label": "Eye drops, by job",
-    "words": [
-     "LUBRICANT",
-     "ANTIBIOTIC",
-     "STEROID",
-     "DILATING"
-    ],
-    "info": "Steroid drops need an eye specialist: used on the wrong eye they can worsen a herpes ulcer or raise the pressure.",
-    "level": 2
-   },
-   {
-    "label": "Visual field defects",
-    "words": [
-     "HEMIANOPIA",
-     "QUADRANTANOPIA",
-     "SCOTOMA",
-     "TUNNEL VISION"
-    ],
-    "info": "Where the field is lost tells you where the problem is, from the retina to the back of the brain.",
-    "level": 3
-   },
-   {
-    "label": "___ vision",
-    "words": [
-     "DOUBLE",
-     "TUNNEL",
-     "NIGHT",
-     "COLOUR"
-    ],
-    "info": "Double vision, tunnel vision, night vision, colour vision. Sudden double vision is never something to sleep on.",
-    "level": 4
-   }
-  ]
- },
- {
-  "date": "2027-01-07",
-  "number": 83,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Types of headache",
-    "words": [
-     "MIGRAINE",
-     "TENSION",
-     "CLUSTER",
-     "SINUS"
-    ],
-    "info": "Cluster headache is the one that wakes you at the same time each night, with a red watering eye.",
-    "level": 1
-   },
-   {
-    "label": "Common migraine triggers",
-    "words": [
-     "SKIPPED MEALS",
-     "RED WINE",
-     "POOR SLEEP",
-     "BRIGHT LIGHT"
-    ],
-    "info": "Triggers usually stack: one alone is often fine, three together is a migraine.",
-    "level": 2
-   },
-   {
-    "label": "Headache red flags",
-    "words": [
-     "THUNDERCLAP",
-     "FEVER",
-     "NEW AFTER 50",
-     "WAKES FROM SLEEP"
-    ],
-    "info": "Thunderclap means worst-ever pain peaking within a minute. That is a scan today, not a wait and see.",
-    "level": 3
-   },
-   {
-    "label": "Can cause medication-overuse headache",
-    "words": [
-     "CODEINE",
-     "TRIPTANS",
-     "IBUPROFEN",
-     "PARACETAMOL"
-    ],
-    "info": "Taking painkillers on more than 10 to 15 days a month can keep the headache going. Codeine is the worst offender.",
-    "level": 4
-   }
-  ]
  },
  {
   "date": "2027-01-08",
@@ -580,6 +580,108 @@
  {
   "date": "2027-01-12",
   "number": 88,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Signs of anaemia",
+    "words": [
+     "PALLOR",
+     "FATIGUE",
+     "BREATHLESSNESS",
+     "PALPITATIONS"
+    ],
+    "info": "Pallor shows best in the conjunctiva and the palm creases, and is unreliable until the haemoglobin is well down.",
+    "level": 1
+   },
+   {
+    "label": "Causes of iron deficiency",
+    "words": [
+     "HEAVY PERIODS",
+     "COELIAC DISEASE",
+     "BOWEL CANCER",
+     "POOR DIET"
+    ],
+    "info": "In a man or a postmenopausal woman, iron deficiency means looking at the bowel until proven otherwise.",
+    "level": 2
+   },
+   {
+    "label": "Iron studies",
+    "words": [
+     "FERRITIN",
+     "TRANSFERRIN",
+     "SATURATION",
+     "SERUM IRON"
+    ],
+    "info": "Ferritin is the store, but it rises with any inflammation, so a normal ferritin doesn't rule out deficiency.",
+    "level": 3
+   },
+   {
+    "label": "Foods rich in iron",
+    "words": [
+     "RED MEAT",
+     "LENTILS",
+     "SPINACH",
+     "TOFU"
+    ],
+    "info": "Iron from plants absorbs less well. Vitamin C with the meal helps; tea and coffee with the meal hinder.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "number": 89,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Sun safety, the Australian way",
+    "words": [
+     "SLIP",
+     "SLOP",
+     "SLAP",
+     "SEEK"
+    ],
+    "info": "Slip on a shirt, slop on sunscreen, slap on a hat, seek shade, slide on sunglasses. The campaign began in 1981.",
+    "level": 1
+   },
+   {
+    "label": "Types of skin cancer",
+    "words": [
+     "BCC",
+     "SCC",
+     "MELANOMA",
+     "MERKEL CELL"
+    ],
+    "info": "BCC is the commonest and rarely spreads. Merkel cell is rare and aggressive, and more common in older, sun-damaged skin.",
+    "level": 2
+   },
+   {
+    "label": "The ABCD of melanoma",
+    "words": [
+     "ASYMMETRY",
+     "BORDER",
+     "COLOUR",
+     "DIAMETER"
+    ],
+    "info": "E is for evolving, and is the most useful of the lot: a spot that has changed deserves a look.",
+    "level": 3
+   },
+   {
+    "label": "___ spot",
+    "words": [
+     "LIVER",
+     "BLIND",
+     "SUN",
+     "BEAUTY"
+    ],
+    "info": "Liver spot, blind spot, sun spot, beauty spot. Only one of them has anything to do with the liver, and it doesn't.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "number": 90,
   "difficulty": "Hard",
   "groups": [
    {
@@ -644,108 +746,6 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2027-01-13",
-  "number": 89,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Signs of anaemia",
-    "words": [
-     "PALLOR",
-     "FATIGUE",
-     "BREATHLESSNESS",
-     "PALPITATIONS"
-    ],
-    "info": "Pallor shows best in the conjunctiva and the palm creases, and is unreliable until the haemoglobin is well down.",
-    "level": 1
-   },
-   {
-    "label": "Causes of iron deficiency",
-    "words": [
-     "HEAVY PERIODS",
-     "COELIAC DISEASE",
-     "BOWEL CANCER",
-     "POOR DIET"
-    ],
-    "info": "In a man or a postmenopausal woman, iron deficiency means looking at the bowel until proven otherwise.",
-    "level": 2
-   },
-   {
-    "label": "Iron studies",
-    "words": [
-     "FERRITIN",
-     "TRANSFERRIN",
-     "SATURATION",
-     "SERUM IRON"
-    ],
-    "info": "Ferritin is the store, but it rises with any inflammation, so a normal ferritin doesn't rule out deficiency.",
-    "level": 3
-   },
-   {
-    "label": "Foods rich in iron",
-    "words": [
-     "RED MEAT",
-     "LENTILS",
-     "SPINACH",
-     "TOFU"
-    ],
-    "info": "Iron from plants absorbs less well. Vitamin C with the meal helps; tea and coffee with the meal hinder.",
-    "level": 4
-   }
-  ]
- },
- {
-  "date": "2027-01-14",
-  "number": 90,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Sun safety, the Australian way",
-    "words": [
-     "SLIP",
-     "SLOP",
-     "SLAP",
-     "SEEK"
-    ],
-    "info": "Slip on a shirt, slop on sunscreen, slap on a hat, seek shade, slide on sunglasses. The campaign began in 1981.",
-    "level": 1
-   },
-   {
-    "label": "Types of skin cancer",
-    "words": [
-     "BCC",
-     "SCC",
-     "MELANOMA",
-     "MERKEL CELL"
-    ],
-    "info": "BCC is the commonest and rarely spreads. Merkel cell is rare and aggressive, and more common in older, sun-damaged skin.",
-    "level": 2
-   },
-   {
-    "label": "The ABCD of melanoma",
-    "words": [
-     "ASYMMETRY",
-     "BORDER",
-     "COLOUR",
-     "DIAMETER"
-    ],
-    "info": "E is for evolving, and is the most useful of the lot: a spot that has changed deserves a look.",
-    "level": 3
-   },
-   {
-    "label": "___ spot",
-    "words": [
-     "LIVER",
-     "BLIND",
-     "SUN",
-     "BEAUTY"
-    ],
-    "info": "Liver spot, blind spot, sun spot, beauty spot. Only one of them has anything to do with the liver, and it doesn't.",
-    "level": 4
-   }
-  ]
  },
  {
   "date": "2027-01-15",
@@ -954,6 +954,108 @@
  {
   "date": "2027-01-19",
   "number": 95,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Hormones from the pituitary",
+    "words": [
+     "ACTH",
+     "FSH",
+     "LH",
+     "PROLACTIN"
+    ],
+    "info": "The pituitary is the size of a pea and runs the thyroid, adrenals, ovaries, testes, growth and breast milk.",
+    "level": 1
+   },
+   {
+    "label": "Signs of an overactive thyroid",
+    "words": [
+     "WEIGHT LOSS",
+     "TREMOR",
+     "HEAT INTOLERANCE",
+     "FAST PULSE"
+    ],
+    "info": "In older people it can be quiet: sometimes the only sign is new atrial fibrillation.",
+    "level": 2
+   },
+   {
+    "label": "Signs of an underactive thyroid",
+    "words": [
+     "TIREDNESS",
+     "WEIGHT GAIN",
+     "CONSTIPATION",
+     "DRY SKIN"
+    ],
+    "info": "Common and easily missed, because every symptom on its own is something most of us feel some weeks.",
+    "level": 3
+   },
+   {
+    "label": "Thyroid tests",
+    "words": [
+     "TSH",
+     "FREE T4",
+     "ANTIBODIES",
+     "ULTRASOUND"
+    ],
+    "info": "TSH comes first and moves in the opposite direction to the thyroid: high TSH means an underactive gland.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "number": 96,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Stages of sleep",
+    "words": [
+     "N1",
+     "N2",
+     "N3",
+     "REM"
+    ],
+    "info": "N3 is deep sleep, most of it in the first half of the night. REM dominates the early hours, which is why dreams come before dawn.",
+    "level": 1
+   },
+   {
+    "label": "Sleep hygiene advice",
+    "words": [
+     "NO SCREENS",
+     "SAME BEDTIME",
+     "COOL ROOM",
+     "NO LATE COFFEE"
+    ],
+    "info": "Caffeine has a half-life of about 5 hours, so an afternoon coffee is still working at bedtime.",
+    "level": 2
+   },
+   {
+    "label": "Recorded in a sleep study",
+    "words": [
+     "BRAIN WAVES",
+     "EYE MOVEMENT",
+     "OXYGEN",
+     "LEG MOVEMENT"
+    ],
+    "info": "A full polysomnogram records all of these plus airflow, effort, heart rhythm and snoring.",
+    "level": 3
+   },
+   {
+    "label": "___ apnoea",
+    "words": [
+     "OBSTRUCTIVE",
+     "CENTRAL",
+     "MIXED",
+     "SLEEP"
+    ],
+    "info": "Obstructive: the airway collapses. Central: the brain stops sending the signal. Mixed is both.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "number": 97,
   "difficulty": "Hard",
   "groups": [
    {
@@ -1018,108 +1120,6 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2027-01-20",
-  "number": 96,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Hormones from the pituitary",
-    "words": [
-     "ACTH",
-     "FSH",
-     "LH",
-     "PROLACTIN"
-    ],
-    "info": "The pituitary is the size of a pea and runs the thyroid, adrenals, ovaries, testes, growth and breast milk.",
-    "level": 1
-   },
-   {
-    "label": "Signs of an overactive thyroid",
-    "words": [
-     "WEIGHT LOSS",
-     "TREMOR",
-     "HEAT INTOLERANCE",
-     "FAST PULSE"
-    ],
-    "info": "In older people it can be quiet: sometimes the only sign is new atrial fibrillation.",
-    "level": 2
-   },
-   {
-    "label": "Signs of an underactive thyroid",
-    "words": [
-     "TIREDNESS",
-     "WEIGHT GAIN",
-     "CONSTIPATION",
-     "DRY SKIN"
-    ],
-    "info": "Common and easily missed, because every symptom on its own is something most of us feel some weeks.",
-    "level": 3
-   },
-   {
-    "label": "Thyroid tests",
-    "words": [
-     "TSH",
-     "FREE T4",
-     "ANTIBODIES",
-     "ULTRASOUND"
-    ],
-    "info": "TSH comes first and moves in the opposite direction to the thyroid: high TSH means an underactive gland.",
-    "level": 4
-   }
-  ]
- },
- {
-  "date": "2027-01-21",
-  "number": 97,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Stages of sleep",
-    "words": [
-     "N1",
-     "N2",
-     "N3",
-     "REM"
-    ],
-    "info": "N3 is deep sleep, most of it in the first half of the night. REM dominates the early hours, which is why dreams come before dawn.",
-    "level": 1
-   },
-   {
-    "label": "Sleep hygiene advice",
-    "words": [
-     "NO SCREENS",
-     "SAME BEDTIME",
-     "COOL ROOM",
-     "NO LATE COFFEE"
-    ],
-    "info": "Caffeine has a half-life of about 5 hours, so an afternoon coffee is still working at bedtime.",
-    "level": 2
-   },
-   {
-    "label": "Recorded in a sleep study",
-    "words": [
-     "BRAIN WAVES",
-     "EYE MOVEMENT",
-     "OXYGEN",
-     "LEG MOVEMENT"
-    ],
-    "info": "A full polysomnogram records all of these plus airflow, effort, heart rhythm and snoring.",
-    "level": 3
-   },
-   {
-    "label": "___ apnoea",
-    "words": [
-     "OBSTRUCTIVE",
-     "CENTRAL",
-     "MIXED",
-     "SLEEP"
-    ],
-    "info": "Obstructive: the airway collapses. Central: the brain stops sending the signal. Mixed is both.",
-    "level": 4
-   }
-  ]
  },
  {
   "date": "2027-01-22",
@@ -1328,6 +1328,108 @@
  {
   "date": "2027-01-26",
   "number": 102,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Parts of the kidney",
+    "words": [
+     "CORTEX",
+     "MEDULLA",
+     "PELVIS",
+     "CALYX"
+    ],
+    "info": "Each kidney holds about a million nephrons, and you can lose most of them before blood tests change.",
+    "level": 1
+   },
+   {
+    "label": "Signs of kidney failure",
+    "words": [
+     "SWELLING",
+     "FATIGUE",
+     "NAUSEA",
+     "PASSING LESS URINE"
+    ],
+    "info": "Early kidney disease has no symptoms at all, which is why it's found on a blood or urine test.",
+    "level": 2
+   },
+   {
+    "label": "Kidney tests",
+    "words": [
+     "CREATININE",
+     "EGFR",
+     "ACR",
+     "ULTRASOUND"
+    ],
+    "info": "ACR is the albumin to creatinine ratio in urine: protein leaking into the urine is an early warning.",
+    "level": 3
+   },
+   {
+    "label": "Kinds of dialysis",
+    "words": [
+     "HAEMODIALYSIS",
+     "PERITONEAL",
+     "HAEMOFILTRATION",
+     "HOME DIALYSIS"
+    ],
+    "info": "Peritoneal dialysis uses the lining of the abdomen as the filter, and can be done overnight at home.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "number": 103,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Parts of the ear",
+    "words": [
+     "PINNA",
+     "EARDRUM",
+     "OSSICLES",
+     "COCHLEA"
+    ],
+    "info": "The three ossicles, malleus, incus and stapes, are the smallest bones in the body. The stapes is about 3 mm.",
+    "level": 1
+   },
+   {
+    "label": "Causes of ear pain",
+    "words": [
+     "OTITIS MEDIA",
+     "OTITIS EXTERNA",
+     "JAW JOINT",
+     "REFERRED FROM THROAT"
+    ],
+    "info": "An ear that hurts when you tug the lobe is usually outer ear. A normal-looking ear points to the jaw joint or throat.",
+    "level": 2
+   },
+   {
+    "label": "Damages hearing",
+    "words": [
+     "LOUD MUSIC",
+     "POWER TOOLS",
+     "GENTAMICIN",
+     "AGE"
+    ],
+    "info": "Noise damage is painless, permanent and preventable. Gentamicin also harms balance, not just hearing.",
+    "level": 3
+   },
+   {
+    "label": "___ drum",
+    "words": [
+     "EAR",
+     "KETTLE",
+     "STEEL",
+     "OIL"
+    ],
+    "info": "Eardrum, kettle drum, steel drum, oil drum. One of them heals itself within weeks of a perforation.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "number": 104,
   "difficulty": "Hard",
   "groups": [
    {
@@ -1392,108 +1494,6 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2027-01-27",
-  "number": 103,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Parts of the kidney",
-    "words": [
-     "CORTEX",
-     "MEDULLA",
-     "PELVIS",
-     "CALYX"
-    ],
-    "info": "Each kidney holds about a million nephrons, and you can lose most of them before blood tests change.",
-    "level": 1
-   },
-   {
-    "label": "Signs of kidney failure",
-    "words": [
-     "SWELLING",
-     "FATIGUE",
-     "NAUSEA",
-     "PASSING LESS URINE"
-    ],
-    "info": "Early kidney disease has no symptoms at all, which is why it's found on a blood or urine test.",
-    "level": 2
-   },
-   {
-    "label": "Kidney tests",
-    "words": [
-     "CREATININE",
-     "EGFR",
-     "ACR",
-     "ULTRASOUND"
-    ],
-    "info": "ACR is the albumin to creatinine ratio in urine: protein leaking into the urine is an early warning.",
-    "level": 3
-   },
-   {
-    "label": "Kinds of dialysis",
-    "words": [
-     "HAEMODIALYSIS",
-     "PERITONEAL",
-     "HAEMOFILTRATION",
-     "HOME DIALYSIS"
-    ],
-    "info": "Peritoneal dialysis uses the lining of the abdomen as the filter, and can be done overnight at home.",
-    "level": 4
-   }
-  ]
- },
- {
-  "date": "2027-01-28",
-  "number": 104,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Parts of the ear",
-    "words": [
-     "PINNA",
-     "EARDRUM",
-     "OSSICLES",
-     "COCHLEA"
-    ],
-    "info": "The three ossicles, malleus, incus and stapes, are the smallest bones in the body. The stapes is about 3 mm.",
-    "level": 1
-   },
-   {
-    "label": "Causes of ear pain",
-    "words": [
-     "OTITIS MEDIA",
-     "OTITIS EXTERNA",
-     "JAW JOINT",
-     "REFERRED FROM THROAT"
-    ],
-    "info": "An ear that hurts when you tug the lobe is usually outer ear. A normal-looking ear points to the jaw joint or throat.",
-    "level": 2
-   },
-   {
-    "label": "Damages hearing",
-    "words": [
-     "LOUD MUSIC",
-     "POWER TOOLS",
-     "GENTAMICIN",
-     "AGE"
-    ],
-    "info": "Noise damage is painless, permanent and preventable. Gentamicin also harms balance, not just hearing.",
-    "level": 3
-   },
-   {
-    "label": "___ drum",
-    "words": [
-     "EAR",
-     "KETTLE",
-     "STEEL",
-     "OIL"
-    ],
-    "info": "Eardrum, kettle drum, steel drum, oil drum. One of them heals itself within weeks of a perforation.",
-    "level": 4
-   }
-  ]
  },
  {
   "date": "2027-01-29",

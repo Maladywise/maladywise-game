@@ -128,23 +128,6 @@
  {
   "date": "2026-12-10",
   "number": 55,
-  "difficulty": "Medium",
-  "chain": [
-   "INSULIN",
-   "RESISTANCE",
-   "BAND",
-   "WAGON",
-   "WHEEL",
-   "CHAIR",
-   "LIFT",
-   "OFF",
-   "LABEL"
-  ],
-  "long": true
- },
- {
-  "date": "2026-12-11",
-  "number": 56,
   "difficulty": "Hard",
   "chain": [
    "OXYGEN",
@@ -156,8 +139,8 @@
   ]
  },
  {
-  "date": "2026-12-12",
-  "number": 57,
+  "date": "2026-12-11",
+  "number": 56,
   "difficulty": "Hard",
   "chain": [
    "PUBLIC",
@@ -172,6 +155,23 @@
     "CENTER"
    ]
   }
+ },
+ {
+  "date": "2026-12-12",
+  "number": 57,
+  "difficulty": "Medium",
+  "chain": [
+   "INSULIN",
+   "RESISTANCE",
+   "BAND",
+   "WAGON",
+   "WHEEL",
+   "CHAIR",
+   "LIFT",
+   "OFF",
+   "LABEL"
+  ],
+  "long": true
  },
  {
   "date": "2026-12-13",
@@ -228,6 +228,32 @@
  {
   "date": "2026-12-17",
   "number": 62,
+  "difficulty": "Hard",
+  "chain": [
+   "CULTURAL",
+   "SAFETY",
+   "PIN",
+   "CUSHION",
+   "COVER",
+   "STORY"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "number": 63,
+  "difficulty": "Hard",
+  "chain": [
+   "CHRISTMAS",
+   "ISLAND",
+   "HOPPING",
+   "MAD",
+   "COW",
+   "PAT"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "number": 64,
   "difficulty": "Medium",
   "chain": [
    "FLIGHT",
@@ -241,32 +267,6 @@
    "DOG"
   ],
   "long": true
- },
- {
-  "date": "2026-12-18",
-  "number": 63,
-  "difficulty": "Hard",
-  "chain": [
-   "CULTURAL",
-   "SAFETY",
-   "PIN",
-   "CUSHION",
-   "COVER",
-   "STORY"
-  ]
- },
- {
-  "date": "2026-12-19",
-  "number": 64,
-  "difficulty": "Hard",
-  "chain": [
-   "CHRISTMAS",
-   "ISLAND",
-   "HOPPING",
-   "MAD",
-   "COW",
-   "PAT"
-  ]
  },
  {
   "date": "2026-12-20",
@@ -323,6 +323,32 @@
  {
   "date": "2026-12-24",
   "number": 69,
+  "difficulty": "Hard",
+  "chain": [
+   "CHRISTMAS",
+   "DAY",
+   "NURSE",
+   "CALL",
+   "BELL",
+   "TOWER"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "number": 70,
+  "difficulty": "Hard",
+  "chain": [
+   "HOT",
+   "PINK",
+   "EYE",
+   "SHADOW",
+   "BOXING",
+   "DAY"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "number": 71,
   "difficulty": "Medium",
   "chain": [
    "FATHER",
@@ -336,32 +362,6 @@
    "CALL"
   ],
   "long": true
- },
- {
-  "date": "2026-12-25",
-  "number": 70,
-  "difficulty": "Hard",
-  "chain": [
-   "CHRISTMAS",
-   "DAY",
-   "NURSE",
-   "CALL",
-   "BELL",
-   "TOWER"
-  ]
- },
- {
-  "date": "2026-12-26",
-  "number": 71,
-  "difficulty": "Hard",
-  "chain": [
-   "HOT",
-   "PINK",
-   "EYE",
-   "SHADOW",
-   "BOXING",
-   "DAY"
-  ]
  },
  {
   "date": "2026-12-27",
@@ -418,18 +418,14 @@
  {
   "date": "2026-12-31",
   "number": 76,
-  "difficulty": "Medium",
+  "difficulty": "Hard",
   "chain": [
-   "NEW",
-   "YEAR",
-   "BOOK",
-   "WORM",
-   "HOLE",
-   "PUNCH",
+   "FIRST",
+   "AID",
+   "KIT",
    "BAG",
    "PIPE",
    "DREAM"
-  ],
-  "long": true
+  ]
  }
 ]

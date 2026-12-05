@@ -1,7 +1,7 @@
 /* Linkase: six-word chain, first and last shown. Each word pairs with the next.
    Guess the hidden words from either end. Wrong guess = one more letter shown, one strike.
    Puzzles in puzzles/YYYY-MM.json: {date, number, difficulty, chain[6], alt?{WORD:[...]}, long?}.
-   Long Linkase (every Thursday): chain[9] with 7 hidden words, 7 strikes, flagged "long": true. */
+   Long Linkase (every Saturday): chain[9] with 7 hidden words, 7 strikes, flagged "long": true. */
 (function () {
   "use strict";
   var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "12", MAXM = 5;

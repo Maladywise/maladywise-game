@@ -1,4 +1,4 @@
-# Comorbix January 2027. Groups listed easiest first; Tuesdays are Super Comorbix (5 groups of 5).
+# Comorbix January 2027. Groups listed easiest first; Thursdays are Super Comorbix (5 groups of 5).
 def G(label, words, info): return {"label": label, "words": words, "info": info}
 
 DAYS = {

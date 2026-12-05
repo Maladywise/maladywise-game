@@ -376,6 +376,108 @@
  {
   "date": "2026-12-08",
   "number": 53,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Four principles of biomedical ethics",
+    "level": 1,
+    "words": [
+     "AUTONOMY",
+     "BENEFICENCE",
+     "NON-MALEFICENCE",
+     "JUSTICE"
+    ],
+    "info": "Beauchamp and Childress, 1979: autonomy, beneficence, non-maleficence, justice."
+   },
+   {
+    "label": "Observational study designs",
+    "level": 2,
+    "words": [
+     "COHORT",
+     "CASE-CONTROL",
+     "CROSS-SECTIONAL",
+     "ECOLOGICAL"
+    ],
+    "info": "Cohort follows people forward; case-control looks back; cross-sectional is a snapshot; ecological compares groups, not people."
+   },
+   {
+    "label": "Randomised trial designs",
+    "level": 3,
+    "words": [
+     "PARALLEL",
+     "CROSSOVER",
+     "FACTORIAL",
+     "CLUSTER"
+    ],
+    "info": "Crossover: everyone gets both treatments in turn. Factorial: tests two treatments at once. Cluster: randomises groups like practices."
+   },
+   {
+    "label": "Start with a Greek letter",
+    "level": 4,
+    "words": [
+     "PSITTACOSIS",
+     "CHICKENPOX",
+     "RHODOPSIN",
+     "TAUOPATHY"
+    ],
+    "info": "PSI-ttacosis, CHI-ckenpox, RHO-dopsin, TAU-opathy."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "number": 54,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Discoveries that won in Stockholm",
+    "level": 1,
+    "words": [
+     "H. PYLORI",
+     "PRIONS",
+     "HIV",
+     "TELOMERASE"
+    ],
+    "info": "Nobel Medicine prizes: H. pylori (2005, Marshall and Warren, Perth), prions (1997), HIV (2008), telomerase (2009)."
+   },
+   {
+    "label": "Peace Prize winners in health",
+    "level": 2,
+    "words": [
+     "MSF",
+     "SCHWEITZER",
+     "MUKWEGE",
+     "RED CROSS"
+    ],
+    "info": "MSF (1999), Albert Schweitzer (1952), Denis Mukwege (2018), Red Cross (three times)."
+   },
+   {
+    "label": "Chemistry breakthroughs with a health link",
+    "level": 3,
+    "words": [
+     "CRISPR",
+     "PCR",
+     "GFP",
+     "PHAGE DISPLAY"
+    ],
+    "info": "All won the Chemistry Nobel: CRISPR 2020, PCR 1993, GFP 2008, phage display 2018."
+   },
+   {
+    "label": "Homophones of award words",
+    "level": 4,
+    "words": [
+     "MEDDLE",
+     "PIECE",
+     "PRIES",
+     "GOALED"
+    ],
+    "info": "MEDDLE = medal, PIECE = peace, PRIES = prize, GOALED = gold."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "number": 55,
   "difficulty": "Hard",
   "groups": [
    {
@@ -440,108 +542,6 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2026-12-09",
-  "number": 54,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Four principles of biomedical ethics",
-    "level": 1,
-    "words": [
-     "AUTONOMY",
-     "BENEFICENCE",
-     "NON-MALEFICENCE",
-     "JUSTICE"
-    ],
-    "info": "Beauchamp and Childress, 1979: autonomy, beneficence, non-maleficence, justice."
-   },
-   {
-    "label": "Observational study designs",
-    "level": 2,
-    "words": [
-     "COHORT",
-     "CASE-CONTROL",
-     "CROSS-SECTIONAL",
-     "ECOLOGICAL"
-    ],
-    "info": "Cohort follows people forward; case-control looks back; cross-sectional is a snapshot; ecological compares groups, not people."
-   },
-   {
-    "label": "Randomised trial designs",
-    "level": 3,
-    "words": [
-     "PARALLEL",
-     "CROSSOVER",
-     "FACTORIAL",
-     "CLUSTER"
-    ],
-    "info": "Crossover: everyone gets both treatments in turn. Factorial: tests two treatments at once. Cluster: randomises groups like practices."
-   },
-   {
-    "label": "Start with a Greek letter",
-    "level": 4,
-    "words": [
-     "PSITTACOSIS",
-     "CHICKENPOX",
-     "RHODOPSIN",
-     "TAUOPATHY"
-    ],
-    "info": "PSI-ttacosis, CHI-ckenpox, RHO-dopsin, TAU-opathy."
-   }
-  ]
- },
- {
-  "date": "2026-12-10",
-  "number": 55,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Discoveries that won in Stockholm",
-    "level": 1,
-    "words": [
-     "H. PYLORI",
-     "PRIONS",
-     "HIV",
-     "TELOMERASE"
-    ],
-    "info": "Nobel Medicine prizes: H. pylori (2005, Marshall and Warren, Perth), prions (1997), HIV (2008), telomerase (2009)."
-   },
-   {
-    "label": "Peace Prize winners in health",
-    "level": 2,
-    "words": [
-     "MSF",
-     "SCHWEITZER",
-     "MUKWEGE",
-     "RED CROSS"
-    ],
-    "info": "MSF (1999), Albert Schweitzer (1952), Denis Mukwege (2018), Red Cross (three times)."
-   },
-   {
-    "label": "Chemistry breakthroughs with a health link",
-    "level": 3,
-    "words": [
-     "CRISPR",
-     "PCR",
-     "GFP",
-     "PHAGE DISPLAY"
-    ],
-    "info": "All won the Chemistry Nobel: CRISPR 2020, PCR 1993, GFP 2008, phage display 2018."
-   },
-   {
-    "label": "Homophones of award words",
-    "level": 4,
-    "words": [
-     "MEDDLE",
-     "PIECE",
-     "PRIES",
-     "GOALED"
-    ],
-    "info": "MEDDLE = medal, PIECE = peace, PRIES = prize, GOALED = gold."
-   }
-  ]
  },
  {
   "date": "2026-12-11",
@@ -750,6 +750,108 @@
  {
   "date": "2026-12-15",
   "number": 60,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Hearing tests",
+    "level": 1,
+    "words": [
+     "WEBER",
+     "RINNE",
+     "AUDIOGRAM",
+     "TYMPANOMETRY"
+    ],
+    "info": "Weber and Rinne use a 512 Hz tuning fork to tell conductive from sensorineural loss."
+   },
+   {
+    "label": "Causes of hearing loss",
+    "level": 2,
+    "words": [
+     "OTOSCLEROSIS",
+     "PRESBYCUSIS",
+     "MENIERE",
+     "NOISE"
+    ],
+    "info": "Presbycusis: age-related, high pitches first. Otosclerosis: stapes fixes in place."
+   },
+   {
+    "label": "Composers who lost their hearing",
+    "level": 3,
+    "words": [
+     "BEETHOVEN",
+     "SMETANA",
+     "FAURE",
+     "VAUGHAN WILLIAMS"
+    ],
+    "info": "Beethoven, Smetana, Fauré and Vaughan Williams all kept composing after losing hearing."
+   },
+   {
+    "label": "-phobias that are symptoms, not fears",
+    "words": [
+     "PHONOPHOBIA",
+     "PHOTOPHOBIA",
+     "OSMOPHOBIA",
+     "HYDROPHOBIA"
+    ],
+    "level": 4,
+    "info": "Phonophobia (sound) and photophobia (light) in migraine; osmophobia (smell); hydrophobia in rabies."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "number": 61,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Aviation pioneers",
+    "level": 1,
+    "words": [
+     "EARHART",
+     "WRIGHT",
+     "BLERIOT",
+     "COLEMAN"
+    ],
+    "info": "Amelia Earhart, the Wright brothers, Louis Blériot, Bessie Coleman (first Black woman pilot)."
+   },
+   {
+    "label": "Flying Doctor pioneers",
+    "level": 2,
+    "words": [
+     "FLYNN",
+     "TRAEGER",
+     "AFFLECK",
+     "WELCH"
+    ],
+    "info": "Royal Flying Doctor Service, 1928: John Flynn's idea, Alfred Traeger's pedal radio, Arthur Affleck flew, Dr Kenyon St Vincent Welch was first doctor."
+   },
+   {
+    "label": "Gas laws",
+    "level": 3,
+    "words": [
+     "BOYLE",
+     "DALTON",
+     "HENRY",
+     "CHARLES"
+    ],
+    "info": "Boyle (pressure-volume), Dalton (partial pressures), Henry (gas dissolving: the bends), Charles (volume-temperature)."
+   },
+   {
+    "label": "Hidden AIR",
+    "level": 4,
+    "words": [
+     "HAIRLINE FRACTURE",
+     "DAIRY",
+     "STAIRS",
+     "DESPAIR"
+    ],
+    "info": "Each hides AIR: hAIRline fracture, dAIRy, stAIRs, despAIR."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "number": 62,
   "difficulty": "Hard",
   "groups": [
    {
@@ -814,108 +916,6 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2026-12-16",
-  "number": 61,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Hearing tests",
-    "level": 1,
-    "words": [
-     "WEBER",
-     "RINNE",
-     "AUDIOGRAM",
-     "TYMPANOMETRY"
-    ],
-    "info": "Weber and Rinne use a 512 Hz tuning fork to tell conductive from sensorineural loss."
-   },
-   {
-    "label": "Causes of hearing loss",
-    "level": 2,
-    "words": [
-     "OTOSCLEROSIS",
-     "PRESBYCUSIS",
-     "MENIERE",
-     "NOISE"
-    ],
-    "info": "Presbycusis: age-related, high pitches first. Otosclerosis: stapes fixes in place."
-   },
-   {
-    "label": "Composers who lost their hearing",
-    "level": 3,
-    "words": [
-     "BEETHOVEN",
-     "SMETANA",
-     "FAURE",
-     "VAUGHAN WILLIAMS"
-    ],
-    "info": "Beethoven, Smetana, Fauré and Vaughan Williams all kept composing after losing hearing."
-   },
-   {
-    "label": "-phobias that are symptoms, not fears",
-    "words": [
-     "PHONOPHOBIA",
-     "PHOTOPHOBIA",
-     "OSMOPHOBIA",
-     "HYDROPHOBIA"
-    ],
-    "level": 4,
-    "info": "Phonophobia (sound) and photophobia (light) in migraine; osmophobia (smell); hydrophobia in rabies."
-   }
-  ]
- },
- {
-  "date": "2026-12-17",
-  "number": 62,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Aviation pioneers",
-    "level": 1,
-    "words": [
-     "EARHART",
-     "WRIGHT",
-     "BLERIOT",
-     "COLEMAN"
-    ],
-    "info": "Amelia Earhart, the Wright brothers, Louis Blériot, Bessie Coleman (first Black woman pilot)."
-   },
-   {
-    "label": "Flying Doctor pioneers",
-    "level": 2,
-    "words": [
-     "FLYNN",
-     "TRAEGER",
-     "AFFLECK",
-     "WELCH"
-    ],
-    "info": "Royal Flying Doctor Service, 1928: John Flynn's idea, Alfred Traeger's pedal radio, Arthur Affleck flew, Dr Kenyon St Vincent Welch was first doctor."
-   },
-   {
-    "label": "Gas laws",
-    "level": 3,
-    "words": [
-     "BOYLE",
-     "DALTON",
-     "HENRY",
-     "CHARLES"
-    ],
-    "info": "Boyle (pressure-volume), Dalton (partial pressures), Henry (gas dissolving: the bends), Charles (volume-temperature)."
-   },
-   {
-    "label": "Hidden AIR",
-    "level": 4,
-    "words": [
-     "HAIRLINE FRACTURE",
-     "DAIRY",
-     "STAIRS",
-     "DESPAIR"
-    ],
-    "info": "Each hides AIR: hAIRline fracture, dAIRy, stAIRs, despAIR."
-   }
-  ]
  },
  {
   "date": "2026-12-18",
@@ -1124,6 +1124,108 @@
  {
   "date": "2026-12-22",
   "number": 67,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Anti-rejection drugs",
+    "level": 1,
+    "words": [
+     "TACROLIMUS",
+     "CICLOSPORIN",
+     "MYCOPHENOLATE",
+     "PREDNISOLONE"
+    ],
+    "info": "Tacrolimus and ciclosporin are calcineurin inhibitors."
+   },
+   {
+    "label": "Parts of the nephron",
+    "level": 2,
+    "words": [
+     "GLOMERULUS",
+     "BOWMAN",
+     "HENLE",
+     "MACULA DENSA"
+    ],
+    "info": "Bowman's capsule, loop of Henle, macula densa (senses salt)."
+   },
+   {
+    "label": "Surgical pioneers",
+    "level": 3,
+    "words": [
+     "MURRAY",
+     "STARZL",
+     "BARNARD",
+     "CALNE"
+    ],
+    "info": "Joseph Murray: first kidney transplant (twins, 1954). Starzl: liver. Barnard: heart. Calne: introduced ciclosporin."
+   },
+   {
+    "label": "Kidney ___",
+    "level": 4,
+    "words": [
+     "BEAN",
+     "STONE",
+     "DISH",
+     "PIE"
+    ],
+    "info": "KIDNEY BEAN, KIDNEY STONE, KIDNEY DISH, steak and KIDNEY PIE."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "number": 68,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Christmas Eve emergency regulars",
+    "level": 1,
+    "words": [
+     "BUTTON BATTERY",
+     "BAUBLE",
+     "FAIRY LIGHTS",
+     "BRAZIL NUT"
+    ],
+    "info": "Button batteries can burn through the oesophagus in 2 hours. Call 13 11 26 (Poisons) straight away."
+   },
+   {
+    "label": "Units of energy",
+    "level": 2,
+    "words": [
+     "JOULE",
+     "CALORIE",
+     "THERM",
+     "BTU"
+    ],
+    "info": "1 food Calorie (kcal) = 4.184 kJ. Therm and BTU are heating units."
+   },
+   {
+    "label": "Energy-bearing parts of the diet",
+    "level": 3,
+    "words": [
+     "FAT",
+     "CARBOHYDRATE",
+     "PROTEIN",
+     "ALCOHOL"
+    ],
+    "info": "Per gram: fat 37 kJ, alcohol 29 kJ, protein and carbohydrate 17 kJ."
+   },
+   {
+    "label": "Hidden ERG",
+    "level": 4,
+    "words": [
+     "ALLERGY",
+     "ERGOMETER",
+     "SYNERGY",
+     "ERGOT"
+    ],
+    "info": "Each hides ERG: allERGy, ERGometer, synERGy, ERGot."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "number": 69,
   "difficulty": "Hard",
   "groups": [
    {
@@ -1188,108 +1290,6 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2026-12-23",
-  "number": 68,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Anti-rejection drugs",
-    "level": 1,
-    "words": [
-     "TACROLIMUS",
-     "CICLOSPORIN",
-     "MYCOPHENOLATE",
-     "PREDNISOLONE"
-    ],
-    "info": "Tacrolimus and ciclosporin are calcineurin inhibitors."
-   },
-   {
-    "label": "Parts of the nephron",
-    "level": 2,
-    "words": [
-     "GLOMERULUS",
-     "BOWMAN",
-     "HENLE",
-     "MACULA DENSA"
-    ],
-    "info": "Bowman's capsule, loop of Henle, macula densa (senses salt)."
-   },
-   {
-    "label": "Surgical pioneers",
-    "level": 3,
-    "words": [
-     "MURRAY",
-     "STARZL",
-     "BARNARD",
-     "CALNE"
-    ],
-    "info": "Joseph Murray: first kidney transplant (twins, 1954). Starzl: liver. Barnard: heart. Calne: introduced ciclosporin."
-   },
-   {
-    "label": "Kidney ___",
-    "level": 4,
-    "words": [
-     "BEAN",
-     "STONE",
-     "DISH",
-     "PIE"
-    ],
-    "info": "KIDNEY BEAN, KIDNEY STONE, KIDNEY DISH, steak and KIDNEY PIE."
-   }
-  ]
- },
- {
-  "date": "2026-12-24",
-  "number": 69,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Christmas Eve emergency regulars",
-    "level": 1,
-    "words": [
-     "BUTTON BATTERY",
-     "BAUBLE",
-     "FAIRY LIGHTS",
-     "BRAZIL NUT"
-    ],
-    "info": "Button batteries can burn through the oesophagus in 2 hours. Call 13 11 26 (Poisons) straight away."
-   },
-   {
-    "label": "Units of energy",
-    "level": 2,
-    "words": [
-     "JOULE",
-     "CALORIE",
-     "THERM",
-     "BTU"
-    ],
-    "info": "1 food Calorie (kcal) = 4.184 kJ. Therm and BTU are heating units."
-   },
-   {
-    "label": "Energy-bearing parts of the diet",
-    "level": 3,
-    "words": [
-     "FAT",
-     "CARBOHYDRATE",
-     "PROTEIN",
-     "ALCOHOL"
-    ],
-    "info": "Per gram: fat 37 kJ, alcohol 29 kJ, protein and carbohydrate 17 kJ."
-   },
-   {
-    "label": "Hidden ERG",
-    "level": 4,
-    "words": [
-     "ALLERGY",
-     "ERGOMETER",
-     "SYNERGY",
-     "ERGOT"
-    ],
-    "info": "Each hides ERG: allERGy, ERGometer, synERGy, ERGot."
-   }
-  ]
  },
  {
   "date": "2026-12-25",
@@ -1498,6 +1498,108 @@
  {
   "date": "2026-12-29",
   "number": 74,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Golf scores",
+    "level": 1,
+    "words": [
+     "BIRDIE",
+     "EAGLE",
+     "BOGEY",
+     "PAR"
+    ],
+    "info": "Birdie = 1 under par, eagle = 2 under, bogey = 1 over."
+   },
+   {
+    "label": "Classic endometriosis symptoms",
+    "level": 2,
+    "words": [
+     "DYSMENORRHOEA",
+     "DYSPAREUNIA",
+     "DYSCHEZIA",
+     "SUBFERTILITY"
+    ],
+    "info": "Dyschezia = pain opening bowels. Average diagnosis takes about 6.5 years in Australia."
+   },
+   {
+    "label": "Injuries named after athletes",
+    "level": 3,
+    "words": [
+     "GOLFER'S ELBOW",
+     "JUMPER'S KNEE",
+     "RUNNER'S KNEE",
+     "SKIER'S THUMB"
+    ],
+    "info": "Golfer's elbow: inner elbow tendon. Jumper's knee: patellar tendon. Skier's thumb: torn thumb ligament (UCL)."
+   },
+   {
+    "label": "Hidden golf kit",
+    "level": 4,
+    "words": [
+     "CLUBFOOT",
+     "ENVIRONMENT",
+     "COMMITTEE",
+     "SPUTTERING"
+    ],
+    "info": "CLUBfoot, envIRONment, commitTEE, sPUTTERing."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "number": 75,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Folk hangover cures",
+    "level": 1,
+    "words": [
+     "HAIR OF THE DOG",
+     "FRY-UP",
+     "PICKLE JUICE",
+     "RAW EGG"
+    ],
+    "info": "No folk cure works. Water, food and time do."
+   },
+   {
+    "label": "Oesophageal eponyms and disorders",
+    "level": 2,
+    "words": [
+     "BOERHAAVE",
+     "MALLORY-WEISS",
+     "ACHALASIA",
+     "BARRETT"
+    ],
+    "info": "Boerhaave: full oesophageal tear. Mallory-Weiss: mucosal tear from vomiting. Barrett: acid changes the lining."
+   },
+   {
+    "label": "Alcohol withdrawal signs",
+    "level": 3,
+    "words": [
+     "TREMOR",
+     "SWEATING",
+     "HALLUCINATIONS",
+     "SEIZURES"
+    ],
+    "info": "Withdrawal starts 6–24 hours after the last drink. Seizures peak at 24–48 hours."
+   },
+   {
+    "label": "Hidden EVE",
+    "level": 4,
+    "words": [
+     "SLEEVE",
+     "BEVERAGE",
+     "SEVERITY",
+     "ELEVEN"
+    ],
+    "info": "Each hides EVE: sleEVE, bEVErage, sEVErity, elEVEn."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "number": 76,
   "difficulty": "Hard",
   "groups": [
    {
@@ -1562,107 +1664,5 @@
    }
   ],
   "super": true
- },
- {
-  "date": "2026-12-30",
-  "number": 75,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Golf scores",
-    "level": 1,
-    "words": [
-     "BIRDIE",
-     "EAGLE",
-     "BOGEY",
-     "PAR"
-    ],
-    "info": "Birdie = 1 under par, eagle = 2 under, bogey = 1 over."
-   },
-   {
-    "label": "Classic endometriosis symptoms",
-    "level": 2,
-    "words": [
-     "DYSMENORRHOEA",
-     "DYSPAREUNIA",
-     "DYSCHEZIA",
-     "SUBFERTILITY"
-    ],
-    "info": "Dyschezia = pain opening bowels. Average diagnosis takes about 6.5 years in Australia."
-   },
-   {
-    "label": "Injuries named after athletes",
-    "level": 3,
-    "words": [
-     "GOLFER'S ELBOW",
-     "JUMPER'S KNEE",
-     "RUNNER'S KNEE",
-     "SKIER'S THUMB"
-    ],
-    "info": "Golfer's elbow: inner elbow tendon. Jumper's knee: patellar tendon. Skier's thumb: torn thumb ligament (UCL)."
-   },
-   {
-    "label": "Hidden golf kit",
-    "level": 4,
-    "words": [
-     "CLUBFOOT",
-     "ENVIRONMENT",
-     "COMMITTEE",
-     "SPUTTERING"
-    ],
-    "info": "CLUBfoot, envIRONment, commitTEE, sPUTTERing."
-   }
-  ]
- },
- {
-  "date": "2026-12-31",
-  "number": 76,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Folk hangover cures",
-    "level": 1,
-    "words": [
-     "HAIR OF THE DOG",
-     "FRY-UP",
-     "PICKLE JUICE",
-     "RAW EGG"
-    ],
-    "info": "No folk cure works. Water, food and time do."
-   },
-   {
-    "label": "Oesophageal eponyms and disorders",
-    "level": 2,
-    "words": [
-     "BOERHAAVE",
-     "MALLORY-WEISS",
-     "ACHALASIA",
-     "BARRETT"
-    ],
-    "info": "Boerhaave: full oesophageal tear. Mallory-Weiss: mucosal tear from vomiting. Barrett: acid changes the lining."
-   },
-   {
-    "label": "Alcohol withdrawal signs",
-    "level": 3,
-    "words": [
-     "TREMOR",
-     "SWEATING",
-     "HALLUCINATIONS",
-     "SEIZURES"
-    ],
-    "info": "Withdrawal starts 6–24 hours after the last drink. Seizures peak at 24–48 hours."
-   },
-   {
-    "label": "Hidden EVE",
-    "level": 4,
-    "words": [
-     "SLEEVE",
-     "BEVERAGE",
-     "SEVERITY",
-     "ELEVEN"
-    ],
-    "info": "Each hides EVE: sleEVE, bEVErage, sEVErity, elEVEn."
-   }
-  ]
  }
 ]

@@ -307,14 +307,7 @@
     set(hotKey(), { d: d.day, c: c, t: t, y: y || null });
     return prev !== JSON.stringify(c);
   }
-  function hotRank() {
-    var o = get(hotKey(), null), td = sydToday();
-    if (!o) return null;
-    if (o.d === td && o.t >= HOT_MIN) return { c: o.c || {}, live: 1 };
-    var y = o.d === td ? o.y : o; // before today's first fetch, the stored day may itself be yesterday
-    if (y && y.d && y.t >= HOT_MIN && dayNum(y.d) === dayNum(td) - 1) return { c: y.c || {}, live: 0 };
-    return null;
-  }
+  // hotRank() removed 5 Dec 2026: the flame badges are gone, replaced by the game of the day.
   window.MW_liveShow = liveShow; window.MW_liveDone = liveDone;
   // Timed and extra games (Triagic, Fridaemia, Lunicorn, Toxiquest, Dx Gauntlet): count one finish a day per device,
   // and remember it so the home page can grey the tile out (mw-tdone = {gameId: Sydney day}).
@@ -370,8 +363,8 @@
     var td = (get("mw-tdone", {}) || {})[h[0]] === sydToday();
     return { g: { id: h[0], name: h[1], kind: h[2], path: "/" + h[0] + "/", icon: '<img src="/assets/mascots/' + h[3] + '.svg" alt="" width="44" height="44" data-nolink>', accent: h[4], accentDark: h[5], dailyLine: true, timed: true, tdone: td }, min: h[6] };
   }
-  // That weekday's specials (STYLE.md schedule): Mon Morphemia Max + Arrhythmix; Tue Glimpsathon + Super Comorbix; Wed Super Zebritis;
-  // Thu Long Linkase + Arrhythmix; Fri Sudokrine 9x9 (Wordemic Long is already slot 2); Sat Sensitosis Saturday + Cryptoplexy; Sun Anatomegaly Full Body + Grand Rounds.
+  // That weekday's specials (STYLE.md schedule): Mon Morphemia Max + Arrhythmix; Tue Glimpsathon; Wed Super Zebritis;
+  // Thu Super Comorbix + Arrhythmix; Fri Wordemic Long; Sat Long Linkase; Sun Anatomegaly Full Body.
   var DAY3 = [["labelosis", "grandrounds"], ["morphemia", "arrhythmix"], ["glimpsis", "comorbix"], ["zebritis"], ["linkase", "arrhythmix"], ["panelysis"], ["sensitosis"]]; // Cryptoplexy left out of Today's 3 (29 Nov 2026); Fri was Sudokrine (moved to Labs 29 Nov 2026)
   // Release-day check for weekly and twice-weekly games (Arrhythmix): open only on their release days.
   function openToday(g) {
@@ -381,14 +374,27 @@
     return relDays(g.store && g.store.weekStart, dn).indexOf(new Date(dn * 864e5).getUTCDay()) >= 0;
   }
   window.MW_openToday = openToday;
+  // Game of the day (5 Dec 2026, owner): each weekday has one headline game, and it takes slot 3 of Today's 3,
+  // after Dxtective and Wordemic. Sydney weekday, JS getDay (0 = Sun).
+  // Sun Anatomegaly Full Body; Mon Arrhythmix; Tue Glimpsathon; Wed Super Zebritis; Thu Super Comorbix;
+  // Fri Wordemic Long (already slot 2, so slot 3 falls through to MW_ORDER); Sat Long Linkase.
+  var DAYGAME = ["labelosis", "arrhythmix", "glimpsis", "zebritis", "comorbix", "wordemic", "linkase"];
+  function dayGameId() { var t = sydToday(); return DAYGAME[new Date(dayNum(t) * 864e5).getUTCDay()] || ""; }
+  window.MW_dayGameId = dayGameId;
   // Today's run (4 Dec 2026): one fixed order (MW_ORDER in games.js). Home shows the first 3; Next walks the rest.
-  function startIds() {
-    var G = window.MW_GAMES || [];
-    return (window.MW_ORDER || []).map(function (id) { return G.filter(function (x) { return x.id === id; })[0]; })
-      .filter(openToday).slice(0, 3).map(function (g) { return { g: g, min: 4 }; });
+  // 5 Dec 2026 (owner): Dxtective, Wordemic, then the game of the day; topped up from MW_ORDER if one isn't open.
+  // The whole day's run, in play order: Dxtective, Wordemic, the game of the day, then the rest of MW_ORDER.
+  function runGames() {
+    var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
+    ["dx", "wordemic", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
+      var g = by(id); if (g && openToday(g) && out.indexOf(g) < 0) out.push(g);
+    });
+    return out;
   }
+  window.MW_runGames = runGames;
+  function startIds() { return runGames().slice(0, 3).map(function (g) { return { g: g, min: 4 }; }); }
   // Play order for Next / Stuck / Keep playing: today's 3 first (in order), then MW_ORDER.
-  function playRank(id) { var i = startIds().map(function (o) { return o.g.id; }).indexOf(id); if (i >= 0) return i; i = (window.MW_ORDER || []).indexOf(id); return 10 + (i < 0 ? 99 : i); }
+  function playRank(id) { var i = runGames().map(function (g) { return g.id; }).indexOf(id); if (i >= 0) return i; i = (window.MW_ORDER || []).indexOf(id); return 100 + (i < 0 ? 99 : i); }
   // How-to lists (24 Nov 2026): show the first 3 rules; the rest sit behind "More rules" so players get to the game faster.
   function helpList(h) {
     var li = function (x) { return "<li>" + x + "</li>"; };
@@ -458,7 +464,7 @@
     },
     comorbix: function (st) {
       if (!st.win) return null; var m = st.mistakes || 0;
-      if ((st.solved || []).length >= 5) { // Super Comorbix (Tuesdays, 5x5): bigger, five bars, gold stamp, a crown
+      if ((st.solved || []).length >= 5) { // Super Comorbix (Thursdays, 5x5): bigger, five bars, gold stamp, a crown
         var cs = ["#E9C46A", "#2A9D8F", "#457B9D", "#9B5DE5", "#E76F51"];
         var sc = m ? (NORMIE ? ["Twenty-five sorted. " + m + " wobble" + (m > 1 ? "s" : "") + ", zero regrets.", "The big one, done. Have a lie down."] : ["Twenty-five terms, five groups, " + m + " slip" + (m > 1 ? "s" : "") + ". Consultant material.", "The big one, filed. Have a lie down."])
           : (NORMIE ? ["Twenty-five sorted. Not one wobble. Frankly alarming.", "Flawless Super. We are a little scared of you."] : ["Flawless Super. Twenty-five terms, zero slips. Ward round over.", "Not one mistake on the 5x5. The registrar is taking notes."]);
@@ -1642,7 +1648,7 @@
     }
     // 4 Dec 2026: one hero button (Play all in order) and a row of today's games with ticks, instead of a separate "today's 3" list.
     function todays3(list) {
-      var G = window.MW_GAMES || [], all = (window.MW_ORDER || []).map(function (id) { return G.filter(function (x) { return x.id === id; })[0]; }).filter(openToday);
+      var all = runGames();
       if (!all.length) return "";
       var dots = all.map(function (g, i) { var st = readStats(g), dn = st && st.done;
         return '<a class="t3d' + (dn ? " done" : "") + '" href="' + g.path + '" style="--accent:' + accentOf(g) + '" title="' + g.name + (dn ? " (done)" : "") + '" aria-label="' + (i + 1) + ". " + g.name + (dn ? ", done" : "") + '"><span class="t3d-ic">' + g.icon + "</span>" + (dn ? '<span class="tick" aria-hidden="true">\u2713</span>' : "") + "</a>"; }).join("");
@@ -1650,7 +1656,7 @@
     }
     // One tap into the whole run (4 Dec 2026): first unfinished game in play order; Next on each game walks the rest.
     function playAll() {
-      var G = window.MW_GAMES || [], all = (window.MW_ORDER || []).map(function (id) { return G.filter(function (x) { return x.id === id; })[0]; }).filter(openToday);
+      var all = runGames();
       var left = all.filter(function (g) { var r = readStats(g); return !(r && r.done); });
       if (!all.length) return "";
       if (!left.length) return '<p class="t3-all done">\u2705 All ' + all.length + " done today. See you at midnight.</p>";
@@ -1779,7 +1785,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         .concat(list.map(function (g) { return { id: g.id, done: !!(readStats(g) || {}).done, live: !!g.live, g: g, off: !!g.weekly && !relToday(g) }; }));
       extraList().forEach(function (x) { items.push({ id: x[0], done: !!get("mw-" + x[0] + "-" + sydToday(), null), live: true, x: x }); });
       items.forEach(function (it, i) { it.i = i; });
-      var hot = hotRank(), hotId = "", cnt = function (it) { return hot ? hot.c[it.id] || 0 : 0; };
       // 5 Dec 2026 (owner): order by how popular each game has been over the past week (or month
       // before a week has enough volume). No data yet: the fixed MW_ORDER play order.
       var pop = popRank(), pc = function (it) { return pop ? pop[it.id] || 0 : 0; };
@@ -1787,19 +1792,11 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         return (isPinned(a.id) - isPinned(b.id)) || (a.done - b.done) ||
                (pop ? pc(b) - pc(a) : 0) || (a.i - b.i);
       }); // Mergeon and Basil + Clover always last
-      // Heat badges (live counts only): the 3 most-finished games get 3, 2 and 1 flames,
-      // the 3 least-finished get ice. Ice needs 7+ games so the two ends never meet.
-      // 4 Dec 2026: only the hot badges. The cold ones told players that nobody else was playing that game.
-      // 5 Dec 2026 (owner): one badge only, on the single most-played game today.
-      var BADGE = {}, HEATB = [["\ud83d\udd25\ud83d\udd25\ud83d\udd25", "Hot today", "h1"]];
-      if (hot && hot.live) {
-        // Badges follow the games, not this player's progress: a finished game keeps its flames or ice (owner, 24 Nov),
-        // so the next game isn't promoted when you finish one. Rank every live game by today's finishes (ties: list order).
-        var ranked = items.filter(function (it) { return it.live && !isPinned(it.id); }).sort(function (a, b) { return (cnt(b) - cnt(a)) || (a.i - b.i); });
-        if (ranked.length && cnt(ranked[0]) >= 1) BADGE[ranked[0].id] = HEATB[0];
-      }
+      // 5 Dec 2026 (owner): the flame badges are gone. One badge only: the game of the day for this weekday.
+      var BADGE = {}, dgid = dayGameId();
+      if (dgid && items.some(function (it) { return it.id === dgid && it.live; })) BADGE[dgid] = ["\u2b50", "Game of the day", "gotd"];
       if (!items.length) return "";
-      function chip(b) { return '<span class="tl-hot ' + b[2] + '" title="One of today\u2019s most-played games">' + b[0] + " " + b[1] + "</span>"; }
+      function chip(b) { return '<span class="tl-hot ' + b[2] + '" title="Today\u2019s headline puzzle">' + b[0] + " " + b[1] + "</span>"; }
       return '<section class="tls" id="g-more"><div class="t3-head"><h2>More daily puzzles</h2><span>' + (NORMIE ? "All free. No medicine required." : "All free") + '</span></div>' +
         '<div class="tl-grid">' + items.map(function (it) {
           var bd = BADGE[it.id], c = bd ? chip(bd) : "", h = it.g ? tile(it.g, c) : it.h ? timedTile(it.h, true, it.done, c) : extraTile(it.x, it.done, c);
@@ -2225,7 +2222,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }
     }
     if (window.MW_ABOUT_N) aboutBlock();
-    else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=1"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
+    else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=2"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
     if (medOnly || q.get("date") || q.get("play") !== null || sp.hasAttribute("data-skip")) { start(); return; }
     sp.style.setProperty("--accent", accentOf(g));
     var archNote = g.archived ? '<p class="mw-archived">\ud83d\udce6 <b>Archived game.</b> No new puzzles, but past ones still work. <a href="/">Today\u2019s games \u203a</a></p>' : "";

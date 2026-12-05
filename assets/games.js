@@ -66,7 +66,7 @@ window.MW_GAMES = [
       "A new word arrives at midnight, Sydney time.",
       "Rarely, about one day in 50, you get an Einstein. You will know it when you see it."
     ] },
-  { id: "comorbix", normieMascot: true, kind: "Word groups", name: "Comorbix", path: "comorbix/", live: true, store: { stats: "cmx-stats", day: "cmx-day-", labels: ["0", "1", "2", "3", "X"], distTitle: " (mistakes per win)" },
+  { id: "comorbix", normieMascot: true, kind: "Word groups", name: "Comorbix", path: "comorbix/", live: true, special: { dow: 4, from: "2026-12-10", short: "\ud83d\udfea Super Thu", label: "\ud83d\udfea Super Comorbix \u00b7 5 groups of 5" }, store: { stats: "cmx-stats", day: "cmx-day-", labels: ["0", "1", "2", "3", "X"], distTitle: " (mistakes per win)" },
     normie: { kind: "Word groups", tagline: "Sixteen words. Four groups. Trust no one.", quip: "Like a group chat, but everyone agrees at the end.", helpQuip: "Red herrings are deliberate. Trust no one.", help: [
       "Find four groups of four words that share something. Normie mode: everyday words, no medicine.",
       "Tap four tiles and press Submit. Get a group right and it locks in.",
@@ -115,13 +115,13 @@ window.MW_GAMES = [
     tagline: "Seven letters. Build medical words.",
     accent: "#B07A0C", accentDark: "#F0B940",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M24 6l15 8.5v17L24 40 9 31.5v-17z"/><path d="M24 17l6 3.5v7L24 31l-6-3.5v-7z" fill="#fff"/></svg>' },
-  { id: "linkase", normieMascot: true, kind: "Word chain", name: "Linkase", path: "linkase/", live: true, store: { stats: "lnk-stats", day: "lnk-day-", labels: ["0", "1", "2", "3", "4", "X"], distTitle: " (strikes per win)" },
+  { id: "linkase", normieMascot: true, kind: "Word chain", name: "Linkase", path: "linkase/", live: true, special: { dow: 6, from: "2026-12-12", short: "\ud83d\udd17 Long Sat", label: "\ud83d\udd17 Long Linkase \u00b7 9 words" }, store: { stats: "lnk-stats", day: "lnk-day-", labels: ["0", "1", "2", "3", "4", "X"], distTitle: " (strikes per win)" },
     normie: { kind: "Word chain", tagline: "Link the chain without dropping it.", quip: "Word association, but with consequences.", helpQuip: "If it sounds like something your nan would say, it's probably right.", help: [
       "Six words in a chain. You see the first and the last. Normie mode: everyday phrases, no medicine.",
       "Each word pairs with the next to make a common phrase: fire \u2192 truck \u2192 stop \u2192 watch.",
       "Guess the hidden words from the top or the bottom. Tap a dashed word to switch ends.",
       "Each wrong guess reveals another letter and costs a strike. Five strikes and the chain snaps.",
-      "Thursdays are Long Linkase: nine words, seven hidden, seven strikes.",
+      "Saturdays are Long Linkase: nine words, seven hidden, seven strikes.",
       "New chain every day at midnight, Sydney time."
     ] },
     quip: "Word association, but with consequences.",
@@ -131,7 +131,7 @@ window.MW_GAMES = [
       "Each word pairs with the next to make a common phrase: blood \u2192 pressure \u2192 sore \u2192 throat.",
       "Guess the hidden words from the top or the bottom. Tap a dashed word to switch ends.",
       "Each wrong guess reveals another letter and costs a strike. Five strikes and the chain snaps.",
-      "Thursdays are Long Linkase: nine words, seven hidden, seven strikes.",
+      "Saturdays are Long Linkase: nine words, seven hidden, seven strikes.",
       "New chain every day at midnight, Sydney time."
     ],
     tagline: "Link the chain without dropping it.",

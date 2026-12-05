@@ -82,10 +82,10 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - Re-check each fact against a reputable source before publishing and write all wording fresh (no quoting books).
 
 ## Weekly specials: one long or extra version per game (owner's rule, 14 Nov 2026)
-- Mon: Morphemia Max (nine letters). Tue: Glimpsathon (ten images) and Super Comorbix (five groups of five, five mistakes, "super": true, from 17 Nov; build overlapping groups where some words fit two groups but only one full solution works). Wed: Super Zebritis (five prompts). Thu: Long Linkase. Fri: Wordemic Long Friday; Sudokrine 9x9 Fri to Sun. Sat: Sensitosis Saturday (all five tests, from 21 Nov) and Cryptoplexy. Sun: Anatomegaly Full Body (all five diagrams) and Grand Rounds. Arrhythmix runs Mon and Thu to 31 Dec 2026, then Tue, Thu and Sun.
-- Long Linkase (every Thursday, Medical and Normie): chain of 9 words (7 hidden, 7 strikes), "long": true in the day's JSON. Every adjacent pair must be a real compound or common phrase. The monthly puzzle build writes Thursdays this way.
+- Mon: Morphemia Max (nine letters). Tue: Glimpsathon (ten images). Wed: Super Zebritis (five prompts). Thu: Super Comorbix (five groups of five, five mistakes, "super": true, moved from Tue on 5 Dec 2026; build overlapping groups where some words fit two groups but only one full solution works). Fri: Wordemic Long Friday. Sat: Long Linkase (moved from Thu on 5 Dec 2026). Sun: Anatomegaly Full Body (all five diagrams). Arrhythmix runs Mon and Thu to 31 Dec 2026, then Tue, Thu and Sun.
+- Long Linkase (every Saturday, from 5 Dec 2026; was Thursday): chain of 9 words (7 hidden, 7 strikes), "long": true in the day’s JSON. Every adjacent pair must be a real compound or common phrase. The monthly puzzle build writes Saturdays this way.
 - Sensitosis and Anatomegaly day files always hold five rounds. On ordinary days the game shows one (Sensitosis: the first standalone round; Anatomegaly: the first round with a diagram), so put the best standalone item first.
-- Still to come (need engine work): Super Comorbix (five groups), Big Grid Gridectomy, a longer Suturix board, Panelysis and Opacitis double days, Dxtective Hard Case. Don't fake these in puzzle files.
+- Still to come (need engine work): Big Grid Gridectomy, a longer Suturix board, Panelysis and Opacitis double days, Dxtective Hard Case. Don't fake these in puzzle files.
 
 ## Wordemic: Long Friday
 - Every Friday (Sydney date) from 2026-11-06, Wordemic is "Long Friday" in both Medical and Normie modes. All other days stay 5 letters, 6 guesses. The game reads the length from the answer.
@@ -385,7 +385,7 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 ## Weekly big versions (Big Gridectomy, Suturix Long)
 - Sundays: Big Gridectomy, a 7x7 crossword (rows[7], "big": true), in Medical and Normie. Same format as the daily grid; the engine sizes itself from rows. No 2-letter answers; avoid abbreviations and proper nouns.
 - Saturdays: Suturix Long, a 7-wide by 10-tall grid (rows[10] of 7 letters, "long": true), 70 letters, spangram edge to edge, Medical and Normie. Same word/path format as daily. Paths must not cross diagonally.
-- Other weekly specials: Mon Super Morphemia, Tue Super Comorbix, Wed Super Zebritis, Thu Long Linkase, Fri Wordemic Long.
+- Other weekly specials: Mon Morphemia Max, Wed Super Zebritis, Thu Super Comorbix, Fri Wordemic Long, Sat Long Linkase.
 - This overrides any "Gridectomy 5x5" or fixed Suturix size in task prompts: the monthly puzzle build MUST write a Big Gridectomy every Sunday and a Suturix Long every Saturday (both modes), and the weekly topical refresh must keep those sizes and flags if it swaps one.
 
 
@@ -411,4 +411,5 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - Today's puzzles: one hero button, then a 7-per-row grid of game icons with ticks. No separate progress bar — the icons are the progress.
 - Progress line is two sentences at most, with the streak and My stats together on its right.
 - "More daily puzzles" is the single list of games. There is no hide-games feature, and no play-order rule about which game comes last.
-- Heat badges on tiles are hot only (Hot today, Sizzling, Warming up). Cold badges were removed: telling players a game is unplayed discourages them from playing it.
+- Game of the day (from 5 Dec 2026): one headline puzzle per weekday, badged ⭐ Game of the day on its tile and placed third in the day's run, after Dxtective and Wordemic. Sun Anatomegaly Full Body, Mon Arrhythmix, Tue Glimpsathon, Wed Super Zebritis, Thu Super Comorbix, Fri Wordemic Long (already slot 2, so slot 3 falls through to the next game in MW_ORDER), Sat Long Linkase. Set in DAYGAME in shell.js.
+- Heat badges are gone (5 Dec 2026). The flame tag and hotRank() were removed; the game of the day replaced them. Tiles below the day's run are still ordered by how popular each game has been over the past week or month.
