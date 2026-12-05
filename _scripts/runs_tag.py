@@ -24,6 +24,8 @@ POOL_MIN = 4           # 5 Dec 2026 (owner): cut the weak tail. A score of 3 is 
 SET_SIZE = 8           # puzzles shown at a time; the rest load as the player works through
 MIN_POOL = 8           # a run needs at least one full set
 MIN_GAMES = 4          # ...spanning at least this many different games
+TOP_N = 8              # 5 Dec 2026 (owner): only the most popular specialties get a run,
+                       # rather than sixteen tiles of which half are thin.
 
 # Specialty: (name, slug, icon key, strong terms, supporting terms)
 # Strong terms score 3 anywhere and 5 in the answer or title; supporting score 1.
@@ -305,8 +307,25 @@ if __name__ == "__main__":
             good[slug] = r
         print("  %-20s pool %3d  sets %d  games %2d  %s"
               % (r["name"], r["pool"], -(-r["pool"] // SET_SIZE), games, "" if ok else "** dropped **"))
+    top = dict(sorted(good.items(), key=lambda kv: -kv[1]["pool"])[:TOP_N])
+    for slug in good:
+        if slug not in top:
+            print("     (not in the top %d: %s)" % (TOP_N, good[slug]["name"]))
     if "--report" not in sys.argv:
-        json.dump({"built": datetime.date.today().isoformat(), "set": SET_SIZE, "runs": good},
+        json.dump({"built": datetime.date.today().isoformat(), "set": SET_SIZE, "runs": top},
                   open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print("\nwrote %s with %d runs, %d puzzles"
-              % (OUT, len(good), sum(r["pool"] for r in good.values())))
+        # One small file per run, so a game page loads only the trail it is on.
+        d = os.path.join(ROOT, "data", "runs")
+        os.makedirs(d, exist_ok=True)
+        for f in os.listdir(d):
+            if f.endswith(".json"):
+                os.remove(os.path.join(d, f))
+        for slug, r in top.items():
+            json.dump({"name": r["name"], "n": r["pool"],
+                       "q": [[i["path"], i["date"]] for i in r["items"]]},
+                      open(os.path.join(d, slug + ".json"), "w", encoding="utf-8"),
+                      ensure_ascii=False, separators=(",", ":"))
+        json.dump({"built": datetime.date.today().isoformat(), "set": SET_SIZE, "runs": top},
+                  open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("\nwrote %s and %d per-run files; %d runs, %d puzzles"
+              % (OUT, len(top), len(top), sum(r["pool"] for r in top.values())))

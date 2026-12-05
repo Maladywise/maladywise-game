@@ -2,512 +2,6 @@
  "built": "2026-12-05",
  "set": 8,
  "runs": {
-  "cardiology": {
-   "name": "Cardiology",
-   "icon": "heart",
-   "pool": 41,
-   "set": 8,
-   "items": [
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-16",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-21",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-12-02",
-     "path": "/comorbix/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-15",
-     "path": "/zebritis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "wordemic",
-     "gameName": "Wordemic",
-     "date": "2026-11-13",
-     "path": "/wordemic/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-22",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-12-02",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-09",
-     "path": "/gridectomy/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-11",
-     "path": "/glimpsis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-05",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-12-02",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-28",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-23",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-03",
-     "path": "/zebritis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "wordemic",
-     "gameName": "Wordemic",
-     "date": "2026-10-19",
-     "path": "/wordemic/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-19",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-15",
-     "path": "/opacitis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-26",
-     "path": "/gridectomy/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-06",
-     "path": "/anatomegaly/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-18",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-29",
-     "path": "/comorbix/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-10-29",
-     "path": "/zebritis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "wordemic",
-     "gameName": "Wordemic",
-     "date": "2026-12-02",
-     "path": "/wordemic/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-29",
-     "path": "/anatomegaly/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-20",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-25",
-     "path": "/comorbix/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-08",
-     "path": "/zebritis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-09",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-12-02",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-12-04",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-26",
-     "path": "/zebritis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-19",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-07",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-27",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-14",
-     "path": "/anatomegaly/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-22",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-02",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-23",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-04",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-21",
-     "path": "/anatomegaly/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-12-04",
-     "path": "/anatomegaly/",
-     "difficulty": "Hard"
-    }
-   ]
-  },
-  "neurology": {
-   "name": "Neurology",
-   "icon": "brain",
-   "pool": 29,
-   "set": 8,
-   "items": [
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-13",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-03",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-23",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-23",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-03",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-21",
-     "path": "/comorbix/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-19",
-     "path": "/zebritis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-03",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-29",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-12",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-26",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-15",
-     "path": "/panelysis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-29",
-     "path": "/comorbix/",
-     "difficulty": "Einstein"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-25",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-23",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-28",
-     "path": "/anatomegaly/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-12-04",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-26",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-08",
-     "path": "/anatomegaly/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-09",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-12-03",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-27",
-     "path": "/anatomegaly/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-12-03",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-27",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-23",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-16",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-29",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-30",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-21",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    }
-   ]
-  },
   "dermatology": {
    "name": "Dermatology",
    "icon": "skin",
@@ -807,674 +301,6 @@
      "date": "2026-11-05",
      "path": "/glimpsis/",
      "difficulty": "Medium"
-    }
-   ]
-  },
-  "respiratory": {
-   "name": "Respiratory",
-   "icon": "lungs",
-   "pool": 32,
-   "set": 8,
-   "items": [
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-10-26",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-07",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-20",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-12",
-     "path": "/comorbix/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-12",
-     "path": "/gridectomy/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-12",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-18",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-12",
-     "path": "/glimpsis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-18",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-11",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-15",
-     "path": "/dx/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-12",
-     "path": "/zebritis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-25",
-     "path": "/comorbix/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-20",
-     "path": "/gridectomy/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-20",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-11",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-10-25",
-     "path": "/opacitis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-12",
-     "path": "/dx/",
-     "difficulty": "Einstein"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-13",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-19",
-     "path": "/comorbix/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-21",
-     "path": "/gridectomy/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-18",
-     "path": "/triviosis/",
-     "difficulty": "Einstein"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-07",
-     "path": "/opacitis/",
-     "difficulty": "Einstein"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-18",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-18",
-     "path": "/zebritis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-02",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-30",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-12",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-30",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-10-28",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-19",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-18",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    }
-   ]
-  },
-  "gastroenterology": {
-   "name": "Gastroenterology",
-   "icon": "gut",
-   "pool": 33,
-   "set": 8,
-   "items": [
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-03",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-10",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-11",
-     "path": "/gridectomy/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-19",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-09",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-25",
-     "path": "/dx/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "wordemic",
-     "gameName": "Wordemic",
-     "date": "2026-10-24",
-     "path": "/wordemic/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-06",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-17",
-     "path": "/glimpsis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-07",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-25",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-25",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-27",
-     "path": "/gridectomy/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-30",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-16",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-19",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "wordemic",
-     "gameName": "Wordemic",
-     "date": "2026-11-19",
-     "path": "/wordemic/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-28",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-07",
-     "path": "/anatomegaly/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-06",
-     "path": "/opacitis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-08",
-     "path": "/gridectomy/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-29",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-24",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-22",
-     "path": "/anatomegaly/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-17",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-19",
-     "path": "/gridectomy/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-08",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-10",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-28",
-     "path": "/opacitis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-05",
-     "path": "/anatomegaly/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-10-30",
-     "path": "/opacitis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-24",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "anatomegaly",
-     "gameName": "Anatomegaly",
-     "date": "2026-11-30",
-     "path": "/anatomegaly/",
-     "difficulty": "Easy"
-    }
-   ]
-  },
-  "endocrinology": {
-   "name": "Endocrinology",
-   "icon": "thyroid",
-   "pool": 27,
-   "set": 8,
-   "items": [
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-22",
-     "path": "/panelysis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-24",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-22",
-     "path": "/dx/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-24",
-     "path": "/zebritis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-26",
-     "path": "/comorbix/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-23",
-     "path": "/glimpsis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-10-27",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-28",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-20",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-14",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-05",
-     "path": "/comorbix/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-12-03",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-14",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-02",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-10",
-     "path": "/zebritis/",
-     "difficulty": "Einstein"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-17",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-07",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-25",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-16",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-23",
-     "path": "/zebritis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-24",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-29",
-     "path": "/panelysis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-31",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-10",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-19",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-14",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-12-04",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
     }
    ]
   },
@@ -1780,519 +606,769 @@
     }
    ]
   },
-  "rheumatology": {
-   "name": "Rheumatology",
-   "icon": "joint",
-   "pool": 9,
+  "cardiology": {
+   "name": "Cardiology",
+   "icon": "heart",
+   "pool": 41,
    "set": 8,
    "items": [
     {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-12-03",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-24",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-27",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-06",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-01",
-     "path": "/opacitis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-24",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
      "date": "2026-11-16",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-22",
-     "path": "/opacitis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-24",
-     "path": "/opacitis/",
-     "difficulty": "Easy"
-    }
-   ]
-  },
-  "haematology": {
-   "name": "Haematology",
-   "icon": "blood",
-   "pool": 25,
-   "set": 8,
-   "items": [
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-10-26",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-12-02",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-02",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-20",
-     "path": "/glimpsis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-10-25",
-     "path": "/zebritis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "wordemic",
-     "gameName": "Wordemic",
-     "date": "2026-11-03",
-     "path": "/wordemic/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-20",
-     "path": "/opacitis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-23",
-     "path": "/comorbix/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-10-28",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-29",
-     "path": "/dx/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-26",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-16",
-     "path": "/glimpsis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-10-18",
-     "path": "/zebritis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-21",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-30",
-     "path": "/dx/",
+     "path": "/anatomegaly/",
      "difficulty": "Easy"
     },
     {
      "game": "triviosis",
      "gameName": "Triviosis",
-     "date": "2026-10-25",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-01",
-     "path": "/panelysis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
      "date": "2026-10-21",
-     "path": "/dx/",
+     "path": "/triviosis/",
      "difficulty": "Medium"
     },
     {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-04",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-26",
-     "path": "/dx/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-06",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
+     "game": "comorbix",
+     "gameName": "Comorbix",
      "date": "2026-12-02",
-     "path": "/panelysis/",
+     "path": "/comorbix/",
      "difficulty": "Medium"
     },
     {
-     "game": "panelysis",
-     "gameName": "Panelysis",
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-15",
+     "path": "/zebritis/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
      "date": "2026-11-13",
-     "path": "/panelysis/",
+     "path": "/wordemic/",
      "difficulty": "Hard"
     },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-10-29",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-10-31",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
-    }
-   ]
-  },
-  "oncology": {
-   "name": "Oncology",
-   "icon": "cell",
-   "pool": 8,
-   "set": 8,
-   "items": [
     {
      "game": "dx",
      "gameName": "Dxtective",
-     "date": "2026-11-28",
+     "date": "2026-10-22",
      "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-20",
-     "path": "/panelysis/",
-     "difficulty": "Einstein"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-10-31",
-     "path": "/glimpsis/",
-     "difficulty": "Hard"
+     "difficulty": "Medium"
     },
     {
      "game": "opacitis",
      "gameName": "Opacitis",
-     "date": "2026-12-04",
+     "date": "2026-12-02",
      "path": "/opacitis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-09",
+     "path": "/gridectomy/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-11",
+     "path": "/glimpsis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-05",
+     "path": "/panelysis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-12-02",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-28",
+     "path": "/triviosis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-23",
+     "path": "/comorbix/",
      "difficulty": "Hard"
     },
     {
      "game": "zebritis",
      "gameName": "Zebritis",
-     "date": "2026-11-02",
+     "date": "2026-11-03",
      "path": "/zebritis/",
      "difficulty": "Easy"
     },
     {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-11-13",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-06",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-10-30",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
-    }
-   ]
-  },
-  "renal-urology": {
-   "name": "Renal and urology",
-   "icon": "kidney",
-   "pool": 15,
-   "set": 8,
-   "items": [
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-08",
-     "path": "/panelysis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-08",
-     "path": "/opacitis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-10-30",
-     "path": "/gridectomy/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-04",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-01",
-     "path": "/dx/",
-     "difficulty": "Genius"
-    },
-    {
      "game": "wordemic",
      "gameName": "Wordemic",
-     "date": "2026-10-25",
-     "path": "/wordemic/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-30",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-04",
-     "path": "/opacitis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-10-27",
-     "path": "/gridectomy/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-01",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-11",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-27",
-     "path": "/panelysis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-23",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-12",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-26",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    }
-   ]
-  },
-  "ophthalmology": {
-   "name": "Ophthalmology",
-   "icon": "eye",
-   "pool": 11,
-   "set": 8,
-   "items": [
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-20",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
      "date": "2026-10-19",
-     "path": "/comorbix/",
+     "path": "/wordemic/",
      "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-19",
+     "path": "/dx/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-15",
+     "path": "/opacitis/",
+     "difficulty": "Genius"
     },
     {
      "game": "gridectomy",
      "gameName": "Gridectomy",
-     "date": "2026-11-07",
+     "date": "2026-11-26",
      "path": "/gridectomy/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-06",
+     "path": "/anatomegaly/",
      "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-18",
+     "path": "/triviosis/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-29",
+     "path": "/comorbix/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-10-29",
+     "path": "/zebritis/",
+     "difficulty": "Medium"
     },
     {
      "game": "wordemic",
      "gameName": "Wordemic",
-     "date": "2026-11-28",
+     "date": "2026-12-02",
      "path": "/wordemic/",
-     "difficulty": "Hard"
+     "difficulty": "Medium"
     },
     {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-01",
-     "path": "/glimpsis/",
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-29",
+     "path": "/anatomegaly/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-20",
+     "path": "/triviosis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-25",
+     "path": "/comorbix/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-08",
+     "path": "/zebritis/",
      "difficulty": "Genius"
     },
     {
      "game": "anatomegaly",
      "gameName": "Anatomegaly",
-     "date": "2026-11-15",
+     "date": "2026-11-09",
      "path": "/anatomegaly/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "morphemia",
-     "gameName": "Morphemia",
-     "date": "2026-10-28",
-     "path": "/morphemia/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-10",
-     "path": "/dx/",
      "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-12-02",
+     "path": "/triviosis/",
+     "difficulty": "Medium"
     },
     {
      "game": "comorbix",
      "gameName": "Comorbix",
-     "date": "2026-11-10",
+     "date": "2026-12-04",
      "path": "/comorbix/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-26",
+     "path": "/zebritis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-19",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-07",
+     "path": "/triviosis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-27",
+     "path": "/comorbix/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-14",
+     "path": "/anatomegaly/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-22",
+     "path": "/triviosis/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-02",
+     "path": "/anatomegaly/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-23",
+     "path": "/triviosis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-04",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-21",
+     "path": "/anatomegaly/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-12-04",
+     "path": "/anatomegaly/",
+     "difficulty": "Hard"
+    }
+   ]
+  },
+  "gastroenterology": {
+   "name": "Gastroenterology",
+   "icon": "gut",
+   "pool": 33,
+   "set": 8,
+   "items": [
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-03",
+     "path": "/anatomegaly/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-10",
+     "path": "/opacitis/",
      "difficulty": "Easy"
     },
     {
      "game": "gridectomy",
      "gameName": "Gridectomy",
-     "date": "2026-11-29",
+     "date": "2026-11-11",
      "path": "/gridectomy/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-19",
+     "path": "/triviosis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-09",
+     "path": "/panelysis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-25",
+     "path": "/dx/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-10-24",
+     "path": "/wordemic/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-06",
+     "path": "/comorbix/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-17",
+     "path": "/glimpsis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-07",
+     "path": "/zebritis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-25",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-25",
+     "path": "/opacitis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-27",
+     "path": "/gridectomy/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-30",
+     "path": "/triviosis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-16",
+     "path": "/panelysis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-19",
+     "path": "/dx/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "wordemic",
+     "gameName": "Wordemic",
+     "date": "2026-11-19",
+     "path": "/wordemic/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-28",
+     "path": "/comorbix/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-07",
+     "path": "/anatomegaly/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-06",
+     "path": "/opacitis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-08",
+     "path": "/gridectomy/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-29",
+     "path": "/triviosis/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-24",
+     "path": "/panelysis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-22",
+     "path": "/anatomegaly/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-17",
+     "path": "/opacitis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-19",
+     "path": "/gridectomy/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-08",
+     "path": "/triviosis/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-10",
+     "path": "/anatomegaly/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-28",
+     "path": "/opacitis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-05",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-10-30",
+     "path": "/opacitis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-24",
+     "path": "/anatomegaly/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-30",
+     "path": "/anatomegaly/",
+     "difficulty": "Easy"
+    }
+   ]
+  },
+  "respiratory": {
+   "name": "Respiratory",
+   "icon": "lungs",
+   "pool": 32,
+   "set": 8,
+   "items": [
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-10-26",
+     "path": "/opacitis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-07",
+     "path": "/dx/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-20",
+     "path": "/zebritis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-12",
+     "path": "/comorbix/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-12",
+     "path": "/gridectomy/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-12",
+     "path": "/triviosis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-18",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "glimpsis",
+     "gameName": "Glimpsis",
+     "date": "2026-11-12",
+     "path": "/glimpsis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-18",
+     "path": "/panelysis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-11",
+     "path": "/opacitis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-15",
+     "path": "/dx/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-12",
+     "path": "/zebritis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-25",
+     "path": "/comorbix/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-20",
+     "path": "/gridectomy/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-20",
+     "path": "/triviosis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-11",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-10-25",
+     "path": "/opacitis/",
      "difficulty": "Genius"
     },
     {
      "game": "dx",
      "gameName": "Dxtective",
-     "date": "2026-10-26",
+     "date": "2026-11-12",
      "path": "/dx/",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-13",
+     "path": "/zebritis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-19",
+     "path": "/comorbix/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "gridectomy",
+     "gameName": "Gridectomy",
+     "date": "2026-11-21",
+     "path": "/gridectomy/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-18",
+     "path": "/triviosis/",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-07",
+     "path": "/opacitis/",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-18",
+     "path": "/dx/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-18",
+     "path": "/zebritis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-02",
+     "path": "/opacitis/",
      "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-30",
+     "path": "/dx/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-12",
+     "path": "/opacitis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-30",
+     "path": "/opacitis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-10-28",
+     "path": "/opacitis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-19",
+     "path": "/opacitis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-18",
+     "path": "/opacitis/",
+     "difficulty": "Medium"
     }
    ]
   },
@@ -2514,16 +1590,177 @@
     }
    ]
   },
-  "mental-health": {
-   "name": "Mental health",
-   "icon": "mind",
-   "pool": 16,
+  "neurology": {
+   "name": "Neurology",
+   "icon": "brain",
+   "pool": 29,
    "set": 8,
    "items": [
     {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-13",
+     "path": "/dx/",
+     "difficulty": "Hard"
+    },
+    {
      "game": "triviosis",
      "gameName": "Triviosis",
-     "date": "2026-11-16",
+     "date": "2026-11-03",
+     "path": "/triviosis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-23",
+     "path": "/anatomegaly/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-23",
+     "path": "/opacitis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-03",
+     "path": "/panelysis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-21",
+     "path": "/comorbix/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-19",
+     "path": "/zebritis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-03",
+     "path": "/dx/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-29",
+     "path": "/triviosis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-12",
+     "path": "/anatomegaly/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "opacitis",
+     "gameName": "Opacitis",
+     "date": "2026-11-26",
+     "path": "/opacitis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-15",
+     "path": "/panelysis/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-29",
+     "path": "/comorbix/",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-25",
+     "path": "/dx/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-23",
+     "path": "/triviosis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-28",
+     "path": "/anatomegaly/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-12-04",
+     "path": "/dx/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-26",
+     "path": "/triviosis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-08",
+     "path": "/anatomegaly/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-09",
+     "path": "/dx/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-12-03",
+     "path": "/triviosis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "anatomegaly",
+     "gameName": "Anatomegaly",
+     "date": "2026-11-27",
+     "path": "/anatomegaly/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-12-03",
+     "path": "/dx/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-27",
      "path": "/triviosis/",
      "difficulty": "Easy"
     },
@@ -2535,37 +1772,164 @@
      "difficulty": "Hard"
     },
     {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-16",
+     "path": "/triviosis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-29",
+     "path": "/dx/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-30",
+     "path": "/triviosis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-21",
+     "path": "/dx/",
+     "difficulty": "Hard"
+    }
+   ]
+  },
+  "endocrinology": {
+   "name": "Endocrinology",
+   "icon": "thyroid",
+   "pool": 27,
+   "set": 8,
+   "items": [
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-22",
+     "path": "/panelysis/",
+     "difficulty": "Genius"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-24",
+     "path": "/triviosis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-22",
+     "path": "/dx/",
+     "difficulty": "Genius"
+    },
+    {
      "game": "zebritis",
      "gameName": "Zebritis",
-     "date": "2026-11-09",
+     "date": "2026-11-24",
      "path": "/zebritis/",
      "difficulty": "Easy"
     },
     {
      "game": "comorbix",
      "gameName": "Comorbix",
-     "date": "2026-10-19",
+     "date": "2026-10-26",
      "path": "/comorbix/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-24",
-     "path": "/gridectomy/",
      "difficulty": "Easy"
     },
     {
      "game": "glimpsis",
      "gameName": "Glimpsis",
-     "date": "2026-11-20",
+     "date": "2026-11-23",
      "path": "/glimpsis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-10-27",
+     "path": "/panelysis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-10-28",
+     "path": "/triviosis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-10-20",
+     "path": "/dx/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-14",
+     "path": "/zebritis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-05",
+     "path": "/comorbix/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-12-03",
+     "path": "/panelysis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "triviosis",
+     "gameName": "Triviosis",
+     "date": "2026-11-14",
+     "path": "/triviosis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "dx",
+     "gameName": "Dxtective",
+     "date": "2026-11-02",
+     "path": "/dx/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "zebritis",
+     "gameName": "Zebritis",
+     "date": "2026-11-10",
+     "path": "/zebritis/",
+     "difficulty": "Einstein"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-10-17",
+     "path": "/comorbix/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-07",
+     "path": "/panelysis/",
      "difficulty": "Hard"
     },
     {
      "game": "triviosis",
      "gameName": "Triviosis",
-     "date": "2026-10-21",
+     "date": "2026-11-25",
      "path": "/triviosis/",
      "difficulty": "Medium"
     },
@@ -2579,298 +1943,23 @@
     {
      "game": "zebritis",
      "gameName": "Zebritis",
-     "date": "2026-10-18",
-     "path": "/zebritis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-22",
-     "path": "/comorbix/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-19",
-     "path": "/gridectomy/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-22",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-27",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-22",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-11",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-12-03",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    }
-   ]
-  },
-  "womens-health": {
-   "name": "Women's health",
-   "icon": "venus",
-   "pool": 18,
-   "set": 8,
-   "items": [
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-18",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-19",
-     "path": "/zebritis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-06",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-17",
-     "path": "/panelysis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "glimpsis",
-     "gameName": "Glimpsis",
-     "date": "2026-11-04",
-     "path": "/glimpsis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-03",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-10-30",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-29",
-     "path": "/dx/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-19",
-     "path": "/panelysis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-28",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-06",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-30",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-07",
-     "path": "/zebritis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-15",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-17",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-26",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-29",
-     "path": "/triviosis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-02",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    }
-   ]
-  },
-  "toxicology": {
-   "name": "Toxicology",
-   "icon": "flask",
-   "pool": 17,
-   "set": 8,
-   "items": [
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-03",
-     "path": "/triviosis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-24",
-     "path": "/zebritis/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-10-31",
-     "path": "/dx/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-12-04",
-     "path": "/gridectomy/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "opacitis",
-     "gameName": "Opacitis",
-     "date": "2026-11-06",
-     "path": "/opacitis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "panelysis",
-     "gameName": "Panelysis",
-     "date": "2026-11-22",
-     "path": "/panelysis/",
-     "difficulty": "Genius"
-    },
-    {
-     "game": "comorbix",
-     "gameName": "Comorbix",
-     "date": "2026-10-31",
-     "path": "/comorbix/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-10-22",
-     "path": "/triviosis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-25",
-     "path": "/zebritis/",
-     "difficulty": "Medium"
-    },
-    {
-     "game": "dx",
-     "gameName": "Dxtective",
      "date": "2026-11-23",
-     "path": "/dx/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "gridectomy",
-     "gameName": "Gridectomy",
-     "date": "2026-11-02",
-     "path": "/gridectomy/",
-     "difficulty": "Easy"
-    },
-    {
-     "game": "triviosis",
-     "gameName": "Triviosis",
-     "date": "2026-11-27",
-     "path": "/triviosis/",
-     "difficulty": "Hard"
-    },
-    {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-28",
      "path": "/zebritis/",
+     "difficulty": "Easy"
+    },
+    {
+     "game": "comorbix",
+     "gameName": "Comorbix",
+     "date": "2026-11-24",
+     "path": "/comorbix/",
      "difficulty": "Hard"
     },
     {
-     "game": "dx",
-     "gameName": "Dxtective",
-     "date": "2026-11-27",
-     "path": "/dx/",
-     "difficulty": "Hard"
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-29",
+     "path": "/panelysis/",
+     "difficulty": "Genius"
     },
     {
      "game": "triviosis",
@@ -2880,17 +1969,31 @@
      "difficulty": "Hard"
     },
     {
-     "game": "zebritis",
-     "gameName": "Zebritis",
-     "date": "2026-11-22",
-     "path": "/zebritis/",
-     "difficulty": "Genius"
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-10",
+     "path": "/panelysis/",
+     "difficulty": "Easy"
     },
     {
-     "game": "triviosis",
-     "gameName": "Triviosis",
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-19",
+     "path": "/panelysis/",
+     "difficulty": "Medium"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
+     "date": "2026-11-14",
+     "path": "/panelysis/",
+     "difficulty": "Hard"
+    },
+    {
+     "game": "panelysis",
+     "gameName": "Panelysis",
      "date": "2026-12-04",
-     "path": "/triviosis/",
+     "path": "/panelysis/",
      "difficulty": "Hard"
     }
    ]

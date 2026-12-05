@@ -109,6 +109,14 @@ STYLE = """<style>
 .rn-go{flex:none;align-self:center;font-weight:600;color:var(--brand);text-decoration:none;padding:12px 0;margin:-12px 0}
 .rn-prog{font-size:13px;color:var(--muted);margin:10px 0 0}
 .rn-other{font-size:14px}
+.rn-start-l{font-size:14.5px;color:var(--muted);margin:2px 0 0}
+.doc a.rn-start{font-size:16px;padding:14px 26px}
+.rn-all{margin:18px 0;border-top:1px solid var(--line);padding-top:12px}
+.rn-all summary{cursor:pointer;font-weight:600;font-size:14.5px;color:var(--brand);padding:8px 0}
+.rn-list{margin:8px 0 0;padding-left:22px;display:grid;gap:7px}
+.rn-list li{font-size:14px}
+.rn-list li.done{color:var(--muted)}
+.rn-list li.done::marker{content:"\\2713 "}
 .rn-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
 .doc .rn-ctl button.rn-btn{border:0;cursor:pointer;font:600 14px var(--body)}
 .doc .rn-ctl a.rn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);padding:8.5px 16.5px}
@@ -179,50 +187,34 @@ def write(url, s):
 
 PROGRESS_JS = """<script>
 (function(){
-  // Rotating sets (5 Dec 2026, owner): every puzzle in the run is in the HTML so search engines
-  // see the lot, but a player gets one set at a time. Finish a set and the next one comes up.
-  // What has been played is kept in this browser only.
-  var box = document.querySelector(".rn-steps");
-  if (!box) return;
-  var SET = Number(box.getAttribute("data-set")) || 8;
-  var key = "mw-run-" + (document.body.getAttribute("data-run") || "x");
-  var done = {};
+  // The landing page just reports where the player is up to; the run itself is played on the
+  // game pages, chained by ?run=. Progress lives in this browser only.
+  var slug = document.body.getAttribute("data-run"); if (!slug) return;
+  var start = document.querySelector(".rn-start"), prog = document.querySelector(".rn-prog");
+  var reset = document.querySelector(".rn-reset"), all = document.querySelectorAll(".rn-list li");
+  var key = "mw-run-" + slug, done = {};
   try { done = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) {}
-  var all = Array.prototype.slice.call(box.children);
-  var prog = document.querySelector(".rn-prog");
-  var more = document.querySelector(".rn-more");
-  var reset = document.querySelector(".rn-reset");
-  function save() { try { localStorage.setItem(key, JSON.stringify(done)); } catch (e) {} }
-  function id(li) { return li.getAttribute("data-id"); }
+  var q = [];
+  Array.prototype.forEach.call(all, function (li) {
+    var a = li.querySelector("a"); if (!a) return;
+    var u = a.getAttribute("href"), m = /^([^?]+)\\?date=([0-9-]+)/.exec(u);
+    if (m) q.push({ path: m[1], date: m[2], href: u, li: li });
+  });
   function show() {
-    var left = [], played = [];
-    all.forEach(function (li) { (done[id(li)] ? played : left).push(li); });
-    var set = left.slice(0, SET);
-    if (set.length < SET) set = set.concat(played.slice(0, SET - set.length)); // pool exhausted: start round again
-    var n = 0;
-    all.forEach(function (li) {
-      var on = set.indexOf(li) > -1;
-      li.hidden = !on;
-      li.classList.toggle("done", !!done[id(li)]);
-      if (on) { n++; li.querySelector(".rn-n span").textContent = n; }
-    });
-    if (prog) prog.textContent = played.length
-      ? played.length + " of " + all.length + " played. Your progress stays on this device."
-      : "Work down the set, then load the next " + SET + ".";
-    if (more) more.hidden = left.length <= SET;
-    if (reset) reset.hidden = !played.length;
+    var left = q.filter(function (x) { return !done[x.date + x.path]; });
+    var played = q.length - left.length;
+    q.forEach(function (x) { x.li.classList.toggle("done", !!done[x.date + x.path]); });
+    if (start) {
+      var n = left[0] || q[0];
+      if (n) start.setAttribute("href", n.href);
+      start.textContent = played ? "Keep going \\u203a" : "Start the run \\u203a";
+    }
+    if (prog) prog.textContent = played
+      ? played + " of " + q.length + " played. Your progress stays on this device."
+      : q.length + " puzzles in this run.";
+    if (reset) reset.hidden = !played;
   }
-  box.addEventListener("click", function (ev) {
-    var t = ev.target, a = t && t.closest ? t.closest(".rn-go") : null;
-    if (!a) return;
-    done[id(a.parentNode)] = 1; save();
-  });
-  if (more) more.addEventListener("click", function () {
-    all.forEach(function (li) { if (!li.hidden) done[id(li)] = 1; });
-    save(); show();
-    box.scrollIntoView({ block: "start", behavior: "smooth" });
-  });
-  if (reset) reset.addEventListener("click", function () { done = {}; save(); show(); });
+  if (reset) reset.addEventListener("click", function () { done = {}; try { localStorage.setItem(key, "{}"); } catch (e) {} show(); });
   show();
 })();
 </script>"""
@@ -264,20 +256,17 @@ def build():
         r = runs[slug]
         urls.append("/runs/%s/" % slug)
         steps = []
-        sets = -(-len(r["items"]) // r.get("set", 8))
         for i, it in enumerate(r["items"], 1):
-            steps.append('<li data-id="%s"><span class="rn-n"><span>%d</span></span>'
-                         '<span class="rn-b"><b>%s</b><small>%s%s</small></span>'
-                         '<a class="rn-go" href="%s?date=%s">Play ›</a></li>'
-                         % (esc(it["game"] + it["date"]), i, esc(it["gameName"]),
-                            esc(it["difficulty"] + " · " if it["difficulty"] else ""),
-                            esc(nice(it["date"])), esc(it["path"]), esc(it["date"])))
-        others = " ".join('<a href="/runs/%s/">%s</a>' % (s, esc(runs[s]["name"]))
-                          for s in order if s != slug)
+            steps.append('<li><a href="%s?date=%s&amp;run=%s">%s, %s</a> <small>%s</small></li>'
+                         % (esc(it["path"]), esc(it["date"]), esc(slug), esc(it["gameName"]),
+                            esc(nice(it["date"])), esc(it["difficulty"])))
+        first = r["items"][0]
+        start = "%s?date=%s&amp;run=%s" % (esc(first["path"]), esc(first["date"]), esc(slug))
+        others = " ".join('<a href="/runs/%s/">%s</a>' % (s2, esc(runs[s2]["name"]))
+                          for s2 in order if s2 != slug)
         title = "%s Puzzle Run: %d Free Medical Puzzles | Malady Wise" % (r["name"], len(r["items"]))
-        desc = ("A %s puzzle run: %d free medical puzzles on %s, played eight at a time across %d different "
-                "games. %s" % (r["name"].lower(), len(r["items"]), r["name"].lower(),
-                               len({i["game"] for i in r["items"]}), BLURB.get(slug, "")))
+        desc = ("Endless %s puzzles: %d free medical puzzles on %s, one after another. Finish one and the "
+                "next arrives. %s" % (r["name"].lower(), len(r["items"]), r["name"].lower(), BLURB.get(slug, "")))
         ld = {"@context": "https://schema.org", "@type": "CollectionPage",
               "name": "%s puzzle run" % r["name"], "url": "%s/runs/%s/" % (SITE, slug),
               "description": desc,
@@ -286,19 +275,19 @@ def build():
         body = (head("%s/runs/%s/" % (SITE, slug), title, desc, v,
                      '\n<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False))
                 .replace("<body>", '<body data-run="%s">' % esc(slug))
-                + '<p class="meta"><a href="/runs/">Puzzle runs</a> › %s</p>\n' % esc(r["name"])
+                + '<p class="meta"><a href="/runs/">Puzzle runs</a> \u203a %s</p>\n' % esc(r["name"])
                 + '<div class="rn-head">%s<h1>%s puzzle run</h1></div>\n' % (tile(slug, r), esc(r["name"]))
-                + '<p class="lede">%s %d past puzzles across %d games, eight at a time.</p>\n'
-                % (esc(BLURB.get(slug, "")), len(r["items"]), len({i["game"] for i in r["items"]}))
+                + '<p class="lede">%s</p>\n' % esc(BLURB.get(slug, ""))
+                + '<p class="rn-start-l">Keep going for as long as you like. Finish a puzzle and the next '
+                  '%s one arrives, whichever game it comes from.</p>\n' % esc(r["name"].lower())
+                + '<p class="rn-ctl"><a class="rn-btn rn-start" href="%s">Start the run \u203a</a>'
+                  '<button type="button" class="rn-reset" hidden>Start again</button></p>\n' % start
                 + '<p class="rn-prog"></p>\n'
-                + ('<ol class="rn-steps" data-set="%d">' % r.get("set", 8)) + "".join(steps) + "</ol>\n"
-                + ('<p class="rn-ctl"><button type="button" class="rn-btn rn-more" hidden>Next %d ›</button>'
-                   % r.get("set", 8))
-                + '<a class="rn-btn rn-ghost" href="/">Today’s puzzles</a>'
-                + '<button type="button" class="rn-reset">Start again</button></p>\n'
+                + '<details class="rn-all"><summary>Every puzzle in this run (%d)</summary>'
+                  '<ol class="rn-list">%s</ol></details>\n' % (len(r["items"]), "".join(steps))
                 + '<h2>Other runs</h2>\n<p class="rn-other">%s</p>\n' % others
                 + '<p class="meta"><em>Updated %s. Built from puzzles already published, so nothing here '
-                  'spoils today’s.</em></p>\n' % UPDATED
+                  'spoils today\u2019s.</em></p>\n' % UPDATED
                 + PROGRESS_JS + FOOT)
         write("/runs/%s/" % slug, body)
     return urls
