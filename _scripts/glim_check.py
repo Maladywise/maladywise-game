@@ -16,7 +16,7 @@ def check(names):
     for i in range(0, len(names), 40):
         chunk = names[i:i + 40]
         j = api({"action": "query", "titles": "|".join("File:" + n for n in chunk),
-                 "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
+                 "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "1024"})
         for p in (j.get("query", {}).get("pages") or []):
             name = p["title"].split("File:")[-1]
             if p.get("missing") or not p.get("imageinfo"):
@@ -44,7 +44,7 @@ def cat(name, n=12):
     """Files in a Commons category (not rate limited the way search is)."""
     j = api({"action": "query", "generator": "categorymembers", "gcmtitle": "Category:" + name,
              "gcmtype": "file", "gcmlimit": str(n), "prop": "imageinfo",
-             "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
+             "iiprop": "url|size|extmetadata", "iiurlwidth": "1024"})
     out = []
     for p in (j.get("query", {}).get("pages") or []):
         ii = (p.get("imageinfo") or [{}])[0]

@@ -60,7 +60,7 @@ def strip(h):
 def find(term, n=8):
     j = api({"action": "query", "generator": "search", "gsrsearch": "filetype:bitmap " + term,
              "gsrnamespace": "6", "gsrlimit": str(n * 3), "prop": "imageinfo",
-             "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
+             "iiprop": "url|size|extmetadata", "iiurlwidth": "1024"})
     out = []
     for p in (j.get("query", {}).get("pages") or []):
         ii = (p.get("imageinfo") or [{}])[0]

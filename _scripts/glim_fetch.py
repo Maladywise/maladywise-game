@@ -19,7 +19,10 @@ from glim_find import api, strip, OK, BAD  # noqa: E402
 OUT = "/tmp/claude-0/glim_img.json"
 
 
-def get(url, tries=4):
+def get(url, tries=40):
+    """Same story as the API: 429s are frequent but Retry-After is only seconds.
+    Thumbnails are requested at a standard width (1024) so Commons serves a
+    cached render rather than rendering one just for us."""
     for i in range(tries):
         try:
             r = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -27,7 +30,11 @@ def get(url, tries=4):
         except urllib.error.HTTPError as e:
             if e.code != 429 or i == tries - 1:
                 raise
-            time.sleep(20 * (i + 1))
+            try:
+                wait = float(e.headers.get("Retry-After") or 5)
+            except ValueError:
+                wait = 5
+            time.sleep(min(max(wait, 2), 30) + random.random() * 2)
 
 
 def main(plan_path):
@@ -47,7 +54,7 @@ def main(plan_path):
     for i in range(0, len(todo), 40):
         chunk = todo[i:i + 40]
         j = api({"action": "query", "titles": "|".join("File:" + p["file"] for p in chunk),
-                 "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
+                 "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "1024"})
         for pg in (j.get("query", {}).get("pages") or []):
             meta[pg["title"].split("File:")[-1].replace("_", " ")] = pg
     for p in todo:
