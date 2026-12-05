@@ -1190,9 +1190,18 @@
   if (mq && mq.addEventListener) mq.addEventListener("change", applyTheme);
 
   // ---------- dates ----------
+  // One formatter, result cached for 20s (5 Dec 2026): this is called hundreds of times a page and
+  // building an Intl.DateTimeFormat each time cost ~325 ms of main thread on a throttled phone.
+  var SYD_F = null, SYD_V = "", SYD_T = 0;
   function sydToday() {
-    try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); }
-    catch (e) { return new Date().toISOString().slice(0, 10); }
+    var now = Date.now();
+    if (SYD_V && now - SYD_T < 20000) return SYD_V;
+    try {
+      if (!SYD_F) SYD_F = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" });
+      SYD_V = SYD_F.format(new Date());
+    } catch (e) { SYD_V = new Date().toISOString().slice(0, 10); }
+    SYD_T = now;
+    return SYD_V;
   }
   function dayNum(d) { var p = d.split("-").map(Number); return Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5); }
   function nice(d, opts) { return new Date(dayNum(d) * 864e5).toLocaleDateString("en-AU", Object.assign({ timeZone: "UTC" }, opts)); }
@@ -1410,8 +1419,10 @@
 
   // ---------- top menu (MW_HOME.nav in site.js): links and dropdown groups ----------
   // Specialists directory is Newcastle/Hunter only: show the link to NSW/ACT time zone (closest a browser can tell without asking for location)
-  function inLocal() { try { return (Intl.DateTimeFormat().resolvedOptions().timeZone || "") === "Australia/Sydney"; } catch (e) { return false; } }
-  function inAU() { try { if (/^Australia\//.test(Intl.DateTimeFormat().resolvedOptions().timeZone || "")) return true; } catch (e) {} return /-AU$/i.test(navigator.language || ""); }
+  var TZ_N = null;
+  function myTz() { if (TZ_N === null) { try { TZ_N = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { TZ_N = ""; } } return TZ_N; }
+  function inLocal() { return myTz() === "Australia/Sydney"; }
+  function inAU() { return /^Australia\//.test(myTz()) || /-AU$/i.test(navigator.language || ""); }
   function navHere(href) {
     var p = location.pathname.replace(/index\.html$/, "");
     if (href === "/") return p === "/" || /^\/(arcade|weird|basil|basil-clover|organ-drop|dropsy|stackulus|mergeon|me)\//.test(p);
@@ -1558,9 +1569,11 @@
     navWire(bar);
   }
 
+  var CD_F = null;
   function countdown() {
     try {
-      var p = new Intl.DateTimeFormat("en-GB", { timeZone: "Australia/Sydney", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).format(new Date()).split(":").map(Number);
+      if (!CD_F) CD_F = new Intl.DateTimeFormat("en-GB", { timeZone: "Australia/Sydney", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false });
+      var p = CD_F.format(new Date()).split(":").map(Number);
       var left = 86400 - ((p[0] % 24) * 3600 + p[1] * 60 + p[2]);
       var h = Math.floor(left / 3600), m = Math.floor(left % 3600 / 60), sec = left % 60;
       return h ? h + "h " + m + "m" : m + "m"; // 4 Dec 2026: no leading zero, so the meta row fits one line
