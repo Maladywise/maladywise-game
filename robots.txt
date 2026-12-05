@@ -2,6 +2,11 @@ User-agent: *
 Disallow: /tag-review/
 Allow: /
 Disallow: /case-1/
+# 5 Dec 2026: every archive day is the same page with a ?date= parameter. The canonical already points
+# at the clean URL, but Google was crawling one URL per game per day and parking them as
+# "crawled, currently not indexed". Keep the crawl on the pages that matter.
+Disallow: /*?date=
+Disallow: /*&date=
 
 # AI search and assistant crawlers are welcome (answers that cite us are the goal).
 User-agent: GPTBot
