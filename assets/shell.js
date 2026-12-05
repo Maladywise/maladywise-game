@@ -2112,7 +2112,16 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         }
       } else if (stk) stk.remove();
       if (!done || (!ng && !r0)) { if (tb) tb.remove(); return; }
-      if (!tb) { var res = box.querySelector(".mw-sharerow"); if (!res) return; var anc = box.querySelector(".mw-ticket") || box.querySelector('pre[id$="-share"],pre[id$="-sharetext"]') || res; if (anc.compareDocumentPosition(res) & 2) anc = res; anc.insertAdjacentHTML("beforebegin", '<div id="mw-next-top" class="mwx-nexttop"></div>'); tb = document.getElementById("mw-next-top"); }
+      // 6 Dec 2026 (owner): Toxiquest had no Next button because it has no .mw-sharerow, and this
+      // bailed out before it could anchor anywhere else. Fall back to the share block, then the result.
+      if (!tb) {
+        var res = box.querySelector(".mw-sharerow") || box.querySelector('pre[id$="-share"],pre[id$="-sharetext"]') || box.querySelector(".result:not([hidden])");
+        if (!res) return;
+        var anc = box.querySelector(".mw-ticket") || box.querySelector('pre[id$="-share"],pre[id$="-sharetext"]') || res;
+        if (anc.compareDocumentPosition(res) & 2) anc = res;
+        anc.insertAdjacentHTML("beforebegin", '<div id="mw-next-top" class="mwx-nexttop"></div>');
+        tb = document.getElementById("mw-next-top");
+      }
       // One clear next step (27 Nov 2026): the Next button leads; the full list folds behind "See all".
       if (ng && !strip.getAttribute("data-fold")) {
         strip.setAttribute("data-fold", "1"); strip.classList.add("mwx-fold");
