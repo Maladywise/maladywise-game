@@ -5,7 +5,7 @@
    Storage: tq-stats, tq-day-YYYY-MM-DD (shell watches tq-day- for "done"). Medical only. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "2", OPEN = "2026-12-01";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "3", OPEN = "2026-12-01";
   var root = document.getElementById("tq");
   if (!document.querySelector("link[data-tq]")) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "tq.css?v=" + BUILD; l.setAttribute("data-tq", ""); document.head.appendChild(l); }
   root.innerHTML =
@@ -45,12 +45,24 @@
     lose: ["The poison wins today. The team cracked it, though.", "Out of clues. Read the plan: it’s a free lesson.", "Stumped. Even toxicologists ring a colleague."]
   };
   function say(t) { var m = $("msg"); m.textContent = t; m.classList.remove("pop"); void m.offsetWidth; if (t) m.classList.add("pop"); }
+  // 5 Dec 2026: the mascot shows what is actually wrong, not a row of sleeping z's on every case.
+  var MOODS = {
+    sleepy:   ['<span class="mk zz" aria-hidden="true">z<b>z</b><i>z</i></span>', "asleep"],
+    pain:     ['<span class="mk tears" aria-hidden="true"><b>\u25cf</b><i>\u25cf</i></span>', "in pain"],
+    fever:    ['<span class="mk fev" aria-hidden="true">\u{1f321}\ufe0f</span>', "feverish"],
+    sweaty:   ['<span class="mk drops" aria-hidden="true"><b>\u25cf</b><i>\u25cf</i></span>', "sweating"],
+    agitated: ['<span class="mk jit" aria-hidden="true">\u2248</span>', "agitated"],
+    confused: ['<span class="mk conf" aria-hidden="true">?<b>?</b></span>', "confused"],
+    queasy:   ['<span class="mk qz" aria-hidden="true">\u301c</span>', "queasy"]
+  };
+  function moodMark(m) { var x = MOODS[m] || MOODS.queasy; return x[0]; }
+  function moodWord(m) { return (MOODS[m] || MOODS.queasy)[1]; }
   function art(i) { var a = C.art || (C.art_from && BANK[C.art_from] && BANK[C.art_from].art) || ["", ""]; return '<svg viewBox="0 0 120 120" aria-hidden="true">' + (a[i] || a[0] || "") + "</svg>"; }
 
   function render() {
     var solved = st.done && st.win;
     $("card").innerHTML = '<div class="chead"><span>' + esc(C.file || "Case file") + "</span></div>" +
-      '<div class="pt"><div class="pic' + (solved ? " well" : " sick") + '">' + art(solved ? 1 : 0) + (solved ? "" : '<span class="zz" aria-hidden="true">z<b>z</b><i>z</i></span>') + "</div>" +
+      '<div class="pt"><div class="pic' + (solved ? " well" : " sick " + (C.mood || "queasy")) + '">' + art(solved ? 1 : 0) + (solved ? "" : moodMark(C.mood)) + "</div>" +
       '<p class="note1">' + esc(C.note) + "</p></div>";
     var n = st.done ? 6 : st.shown;
     $("clues").innerHTML = C.clues.slice(0, n).map(function (c, i) { return '<li class="' + (i === st.shown - 1 && !st.done ? "new" : "") + '"><span class="k">' + esc(c[0]) + "</span><p>" + esc(c[1]) + "</p></li>"; }).join("") +
@@ -72,11 +84,11 @@
       "<h2>" + esc(C.answer) + "</h2><p class=\"tox\">" + esc(C.toxin) + "</p>" +
       '<div class="box"><p>' + C.win + "</p></div>" +
       '<div class="box plan"><p class="lab">' + (C.team || "The treatment plan") + "</p><p>" + C.plan + "</p></div>" +
-      (C.recov ? '<div class="box"><p class="lab">How ' + esc(C.who) + " is now</p><p>" + esc(C.recov) + "</p></div>" : "") +
+      '<details class="rmore"><summary>Stay safe, stats and share</summary>' +
       (C.tip ? '<div class="box tip"><p class="lab">Stay safe</p><p>' + esc(C.tip) + "</p></div>" : "") +
       '<div class="stats"><div><b>' + stats.played + '</b><span>Played</span></div><div><b>' + pct + '</b><span>Win %</span></div><div><b>' + stats.streak + '</b><span>Streak</span></div><div><b>' + stats.best + "</b><span>Best</span></div></div>" +
       '<div class="dist">' + stats.dist.map(function (c, i) { return "<div><span>" + (i < 6 ? i + 1 : "X") + '</span><i class="' + ((st.win ? used - 1 : 6) === i && isLive() ? "me" : "") + '" style="width:' + Math.max(8, Math.round(c / max * 100)) + '%">' + c + "</i></div>"; }).join("") + "</div>" +
-      '<pre id="tq-share">' + esc(share) + '</pre><button class="btn" type="button" id="tq-copy">Copy result</button>';
+      '<pre id="tq-share">' + esc(share) + '</pre><button class="btn" type="button" id="tq-copy">Copy result</button></details>';
     $("copy").onclick = function () { var b = this; try { navigator.clipboard.writeText(share).then(function () { b.textContent = "Copied"; }); } catch (e) {} };
   }
   function finish(win) {
@@ -89,7 +101,16 @@
     }
     say(win ? SASS.win[st.shown - 1] : pick(SASS.lose));
     render();
-    setTimeout(function () { $("result").scrollIntoView({ behavior: "smooth", block: "start" }); }, 250);
+    // 5 Dec 2026: the celebration overlay sits on top for a few seconds, so scroll once it has gone,
+    // and land the answer just under the sticky header rather than behind it.
+    (function () {
+      var tries = 0;
+      function go() {
+        if (document.querySelector("div.cb") && tries++ < 40) return setTimeout(go, 300);
+        var el = $("result"); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      setTimeout(go, 250);
+    })();
   }
   $("sus").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b || b.disabled || st.done || !C) return;

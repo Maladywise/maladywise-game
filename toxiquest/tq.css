@@ -22,10 +22,32 @@ html[data-theme="dark"] #tq{--bg:#16121F;--paper:#211B2E;--ink:#F1ECF8;--muted:#
 html[data-theme="dark"] #tq .pic.well{background:#1F3A29}
 #tq .pic svg{width:104px;height:104px}
 #tq .pic.sick svg{filter:saturate(.75)}
-#tq .zz{position:absolute;top:6px;right:8px;font:700 14px var(--title);color:#D8E6D9;animation:tqz 2.4s ease-in-out infinite}
-#tq .zz b{font-size:11px;margin-left:2px}#tq .zz i{font-size:9px;font-style:normal;margin-left:2px}
+/* 5 Dec 2026: the overlay shows what is wrong with the patient, not always sleep. */
+#tq .mk{position:absolute;font:700 14px var(--title);color:#D8E6D9;pointer-events:none}
+#tq .mk b{font-size:11px;margin-left:2px}#tq .mk i{font-size:9px;font-style:normal;margin-left:2px}
+#tq .zz{top:6px;right:8px;animation:tqz 2.4s ease-in-out infinite}
 @keyframes tqz{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(-5px);opacity:.5}}
-@media (prefers-reduced-motion:reduce){#tq .zz{animation:none}}
+/* tears fall from the eyes; sweat beads run off the brow */
+#tq .tears,#tq .drops{top:46px;left:50%;transform:translateX(-50%);width:76px;display:flex;justify-content:space-between;color:#8FD1E8;font-size:9px}
+#tq .tears b,#tq .tears i,#tq .drops b,#tq .drops i{margin:0;font-size:9px;animation:tqdrop 1.9s ease-in infinite}
+#tq .tears i,#tq .drops i{animation-delay:.9s}
+#tq .drops{top:16px;width:84px;color:#BFE3F2}
+@keyframes tqdrop{0%{transform:translateY(0);opacity:0}25%{opacity:.95}100%{transform:translateY(26px);opacity:0}}
+#tq .fev{top:6px;right:6px;font-size:16px;animation:tqpulse 1.6s ease-in-out infinite}
+@keyframes tqpulse{0%,100%{transform:scale(1);opacity:.95}50%{transform:scale(1.18);opacity:.7}}
+#tq .jit{top:8px;right:8px;font-size:20px;color:#F5C518;animation:tqshake .35s ease-in-out infinite}
+@keyframes tqshake{0%,100%{transform:translateX(-2px) rotate(-6deg)}50%{transform:translateX(2px) rotate(6deg)}}
+#tq .conf{top:4px;right:8px;color:#F5C518;font-size:15px;animation:tqz 2.8s ease-in-out infinite}
+#tq .qz{top:8px;right:10px;font-size:18px;color:#A8D8A0;animation:tqwave 2.6s ease-in-out infinite}
+@keyframes tqwave{0%,100%{transform:translateY(0) scaleX(1)}50%{transform:translateY(-3px) scaleX(1.25)}}
+#tq .pic.fever svg,#tq .pic.sweaty svg{filter:saturate(1.15) hue-rotate(-8deg)}
+#tq .pic.sleepy svg{filter:saturate(.7)}
+@media (prefers-reduced-motion:reduce){#tq .mk,#tq .mk b,#tq .mk i{animation:none}}
+/* The answer card has to fit one phone screen, so stats and sharing fold away. */
+#tq .rmore{background:var(--soft);border-radius:11px;padding:7px 11px}
+#tq .rmore summary{cursor:pointer;font:600 14px var(--body);color:var(--muted)}
+#tq .rmore[open]{display:grid;gap:10px}
+#tq .rmore[open] summary{margin-bottom:2px}
 #tq .note1{margin:0;font:600 17px/1.35 var(--title)}
 #tq .clues{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 #tq .clues li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:10px 12px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
@@ -48,13 +70,13 @@ html[data-theme="dark"] #tq .clues .k{color:#16121F}
 #tq .sus button.win{border-color:var(--ok);background:var(--okbg)}
 #tq .btn{all:unset;box-sizing:border-box;cursor:pointer;justify-self:center;text-align:center;padding:12px 22px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 15px var(--body)}
 #tq .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line);font-size:14px;padding:10px 18px}
-#tq .result{display:grid;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}
-#tq .verdict{margin:0;font:700 13px var(--body);letter-spacing:.1em;text-transform:uppercase}
+#tq .result{display:grid;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px;scroll-margin-top:124px}
+#tq .verdict{margin:0;font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase}
 #tq .verdict.ok{color:var(--ok)}#tq .verdict.no{color:var(--no)}
-#tq .result h2{margin:0;font:700 26px/1.15 var(--title)}
-#tq .tox{margin:-6px 0 0;color:var(--muted);font-size:14px}
-#tq .box{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:15px}
-#tq .box p{margin:0}#tq .box .lab{font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+#tq .result h2{margin:0;font:700 21px/1.1 var(--title)}
+#tq .tox{margin:-5px 0 0;color:var(--muted);font-size:13px}
+#tq .box{background:var(--soft);border-radius:11px;padding:8px 10px;font-size:13px;line-height:1.34}
+#tq .box p{margin:0}#tq .box .lab{font:700 11px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
 #tq .box.plan{border-left:4px solid var(--accent)}
 #tq .box.tip{background:var(--okbg)}
 #tq .stats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:6px}
@@ -70,3 +92,5 @@ html[data-theme="dark"] #tq .clues .k{color:#16121F}
 #tq .alist{display:grid;gap:6px;margin-top:10px}
 #tq .arow{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);font-size:14px}
 #tq .arow.on{border-color:var(--accent)}
+/* With the answer on screen, the countdown line is noise between the card and the Next button. */
+#tq .wrap:has(.result:not([hidden])) #tq-nextday{display:none}
