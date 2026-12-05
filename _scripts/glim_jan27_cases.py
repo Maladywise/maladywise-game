@@ -6,13 +6,13 @@
 CASES = [
 
     # 1 Jan (Fri, Hard)
-    {"title": "Itchy wrists, shiny and flat",
-     "context": "A 48-year-old has had intensely itchy bumps on both wrists for two months. She's also noticed a white lacy pattern inside her cheeks.",
+    {"title": "White lace inside the cheek",
+     "context": "A 48-year-old has had intensely itchy, flat-topped purple bumps on both wrists for two months. Asked to open her mouth, she turns out to have this.",
      "answer": "Lichen planus",
      "wrong": ["Psoriasis", "Discoid eczema", "Scabies", "Pityriasis rosea", "Granuloma annulare"],
      "hints": ["Purple, flat-topped, polygonal and itchy: the four Ps.",
                "A fine white lace pattern runs across the surface."],
-     "why": "Flat-topped violet papules on the flexor wrist with fine white streaks (Wickham's striae) across them.",
+     "why": "A fine white lacy network (Wickham's striae) across the inside of the cheek, the oral counterpart of the itchy violet wrist papules.",
      "assoc": ["Hepatitis C", "Certain medicines (thiazides, antimalarials, ACE inhibitors)", "Oral and nail involvement", "Autoimmune thyroid disease"],
      "pearl": "Lichen planus is the itch that is worth looking in the mouth for: the lacy white buccal pattern clinches it when the skin is ambiguous. Most cases settle within a year or two, but nail and scalp disease can scar permanently, so those deserve early referral."},
 
@@ -40,7 +40,7 @@ CASES = [
 
     # 4 Jan (Mon, Easy)
     {"title": "Little domes with a dimple",
-     "context": "A 5-year-old has had a crop of small bumps in her armpit for three months. Her mother says a few have come up on her brother too.",
+     "context": "A 5-year-old has had a crop of small bumps on her thigh for three months. Her mother says a few have come up on her brother too.",
      "answer": "Molluscum contagiosum",
      "wrong": ["Warts", "Chickenpox", "Milia", "Folliculitis", "Herpes simplex"],
      "hints": ["Small, firm, pearly domes with a dent in the middle.",
@@ -51,12 +51,12 @@ CASES = [
 
     # 5 Jan (Tue, Easy)
     {"title": "Stuck on, not growing in",
-     "context": "A 68-year-old man wants a 'mole' on his back checked. It has a greasy, crumbly surface and looks as though it could be flicked off with a fingernail.",
+     "context": "A 68-year-old man wants the spots on his back checked. They have a greasy, crumbly surface and look as though they could be flicked off with a fingernail.",
      "answer": "Seborrhoeic keratosis",
      "wrong": ["Melanoma", "Basal cell carcinoma", "Actinic keratosis", "Viral wart", "Pigmented naevus"],
      "hints": ["Waxy, warty and sharply bordered, as if stuck onto the skin.",
                "Completely benign, however alarming it looks."],
-     "why": "A well-defined, warty, greasy-looking plaque sitting on the skin surface rather than growing into it.",
+     "why": "Multiple well-defined, warty, greasy-looking plaques sitting on the skin surface rather than growing into it.",
      "assoc": ["Age", "Sun-exposed and covered skin alike", "A sudden shower of them (Leser–Trélat sign) very rarely signals internal malignancy"],
      "pearl": "The 'stuck-on' look is the reassuring feature, but a dark, irregular seborrhoeic keratosis can mimic melanoma closely enough that dermoscopy earns its keep. If there's any doubt at all, it gets looked at properly rather than frozen off blind."},
 
@@ -73,18 +73,18 @@ CASES = [
 
     # 7 Jan (Thu, Medium)
     {"title": "A neck that won't scrub clean",
-     "context": "A 14-year-old is brought in because the skin on the back of his neck has gone dark and velvety. His mother has been scrubbing it for weeks. His BMI is well above the 95th centile.",
+     "context": "A 14-year-old is brought in because the skin in his armpits and on the back of his neck has gone dark and velvety. His mother has been scrubbing it for weeks. His BMI is well above the 95th centile.",
      "answer": "Acanthosis nigricans",
      "wrong": ["Poor hygiene", "Tinea versicolor", "Post-inflammatory hyperpigmentation", "Addison's disease", "Confluent and reticulated papillomatosis"],
      "hints": ["Velvety, thickened, darkened skin in the body folds.",
                "It's a visible marker of how the body is handling insulin."],
-     "why": "Symmetrical velvety brown thickening of the skin at the nape of the neck and in the axillae, with accentuated skin lines.",
+     "why": "Velvety brown thickening of the skin in the axilla, with the normal skin lines exaggerated.",
      "assoc": ["Insulin resistance and type 2 diabetes", "Obesity", "Polycystic ovary syndrome", "Rapid-onset cases: internal malignancy, usually gastric"],
      "pearl": "It isn't dirt and it won't scrub off; it's a window onto insulin resistance, and finding it in a young person is a prompt to check glucose or HbA1c. Sudden widespread onset in an older adult, especially with mouth involvement, is the version that warrants a hunt for an underlying cancer."},
 
     # 8 Jan (Fri, Hard)
     {"title": "Red palms, and not from the gym",
-     "context": "A 57-year-old man has had persistently red palms for months. He has no itch or rash elsewhere. He drinks around 60 standard drinks a week.",
+     "context": "A 79-year-old woman has had persistently red palms for months, with no itch and no rash elsewhere. Her liver enzymes are mildly deranged.",
      "answer": "Palmar erythema",
      "wrong": ["Contact dermatitis", "Psoriasis of the palms", "Hand-foot syndrome", "Kawasaki disease", "Carbon monoxide exposure"],
      "hints": ["Symmetrical redness over the fleshy pads of both palms, sparing the centre.",
@@ -139,7 +139,7 @@ CASES = [
 
     # 13 Jan (Wed, Medium)
     {"title": "A finger that won't lie flat",
-     "context": "A 62-year-old carpenter can't flatten his right hand on the table. There's a firm cord in the palm running to his ring finger, which is pulled towards the palm.",
+     "context": "A 64-year-old woman can't flatten her hand on the table. There's a firm cord in the palm running to her ring finger, which is pulled down towards it.",
      "answer": "Dupuytren's contracture",
      "wrong": ["Trigger finger", "Ulnar nerve palsy", "Camptodactyly", "Rheumatoid arthritis", "Stenosing tenosynovitis"],
      "hints": ["A firm cord in the palm pulling the ring and little fingers down.",
@@ -194,7 +194,7 @@ CASES = [
 
     # 18 Jan (Mon, Easy)
     {"title": "A scar that outgrew the cut",
-     "context": "A 22-year-old had her ears pierced a year ago. One earlobe now carries a firm, shiny, rubbery lump far larger than the original hole.",
+     "context": "A 32-year-old had surgery a year ago. The scar has become a firm, shiny, rubbery ridge that now extends well past where the incision was.",
      "answer": "Keloid scar",
      "wrong": ["Hypertrophic scar", "Dermatofibroma", "Epidermoid cyst", "Foreign body granuloma", "Lipoma"],
      "hints": ["Firm, shiny scar tissue growing beyond the edges of the original wound.",

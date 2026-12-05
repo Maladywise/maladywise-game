@@ -38,3 +38,20 @@ if __name__ == "__main__":
     names = [n.strip() for n in names if n.strip()]
     for name, st, lic, info in check(names):
         print("%-3s %-54s %-16s %s" % (st if st != "OK" else "ok", name[:54], lic[:16], info))
+
+
+def cat(name, n=12):
+    """Files in a Commons category (not rate limited the way search is)."""
+    j = api({"action": "query", "generator": "categorymembers", "gcmtitle": "Category:" + name,
+             "gcmtype": "file", "gcmlimit": str(n), "prop": "imageinfo",
+             "iiprop": "url|size|extmetadata", "iiurlwidth": "1200"})
+    out = []
+    for p in (j.get("query", {}).get("pages") or []):
+        ii = (p.get("imageinfo") or [{}])[0]
+        m = ii.get("extmetadata", {})
+        lic = strip(m.get("LicenseShortName", {}).get("value")) or "?"
+        if not OK.match(lic) or BAD.search(json.dumps(m)[:4000]) or ii.get("width", 0) < 640:
+            continue
+        out.append((p["title"].split("File:")[-1], lic, "%sx%s" % (ii.get("width"), ii.get("height")),
+                    strip(m.get("ImageDescription", {}).get("value"))[:70]))
+    return out
