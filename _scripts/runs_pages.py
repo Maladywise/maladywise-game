@@ -109,8 +109,13 @@ STYLE = """<style>
 .rn-go{flex:none;align-self:center;font-weight:600;color:var(--brand);text-decoration:none;padding:12px 0;margin:-12px 0}
 .rn-prog{font-size:13px;color:var(--muted);margin:10px 0 0}
 .rn-other{font-size:14px}
-.doc a.rn-btn{text-decoration:none;display:inline-block;background:var(--brand);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px}
-:root[data-theme="dark"] .doc a.rn-btn{color:#16121F}
+.rn-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+.doc .rn-ctl button.rn-btn{border:0;cursor:pointer;font:600 14px var(--body)}
+.doc .rn-ctl a.rn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);padding:8.5px 16.5px}
+.rn-reset{background:none;border:0;color:var(--muted);font:inherit;font-size:13.5px;text-decoration:underline;cursor:pointer;padding:12px 0}
+.rn-steps li[hidden]{display:none}
+.doc a.rn-btn,.doc .rn-ctl button.rn-btn{text-decoration:none;display:inline-block;background:var(--brand);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px}
+:root[data-theme="dark"] .doc a.rn-btn,:root[data-theme="dark"] .doc .rn-ctl button.rn-btn{color:#16121F}
 @media (max-width:420px){.rn-grid{grid-template-columns:1fr 1fr;gap:9px}.rn-card{flex-direction:column;gap:7px;padding:10px}}
 </style>"""
 
@@ -174,24 +179,51 @@ def write(url, s):
 
 PROGRESS_JS = """<script>
 (function(){
-  // Progress is this viewer's own, kept in their browser only.
-  var key = "mw-run-" + document.body.getAttribute("data-run");
+  // Rotating sets (5 Dec 2026, owner): every puzzle in the run is in the HTML so search engines
+  // see the lot, but a player gets one set at a time. Finish a set and the next one comes up.
+  // What has been played is kept in this browser only.
+  var box = document.querySelector(".rn-steps");
+  if (!box) return;
+  var SET = Number(box.getAttribute("data-set")) || 8;
+  var key = "mw-run-" + (document.body.getAttribute("data-run") || "x");
   var done = {};
   try { done = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) {}
-  var items = document.querySelectorAll(".rn-steps li");
-  var n = 0;
-  Array.prototype.forEach.call(items, function (li) {
-    var id = li.getAttribute("data-id");
-    if (done[id]) { li.classList.add("done"); n++; }
-    var a = li.querySelector(".rn-go");
-    if (a) a.addEventListener("click", function () {
-      done[id] = 1;
-      try { localStorage.setItem(key, JSON.stringify(done)); } catch (e) {}
+  var all = Array.prototype.slice.call(box.children);
+  var prog = document.querySelector(".rn-prog");
+  var more = document.querySelector(".rn-more");
+  var reset = document.querySelector(".rn-reset");
+  function save() { try { localStorage.setItem(key, JSON.stringify(done)); } catch (e) {} }
+  function id(li) { return li.getAttribute("data-id"); }
+  function show() {
+    var left = [], played = [];
+    all.forEach(function (li) { (done[id(li)] ? played : left).push(li); });
+    var set = left.slice(0, SET);
+    if (set.length < SET) set = set.concat(played.slice(0, SET - set.length)); // pool exhausted: start round again
+    var n = 0;
+    all.forEach(function (li) {
+      var on = set.indexOf(li) > -1;
+      li.hidden = !on;
+      li.classList.toggle("done", !!done[id(li)]);
+      if (on) { n++; li.querySelector(".rn-n span").textContent = n; }
     });
+    if (prog) prog.textContent = played.length
+      ? played.length + " of " + all.length + " played. Your progress stays on this device."
+      : "Work down the set, then load the next " + SET + ".";
+    if (more) more.hidden = left.length <= SET;
+    if (reset) reset.hidden = !played.length;
+  }
+  box.addEventListener("click", function (ev) {
+    var t = ev.target, a = t && t.closest ? t.closest(".rn-go") : null;
+    if (!a) return;
+    done[id(a.parentNode)] = 1; save();
   });
-  var p = document.querySelector(".rn-prog");
-  if (p) p.textContent = n ? n + " of " + items.length + " opened. Your progress is kept on this device." :
-    items.length + " puzzles. Work down the list, or dip in anywhere.";
+  if (more) more.addEventListener("click", function () {
+    all.forEach(function (li) { if (!li.hidden) done[id(li)] = 1; });
+    save(); show();
+    box.scrollIntoView({ block: "start", behavior: "smooth" });
+  });
+  if (reset) reset.addEventListener("click", function () { done = {}; save(); show(); });
+  show();
 })();
 </script>"""
 
@@ -208,15 +240,17 @@ def build():
     for slug in order:
         r = runs[slug]
         cards.append('<li><a class="rn-card" href="/runs/%s/">%s<span><b>%s</b>'
-                     '<small>%s</small></span></a></li>'
-                     % (slug, tile(slug, r), esc(r["name"]), esc(BLURB.get(slug, ""))))
+                     '<small>%d puzzles</small></span></a></li>'
+                     % (slug, tile(slug, r), esc(r["name"]), len(r["items"])))
     total = sum(len(r["items"]) for r in runs.values())
     body = (head(SITE + "/runs/", "Puzzle Runs: Medical Puzzles by Specialty | Malady Wise",
-                 "Play a run of %d past Malady Wise puzzles on one specialty, across %d different games: "
-                 "cardiology, neurology, dermatology, paediatrics and more. Free." % (total, 8), v)
+                 "Play a run of past Malady Wise puzzles on one specialty, eight at a time: cardiology, "
+                 "neurology, dermatology, paediatrics and more. %d puzzles across %d runs. Free."
+                 % (total, len(order)), v)
             + '<h1>Puzzle runs</h1>\n'
-            + '<p class="lede">Pick a specialty and play straight through it: eight past puzzles from eight '
-              'different games, all on the one topic. Good for revision, good for a long wait.</p>\n'
+            + ('<p class="lede">Pick a specialty and play straight through it: %d past puzzles '
+               'across the %d runs, eight at a time, each set drawn from different games. '
+               'Good for revision, good for a long wait.</p>\n' % (total, len(order)))
             + '<ul class="rn-grid">' + "".join(cards) + "</ul>\n"
             + '<p class="note">Every run is built from puzzles already published, so nothing here spoils '
               'today’s. New puzzles join the runs as they age out.</p>\n'
@@ -230,8 +264,8 @@ def build():
         r = runs[slug]
         urls.append("/runs/%s/" % slug)
         steps = []
+        sets = -(-len(r["items"]) // r.get("set", 8))
         for i, it in enumerate(r["items"], 1):
-            sub = it["head"] or it["gameName"]
             steps.append('<li data-id="%s"><span class="rn-n"><span>%d</span></span>'
                          '<span class="rn-b"><b>%s</b><small>%s%s</small></span>'
                          '<a class="rn-go" href="%s?date=%s">Play ›</a></li>'
@@ -240,10 +274,10 @@ def build():
                             esc(nice(it["date"])), esc(it["path"]), esc(it["date"])))
         others = " ".join('<a href="/runs/%s/">%s</a>' % (s, esc(runs[s]["name"]))
                           for s in order if s != slug)
-        title = "%s Puzzle Run: %d Medical Puzzles | Malady Wise" % (r["name"], len(r["items"]))
-        desc = ("A %s puzzle run: %d free medical puzzles on %s, one after another, across %d different games. "
-                "%s" % (r["name"].lower(), len(r["items"]), r["name"].lower(),
-                        len({i["game"] for i in r["items"]}), BLURB.get(slug, "")))
+        title = "%s Puzzle Run: %d Free Medical Puzzles | Malady Wise" % (r["name"], len(r["items"]))
+        desc = ("A %s puzzle run: %d free medical puzzles on %s, played eight at a time across %d different "
+                "games. %s" % (r["name"].lower(), len(r["items"]), r["name"].lower(),
+                               len({i["game"] for i in r["items"]}), BLURB.get(slug, "")))
         ld = {"@context": "https://schema.org", "@type": "CollectionPage",
               "name": "%s puzzle run" % r["name"], "url": "%s/runs/%s/" % (SITE, slug),
               "description": desc,
@@ -254,11 +288,14 @@ def build():
                 .replace("<body>", '<body data-run="%s">' % esc(slug))
                 + '<p class="meta"><a href="/runs/">Puzzle runs</a> › %s</p>\n' % esc(r["name"])
                 + '<div class="rn-head">%s<h1>%s puzzle run</h1></div>\n' % (tile(slug, r), esc(r["name"]))
-                + '<p class="lede">%s Eight past puzzles, eight different games, all %s.</p>\n'
-                % (esc(BLURB.get(slug, "")), esc(r["name"].lower()))
+                + '<p class="lede">%s %d past puzzles across %d games, eight at a time.</p>\n'
+                % (esc(BLURB.get(slug, "")), len(r["items"]), len({i["game"] for i in r["items"]}))
                 + '<p class="rn-prog"></p>\n'
-                + '<ol class="rn-steps">' + "".join(steps) + "</ol>\n"
-                + '<p><a class="rn-btn" href="/">Today’s puzzles</a></p>\n'
+                + ('<ol class="rn-steps" data-set="%d">' % r.get("set", 8)) + "".join(steps) + "</ol>\n"
+                + ('<p class="rn-ctl"><button type="button" class="rn-btn rn-more" hidden>Next %d ›</button>'
+                   % r.get("set", 8))
+                + '<a class="rn-btn rn-ghost" href="/">Today’s puzzles</a>'
+                + '<button type="button" class="rn-reset">Start again</button></p>\n'
                 + '<h2>Other runs</h2>\n<p class="rn-other">%s</p>\n' % others
                 + '<p class="meta"><em>Updated %s. Built from puzzles already published, so nothing here '
                   'spoils today’s.</em></p>\n' % UPDATED

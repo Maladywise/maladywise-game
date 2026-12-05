@@ -18,8 +18,12 @@ import json, os, re, sys, glob, datetime, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "runs.json")
 MIN_SCORE = 3          # a title/answer hit plus one body hit, or two body hits
-PER_RUN = 8            # puzzles in a run
-MIN_GAMES = 4          # a run must span at least this many different games
+POOL_MIN = 4           # 5 Dec 2026 (owner): cut the weak tail. A score of 3 is a single
+                       # keyword hit with nothing backing it up, which is how a puzzle that
+                       # merely mentions the heart ends up in the cardiology run.
+SET_SIZE = 8           # puzzles shown at a time; the rest load as the player works through
+MIN_POOL = 8           # a run needs at least one full set
+MIN_GAMES = 4          # ...spanning at least this many different games
 
 # Specialty: (name, slug, icon key, strong terms, supporting terms)
 # Strong terms score 3 anywhere and 5 in the answer or title; supporting score 1.
@@ -226,6 +230,42 @@ def score(e):
     return best, also
 
 
+def interleave(pool):
+    """Order a pool so each run of eight is mixed: different games back to back, and
+    difficulty rotating rather than all the easy ones first."""
+    DIFF = ["Easy", "Medium", "Hard", "Genius", "Einstein", ""]
+    by_game = {}
+    for e in pool:
+        by_game.setdefault(e["game"], []).append(e)
+    # Each game starts its difficulty rotation at a different point, so the first set of
+    # eight is a genuine mix rather than every game's easiest puzzle (owner, 5 Dec 2026).
+    for gi, g in enumerate(sorted(by_game)):   # inside a game, rotate difficulty
+        buckets = {}
+        for e in by_game[g]:
+            buckets.setdefault(e["diff"], []).append(e)
+        for k in buckets:
+            buckets[k].sort(key=lambda e: -e["score"])
+        out, i = [], gi
+        while any(buckets.values()):
+            d = DIFF[i % len(DIFF)]
+            if buckets.get(d):
+                out.append(buckets[d].pop(0))
+            elif not any(buckets.get(x) for x in DIFF):
+                break
+            i += 1
+            if i > 400:
+                break
+        out += [e for b in buckets.values() for e in b]
+        by_game[g] = out
+    games = sorted(by_game, key=lambda g: -len(by_game[g]))   # round robin across games
+    out = []
+    while any(by_game[g] for g in games):
+        for g in games:
+            if by_game[g]:
+                out.append(by_game[g].pop(0))
+    return out
+
+
 def build():
     es = entries()
     for e in es:
@@ -234,26 +274,21 @@ def build():
         e["also"] = also
     runs = {}
     for (name, slug, icon, _s, _t) in SPECIALTIES:
-        pool = sorted([e for e in es if e["spec"] == slug or slug in e.get("also", {})],
-                      key=lambda e: -(e["score"] if e["spec"] == slug else e["also"][slug]))
-        # one puzzle per game first, best-scoring, then top up; variety beats raw score
-        picked, used = [], set()
-        for e in pool:
-            if e["game"] not in used:
-                picked.append(e)
-                used.add(e["game"])
-            if len(picked) >= PER_RUN:
-                break
-        for e in pool:
-            if len(picked) >= PER_RUN:
-                break
-            if e not in picked:
-                picked.append(e)
-        picked.sort(key=lambda e: (list(GAMES).index(e["game"])))
+        def collect(th):
+            out = []
+            for e in es:
+                sc = e["score"] if e["spec"] == slug else e.get("also", {}).get(slug, 0)
+                if sc >= th and (e["spec"] == slug or slug in e.get("also", {})):
+                    out.append(dict(e, score=sc))
+            return out
+        pool = collect(POOL_MIN)
+        if len(pool) < MIN_POOL:
+            pool = collect(MIN_SCORE)      # a thin specialty keeps its weaker matches
+        pool = interleave(pool)
         runs[slug] = {
-            "name": name, "icon": icon, "pool": len(pool),
+            "name": name, "icon": icon, "pool": len(pool), "set": SET_SIZE,
             "items": [{"game": e["game"], "gameName": e["gameName"], "date": e["date"],
-                       "path": e["path"], "head": e["head"], "difficulty": e["diff"]} for e in picked],
+                       "path": e["path"], "difficulty": e["diff"]} for e in pool],
         }
     return es, runs
 
@@ -262,14 +297,16 @@ if __name__ == "__main__":
     es, runs = build()
     tagged = sum(1 for e in es if e["spec"])
     print("%d past puzzles, %d tagged (%.0f%%)" % (len(es), tagged, 100 * tagged / max(len(es), 1)))
+    good = {}
     for slug, r in runs.items():
-        ok = len(r["items"]) >= PER_RUN and len({i["game"] for i in r["items"]}) >= MIN_GAMES
-        print("  %-20s pool %3d  run %d  games %d  %s"
-              % (r["name"], r["pool"], len(r["items"]), len({i["game"] for i in r["items"]}),
-                 "" if ok else "** thin **"))
+        games = len({i["game"] for i in r["items"]})
+        ok = r["pool"] >= MIN_POOL and games >= MIN_GAMES
+        if ok:
+            good[slug] = r
+        print("  %-20s pool %3d  sets %d  games %2d  %s"
+              % (r["name"], r["pool"], -(-r["pool"] // SET_SIZE), games, "" if ok else "** dropped **"))
     if "--report" not in sys.argv:
-        good = {k: v for k, v in runs.items()
-                if len(v["items"]) >= PER_RUN and len({i["game"] for i in v["items"]}) >= MIN_GAMES}
-        json.dump({"built": datetime.date.today().isoformat(), "runs": good},
+        json.dump({"built": datetime.date.today().isoformat(), "set": SET_SIZE, "runs": good},
                   open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print("\nwrote", OUT, "with", len(good), "runs")
+        print("\nwrote %s with %d runs, %d puzzles"
+              % (OUT, len(good), sum(r["pool"] for r in good.values())))

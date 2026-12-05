@@ -1754,7 +1754,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (!slot || !RUNS || !RUNS.length) return;
       slot.innerHTML = '<section class="rnrow" id="g-runs"><div class="t3-head"><h2>Puzzle runs</h2>' +
         '<span><a href="/runs/">All ' + RUNS.length + " \u203a</a></span></div>" +
-        '<p class="rnrow-l">Play a whole specialty back to back, from the archive.</p><div class="rnrow-g">' +
+        '<p class="rnrow-l">Play a whole specialty back to back, eight puzzles at a time.</p><div class="rnrow-g">' +
         RUNS.map(function (r) {
           return '<a class="rnr" href="/runs/' + esc2(r.slug) + '/"><span class="rnr-ic" style="background:' +
             esc2(r.colour) + '"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" ' +
