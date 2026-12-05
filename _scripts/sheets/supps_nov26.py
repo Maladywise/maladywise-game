@@ -72,7 +72,7 @@ S("magnesium", "Magnesium supplements", "Magnesium", "Magnesium Supplements: Cra
   ["Long-term proton pump inhibitors (like omeprazole) can lower magnesium: ask about a blood test.", "Check the label for vitamin B6 (pyridoxine); keep total B6 low.", "If it gives you diarrhoea, try glycinate or a lower dose."],
   [("Does magnesium help leg cramps?", "Probably not for typical night cramps. A Cochrane review found it unlikely to help. Stretching before bed may."),
    ("Which form of magnesium is best?", "Glycinate and citrate are absorbed better and gentler on the gut. Oxide is cheap and works well as a laxative.")],
-  [ODS, COCH], [("Vitamin B6 toxicity", "/vitamin-b6-toxicity/"), ("Constipation", "/constipation/"), ("Migraine", "/migraine/")], label="Mineral")
+  [ODS, COCH], [("Vitamin B6 toxicity", "/vitamin-b6/"), ("Constipation", "/constipation/"), ("Migraine", "/migraine/")], label="Mineral")
 
 S("zinc", "Zinc supplements", "Zinc", "Zinc Supplements: Colds, Immunity, Acne and Safety",
   "Zinc supplements explained: zinc lozenges for colds, deficiency, acne, how much is too much, copper deficiency with long-term high doses, and interactions.",
@@ -132,7 +132,7 @@ S("multivitamins", "Multivitamins", "Multivitamins", "Multivitamins: Do You Need
   ["Food first: a varied diet beats a pill.", "Vegans need reliable vitamin B12.", "Keep iron-containing vitamins away from children: iron overdose is dangerous."],
   [("Is it worth taking a multivitamin?", "For most healthy adults eating a varied diet, probably not. Trials show no protection against heart disease or cancer."),
    ("Can multivitamins be harmful?", "Usually not at standard doses, but vitamin B6 adds up across products and can cause nerve damage. Check every label.")],
-  [ODS], [("Vitamin B6 toxicity", "/vitamin-b6-toxicity/"), ("Pregnancy supplements", "/medicines/pregnancy-supplements/"), ("Vitamin A", "/vitamin-a/")], label="Vitamin")
+  [ODS], [("Vitamin B6 toxicity", "/vitamin-b6/"), ("Pregnancy supplements", "/medicines/pregnancy-supplements/"), ("Vitamin A", "/vitamin-a/")], label="Vitamin")
 
 S("vitamin-b12-supplements", "Vitamin B12 supplements", "Vitamin B12", "Vitamin B12 Supplements: Tablets, Injections and Who Needs Them",
   "Vitamin B12 supplements explained: who gets deficient (vegans, metformin, PPIs, pernicious anaemia), high-dose tablets versus injections, and what they won’t do.",
@@ -232,7 +232,7 @@ S("selenium", "Selenium", "Selenium", "Selenium Supplements: Thyroid Eye Disease
   ["One to two Brazil nuts can provide a day’s selenium.", "Australian soils vary; most people on a mixed diet get enough."],
   [("Does selenium help the thyroid?", "It helps mild Graves’ eye disease. For Hashimoto’s, it can lower antibodies, but symptom benefit isn’t clear."),
    ("Can you take too much selenium?", "Yes. Over 400 mcg a day long term can cause hair and nail loss, garlic breath and nerve problems.")],
-  [ODS], [("Thyroid", "/thyroid/"), SUPP_HUB], label="Mineral")
+  [ODS], [("Thyroid", "/underactive-thyroid/"), SUPP_HUB], label="Mineral")
 
 S("creatine", "Creatine", "Creatine", "Creatine: Muscle Strength, Safety and Kidney Blood Tests",
   "Creatine monohydrate explained: strength and muscle gains with training, dose (3 to 5 g a day), safety, weight gain from water, and why it raises creatinine on kidney tests.",
@@ -422,7 +422,7 @@ S("ashwagandha", "Ashwagandha (withania)", "Ashwagandha", "Ashwagandha (Withania
   ["Stop if you notice yellow eyes, dark urine or itch.", "Limit use to a few months until long-term safety is known."],
   [("Does ashwagandha reduce stress?", "Small, short trials suggest a modest effect. Larger, longer studies are needed."),
    ("Is ashwagandha safe?", "Short term, usually. Liver injury and thyroid effects have been reported. Avoid in pregnancy.")],
-  [NCCIH], [("Anxiety", "/anxiety/"), ("Sleep", "/sleep/"), ("Thyroid", "/thyroid/")], label="Herbal")
+  [NCCIH], [("Anxiety", "/anxiety/"), ("Sleep", "/sleep/"), ("Thyroid", "/underactive-thyroid/")], label="Herbal")
 
 S("milk-thistle", "Milk thistle (silymarin)", "Milk thistle", "Milk Thistle for the Liver: What the Evidence Says",
   "Milk thistle (silymarin) explained: evidence for fatty liver, alcohol-related and viral hepatitis, ‘detox’ claims, and its hospital use for death cap mushroom poisoning.",
@@ -500,7 +500,7 @@ S("garlic", "Garlic supplements", "Garlic", "Garlic Supplements: Blood Pressure,
   ["Don’t swap prescribed blood pressure tablets for garlic.", "Cooking with garlic is great for flavour, less so for blood pressure."],
   [("Does garlic lower blood pressure?", "Yes, modestly, in people with high blood pressure. It doesn’t replace prescribed treatment."),
    ("Is garlic safe with blood thinners?", "Supplements may increase bleeding risk. Check with your doctor.")],
-  [NCCIH, COCH], [("High blood pressure", "/high-blood-pressure/"), ("Cholesterol", "/cholesterol/"), ("Blood thinners", "/medicines/blood-thinners/")], label="Herbal")
+  [NCCIH, COCH], [("High blood pressure", "/blood-pressure/"), ("Cholesterol", "/cholesterol/"), ("Blood thinners", "/medicines/blood-thinners/")], label="Herbal")
 
 S("olive-leaf-extract", "Olive leaf extract", "Olive leaf extract", "Olive Leaf Extract: Immunity, Colds and Blood Pressure",
   "Olive leaf extract explained: what human evidence exists for colds, immunity and blood pressure, side effects and interactions.",

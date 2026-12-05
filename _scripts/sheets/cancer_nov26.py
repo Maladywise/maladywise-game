@@ -91,7 +91,7 @@ fact("breast-cancer",
  [("Cancer Australia: Breast cancer statistics", "https://www.canceraustralia.gov.au/cancer-types/breast-cancer/breast-cancer-australia-statistics"),
   ("BreastScreen Australia Program (health.gov.au)", "https://www.health.gov.au/our-work/breastscreen-australia-program"),
   ("Cancer Council: Breast cancer", "https://www.cancer.org.au/cancer-information/types-of-cancer/breast-cancer")],
- [("Cancer Screening", "/cancer-screening/"), ("Genetics", "/genetics/"), ("Smoking", "/smoking/")],
+ [("Cancer Screening", "/cancer-screening/"), ("Genetics", "/genetics/"), ("Smoking", "/quit-smoking/")],
  groups=["Women’s health", "Other"], blurb="The most common cancer in women, with 93% surviving 5 years. Free mammograms from 40.",
  search="breast cancer lump mammogram breastscreen brca mastectomy")
 
@@ -134,7 +134,7 @@ fact("lung-cancer",
  [("Cancer Australia: Lung cancer statistics", "https://www.canceraustralia.gov.au/cancer-types/lung-cancer/lung-cancer-australia-statistics"),
   ("How the National Lung Cancer Screening Program works (health.gov.au)", "https://www.health.gov.au/our-work/nlcsp/how-it-works"),
   ("Cancer Council: Lung cancer", "https://www.cancer.org.au/cancer-information/types-of-cancer/lung-cancer")],
- [("Quit Smoking", "/quit-smoking/"), ("Smoking", "/smoking/"), ("Cancer Screening", "/cancer-screening/"), ("Mesothelioma", "/mesothelioma/")],
+ [("Quit Smoking", "/quit-smoking/"), ("Smoking", "/quit-smoking/"), ("Cancer Screening", "/cancer-screening/"), ("Mesothelioma", "/mesothelioma/")],
  groups=["Lungs and breathing", "Other"], blurb="Australia’s biggest cancer killer. Free screening scans for people at high risk.",
  search="lung cancer cough blood smoking screening low dose ct nlcsp")
 
@@ -172,7 +172,7 @@ fact("kidney-cancer",
  [("Cancer Australia: Kidney cancer statistics", "https://canceraustralia.gov.au/cancer-types/kidney-cancer/kidney-cancer-australia-statistics"),
   ("Cancer Australia: What is kidney cancer?", "https://canceraustralia.gov.au/cancer-types/kidney-cancer"),
   ("Cancer Council: Kidney cancer", "https://www.cancer.org.au/cancer-information/types-of-cancer/kidney-cancer")],
- [("Bladder Cancer", "/bladder-cancer/"), ("Chronic Kidney Disease", "/chronic-kidney-disease/"), ("Kidney Stones", "/kidney-stones/"), ("Smoking", "/smoking/")],
+ [("Bladder Cancer", "/bladder-cancer/"), ("Chronic Kidney Disease", "/chronic-kidney-disease/"), ("Kidney Stones", "/kidney-stones/"), ("Smoking", "/quit-smoking/")],
  groups=["Other"], blurb="Usually found by accident on a scan, often early. 83% survive 5 years.",
  search="kidney cancer renal cell carcinoma blood in urine nephrectomy")
 
@@ -215,6 +215,6 @@ fact("mesothelioma",
  [("Mesothelioma cases hold steady as survival slowly improves (Medical Republic, reporting the Australian Mesothelioma Registry)", "https://www.medicalrepublic.com.au/?p=119813"),
   ("Cancer Australia: Mesothelioma statistics", "https://canceraustralia.gov.au/cancer-types/mesothelioma/mesothelioma-australia-statistics"),
   ("Cancer Council: Mesothelioma", "https://www.cancer.org.au/cancer-information/types-of-cancer/mesothelioma")],
- [("Lung Cancer", "/lung-cancer/"), ("Smoking", "/smoking/"), ("Cancer Screening", "/cancer-screening/")],
+ [("Lung Cancer", "/lung-cancer/"), ("Smoking", "/quit-smoking/"), ("Cancer Screening", "/cancer-screening/")],
  groups=["Lungs and breathing", "Other"], blurb="A rare cancer caused by asbestos, decades after exposure.",
  search="mesothelioma asbestos pleural cancer compensation")

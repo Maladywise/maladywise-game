@@ -177,7 +177,7 @@ fact("biotin",
   ("Can biotin affect blood tests?", "Yes. High-dose biotin can make some thyroid, hormone and troponin (heart) tests falsely high or low. Tell your doctor and ask whether to pause it before blood tests."),
   ("What causes biotin deficiency?", "Rarely: inherited biotinidase deficiency (found on newborn screening), eating many raw egg whites, some anticonvulsants, or long-term tube or IV feeding.")],
  [NRV], [("Dasgupta A et al. Immunoassay design and biotin interference (Adv Clin Chem 2022)", "https://pubmed.ncbi.nlm.nih.gov/35953126/"), ("NIH Office of Dietary Supplements: Biotin", ODS % "Biotin")],
- [("Hair loss", "/hair-loss/"), ("Thyroid", "/thyroid/"), ("Pantothenic acid (B5)", "/pantothenic-acid/"), ("Iron", "/iron/")],
+ [("Hair loss", "/hair-loss/"), ("Thyroid", "/underactive-thyroid/"), ("Pantothenic acid (B5)", "/pantothenic-acid/"), ("Iron", "/iron/")],
  groups=["Blood and nutrition"], blurb="Rare deficiency, weak hair claims, and a supplement that can wreck thyroid and heart tests.",
  search="biotin vitamin b7 deficiency hair loss nails raw egg white avidin biotinidase blood test interference thyroid troponin")
 

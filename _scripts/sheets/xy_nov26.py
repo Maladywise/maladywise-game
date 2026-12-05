@@ -71,7 +71,7 @@ fact("xanthelasma",
   ("Can xanthelasma come back after removal?", "Yes. They often return, especially if cholesterol is high.")],
  [("Heart Foundation: Know your risks", "https://www.heartfoundation.org.au/your-heart/know-your-risks", "Heart risk and cholesterol information. Free.")],
  [("Christoffersen M et al. Xanthelasmata, arcus corneae and ischaemic vascular disease (BMJ, 2011): summary", "https://www.eurekalert.org/pub_releases/2011-09/bmj-ypa091411.php")],
- [("Cholesterol", "/cholesterol/"), ("High blood pressure", "/high-blood-pressure/")],
+ [("Cholesterol", "/cholesterol/"), ("High blood pressure", "/blood-pressure/")],
  groups=["Skin", "Heart and lifestyle"], blurb="Yellow cholesterol patches on the eyelids: harmless, but a reason to check heart risk.",
  search="xanthelasma yellow patches eyelids cholesterol deposits xanthelasma palpebrarum heart disease removal laser")
 

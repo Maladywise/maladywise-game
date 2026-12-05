@@ -240,7 +240,7 @@ med("varenicline", "Varenicline (Champix): Quit Smoking Pill, Side Effects, Succ
   ("Does varenicline cause depression?", "The large EAGLES trial found no significant increase in serious neuropsychiatric events compared with placebo, including in people with mental illness. Report any mood change."),
   ("Is Champix still available?", "The Champix brand was withdrawn in 2021, but generic varenicline is available and PBS-listed.")],
  [("Quit (Quitline 13 78 48)", "https://www.quit.org.au/"), ("PBS: Varenicline", PBS + "varenicline")],
- [("Quit smoking", "/quit-smoking/"), ("Smoking", "/smoking/"), ("Bupropion", "/medicines/bupropion/")])
+ [("Quit smoking", "/quit-smoking/"), ("Smoking", "/quit-smoking/"), ("Bupropion", "/medicines/bupropion/")])
 
 med("tamsulosin", "Tamsulosin (Flomax): Enlarged Prostate and Kidney Stone Uses",
  "Tamsulosin explained: improving urine flow with an enlarged prostate, helping kidney stones pass, dizziness on standing, ejaculation changes and the cataract surgery warning.",

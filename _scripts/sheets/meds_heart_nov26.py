@@ -34,7 +34,7 @@ med("calcium-channel-blockers", "Calcium Channel Blockers: Amlodipine, Felodipin
   ("Is amlodipine a good blood pressure tablet?", "Yes. It’s one of the main first-line choices, taken once a day, and works well in older people and people of African or Asian descent."),
   ("Can I drink grapefruit juice with amlodipine?", "Amlodipine is only mildly affected; felodipine, nifedipine and verapamil are affected more. Check with your pharmacist.")],
  [HF_BP, ("PBS: Amlodipine", PBS + "amlodipine"), ("PBS: Diltiazem", PBS + "diltiazem")],
- [("High blood pressure", "/high-blood-pressure/"), ("Sartans (ARBs)", "/medicines/sartans/"), ("ACE inhibitors", "/medicines/ace-inhibitors/")])
+ [("High blood pressure", "/blood-pressure/"), ("Sartans (ARBs)", "/medicines/sartans/"), ("ACE inhibitors", "/medicines/ace-inhibitors/")])
 
 med("sartans", "Sartans (ARBs): Candesartan, Irbesartan, Telmisartan, Losartan",
  "Sartans (angiotensin receptor blockers) explained: candesartan, irbesartan, telmisartan, losartan and others for blood pressure, heart failure and kidney protection. Side effects and blood tests.",
@@ -65,7 +65,7 @@ med("sartans", "Sartans (ARBs): Candesartan, Irbesartan, Telmisartan, Losartan",
   ("Do sartans protect the kidneys?", "Yes. In people with protein in the urine, especially with diabetes, they slow the decline in kidney function."),
   ("Can I take a sartan when pregnant?", "No. They can harm the baby’s kidneys. Talk to your doctor before pregnancy about switching.")],
  [HF_BP, ("PBS: Candesartan", PBS + "candesartan"), ("PBS: Irbesartan", PBS + "irbesartan")],
- [("ACE inhibitors", "/medicines/ace-inhibitors/"), ("High blood pressure", "/high-blood-pressure/"), ("Chronic kidney disease", "/chronic-kidney-disease/")])
+ [("ACE inhibitors", "/medicines/ace-inhibitors/"), ("High blood pressure", "/blood-pressure/"), ("Chronic kidney disease", "/chronic-kidney-disease/")])
 
 med("diuretics", "Diuretics (Water Tablets): Furosemide and Spironolactone",
  "Diuretics (water tablets) explained: furosemide, hydrochlorothiazide, indapamide, chlortalidone and spironolactone for blood pressure, heart failure and swelling. Side effects and blood tests.",
@@ -98,7 +98,7 @@ med("diuretics", "Diuretics (Water Tablets): Furosemide and Spironolactone",
   ("Do diuretics cause gout?", "Thiazide and loop diuretics raise uric acid and can trigger gout. Your doctor may change medicine or add gout prevention."),
   ("Why is spironolactone used for acne?", "It blocks androgen hormones that drive oil production. It’s used off label in women with hormonal acne or excess hair.")],
  [HF_BP, ("PBS: Furosemide", PBS + "frusemide"), ("PBS: Spironolactone", PBS + "spironolactone")],
- [("High blood pressure", "/high-blood-pressure/"), ("Heart failure", "/heart-failure/"), ("Gout", "/gout/")])
+ [("High blood pressure", "/blood-pressure/"), ("Heart failure", "/heart-failure/"), ("Gout", "/gout/")])
 
 med("blood-thinners", "Blood Thinners: Apixaban, Rivaroxaban, Dabigatran and Warfarin",
  "Blood thinners (anticoagulants) explained: apixaban, rivaroxaban, dabigatran and warfarin for atrial fibrillation, clots in the legs and lungs. Bleeding risk, INR tests, interactions and missed doses.",

@@ -179,7 +179,7 @@ fact("thyroid-cancer",
  [CC],
  [("Cancer Australia: Thyroid cancer statistics", "https://www.canceraustralia.gov.au/cancer-types/thyroid-cancer/thyroid-cancer-australia-statistics"),
   ("Cancer Council: Thyroid cancer", "https://www.cancer.org.au/cancer-information/types-of-cancer/thyroid-cancer")],
- [("Thyroid", "/thyroid/"), ("Genetics", "/genetics/"), ("Cancer Screening", "/cancer-screening/")],
+ [("Thyroid", "/underactive-thyroid/"), ("Genetics", "/genetics/"), ("Cancer Screening", "/cancer-screening/")],
  groups=["Other"], blurb="Most thyroid lumps aren’t cancer, and most thyroid cancer is very treatable.",
  search="thyroid cancer thyroid nodule neck lump papillary follicular medullary radioactive iodine thyroxine")
 

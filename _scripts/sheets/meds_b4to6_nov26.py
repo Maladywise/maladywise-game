@@ -138,7 +138,7 @@ med("levothyroxine", "Levothyroxine (Eltroxin, Oroxine): How to Take Thyroid Tab
   ("Can I switch levothyroxine brands?", "Brands may not be exactly interchangeable. Stay on one brand, and if it changes, have a TSH test about 6 weeks later."),
   ("Does levothyroxine cause weight gain?", "No. At the right dose it restores normal metabolism; untreated hypothyroidism is what causes weight gain.")],
  [("Healthdirect: Hypothyroidism", "https://www.healthdirect.gov.au/hypothyroidism"), ("PBS: Levothyroxine", PBS + "levothyroxine")],
- [("Underactive thyroid", "/underactive-thyroid/"), ("Thyroid", "/thyroid/")])
+ [("Underactive thyroid", "/underactive-thyroid/"), ("Thyroid", "/underactive-thyroid/")])
 
 med("the-pill", "The Combined Pill: Side Effects, Clot Risk and Missed Pills",
  "The combined oral contraceptive pill explained: how well it works, common brands, side effects, blood clot risk compared with pregnancy, missed-pill rules and who shouldn't take it.",
