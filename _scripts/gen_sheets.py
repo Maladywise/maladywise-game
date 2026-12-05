@@ -15,6 +15,16 @@ JSON-LD, the print button (one-page print is handled by assets/shell.js), Relate
 """
 import datetime, html, json, os, re, sys
 
+EXTRA = {}  # per-slug extra FAQs, tips and body blocks for pages that were too thin (5 Dec 2026)
+try:
+    _xp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sheets", "extra_dec26.py")
+    if os.path.exists(_xp):
+        _x = {}
+        exec(compile(open(_xp, encoding="utf-8").read(), _xp, "exec"), _x)
+        EXTRA = _x.get("EXTRA", {})
+except Exception as _e:
+    print("extra_dec26 not loaded:", _e)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today()
 UPDATED = "%d %s %d" % (TODAY.day, TODAY.strftime("%B"), TODAY.year)
@@ -140,6 +150,12 @@ def fact(slug, title, desc, h1, name, lede, body, faq, res, src, related, groups
 def med(slug, title, desc, h1, name, tags, lede, quick, glance, sass, brands, how, used, se_summary, se, urgent, good, faq, src, related,
         index_label="", blurb="", extra=""):
     """se = list of (cls, label, range, [items]); cls in v,c,u,r,vr (very common .. very rare)."""
+    x = EXTRA.get(slug)  # extra depth for thin pages (5 Dec 2026), kept in _scripts/sheets/extra_dec26.py
+    if x:
+        good = list(good) + list(x.get("good", []))
+        faq = list(faq) + list(x.get("faq", []))
+        if x.get("body"):
+            extra = (extra or "") + x["body"]
     url = "/medicines/%s/" % slug
     out = head(url, title, desc, faq, name, "Drug info", "MedicalEntity", [("Malady Wise", "/"), ("Medicines", "/medicines/"), (h1, url)])
     out += "<h1>%s</h1>\n<p class=\"drug-tags\">%s</p>\n<p class=\"lede\">%s</p>\n" % (
