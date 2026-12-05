@@ -1,0 +1,94 @@
+{
+ "finding-a-gp": {
+  "name": "Finding a GP",
+  "group": "services",
+  "note": "<p class=\"callout\"><b>How to find a GP in Newcastle and the Hunter, and where to go when your own practice is shut.</b> For a regular GP, the <a href=\"https://www.healthdirect.gov.au/australian-health-services\" rel=\"noopener\">healthdirect service finder</a> lists every practice near you and says whether it bulk bills. We don't duplicate that list here, because whether a practice bulk bills or is taking new patients changes month to month and a stale list sends people to the wrong door. Ring the practice and ask four things: are you taking new patients, do you bulk bill me, what is the gap, and how long is the wait for a routine appointment. It is worth staying with one practice: your GP knows your history, and longer relationships are linked to fewer hospital admissions.</p><p class=\"callout\"><b>When your practice is closed,</b> the services below are all bulk billed with a Medicare card. Urgent care clinics are for things you'd normally see a GP about but that can't wait: sprains, minor fractures, cuts needing stitches, infections, rashes, fevers. They are not for chest pain, stroke symptoms, severe breathing trouble or major injury — that is <b>000</b> or an emergency department. For advice at any hour, <a href=\"https://www.healthdirect.gov.au/\" rel=\"noopener\">healthdirect</a> has a free registered nurse on <b>1800 022 222</b>, 24 hours. Hours below were checked on the date shown and do change, especially on public holidays, so ring ahead.</p>",
+  "people": [
+   {
+    "name": "GP Access After Hours",
+    "specialty": "After-hours GP service (five clinics)",
+    "practice": "Hunter Primary Care",
+    "address": "Belmont, Waratah, New Lambton, Metford and Toronto — phone first, they book you in",
+    "suburb": "Belmont",
+    "phone": "(02) 4926 0500",
+    "website": "https://hunterprimarycare.com.au/general-health-services/gp-access-after-hours/",
+    "eligibility": "Phone assessment first, then an appointment at a clinic or a telehealth consult. Bulk billed for Medicare-eligible patients; a fee applies without a Medicare card.",
+    "interests": [
+     "Belmont Hospital, 16 Croudace Bay Road, Belmont — weeknights 6pm–10pm, Sat 1pm–10pm, Sun and public holidays 9am–10pm",
+     "Calvary Mater, 20 Edith Street, Waratah — weeknights 6pm–10pm, Sat 1pm–8pm, Sun and public holidays 9am–10pm",
+     "John Hunter Hospital, Lookout Road, New Lambton — weeknights 6pm–10pm, Sat 1pm–10pm, Sun and public holidays 9am–10pm",
+     "Maitland Hospital, 51 Metford Road, Metford — weeknights 6pm–10pm, Sat 1pm–10pm, Sun and public holidays 9am–10pm",
+     "Westlakes Community Health Centre, 6 James Street, Toronto — weeknights 6pm–10pm, Sat 1pm–8pm, Sun and public holidays 9am–4pm"
+    ],
+    "practical": {"telehealth": "yes", "bulk_billing": "yes", "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Call centre open weeknights 5.30pm to 8am, from noon Saturday to 8am Monday, and 24 hours on public holidays", "No online booking: the service triages by phone and may offer telehealth instead of a clinic visit"],
+    "sources": ["https://hunterprimarycare.com.au/general-health-services/gp-access-after-hours/"],
+    "checked": "6 December 2026",
+    "tags": ["after hours", "GP", "bulk billed", "urgent care", "telehealth"]
+   },
+   {
+    "name": "Charlestown Medicare Urgent Care Clinic",
+    "specialty": "Medicare Urgent Care Clinic",
+    "practice": "Charlestown Medical & Dental Centre",
+    "address": "316 Charlestown Road, Charlestown NSW 2290",
+    "suburb": "Charlestown",
+    "website": "https://www.health.gov.au/our-work/medicare-urgent-care-clinics",
+    "eligibility": "Walk in, no appointment needed. Fully bulk billed with a Medicare card.",
+    "interests": ["Open seven days, reported as 8am to 8pm", "Sprains, minor fractures and wounds", "Infections, fevers and rashes", "An alternative to the emergency department for non-urgent problems"],
+    "practical": {"telehealth": null, "bulk_billing": "yes", "ndis": null, "new_patients": "yes"},
+    "inclusive": ["“All services are bulk billed” and “no appointment is needed, patients can walk in” (Department of Health)", "Hours differ between listings and on public holidays; ring ahead or check the federal clinic finder"],
+    "sources": ["https://www.health.gov.au/ministers/the-hon-mark-butler-mp/media/charlestown-medicare-urgent-care-clinic-now-open", "https://doccy.com.au/urgent-care-clinics/nsw/charlestown-medical-and-dental-centre-medicare-urgent-care-clinic", "https://www.newdoc.com.au/urgent-care-clinics/nsw/charlestown"],
+    "checked": "6 December 2026",
+    "tags": ["urgent care", "bulk billed", "walk in", "after hours", "Charlestown"]
+   },
+   {
+    "name": "Maitland Medicare Urgent Care Clinic",
+    "specialty": "Medicare Urgent Care Clinic",
+    "practice": "Urgent Care Network Australia",
+    "address": "53 Day Street, East Maitland NSW 2323",
+    "suburb": "East Maitland",
+    "phone": "(02) 4003 8459",
+    "website": "https://www.urgentcarenetworkaustralia.com.au/location/maitland-urgent-care-clinic/",
+    "eligibility": "Walk in, no appointment needed. Fully bulk billed with a valid Medicare card.",
+    "interests": ["Open 8am to 10pm, seven days", "Sprains, minor fractures and wounds", "Infections, fevers and rashes", "May stop taking patients near closing time when busy"],
+    "practical": {"telehealth": null, "bulk_billing": "yes", "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Moved here from its first site on 27 July 2026, so older listings give the wrong address", "“100% bulk-billed services with a valid Medicare card”"],
+    "sources": ["https://thephn.com.au/news/new-location-for-maitland-medicare-urgent-care-clinic", "https://www.urgentcarenetworkaustralia.com.au/location/maitland-urgent-care-clinic/"],
+    "checked": "6 December 2026",
+    "tags": ["urgent care", "bulk billed", "walk in", "after hours", "Maitland"]
+   },
+   {
+    "name": "Cessnock Medicare Urgent Care Clinic",
+    "specialty": "Medicare Urgent Care Clinic",
+    "practice": "Cessnock Medicare Urgent Care Clinic",
+    "address": "1/275 Vincent Street, Cessnock NSW 2325",
+    "suburb": "Cessnock",
+    "phone": "(02) 4013 5757",
+    "website": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/cessnock-2325-nsw/cessnock-medicare-urgent-care-clinic/urgent-care-service/ffc80c1e-e33c-44b5-941c-bd0cf79805ad",
+    "eligibility": "Walk in, no appointment needed. Bulk billed: no fee for eligible services with a Medicare card.",
+    "interests": ["Monday to Saturday 7am to 9pm", "Public holidays 8am to 8pm", "Sprains, minor fractures and wounds", "Infections, fevers and rashes"],
+    "practical": {"telehealth": null, "bulk_billing": "yes", "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Sunday hours are not listed; ring before you go"],
+    "sources": ["https://www.healthdirect.gov.au/australian-health-services/healthcare-service/cessnock-2325-nsw/cessnock-medicare-urgent-care-clinic/urgent-care-service/ffc80c1e-e33c-44b5-941c-bd0cf79805ad"],
+    "checked": "6 December 2026",
+    "tags": ["urgent care", "bulk billed", "walk in", "after hours", "Cessnock"]
+   },
+   {
+    "name": "Newcastle After Hours Surgery",
+    "specialty": "After-hours GP clinic",
+    "practice": "Newcastle After Hours Surgery",
+    "address": "154 Lambton Road, Broadmeadow NSW 2292",
+    "suburb": "Broadmeadow",
+    "phone": "(02) 4957 7778",
+    "website": "https://healthdirect.gov.au/australian-health-services/20083261/newcastle-after-hours-surgery/services/broadmeadow-2292-154-lambton-road",
+    "eligibility": "Bulk billed: no fee for eligible services with a Medicare card.",
+    "interests": ["Monday to Friday 6pm to 9pm", "Saturday noon to 9pm", "Sunday and public holidays 9am to 9pm", "Ordinary GP problems when your own practice is closed"],
+    "practical": {"telehealth": null, "bulk_billing": "yes", "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Shares a building with Broadmeadow Medical Centre, which does not bulk bill: say you are there for the After Hours Surgery"],
+    "sources": ["https://healthdirect.gov.au/australian-health-services/20083261/newcastle-after-hours-surgery/services/broadmeadow-2292-154-lambton-road"],
+    "checked": "6 December 2026",
+    "tags": ["after hours", "GP", "bulk billed", "Broadmeadow", "Newcastle"]
+   }
+  ]
+ }
+}
