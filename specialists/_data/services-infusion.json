@@ -1,0 +1,82 @@
+{
+ "iron-infusion": {
+  "name": "Iron infusion",
+  "group": "services",
+  "note": "<p class=\"callout\"><b>Day hospitals and infusion centres in the Hunter that give intravenous iron.</b> All of them need a referral from a GP or specialist, and most need a prescription for the iron as well, so check each service's own referral form before you book. Costs vary a lot: some charge a gap on top of the Medicare rebate, and the gap cannot be claimed from private health insurance. Our <a href=\"/tools/iron-infusion/\">iron infusion tool</a> and the <a href=\"/iron-infusion/\">iron infusion fact sheet</a> explain who needs one, what happens on the day, and the risk of skin staining. This list covers day hospitals and infusion centres only, not GP clinics that infuse in their own rooms — ask your GP whether they do it in-house, as that is often cheaper.</p>",
+  "people": [
+   {
+    "name": "Hunter Blood Group",
+    "specialty": "Haematology and infusion clinic",
+    "practice": "Hunter Blood Group",
+    "address": "Suite 2, 710 Hunter Street, Newcastle West NSW 2302",
+    "suburb": "Newcastle West",
+    "phone": "(02) 4092 7788",
+    "fax": "02 4092 7789",
+    "ereferral": "Online referral through the nfuse portal (nfuse.hunterblood.au), secure upload of a referral letter, post, fax or email",
+    "website": "https://hunterblood.au/content/our-services/iron-infusions",
+    "eligibility": "Adults 16 years and over. Under 16s are referred to a paediatric haematologist. GP or specialist referral required.",
+    "interests": ["Iron deficiency anaemia", "Ferinject (ferric carboxymaltose) infusion", "Iron infusion in pregnancy (second and third trimester)", "Oral iron not tolerated or not working", "Purpose-built infusion clinic"],
+    "practical": {"telehealth": null, "bulk_billing": "no", "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Published gap fees: $139 initial and subsequent Ferinject infusions, $181 after hours, consultation component only and not including pharmacy dispensing fees", "Gap may be lower once the Medicare Safety Net threshold is reached, and cannot be claimed from private health insurance", "Credit card, debit card, cash and Afterpay accepted for gap fees"],
+    "sources": ["https://hunterblood.au/content/our-services/iron-infusions", "https://hunterblood.au/infusions/iron"],
+    "checked": "5 December 2026",
+    "tags": ["iron infusion", "iron deficiency", "anaemia", "Ferinject", "haematology", "infusion"]
+   },
+   {
+    "name": "Newcastle Private Hospital — Infusion Services",
+    "specialty": "Private hospital infusion service",
+    "practice": "Newcastle Private Hospital",
+    "address": "14 Lookout Road, New Lambton Heights NSW 2305",
+    "suburb": "New Lambton Heights",
+    "phone": "(02) 4941 8400",
+    "fax": "02 4952 5704",
+    "ereferral": "Specialist referral. The team contacts the patient to arrange an education session and first treatment; call (02) 4941 8424 if not contacted within 48 hours of referral",
+    "website": "https://newcastleprivatehospital.com.au/services/infusions",
+    "eligibility": "Referral required. Open Monday to Friday.",
+    "interests": ["Iron infusions", "Blood and blood product transfusions", "Chemotherapy and immunotherapy", "Immunoglobulin infusions", "Targeted therapies", "Port-a-cath and PICC line management"],
+    "practical": {"telehealth": null, "bulk_billing": null, "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Education session offered face to face or by telephone, covering the treatment plan, duration and side effects"],
+    "sources": ["https://newcastleprivatehospital.com.au/services/infusions"],
+    "checked": "5 December 2026",
+    "tags": ["iron infusion", "infusion", "transfusion", "day oncology", "private hospital"]
+   },
+   {
+    "name": "Maitland Cancer Centre — Infusion Service",
+    "specialty": "Infusion service",
+    "practice": "Maitland Integrated Cancer Services",
+    "address": "Level 2, 175 Chisholm Road, East Maitland NSW 2323",
+    "suburb": "East Maitland",
+    "phone": "(02) 4937 9444",
+    "fax": "02 4931 2336",
+    "email": "mph.referrals@healthecare.com.au",
+    "ereferral": "GP referral using the Ferinject form, as an online form or a printable PDF, on the centre's infusion service page",
+    "website": "https://maitlandcancercentre.com.au/infusion-service",
+    "eligibility": "GP referral. Ferinject and zoledronic acid referral forms are both available.",
+    "interests": ["Iron infusions", "Ferinject (ferric carboxymaltose)", "Zoledronic acid infusion for bone health", "Haematology clinic run with Hunter Blood Group"],
+    "practical": {"telehealth": null, "bulk_billing": null, "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Open-access GP referral forms, online or printable, rather than a specialist appointment first"],
+    "sources": ["https://maitlandcancercentre.com.au/infusion-service", "https://maitlandcancercentre.com.au/haematology-by-hunter-blood-group"],
+    "checked": "5 December 2026",
+    "tags": ["iron infusion", "infusion", "Ferinject", "zoledronic acid", "Maitland"]
+   },
+   {
+    "name": "Lake Macquarie Private Hospital — Day Oncology Unit",
+    "specialty": "Day oncology and infusion unit",
+    "practice": "Lake Macquarie Private Hospital",
+    "address": "3 Sydney Street, Gateshead NSW 2290",
+    "suburb": "Gateshead",
+    "phone": "(02) 4943 3122",
+    "fax": "02 4943 5892",
+    "ereferral": "Referral required; contact the hospital for the current infusion referral process",
+    "website": "https://www.lakemacquarieprivate.com/Our-Services/Hospital-Facilities-and-Services",
+    "eligibility": "Referral required.",
+    "interests": ["Iron infusions", "Specialist drug infusions", "Intravenous rehydration", "Chemotherapy"],
+    "practical": {"telehealth": null, "bulk_billing": null, "ndis": null, "new_patients": "yes"},
+    "inclusive": ["Purpose designed and built private chemotherapy and infusion unit"],
+    "sources": ["https://www.lakemacquarieprivate.com/Our-Services/Hospital-Facilities-and-Services"],
+    "checked": "5 December 2026",
+    "tags": ["iron infusion", "infusion", "day oncology", "Lake Macquarie", "private hospital"]
+   }
+  ]
+ }
+}

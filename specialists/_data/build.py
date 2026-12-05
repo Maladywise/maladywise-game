@@ -233,6 +233,20 @@ TOGGLES = [("tele", "Telehealth"), ("bb", "Bulk billing stated"), ("ndis", "NDIS
 TOG_IF_ANY = {"auslan", "interp"}  # shown only on pages where at least one listing has it
 FINDNOTE = '<p class="sp-note sp-foot" id="sp-find-note">Listings come from public professional directories and practice websites, checked on the date shown. Not endorsements: confirm details with the practice. Badges show only where a practice says so publicly; many offer this care without advertising it.</p>'
 SHORTDATE = re.sub(r"^(\d+ [A-Z][a-z]{2})[a-z]*", r"\1", CHECKED)
+_MONTHS = {m: i for i, m in enumerate(
+    "January February March April May June July August September October November December".split(), 1)}
+
+
+def _dnum(t):
+    m = re.match(r"(\d{1,2}) ([A-Za-z]+) (\d{4})", (t or "").strip())
+    return (int(m.group(3)), _MONTHS.get(m.group(2), 0), int(m.group(1))) if m else (0, 0, 0)
+
+
+def pagedate(ppl):
+    """Newest 'checked' date on this page, short form; falls back to the sweep date."""
+    best = max((p.get("checked", "") for p in ppl), key=_dnum, default="")
+    return re.sub(r"^(\d+ [A-Z][a-z]{2})[a-z]*", r"\1", best) if _dnum(best) > _dnum(CHECKED) else SHORTDATE
+
 def finder(ppl, hub=False, extra=""):
     """Search box + Filters button + active-filter chips; every filter lives in a collapsed panel."""
     from collections import Counter
@@ -450,7 +464,9 @@ for lab, ppl in CATS.items():
         title = f"{pl} in Newcastle NSW and the Hunter | Malady Wise"
         desc = f"Find a {one} in Newcastle, Lake Macquarie, Maitland or the Hunter: {len(ppl)} listed, with phone, address, interests and telehealth notes."
     if lab in SERVICE_LABELS: desc = f"{lab} services in Newcastle and the Hunter, NSW: Aboriginal medical services, health workers and hospital liaison."
-    body = (f'<h1>{e(lab)}</h1><p class="sp-sum">{len(ppl)} listed · checked {SHORTDATE}</p>' + PAGE_NOTE.get(lab, "") +
+    # 5 Dec 2026 (owner): show this page's own newest check date, not the quarterly sweep date,
+    # so a page added or refreshed between sweeps doesn't look staler than it is.
+    body = (f'<h1>{e(lab)}</h1><p class="sp-sum">{len(ppl)} listed · checked {pagedate(ppl)}</p>' + PAGE_NOTE.get(lab, "") +
             finder(ppl, extra=langsel(ppl) + LANGBOX) + publicbox(lab) + '<p class="sp-tools"><span class="sp-count" aria-live="polite"></span><button type="button" class="sp-prall">Print this list</button></p>'
             f'<ul class="sp-list">{"".join(card(p) for p in ppl)}</ul>{pubclinics(lab)}{orgbox(slug)}{keep_going(slug)}{DISC_SVC if lab in SERVICE_LABELS else DISC}{FINDNOTE}\n')
     open(f"specialists/{slug}/index.html", "w").write(fix_html(head(title, desc, url) + body + foot))
