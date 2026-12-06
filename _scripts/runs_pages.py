@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build the specialty puzzle-run pages from data/runs.json.
+"""ARCHIVED 6 Dec 2026 (owner): puzzle runs are no longer part of the site build.
+The pages under /runs/ stay and still play, but nothing new is generated and the home
+page no longer shows the specialty row. Kept so the existing pages can be rebuilt if needed.
+
+Build the specialty puzzle-run pages from data/runs.json.
 
   python3 _scripts/runs_tag.py && python3 _scripts/runs_pages.py
 
@@ -240,6 +244,7 @@ def build():
                  "neurology, dermatology, paediatrics and more. %d puzzles across %d runs. Free."
                  % (total, len(order)), v)
             + '<h1>Puzzle runs</h1>\n'
+            + '<p class="mw-archived">\U0001f4e6 <b>Archived.</b> Puzzle runs are no longer updated or linked from the home page, but every run below still plays. <a href="/">Today\u2019s games \u203a</a></p>\n'
             + ('<p class="lede">Pick a specialty and play straight through it: %d past puzzles '
                'across the %d runs, eight at a time, each set drawn from different games. '
                'Good for revision, good for a long wait.</p>\n' % (total, len(order)))
@@ -276,6 +281,7 @@ def build():
                      '\n<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False))
                 .replace("<body>", '<body data-run="%s">' % esc(slug))
                 + '<p class="meta"><a href="/runs/">Puzzle runs</a> \u203a %s</p>\n' % esc(r["name"])
+                + '<p class="mw-archived">\U0001f4e6 <b>Archived.</b> Puzzle runs are no longer updated or linked from the home page, but every run below still plays. <a href="/">Today\u2019s games \u203a</a></p>\n'
                 + '<div class="rn-head">%s<h1>%s puzzle run</h1></div>\n' % (tile(slug, r), esc(r["name"]))
                 + '<p class="lede">%s</p>\n' % esc(BLURB.get(slug, ""))
                 + '<p class="rn-start-l">Keep going for as long as you like. Finish a puzzle and the next '

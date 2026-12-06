@@ -1913,25 +1913,3 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .mwstreak .mws-n{font-style:normal}
 @media (max-width:460px){.mwstreak .mws-n{display:none}.mwline{gap:4px 9px;font-size:12.5px}.mwline .mw-live{gap:9px}}
 @media (max-width:339px){.mwline .mw-heat small,.mwstreak b + *{font-size:0}.mw-mestat{font-size:12px}}
-/* Puzzle runs row on the home page (5 Dec 2026): a specialty trail through the archive. */
-.rnrow{margin:22px 0 4px}
-.rnrow-l{margin:-2px 0 10px;color:var(--muted);font-size:13.5px}
-.rnrow-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
-.rnr{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;min-height:44px}
-.rnr:hover,.rnr:focus-visible{border-color:var(--brand)}
-.rnr-ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
-.rnr-ic svg{width:22px;height:22px}
-.rnr b{font-size:12.5px;line-height:1.25;font-weight:600}
-@media (max-width:420px){.rnrow-g{grid-template-columns:repeat(3,1fr);gap:7px}.rnr b{font-size:11.5px}}
-@media (min-width:760px){.rnrow-g{grid-template-columns:repeat(8,1fr)}}
-/* Puzzle run bar (5 Dec 2026): the trail through one specialty, with a big Next puzzle button. */
-.runbar{position:sticky;bottom:0;z-index:40;margin:18px 0 0;padding:0 0 env(safe-area-inset-bottom)}
-.runbar-in{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:14px 14px 0 0;padding:10px 12px;box-shadow:0 -6px 18px rgba(43,35,64,.08)}
-:root[data-theme="dark"] .runbar-in{box-shadow:0 -6px 18px rgba(0,0,0,.4)}
-.runbar-t{flex:1;min-width:0;font-size:14px;font-weight:600;line-height:1.25}
-.runbar-t a{color:var(--brand);text-decoration:none}
-.runbar-t small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:1px}
-.runbar-go{flex:none;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 20px;border-radius:999px;white-space:nowrap}
-:root[data-theme="dark"] .runbar-go{color:#16121F}
-.runbar-go:hover,.runbar-go:focus-visible{filter:brightness(1.08)}
-@media (max-width:360px){.runbar-go{padding:12px 15px;font-size:14px}.runbar-t{font-size:13px}}

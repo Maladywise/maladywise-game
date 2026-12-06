@@ -1759,27 +1759,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // 4 Dec 2026: the hide-games feature was removed. Every daily game shows in the one list.
     // 5 Dec 2026: Mergeon and Basil + Clover stay in the one list, pinned to the end, and never rank for a heat badge.
     function isPinned(id) { return (window.MW_PINNED || []).indexOf(id) > -1; }
-    // Puzzle runs (5 Dec 2026, owner): a row of specialty icons under the games. The list is a
-    // small file so other pages don't carry it; drawn once it arrives, so it never blocks the grid.
-    var RUNS = null;
-    function runsDraw() {
-      var slot = document.getElementById("mw-runs");
-      if (!slot || !RUNS || !RUNS.length) return;
-      slot.innerHTML = '<section class="rnrow" id="g-runs"><div class="t3-head"><h2>Puzzle runs</h2>' +
-        '<span><a href="/runs/">All ' + RUNS.length + " \u203a</a></span></div>" +
-        '<p class="rnrow-l">Play a whole specialty back to back, eight puzzles at a time.</p><div class="rnrow-g">' +
-        RUNS.map(function (r) {
-          return '<a class="rnr" href="/runs/' + esc2(r.slug) + '/"><span class="rnr-ic" style="background:' +
-            esc2(r.colour) + '"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" ' +
-            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + r.icon + "</svg></span>" +
-            "<b>" + esc2(r.name) + "</b></a>";
-        }).join("") + "</div></section>";
-    }
-    function runsLoad() {
-      if (RUNS || NORMIE) return;
-      fetch("/data/runs-lite.json", { cache: "default" }).then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (j) { RUNS = (j && j.runs) || []; runsDraw(); }).catch(function () {});
-    }
     function tiles(skip) {
       // 5 Dec 2026 (owner): weekly games (Arrhythmix and friends) stay on the grid every day, dimmed
       // and tagged with the days they run, instead of vanishing. Players asked where the ECG went.
@@ -2014,7 +1993,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + '<div id="mw-runs"></div>' + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
@@ -2035,8 +2014,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var box = document.createElement("div"); box.innerHTML = tiles([]);
       var nu = box.firstElementChild; if (nu && nu.outerHTML !== el.outerHTML) el.parentNode.replaceChild(nu, el);
     };
-    draw(); liveShow(); window.MW_onTheme = function () { draw(); healthDay(); liveShow(); runsDraw(); };
-    runsLoad(); runsDraw();
+    draw(); liveShow(); window.MW_onTheme = function () { draw(); healthDay(); liveShow(); };
     setTimeout(function () { try { installAsk(); } catch (e) {} }, 2500);
     healthDay();
     if (!window.MW_tick) window.MW_tick = setInterval(function () {
@@ -2157,45 +2135,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
   }
   // ---------- Puzzle runs (5 Dec 2026, owner) ----------
-  // A run is an endless trail of past puzzles on one specialty. The player never picks a game:
-  // ?run=<slug> on any game page means "when this one is finished, hand me the next in the trail".
-  // The trail itself is a small file per run; what has been played is kept on this device.
-  function runSlug() { try { return (new URLSearchParams(location.search)).get("run") || ""; } catch (e) { return ""; } }
-  function runBar(gameId) {
-    var slug = runSlug(); if (!slug || !/^[a-z-]{2,40}$/.test(slug)) return;
-    fetch("/data/runs/" + slug + ".json", { cache: "default" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
-      if (!j || !j.q || !j.q.length) return;
-      var key = "mw-run-" + slug, done = {};
-      try { done = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) {}
-      var here = "";
-      try { here = (new URLSearchParams(location.search)).get("date") || ""; } catch (e) {}
-      // Mark the one being played now. Match on the date and the folder; if the trail and the
-      // page disagree about the folder, the date alone is enough, so the trail can never stall.
-      var at = -1;
-      j.q.forEach(function (q, i) {
-        if (q[1] !== here) return;
-        if (location.pathname.indexOf(q[0]) === 0 || at < 0) at = i;
-      });
-      if (at >= 0) done[j.q[at][1] + j.q[at][0]] = 1;
-      try { localStorage.setItem(key, JSON.stringify(done)); } catch (e) {}
-      var left = j.q.filter(function (q) { return !done[q[1] + q[0]]; });
-      var played = j.q.length - left.length;
-      var nxt = left[0] || j.q[0];                       // trail exhausted: round again
-      var href = nxt[0] + "?date=" + nxt[1] + "&run=" + encodeURIComponent(slug);
-      var el = document.getElementById("mw-runbar");
-      if (!el) {
-        el = document.createElement("div"); el.id = "mw-runbar"; el.className = "runbar";
-        var box = document.getElementById("game") || document.querySelector("main");
-        if (box && box.parentNode) box.parentNode.insertBefore(el, box.nextSibling); else return;
-      }
-      el.innerHTML = '<div class="runbar-in"><span class="runbar-t"><a href="/runs/' + esc2(slug) + '/">'
-        + esc2(j.name) + ' run</a><small>' + played + " of " + j.n + " played</small></span>"
-        + '<a class="runbar-go" href="' + esc2(href) + '">Next puzzle \u203a</a></div>';
-    }).catch(function () {});
-  }
-  window.MW_runSlug = runSlug;
 
-  function game(id) { setTimeout(social, 0); archiveLink(id); runBar(id);
+  function game(id) { setTimeout(social, 0); archiveLink(id);
     var g = MW_GAMES.filter(function (x) { return x.id === id; })[0] || (window.MW_XGAMES || []).filter(function (x) { return x.id === id; })[0]; window.MW_curGame = g; // MW_XGAMES: extra games (Dx Gauntlet, Toxiquest) with the normal game page, kept out of the daily lists
     var gbx = document.getElementById("game"); if (g && gbx && gbx.getAttribute("data-back")) g = Object.assign({}, g, { back: gbx.getAttribute("data-back") }); // e.g. Toxiquest case pages go back to the calendar
     watchDone(g);
