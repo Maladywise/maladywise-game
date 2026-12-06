@@ -5403,7 +5403,7 @@
   "date": "2026-12-07",
   "number": 51,
   "difficulty": "Easy",
-  "theme": "Cleared for take-off",
+  "theme": "Bendy bodies and other news",
   "questions": [
    {
     "q": "Today is International Civil Aviation Day. Ears pop on a plane as pressure equalises through the?",
@@ -5426,44 +5426,44 @@
     "e": "The body clock would rather stay up late than go to bed early."
    },
    {
-    "q": "Blowing gently against a pinched nose to clear your ears is named after which Italian anatomist?",
-    "a": "Antonio Valsalva",
+    "q": "Most types of Ehlers-Danlos syndrome involve genes that build, or process, which protein?",
+    "a": "Collagen",
     "w": [
-     "Bartolomeo Eustachi",
-     "Gabriele Falloppio",
-     "Marcello Malpighi"
+     "Keratin",
+     "Elastin",
+     "Myosin"
     ],
-    "e": "Eustachi got the tube, Valsalva got the manoeuvre, Falloppio went elsewhere entirely."
+    "e": "At least 20 genes are involved. Several make collagen directly and others fold or process it, which is why skin, ligaments and blood vessels can all be affected (MedlinePlus Genetics)."
    },
    {
-    "q": "Passenger cabins are pressurised to the equivalent of about what altitude?",
-    "a": "2,400 m",
+    "q": "This month an international panel proposed grouping hypermobile EDS with which diagnosis, partly because no gene for it has been found?",
+    "a": "Hypermobility spectrum disorder",
     "w": [
-     "Sea level",
-     "5,000 m",
-     "10,000 m"
+     "Classical Ehlers-Danlos syndrome",
+     "Loeys\u2013Dietz syndrome",
+     "Fibromyalgia syndrome"
     ],
-    "e": "That\u2019s around 8,000 feet, enough to make your chip bag swell and your drink hit harder. Sort of."
+    "e": "Published 3 December 2026. Existing diagnoses don't change yet; new criteria are due in 2027. Many patients worry the change could mean being taken less seriously, so it's being watched closely."
    },
    {
-    "q": "\u2018Economy class syndrome\u2019 is a nickname for?",
-    "a": "Deep vein thrombosis",
+    "q": "Being able to touch the tip of your nose with your tongue is called?",
+    "a": "Gorlin sign",
     "w": [
-     "Dry eye",
-     "Sore throat",
-     "Motion sickness"
+     "Romberg sign",
+     "Kernig sign",
+     "Battle sign"
     ],
-    "e": "Long stretches of sitting, not your ticket. Business class gets clots too."
+    "e": "About 1 in 10 people can do it, but around half of people with Ehlers-Danlos syndrome can. Named after the pathologist Robert Gorlin."
    },
    {
-    "q": "After months on the space station, many astronauts feel faint when they first stand up on Earth. This is called?",
-    "a": "Orthostatic intolerance",
+    "q": "The vascular type of Ehlers-Danlos syndrome is the most serious because it can cause?",
+    "a": "Artery or bowel rupture",
     "w": [
-     "Decompression sickness",
-     "Space adaptation syndrome",
-     "Cabin fever"
+     "Early cataracts",
+     "Kidney stones",
+     "Sudden deafness"
     ],
-    "e": "Blood volume shrinks in orbit, so gravity wins the first round back home. In NASA tilt tests, four of six crew back from six-month ISS stays couldn\u2019t finish 10 minutes upright on landing day."
+    "e": "It affects type III collagen (the COL3A1 gene). Easy bruising is common, and pregnancy carries a risk of uterine rupture, so specialist care matters."
    },
    {
     "q": "In 1930, the first female airline flight attendant, Ellen Church, was trained as a?",
@@ -5476,34 +5476,34 @@
     "e": "She wanted to fly the plane. The airline said no, but agreed that a nurse aboard might calm passengers."
    },
    {
-    "q": "The way gas in your gut or middle ear expands as cabin pressure falls is explained by?",
-    "a": "Boyle\u2019s law",
+    "q": "Black fungi growing at Chernobyl may harvest energy from radiation using which pigment?",
+    "a": "Melanin",
     "w": [
-     "Charles\u2019s law",
-     "Dalton\u2019s law",
-     "Henry\u2019s law"
+     "Chlorophyll",
+     "Carotene",
+     "Haemoglobin"
     ],
-    "e": "Lower pressure, bigger volume. Which is why bloating on long flights isn\u2019t just that second helping."
+    "e": "In 2007 Ekaterina Dadachova, Arturo Casadevall and colleagues found melanised fungi such as Cladosporium sphaerospermum grew faster with radiation. Strains without melanin generally didn't. Your skin's tan uses the same pigment."
    },
    {
-    "q": "Which hormone from the pineal gland helps set the body clock and is often linked to jet lag?",
-    "a": "Melatonin",
+    "q": "Madagascar is in its plague season, which runs roughly September to April. Plague is caused by?",
+    "a": "Yersinia pestis",
     "w": [
-     "Cortisol",
-     "Thyroxine",
-     "Insulin"
+     "Vibrio cholerae",
+     "Bacillus anthracis",
+     "Francisella tularensis"
     ],
-    "e": "It rises in darkness. It\u2019s also why the sun at your destination matters so much."
+    "e": "UKHSA counted 44 confirmed cases there from 20 July to 18 November 2026, some pneumonic. Fleas carry it from rodents; the pneumonic form spreads between people by droplets. It's treatable with antibiotics when caught early."
    },
    {
-    "q": "Amelia Earhart worked in which role in Toronto during World War I?",
-    "a": "Nurse\u2019s aide",
+    "q": "Which blood test is the most sensitive marker of early iron deficiency?",
+    "a": "Ferritin",
     "w": [
-     "Ambulance driver",
-     "Army surgeon",
-     "Radio operator"
+     "Haemoglobin",
+     "Serum iron",
+     "Red cell count"
     ],
-    "e": "Treating wounded soldiers, then the 1918 flu, before she got anywhere near a cockpit."
+    "e": "It reflects iron stores, so it falls well before haemoglobin does. The catch: ferritin also rises with inflammation, so infection or arthritis can hide a deficiency."
    }
   ]
  },

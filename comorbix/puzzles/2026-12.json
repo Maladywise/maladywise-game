@@ -328,15 +328,15 @@
   "difficulty": "Easy",
   "groups": [
    {
-    "label": "Parts of a plane",
+    "label": "Tissues built mostly of collagen",
     "level": 1,
     "words": [
-     "WING",
-     "FUSELAGE",
-     "COCKPIT",
-     "RUDDER"
+     "LIGAMENT",
+     "DERMIS",
+     "SCLERA",
+     "FASCIA"
     ],
-    "info": "The rudder steers left and right; the fuselage is the body."
+    "info": "Collagen is the main structural protein in all four. Changes in collagen genes cause several types of Ehlers-Danlos syndrome, making skin and ligaments stretchy or fragile."
    },
    {
     "label": "Flying health problems",

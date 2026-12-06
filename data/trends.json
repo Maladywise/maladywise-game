@@ -2370,6 +2370,36 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-05T08:44Z via workflow dispatch. Considered but not used: hypermobile EDS (no fitting slot), Maine vaccine laws (political), perijove COVID variant and decaffeination and vitamin B3/fatty liver (used 4-5 Dec), baby brain (no new verifiable study found)."
+  },
+  {
+   "date": "2026-12-07",
+   "main_theme": "Hypermobile Ehlers-Danlos syndrome reclassification (US Health trend 'hypermobile ehlers danlos'; international consortium recommended folding hEDS into hypermobility spectrum disorder, Am J Med Genet C, 3 Dec 2026, STAT 4 Dec). International Civil Aviation Day is priority 5, so kept only as the nod already built into Dxtective, Panelysis, Anatomegaly, Linkase, Comorbix groups 2-4 and three Triviosis questions. Handled factually: existing diagnoses unchanged, criteria due 2027, patient concerns noted.",
+   "source": "trend",
+   "terms_used": [
+    "hEDS/HSD: Triviosis Q3-Q6 (collagen genes, the HSD proposal, Gorlin sign, vascular EDS rupture risk; MedlinePlus Genetics, STAT) replacing cabin altitude, economy class syndrome, orthostatic intolerance and Valsalva questions",
+    "Beighton score: Zebritis prompt 'Name a manoeuvre in the Beighton score' replaces the Wells PE prompt, which named pulmonary embolism, the Panelysis answer",
+    "collagen: Comorbix group 'Tissues built mostly of collagen' (LIGAMENT, DERMIS, SCLERA, FASCIA) replaces 'Parts of a plane'",
+    "Wordemic ZEBRA (EDS emblem; rare-diagnosis slang) replaces SLEEP; ZEBRA is a secret code word (3rd use, only code that day)",
+    "Chernobyl fungus (US all): Triviosis Q8 melanin (Dadachova/Casadevall 2007)",
+    "plague, Madagascar (UKHSA outbreaks week 47): Triviosis Q9 Yersinia pestis",
+    "iron deficiency (GB Health): Triviosis Q10 ferritin (AAFP Choosing Wisely)",
+    "ozempic (US Health): Gridectomy PEN clue 'A weekly GLP-1 injection comes in one'",
+    "9am MCQ: already scheduled (flying and leg clots), left as is"
+   ],
+   "niche_terms": [
+    "Gorlin sign",
+    "Beighton score manoeuvres",
+    "radiotrophic melanised fungi (Cladosporium sphaerospermum)",
+    "Madagascar pneumonic plague season"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-06T08:44Z via workflow dispatch. Considered but not used: apricot kernels (GB 5K; coroner warning 2 Dec) because amygdalin, konzo and cyanogenic plants were themed on 2 Dec; alpha-gal (used 6 Dec); FDA Nov 2026 approvals (asundexian factor XIa, cemdisiran siRNA for gMG); cholera locally acquired in South Korea; Bundibugyo virus DRC. Skipped celebrity/named-person items (Lisa Maxwell, Karen Booth, Louise Thompson, Miranda Hart)."
   }
  ],
  "suggested_days": [
