@@ -562,6 +562,7 @@
     return '<div class="cf-wrap" aria-hidden="true">' + h + "</div>";
   }
   var Q = [], busy = false;
+  var CB_MAX = 3000; // longest any celebration stays up (owner, 6 Dec 2026)
   function show(sc) {
     busy = true;
     var o = el('<div class="cb ' + sc.cls + (quiet() ? " still" : "") + '" role="status" aria-live="polite">' + sc.html + '<span class="cb-tap">Tap to skip</span></div>');
@@ -569,7 +570,9 @@
     function bye() { if (done) return; done = true; o.classList.add("out"); setTimeout(function () { o.remove(); busy = false; if (Q.length) show(Q.shift()); }, 260); }
     try { var cap0 = o.querySelector(".cb-cap"), bub0 = o.querySelector(".cb-bub"); if (cap0 && bub0 && cap0.textContent.toLowerCase().indexOf(bub0.textContent.toLowerCase().replace(/[.!]+$/, "")) >= 0) { var M0 = window.MW_MASCOTS || {}, alt = null; Object.keys(M0).forEach(function (k) { var c = M0[k].cheer || []; if (!alt && c.indexOf(bub0.textContent) >= 0) { var opts = c.filter(function (x) { return cap0.textContent.toLowerCase().indexOf(x.toLowerCase().replace(/[.!]+$/, "")) < 0; }); if (opts.length) alt = opts[Math.floor(Math.random() * opts.length)]; } }); if (alt) bub0.textContent = alt; } } catch (e) {}
     o.addEventListener("click", bye); document.body.appendChild(o);
-    setTimeout(bye, sc.ms || (quiet() ? 1200 : 1700));
+    // 6 Dec 2026 (owner): nothing sits longer than 3 seconds. The lose screen ran 4.8s and the
+    // SUPER one 3.6s, which is a long time to be held on a screen you can't act on.
+    setTimeout(bye, Math.min(sc.ms || (quiet() ? 1200 : 1700), CB_MAX));
   }
   function queue(sc) { if (!sc) return; if (busy) Q.push(sc); else show(sc); }
   // each mascot has a page at /mascots/<name>/ (names lower-cased, accents dropped: Inês -> ines)
