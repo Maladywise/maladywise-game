@@ -177,7 +177,7 @@
   });
   // ---------- live counts (players online + games played today) ----------
   // Anonymous: a random ID that lives only in this tab's memory. No cookies, no storage, no personal data.
-  var LIVE = { url: "https://mw-presence.onrender.com", id: Math.random().toString(36).slice(2, 12), last: null, MIN_ON: 5, MIN_TODAY: 10, MIN_SOLVED: 10 };
+  var LIVE = { url: "https://mw-presence.onrender.com", id: Math.random().toString(36).slice(2, 12), last: null, MIN_ON: 5, MIN_TODAY: 10, MIN_SOLVED: 10, SHOW_N: 50 }; // SHOW_N (6 Dec 2026): below this, give the percentage without the headcount
   function liveGame() { return (window.MW_curGame && MW_curGame.id) || (location.pathname === "/" ? "home" : location.pathname.split("/")[1] || "home"); }
   var PRIVATE_PAGE = /^\/mental-health-check\//.test(location.pathname); // no live-player ping or event tracking on mental health self-checks
   // Once per day per browser, send the time zone so the stats page can show players by country (no IP, no location lookup).
@@ -275,8 +275,12 @@
       fetch(LIVE.url + "/rate?g=" + encodeURIComponent(NORMIE ? g.id + "-n" : g.id), { mode: "cors" }).then(function (r) { return r.json(); }).then(function (d) {
         if (!d || d.n < LIVE.MIN_SOLVED) return;
         var pct = Math.round(d.w / d.n * 100), n = d.n.toLocaleString("en-AU"); window.MW_crowd = { g: g.id, pct: pct, win: win }; var old = document.querySelector(".mw-crowd"); if (old) old.remove();
-        var msg = win ? (pct <= 30 ? "Only " + pct + "% of today\u2019s " + n + " players solved it. You\u2019re one of them. Show-off." : pct >= 85 ? pct + "% of today\u2019s " + n + " players solved it. Solid, not special. Yet." : "You and " + pct + "% of today\u2019s " + n + " players solved it.")
-                      : (pct <= 40 ? "Only " + pct + "% of today\u2019s " + n + " players got it. Tough one. Not just you." : pct + "% of today\u2019s " + n + " players got it. Ouch. Tomorrow\u2019s yours.");
+        // 6 Dec 2026 (owner): hide the player count below LIVE.SHOW_N. "23% of today's 13 players"
+        // tells people nobody is here, which costs more than the honesty gains. The percentage
+        // is unchanged either way; only the headcount is withheld while it is small.
+        var who = d.n >= LIVE.SHOW_N ? "today\u2019s " + n + " players" : "players today";
+        var msg = win ? (pct <= 30 ? "Only " + pct + "% of " + who + " solved it. You\u2019re one of them. Show-off." : pct >= 85 ? pct + "% of " + who + " solved it. Solid, not special. Yet." : "You and " + pct + "% of " + who + " solved it.")
+                      : (pct <= 40 ? "Only " + pct + "% of " + who + " got it. Tough one. Not just you." : pct + "% of " + who + " got it. Ouch. Tomorrow\u2019s yours.");
         var el = document.createElement("div"); el.className = "mw-crowd"; el.setAttribute("role", "status");
         el.innerHTML = '<span class="mw-crowd-bar"><i style="width:' + pct + '%"></i></span><span class="mw-crowd-t"></span><button type="button" aria-label="Close">\u00d7</button>';
         el.querySelector(".mw-crowd-t").textContent = msg;
