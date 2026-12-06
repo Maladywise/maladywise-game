@@ -23,7 +23,10 @@ window.MW_NORMIE_CHEER = ["Day off and still winning.", "Feet up. Score up.", "B
 /* "Start here: today's 3" on the home page, also followed by the in-game "Next" button: [game id, rough minutes].
    normie = the Normie list (games with a Normie version only). Topped up from MW_ORDER if one is missing in a mode. */
 window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["triviosis", 4]], normie: [["dx", 3], ["wordemic", 3], ["triviosis", 4]] };
-window.MW_ORDER = ["dx", "wordemic", "triviosis", "glimpsis", "opacitis", "panelysis", "comorbix", "labelosis", "linkase", "zebritis", "toxiquest", "gridectomy", "suturix", "arrhythmix", "morphemia", "sensitosis", "sudokrine", "cryptogenic", "grandrounds"];
+// The day’s run order. Declared here because later blocks splice into it; the authoritative
+// list is set once, below, next to the game definitions. Two copies used to live in this file
+// and the second silently overwrote the first, which quietly dropped Grand Rounds (6 Dec 2026).
+window.MW_ORDER = [];
 window.MW_GAMES = [
   { id: "dx", normieMascot: true, kind: "Guess the diagnosis", name: "Dxtective", store: { stats: "dxw-stats-v2", day: "dxw-day-" }, path: "dxtective/", live: true, featured: true,
     normie: { kind: "What am I?", tagline: "Six clues, one answer. Guess early.", quip: "Animal, landmark, invention or icon. Six fun facts to work it out.", helpQuip: "Typing \"a thing\" will be judged. Harshly.", help: [
@@ -268,7 +271,8 @@ window.MW_GAMES = [
   MW_MASCOTS.labelosis = {"name":"Lottie","what":"a label-happy axolotl (regrows limbs, never forgets one)","cheer":["Labelled to perfection.","Textbook. Literally.","Every part, accounted for.","I’d regrow a limb just to watch that again.","Anatomy lab legend.","Origin, insertion, genius.","That was very well innervated.","Proximal to brilliant.","Superior. Anatomically and otherwise.","Gills out. Impressed."]};
   MW_MASCOTS.sensitosis = {"name":"Sunny","what":"a head-counting meerkat","cheer":["Counted all 100. You got it.","Sharp eyes on the numbers.","Fewer false alarms than most tests.","I’d trust your gut over a Kernig’s.","Specific and sensitive. Rare combo.","Tally ho. Nailed it.","Standing guard, very impressed.","That guess had a tight confidence interval.","Head count: one genius.","No false negatives here."]};
   MW_EINSTEIN.labelosis = ["2026-11-13"];
-  var i = MW_ORDER.indexOf("opacitis") + 1; ["labelosis", "sensitosis"].forEach(function (id, k) { if (MW_ORDER.indexOf(id) < 0) MW_ORDER.splice(i + k, 0, id); });
+  // (The old splice of labelosis/sensitosis into MW_ORDER is gone: it ran against the copy that
+  // was then overwritten, so it never had any effect, and Sensitosis is archived.)
 })();
 
 // ---- Sensitosis Normie mode + Einstein days (2 Nov 2026) ----
@@ -314,8 +318,11 @@ window.MW_XGAMES = [
 // ---- 4 Dec 2026: the core 14, one fixed play order (Triviosis last). Archived games keep their pages and archives
 // (they move to MW_XGAMES, so they drop out of the home page, Next, counts and streaks). Toxiquest is now a daily game. ----
 (function () {
-  var ARCH = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1, grandrounds: 1 };
-  window.MW_ARCHIVED = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1, grandrounds: 1, "dxtective-gauntlet": 1, triagic: 1, nomulous: 1, lunicorn: 1, fridaemia: 1 };
+  // Grand Rounds un-archived 6 Dec 2026 (owner): it was the second best performing game on the
+  // site by search while switched off — 78 clicks and 1,114 impressions over 16 months across
+  // /grand-rounds/ and the old /grandrounds/ URL, behind only Zebritis.
+  var ARCH = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1 };
+  window.MW_ARCHIVED = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1, "dxtective-gauntlet": 1, triagic: 1, nomulous: 1, lunicorn: 1, fridaemia: 1 };
   MW_GAMES.filter(function (g) { return ARCH[g.id]; }).forEach(function (g) { g.archived = true; MW_XGAMES.push(g); });
   window.MW_GAMES = MW_GAMES.filter(function (g) { return !ARCH[g.id]; });
   MW_XGAMES.forEach(function (g) { if (MW_ARCHIVED[g.id]) g.archived = true; });
@@ -333,7 +340,7 @@ window.MW_XGAMES = [
     ],
     accent: "#2E6B3A", accentDark: "#8FD18A",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7h10M21 7v12L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L27 19V7"/><path d="M15 31h18"/><circle cx="21" cy="36" r="1.4" fill="#fff"/><circle cx="27" cy="35" r="1.4" fill="#fff"/></svg>' });
-  window.MW_ORDER = ["dx", "wordemic", "glimpsis", "opacitis", "labelosis", "zebritis", "panelysis", "arrhythmix", "comorbix", "linkase", "gridectomy", "morphemia", "toxiquest", "triviosis"];
+  window.MW_ORDER = ["dx", "wordemic", "glimpsis", "opacitis", "labelosis", "zebritis", "grandrounds", "panelysis", "arrhythmix", "comorbix", "linkase", "gridectomy", "morphemia", "toxiquest", "triviosis"];
   // 5 Dec 2026: Mergeon and Basil + Clover sit in the one list with the rest, but always last, and they never take a heat badge.
   window.MW_PINNED = ["mergeon", "basil-clover"];
   window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["glimpsis", 3]], normie: MW_START.normie };
