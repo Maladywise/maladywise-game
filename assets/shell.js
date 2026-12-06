@@ -1979,9 +1979,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (!headline) {
         var go = lead.page && !NORMIE ? '<a href="' + esc2(lead.page) + '">Fact sheet ›</a>' : "";
         html = '<section class="hday-slim">' + (lead.icon ? '<img src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="30" height="30">' : "") +
-          '<span class="hs-t"><span class="rd-k">' + (lead.kind === "week" ? "This week" : lead.kind === "month" ? "This month" : "Today") + "</span> <b>" + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(one(lead.blurb)) + "</span>" : "") + "" +
+          '<span class="hs-t"><span class="rd-k hs-h">Today\u2019s themes</span><b>' + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(one(lead.blurb)) + "</span>" : "") + "" +
           // a few other days and months alongside (27 Nov 2026)
-          (also.length ? '<span class="hs-also">Also: ' + also.slice(0, 2).map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t; }).join(" · ") + "</span>" : "") + "</span>" +
+          (also.length ? '<span class="hs-also">Also: ' + also.slice(0, 2).map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t; }).join(", ") + "</span>" : "") + "</span>" +
           (go ? '<span class="hs-l">' + go + "</span>" : "") + "</section>";
       }
       slot.innerHTML = html;
