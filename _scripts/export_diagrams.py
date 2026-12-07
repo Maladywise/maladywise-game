@@ -128,6 +128,7 @@ EXERCISES = {
 
 # deep dive folder -> (file name, alt / short caption)
 DEEP_DIVES = {
+    "fibromyalgia": ("fibromyalgia-small-fibre-central-amplification-mechanism-diagram", "Fibromyalgia diagram: vulnerability, small-fibre loss, IgG hypothesis, central amplification, widespread pain and symptoms"),
     "chronic-pain": ("chronic-pain-central-sensitisation-nociplastic-mechanism-diagram", "Chronic pain diagram: injury, peripheral and central sensitisation, descending control, brain appraisal, chronic pain types"),
     "hiv": ("hiv-life-cycle-antiretroviral-drug-targets-diagram", "HIV life cycle diagram: entry, capsid, reverse transcription, integration, latent reservoir, assembly, with drug classes"),
     "ild": ("interstitial-lung-disease-ipf-fibrosis-pathway-diagram", "ILD diagram: repeated alveolar injury, susceptible lung, failed repair, myofibroblasts, stiff matrix feedback, fibrosis"),

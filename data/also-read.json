@@ -141,6 +141,12 @@
     ],
     "/peptides/": [
       "/deep-dives/peptides/"
+    ],
+    "/fibromyalgia/": [
+      "/deep-dives/fibromyalgia/"
+    ],
+    "/deep-dives/chronic-pain/": [
+      "/deep-dives/fibromyalgia/"
     ]
   }
 }

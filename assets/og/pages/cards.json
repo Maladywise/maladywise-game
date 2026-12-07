@@ -764,8 +764,8 @@
 },
 "deep-dives": {
 "url": "/deep-dives/",
-"key": "4a2d375e5a67",
-"v": "c03d54c9",
+"key": "e45a935e7081",
+"v": "a90ac2c2",
 "label": "Deep dives for clinicians",
 "title": "Evidence-dense topic reviews"
 },
@@ -799,10 +799,10 @@
 },
 "deep-dives-chronic-pain": {
 "url": "/deep-dives/chronic-pain/",
-"key": "ba9808e2d62b",
-"v": "13da615b",
+"key": "4356609bd2c8",
+"v": "73c4ba9e",
 "label": "Deep dive for clinicians · #18",
-"title": "Chronic pain: deep dive"
+"title": "Chronic pain: deep dive for clinicians"
 },
 "deep-dives-coeliac": {
 "url": "/deep-dives/coeliac/",
@@ -818,33 +818,40 @@
 "label": "Deep dive for clinicians · #15",
 "title": "Disorders of gut–brain interaction"
 },
+"deep-dives-fibromyalgia": {
+"url": "/deep-dives/fibromyalgia/",
+"key": "43802dd33f8e",
+"v": "44dadd74",
+"label": "Deep dive for clinicians · #19",
+"title": "Fibromyalgia: deep dive for clinicians"
+},
 "deep-dives-hiv": {
 "url": "/deep-dives/hiv/",
-"key": "a4a9ae0ce155",
-"v": "25b60d93",
+"key": "e2c1722cf853",
+"v": "38bd845b",
 "label": "Deep dive for clinicians · #17",
-"title": "HIV: deep dive"
+"title": "HIV: deep dive for clinicians"
 },
 "deep-dives-hypermobility": {
 "url": "/deep-dives/hypermobility/",
-"key": "852a23c06331",
-"v": "26d4037f",
+"key": "65bfb4ce87b7",
+"v": "b69ca7aa",
 "label": "Deep dive for clinicians · #12",
-"title": "Hypermobility (hEDS, HSD): deep dive"
+"title": "Hypermobility (hEDS, HSD)"
 },
 "deep-dives-ild": {
 "url": "/deep-dives/ild/",
-"key": "2a94d8c625c3",
-"v": "242d668f",
+"key": "051af98e1f68",
+"v": "3b561e63",
 "label": "Deep dive for clinicians · #16",
-"title": "Interstitial lung disease: deep dive"
+"title": "Interstitial lung disease"
 },
 "deep-dives-me-cfs": {
 "url": "/deep-dives/me-cfs/",
-"key": "5b15b3f3b8be",
-"v": "8186350f",
+"key": "d4cfb5a238f6",
+"v": "ce874e4e",
 "label": "Deep dive for clinicians · #11",
-"title": "ME/CFS (Chronic Fatigue Syndrome): Deep Dive"
+"title": "ME/CFS"
 },
 "deep-dives-mould": {
 "url": "/deep-dives/mould/",
@@ -862,10 +869,10 @@
 },
 "deep-dives-peptides": {
 "url": "/deep-dives/peptides/",
-"key": "2e72591771e9",
-"v": "6e6e5c43",
+"key": "2f881cdd0fcf",
+"v": "5c57fc3a",
 "label": "Deep dive for clinicians · #13",
-"title": "Peptides: deep dive"
+"title": "Peptides: deep dive for clinicians"
 },
 "deep-dives-pots": {
 "url": "/deep-dives/pots/",
@@ -3408,6 +3415,62 @@
 "label": "Condition",
 "title": "Runner’s Knee (Kneecap Pain)"
 },
+"runs-cardiology": {
+"url": "/runs/cardiology/",
+"key": "6cbdf0fce2e4",
+"v": "9d328007",
+"label": "Exercise handout",
+"title": "Cardiology puzzle run"
+},
+"runs-dermatology": {
+"url": "/runs/dermatology/",
+"key": "7be95f59aa4c",
+"v": "574166ab",
+"label": "Exercise handout",
+"title": "Dermatology puzzle run"
+},
+"runs-endocrinology": {
+"url": "/runs/endocrinology/",
+"key": "99bd8f2af1a6",
+"v": "50d2d077",
+"label": "Exercise handout",
+"title": "Endocrinology puzzle run"
+},
+"runs-gastroenterology": {
+"url": "/runs/gastroenterology/",
+"key": "432309fbbd49",
+"v": "968e80ad",
+"label": "Exercise handout",
+"title": "Gastroenterology puzzle run"
+},
+"runs-haematology": {
+"url": "/runs/haematology/",
+"key": "7b2aa562a930",
+"v": "e70110c8",
+"label": "Exercise handout",
+"title": "Haematology puzzle run"
+},
+"runs-infectious-disease": {
+"url": "/runs/infectious-disease/",
+"key": "cb35388edf09",
+"v": "ae4f08d1",
+"label": "Exercise handout",
+"title": "Infectious disease puzzle run"
+},
+"runs-neurology": {
+"url": "/runs/neurology/",
+"key": "7c32dec9c969",
+"v": "0dc7c307",
+"label": "Exercise handout",
+"title": "Neurology puzzle run"
+},
+"runs-respiratory": {
+"url": "/runs/respiratory/",
+"key": "4508cbbc911f",
+"v": "fe7832fa",
+"label": "Exercise handout",
+"title": "Respiratory puzzle run"
+},
 "sarcoidosis": {
 "url": "/sarcoidosis/",
 "key": "9b05b762556a",
@@ -3653,6 +3716,13 @@
 "label": "Specialists",
 "title": "Aboriginal and Torres Strait Islander health"
 },
+"specialists-adhd-assessment": {
+"url": "/specialists/adhd-assessment/",
+"key": "5218385b16f0",
+"v": "47197a17",
+"label": "Specialists",
+"title": "ADHD assessment"
+},
 "specialists-audiology": {
 "url": "/specialists/audiology/",
 "key": "ade7807c2653",
@@ -3751,6 +3821,13 @@
 "label": "Specialists",
 "title": "Exercise physiology"
 },
+"specialists-finding-a-gp": {
+"url": "/specialists/finding-a-gp/",
+"key": "bb3f06c2ceb2",
+"v": "00c01879",
+"label": "Specialists",
+"title": "Finding a GP"
+},
 "specialists-gastroenterology": {
 "url": "/specialists/gastroenterology/",
 "key": "0bfd42c3deff",
@@ -3820,6 +3897,13 @@
 "v": "799aec5e",
 "label": "Specialists",
 "title": "Infectious diseases"
+},
+"specialists-iron-infusion": {
+"url": "/specialists/iron-infusion/",
+"key": "ce09123f3d68",
+"v": "e724c381",
+"label": "Specialists",
+"title": "Iron infusion"
 },
 "specialists-lactation-consultants": {
 "url": "/specialists/lactation-consultants/",

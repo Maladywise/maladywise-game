@@ -1,22 +1,22 @@
 {
  "deep": {
-  "href": "/deep-dives/chronic-pain/",
-  "title": "Chronic pain",
-  "text": "Nociplastic pain, central sensitisation and what actually works, with effect sizes."
+  "href": "/deep-dives/fibromyalgia/",
+  "title": "Fibromyalgia",
+  "text": "ACR 2016 criteria, small fibres, an IgG trial and drugs that help 1 in 10."
  },
  "guide": {
-  "href": "/cyclical-vomiting-syndrome/",
-  "title": "Cyclical Vomiting Syndrome",
-  "text": "Repeated attacks of severe vomiting with completely well periods in between."
+  "href": "/22q11-deletion-syndrome/",
+  "title": "22q11.2 Deletion Syndrome",
+  "text": "Heart, palate, calcium, immunity, learning and mental health, how it’s diagnosed, check-ups…"
  },
  "zebra": {
-  "href": "/rare-conditions/?q=Atypical%20Rett%20syndrome",
-  "title": "Atypical Rett syndrome",
-  "text": "About 1 in 100,000 people. One of 4,832 rare conditions, ranked by rarity."
+  "href": "/rare-conditions/?q=X-linked%20retinoschisis",
+  "title": "X-linked retinoschisis",
+  "text": "About 1 in 20,000 people. One of 4,832 rare conditions, ranked by rarity."
  },
  "research": {
   "href": "/research/",
-  "title": "Antibiotics in the ambulance didn't save more lives in sepsis",
+  "title": "Regular exercise cut the time spent in atrial fibrillation",
   "text": "Plus 4 more studies and the trials to watch."
  },
  "dose": {
