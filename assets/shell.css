@@ -1915,3 +1915,6 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .hday-slim .hs-t .hs-h{display:block;margin:0 0 2px}
 .hday-slim .hs-t b{display:block;font-size:15.5px;line-height:1.3}
 .hday-slim img{align-self:flex-start;margin-top:2px}
+/* Headline day card: icon left, same reading order as the slim box (7 Dec 2026) */
+.hday.has-ic .hday-ic{float:left;margin:2px 16px 8px 0}
+.hday.has-ic .hday-also{clear:none}

@@ -1968,11 +1968,15 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var themed = !NORMIE && !quiet && lead.puzzle_theme && (lead.kind === "day" || first) && !/puzzle/i.test(lead.blurb || "");
       var one = function (t) { var m = /^[\s\S]*?[.!?](?=\s|$)/.exec(t || ""); return m ? m[0] : (t || ""); }; // first sentence only (5 Dec 2026)
       var nm = function (x) { return esc2(regionOf(x) ? x.name.replace(/\s*\([^()]+\)\s*$/, "") : x.name); };
-      var also = normal.filter(function (x) { return x !== lead && (x.priority || 9) <= 4; }).slice(0, 5); // several other days, most important first
+      var also = normal.filter(function (x) { // several other days, most important first
+        if (x === lead || (x.priority || 9) > 4) return false;
+        if (x.kind === "month" || x.kind === "week") return dayNum(today) - dayNum(x.dates[yr].start) < 7; // 7 Dec 2026: a month only in its first week, so it does not repeat for 28 days
+        return true;
+      }).slice(0, 5);
       var html = quiet ? '<section class="hday quiet"><p><b>' + nm(lead) + ".</b> " + esc2(lead.blurb || "") + (lead.page && !NORMIE ? ' <a href="' + esc2(lead.page) + '">Fact sheet</a>' : "") + "</p></section>" :
-        '<section class="hday' + (lead.icon ? " has-ic" : "") + '">' + (lead.icon ? '<img class="hday-ic" src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="84" height="84">' : "") + '<span class="hday-k">' + (lead.kind === "week" ? "This week" : "Today") + "</span>" +
-        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") + "" +
-        (also.length ? ' <span class="hday-also">Also: ' + also.slice(0, 2).map(function (x) { return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : nm(x); }).join(", ") + "</span>" : "") + "</p>" +
+        '<section class="hday' + (lead.icon ? " has-ic" : "") + '">' + (lead.icon ? '<img class="hday-ic" src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="84" height="84">' : "") + '<span class="hday-k">Today\u2019s themes</span>' +
+        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") + "</p>" +
+        (also.length ? '<p class="hday-also">Also: ' + also.slice(0, 2).map(function (x) { return x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : nm(x); }).join(", ") + "</p>" : "") +
         (lead.page && !NORMIE ? '<div class="hday-row"><span class="hday-btns"><a class="hday-go" href="' + esc2(lead.page) + '">Read our fact sheet</a></span></div>' : "") + "</section>";
       // Slim one-line version (24 Nov 2026) unless it's a headline day: a single day (not a week), today, priority 1-2.
       var headline = !quiet && lead.kind !== "week" && first && (lead.priority || 9) <= 2;
