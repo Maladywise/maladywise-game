@@ -373,10 +373,13 @@
   // Release-day check for weekly and twice-weekly games (Arrhythmix): open only on their release days.
   function openToday(g) {
     var t = sydToday(); if (!g || !g.live || !inMode(g) || (g.from && g.from > t)) return false;
+    // 8 Dec 2026 (owner): Lunicorn is a normal daily game, but only on the day of a full moon where the player is.
+    if (g.moon) return !!(window.MW_FULLMOON && MW_FULLMOON(new Date()));
     var wk = g.weekly || (g.store && g.store.weekly); if (!wk) return true;
     var dn = Math.floor(Date.UTC(+t.slice(0, 4), +t.slice(5, 7) - 1, +t.slice(8, 10)) / 864e5);
     return relDays(g.store && g.store.weekStart, dn).indexOf(new Date(dn * 864e5).getUTCDay()) >= 0;
   }
+  window.MW_sydToday = sydToday; // 8 Dec 2026: Lunicorn records its day under the same date key as the other daily games
   window.MW_openToday = openToday;
   // Game of the day (5 Dec 2026, owner): each weekday has one headline game, and it takes slot 3 of Today's 3,
   // after Dxtective and Wordemic. Sydney weekday, JS getDay (0 = Sun).
@@ -1476,7 +1479,7 @@
     var nxt = LABS_PAGES[(here + 1) % LABS_PAGES.length];
     var html = '<div id="mw-labsfoot" class="mwx-nexttop mwx-lead"><div class="mwx-btns">' +
       '<a class="mwx-today" href="' + nxt[2] + '">Next: ' + nxt[1] + '<small>another Labs game</small></a>' +
-      '<a class="mwx-skip mwx-pill2" href="/labs/">All Labs<small>six games</small></a>' +
+      '<a class="mwx-skip mwx-pill2" href="/labs/">All Labs<small>five games</small></a>' +
       '<a class="mwx-skip mwx-pill2" href="/">Today\u2019s puzzles<small>the daily run</small></a>' +
       "</div></div>";
     var foot = main.querySelector("footer.site");
@@ -1906,7 +1909,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var LABS = [
       ["nomulous", "Nomulous", "nomulous", "/nomulous/", "#1F6F8B", "#7FC6DC", "Eponyms"],
       ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"],
-      ["lunicorn", "Lunicorn", "zebritis", "/lunicorn/", "#5B3A8E", "#C9A3DD", "Full moon only"],
       ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "Fridays only"],
       ["bunkemia", "Bunkemia", "bunkemia", "/lab/bunkemia/", "#2E6B3A", "#8FD18A", "Myth or medicine"],
       ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"]
@@ -1942,7 +1944,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var LAB_G = { sudokrine: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
     function order() {
       var ORD = window.MW_ORDER || [], DAYS = { Thursdays: 4, Saturdays: 6, Sundays: 0 }, dw = new Date(dayNum(sydToday()) * 864e5).getUTCDay();
-      return MW_GAMES.filter(inMode).filter(function (g) { return !LAB_G[g.id]; }).map(function (g, i) {
+      return MW_GAMES.filter(inMode).filter(function (g) { return !LAB_G[g.id] && !(g.moon && !openToday(g)); }).map(function (g, i) {
         var st = g.live ? readStats(g) : null, k = ORD.indexOf(g.id); k = k < 0 ? 100 + i : k;
         return { g: g, i: k, d: st && st.done ? 1 : 0, m: inMode(g) ? 0 : 1 };
       })

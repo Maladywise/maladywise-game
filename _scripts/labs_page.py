@@ -38,8 +38,6 @@ GAMES = [
      "Cycles through its own bank, so it never runs dry.", "#2F5DA8"),
     ("triagic", "Triagic", "Triage under pressure. You said the Q word, and the department noticed.",
      "Draws cases at random each time you play.", "#C2553A"),
-    ("lunicorn", "Lunicorn", "A full-moon game. Ziggy only comes out when the moon is full.",
-     "Moon dates are set out to October 2033.", "#4A3480"),
     ("fridaemia", "Fridaemia", "Fridays only. The inbox you inherit at 4:55pm.",
      "Opens on Fridays.", "#B07A0C"),
     ("lab/bunkemia", "Bunkemia", "Myth or medicine. Tell the real thing from the nonsense.",

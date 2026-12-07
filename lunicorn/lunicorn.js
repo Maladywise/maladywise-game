@@ -74,6 +74,18 @@
   function end() {
     stopTick();
     G.set(KEY, score); G.flag("lunicorn"); if (window.MW_timedDone) window.MW_timedDone("lunicorn"); if (M.kind !== "rainbow") G.flag("lunicorn-" + M.kind);
+    // 8 Dec 2026 (owner): Lunicorn is a normal daily game now, so record the day and the stats in the shell's shape.
+    try {
+      var PFX = (window.MW_MODE === "normie" ? "n-" : ""), sd = (window.MW_sydToday ? MW_sydToday() : new Date().toISOString().slice(0, 10));
+      var win = score >= Math.ceil(SET.length * 0.7);
+      G.set(PFX + "lun-day-" + sd, { done: true, win: win, score: score, n: SET.length, kind: M.kind });
+      var SK = PFX + "lun-stats", st = G.get(SK, { played: 0, wins: 0, streak: 0, best: 0, last: null, dist: [0, 0, 0, 0] });
+      if (st.last !== sd) {
+        st.played++; if (win) { st.wins++; st.streak++; if (st.streak > st.best) st.best = st.streak; } else st.streak = 0;
+        st.dist[score >= SET.length ? 3 : score >= 7 ? 2 : score >= 4 ? 1 : 0]++;
+        st.last = sd; G.set(SK, st);
+      }
+    } catch (e) {}
     $("lu-game").hidden = true; $("lu-end").hidden = false;
     $("lu-final").textContent = score + "/" + SET.length;
     $("lu-verdict").textContent = score === SET.length ? "A full rainbow. Ziggy is sparkling." : score >= 7 ? "Ziggy is impressed. Mostly." : score >= 4 ? "Some colours, some grey. Classic full moon." : "Ziggy has gone back into the clouds.";
