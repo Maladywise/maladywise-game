@@ -2400,6 +2400,36 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-06T08:44Z via workflow dispatch. Considered but not used: apricot kernels (GB 5K; coroner warning 2 Dec) because amygdalin, konzo and cyanogenic plants were themed on 2 Dec; alpha-gal (used 6 Dec); FDA Nov 2026 approvals (asundexian factor XIa, cemdisiran siRNA for gMG); cholera locally acquired in South Korea; Bundibugyo virus DRC. Skipped celebrity/named-person items (Lisa Maxwell, Karen Booth, Louise Thompson, Miranda Hart)."
+  },
+  {
+   "date": "2026-12-08",
+   "main_theme": "Ebola and fever in the returned traveller (AU Health top trend 'ebola', 5K, related 'ebola case nsw': NSW Health tested a traveller back from the DRC at Westmead Biocontainment Facility on 7 Dec; result pending at time of writing, so the person is not mentioned in any puzzle). DRC Bundibugyo outbreak: 11,613 confirmed cases, 5,678 deaths to 17 Nov (ABC). No world/health day on 8 Dec (only the sensitive 16 Days of Activism range, priority 0). Handled factually: transmission only after symptoms, not airborne (NSW Health).",
+   "source": "trend",
+   "terms_used": [
+    "Ebola: Triviosis Q2 river name (DR Congo, Bundibugyo note), Q9 filovirus = Latin filum 'thread' (Gavi), Q10 infectious only once symptomatic (NSW Health 7 Dec) replacing Hygieia, WHO essential medicines list and sublingual questions; theme now 'Behind the counter, and fevers after travel'",
+    "fever in returned traveller / malaria: Triviosis Q7 urgent malaria film or RDT, repeat 12-24 h (PCH WA ED guideline; NSW Health named malaria and typhoid as differentials) replacing enteric coating",
+    "Zebritis prompt 'Name a country that shares a border with the DRC' (9, CIA Factbook via IndexMundi) replacing the PRB birth-rate prompt",
+    "Comorbix group 'Infections caught from rodents' (LASSA, HANTAVIRUS, LEPTOSPIROSIS, RAT-BITE FEVER) replacing 'Randomised trial designs'; viral haemorrhagic fever neighbours, avoiding DENGUE and MARBURG used 11 Nov",
+    "Wordemic VIRUS replaces SWEAT (Ivanovsky 1892 definition)",
+    "north west England flu surge (GB Health 1K; NHS England flu admissions double, ITV 3 Dec): Triviosis Q3 oseltamivir from star-anise shikimic acid replacing the Coca-Cola question",
+    "pharmacist (AU Health 1K): pharmacy theme kept",
+    "perijove covid variant (US Health): existing Paxlovid/PJ.2.1 question kept",
+    "9am MCQ: already scheduled (vancomycin red man reaction), left as is"
+   ],
+   "niche_terms": [
+    "Bundibugyo virus",
+    "filovirus etymology (filum)",
+    "star anise shikimic acid",
+    "rat-bite fever",
+    "Lassa / Mastomys rats"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic"
+   ],
+   "note": "trends-google.json fetched 2026-12-07T00:40Z (about 8 h old); fresh workflow dispatch was refused in this run. Considered but not used: apricot kernels (GB 10K, US 2K; UK coroner warning 30 Nov) because amygdalin/laetrile were themed on 2 Dec; alpha-gal (used 6 Dec); hEDS (used 7 Dec); 'mystery illness' (no specific verified story); autoantibody, iron deficiency, vitamin D (generic). Skipped named people (Karen Booth, Louise Thompson, John Callahan)."
   }
  ],
  "suggested_days": [

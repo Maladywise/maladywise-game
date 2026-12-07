@@ -401,15 +401,15 @@
     "info": "Cohort follows people forward; case-control looks back; cross-sectional is a snapshot; ecological compares groups, not people."
    },
    {
-    "label": "Randomised trial designs",
+    "label": "Infections caught from rodents",
     "level": 3,
     "words": [
-     "PARALLEL",
-     "CROSSOVER",
-     "FACTORIAL",
-     "CLUSTER"
+     "LASSA",
+     "HANTAVIRUS",
+     "LEPTOSPIROSIS",
+     "RAT-BITE FEVER"
     ],
-    "info": "Crossover: everyone gets both treatments in turn. Factorial: tests two treatments at once. Cluster: randomises groups like practices."
+    "info": "Lassa from multimammate rats in West Africa, hantaviruses from rodent droppings and urine, leptospirosis from urine-soaked water and soil, rat-bite fever from bites and scratches."
    },
    {
     "label": "Start with a Greek letter",

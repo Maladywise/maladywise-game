@@ -5511,7 +5511,7 @@
   "date": "2026-12-08",
   "number": 52,
   "difficulty": "Easy",
-  "theme": "Behind the counter",
+  "theme": "Behind the counter, and fevers after travel",
   "questions": [
    {
     "q": "The \u2018Rx\u2019 at the top of a prescription comes from the Latin for?",
@@ -5524,24 +5524,24 @@
     "e": "\u2018Recipe\u2019 meant \u2018take this\u2019. So it\u2019s a recipe after all."
    },
    {
-    "q": "The Bowl of Hygieia, a symbol of pharmacy, shows a bowl and a?",
-    "a": "Snake",
+    "q": "Ebola virus takes its name from a river in which country?",
+    "a": "DR Congo",
     "w": [
-     "Mortar",
-     "Leaf",
-     "Key"
+     "Uganda",
+     "Sierra Leone",
+     "South Sudan"
     ],
-    "e": "Hygieia was the Greek goddess of health, and her name gave us hygiene."
+    "e": "It was identified there in 1976, when the country was called Zaire. The large outbreak there this year is caused by a cousin, Bundibugyo virus, which the existing Ebola vaccine wasn't designed for."
    },
    {
-    "q": "Which fizzy drink was invented in 1886 by Atlanta pharmacist John Pemberton?",
-    "a": "Coca-Cola",
+    "q": "Oseltamivir, the flu antiviral in demand in a bad season, was first made commercially from shikimic acid taken from?",
+    "a": "Star anise",
     "w": [
-     "Pepsi",
-     "Dr Pepper",
-     "Sprite"
+     "Cloves",
+     "Willow bark",
+     "Ginger"
     ],
-    "e": "Sold first as a patent medicine for headaches and nerves. Fine, Dr Pepper was also a pharmacist\u2019s, but not his."
+    "e": "Chinese star anise, though much now comes from engineered E. coli. Willow bark gave us aspirin's ancestor. Topical: flu admissions are surging in England this winter."
    },
    {
     "q": "Gertrude Elion won a 1988 Nobel Prize without a doctorate. Her team\u2019s work led to which antiviral?",
@@ -5574,14 +5574,14 @@
     "e": "Less breakdown means more antiviral for longer, and more of many other medicines too, so pharmacists check the whole list. Topical: WHO is watching PJ.2.1, a newer SARS-CoV-2 variant."
    },
    {
-    "q": "An \u2018enteric-coated\u2019 tablet is designed to?",
-    "a": "Dissolve in the intestine rather than the stomach",
+    "q": "A traveller back from sub-Saharan Africa has a fever. Which test is the urgent first priority?",
+    "a": "Malaria film or rapid test",
     "w": [
-     "Taste better",
-     "Work within seconds",
-     "Last for a week"
+     "Ebola PCR test",
+     "Typhoid serology",
+     "Dengue antibody test"
     ],
-    "e": "Crushing it defeats the point, so don\u2019t, unless your pharmacist says you can."
+    "e": "Falciparum malaria can turn severe within a day, and one negative film isn't enough: repeat 12\u201324 hours apart. Malaria is far more common in returned travellers than Ebola."
    },
    {
     "q": "Which society let Elizabeth Garrett Anderson qualify as a doctor in Britain in 1865?",
@@ -5594,24 +5594,24 @@
     "e": "Their charter said \u2018persons\u2019, and she was one. They soon changed the rules to stop anyone else trying it."
    },
    {
-    "q": "In 1977, WHO first published which list?",
-    "a": "The Model List of Essential Medicines",
+    "q": "Ebola and Marburg are filoviruses. \u2018Filo\u2019 comes from the Latin for?",
+    "a": "Thread",
     "w": [
-     "The International Classification of Diseases",
-     "The Global Burden of Disease",
-     "The World Health Report"
+     "Worm",
+     "Hook",
+     "Ribbon"
     ],
-    "e": "About 200 drugs at first, and updated every two years ever since."
+    "e": "Under an electron microscope they are long, thin, flexible threads, sometimes curled into a shepherd\u2019s crook."
    },
    {
-    "q": "\u2018Sublingual\u2019 means a medicine goes?",
-    "a": "Under the tongue",
+    "q": "When does a person with Ebola start being able to spread it?",
+    "a": "Once their symptoms begin",
     "w": [
-     "Inside the cheek",
-     "Under the skin",
-     "Into the nose"
+     "During the incubation period",
+     "Only after they recover",
+     "Only once they start bleeding"
     ],
-    "e": "Quick to absorb, bypassing the gut and first pass through the liver. Glyceryl trinitrate is a classic."
+    "e": "It spreads through direct contact with blood and body fluids, not through the air. That's why someone exposed but well is monitored rather than treated as infectious."
    }
   ]
  },
