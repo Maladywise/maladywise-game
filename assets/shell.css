@@ -1834,7 +1834,6 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .sp-lines a,.mw-ab-more a,.wd li a.wu{display:inline-flex;align-items:center;min-height:44px;margin-top:-12px;margin-bottom:-12px}
 .masc-link{display:inline-block;min-width:44px;min-height:44px}
 .mz-nav a{display:inline-flex;align-items:center;min-height:44px} /* design polish 2 Dec 2026: 44px tap targets on sign and mascot prev/next */
-.mw-vis{display:inline-flex;align-items:baseline;padding:3px 10px;border-radius:12px;font-weight:600;line-height:1.35;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2)}
 /* Play all in order (4 Dec 2026) */
 .t3-all{display:flex;flex-direction:column;align-items:center;gap:2px;margin:12px auto 0;max-width:420px;padding:14px 22px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 17px var(--body);text-decoration:none;text-align:center}
 .t3-all small{font:500 12px var(--body);opacity:.8}
@@ -1891,7 +1890,6 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .ft-tag .ft-brand{color:inherit;text-decoration:none}
 .ft-tag .ft-brand:hover b,.ft-tag .ft-brand:focus-visible b{text-decoration:underline}
 /* Meta row stays one line on small phones: the visitor count is the first thing to go */
-@media (max-width:429px){.mw-live .mw-vis{display:none}}
 /* ===== Desktop home (5 Dec 2026): the top block was built for a phone and stretched badly on a wide
    screen. Keep everything in one left-aligned column so the heading, button, icons and progress line
    read as one group instead of drifting to opposite edges. ===== */

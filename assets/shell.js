@@ -226,7 +226,7 @@
     var d = LIVE.last; if (!d) return;
     var bits = [];
     // "N playing now" count hidden (26 Nov 2026)
-    if (d.visitors >= LIVE.MIN_TODAY) bits.push('<span class="mw-vis" title="Visitors today (each browser counts once a day)" aria-label="' + d.visitors + ' visitors today">\ud83d\udc65 ' + d.visitors.toLocaleString("en-AU") + "</span>"); // 2 Dec 2026 (owner): icon and number only, before games
+    // Visitors-today chip removed (7 Dec 2026, owner): puzzles-done count only
     if (d.today >= LIVE.MIN_TODAY) bits.push(heatHtml(d));
     var homeOnly = /^\/(index\.html)?$/.test(location.pathname); // live counts show on the home page only (18 Nov 2026)
     if (hotSave(d) && homeOnly && window.MW_hotRedraw) window.MW_hotRedraw(); // re-sort "More daily puzzles" if the ranking moved
