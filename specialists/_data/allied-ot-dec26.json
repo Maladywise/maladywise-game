@@ -1,0 +1,720 @@
+{
+ "occupational-therapy-paediatric": {
+  "name": "Occupational Therapy (paediatric)",
+  "people": [
+   {
+    "name": "Ability Focus Occupational Therapy",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Ability Focus Occupational Therapy",
+    "address": "2/16 Christo Road, Georgetown NSW 2298",
+    "suburb": "Georgetown",
+    "phone": "(02) 4048 1420",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Alike – Specialist Medical and Healthcare Hub",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Alike",
+    "address": "Level 1, 199 Corlette Street, The Junction NSW 2291",
+    "suburb": "The Junction",
+    "phone": "(02) 4086 5562",
+    "fax": "",
+    "email": "hello@alikehealth.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Multidisciplinary clinic"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "ATUNE Kids",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "ATUNE Kids",
+    "address": "52 Ada Street, Cardiff NSW 2285",
+    "suburb": "Cardiff",
+    "phone": "(02) 4910 0777",
+    "fax": "",
+    "email": "admin@atune-kids.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Formerly The Rainbow Clinic"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Ayre Allied Health",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Ayre Allied Health",
+    "address": "Mobile service across Newcastle, Lake Macquarie, Maitland and the Hunter Valley",
+    "suburb": "Mobile",
+    "phone": "0438 112 713",
+    "fax": "",
+    "email": "info@ayrealliedhealth.com",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Mobile service (sees people at home, school or work)"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Beam Health",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Beam Health",
+    "address": "363 Hillsborough Road, Warners Bay NSW 2282",
+    "suburb": "Warners Bay",
+    "phone": "(02) 4954 9333",
+    "fax": "",
+    "email": "warnersbay@beamservices.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "OTs: Charlee Baus, Clare Bond, Ghye Brown, Lara Morgan, Emily Selby"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Cerebral Palsy Alliance",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Cerebral Palsy Alliance",
+    "address": "61 Parklea Avenue, Croudace Bay NSW 2280",
+    "suburb": "Croudace Bay",
+    "phone": "(02) 4979 4333",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Cerebral palsy and other physical disability",
+     "Also on 1300 888 378"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Community Therapy – Paediatric Mobile Service",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Community Therapy",
+    "address": "Mobile service across Newcastle and the Hunter",
+    "suburb": "Mobile",
+    "phone": "1300 031 935",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Mobile service"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "0 to 18 years",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Educare Specialist Services",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Educare Specialist Services",
+    "address": "Level 3, 28 Smart Street, Charlestown NSW 2290",
+    "suburb": "Charlestown",
+    "phone": "(02) 4943 4444",
+    "fax": "",
+    "email": "office@educare.net.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Multidisciplinary clinic (also psychiatry and psychology)"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Educational Case Management",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Educational Case Management",
+    "address": "Shop 3, 56 Hudson Street, Hamilton NSW 2303",
+    "suburb": "Hamilton",
+    "phone": "(02) 4969 8060",
+    "fax": "",
+    "email": "info@ecmonhudson.com",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "School and learning support"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Fusion Healthcare",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Fusion Healthcare",
+    "address": "Unit 2, 46 Hudson Street, Hamilton South NSW 2303",
+    "suburb": "Hamilton South",
+    "phone": "(02) 8014 4162",
+    "fax": "",
+    "email": "fusion@fusionhealthcare.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Happy Dots Occupational Therapy for Children",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Happy Dots Occupational Therapy for Children",
+    "address": "Suite 2, 342–346 Main Road, Cardiff NSW 2285 (also New Lambton, Medowie and Singleton)",
+    "suburb": "Cardiff",
+    "phone": "(02) 4959 8920",
+    "fax": "",
+    "email": "admin@happydots.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Also at 220 Lambton Road, New Lambton",
+     "Also at 58 Ferodale Road, Medowie",
+     "Also at 147 John Street, Singleton"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Inspire Ability",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Inspire Ability",
+    "address": "132 Warners Bay Road, Warners Bay NSW 2282",
+    "suburb": "Warners Bay",
+    "phone": "0415 334 834",
+    "fax": "",
+    "email": "admin@inspireability.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "OT for Tots to Teens",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "OT for Tots to Teens",
+    "address": "19 Bershire Avenue, Merewether Heights NSW 2291",
+    "suburb": "Merewether Heights",
+    "phone": "(02) 4963 4724",
+    "fax": "",
+    "email": "ot.tots2teens@gmail.com",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Also on 0407 430 192"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Recovery Station",
+    "specialty": "Occupational therapy (adolescent and adult)",
+    "practice": "Recovery Station",
+    "address": "17 Bolton Street, Newcastle NSW 2300 (also Toronto)",
+    "suburb": "Newcastle",
+    "phone": "1300 588 851",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Teenagers and adults",
+     "Also at 58 Victory Parade, Toronto"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "12 years and older",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Spectrum Paediatric OT Service",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Spectrum Paediatric OT Service",
+    "address": "Adamstown Heights NSW 2289",
+    "suburb": "Adamstown Heights",
+    "phone": "(02) 4942 3690",
+    "fax": "",
+    "email": "spectrumOT@hotmail.com",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Special interest in autism",
+     "Also on 0434 496 051"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Clever Bees",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Clever Bees",
+    "address": "45 Paperbark Court, Fern Bay NSW 2295, and mobile across Newcastle, Lake Macquarie, Port Stephens and the Lower Hunter",
+    "suburb": "Fern Bay",
+    "phone": "0457 156 318",
+    "fax": "",
+    "email": "info@cleverbees.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Mobile service"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "The Base Health",
+    "specialty": "Occupational therapy (paediatric, adolescent and adult)",
+    "practice": "The Base Health",
+    "address": "3 Tudor Street, Newcastle West NSW 2302",
+    "suburb": "Newcastle West",
+    "phone": "(02) 4963 1387",
+    "fax": "",
+    "email": "admin@thebasehealth.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Adolescent and adult mental health",
+     "OTs: Hasia Brown, Renee Brady, Luke Fulwood, Katrin Gustafson, Katy Lennox"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children, adolescents and adults",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "ConnectAbility Australia (Early Links)",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "ConnectAbility Australia (Early Links)",
+    "address": "19 Galway Bay Drive, Ashtonfield NSW 2323 (also Kurri Kurri, Maitland and Muswellbrook)",
+    "suburb": "Ashtonfield",
+    "phone": "(02) 4934 3773",
+    "fax": "",
+    "email": "contact@earlylinks.org.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Early intervention",
+     "Also at 110A Lang Street, Kurri Kurri",
+     "Also at 67 Bulwer Street, Maitland",
+     "Also at 2 Francis Street, Muswellbrook"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "OT Just 4 Kids",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "OT Just 4 Kids",
+    "address": "Mobile service across Cessnock, Maitland, Singleton, Muswellbrook and Scone",
+    "suburb": "Mobile",
+    "phone": "0466 561 126",
+    "fax": "",
+    "email": "janet@otjust4kids.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Mobile service"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "The Lorn Surgery",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "The Lorn Surgery",
+    "address": "Lorn, Maitland NSW 2320",
+    "suburb": "Lorn",
+    "phone": "(02) 4933 2622",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   },
+   {
+    "name": "Cerebral Palsy Alliance – East Maitland",
+    "specialty": "Occupational therapy (paediatric)",
+    "practice": "Cerebral Palsy Alliance",
+    "address": "18–20 Day Street, East Maitland NSW 2323",
+    "suburb": "East Maitland",
+    "phone": "(02) 4939 4100",
+    "fax": "",
+    "email": "referrals@cerebralpalsy.org.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Children and young people",
+     "Cerebral palsy and other physical disability",
+     "Also on 1300 888 378"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "Children and young people",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   }
+  ]
+ },
+ "hand-therapy": {
+  "name": "Hand therapy",
+  "people": [
+   {
+    "name": "Hunter Hand Rehabilitation Centre",
+    "specialty": "Hand therapy",
+    "practice": "Hunter Hand Rehabilitation Centre",
+    "address": "141 Brunker Road, Adamstown NSW 2289",
+    "suburb": "Adamstown",
+    "phone": "(02) 4920 6336",
+    "fax": "",
+    "email": "admin@hunterhandrehab.com.au",
+    "ereferral": "",
+    "website": "",
+    "interests": [
+     "Hand and upper limb therapy"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "All ages",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "sources": [],
+    "checked": "7 December 2026",
+    "ahpra": "not checked"
+   }
+  ]
+ }
+}

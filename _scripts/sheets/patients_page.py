@@ -1,7 +1,7 @@
 # /patients/: the patients' hub, styled like /doctors/. Topic hubs come from data/hubs.json.
 import json as _j
 _H = _j.load(open("data/hubs.json", encoding="utf-8"))
-_IMG = {"chronic-pain": "neurology", "tired-all-the-time": "sleep", "late-diagnosis-adhd-autism": "mentalhealth", "glp-1": "nutrition", "tiredwise": "layla"}
+_IMG = {"chronic-pain": "neurology", "tired-all-the-time": "sleep", "late-diagnosis-adhd-autism": "mentalhealth", "neurodiversity": "mentalhealth", "glp-1": "nutrition", "tiredwise": "layla"}
 def _c(href, img, t, d, tag=""):
     return ('<a class="dh-c" href="%s"><img src="/assets/mascots/%s.svg" width="48" height="48" alt="" loading="lazy"><span><b style="white-space:nowrap">%s</b>%s<span>%s</span></span></a>\n'
             % (href, img, t, ('<i>%s</i>' % tag) if tag else "", d))
