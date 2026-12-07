@@ -1882,6 +1882,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         ' News, new research, what\u2019s in the media and the weird stuff.</p><p><a class="hday-go" href="' + esc2(R.dose.href) + '">Read this week\u2019s news \u2192</a> <a class="hday-off" href="/zebra-mail/">All issues</a></p>';
       box.hidden = false;
     }
+    function labsBanner() { // Labs card (8 Dec 2026, owner): games outside the daily run, which no tile shows
+      return NORMIE ? "" : '<a class="gps-b labs-b" href="/labs/"><img src="/assets/mascots/nomulous.svg" alt="" width="64" height="64"><span><span class="rd-k">\ud83e\uddea Labs</span><b>Seven games, any time</b><small>Eponyms, triage, a full-moon game, a Friday inbox, myth or medicine, role reversal and a block stacker. No streak, no schedule.</small><span class="gps-go">Open Labs \u203a</span></span></a>';
+    }
     function gpsBanner() {
       return NORMIE ? "" : '<a class="gps-b" href="/gp-school/"><img src="/assets/mascots/gpschool.svg" alt="" width="64" height="64"><span><span class="rd-k">For doctors and students</span><b>GP School</b><small>Free, game-style GP training. Real-world patients, results and billing, with new cases every month.</small><span class="gps-go">Start your shift ›</span></span></a>';
     }
@@ -2000,7 +2003,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + homeBottom() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + homeBottom() + gpsBanner() + labsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
