@@ -12,6 +12,7 @@ def kind(u):
     if u.startswith("/medicines/"): return "Drug"
     if u.startswith("/tools/"): return "Tool"
     if u.startswith("/compare/"): return "Compare"
+    if u.startswith("/deep-dives/"): return "Deep dive"
     if u.startswith("/glp-1/"): return "GLP-1 guide"
     if u.startswith("/anatomy-quiz/"): return "Quiz"
     if u in ("/research/", "/medicine-recalls/"): return "Guide"

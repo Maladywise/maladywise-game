@@ -117,6 +117,30 @@
     ],
     "/medical-terminology-quiz/": [
       "/quizzes/"
+    ],
+    "/adhd/": [
+      "/deep-dives/adhd/"
+    ],
+    "/autism/": [
+      "/deep-dives/autism/"
+    ],
+    "/chronic-pain/": [
+      "/deep-dives/chronic-pain/"
+    ],
+    "/coeliac/": [
+      "/deep-dives/coeliac/"
+    ],
+    "/hiv/": [
+      "/deep-dives/hiv/"
+    ],
+    "/me-cfs/": [
+      "/deep-dives/me-cfs/"
+    ],
+    "/pelvic-congestion-syndrome/": [
+      "/deep-dives/pelvic-congestion-syndrome/"
+    ],
+    "/peptides/": [
+      "/deep-dives/peptides/"
     ]
   }
 }
