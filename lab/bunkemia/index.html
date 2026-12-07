@@ -7,10 +7,10 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Bunkemia: Myth or Medicine? | Malady Wise</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="Malady Wise"><meta property="og:url" content="https://maladywise.com/lab/bunkemia/">
-<meta property="og:title" content="Bunkemia: Myth or Medicine? | Malady Wise"><meta property="og:description" content="Five clinical claims, ten seconds each: myth or medicine? A Malady Wise Labs beta game, judged on the trial evidence.">
+<meta property="og:title" content="Bunkemia: Myth or Medicine? | Malady Wise"><meta property="og:description" content="One clinical claim a day, ten seconds to call it: myth or medicine? A Malady Wise Labs game, judged on the trial evidence.">
 <meta property="og:image" content="https://maladywise.com/assets/og/bunkemia.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://maladywise.com/assets/og/bunkemia.png?v=1">
-<meta name="description" content="Five clinical claims, ten seconds each: myth or medicine? A Malady Wise Labs beta game, judged on the trial evidence.">
+<meta name="description" content="One clinical claim a day, ten seconds to call it: myth or medicine? A Malady Wise Labs game, judged on the trial evidence.">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
@@ -77,7 +77,7 @@
     <img class="mg-masc" src="/assets/mascots/bunkemia.svg" alt="Ivo the sceptical owl, who wants to see the evidence" width="104" height="104">
     <p class="mg-kick">🧪 Labs beta · Myth or medicine?</p>
     <h1>Bunkemia</h1>
-    <p class="mg-lede">Five clinical claims. Ten seconds each. True or bunk? Every answer shows the trial evidence.</p>
+    <p class="mg-lede">One clinical claim a day. Ten seconds. True or bunk? Every answer shows the trial evidence, and you can keep going with more claims after.</p>
     <button class="big" type="button" id="lb-play">Start</button>
     <p class="mg-small"><i>Ivo trusts randomised trials, not vibes.</i></p>
   </section>
@@ -103,37 +103,38 @@ var F=[["The ¹³C urea breath test for H. pylori is over 90% sensitive and spec
 var app=document.getElementById("app"),S,TIME=10,timer;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function seedShuffle(a,seed){a=a.slice();var x=seed;for(var i=a.length-1;i>0;i--){x=(x*9301+49297)%233280;var j=Math.floor(x/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-function todayRound(){var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);return n%R.length}
-function start(r){S={r:r,i:0,res:[],q:seedShuffle(R[r],r*7+3)};ask()}
-function dots(){return '<div class="dots">'+S.q.map(function(_,k){var c=k<S.res.length?(S.res[k]?"ok":"no"):(k===S.i?"now":"");return '<i class="'+c+'"></i>'}).join("")+"</div>"}
+function flat(){var o=[];R.forEach(function(g,gi){g.forEach(function(c){o.push([c,gi])})});return o}
+var FLAT=flat();
+function todayIdx(){var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);return n%FLAT.length}
+function start(ix,extra){S={ix:ix,extra:!!extra,c:FLAT[ix][0],g:FLAT[ix][1],res:null};ask()}
 function ask(){
- var c=S.q[S.i],left=TIME;
- app.innerHTML='<div class="lbar"><span>Round '+(S.r+1)+' · Claim '+(S.i+1)+' of 5</span>'+dots()+'</div><div class="card"><span class="kind">'+c[0]+'</span><p class="claim">'+esc(c[1])+'</p><div class="timer"><i id="tb"></i></div></div><div class="btns"><button class="b t" id="bt">True</button><button class="b f" id="bf">False</button></div><div id="v"></div>';
+ var c=S.c,left=TIME;
+ app.innerHTML='<div class="lbar"><span>'+(S.extra?"Another claim":"Today\u2019s claim")+'</span></div><div class="card"><span class="kind">'+esc(c[0])+'</span><p class="claim">'+esc(c[1])+'</p><div class="timer"><i id="tb"></i></div></div><div class="btns"><button class="b t" id="bt">True</button><button class="b f" id="bf">False</button></div><div id="v"></div>';
  var tb=document.getElementById("tb");
  requestAnimationFrame(function(){tb.style.transform="scaleX("+((left-1)/TIME)+")"});
  clearInterval(timer);timer=setInterval(function(){left--;tb.style.transform="scaleX("+(Math.max(0,left-1)/TIME)+")";if(left<=0)answer(null)},1000);
  document.getElementById("bt").onclick=function(){answer(1)};document.getElementById("bf").onclick=function(){answer(0)};
 }
 function answer(a){
- clearInterval(timer);var c=S.q[S.i],ok=a===c[2];S.res.push(ok);
+ clearInterval(timer);var c=S.c,ok=a===c[2];S.res=ok;
  document.getElementById("bt").disabled=document.getElementById("bf").disabled=true;
- document.getElementById("v").innerHTML='<div class="verdict '+(c[2]?"t":"f")+'"><div class="you'+(ok?"":" no")+'">'+(a===null?"⏱️ Too slow":ok?"✅ You got it!":"❌ Not this time")+'</div><b>'+esc(c[3])+'</b><p>'+esc(c[4])+'</p><a href="'+c[6]+'" target="_blank" rel="noopener">Source: '+esc(c[5])+'</a></div><button class="go" id="nx">'+(S.i<4?"Next claim":"See your score")+"</button>";
- document.querySelector(".bar .dots").outerHTML=dots();
- var nx=document.getElementById("nx");nx.focus();nx.onclick=function(){S.i++;S.i<5?ask():end()};
+ document.getElementById("v").innerHTML='<div class="verdict '+(c[2]?"t":"f")+'"><div class="you'+(ok?"":" no")+'">'+(a===null?"\u23f1\ufe0f Too slow":ok?"\u2705 You got it!":"\u274c Not this time")+'</div><b>'+esc(c[3])+'</b><p>'+esc(c[4])+'</p><a href="'+c[6]+'" target="_blank" rel="noopener">Source: '+esc(c[5])+'</a></div><button class="go" id="nx">See result</button>';
+ var nx=document.getElementById("nx");nx.focus();nx.onclick=end;
 }
 function end(){
- var n=S.res.filter(Boolean).length,g=S.res.map(function(x){return x?"🟩":"🟥"}).join("");
- var rank=n===5?"Myth slayer":n>=4?"Evidence-based":n>=3?"Sceptical in training":n>=2?"Slightly bunked":"Fully bunked";
- var next=(S.r+1)%R.length;
- app.innerHTML='<div class="end"><span class="kind">Round '+(S.r+1)+'</span><h2>'+n+'/5 · '+rank+'</h2><div class="grid">'+g+'</div>'+
- '<h3 style="margin:16px 0 6px;font:700 18px var(--display)">Did you know?</h3><ul>'+F[S.r].map(function(f){return '<li>'+esc(f)+'</li>'}).join('')+'</ul>'+'<button class="go" id="sh">Share result</button><button class="go" id="nr" style="background:#4A3480;color:#fff">Play round '+(next+1)+'</button>'+
- '<p style="margin:14px 0 0;font-size:14px">More myths busted: <a href="/deep-dives/">Deep dives</a> · <a href="/quizzes/">Quizzes</a></p></div>';
- document.getElementById("sh").onclick=function(){var t="Bunkemia: Myth or medicine? Round "+(S.r+1)+"\n"+g+" "+n+"/5\nmaladywise.com/lab/bunkemia/";
+ var ok=S.res,g=ok?"\ud83d\udfe9":"\ud83d\udfe5";
+ var rank=ok?"Evidence-based":"Bunked";
+ var facts=F[S.g]||[],fact=facts[S.ix%facts.length]||"";
+ app.innerHTML='<div class="end"><span class="kind">'+(S.extra?"Extra claim":"Today")+'</span><h2>'+g+' '+rank+'</h2>'+
+ (fact?'<h3 style="margin:16px 0 6px;font:700 18px var(--display)">Did you know?</h3><ul><li>'+esc(fact)+'</li></ul>':'')+
+ '<button class="go" id="sh">Share result</button><button class="go" id="nr" style="background:#4A3480;color:#fff">Try another claim</button>'+
+ '<p style="margin:14px 0 0;font-size:14px">More myths busted: <a href="/deep-dives/">Deep dives</a> \u00b7 <a href="/quizzes/">Quizzes</a></p></div>';
+ document.getElementById("sh").onclick=function(){var t="Bunkemia: myth or medicine?\n"+g+" "+(ok?"Called it":"Bunked")+"\nmaladywise.com/lab/bunkemia/";
   function toast(m){var d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
-  if(navigator.share){navigator.share({text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){toast("Copied")},function(){toast("Couldn't copy")})}};
- document.getElementById("nr").onclick=function(){start(next)};
+  if(navigator.share){navigator.share({text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){toast("Copied")},function(){toast("Couldn\u2019t copy")})}};
+ document.getElementById("nr").onclick=function(){var n=S.ix;while(FLAT.length>1&&n===S.ix)n=Math.floor(Math.random()*FLAT.length);start(n,true)};
 }
-window.LB_start=function(){if(!S)start(todayRound())};
+window.LB_start=function(){if(!S)start(todayIdx(),false)};
 })();
 
 </script>
