@@ -231,7 +231,7 @@ def fwords(p):  # practical flags as searchable words, so typing "telehealth" or
 def pid(p): return "p-" + re.sub(r"[^a-z0-9]", "", TITLE.sub("", p["name"]).lower())[:60]
 TOGGLES = [("tele", "Telehealth"), ("bb", "Bulk billing stated"), ("ndis", "NDIS"), ("kids", "Kids"), ("np", "Accepting new patients (as stated)"), ("auslan", "Auslan / Deaf-friendly"), ("interp", "Interpreter-friendly")]
 TOG_IF_ANY = {"auslan", "interp"}  # shown only on pages where at least one listing has it
-FINDNOTE = '<p class="sp-note sp-foot" id="sp-find-note">Listings come from public professional directories and practice websites, checked on the date shown. Not endorsements: confirm details with the practice. Badges show only where a practice says so publicly; many offer this care without advertising it.</p>'
+FINDNOTE = '<p class="sp-note sp-foot" id="sp-find-note">Listings come from public professional directories, practice websites and local service lists, checked on the date shown. Not endorsements: confirm details with the practice. Badges show only where a practice says so publicly; many offer this care without advertising it.</p>'
 SHORTDATE = re.sub(r"^(\d+ [A-Z][a-z]{2})[a-z]*", r"\1", CHECKED)
 _MONTHS = {m: i for i, m in enumerate(
     "January February March April May June July August September October November December".split(), 1)}

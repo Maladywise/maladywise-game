@@ -75,9 +75,10 @@
     "fax": "",
     "email": "admin@atune-kids.com.au",
     "ereferral": "",
-    "website": "",
+    "website": "https://www.atune-kids.com.au/",
     "interests": [
      "Children and young people",
+     "Self-care, school readiness, social skills, play, fine and gross motor skills",
      "Formerly The Rainbow Clinic"
     ],
     "practical": {
@@ -93,7 +94,9 @@
      "new_patients": null,
      "np_note": ""
     },
-    "sources": [],
+    "sources": [
+     "https://www.atune-kids.com.au/"
+    ],
     "checked": "7 December 2026",
     "ahpra": "not checked"
    },
