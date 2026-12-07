@@ -1,6 +1,7 @@
-/* Nomulous: name the eponymous sign, test, triad or syndrome. 5 a day, the same for everyone that day.
-   3 "name it" questions (description -> eponym) and 2 "what does it mean" questions (eponym -> meaning).
-   Days walk through one fixed shuffled order, so nothing repeats until the whole bank has been used (255 entries = 51 days). */
+/* Nomulous: name the eponymous sign, test, triad or syndrome. ONE a day (owner, 8 Dec 2026; was five),
+   the same for everyone that day. Most days ask "name it" (description -> eponym); every third day asks
+   "what does it mean" (eponym -> meaning), unless the meaning would echo the name.
+   Days walk through one fixed shuffled order, so nothing repeats until the whole bank has been used (255 entries = 255 days). */
 (function () {
   var G = window.MG, $ = G.$, D = window.NOMULOUS || [];
   var DAY = G.localDay(new Date()), r = G.rng("nomulous-" + DAY), KEY = "mw-nomulous-" + DAY;
@@ -16,7 +17,7 @@
       (e.spec ? "; correctly clears " + e.spec.v + "% of people without it." : ".") + ' <a href="/sensitosis/">Play Sensitosis</a></p>';
   }
   var ORDER = G.shuffle(D, G.rng("nomulous-order-v1")), P = DAY.split("-").map(Number);
-  var N = Math.floor(Date.UTC(P[0], P[1] - 1, P[2]) / 864e5), picks = [0, 1, 2, 3, 4].map(function (i) { return ORDER[(N * 5 + i) % ORDER.length]; }), idx = 0, score = 0, marks = [];
+  var N = Math.floor(Date.UTC(P[0], P[1] - 1, P[2]) / 864e5), picks = [ORDER[N % ORDER.length]], idx = 0, score = 0, marks = [];
   // Link the person (or people) named at the start of the history line to Wikipedia
   function wlink(n) { return '<a href="https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(n) + '" target="_blank" rel="noopener">' + G.esc(n) + "</a>"; }
   function hist(h) {
@@ -27,7 +28,7 @@
   }
   // "What does it mean?" only when the meaning doesn't repeat the eponym (e.g. Wernicke's triad → Wernicke encephalopathy would be a give-away).
   function echo(it) { var sur = it[0].split(/[’' –-]/)[0].toLowerCase(); return sur.length > 3 && it[3].toLowerCase().indexOf(sur) > -1; }
-  var Q = picks.map(function (it, i) { return { it: it, type: (i === 2 || i === 4) && !echo(it) ? "mean" : "name" }; }), LOG = [];
+  var Q = picks.map(function (it) { return { it: it, type: N % 3 === 2 && !echo(it) ? "mean" : "name" }; }), LOG = [];
   var KIND = { sign: "Sign", test: "Test", triad: "Triad", syndrome: "Syndrome" };
   function same(it) { return it[1] === "triad" || it[1] === "syndrome" ? ["triad", "syndrome"] : ["sign", "test"]; }
   function toTop() { // after Next/Finish, bring the new question (or result) back into view, below the sticky header
@@ -64,7 +65,7 @@
       };
     });
   }
-  var VERDICT = ["Anonymous. Back to the textbook.", "A footnote. Getting there.", "Known on the ward.", "Nearly famous.", "Professor material.", "All five named. Your name goes on a sign."];
+  var VERDICT = ["Anonymous. Back to the textbook.", "Named it. Your name goes on a sign."];
   function end() {
     var first = !G.get(KEY, null);
     G.set(KEY, { score: score, marks: marks.join("") });
@@ -81,6 +82,6 @@
   }
   function start() { idx = 0; score = 0; marks = []; LOG = []; var rv0 = $("nm-review"); if (rv0) rv0.innerHTML = ""; r = G.rng("nomulous-" + DAY); $("nm-s").textContent = 0; $("nm-intro").hidden = true; $("nm-end").hidden = true; $("nm-game").hidden = false; card(); }
   var done = G.get(KEY, null);
-  if (done) { $("nm-play").textContent = "Play again"; $("nm-best").innerHTML = "Today: <b>" + done.score + "/5</b> " + (done.marks || ""); }
+  if (done) { $("nm-play").textContent = "Play again"; $("nm-best").innerHTML = "Today: <b>" + done.score + "/" + Q.length + "</b> " + (done.marks || ""); }
   $("nm-play").onclick = start; $("nm-again").onclick = start;
 })();
