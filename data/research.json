@@ -2,6 +2,57 @@
  "_about": "Research hub data. The weekly research task adds a new week at the TOP of weeks[] (3-5 studies) and keeps trials[] current. Build with: python3 _scripts/build_research.py worldwide.items lists studies or citizen-science projects anyone can join online from any country (verified on official pages).",
  "weeks": [
   {
+   "week": "1–7 December 2026",
+   "date": "2026-12-07",
+   "studies": [
+    {
+     "title": "Regular exercise cut the time spent in atrial fibrillation",
+     "what": "NEXAF: 295 adults in Norway with atrial fibrillation that comes and goes were randomised to 12 months of supervised and home-based exercise plus usual care, or usual care alone, with continuous heart-rhythm monitoring. Time spent in AF was 3.9% with exercise vs 7.1% with usual care, a 45% relative drop. The exercise group also had fewer AF-related hospital admissions and procedures. Quality of life improved about equally in both groups.",
+     "sowhat": "If you've got AF, getting fitter may mean fewer and shorter episodes, on top of your usual treatment. Talk with your GP or cardiologist about a safe way to start: this was a structured program, not a weekend boot camp.",
+     "evidence": "Moderate",
+     "evnote": "randomised trial, but fairly small and unblinded, in one country; mostly men",
+     "source": "BMJ Group summary of The BMJ paper (2 Dec 2026)",
+     "url": "https://bmjgroup.com/structured-exercise-linked-to-lower-burden-of-common-heart-rhythm-disorder/"
+    },
+    {
+     "title": "One energy drink can push up a teenager's blood pressure",
+     "what": "A systematic review in Archives of Disease in Childhood pulled together 14 studies (9 groups, 984 people aged 7–19). In the 6 randomised trials, blood pressure went up after caffeine. One energy drink with 3 mg of caffeine per kg of body weight (the European 'safe' limit) raised the top number by up to 5.2 mmHg and the bottom number by up to 3.3 mmHg compared with a dummy drink. Whether regular use causes lasting harm is still unclear.",
+     "sowhat": "Energy drinks aren't made for kids. Even one can give a short-term blood pressure bump, so water's the better choice for school, sport and study sessions.",
+     "evidence": "Weak",
+     "evnote": "small studies with risk of bias; low-to-moderate certainty; mostly short-term effects",
+     "source": "BMJ Group summary of the Archives of Disease in Childhood review (3 Dec 2026)",
+     "url": "https://bmjgroup.com/kids-and-teens-blood-pressure-likely-rises-after-just-1-caffeinated-or-energy-drink/"
+    },
+    {
+     "title": "Vaginal laser treatments probably don't help menopause symptoms",
+     "what": "A Cochrane review of 28 randomised trials with 1,306 women compared vaginal laser and other energy-based devices with sham (pretend) treatment, lubricants or vaginal oestrogen. Against sham treatment, lasers probably made little or no difference to dryness, pain during sex, irritation or urinary symptoms. Comparisons with lubricants and oestrogen were too uncertain to call, and long-term safety is unknown.",
+     "sowhat": "If dryness or pain after menopause is getting you down, there are proven options like vaginal moisturisers and low-dose vaginal oestrogen. Ask your GP before paying for laser sessions.",
+     "evidence": "Moderate",
+     "evnote": "large review of randomised trials; trials were small and short, so rare or long-term harms can't be judged",
+     "source": "Cochrane news (4 Dec 2026)",
+     "url": "https://www.cochrane.org/about-us/news/vaginal-laser-devices-menopause-symptoms-show-no-clear-benefit"
+    },
+    {
+     "title": "Top-level rugby: longer lives, but more dementia deaths after 80",
+     "what": "A New Zealand study followed 12,861 former high-level male rugby players (1950–2000) and compared them with 2.4 million men from the general population over about 36 years. Players had 7% lower death rates overall, with fewer deaths from lung and metabolic disease. But deaths from neurodegenerative diseases like dementia and motor neurone disease were 31% higher (4.7 extra per 1,000), and that excess showed up only after age 80.",
+     "sowhat": "Playing sport is mostly good news for health, but repeated head knocks may carry a cost later in life. It's another reason to take concussion seriously and follow return-to-play rules.",
+     "evidence": "Moderate",
+     "evnote": "very large, long observational study; shows a link, not cause; no data on concussion history or lifestyle",
+     "source": "BMJ Group summary of the British Journal of Sports Medicine paper (3 Dec 2026)",
+     "url": "https://bmjgroup.com/high-level-rugby-players-may-face-higher-odds-of-neurodegenerative-disease-death-but-only-after-age-of-80/"
+    },
+    {
+     "title": "Eating window for teens with obesity: earlier or later made little difference",
+     "what": "94 young people aged 12–20 with obesity in Los Angeles were randomised to eat only between 7 am and 3 pm, or between noon and 8 pm, for 24 weeks, with no calorie counting. BMI measures dropped in both groups (by 4.7% and 2.8%) and the difference wasn't significant. Body weight fell 0.9% with the early window and rose 0.9% with the late one. Blood sugar, cholesterol and liver tests didn't differ.",
+     "sowhat": "Limiting eating hours might help a little, and the timing may matter less than sticking with it. Any eating plan for a teenager is best worked out with their GP or a dietitian.",
+     "evidence": "Early",
+     "evnote": "small randomised trial with no usual-care comparison group; fewer people than planned; authors call it exploratory",
+     "source": "AJMC summary of the JAMA Network Open paper (3 Dec 2026)",
+     "url": "https://www.ajmc.com/view/time-restricted-eating-tied-to-bmi-drops-in-youths-with-obesity"
+    }
+   ]
+  },
+  {
    "week": "24–30 November 2026",
    "date": "2026-11-30",
    "studies": [
@@ -173,21 +224,27 @@
  "trials": [
   {
    "name": "TRIUMPH (retatrutide)",
-   "q": "A weekly triple-hormone weight-loss injection. Phase 3 trials showed about 21–23% weight loss at 80 weeks.",
-   "when": "US approval filing planned for the first quarter of 2027",
+   "q": "A weekly triple-hormone weight-loss injection. Phase 3 trials showed about 20–28% weight loss at 80 weeks in people without diabetes.",
+   "when": "Not filed yet; US approval filing still planned for the first quarter of 2027",
    "url": "https://www.biopharmadive.com/news/lilly-retatrutide-fda-application-obesity-drug-results/825987/"
+  },
+  {
+   "name": "SURMOUNT-MMO (tirzepatide)",
+   "q": "Does the weight-loss injection tirzepatide (Mounjaro) cut heart attacks, strokes and deaths in people with obesity who don't have diabetes?",
+   "when": "Fully enrolled (about 15,000 people); completion estimated October 2027",
+   "url": "https://ucla.clinicaltrials.researcherprofiles.org/trial/NCT05556512"
   },
   {
    "name": "OCEAN(a)-Outcomes (olpasiran)",
    "q": "After pelacarsen’s miss, does a stronger, longer-acting Lp(a)-lowering drug prevent heart attacks and strokes?",
-   "when": "Completion expected March 2028",
-   "url": "https://familyheart.org/lpa-clinical-trials"
+   "when": "Fully enrolled (about 7,300 people); completion expected March 2028",
+   "url": "https://classic.clinicaltrials.gov/ct2/show/record/NCT05581303"
   },
   {
    "name": "ACCLAIM-Lp(a) (lepodisiran)",
    "q": "Another Lp(a)-lowering injection, given twice a year, tested on heart attacks and strokes.",
-   "when": "Completion expected March 2029",
-   "url": "https://familyheart.org/lpa-clinical-trials"
+   "when": "Fully enrolled (about 17,300 people); completion expected March 2029",
+   "url": "https://clinicaltrials.ucsd.edu/trial/NCT06292013"
   },
   {
    "name": "TRAILBLAZER-ALZ 3 (donanemab)",
@@ -200,16 +257,10 @@
    "q": "Treating preclinical Alzheimer’s years before memory problems start.",
    "when": "Fully enrolled; main results estimated after December 2028",
    "url": "https://classic.clinicaltrials.gov/ct2/show/NCT04468659"
-  },
-  {
-   "name": "MIDAS (metformin)",
-   "q": "Can a cheap diabetes tablet slow memory decline in mild cognitive impairment or early Alzheimer’s?",
-   "when": "Results due after September 2026 completion",
-   "url": "https://www.geneonline.com/eight-phase-3-trials-29-phase-2-readouts-and-a-diversifying-pipeline-eyes-on-alzheimers-in-2026/"
   }
  ],
  "recruiting": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "local": [
    {
     "name": "The BEYOND Study: COPD in non-smokers",
@@ -240,8 +291,8 @@
     "what": "Looks at the many causes of breathlessness in asthma.",
     "who": "Adults 18+ with asthma.",
     "org": "HMRI / University of Newcastle",
-    "url": "https://hmri.org.au/participate-research/breathlessness-asthma",
-    "mode": "Hunter-based. Check the listing for visit details."
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/understanding-breathlessness-in-asthma/",
+    "mode": "Two visits in the Hunter. Check the listing for details."
    },
    {
     "name": "IDEAL study",
@@ -342,6 +393,14 @@
     "mode": "Online and by phone, anywhere in Australia (recruiting until June 2027)."
    },
    {
+    "name": "Food and nutrition program for teachers",
+    "what": "Pilot of a 3-module online nutrition education program (about 4 hours) to support teacher wellbeing.",
+    "who": "Teachers and school leaders in Australia, or students training to be teachers (a school or uni email is needed).",
+    "org": "HMRI / University of Newcastle",
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/pilot-of-an-online-food-and-nutrition-education-program-to-improve-teacher-wellbeing/",
+    "mode": "Online, anywhere in Australia."
+   },
+   {
     "name": "Nutrition for cancer survivors",
     "what": "Online survey on what people eat during and after cancer.",
     "who": "People living with and beyond cancer.",
@@ -356,14 +415,6 @@
     "org": "HMRI / University of Newcastle",
     "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/youth-vaping-prevention-study/",
     "mode": "Online and by text, anywhere in Australia."
-   },
-   {
-    "name": "AI and psychological wellbeing survey",
-    "what": "A 20–30 minute survey rating short wellbeing paragraphs, to help shape AI support tools.",
-    "who": "Adults 18+ living in Australia who read English.",
-    "org": "HMRI / University of Newcastle",
-    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/survey-harnessing-ai-to-support-psychological-wellbeing/",
-    "mode": "Online, anywhere in Australia."
    },
    {
     "name": "Dietary reporting: app vs paper",
@@ -432,7 +483,7 @@
   ]
  },
  "worldwide": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "items": [
    {
     "name": "Autism Research Centre volunteer database",
@@ -441,6 +492,14 @@
     "org": "Autism Research Centre, University of Cambridge",
     "url": "https://www.autismresearchcentre.com/volunteer/",
     "mode": "Online sign-up; many studies online."
+   },
+   {
+    "name": "Fox Insight",
+    "what": "An online Parkinson's study: answer health questionnaires every few months to help researchers understand how the condition changes over time.",
+    "who": "People with Parkinson's and people without it; open to participants worldwide.",
+    "org": "The Michael J. Fox Foundation",
+    "url": "https://foxinsight.michaeljfox.org/",
+    "mode": "Online, from anywhere."
    },
    {
     "name": "Zooniverse medical citizen science",
