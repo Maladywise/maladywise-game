@@ -36,7 +36,7 @@ def versions():
 GAMES = [
     ("nomulous", "Nomulous", "Eponyms. Whose sign, whose syndrome, whose law.",
      "Cycles through its own bank, so it never runs dry.", "#2F5DA8"),
-    ("triagic", "Triagic", "Triage under pressure. You said the Q word, and the department noticed.",
+    ("triagic", "Triagic", "Sort the emergency waiting room, Cat 1 to Cat 5, before the chaos hits 100%.",
      "Draws cases at random each time you play.", "#C2553A"),
     ("fridaemia", "Fridaemia", "Fridays only. The inbox you inherit at 4:55pm.",
      "Opens on Fridays.", "#B07A0C"),

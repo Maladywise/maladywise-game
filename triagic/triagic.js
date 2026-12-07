@@ -1,4 +1,4 @@
-/* Triagic: the ED triage game (Labs, open any time; it used to be a secret unlocked by typing "quiet").
+/* Triagic: the ED triage game. Open any time (the old secret unlock and the 4pm-to-midnight gate went on 8 Dec 2026).
    A 3-minute shift: patients pile into the waiting room, tap one, make the call. Wrong calls, long waits and a full
    waiting room push the chaos meter up. Chaos 100 = shift over. Curveballs interrupt. */
 (function () {
@@ -171,7 +171,5 @@
   function start() { reset(); S.log = []; var rv0 = $("tr-review"); if (rv0) rv0.innerHTML = ""; $("tr-intro").hidden = true; $("tr-end").hidden = true; $("tr-game").hidden = false; closeCase(); arrive(); arrive(); draw(); S.last = performance.now(); requestAnimationFrame(tick); }
   $("tr-room").addEventListener("click", function (e) { var b = e.target.closest(".tr-pt"); if (b) openCase(+b.getAttribute("data-id")); });
   $("tr-play").onclick = start; $("tr-again").onclick = start;
-  // 8 Dec 2026 (owner): the old 4pm-to-midnight gate is gone. Triagic is a Labs game and plays any time.
-  $("tr-lock").hidden = true;
   var best = G.get("mw-triagic-best", 0); if (best) $("tr-best").innerHTML = "Your best shift: <b>" + best.toLocaleString("en-AU") + "</b>";
 })();

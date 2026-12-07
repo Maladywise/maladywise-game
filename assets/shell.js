@@ -1833,19 +1833,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         return '<a class="arc-a" data-g="' + a[0] + '" href="/' + a[0] + '/" style="--accent:' + (dk ? a[5] : a[4]) + '">' + ic + "<b>" + a[1] + "</b><small>" + sub + "</small></a>";
       }).join("") + "</div></section>";
     }
-    // Timed games: greyed out with a red HIDDEN stamp until their window opens (or the secret word is typed). Medical mode only.
-    function hiddenOpen() {
-      var n = new Date(), fm = new Date(mwFullNear(n.getTime()));
-      var TDAY = n.getFullYear() + "-" + (n.getMonth() + 1) + "-" + n.getDate();
-      return { triagic: get("mw-open-quiet", "") === TDAY || n.getHours() >= 16, fridaemia: n.getDay() === 5 && n >= new Date(2026, 11, 11), lunicorn: get("mw-open-lunar", "") === TDAY || fm.toDateString() === n.toDateString(), toxiquest: !!get("mw-secret-toxic", 0) || n.getMonth() === 11, "dxtective-gauntlet": true };
-    }
-    // Open timed games go first in the grid; closed (stamped Hidden) ones go last.
-    var TIMED = [["triagic", "Triagic", '<img src="/assets/mascots/triagic.svg" alt="" width="44" height="44" data-nolink>', "4pm to midnight", "#B3261E", "#FF8A80", "Fast ED triage"],
-        ["fridaemia", "Fridaemia", '<img src="/assets/mascots/layla.svg" alt="" width="44" height="44" data-nolink>', "Fridays only", "#8A5A00", "#F2C46B", "Friday 5pm results"],
-        ["lunicorn", "Lunicorn", '<img src="/assets/mascots/zebritis.svg" alt="" width="44" height="44" data-nolink>', "Full-moon days", "#5B3A8E", "#C9A3DD", "Ziggy’s colours"],
-        ["toxiquest", "Toxiquest", '<img src="/assets/mascots/allergy.svg" alt="" width="44" height="44" data-nolink>', "From 1 December", "#2E6B3A", "#8FD18A", "Poison mysteries"],
-        ["dxtective-gauntlet", "Dx Gauntlet", '<img src="/assets/mascots/sherlock.svg" alt="" width="44" height="44" data-nolink>', "Weekly", "#4A3480", "#B9A6E8", "Ten cases, no slips"]];
-    function launched(id) { var L = { toxiquest: "2026-12-01", fridaemia: "2026-12-11", lunicorn: "2026-12-24", triagic: "2027-01-11" }[id], d = new Date(); return !!L && d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) >= L; }
+    // 8 Dec 2026 (owner): the timed-games block (hiddenOpen, TIMED, launched) went with Triagic's 4pm gate.
+    // Toxiquest and Lunicorn are ordinary daily games now; Lunicorn gates on moon:true in games.js.
     function timedList(openOnes) { return []; } // 4 Dec 2026: timed games archived; Toxiquest is a normal daily game
     function timedTile(h, on, done, chip) {
       var dk = root.getAttribute("data-theme") === "dark", inner = '<span class="tl-ic">' + h[2] + (done ? '<span class="tick" aria-label="Done today">\u2713</span>' : "") + "</span><b>" + h[1] + (h[0] === "dxtective-gauntlet" || launched(h[0]) ? "" : ' <i class="mw-beta">Beta</i>') + "</b><small>" + (on ? h[6] : h[3]) + "</small>" + (chip || "") + (on ? "" : '<span class="tl-stamp">Hidden</span>');
