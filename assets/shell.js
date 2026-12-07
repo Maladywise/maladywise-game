@@ -1898,7 +1898,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var LABS = [
       ["nomulous", "Nomulous", "nomulous", "/nomulous/", "#1F6F8B", "#7FC6DC", "Eponyms"],
       ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"],
-      ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "Fridays only"],
+      ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "The 5pm inbox"],
       ["bunkemia", "Bunkemia", "bunkemia", "/lab/bunkemia/", "#2E6B3A", "#8FD18A", "Myth or medicine"],
       ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"]
     ];

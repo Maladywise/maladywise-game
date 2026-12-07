@@ -38,7 +38,7 @@ GAMES = [
      "Cycles through its own bank, so it never runs dry.", "#2F5DA8"),
     ("triagic", "Triagic", "Sort the emergency waiting room, Cat 1 to Cat 5, before the chaos hits 100%.",
      "Draws cases at random each time you play.", "#C2553A"),
-    ("fridaemia", "Fridaemia", "Fridays only. The inbox you inherit at 4:55pm.",
+    ("fridaemia", "Fridaemia", "The inbox you inherit at 4:55pm. ED now, call today, or Monday?",
      "Opens on Fridays.", "#B07A0C"),
     ("lab/bunkemia", "Bunkemia", "Myth or medicine. Tell the real thing from the nonsense.",
      "Works through its own bank of claims.", "#2E7D6B"),
