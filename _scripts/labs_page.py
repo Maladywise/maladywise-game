@@ -42,8 +42,6 @@ GAMES = [
      "Moon dates are set out to October 2033.", "#4A3480"),
     ("fridaemia", "Fridaemia", "Fridays only. The inbox you inherit at 4:55pm.",
      "Opens on Fridays.", "#B07A0C"),
-    ("stackulus", "Stackulus", "Stack the blocks, clear the lines. No medicine required.",
-     "Generated as you play, so it goes on as long as you do.", "#1F7A8C"),
     ("lab/bunkemia", "Bunkemia", "Myth or medicine. Tell the real thing from the nonsense.",
      "Works through its own bank of claims.", "#2E7D6B"),
     ("lab/gaslitis-r8q", "Gaslitis", "Role reversal. The consultation from the other chair.",

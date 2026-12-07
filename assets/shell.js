@@ -1464,6 +1464,26 @@
   document.addEventListener("click", seasonGo, true); document.addEventListener("keydown", seasonGo, true);
 
 
+  // ---------- Labs games: one shared bar at the foot of the page (8 Dec 2026, owner) ----------
+  // Labs games aren't in MW_GAMES and have no archive strip, so the daily Next bar never built for them.
+  var LABS_PAGES = [["nomulous", "Nomulous", "/nomulous/"], ["triagic", "Triagic", "/triagic/"], ["lunicorn", "Lunicorn", "/lunicorn/"],
+    ["fridaemia", "Fridaemia", "/fridaemia/"], ["bunkemia", "Bunkemia", "/lab/bunkemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"]];
+  function labsFoot() {
+    var path = location.pathname.replace(/\/+$/, "/") , here = -1;
+    LABS_PAGES.forEach(function (x, i) { if (location.pathname.indexOf(x[2]) === 0) here = i; });
+    if (here < 0) return;
+    var main = document.querySelector("main"); if (!main || document.getElementById("mw-labsfoot")) return;
+    var nxt = LABS_PAGES[(here + 1) % LABS_PAGES.length];
+    var html = '<div id="mw-labsfoot" class="mwx-nexttop mwx-lead"><div class="mwx-btns">' +
+      '<a class="mwx-today" href="' + nxt[2] + '">Next: ' + nxt[1] + '<small>another Labs game</small></a>' +
+      '<a class="mwx-skip mwx-pill2" href="/labs/">All Labs<small>six games</small></a>' +
+      '<a class="mwx-skip mwx-pill2" href="/">Today\u2019s puzzles<small>the daily run</small></a>' +
+      "</div></div>";
+    var foot = main.querySelector("footer.site");
+    if (foot) foot.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", labsFoot); else labsFoot();
+
   // ---------- top menu (MW_HOME.nav in site.js): links and dropdown groups ----------
   // Specialists directory is Newcastle/Hunter only: show the link to NSW/ACT time zone (closest a browser can tell without asking for location)
   var TZ_N = null;
@@ -1774,7 +1794,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3ids = startIds().map(function (o) { return o.g.id; });
       var items = timedList(true).filter(function (h) { return t3ids.indexOf(h[0]) < 0; }).map(function (h) { return { id: h[0], done: tdone[h[0]] === sydToday(), live: true, h: h }; })
         .concat(list.map(function (g) { return { id: g.id, done: !!(readStats(g) || {}).done, live: !!g.live, g: g, off: !!g.weekly && !relToday(g) }; }));
-      extraList().forEach(function (x) { items.push({ id: x[0], done: !!get("mw-" + x[0] + "-" + sydToday(), null), live: true, x: x }); });
+      // 8 Dec 2026 (owner): arcade games have their own section now, so they are no longer mixed into the daily grid.
       items.forEach(function (it, i) { it.i = i; });
       // 5 Dec 2026 (owner): order by how popular each game has been over the past week (or month
       // before a week has enough volume). No data yet: the fixed MW_ORDER play order.
@@ -1889,9 +1909,20 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       ["lunicorn", "Lunicorn", "zebritis", "/lunicorn/", "#5B3A8E", "#C9A3DD", "Full moon only"],
       ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "Fridays only"],
       ["bunkemia", "Bunkemia", "bunkemia", "/lab/bunkemia/", "#2E6B3A", "#8FD18A", "Myth or medicine"],
-      ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"],
+      ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"]
+    ];
+    var ARCADE_T = [
+      ["basil-clover", "Basil + Clover", "basil", "/basil-clover/", "#2B5E80", "#8EB8E8", "Cat chaos"],
+      ["mergeon", "Mergeon", "mergeon", "/mergeon/", "#5E7A2E", "#A8C77A", "Organ merge"],
       ["stackulus", "Stackulus", "stackulus", "/stackulus/", "#4A3480", "#B9A6E8", "Block stacker"]
     ];
+    function arcadeTiles() {
+      var dk = root.getAttribute("data-theme") === "dark";
+      return '<section class="tls" id="g-arcade"><div class="t3-head"><h2>Arcade</h2><span>Bonus games. Play all day.</span></div><div class="tl-grid">' +
+        ARCADE_T.map(function (x) {
+          return '<a class="tl" data-g="' + x[0] + '" href="' + x[3] + '" style="--accent:' + (dk ? x[5] : x[4]) + '"><span class="tl-ic"><img src="/assets/mascots/' + x[2] + '.svg" alt="" width="46" height="46" data-nolink></span><b>' + x[1] + '</b><small>' + x[6] + "</small></a>";
+        }).join("") + "</div></section>";
+    }
     function labsTiles() {
       if (NORMIE) return "";
       var dk = root.getAttribute("data-theme") === "dark";
@@ -2018,7 +2049,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + homeBottom() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + homeBottom() + arcadeTiles() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));

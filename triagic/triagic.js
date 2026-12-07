@@ -1,4 +1,4 @@
-/* Triagic: the secret emergency game. Unlocked by typing "quiet" anywhere on the site (the word you never say in ED).
+/* Triagic: the ED triage game (Labs, open any time; it used to be a secret unlocked by typing "quiet").
    A 3-minute shift: patients pile into the waiting room, tap one, make the call. Wrong calls, long waits and a full
    waiting room push the chaos meter up. Chaos 100 = shift over. Curveballs interrupt. */
 (function () {
@@ -171,13 +171,7 @@
   function start() { reset(); S.log = []; var rv0 = $("tr-review"); if (rv0) rv0.innerHTML = ""; $("tr-intro").hidden = true; $("tr-end").hidden = true; $("tr-game").hidden = false; closeCase(); arrive(); arrive(); draw(); S.last = performance.now(); requestAnimationFrame(tick); }
   $("tr-room").addEventListener("click", function (e) { var b = e.target.closest(".tr-pt"); if (b) openCase(+b.getAttribute("data-id")); });
   $("tr-play").onclick = start; $("tr-again").onclick = start;
-  var now = new Date(), OPEN = G.get("mw-open-quiet", "") === (function () { var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); })() || now.getHours() >= 16 || /[?&]t=open/.test(location.search);
-  if (!OPEN) {
-    $("tr-play").disabled = true;
-    var nx = new Date(now); nx.setHours(16, 0, 0, 0); if (nx <= now) nx.setDate(nx.getDate() + 1);
-    var tick2 = function () { var ms = nx - new Date(); if (ms <= 0) return location.reload(); var h = Math.floor(ms / 36e5), m = Math.floor(ms / 6e4) % 60;
-      $("tr-lock").innerHTML = "&#128274; The waiting room opens 4pm to midnight, your time. <b>" + h + "h " + m + "m</b> to go."; };
-    $("tr-lock").hidden = false; tick2(); setInterval(tick2, 30000);
-  }
+  // 8 Dec 2026 (owner): the old 4pm-to-midnight gate is gone. Triagic is a Labs game and plays any time.
+  $("tr-lock").hidden = true;
   var best = G.get("mw-triagic-best", 0); if (best) $("tr-best").innerHTML = "Your best shift: <b>" + best.toLocaleString("en-AU") + "</b>";
 })();
