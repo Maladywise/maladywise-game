@@ -1882,8 +1882,23 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         ' News, new research, what\u2019s in the media and the weird stuff.</p><p><a class="hday-go" href="' + esc2(R.dose.href) + '">Read this week\u2019s news \u2192</a> <a class="hday-off" href="/zebra-mail/">All issues</a></p>';
       box.hidden = false;
     }
-    function labsBanner() { // Labs card (8 Dec 2026, owner): games outside the daily run, which no tile shows
-      return NORMIE ? "" : '<a class="gps-b labs-b" href="/labs/"><img src="/assets/mascots/nomulous.svg" alt="" width="64" height="64"><span><span class="rd-k">\ud83e\uddea Labs</span><b>Seven games, any time</b><small>Eponyms, triage, a full-moon game, a Friday inbox, myth or medicine, role reversal and a block stacker. No streak, no schedule.</small><span class="gps-go">Open Labs \u203a</span></span></a>';
+    // Labs tiles (8 Dec 2026, owner): shown as ordinary puzzle tiles, in their own section below the daily grid.
+    var LABS = [
+      ["nomulous", "Nomulous", "nomulous", "/nomulous/", "#1F6F8B", "#7FC6DC", "Eponyms"],
+      ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"],
+      ["lunicorn", "Lunicorn", "zebritis", "/lunicorn/", "#5B3A8E", "#C9A3DD", "Full moon only"],
+      ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "Fridays only"],
+      ["bunkemia", "Bunkemia", "bunkemia", "/lab/bunkemia/", "#2E6B3A", "#8FD18A", "Myth or medicine"],
+      ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"],
+      ["stackulus", "Stackulus", "stackulus", "/stackulus/", "#4A3480", "#B9A6E8", "Block stacker"]
+    ];
+    function labsTiles() {
+      if (NORMIE) return "";
+      var dk = root.getAttribute("data-theme") === "dark";
+      return '<section class="tls" id="g-labs"><div class="t3-head"><h2>Labs</h2><span>Outside the daily run. No streak, no schedule. <a href="/labs/">About Labs \u203a</a></span></div><div class="tl-grid">' +
+        LABS.map(function (x) {
+          return '<a class="tl" data-g="' + x[0] + '" href="' + x[3] + '" style="--accent:' + (dk ? x[5] : x[4]) + '"><span class="tl-ic"><img src="/assets/mascots/' + x[2] + '.svg" alt="" width="46" height="46" data-nolink></span><b>' + x[1] + '</b><small>' + x[6] + "</small></a>";
+        }).join("") + "</div></section>";
     }
     function gpsBanner() {
       return NORMIE ? "" : '<a class="gps-b" href="/gp-school/"><img src="/assets/mascots/gpschool.svg" alt="" width="64" height="64"><span><span class="rd-k">For doctors and students</span><b>GP School</b><small>Free, game-style GP training. Real-world patients, results and billing, with new cases every month.</small><span class="gps-go">Start your shift ›</span></span></a>';
@@ -2003,7 +2018,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + homeBottom() + gpsBanner() + labsBanner() + modeCta() + nlSlim() +
+        tiles([]) + homeBottom() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));

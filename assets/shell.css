@@ -1918,9 +1918,5 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 /* Headline day card: icon left, same reading order as the slim box (7 Dec 2026) */
 .hday.has-ic .hday-ic{float:left;margin:2px 16px 8px 0}
 .hday.has-ic .hday-also{clear:none}
-/* Labs card on the home page (8 Dec 2026): same shape as GP School, lighter so it reads as secondary */
-.labs-b{background:#1F4A47}
-[data-theme="dark"] .labs-b{background:#27605C}
-.labs-b .gps-go{color:#1F4A47}
-.labs-b .rd-k{color:#9FD9CF}
-.labs-b small{color:#CFE6E2}
+/* Labs tiles on the home page (8 Dec 2026): ordinary puzzle tiles in their own section */
+#g-labs .t3-head span a{color:inherit;text-decoration:underline}
