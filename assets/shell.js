@@ -1477,25 +1477,51 @@
 
   // ---------- Labs games: one shared bar at the foot of the page (8 Dec 2026, owner) ----------
   // Labs games aren't in MW_GAMES and have no archive strip, so the daily Next bar never built for them.
-  var LABS_PAGES = [["nomulous", "Nomulous", "/nomulous/"], ["triagic", "Triagic", "/triagic/"], ["lunicorn", "Lunicorn", "/lunicorn/"],
+  // Keep in step with /labs/. Lunicorn left this list on 9 Dec 2026: it is a daily game now (full moons only), so
+  // sending people there as "another Labs game" led to a locked page, and it made the count say six against five.
+  var LABS_PAGES = [["nomulous", "Nomulous", "/nomulous/"], ["triagic", "Triagic", "/triagic/"],
     ["fridaemia", "Fridaemia", "/fridaemia/"], ["bunkemia", "Bunkemia", "/lab/bunkemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"]];
+  // 9 Dec 2026 (owner): Labs games got a thin bar (next game, all Labs, home) while daily games got Next / More /
+  // Skip. Same panel for both now. A Labs page says how it serves past days: window.MW_LABPAST = fn (the game shows
+  // its own list, e.g. Bunkemia) or window.MW_LABDATED = true (the game reads ?date=, so the shell lists the dates).
+  function labsPast(name) {
+    var box = document.getElementById("mw-labspast"); if (!box) return;
+    if (box.innerHTML) { box.innerHTML = ""; return; }
+    var n = dayNum(sydToday()), h = "";
+    for (var k = 1; k <= 14; k++) {
+      var d = new Date((n - k) * 864e5).toISOString().slice(0, 10);
+      h += '<a href="?date=' + d + '">' + nice(d, { weekday: "short", day: "numeric", month: "short" }) + "</a>";
+    }
+    box.innerHTML = '<div class="mwx-past"><b>Past ' + esc2(name) + "</b>" + h + "</div>";
+  }
   function labsFoot() {
-    var path = location.pathname.replace(/\/+$/, "/") , here = -1;
+    var here = -1;
     LABS_PAGES.forEach(function (x, i) { if (location.pathname.indexOf(x[2]) === 0) here = i; });
     if (here < 0) return;
     var main = document.querySelector("main"); if (!main || document.getElementById("mw-labsfoot")) return;
-    var nxt = LABS_PAGES[(here + 1) % LABS_PAGES.length];
+    var me = LABS_PAGES[here], t = sydToday(), skipK = "mw-labskip-" + t, skips = get(skipK, []) || [];
+    var rest = LABS_PAGES.filter(function (x, i) { return i !== here; });
+    var pool = rest.filter(function (x) { return skips.indexOf(x[0]) < 0; }); if (!pool.length) { pool = rest; set(skipK, []); }
+    var nxt = pool[0];
+    var past = typeof window.MW_LABPAST === "function" || window.MW_LABDATED === true;
     var html = '<div id="mw-labsfoot" class="mwx-nexttop mwx-lead"><div class="mwx-btns">' +
-      '<a class="mwx-today" href="' + nxt[2] + '">Next: ' + nxt[1] + '<small>another Labs game</small></a>' +
-      '<a class="mwx-skip mwx-pill2" href="/labs/">All Labs<small>five games</small></a>' +
+      (nxt ? '<a class="mwx-today" href="' + nxt[2] + '">Next: ' + nxt[1] + "<small>another Labs game</small></a>" : "") +
+      (past ? '<button type="button" class="mwx-more2">More ' + me[1] + "<small>past days</small></button>" : "") +
+      (nxt && rest.length > 1 ? '<button type="button" class="mwx-skip mwx-pill2">Skip next<small>' + nxt[1] + "</small></button>" : "") +
+      '<a class="mwx-skip mwx-pill2" href="/labs/">All Labs<small>' + LABS_PAGES.length + " games</small></a>" +
       '<a class="mwx-skip mwx-pill2" href="/">Today\u2019s puzzles<small>the daily run</small></a>' +
-      "</div></div>";
-    // 9 Dec 2026 (owner): the bar sat under "How to play" and the vote box, so after finishing you had to scroll past
-    // the instructions to find the next game. Put it straight after the game instead.
+      '</div><div id="mw-labspast"></div></div>';
     var anchor = main.querySelector("p.how") || main.querySelector(".lb-vote") || main.querySelector("footer.site");
     if (anchor) anchor.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
+    var bar = document.getElementById("mw-labsfoot");
+    var mb = bar.querySelector(".mwx-more2");
+    if (mb) mb.onclick = function () { track("labs-past/" + me[0], me[1] + " past days"); if (typeof window.MW_LABPAST === "function") window.MW_LABPAST(); else labsPast(me[1]); };
+    var sb = bar.querySelector("button.mwx-skip");
+    if (sb) sb.onclick = function () { var l = get(skipK, []) || []; if (l.indexOf(nxt[0]) < 0) l.push(nxt[0]); set(skipK, l); track("labs-skip/" + nxt[0], "skip " + nxt[1]); bar.remove(); labsFoot(); };
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", labsFoot); else labsFoot();
+  // Deferred scripts run while readyState is "interactive", so the old "loading" test fired this before the game’s own
+  // script had set MW_LABPAST / MW_LABDATED, and the past-days button never appeared.
+  if (document.readyState === "complete") labsFoot(); else document.addEventListener("DOMContentLoaded", labsFoot);
 
   // ---------- top menu (MW_HOME.nav in site.js): links and dropdown groups ----------
   // Specialists directory is Newcastle/Hunter only: show the link to NSW/ACT time zone (closest a browser can tell without asking for location)

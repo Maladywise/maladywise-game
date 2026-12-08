@@ -168,10 +168,17 @@
     ["Ultrasound: simple 3 cm kidney cyst.", "62-year-old, scanned for back pain.", MON, "Simple cysts are harmless and need no follow-up."],
     ["Ultrasound: fatty liver.", "48-year-old, ALT mildly raised.", MON, "Check a fibrosis score (FIB-4), weight, diabetes and alcohol at the next visit."]
   ];
+  // 9 Dec 2026 (owner): ?date= plays an earlier day, the same way the daily games do, so the Labs panel can offer
+  // past days. Future dates fall back to today. window.MW_LABDATED tells the panel to list them.
   function now() {
-    var q = new URLSearchParams(location.search).get("t"); // testing: ?t=open
+    var p0 = new URLSearchParams(location.search), q = p0.get("t"), d0 = p0.get("date"); // testing: ?t=open
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d0 || "")) {
+      var a0 = d0.split("-").map(Number), dt = new Date(a0[0], a0[1] - 1, a0[2], 17, 0, 0, 0), nw = new Date();
+      if (dt <= nw) return dt;
+    }
     return q === "open" ? (function () { var d = new Date(); while (d.getDay() !== 5) d.setDate(d.getDate() - 1); d.setHours(17, 0, 0, 0); return d; })() : new Date();
   }
+  window.MW_LABDATED = true;
   // 8 Dec 2026 (owner): open every day. No Friday test and no launch-date gate; the inbox keeps its 5pm flavour.
   var T = now(), DN = Math.floor(Date.UTC(T.getFullYear(), T.getMonth(), T.getDate()) / 864e5), r = G.rng("fridaemia-" + DN);
   // Fixed order (22 Nov 2026): each result is used once before any repeats. Results are dealt ED / call / Monday in turn,

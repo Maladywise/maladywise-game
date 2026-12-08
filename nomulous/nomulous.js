@@ -4,7 +4,12 @@
    Days walk through one fixed shuffled order, so nothing repeats until the whole bank has been used (255 entries = 255 days). */
 (function () {
   var G = window.MG, $ = G.$, D = window.NOMULOUS || [];
-  var DAY = G.localDay(new Date()), r = G.rng("nomulous-" + DAY), KEY = "mw-nomulous-" + DAY;
+  // 9 Dec 2026 (owner): ?date= plays an earlier day, the same way the daily games do, so the Labs panel can offer
+  // past days. Future dates fall back to today. window.MW_LABDATED tells the panel to list them.
+  var TODAY = G.localDay(new Date()), qd = new URLSearchParams(location.search).get("date");
+  var DAY = /^\d{4}-\d{2}-\d{2}$/.test(qd || "") && qd <= TODAY ? qd : TODAY;
+  window.MW_LABDATED = true;
+  var r = G.rng("nomulous-" + DAY), KEY = "mw-nomulous-" + DAY;
   // Accuracy from the Sensitosis bank (sourced figures), matched on the first word of the name, e.g. "Murphy".
   var ACC = {};
   function key(n) { return String(n).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’']s?\b/g, "").replace(/[^a-z ]/g, " ").trim().split(/\s+/)[0]; }

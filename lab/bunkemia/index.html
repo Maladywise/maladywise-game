@@ -158,7 +158,7 @@ function share(ok){var g=ok?"\ud83d\udfe9":"\ud83d\udfe5",t="Bunkemia: myth or m
  if(navigator.share){navigator.share({text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){toast("Copied")},function(){toast("Couldn\u2019t copy")})}}
 // The last 14 days' claims, so there is always something to go back to.
 function pastList(){
- var box=document.getElementById("past");if(!box)return;
+ var box=document.getElementById("past")||document.getElementById("mw-labspast");if(!box)return;
  if(box.innerHTML){box.innerHTML="";return}
  var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),h="";
  for(var k=1;k<=14;k++){var ix=((n-k)%FLAT.length+FLAT.length)%FLAT.length;
@@ -167,6 +167,7 @@ function pastList(){
  box.innerHTML='<div class="bk-past"><b>Past claims</b>'+h+'</div>';
  box.querySelectorAll(".bk-pastb").forEach(function(b){b.onclick=function(){start(+b.getAttribute("data-i"),true);window.scrollTo({top:0,behavior:"smooth"})}});
 }
+window.MW_LABPAST=pastList; // the shared Labs panel’s "More Bunkemia" opens the same list
 window.LB_start=function(){if(!S)start(todayIdx(),false)};
 })();
 
