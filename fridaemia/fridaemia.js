@@ -172,10 +172,8 @@
     var q = new URLSearchParams(location.search).get("t"); // testing: ?t=open
     return q === "open" ? (function () { var d = new Date(); while (d.getDay() !== 5) d.setDate(d.getDate() - 1); d.setHours(17, 0, 0, 0); return d; })() : new Date();
   }
-  // 8 Dec 2026 (owner): open every day, not just Fridays. The inbox still has its Friday-at-5pm flavour.
-  function isOpen(d) { return d >= new Date(2026, 11, 11) || /t=open/.test(location.search); } // launched Fri 11 Dec 2026
-  function nextOpen(d) { var n = new Date(d); n.setSeconds(0, 0); for (var i = 0; i < 21; i++) { var c = new Date(n); c.setDate(n.getDate() + i); c.setHours(0, 0, 0, 0); if (c.getDay() === 5 && c > d && c >= new Date(2026, 11, 11)) return c; } return null; }
-  var T = now(), WK = G.week(T), r = G.rng("fridaemia-" + WK);
+  // 8 Dec 2026 (owner): open every day. No Friday test and no launch-date gate; the inbox keeps its 5pm flavour.
+  var T = now(), DN = Math.floor(Date.UTC(T.getFullYear(), T.getMonth(), T.getDate()) / 864e5), r = G.rng("fridaemia-" + DN);
   // Fixed order (22 Nov 2026): each result is used once before any repeats. Results are dealt ED / call / Monday in turn,
   // so every week gets a mix; the 20-week cycle restarts after the whole bank is used. Append new rows at the end of POOL.
   var ORDER = (function () {
@@ -185,21 +183,10 @@
     while (by.ed.length || by.call.length || by.mon.length) ["ed", "call", "mon"].forEach(function (k) { if (by[k].length) out.push(by[k].shift()); });
     return out;
   })();
-  var WN = Math.floor((Date.UTC(T.getFullYear(), T.getMonth(), T.getDate()) / 864e5 + 3) / 7), BLOCKS = Math.floor(ORDER.length / 8);
-  var SET = G.shuffle(ORDER.slice((WN % BLOCKS) * 8, (WN % BLOCKS) * 8 + 8), r), idx = 0, score = 0, marks = [];
-  var KEY = "mw-fridaemia-" + WK;
+  var BLOCKS = Math.floor(ORDER.length / 8); // 8 results a day: the bank of 162 runs 20 days before it comes round again
+  var SET = G.shuffle(ORDER.slice((DN % BLOCKS) * 8, (DN % BLOCKS) * 8 + 8), r), idx = 0, score = 0, marks = [];
+  var KEY = "mw-fridaemia-" + (T.getFullYear() + "-" + ("0" + (T.getMonth() + 1)).slice(-2) + "-" + ("0" + T.getDate()).slice(-2));
 
-  function lockView() {
-    var n = nextOpen(T), el = $("fr-lock");
-    $("fr-play").disabled = true;
-    function tick() {
-      var ms = n - new Date();
-      if (ms <= 0) { location.reload(); return; }
-      var d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
-      el.innerHTML = "🔒 The inbox is closed. Opens on Friday, all day, your time.<br><b>" + (d ? d + "d " : "") + h + "h " + m + "m</b> to go.";
-    }
-    tick(); setInterval(tick, 30000);
-  }
   var LOG = [];
   function card() {
     var c = SET[idx];
@@ -231,13 +218,12 @@
       return '<details class="fr-rv' + (x.ok ? " ok" : " no") + '"' + (x.ok ? "" : " open") + '><summary><span>' + (x.ok ? "&#9989;" : "&#10060;") + "</span> " + G.esc(x.c[0]) + "</summary>" +
         '<p class="mg-case">' + G.esc(x.c[1]) + "</p><p><b>Safe call:</b> " + LABEL[x.c[2]] + (x.ok ? "" : "<br><b>You said:</b> " + LABEL[x.pick]) + '</p><p class="mg-why">' + G.esc(x.c[3]) + "</p></details>";
     }).join("");
-    $("fr-share").onclick = function () { G.share("Fridaemia " + WK.replace("-", " ") + " 📥 " + score + "/" + SET.length + "\n" + marks.join("") + "\nThe 5pm Friday inbox. maladywise.com/fridaemia/"); };
+    $("fr-share").onclick = function () { G.share("Fridaemia 📥 " + score + "/" + SET.length + "\n" + marks.join("") + "\nThe 5pm inbox. maladywise.com/fridaemia/"); };
   }
   function start() { idx = 0; score = 0; marks = []; LOG = []; $("fr-s").textContent = 0; $("fr-intro").hidden = true; $("fr-end").hidden = true; $("fr-game").hidden = false; card(); }
 
   var done = G.get(KEY, null);
-  if (!isOpen(T)) lockView();
-  else if (done) { $("fr-play").textContent = "Play again"; $("fr-best").innerHTML = "This week’s inbox: <b>" + done.score + "/8</b> " + (done.marks || ""); }
+  if (done) { $("fr-play").textContent = "Play again"; $("fr-best").innerHTML = "Today’s inbox: <b>" + done.score + "/8</b> " + (done.marks || ""); }
   $("fr-play").onclick = function () { if (!$("fr-play").disabled) start(); };
   $("fr-again").onclick = function () { location.reload(); };
 })();
