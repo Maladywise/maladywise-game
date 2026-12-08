@@ -23,7 +23,7 @@
 <meta name="apple-mobile-web-app-title" content="Malady Wise">
 <link rel="preload" href="/assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{var r=document.documentElement,t=localStorage.getItem("mw-theme");r.setAttribute("data-pre","");try{t=JSON.parse(t)}catch(e){}r.setAttribute("data-theme",t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light")}catch(e){}</script>
-<link rel="stylesheet" href="/assets/shell.css?v=317">
+<link rel="stylesheet" href="/assets/shell.css?v=318">
 <link rel="stylesheet" href="/assets/mg.css?v=3">
 <style>:root{--mg-a:#3E5C76;--mg-b:#22384D;--mg-hi:#FFE08A}
 #lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
@@ -62,12 +62,22 @@
 #lb-game .grid{font-size:28px;letter-spacing:4px;margin:8px 0}
 #lb-game .end ul{padding-left:20px;line-height:1.6;margin:8px 0}
 #lb-game .end a{color:var(--muted);font-weight:600}
+#lb-game .bk-dyk{margin:12px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+#lb-game .bk-dyk h3{margin:0 0 4px;font:700 17px var(--display)}
+#lb-game .bk-dyk p{margin:0;font-size:15px;line-height:1.5}
+#lb-game .bk-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#lb-game .bk-acts .go{flex:1 1 100%;margin-top:0}
+#lb-game .bk-acts .go.bk-2{flex:1 1 calc(50% - 4px);background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+#lb-game .bk-past{margin:12px 0 0;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:12px 14px}
+#lb-game .bk-past b{display:block;font:700 16px var(--display);margin-bottom:6px}
+#lb-game .bk-pastb{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:500 14px var(--body);line-height:1.45;padding:10px 0;cursor:pointer}
+#lb-game .bk-pastb span{display:block;font:700 12px var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 #lb-game .how{font-size:14px;color:var(--muted);line-height:1.5;margin:18px 0 0}
 @media (prefers-reduced-motion:reduce){#lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 #lb-game .timer i{transition:none}}
 .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}</style>
 <script defer src="/assets/games.js?v=144"></script>
-<script defer src="/assets/shell.js?v=426"></script>
+<script defer src="/assets/shell.js?v=427"></script>
 <script type="application/ld+json" id="mw-share-ld">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://maladywise.com/nomulous/#webpage", "url": "https://maladywise.com/nomulous/", "name": "Nomulous: Name the Medical Eponym | Malady Wise", "image": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/nomulous.png?v=57631157", "width": 1200, "height": 630}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/nomulous.png?v=57631157", "width": 1200, "height": 630}}</script>
 </head>
 <body>
@@ -132,21 +142,30 @@ function ask(){
 function answer(a){
  clearInterval(timer);var c=S.c,ok=a===c[2];S.res=ok;
  document.getElementById("bt").disabled=document.getElementById("bf").disabled=true;
- document.getElementById("v").innerHTML='<div class="verdict '+(c[2]?"t":"f")+'"><div class="you'+(ok?"":" no")+'">'+(a===null?"\u23f1\ufe0f Too slow":ok?"\u2705 You got it!":"\u274c Not this time")+'</div><b>'+esc(c[3])+'</b><p>'+esc(c[4])+'</p><a href="'+c[6]+'" target="_blank" rel="noopener">Source: '+esc(c[5])+'</a></div><button class="go" id="nx">See result</button>';
- var nx=document.getElementById("nx");nx.focus();nx.onclick=end;
-}
-function end(){
- var ok=S.res,g=ok?"\ud83d\udfe9":"\ud83d\udfe5";
- var rank=ok?"Evidence-based":"Bunked";
+ // 9 Dec 2026 (owner): the verdict used to end on a "See result" button that only opened a second screen with the same
+ // outcome on it. The fact, the share and what to play next are all on the verdict now, so answering ends the turn.
  var facts=F[S.g]||[],fact=facts[S.ix%facts.length]||"";
- app.innerHTML='<div class="end"><span class="kind">'+(S.extra?"Extra claim":"Today")+'</span><h2>'+g+' '+rank+'</h2>'+
- (fact?'<h3 style="margin:16px 0 6px;font:700 18px var(--display)">Did you know?</h3><ul><li>'+esc(fact)+'</li></ul>':'')+
- '<button class="go" id="sh">Share result</button><button class="go" id="nr" style="background:#4A3480;color:#fff">Try another claim</button>'+
- '<p style="margin:14px 0 0;font-size:14px">More myths busted: <a href="/deep-dives/">Deep dives</a> \u00b7 <a href="/quizzes/">Quizzes</a></p></div>';
- document.getElementById("sh").onclick=function(){var t="Bunkemia: myth or medicine?\n"+g+" "+(ok?"Called it":"Bunked")+"\nmaladywise.com/lab/bunkemia/";
-  function toast(m){var d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
-  if(navigator.share){navigator.share({text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){toast("Copied")},function(){toast("Couldn\u2019t copy")})}};
- document.getElementById("nr").onclick=function(){var n=S.ix;while(FLAT.length>1&&n===S.ix)n=Math.floor(Math.random()*FLAT.length);start(n,true)};
+ document.getElementById("v").innerHTML='<div class="verdict '+(c[2]?"t":"f")+'"><div class="you'+(ok?"":" no")+'">'+(a===null?"\u23f1\ufe0f Too slow":ok?"\u2705 You got it!":"\u274c Not this time")+'</div><b>'+esc(c[3])+'</b><p>'+esc(c[4])+'</p><a href="'+c[6]+'" target="_blank" rel="noopener">Source: '+esc(c[5])+'</a></div>'+
+  (fact?'<div class="bk-dyk"><h3>Did you know?</h3><p>'+esc(fact)+'</p></div>':'')+
+  '<div class="bk-acts"><button class="go" id="nr">Another claim</button><button class="go bk-2" id="pz">Past claims</button><button class="go bk-2" id="sh">Share</button></div><div id="past"></div>';
+ var nr=document.getElementById("nr");nr.focus();
+ nr.onclick=function(){var n=S.ix;while(FLAT.length>1&&n===S.ix)n=Math.floor(Math.random()*FLAT.length);start(n,true)};
+ document.getElementById("sh").onclick=function(){share(ok)};
+ document.getElementById("pz").onclick=pastList;
+}
+function share(ok){var g=ok?"\ud83d\udfe9":"\ud83d\udfe5",t="Bunkemia: myth or medicine?\n"+g+" "+(ok?"Called it":"Bunked")+"\nmaladywise.com/lab/bunkemia/";
+ function toast(m){var d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
+ if(navigator.share){navigator.share({text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){toast("Copied")},function(){toast("Couldn\u2019t copy")})}}
+// The last 14 days' claims, so there is always something to go back to.
+function pastList(){
+ var box=document.getElementById("past");if(!box)return;
+ if(box.innerHTML){box.innerHTML="";return}
+ var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),h="";
+ for(var k=1;k<=14;k++){var ix=((n-k)%FLAT.length+FLAT.length)%FLAT.length;
+  var dt=new Date((n-k)*864e5).toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
+  h+='<button type="button" class="bk-pastb" data-i="'+ix+'"><span>'+dt+'</span>'+esc(FLAT[ix][0][1])+'</button>'}
+ box.innerHTML='<div class="bk-past"><b>Past claims</b>'+h+'</div>';
+ box.querySelectorAll(".bk-pastb").forEach(function(b){b.onclick=function(){start(+b.getAttribute("data-i"),true);window.scrollTo({top:0,behavior:"smooth"})}});
 }
 window.LB_start=function(){if(!S)start(todayIdx(),false)};
 })();

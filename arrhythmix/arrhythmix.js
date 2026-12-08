@@ -43,11 +43,12 @@
   function put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function iso(n) { return new Date(n * 864e5).toISOString().slice(0, 10); }
-  // Release days: medical = Monday and Thursday (ECG Monday + ECG Thursday); Normie charts = Thursday only.
-  // 3 Dec 2026 (owner): from 1 Jan 2027 medical ECGs come out Tuesday, Thursday and Sunday.
-  var SWITCH = dayNum("2027-01-01"), NEWS = !NORMIE && dayNum(sydToday()) >= SWITCH;
-  function rdFor(n) { return NORMIE ? [4] : n >= SWITCH ? [0, 2, 4] : [1, 4]; }
-  var DAYW = NORMIE ? "Thursday" : NEWS ? "Tuesday, Thursday and Sunday" : "Monday and Thursday", NEXTW = NORMIE ? "Thursday" : "release day";
+  // Release days: medical = Monday, Wednesday and Friday (Monday and Thursday before 7 Dec 2026); Normie charts = Thursday only.
+  // 9 Dec 2026 (owner): the puzzle data and the home page moved to Mon/Wed/Fri on 7 Dec but this page did not, so it kept
+  // serving Monday's ECG on a Wednesday and the home tile stayed unticked. Keep this in step with store.weekStart in games.js.
+  var SWITCH = dayNum("2026-12-07"), NEWS = !NORMIE && dayNum(sydToday()) >= SWITCH;
+  function rdFor(n) { return NORMIE ? [4] : n >= SWITCH ? [1, 3, 5] : [1, 4]; }
+  var DAYW = NORMIE ? "Thursday" : NEWS ? "Monday, Wednesday and Friday" : "Monday and Thursday", NEXTW = NORMIE ? "Thursday" : "release day";
   function back(n) { for (var k = 0; k < 7; k++) if (rdFor(n - k).indexOf(new Date((n - k) * 864e5).getUTCDay()) >= 0) return k; return 0; }
   function thu(d) { var n = dayNum(d); return iso(n - back(n)); } // most recent release day <= d
   function prevRel(d) { var n = dayNum(d) - 1; return iso(n - back(n)); }

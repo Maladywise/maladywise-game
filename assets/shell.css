@@ -1840,6 +1840,14 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .t3-all{display:flex;flex-direction:column;align-items:center;gap:2px;margin:12px auto 0;max-width:420px;padding:14px 22px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 17px var(--body);text-decoration:none;text-align:center}
 .t3-all small{font:500 12px var(--body);opacity:.8}
 .t3-all.done{background:none;color:var(--muted);font-size:15px;padding:6px}
+/* 9 Dec 2026 (owner): the finish card that replaces "See you at midnight" when every daily puzzle is done. */
+.t3-done{margin:12px auto 0;max-width:460px;padding:16px 18px;border-radius:18px;text-align:center;background:var(--card,#fff);border:1px solid var(--line,#E7E2F0)}
+.t3-done-h{margin:0;font:700 19px var(--head,var(--body));color:var(--ink)}
+.t3-done-s{margin:4px 0 0;font:500 14px var(--body);color:var(--muted)}
+.t3-done-b{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 0}
+.t3-done-b a{flex:1 1 auto;min-width:132px;padding:11px 14px;border-radius:999px;background:var(--brand,#4A3480);color:#fff;font:600 15px var(--body);text-decoration:none}
+html[data-theme="dark"] .t3-done-b a{background:#7B61C9}
+.t3-done-n{margin:10px 0 0;font:500 12px var(--body);color:var(--muted)}
 .mw-archived{margin:0 0 6px;padding:10px 14px;border-radius:12px;background:var(--card);font-size:14px;text-align:left}
 /* Key facts box on fact sheets (4 Dec 2026) */
 .keyfacts{margin:14px 0 18px;padding:14px 16px;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;background:var(--card)}

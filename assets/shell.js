@@ -338,7 +338,7 @@
             logFinish(g, k, v);
             setTimeout(checkBadges, 1500);
             setTimeout(nlPrompt, 2600);
-            (function (val, live) { setTimeout(function () { try { celebrate(g.id, JSON.parse(val)); if (live) afterLive(g, JSON.parse(val)); } catch (x) {} }, 450); })(v, !g.store.weekly && k === pre + sydToday());
+            (function (val, live) { setTimeout(function () { try { celebrate(g.id, JSON.parse(val)); if (live) afterLive(g, JSON.parse(val)); wardSweep(); } catch (x) {} }, 450); })(v, !g.store.weekly && k === pre + sydToday());
           }
         }
       } catch (e) {}
@@ -391,6 +391,7 @@
   // Today's run (4 Dec 2026): one fixed order (MW_ORDER in games.js). Home shows the first 3; Next walks the rest.
   // 5 Dec 2026 (owner): Dxtective, Wordemic, then the game of the day; topped up from MW_ORDER if one isn't open.
   // The whole day's run, in play order: Dxtective, Wordemic, the game of the day, then the rest of MW_ORDER.
+  var LAB_G = { sudokrine: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
     ["dx", "wordemic", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
@@ -399,6 +400,9 @@
     return out;
   }
   window.MW_runGames = runGames;
+  // 9 Dec 2026 (owner): the sweep celebration used every live non-weekly game, which included Lunicorn (open only on a
+  // full moon) and the Labs games, so it could never fire. It now uses the same list the home page ticks off.
+  function todayList() { return runGames().filter(function (g) { return !LAB_G[g.id] && g.store; }); }
   function startIds() { return runGames().slice(0, 3).map(function (g) { return { g: g, min: 4 }; }); }
   // Play order for Next / Stuck / Keep playing: today's 3 first (in order), then MW_ORDER.
   function playRank(id) { var i = runGames().map(function (g) { return g.id; }).indexOf(id); if (i >= 0) return i; i = (window.MW_ORDER || []).indexOf(id); return 100 + (i < 0 ? 99 : i); }
@@ -655,14 +659,18 @@
     }
     // First finish ever: a gentle nudge to the next game
     if (false && get(mk("mw-days"), []).length === 1 && !get(mk("mw-firstnudge"), 0)) { /* 4 Dec 2026: dropped, the Next button does this job */ set(mk("mw-firstnudge"), 1); var nu = nextUnplayed(g.id)[0]; if (nu) queue({ cls: "cb-wrc", ms: 2200, html: '<div class="cb-big">Nice.</div><p class="cb-cap">Try another? ' + nu.name + " is next.</p>" }); }
-    var daily = (window.MW_GAMES || []).filter(function (x) { return x.live && !x.weekly && x.store && inMode(x); });
-    var all = daily.every(function (x) { var s2 = get(x.store.day + t, null); return s2 && s2.done; });
-    if (all && get(mk("mw-wrc"), "") !== t) {
-      set(mk("mw-wrc"), t);
-      queue({ cls: "cb-wrc", ms: 2600, html: confetti(["#4A3480", "#2E7D6B", "#B23A6F", "#B07A0C", "#2F5DA8", "#C2553A", "#1F7A8C"], 60) + '<div class="cb-big">' + (NORMIE ? "Clean<br>sweep" : "Ward round<br>complete") + '</div><p class="cb-cap">All ' + daily.length + " done. Go home. Hydrate.</p>" });
-    }
+  }
+  // 9 Dec 2026 (owner): the sweep lived in afterLive, which only runs for daily games, so finishing on the weekly ECG
+  // never triggered it. It is its own check now and runs after any finish, weekly included. mw-wrc keeps it to once a day.
+  function wardSweep() {
+    var t = sydToday(), daily = todayList();
+    var all = daily.length > 1 && daily.every(function (x) { var r2 = readStats(x); return r2 && r2.done; });
+    if (!all || get(mk("mw-wrc"), "") === t) return;
+    set(mk("mw-wrc"), t);
+    queue({ cls: "cb-wrc", ms: 2600, html: confetti(["#4A3480", "#2E7D6B", "#B23A6F", "#B07A0C", "#2F5DA8", "#C2553A", "#1F7A8C"], 60) + '<div class="cb-big">' + (NORMIE ? "Clean<br>sweep" : "Ward round<br>complete") + '</div><p class="cb-cap">All ' + daily.length + " done. Go home. Hydrate.</p>" });
   }
   window.MW_celebrate = celebrate;
+  window.MW_wardSweep = wardSweep;
   // Share hooks (22 Nov 2026): one short line on shared results so friends know what it is at a glance.
   (function () {
     var HOOK = { wordemic: "The daily word game for doctors", comorbix: "Daily grouping game for doctors", morphemia: "Word-building game for doctors", gridectomy: "Daily medical mini crossword", suturix: "Daily medical word search", sudokrine: "Sudoku with a medical twist", linkase: "Daily medical word chain", dxtective: "Daily diagnosis detective game", triviosis: "Daily medical trivia", cryptoplexy: "Medical cryptic crossword", zebritis: "Rarer answers score more", panelysis: "Daily blood test game", arrhythmix: "ECG reading game", glimpsis: "Spot the sign", opacitis: "X-ray reading game", "grand-rounds": "Sunday medical quiz", grandrounds: "Sunday medical quiz", sensitosis: "How good is that test?", anatomegaly: "Daily anatomy game", "dxtective-gauntlet": "Ten cases, no slips" };
@@ -1482,8 +1490,10 @@
       '<a class="mwx-skip mwx-pill2" href="/labs/">All Labs<small>five games</small></a>' +
       '<a class="mwx-skip mwx-pill2" href="/">Today\u2019s puzzles<small>the daily run</small></a>' +
       "</div></div>";
-    var foot = main.querySelector("footer.site");
-    if (foot) foot.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
+    // 9 Dec 2026 (owner): the bar sat under "How to play" and the vote box, so after finishing you had to scroll past
+    // the instructions to find the next game. Put it straight after the game instead.
+    var anchor = main.querySelector("p.how") || main.querySelector(".lb-vote") || main.querySelector("footer.site");
+    if (anchor) anchor.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", labsFoot); else labsFoot();
 
@@ -1691,8 +1701,31 @@
       var all = runGames();
       var left = all.filter(function (g) { var r = readStats(g); return !(r && r.done); });
       if (!all.length) return "";
-      if (!left.length) return '<p class="t3-all done">\u2705 All ' + all.length + " done today. See you at midnight.</p>";
+      if (!left.length) return doneCard(all.length);
       return '<a class="t3-all" href="' + left[0].path + '?play">\u25b6 ' + (left.length === all.length ? "Play all " + all.length + " in order" : "Keep going: " + left.length + " left") + "<small>" + (left.length === all.length ? "Starts with " : "Next: ") + left[0].name + "</small></a>";
+    }
+
+    // 9 Dec 2026 (owner): finishing the day used to end on "See you at midnight", which is a dead end and no reward.
+    // Now a proper finish card: the sweep, how many days running, and three ways to keep playing.
+    var ARCH_OK = ["anatomegaly", "arrhythmix", "comorbix", "cryptogenic", "cryptoplexy", "dx", "dxtective", "glimpsis",
+      "grand-rounds", "gridectomy", "linkase", "morphemia", "opacitis", "panelysis", "sensitosis", "suturix", "triviosis",
+      "wordemic", "zebritis"]; // games with an archive/ page (keep in step with the folders)
+    function randomArchive() {
+      var ids = ARCH_OK.filter(function (id) { return (window.MW_GAMES || []).some(function (g) { return g.id === id && g.live && inMode(g); }); });
+      if (!ids.length) ids = ARCH_OK;
+      return "/" + ids[Math.floor(Math.random() * ids.length)] + "/archive/";
+    }
+    function doneCard(n) {
+      var run = threeRun(), sk = siteStreak().n;
+      var sub = "All " + n + " done today." + (run > 1 ? " " + run + " days running." : sk > 1 ? " " + sk + "-day streak intact." : "");
+      return '<div class="t3-done"><p class="t3-done-h">\u2705 ' + (NORMIE ? "Clean sweep" : "Ward round complete") + "</p>" +
+        '<p class="t3-done-s">' + sub + "</p>" +
+        '<div class="t3-done-b">' +
+          '<a href="' + randomArchive() + '">\ud83d\uddc4\ufe0f Play a past puzzle</a>' +
+          '<a href="/medical-games/#labs">\ud83e\uddea Labs</a>' +
+          '<a href="/medical-games/#arcade">\ud83d\udd79\ufe0f Arcade</a>' +
+        "</div>" +
+        '<p class="t3-done-n">Five past puzzles in a day earns the Archive Diver badge.</p></div>';
     }
 
     function pearl() { // one-minute pearl (assets/pearls.js); December = Toxicology December. Medical mode only.
@@ -1930,7 +1963,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var DAYS = { Thursdays: 4, Saturdays: 6, Sundays: 0 }, dw = new Date(dayNum(sydToday()) * 864e5).getUTCDay();
       return !!(g.live && g.relday && (DAYS[g.relday] === dw || g.relday.indexOf(["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][dw]) >= 0)); // "Mon & Thu" too
     }
-    var LAB_G = { sudokrine: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
     function order() {
       var ORD = window.MW_ORDER || [], DAYS = { Thursdays: 4, Saturdays: 6, Sundays: 0 }, dw = new Date(dayNum(sydToday()) * 864e5).getUTCDay();
       return MW_GAMES.filter(inMode).filter(function (g) { return !LAB_G[g.id] && !(g.moon && !openToday(g)); }).map(function (g, i) {
