@@ -2146,9 +2146,17 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (!tb) {
         var res = box.querySelector(".mw-sharerow") || box.querySelector('pre[id$="-share"],pre[id$="-sharetext"]') || box.querySelector(".result:not([hidden])");
         if (!res) return;
-        var anc = box.querySelector(".mw-ticket") || box.querySelector('pre[id$="-share"],pre[id$="-sharetext"]') || res;
-        if (anc.compareDocumentPosition(res) & 2) anc = res;
-        anc.insertAdjacentHTML("beforebegin", '<div id="mw-next-top" class="mwx-nexttop"></div>');
+        // 9 Dec 2026 (owner, Toxiquest): when a game shows its answer in a result panel, put the bar straight
+        // after that panel. Toxiquest's share row sits below the stuck box, so the bar landed a scroll away
+        // from the answer and looked like it was missing.
+        var rp = box.querySelector('[id$="-result"]:not([hidden])');
+        if (rp && rp.offsetParent) {
+          rp.insertAdjacentHTML("afterend", '<div id="mw-next-top" class="mwx-nexttop"></div>');
+        } else {
+          var anc = box.querySelector(".mw-ticket") || box.querySelector('pre[id$="-share"],pre[id$="-sharetext"]') || res;
+          if (anc.compareDocumentPosition(res) & 2) anc = res;
+          anc.insertAdjacentHTML("beforebegin", '<div id="mw-next-top" class="mwx-nexttop"></div>');
+        }
         tb = document.getElementById("mw-next-top");
       }
       // One clear next step (27 Nov 2026): the Next button leads; the full list folds behind "See all".
@@ -2256,6 +2264,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       case "gridectomy": case "cryptogenic": var bl = id === "gridectomy" ? [4, 6, 18, 20] : [1, 3, 11, 13, 21, 23]; h = '<div class="pv-grid c5 sq">' + cells(25, function (i) { return t(bl.indexOf(i) >= 0 ? K + " blk" : (i < 5 ? A + " soft" : "")); }) + "</div>"; break;
       case "suturix": h = '<div class="pv-grid c6 sq ws">' + cells(18, function (i) { return t([1, 8, 15].indexOf(i) >= 0 ? A : ""); }) + "</div>"; break;
       case "triviosis": case "grandrounds": h = '<div class="pv-quiz"><b></b>' + cells(id === "triviosis" ? 4 : 0, function (i) { return t(i === 2 ? A : ""); }) + (id === "grandrounds" ? '<div class="pv-dots">' + cells(20, function (i) { return t(i < 6 ? A : ""); }) + "</div>" : "") + "</div>"; break;
+      case "toxiquest": // 9 Dec 2026 (owner): it fell through to the generic grid, which read as a broken word board
       case "dx": h = '<div class="pv-clues">' + cells(3, function (i) { return '<b class="' + (i ? "" : "on") + '"><em>' + (i + 1) + "</em></b>"; }) + "</div>"; break;
       case "zebritis": h = '<div class="pv-meter"><b></b><span><i style="width:72%"></i></span><small>Rarer = more points</small></div>'; break;
       case "panelysis": h = '<div class="pv-lab">' + ["Na|138|", "K|5.9|▲", "Cr|210|▲", "Hb|128|"].map(function (r) { var c = r.split("|"); return "<p><span>" + c[0] + "</span><b>" + c[1] + "</b><em>" + c[2] + "</em></p>"; }).join("") + "</div>"; break;

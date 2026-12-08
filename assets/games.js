@@ -345,7 +345,7 @@ window.MW_XGAMES = [
   MW_GAMES.push({ id: "toxiquest", kind: "Poisoning mystery", name: "Toxiquest", path: "toxiquest/", live: true, from: "2026-12-01",
     store: { stats: "tq-stats", day: "tq-day-", labels: ["1", "2", "3", "4", "5", "6", "X"], distTitle: " (clues per solve)" },
     tagline: "One poisoning mystery a day. Name the culprit.",
-    quip: "Hosted by Hana the pufferfish and Fizz the poison dart frog. Please don\u2019t lick either of them.",
+    quip: "Hana and Fizz host. Please don\u2019t lick either of them.",
     helpQuip: "Fewer clues, more stars. In real life, call the Poisons Information Centre on 13 11 26.",
     help: [
       "One of our mascots is unwell. Read the first clue and pick the culprit from eight suspects.",
