@@ -2430,6 +2430,31 @@
     "wordemic"
    ],
    "note": "trends-google.json fetched 2026-12-07T00:40Z (about 8 h old); fresh workflow dispatch was refused in this run. Considered but not used: apricot kernels (GB 10K, US 2K; UK coroner warning 30 Nov) because amygdalin/laetrile were themed on 2 Dec; alpha-gal (used 6 Dec); hEDS (used 7 Dec); 'mystery illness' (no specific verified story); autoantibody, iron deficiency, vitamin D (generic). Skipped named people (Karen Booth, Louise Thompson, John Callahan)."
+  },
+  {
+   "date": "2026-12-09",
+   "main_theme": "Retatrutide beats tirzepatide head to head (US Health top trend 'retatrutide', 20K; Lilly TRIUMPH-5 topline 7 Dec 2026: 25.7% v 20.3% mean weight loss at 80 weeks, 863 adults, not yet approved, BLA planned by Q1 2027; HCPLive). No world/health day on 9 Dec (only the sensitive 16 Days of Activism range, priority 0). Ebola (AU top trend) was the main theme on 8 Dec, so not repeated.",
+   "source": "trend",
+   "terms_used": [
+    "retatrutide / TRIUMPH-5: Triviosis Q9 explanation (Gila monster exenatide question) adds the triple-agonist result; Comorbix 'Weight-loss procedures' (SLEEVE, BYPASS, BAND, BALLOON) replaces 'Chemistry breakthroughs with a health link'",
+    "GLP-1 / GIP (incretins): Super Zebritis prompt 'Name a hormone made by the gut' (Ahmed and Ahmed, Gastroenterology Research 2019 Table 2, plus PYY) replaces the neuromuscular blocker prompt",
+    "obesity / waist: Wordemic WAIST (Australian Dept of Health thresholds 80/94 cm) replaces ETHER, which was also an answer in the same day's Zebritis anaesthetic prompt",
+    "iron deficiency (GB Health): Triviosis Q2 hookworm blood loss (WHO STH fact sheet) replaces the Schmidt sting index question; 'Bitten and stung' theme kept",
+    "uv (US 20K, GB, AU Health): existing Linkase SOLAR FLARE chain kept as the nod",
+    "9am MCQ: already scheduled (commonest community-acquired pneumonia bug), left as is"
+   ],
+   "niche_terms": [
+    "TRIUMPH-5 head-to-head trial",
+    "gut hormones (obestatin, glicentin, uroguanylin)",
+    "hookworm iron-deficiency anaemia"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic"
+   ],
+   "note": "trends-google.json fetched 2026-12-08T06:16Z (about 2.5 h old at run time); a fresh workflow dispatch was sent. Considered but not used: Ebola / NSW traveller (tested negative 8 Dec; themed 8 Dec), apricot kernel poisoning (themed 2 Dec), perijove COVID variant (used 4-5 and 8 Dec), NHS corridor care (political), 'mystery virus/illness' (no specific verified story). Skipped celebrity/named-person items."
   }
  ],
  "suggested_days": [
