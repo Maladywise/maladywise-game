@@ -183,8 +183,9 @@
     while (by.ed.length || by.call.length || by.mon.length) ["ed", "call", "mon"].forEach(function (k) { if (by[k].length) out.push(by[k].shift()); });
     return out;
   })();
-  var BLOCKS = Math.floor(ORDER.length / 8); // 8 results a day: the bank of 162 runs 20 days before it comes round again
-  var SET = G.shuffle(ORDER.slice((DN % BLOCKS) * 8, (DN % BLOCKS) * 8 + 8), r), idx = 0, score = 0, marks = [];
+  // 8 Dec 2026 (owner): back to five results a day. The bank of 162 then runs 32 days before it comes round again.
+  var PER = 5, BLOCKS = Math.floor(ORDER.length / PER);
+  var SET = G.shuffle(ORDER.slice((DN % BLOCKS) * PER, (DN % BLOCKS) * PER + PER), r), idx = 0, score = 0, marks = [];
   var KEY = "mw-fridaemia-" + (T.getFullYear() + "-" + ("0" + (T.getMonth() + 1)).slice(-2) + "-" + ("0" + T.getDate()).slice(-2));
 
   var LOG = [];
@@ -223,7 +224,7 @@
   function start() { idx = 0; score = 0; marks = []; LOG = []; $("fr-s").textContent = 0; $("fr-intro").hidden = true; $("fr-end").hidden = true; $("fr-game").hidden = false; card(); }
 
   var done = G.get(KEY, null);
-  if (done) { $("fr-play").textContent = "Play again"; $("fr-best").innerHTML = "Today’s inbox: <b>" + done.score + "/8</b> " + (done.marks || ""); }
+  if (done) { $("fr-play").textContent = "Play again"; $("fr-best").innerHTML = "Today’s inbox: <b>" + done.score + "/" + PER + "</b> " + (done.marks || ""); }
   $("fr-play").onclick = function () { if (!$("fr-play").disabled) start(); };
   $("fr-again").onclick = function () { location.reload(); };
 })();

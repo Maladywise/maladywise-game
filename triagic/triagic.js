@@ -19,10 +19,12 @@
     $("tr-saved").textContent = S.saved;
     var c = Math.min(100, Math.round(S.chaos)); $("tr-chaos").style.width = c + "%"; $("tr-chaosn").textContent = c + "%";
     $("tr-chaosbar").className = "tr-bar" + (c >= 70 ? " hot" : c >= 40 ? " warm" : "");
-    $("tr-room").innerHTML = S.wait.length ? S.wait.map(function (p) {
+    var roomHtml = S.wait.length ? S.wait.map(function (p) {
       var f = Math.min(1, p.w / LIMIT[TC(p.c)]);
       return '<button type="button" class="tr-pt c' + p.c[2] + (p.bad ? " bad" : "") + '" data-id="' + p.id + '"><span class="tr-em">' + p.c[0] + '</span><span class="tr-tx"><b>Cat ' + p.c[2] + (p.bad ? " ⚠️ deteriorating" : "") + "</b>" + G.esc(p.c[1]) + '</span><i style="width:' + Math.round(f * 100) + '%"></i></button>';
     }).join("") : '<p class="tr-empty">Waiting room empty. Don’t say it.</p>';
+    // Only touch the DOM when the room actually changed, so a finger-tap is not interrupted by a redraw.
+    if (roomHtml !== S.roomHtml) { S.roomHtml = roomHtml; $("tr-room").innerHTML = roomHtml; }
   }
   function arrive(force) {
     if (S.di >= S.deck.length) { S.deck = deal(); S.di = 0; }
@@ -56,7 +58,7 @@
       (S.log = S.log || []).push({ c: c, pick: "Asked the consultant", ok: null });
       $("tr-life").hidden = true;
       $("tr-why").innerHTML = '<p class="mg-why"><b>📞 Consultant: “' + G.esc(c[4]) + '.”</b> ' + G.esc(c[6]) + '</p><p style="text-align:right;margin-top:10px"><button class="big" type="button" id="tr-back">Next patient</button></p>';
-      $("tr-back").onclick = closeCase; $("tr-back").focus(); draw();
+      $("tr-back").onclick = closeCase; $("tr-back").focus({ preventScroll: true }); draw();
     };
     Array.prototype.forEach.call(bs, function (b) {
       b.onclick = function () {
@@ -68,7 +70,7 @@
         (S.log = S.log || []).push({ c: c, pick: b.textContent, ok: ok });
         if ($("tr-life")) $("tr-life").hidden = true;
         $("tr-why").innerHTML = '<p class="mg-why"><b>' + (ok ? "Nailed it." : "Not quite: " + G.esc(c[4]) + ".") + "</b> " + G.esc(c[6]) + '</p><p style="text-align:right;margin-top:10px"><button class="big" type="button" id="tr-back">Next patient</button></p>';
-        $("tr-back").onclick = closeCase; $("tr-back").focus();
+        $("tr-back").onclick = closeCase; $("tr-back").focus({ preventScroll: true });
         draw();
       };
     });
@@ -118,15 +120,31 @@
   }
   function codeBlue() { // a wrong call on a Cat 1: they arrest. Ten compressions to get them back.
     S.block = true; var el = $("tr-curve"), n = 0; el.hidden = false; S.chaos += 12;
-    function paint() { el.innerHTML = '<div class="tr-cb tr-blue"><span>&#129728;</span><p>Code Blue! The patient has arrested.</p><button class="big" type="button" id="tr-cpr">Push hard and fast (' + n + '/10)</button></div>'; $("tr-cpr").onclick = function () { n++; if (n >= 10) { el.innerHTML = '<div class="tr-cb"><span>&#128147;</span><p>Pulse is back. Phew.</p></div>'; setTimeout(function () { el.hidden = true; S.block = null; draw(); }, 1200); } else paint(); }; }
-    paint();
+    // 8 Dec 2026: build the overlay ONCE and only update the counter text. Rebuilding innerHTML on every press
+    // destroyed the button mid-tap, so on a touchscreen the count stuck, the code never cleared and S.block stayed
+    // true, which left every later tap on a patient doing nothing. Same reason the room now only redraws on change.
+    el.innerHTML = '<div class="tr-cb tr-blue"><span>&#129728;</span><p>Code Blue! The patient has arrested.</p><button class="big" type="button" id="tr-cpr">Push hard and fast (0/10)</button></div>';
+    var cpr = $("tr-cpr");
+    cpr.onclick = function () {
+      n++;
+      if (n >= 10) {
+        cpr.onclick = null;
+        el.innerHTML = '<div class="tr-cb"><span>&#128147;</span><p>Pulse is back. Phew.</p></div>';
+        setTimeout(function () { el.hidden = true; S.block = null; draw(); }, 1200);
+      } else cpr.textContent = "Push hard and fast (" + n + "/10)";
+    };
   }
-  function closeCase() { S.reading = false; S.open = null; $("tr-case").hidden = true; $("tr-room").hidden = false; draw(); }
+  function closeCase() {
+    S.reading = false; S.open = null; $("tr-case").hidden = true; $("tr-room").hidden = false; draw();
+    // 8 Dec 2026: answering a case left the page scrolled past the waiting room, so taps landed on empty space
+    // and the game looked dead. Bring the room back into view every time a case closes.
+    try { $("tr-game").scrollIntoView({ block: "start", behavior: "smooth" }); } catch (e) { $("tr-game").scrollIntoView(); }
+  }
   function curveball() {
     var cb = CURVE[Math.floor(Math.random() * CURVE.length)], need = 3;
     S.block = true; var el = $("tr-curve"); el.hidden = false;
     el.innerHTML = '<div class="tr-cb"><span>' + cb[0] + "</span><p>" + G.esc(cb[1]) + '</p><button class="big" type="button" id="tr-cbb">Deal with it (3)</button></div>';
-    $("tr-cbb").onclick = function () { need--; if (need <= 0) { el.hidden = true; S.block = null; } else this.textContent = "Deal with it (" + need + ")"; };
+    $("tr-cbb").onclick = function () { need--; if (need <= 0) { el.hidden = true; S.block = null; draw(); } else this.textContent = "Deal with it (" + need + ")"; };
   }
   function tick(now) {
     if (S.over) return;
@@ -169,7 +187,20 @@
     $("tr-share").onclick = function () { G.share("Triagic 🚨 " + (survived ? "Survived the shift" : "Chaos won") + "\n" + S.score.toLocaleString("en-AU") + " points, " + S.saved + "/" + S.seen + " sorted\nYou said the Q word, didn’t you? maladywise.com"); };
   }
   function start() { reset(); S.log = []; var rv0 = $("tr-review"); if (rv0) rv0.innerHTML = ""; $("tr-intro").hidden = true; $("tr-end").hidden = true; $("tr-game").hidden = false; closeCase(); arrive(); arrive(); draw(); S.last = performance.now(); requestAnimationFrame(tick); }
-  $("tr-room").addEventListener("click", function (e) { var b = e.target.closest(".tr-pt"); if (b) openCase(+b.getAttribute("data-id")); });
+  // 8 Dec 2026 (owner reported patients not opening): draw() rewrites the room four times a second, so a real
+  // tap often lands on a node that is replaced before pointerup and the browser never fires a click at all.
+  // Open on pointerdown instead, with click kept as a fallback for browsers without pointer events.
+  (function () {
+    var room = $("tr-room"), lastId = null, lastAt = 0;
+    function hit(e) {
+      var b = e.target.closest && e.target.closest(".tr-pt"); if (!b) return;
+      var id = +b.getAttribute("data-id"), t = Date.now();
+      if (id === lastId && t - lastAt < 500) return; // the click fallback firing after pointerdown
+      lastId = id; lastAt = t; openCase(id);
+    }
+    if (window.PointerEvent) room.addEventListener("pointerdown", hit);
+    room.addEventListener("click", hit);
+  })();
   $("tr-play").onclick = start; $("tr-again").onclick = start;
   var best = G.get("mw-triagic-best", 0); if (best) $("tr-best").innerHTML = "Your best shift: <b>" + best.toLocaleString("en-AU") + "</b>";
 })();
