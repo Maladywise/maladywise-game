@@ -364,46 +364,40 @@
   "date": "2026-12-10",
   "number": 55,
   "difficulty": "Medium",
-  "title": "Not the stress",
-  "answer": "Helicobacter pylori peptic ulcer",
+  "title": "Bent double",
+  "answer": "Chikungunya",
   "accept": [
-   "helicobacter pylori",
-   "h pylori",
-   "helicobacter",
-   "h pylori ulcer",
-   "helicobacter pylori ulcer",
-   "helicobacter pylori peptic ulcer",
-   "peptic ulcer",
-   "peptic ulcer disease",
-   "pud",
-   "duodenal ulcer",
-   "gastric ulcer",
-   "stomach ulcer"
+   "chikungunya",
+   "chikungunya fever",
+   "chikungunya virus",
+   "chikungunya virus disease",
+   "chikv",
+   "chik",
+   "chikungunya infection"
   ],
   "clues": [
    {
-    "t": "45-year-old woman with gnawing upper abdominal pain that wakes her at 2 am."
+    "t": "58-year-old woman with a sudden fever of 39.6 °C and aches all over. She hasn't left southern Europe."
    },
    {
-    "t": "Food and a glass of milk ease it for a while."
+    "t": "By the next day both wrists, her fingers and both ankles hurt so much she walks bent over and can't open a jar."
    },
    {
-    "t": "She blames her stressful job. So did her last doctor."
+    "t": "On day 3 a blotchy red rash spreads over her trunk and arms."
    },
    {
-    "t": "Hb 112 g/L · MCV 78 fL",
+    "t": "All summer her garden has had small black-and-white striped mosquitoes that bite during the day."
+   },
+   {
+    "t": "Lymphocytes 0.6 ×10⁹/L · platelets 162 ×10⁹/L",
     "d": 1
    },
    {
-    "t": "Gastroscopy: clean-based crater in the first part of the duodenum",
-    "d": 1
-   },
-   {
-    "t": "Urea breath test positive. Biopsy shows curved Gram-negative rods.",
+    "t": "Blood RT-PCR positive for an alphavirus",
     "d": 1
    }
   ],
-  "pearl": "Stress got the blame for decades. In Perth, Robin Warren and Barry Marshall showed a bacterium was behind most ulcers, and Marshall drank a culture of it in 1984 to help prove the point. They shared the 2005 Nobel Prize in Physiology or Medicine."
+  "pearl": "The name comes from a Kimakonde word from southern Tanzania, where the virus was found in 1952, meaning ‘that which bends up’. Joint pain usually settles in days but can last months or years. No antiviral exists: WHO advises paracetamol until dengue is ruled out, as NSAIDs raise bleeding risk in dengue. The tiger mosquito, Aedes albopictus, has helped it re-emerge in Europe, and WHO counted about 327,000 cases in 38 countries and territories from January to September 2026."
  },
  {
   "date": "2026-12-11",

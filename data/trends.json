@@ -2455,6 +2455,38 @@
     "wordemic"
    ],
    "note": "trends-google.json fetched 2026-12-08T06:16Z (about 2.5 h old at run time); a fresh workflow dispatch was sent. Considered but not used: Ebola / NSW traveller (tested negative 8 Dec; themed 8 Dec), apricot kernel poisoning (themed 2 Dec), perijove COVID variant (used 4-5 and 8 Dec), NHS corridor care (political), 'mystery virus/illness' (no specific verified story). Skipped celebrity/named-person items."
+  },
+  {
+   "date": "2026-12-10",
+   "main_theme": "Magnesium supplement hype (US Health 20K, GB Health 2K; AP 7 Dec 2026: 2026 systematic review found insufficient evidence for routine use for sleep; NIH intake 310-420 mg/day). Nobel Prize Day is priority 4, so it stays as the nod already built into Triviosis (5 questions), Zebritis (2 prompts), Wordemic was HELIX, Panelysis, Anatomegaly. No world/health day qualifies (16 Days of Activism ends, sensitive, priority 0).",
+   "source": "trend",
+   "terms_used": [
+    "magnesium: Triviosis Q2 refractory hypokalaemia (NHS Gloucestershire guideline), Q4 IV magnesium for torsades, Q6 PPI hypomagnesaemia (MHRA Drug Safety Update / FDA 2011), replacing Karolinska, Tu Youyou and Golgi-Cajal questions",
+    "magnesium: Zebritis prompt 'Name an alkaline earth metal' replaces 'Name a Nobel Prize category'",
+    "magnesium: Comorbix group 'Contain magnesium' (CHLOROPHYLL, TALC, DOLOMITE, EPSOM SALTS, CHRYSOTILE) replaces 'Nail signs'; TALC is a trap for the dust group",
+    "magnesium/cramps: Wordemic CRAMP replaces HELIX (Cochrane 2020 CD009402)",
+    "magnesium side effects: Gridectomy UPSET clue",
+    "cardiometabolic risk food packaging study (GB Health 500): Triviosis Q7 acrylamide (NutriNet-Santé, PLOS Medicine; FSANZ) replaces Levi-Montalcini question",
+    "norovirus (US Health 5K): Triviosis Q10 non-enveloped virus vs alcohol gel replaces Pavlov question",
+    "chikungunya / WHO arboviral DON 3 Dec 2026: new Dxtective case 'Bent double' (chikungunya, southern Europe, Aedes albopictus) replaces the H. pylori peptic ulcer case, because the already-scheduled 9am X MCQ (Nobel, Marshall and Warren) would have given that answer away; Anatomegaly rounds reordered so the visual cortex round shows instead of the H. pylori round",
+    "9am MCQ: already scheduled (Nobel H. pylori), left as is"
+   ],
+   "niche_terms": [
+    "acrylamide / NutriNet-Santé contaminants study",
+    "chikungunya re-emergence in Europe (Aedes albopictus)",
+    "chrysotile and dolomite as magnesium minerals",
+    "PPI-induced hypomagnesaemia"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic",
+    "gridectomy",
+    "dxtective",
+    "anatomegaly"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-09T08:44Z via workflow dispatch. The retired H. pylori Dxtective case (Not the stress) could be reused on a later date. Considered but not used: kratom (US 500), ketogenic diet (AU 1K; DKA already in Dxtective Mar 2027), perijove COVID variant and iron deficiency (used this week), Ebola (used 8 Dec). Skipped named people (Stuart Scott, Natalie Harp, Tarek El Moussa)."
   }
  ],
  "suggested_days": [

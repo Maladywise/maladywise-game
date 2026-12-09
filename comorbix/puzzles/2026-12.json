@@ -493,16 +493,16 @@
     "info": "Silica (stone), coal (anthrac-), cotton (byssin-), beryllium, iron (sider-)."
    },
    {
-    "label": "Nail signs",
+    "label": "Contain magnesium",
     "level": 2,
     "words": [
-     "KOILONYCHIA",
-     "ONYCHOLYSIS",
-     "LEUKONYCHIA",
-     "PITTING",
-     "BEAU'S LINES"
+     "CHLOROPHYLL",
+     "TALC",
+     "DOLOMITE",
+     "EPSOM SALTS",
+     "CHRYSOTILE"
     ],
-    "info": "Koilonychia = spoon nails (iron deficiency). Onycholysis = lifting. Leukonychia = white. Pitting = psoriasis. Beau's lines = past severe illness."
+    "info": "Chlorophyll has a magnesium atom at its heart. Talc and chrysotile (white asbestos) are magnesium silicates, dolomite is calcium magnesium carbonate and Epsom salts are magnesium sulfate. Talc dust can harm the lungs too, but it isn't in the dust group."
    },
    {
     "label": "Signs of endocarditis",

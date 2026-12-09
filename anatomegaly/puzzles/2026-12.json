@@ -761,6 +761,23 @@
   "difficulty": "Medium",
   "rounds": [
    {
+    "kind": "Name the structure",
+    "q": "Hubel and Wiesel won a 1981 Nobel for showing how cells in the highlighted area respond to edges and lines. Which cortex?",
+    "answer": "Primary visual cortex",
+    "wrong": [
+     "Primary motor cortex",
+     "Auditory cortex",
+     "Somatosensory cortex",
+     "Parietal lobe",
+     "Brainstem"
+    ],
+    "why": "They found neurons that fire for lines at particular angles, the building blocks of how we see shapes.",
+    "art": "brain",
+    "hl": [
+     "occipital"
+    ]
+   },
+   {
     "kind": "Anatomy trivia",
     "q": "Perth’s Barry Marshall drank a culture of the bug that lives in the highlighted organ to prove it causes gastritis. Which bug?",
     "answer": "Helicobacter pylori",
@@ -802,23 +819,6 @@
      "Axon terminal"
     ],
     "why": "Signals usually cross it as chemical messengers. Eccles shared the prize with Alan Hodgkin and Andrew Huxley."
-   },
-   {
-    "kind": "Name the structure",
-    "q": "Hubel and Wiesel won a 1981 Nobel for showing how cells in the highlighted area respond to edges and lines. Which cortex?",
-    "answer": "Primary visual cortex",
-    "wrong": [
-     "Primary motor cortex",
-     "Auditory cortex",
-     "Somatosensory cortex",
-     "Parietal lobe",
-     "Brainstem"
-    ],
-    "why": "They found neurons that fire for lines at particular angles, the building blocks of how we see shapes.",
-    "art": "brain",
-    "hl": [
-     "occipital"
-    ]
    },
    {
     "kind": "Anatomy trivia",

@@ -5727,7 +5727,7 @@
   "date": "2026-12-10",
   "number": 54,
   "difficulty": "Medium",
-  "theme": "Stockholm calling",
+  "theme": "Magnesium and the Nobels",
   "questions": [
    {
     "q": "The Nobel ceremonies are held every 10 December because that date marks?",
@@ -5740,14 +5740,14 @@
     "e": "He died in San Remo in 1896. The Peace Prize is handed out in Oslo on the same day."
    },
    {
-    "q": "Which body chooses the Physiology or Medicine laureates?",
-    "a": "The Nobel Assembly at the Karolinska Institute",
+    "q": "Potassium won\u2019t stay up despite replacement. Which other level should you check and correct?",
+    "a": "Magnesium",
     "w": [
-     "The Royal Swedish Academy of Sciences",
-     "The Swedish Academy",
-     "The Norwegian Nobel Committee"
+     "Calcium",
+     "Phosphate",
+     "Sodium"
     ],
-    "e": "Fifty Karolinska professors. The other bodies get chemistry, physics, literature and peace."
+    "e": "Low magnesium makes the kidneys waste potassium, so the potassium often won\u2019t budge until magnesium is replaced."
    },
    {
     "q": "Barbara McClintock won the 1983 prize, unshared, for discovering \u2018jumping genes\u2019 in?",
@@ -5760,14 +5760,14 @@
     "e": "Her colleagues ignored her for decades. She carried on with the corn."
    },
    {
-    "q": "Tu Youyou won the 2015 prize for artemisinin, a malaria drug she found in?",
-    "a": "Sweet wormwood",
+    "q": "First-line drug for torsades de pointes in a patient who still has a pulse?",
+    "a": "IV magnesium sulfate",
     "w": [
-     "Willow bark",
-     "Cinchona bark",
-     "Ginseng root"
+     "IV amiodarone",
+     "IV adenosine",
+     "Oral sotalol"
     ],
-    "e": "She tried an ancient Chinese recipe, and tested the extract on herself first. The first Chinese woman to win any Nobel Prize."
+    "e": "It works even when the magnesium level is normal. Amiodarone and sotalol lengthen the QT and can make things worse."
    },
    {
     "q": "Katalin Karik\u00f3 and Drew Weissman won the 2023 prize for work that made possible which kind of vaccine?",
@@ -5780,24 +5780,24 @@
     "e": "She was once demoted at her university over this research. Sweet revenge, Stockholm style."
    },
    {
-    "q": "Camillo Golgi and Santiago Ram\u00f3n y Cajal shared the 1906 prize, while disagreeing about?",
-    "a": "Whether nerve cells are separate",
+    "q": "Taking which medicines for over a year has been linked to dangerously low magnesium?",
+    "a": "Proton pump inhibitors",
     "w": [
-     "Whether the brain uses electricity",
-     "Who first used the microscope",
-     "Which stain was cheapest"
+     "Statins",
+     "Calcium channel blockers",
+     "SSRIs"
     ],
-    "e": "Cajal was right. Golgi argued against him in his own Nobel lecture. Awkward Swedish banquet."
+    "e": "Regulators in the US and UK warned about it in 2011\u201312. Most cases came after a year of use, sometimes with tetany, seizures or arrhythmias."
    },
    {
-    "q": "Rita Levi-Montalcini, forced out of her university post by Italy\u2019s racial laws, began her famous work in?",
-    "a": "A lab in her bedroom",
+    "q": "Acrylamide, linked to high blood pressure in a big French diet study (Dec 2026), forms mainly when starchy foods are?",
+    "a": "Fried, roasted or baked hot",
     "w": [
-     "A Swiss monastery",
-     "A ship in Genoa",
-     "A hospital basement in Paris"
+     "Frozen and then thawed",
+     "Stored in plastic tubs",
+     "Boiled for too long"
     ],
-    "e": "Using chick embryos and sewing needles. She won in 1986 for nerve growth factor and lived to 103."
+    "e": "Think chips, toast and coffee. The NutriNet-Sant\u00e9 study of about 110,000 adults was observational: a link, not proof. Aim for golden, not brown."
    },
    {
     "q": "Tasmanian-born Elizabeth Blackburn shared the 2009 prize with Carol Greider and Jack Szostak for work on?",
@@ -5820,14 +5820,14 @@
     "e": "At Panzi Hospital in Bukavu. He shared it with Nadia Murad, a survivor and campaigner."
    },
    {
-    "q": "Ivan Pavlov\u2019s 1904 Nobel Prize was for his work on?",
-    "a": "The physiology of digestion",
+    "q": "Alcohol hand gel is weak against norovirus mainly because the virus?",
+    "a": "Has no fatty outer envelope",
     "w": [
-     "Conditioned reflexes in dogs",
-     "The sleep cycle",
-     "The nervous system of cats"
+     "Hides inside gut cells",
+     "Forms tough spores",
+     "Mutates every few hours"
     ],
-    "e": "Not the bell. The dogs were part of the digestive project first. Everyone gets this wrong, so you\u2019re in fine company."
+    "e": "Its hard protein shell shrugs off alcohol. Soap, running water and a good scrub do the job."
    }
   ]
  },
