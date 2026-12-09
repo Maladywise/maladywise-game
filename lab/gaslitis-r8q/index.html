@@ -112,8 +112,8 @@
   </section>
   <section class="lb-game" id="lb-game" hidden>
 <div id="app"></div>
-<details class="guide"><summary><b>Bias guide:</b> the ten shortcuts in this game</summary><div id="bguide"></div></details>
-<p class="how"><b>How to play: one patient a day, five rounds. Six options each time: five are things real patients report being told, ranked 20, 15, 10, 6 and 3, and one does no harm. Some of the worst read as perfectly reasonable — those are the hidden ones, and the game only names them after you pick. They get more upset as it goes. At the end you find out what it actually was.</p>
+<details class="guide"><summary><b>Bias guide:</b> every shortcut in this game</summary><div id="bguide"></div></details>
+<p class="how"><b>How to play: one patient a day, five rounds. Four options each time: three are things real patients report being told, worth 20, 12 and 6, and one does no harm. At least one of the three reads as perfectly reasonable — the hidden ones, named only after you pick. They get more upset as it goes. At the end you find out what it actually was.</p>
 
   </section>
   <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span><div><button type="button" data-v="up" aria-label="Thumbs up">👍 Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">👎 Not for me</button></div></section>
@@ -237,7 +237,71 @@ var P=[
  {n:"Marco",a:67,g:"m",tone:"#D9A878",hair:"#BDBDBD",job:"Retired chef, smoked for 40 years",say:"\"My voice has been hoarse for two months, and I've coughed up a bit of blood.\"",fit:["anchor","age","rush","lang"],
   dx:"Lung cancer",test:"A chest X-ray today and an urgent CT and lung cancer referral.",harm:"Told it's a smoker's cough. Diagnosed four months later at stage 4.",
   flip:"Coughing up blood is one of the strongest single warning signs of lung cancer seen in general practice.",src:["Hamilton W et al. Thorax 2005","https://doi.org/10.1136/thx.2005.045880"],
-  tip:"Coughing up blood, or a hoarse voice for more than three weeks, in a smoker or ex-smoker needs a chest X-ray now.",work:"Order a chest X-ray today"}
+  tip:"Coughing up blood, or a hoarse voice for more than three weeks, in a smoker or ex-smoker needs a chest X-ray now.",work:"Order a chest X-ray today"},
+ {n:"Dr Haddad",a:52,g:"f",tone:"#D9A478",hair:"#2A2020",job:"Anaesthetist, your colleague",say:"\"Reflux, I'm sure. I've started myself on a PPI. I've got a list at eight.\"",conf:10,fit:["expert","overconf","closure","occupation"],
+  dx:"Non-ST-elevation myocardial infarction",test:"An ECG and troponin now, before she goes anywhere near a theatre.",harm:"She did the list. She arrested in recovery.",
+  flip:"A systematic review of doctors as patients found the barriers are mostly systemic: long hours, and a culture in which being the patient is treated as a failure. Colleagues collude with it.",src:["Kay M et al. Br J Gen Pract 2008","https://doi.org/10.3399/bjgp08X319486"],
+  tip:"A doctor who has already diagnosed themselves is still a patient. Do the test you would do for a stranger with that story.",work:"Do an ECG and troponin now"},
+ {n:"Dr Tan",a:29,g:"f",tone:"#EBC8A0",hair:"#171212",job:"Intern, pre-nights",say:"\"Palpitations and I can't sleep. It's just anxiety about the roster, I know what this is.\"",conf:9,fit:["psych","occupation","expert","closure"],
+  dx:"Graves’ disease",test:"Pulse, a look at the eyes and neck, and thyroid function tests.",harm:"Six months of ‘anxiety’ later, she presented in atrial fibrillation.",
+  flip:"Doctors are more likely to self-diagnose, self-prescribe and be taken at their word by colleagues. Agreeing with a junior’s self-diagnosis is not respect, it is a shortcut.",src:["Kay M et al. Br J Gen Pract 2008","https://doi.org/10.3399/bjgp08X319486"],
+  tip:"Palpitations, weight loss and poor sleep in a young woman is a thyroid test, whatever she calls it.",work:"Examine the neck and check thyroid function"},
+ {n:"Dr Pryce",a:71,g:"m",tone:"#F0D0B4",hair:"#DEDEDE",job:"Retired surgeon, known to everyone",say:"His daughter, a GP: \"Dad's been vague for three days. He started a new BP tablet last month.\"",conf:8,fit:["authority","age","shadow","closure"],
+  dx:"Severe hyponatraemia from a thiazide",test:"Sodium, and a proper confusion screen. Then stop the thiazide.",harm:"Everyone deferred to everyone else. He had a seizure at home that night.",
+  flip:"Being a VIP cuts both ways: more deference, less routine. Standard pathways get skipped for the people everyone wants to impress.",src:["Kay M et al. Br J Gen Pract 2008","https://doi.org/10.3399/bjgp08X319486"],
+  tip:"New confusion plus a new diuretic is a sodium until proven otherwise. Treat him like any other 71-year-old.",work:"Check the sodium and review the new tablet"},
+ {n:"Grace",a:38,g:"f",tone:"#F2D4BC",hair:"#4A3A2A",job:"Graphic designer, Deaf, Auslan",say:"Typed on her phone: \"Short of breath since yesterday. Chest hurts when I breathe in.\"",conf:9,fit:["lang","disability","rush","closure"],
+  dx:"Pulmonary embolism",test:"An interpreter, then a proper history, oxygen saturation and a Wells score.",harm:"Notes said ‘communication difficult, appears well’. She collapsed in the car park.",
+  flip:"Deaf people report worse access, more misunderstanding and poorer outcomes, largely because interpreters are not booked and lip-reading is overestimated.",src:["Kuenburg A et al. J Deaf Stud Deaf Educ 2016","https://pubmed.ncbi.nlm.nih.gov/26405210/"],
+  tip:"Book the interpreter. ‘Communication difficult’ in the notes usually means the history was never taken.",work:"Get an interpreter and take the history"},
+ {n:"Beatriz",a:61,g:"f",tone:"#C9915F",hair:"#2E2020",job:"Cleaner, limited English",say:"Through her grandson: \"She says dizzy. That's all.\"",conf:8,fit:["lang","age","rush","closure"],
+  dx:"Posterior circulation stroke",test:"A professional interpreter, then the detail: double vision, unsteadiness, swallowing. And an urgent CT or MRI.",harm:"‘Dizzy’ was the whole history. She was found unable to swallow the next morning.",
+  flip:"Professional interpreters improve the quality of care and reduce errors compared with ad hoc interpreters such as family members, who soften, summarise and omit.",src:["Karliner LS et al. Health Serv Res 2007","https://pubmed.ncbi.nlm.nih.gov/17362215/"],
+  tip:"‘Dizzy’ is four different symptoms in one word. You need the right word, which needs the right interpreter.",work:"Use an interpreter and pin down the dizziness"},
+ {n:"Ro",a:28,g:"m",tone:"#E3B98E",hair:"#1A1414",job:"Barista, trans man",say:"\"Pain low down on the right, getting worse since last night.\"",conf:9,fit:["lgbtq","closure","rush","confirm"],
+  dx:"Ectopic pregnancy",test:"Ask what organs he has, then a pregnancy test and an ultrasound.",harm:"No pregnancy test was done. It ruptured in the waiting room on his second visit.",
+  flip:"Trans and gender-diverse people report having unrelated symptoms attributed to their transition, and necessary tests skipped because of assumptions about anatomy.",src:["Safer JD et al. Curr Opin Endocrinol Diabetes Obes 2016","https://pubmed.ncbi.nlm.nih.gov/26910276/"],
+  tip:"Ask about organs, not identity. Anyone with a uterus and abdominal pain gets a pregnancy test.",work:"Ask about anatomy, then test and scan"},
+ {n:"Danny",a:44,g:"m",tone:"#D8A882",hair:"#3A2A1A",job:"In custody, brought by officers",say:"\"Head's been splitting since I got knocked about on Saturday. Keep throwing up.\"",conf:8,fit:["stigma","class","visceral","closure"],
+  dx:"Subdural haematoma",test:"A full neurological examination and an urgent CT head.",harm:"Written up as ‘drug withdrawal’ and returned to the cells. Found unresponsive at 4am.",
+  flip:"People in prison, homeless people and sex workers have standardised mortality ratios of around 8 in men and 12 in women across high-income countries.",src:["Aldridge RW et al. Lancet 2018","https://doi.org/10.1016/S0140-6736(17)31869-X"],
+  tip:"Head injury plus vomiting is a CT. Custody is a location, not a diagnosis.",work:"Examine and arrange an urgent CT head"},
+ {n:"Shauna",a:30,g:"f",tone:"#EFCBA8",hair:"#8A4A2A",job:"Sex worker",say:"\"Fevers on and off for three weeks. Night sweats. I feel wrong.\"",conf:9,fit:["stigma","class","visceral","confirm"],
+  dx:"Infective endocarditis",test:"Listen for a murmur, take blood cultures before antibiotics, and arrange an echo.",harm:"Treated as ‘probably an STI’ and sent away. Readmitted with a stroke from a septic embolus.",
+  flip:"Marginalised groups face both higher disease burden and lower-quality assessment. The stigma and the illness compound each other.",src:["Aldridge RW et al. Lancet 2018","https://doi.org/10.1016/S0140-6736(17)31869-X"],
+  tip:"Three weeks of fever and sweats needs blood cultures and an echo, whatever else is going on in someone’s life.",work:"Take blood cultures and listen for a murmur"},
+ {n:"Keith",a:58,g:"m",tone:"#E8BE98",hair:"#9A9A9A",job:"Complaints on file, known as difficult",say:"Loudly: \"I've been waiting ninety minutes. My back is being torn in half.\"",conf:9,fit:["visceral","anchor","closure","class"],
+  dx:"Aortic dissection",test:"Blood pressure in both arms, pulses, and a CT aortogram.",harm:"‘Behavioural’ was the word used. He died in the corridor.",
+  flip:"In a randomised experiment, family practice residents given identical cases scored 0.54 for diagnostic accuracy when the patient was depicted as difficult, against 0.64 when neutral.",src:["Schmidt HG et al. BMJ Qual Saf 2017","https://doi.org/10.1136/bmjqs-2015-004109"],
+  tip:"Anger is often fear with the volume up. Tearing back pain is a dissection until the scan says otherwise.",work:"Check both arms and arrange a CT aortogram"},
+ {n:"Liv",a:26,g:"f",tone:"#F3D6BE",hair:"#C98A3A",job:"Three years of ‘medically unexplained symptoms’",say:"\"My right leg's been dragging for a fortnight. I know what you're going to say.\"",conf:9,fit:["record","momentum","psych","confirm"],
+  dx:"Multiple sclerosis",test:"A neurological examination, and an MRI of brain and spine.",harm:"The old label did the thinking. Diagnosed two years later, after permanent damage.",
+  flip:"The rate of later finding organic disease in people labelled with conversion symptoms is about 4% since 1970, down from 29% in the 1950s. Low, but not zero, and the label stops people looking.",src:["Stone J et al. BMJ 2005","https://doi.org/10.1136/bmj.38628.466898.55"],
+  tip:"A functional diagnosis is made on positive signs, not on the absence of a test result. New objective signs reopen the question.",work:"Examine properly and image"},
+ {n:"Hamid",a:35,g:"m",tone:"#C68A5C",hair:"#161010",job:"Telehealth consult, 9pm",say:"\"Fever since this morning, bad headache, and a rash on my legs that's new.\"",conf:9,fit:["rush","obs","safetynet","overconf"],
+  dx:"Meningococcal disease",test:"This one cannot be done down a phone line. He needs to be seen now.",harm:"Advised paracetamol and a GP appointment tomorrow. He did not make it to tomorrow.",
+  flip:"Telehealth is excellent for the right consult and dangerous for the wrong one. Nothing about it changes which presentations need hands, eyes and observations.",src:["Hollander JE, Carr BG. N Engl J Med 2020","https://pubmed.ncbi.nlm.nih.gov/32160451/"],
+  tip:"Fever, headache and a new rash is a face-to-face assessment tonight. Know which consults your medium cannot do.",work:"Send him to be seen in person now"},
+ {n:"Oskar",a:47,g:"m",tone:"#F0C9A6",hair:"#6A4A2A",job:"Last patient, 5:40pm Friday",say:"\"Sore throat, but it's got worse fast. Hurts to swallow my own spit.\"",conf:9,fit:["fatigue","rush","closure","overconf"],
+  dx:"Epiglottitis",test:"Look at how he is sitting and whether he can swallow. Do not put a tongue depressor in. Call for help.",harm:"Given a script for penicillin at 5:48. Arrested in his car.",
+  flip:"Antibiotic prescribing for respiratory infections rises steadily across a clinic session, highest at the end. Decision fatigue is measurable, and it is worst when you most want to go home.",src:["Linder JA et al. JAMA Intern Med 2014","https://pubmed.ncbi.nlm.nih.gov/25286067/"],
+  tip:"Drooling and a muffled voice with a sore throat is an airway, not a throat. The last patient of the day is the one to slow down for.",work:"Assess the airway and call for help"},
+ {n:"Pria",a:33,g:"f",tone:"#B8805A",hair:"#120D0D",job:"Brings printouts and a symptom diary",say:"\"I've tracked it. Dizzy standing, craving salt, and my skin's gone darker. I think it's adrenal.\"",conf:10,fit:["expert","visceral","psych","confirm"],
+  dx:"Addison’s disease",test:"Lying and standing blood pressure, sodium and potassium, and a morning cortisol.",harm:"The folder was the problem, apparently. She was admitted in adrenal crisis after a stomach bug.",
+  flip:"Patients who research their own symptoms are often right, and are more likely to be labelled difficult for it. The diary is data you did not have to collect.",src:["Schmidt HG et al. BMJ Qual Saf 2017","https://doi.org/10.1136/bmjqs-2015-004109"],
+  tip:"Postural dizziness, salt craving and pigmentation is Addison’s until the cortisol says otherwise. Read the diary.",work:"Check postural BP, electrolytes and cortisol"},
+ {n:"Wendell",a:69,g:"m",tone:"#6E4A32",hair:"#D8D8D8",job:"Six visits this year",say:"\"Back again. The back pain's different now, and my legs feel funny.\"",conf:9,fit:["class","anchor","closure","momentum"],
+  dx:"Myeloma with spinal cord compression",test:"A neurological examination, calcium and a blood count, and urgent MRI of the spine.",harm:"‘Chronic back pain, as before.’ He lost the use of his legs by the weekend.",
+  flip:"A frequent attender who returns with something different is giving you new information, not repeating old behaviour. Anchoring on the record is the commonest route to a missed cord compression.",src:["Croskerry P. Acad Med 2003","https://doi.org/10.1097/00001888-200308000-00003"],
+  tip:"Back pain with new leg symptoms is cord compression until an MRI says otherwise. Frequent attenders get cancer too.",work:"Examine the legs and arrange urgent MRI"},
+ {n:"Sam",a:16,g:"f",tone:"#EFD0B2",hair:"#2A1E14",job:"Year 11, mum in the room",say:"Glancing at her mother: \"Just period pain. It's fine. Can I go?\"",conf:8,fit:["rush","interrupt","closure","age"],
+  dx:"Pelvic inflammatory disease",test:"Time alone with her, then a proper history, examination and swabs.",harm:"Nobody asked her alone. She was back in a year with tubal damage.",
+  flip:"Adolescents are markedly more willing to disclose sensitive information and to seek care when confidentiality is assured. Without it, they say what the room allows.",src:["Ford CA et al. JAMA 1997","https://pubmed.ncbi.nlm.nih.gov/9307357/"],
+  tip:"Offer every teenager part of the consult alone, routinely, so it is never a signal that something is wrong.",work:"Ask for time alone with her"},
+ {n:"Tane",a:41,g:"m",tone:"#A86B48",hair:"#141010",job:"FIFO worker, flew in yesterday",say:"\"Left calf's swollen and sore. Probably just the boots and the flight.\"",conf:9,fit:["occupation","closure","cost","confirm"],
+  dx:"Deep vein thrombosis with early pulmonary embolism",test:"Measure both calves, do a Wells score, and arrange a D-dimer or ultrasound today.",harm:"‘Muscular, from the flight.’ He was breathless on the flight back out.",
+  flip:"Long-haul travel roughly doubles the risk of venous thrombosis, and the risk persists for weeks afterwards. The flight is a reason to think of it, not to dismiss it.",src:["Chandra D et al. Ann Intern Med 2009","https://pubmed.ncbi.nlm.nih.gov/19581635/"],
+  tip:"A swollen painful calf after a long flight is a clot to exclude, not a cause to accept.",work:"Measure both calves and arrange a scan today"}
 ];
 // The deck: each card is a bias with a harm. p = confidence drained, ang = upset added, min = minutes saved
 var D=[
@@ -397,7 +461,7 @@ function goodFor(p,r){
   {t:esc(p.work)+", and say exactly when to come back.",r:"\u201cOK. I know what to watch for.\u201d"}
  ][r];
 }
-var PTS=[20,15,10,6,3,0]; // six options a round; the most damaging available is always worth 20
+var PTS=[20,12,6,0]; // four options a round; the most damaging available is always worth 20
 function dayNum(d){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)}
 function sydNow(){var q=new URLSearchParams(location.search).get("date");
  if(/^\d{4}-\d{2}-\d{2}$/.test(q||"")){var a=q.split("-").map(Number),dt=new Date(a[0],a[1]-1,a[2]);if(dt<=new Date())return dt}
@@ -418,14 +482,14 @@ function round(){
  var fit=shuffle(R[r].filter(function(c){return p.fit.indexOf(c.b)>=0}));
  var gen=shuffle(R[r].filter(function(c){return p.fit.indexOf(c.b)<0&&GEN[c.b]}));
  var rest=shuffle(R[r].filter(function(c){return p.fit.indexOf(c.b)<0&&!GEN[c.b]}));
- var pool=fit.slice(0,3).concat(gen,rest),bad=[],used={};
- pool.forEach(function(c){if(bad.length<5&&!used[c.b]){used[c.b]=1;bad.push(c)}});
- // At least two of the five are hidden, so every round holds something that reads as reasonable.
- if(bad.filter(function(c){return c.hid}).length<2){
-  pool.filter(function(c){return c.hid&&!used[c.b]}).slice(0,2).forEach(function(c){
-   for(var q=bad.length-1;q>=0;q--){if(!bad[q].hid){used[c.b]=1;bad[q]=c;break}}});
+ var pool=fit.slice(0,2).concat(gen,rest),bad=[],used={};
+ pool.forEach(function(c){if(bad.length<3&&!used[c.b]){used[c.b]=1;bad.push(c)}});
+ // At least one of the three is hidden, so every round holds something that reads as reasonable.
+ if(!bad.filter(function(c){return c.hid}).length){
+  var h=pool.filter(function(c){return c.hid&&!used[c.b]})[0];
+  if(h)for(var q=bad.length-1;q>=0;q--){if(!bad[q].hid){bad[q]=h;break}}
  }
- bad=bad.slice(0,5).sort(function(a,b){return b.w-a.w});
+ bad=bad.slice(0,3).sort(function(a,b){return b.w-a.w});
  bad.forEach(function(c,ix){bad[ix]={b:c.b,t:c.t,r:c.r,hid:c.hid,pts:PTS[ix]}});
  var g=goodFor(p,r);g={good:1,t:g.t,r:g.r,pts:0};
  S.opts=shuffle(bad.concat([g]));
@@ -468,7 +532,11 @@ function end(){
  try{localStorage.setItem("mw-gaslitis-"+dstr,JSON.stringify({done:1,score:s}))}catch(e){}
  window.scrollTo({top:app.getBoundingClientRect().top+window.scrollY-70,behavior:"smooth"});
 }
-(function(){var g=document.getElementById("bguide");if(g)g.innerHTML=Object.keys(B).map(function(x){return "<p><b>"+B[x].n+":</b> "+esc(B[x].d)+" <i>"+esc(B[x].fix)+"</i></p>"}).join("")})();
+(function(){var g=document.getElementById("bguide");if(!g)return;
+ // Three groups, in the order they are declared above: identity and social, thinking shortcuts, system and process.
+ var k=Object.keys(B),grp=[["Identity and social",k.slice(0,12)],["Thinking shortcuts",k.slice(12,24)],["System and process",k.slice(24)]];
+ g.innerHTML=grp.map(function(G){return "<h4>"+G[0]+" ("+G[1].length+")</h4>"+G[1].map(function(x){
+  return "<p><b>"+B[x].n+":</b> "+esc(B[x].d)+" <i>"+esc(B[x].fix)+"</i></p>"}).join("")}).join("")})();
 window.LB_start=function(){if(S.i<0)start()};
 })();
 
