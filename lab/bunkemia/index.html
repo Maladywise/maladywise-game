@@ -7,10 +7,10 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Bunkemia: Myth or Medicine? | Malady Wise</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="Malady Wise"><meta property="og:url" content="https://maladywise.com/lab/bunkemia/">
-<meta property="og:title" content="Bunkemia: Myth or Medicine? | Malady Wise"><meta property="og:description" content="One clinical claim a day, ten seconds to call it: myth or medicine? A Malady Wise Labs game, judged on the trial evidence.">
+<meta property="og:title" content="Bunkemia: Myth or Medicine? | Malady Wise"><meta property="og:description" content="Five clinical claims, ten seconds each: myth or medicine? A Malady Wise Labs beta game, judged on the trial evidence.">
 <meta property="og:image" content="https://maladywise.com/assets/og/bunkemia.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://maladywise.com/assets/og/bunkemia.png?v=1">
-<meta name="description" content="One clinical claim a day, ten seconds to call it: myth or medicine? A Malady Wise Labs game, judged on the trial evidence.">
+<meta name="description" content="Five clinical claims, ten seconds each: myth or medicine? A Malady Wise Labs beta game, judged on the trial evidence.">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
@@ -28,7 +28,7 @@
 <style>:root{--mg-a:#3E5C76;--mg-b:#22384D;--mg-hi:#FFE08A}
 #lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 @media (prefers-color-scheme:dark){#lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
-}
+{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}}
 #lb-game .back a{color:var(--muted)}
 #lb-game .lbar{display:flex;justify-content:space-between;align-items:center;margin:0 0 10px;font-size:14px;font-weight:600}
 #lb-game .dots{display:flex;gap:6px}
@@ -74,7 +74,14 @@
 #lb-game .bk-pastb span{display:block;font:700 12px var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 #lb-game .how{font-size:14px;color:var(--muted);line-height:1.5;margin:18px 0 0}
 @media (prefers-reduced-motion:reduce){#lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
+{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 #lb-game .timer i{transition:none}}
+#lb-game .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}
+#lb-game .lb-vote b{display:block;font-size:16px}
+#lb-game .lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}
+#lb-game .lb-vote div{display:flex;gap:8px;justify-content:center}
+#lb-game .lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}
+#lb-game .lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}
 .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}</style>
 <script defer src="/assets/games.js?v=144"></script>
 <script defer src="/assets/shell.js?v=430"></script>
@@ -82,12 +89,11 @@
 </head>
 <body>
 <main class="wrap mg-page">
-  <p class="mw-archived">🧪 <b>Labs.</b> Not part of the daily run, and it won’t touch your streak. Plays any time. <a href="/labs/">More Labs games ›</a> <a href="/">Today’s games ›</a></p>
   <section class="mg-intro" id="lb-intro">
     <img class="mg-masc" src="/assets/mascots/bunkemia.svg" alt="Ivo the sceptical owl, who wants to see the evidence" width="104" height="104">
     <p class="mg-kick">🧪 Labs beta · Myth or medicine?</p>
     <h1>Bunkemia</h1>
-    <p class="mg-lede">One clinical claim a day. Ten seconds. True or bunk? Every answer shows the trial evidence, and you can keep going with more claims after.</p>
+    <p class="mg-lede">Five clinical claims. Ten seconds each. True or bunk? Every answer shows the trial evidence.</p>
     <button class="big" type="button" id="lb-play">Start</button>
     <p class="mg-small"><i>Ivo trusts randomised trials, not vibes.</i></p>
   </section>
@@ -95,14 +101,18 @@
 <div id="app"></div>
 <p class="how"><b>How to play:</b> tap <b>True</b> or <b>False</b> before the bar runs out. Each answer shows the evidence and a source. Each round has a historical claim, an interaction or herbal claim, a viral claim, a piece of clinical dogma and a wildcard. Education only, not clinical guidance for an individual patient.</p>
 </div>
-
   </section>
   <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span><div><button type="button" data-v="up" aria-label="Thumbs up">👍 Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">👎 Not for me</button></div></section>
   <p class="mg-foot"><a href="/">&larr; Back to the puzzles</a> · <a href="/contact/">Send feedback</a></p>
-  <footer class="site"><p class="ft-base"><span class="ft-note">A Labs beta teaching game. Education only, not advice for an individual patient.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>
+  <footer class="site">
+<!-- static-nav --><nav class="static-nav" aria-label="Site sections"><a href="/medical-games/">Puzzles</a> <a href="/conditions/" class="sn-med">Conditions</a> <a href="/medicines/" class="sn-med">Medicines</a> <a href="/blood-tests/" class="sn-med">Blood tests</a> <a href="/exercises/" class="sn-med">Exercises</a> <a href="/tools/" class="sn-med">Tools</a> <a href="/quizzes/">Quizzes</a> <a href="/specialists/" class="sn-med">Specialists</a> <a href="/days/">Health days</a></nav><!-- /static-nav -->
+<p class="ft-base"><span class="ft-note">A Labs beta teaching game. Education only, not advice for an individual patient.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>
 </main>
 <script defer src="/assets/boot.js?v=1" data-mw="page"></script>
 <script>
+document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();g.scrollIntoView({behavior:"smooth",block:"start"});};
+(function(){var k="mw-labvote-bunkemia",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
+
 document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();g.scrollIntoView({behavior:"smooth",block:"start"});};
 (function(){var k="mw-labvote-bunkemia",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
 

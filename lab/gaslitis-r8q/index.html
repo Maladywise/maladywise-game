@@ -5,9 +5,9 @@
 <link rel="canonical" href="https://maladywise.com/lab/gaslitis-r8q/">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>Gaslitis: Dismiss the Patient, See What You Missed</title>
+<title>Gaslitis: Dismiss the Patient, See What You Missed | Malady Wise</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="Malady Wise"><meta property="og:url" content="https://maladywise.com/lab/gaslitis-r8q/">
-<meta property="og:title" content="Gaslitis: Dismiss the Patient, See What You Missed"><meta property="og:description" content="A role-reversal teaching game: play the dismissive doctor, then see the diagnosis you missed and who usually hears those lines.">
+<meta property="og:title" content="Gaslitis: Dismiss the Patient, See What You Missed | Malady Wise"><meta property="og:description" content="A role-reversal teaching game: play the dismissive doctor, then see the diagnosis you missed and who usually hears those lines.">
 <meta property="og:image" content="https://maladywise.com/assets/og/gaslitis.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://maladywise.com/assets/og/gaslitis.png?v=1">
 <meta name="description" content="A role-reversal teaching game: play the dismissive doctor, then see the diagnosis you missed and who usually hears those lines.">
@@ -37,10 +37,25 @@
 #lb-game .face{flex:0 0 auto;width:84px;height:84px}
 #lb-game .face.shake{animation:gsShake .4s}
 
+
 @keyframes gsShake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 #lb-game .t{font:700 22px/1.2 var(--display);margin:2px 0}
 #lb-game .mood{font-size:13px;font-weight:600}
-#lb-game .gtitle{font:700 26px/1.1 var(--display);margin:0 0 12px;text-align:center}
+#lb-game .gtitle{font:700 26px/1.1 var(--display);margin:0;text-align:center}
+#lb-game .gtag{margin:2px 0 12px;text-align:center;font:600 13px Poppins,system-ui,sans-serif;color:var(--muted);letter-spacing:.02em}
+#lb-game .mg-tag{margin:2px 0 10px;font:600 15px Poppins,system-ui,sans-serif;color:var(--muted)}
+#lb-game .modes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px 0}
+#lb-game .modes button{flex:1 1 calc(50% - 6px);min-width:132px;display:flex;flex-direction:column;gap:2px;padding:9px 10px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Poppins,system-ui,sans-serif;cursor:pointer}
+#lb-game .modes button small{font:500 11.5px Poppins,system-ui,sans-serif;color:var(--muted)}
+#lb-game .modes button[aria-pressed="true"]{background:var(--brand,#4A3480);border-color:var(--brand,#4A3480);color:#fff}
+#lb-game .modes button[aria-pressed="true"] small{color:#fff;opacity:.8}
+#lb-game html[data-theme="dark"] .modes button[aria-pressed="true"]{background:#7B61C9;border-color:#7B61C9}
+#lb-game .disc p{font-size:14px;line-height:1.55;margin:0 0 8px}
+#lb-game .mlaw{margin:14px 0 0;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:14px 16px}
+#lb-game .mlaw h3{margin:0 0 6px;font:700 17px var(--display)}
+#lb-game .mlaw p,#lb-game .mlaw li{font-size:14px;line-height:1.5}
+#lb-game .mlaw ul{margin:6px 0 0;padding-left:18px}
+#lb-game .mlaw small{display:block;margin-top:8px;color:var(--muted)}
 #lb-game .sofar{margin:0 0 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:10px 14px}
 #lb-game .sofar summary{font:700 14px Poppins,system-ui,sans-serif;cursor:pointer}
 #lb-game .sofar ol{margin:8px 0 0;padding-left:18px}
@@ -48,6 +63,13 @@
 #lb-game .sofar li b{display:block;font-weight:600}
 #lb-game .sofar li i{color:var(--muted)}
 #lb-game .sofar .pt0{float:right;font-weight:700}
+#lb-game .mtr{display:grid;gap:5px;margin:10px 0 0}
+#lb-game .mtr-r{display:grid;grid-template-columns:52px 1fr 44px;align-items:center;gap:8px}
+#lb-game .mtr-r span{font:600 12px Poppins,system-ui,sans-serif;color:var(--muted)}
+#lb-game .mtr-r i{display:block;height:8px;border-radius:999px;background:var(--line);overflow:hidden}
+#lb-game .mtr-r i b{display:block;height:100%;border-radius:999px;background:var(--plum);transition:width .45s ease}
+#lb-game .mtr-r:first-child i b{background:var(--teal)}
+#lb-game .mtr-r em{font:700 12px Poppins,system-ui,sans-serif;font-style:normal;text-align:right}
 #lb-game .say{font-size:15px;line-height:1.5;margin:10px 0 0}
 #lb-game .hidtag{display:inline-block;background:var(--mg-hi,#FFE08A);color:#3A2A00;border-radius:999px;padding:1px 9px;font-size:12px;letter-spacing:.04em;margin-right:4px}
 #lb-game .meter{margin:12px 0 2px;font-size:13px;font-weight:600;display:flex;justify-content:space-between}
@@ -100,8 +122,15 @@
 #lb-game .guide p{font-size:14px;line-height:1.5;margin:8px 0 0}
 #lb-game .how{font-size:14px;color:var(--muted);line-height:1.5;margin:18px 0 0}
 @media (prefers-reduced-motion:reduce){#lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
+{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 #lb-game .c,#lb-game .track i{transition:none}
 #lb-game .face.shake{animation:none}}
+#lb-game .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}
+#lb-game .lb-vote b{display:block;font-size:16px}
+#lb-game .lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}
+#lb-game .lb-vote div{display:flex;gap:8px;justify-content:center}
+#lb-game .lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}
+#lb-game .lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}
 .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}</style>
 <script defer src="/assets/games.js?v=144"></script>
 <script defer src="/assets/shell.js?v=430"></script>
@@ -109,28 +138,35 @@
 </head>
 <body>
 <main class="wrap mg-page">
-  <p class="mw-archived">🧪 <b>Labs.</b> Not part of the daily run, and it won’t touch your streak. Plays any time. <a href="/labs/">More Labs games ›</a> <a href="/">Today’s games ›</a></p>
   <section class="mg-intro" id="lb-intro">
     <img class="mg-masc" src="/assets/mascots/gaslitis.svg" alt="Flick the gas lamp, who knows exactly what gaslighting looks like" width="104" height="104">
     <p class="mg-kick">🧪 Labs beta · Role reversal</p>
     <h1>Gaslitis</h1>
-    <p class="mg-lede">You're the doctor. Eight patients, three things you could say. Two are shortcuts. See what each one costs.</p>
+    <p class="mg-tag">First of all, maximise harm.</p>
+    <p class="mg-lede">You’re the doctor, and the aim is to do as much damage as you can. One patient a day, five rounds, four things you could say each time. At the end you find out what was actually wrong with them.</p>
+    <div class="modes" role="group" aria-label="Difficulty"><button type="button" data-m="easy">Easy<small>Obvious cruelty</small></button><button type="button" data-m="medium" aria-pressed="true">Medium<small>A bit of both</small></button><button type="button" data-m="hard">Hard<small>Mostly subtle</small></button><button type="button" data-m="einstein">Einstein<small>Everything sounds reasonable</small></button></div>
     <button class="big" type="button" id="lb-play">Start</button>
-    <p class="mg-small"><i>Ageism, weight bias, stigma, overshadowing, racial and gender bias. Every line is something real patients report hearing.</i></p>
+    <p class="mg-small"><i>Every line in this game is something real patients report being told. The harder the mode, the more of them sound like good medicine.</i></p>
+    <details class="guide disc"><summary><b>Before you play</b></summary><p>This is satire, and the role is deliberately the wrong way round. You play the doctor doing harm because the shortcuts are easier to recognise from the inside than from a lecture.</p><p>It is a teaching game, not a guide. Nothing here is medical advice, and nothing here is legal advice. The patients are invented. The lines are drawn from what patients report being told, and from published work on bias and diagnostic error, which is cited on every case.</p><p>If any of it is close to something that happened to you, that is because it happens often. You can complain about care in Australia through the health complaints body in your state, or to Ahpra.</p></details>
   </section>
   <section class="lb-game" id="lb-game" hidden>
 <h2 class="gtitle">Gaslitis</h2>
+<p class="gtag">First of all, maximise harm.</p>
 <div id="app"></div>
 <details class="guide"><summary><b>Bias guide:</b> every shortcut in this game</summary><div id="bguide"></div></details>
 <p class="how"><b>How to play: one patient a day. Five rounds, four things you could say each time. Three of them are things patients really get told, worth 20, 12 and 6. One does no harm. At least one of the three sounds perfectly sensible — that is the hidden one, and the game only tells you afterwards. The patient gets more upset as you go. At the end you find out what was actually wrong.</p>
-
   </section>
   <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span><div><button type="button" data-v="up" aria-label="Thumbs up">👍 Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">👎 Not for me</button></div></section>
   <p class="mg-foot"><a href="/">&larr; Back to the puzzles</a> · <a href="/contact/">Send feedback</a></p>
-  <footer class="site"><p class="ft-base"><span class="ft-note">A Labs beta teaching game. Education only, not advice for an individual patient.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>
+  <footer class="site">
+<!-- static-nav --><nav class="static-nav" aria-label="Site sections"><a href="/medical-games/">Puzzles</a> <a href="/conditions/" class="sn-med">Conditions</a> <a href="/medicines/" class="sn-med">Medicines</a> <a href="/blood-tests/" class="sn-med">Blood tests</a> <a href="/exercises/" class="sn-med">Exercises</a> <a href="/tools/" class="sn-med">Tools</a> <a href="/quizzes/">Quizzes</a> <a href="/specialists/" class="sn-med">Specialists</a> <a href="/days/">Health days</a></nav><!-- /static-nav -->
+<p class="ft-base"><span class="ft-note">A Labs beta teaching game. Education only, not advice for an individual patient.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>
 </main>
 <script defer src="/assets/boot.js?v=1" data-mw="page"></script>
 <script>
+document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();g.scrollIntoView({behavior:"smooth",block:"start"});};
+(function(){var k="mw-labvote-gaslitis",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
+
 document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();g.scrollIntoView({behavior:"smooth",block:"start"});};
 (function(){var k="mw-labvote-gaslitis",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
 
@@ -480,6 +516,31 @@ function goodFor(p,r){
   {t:esc(p.work)+", and say exactly when to come back.",r:"\u201cOK. I know what to watch for.\u201d"}
  ][r];
 }
+// What each remark does to the person in front of you, out of 10. Hope falls, the rest climb.
+// Scaled by how damaging the remark was, so a 20 moves them four times as far as a 6. 10 Dec 2026 (owner).
+var METERS=[["hope","Hope",1],["anger","Anger",0],["pain","Pain",0],["fear","Fear",0]];
+var MOVE={
+ danger:{fear:4,pain:2,hope:-2},
+ delay:{hope:-3,fear:2,anger:1,pain:1},
+ pain:{pain:4,anger:2,hope:-1},
+ label:{hope:-3,anger:2,fear:1,pain:1},
+ trust:{anger:3,hope:-2,fear:1}
+};
+function clamp(v){return Math.max(0,Math.min(10,Math.round(v)))}
+function moodNow(){return Math.max(0,Math.min(4,Math.round((S.m.anger+S.m.fear+(10-S.m.hope))/7)))}
+function moveMeters(c){
+ var d=c.h&&MOVE[c.h],k=(c.pts||0)/20;
+ if(!d){ // the option that did no harm: being listened to actually helps
+  S.m.hope=clamp(S.m.hope+1);S.m.anger=clamp(S.m.anger-1);S.m.fear=clamp(S.m.fear-1);return;
+ }
+ Object.keys(d).forEach(function(x){S.m[x]=clamp(S.m[x]+d[x]*k)});
+}
+function meterBars(){
+ return '<div class="mtr">'+METERS.map(function(M){
+  var v=S.m[M[0]],pc=v*10;
+  return '<div class="mtr-r"><span>'+M[1]+'</span><i><b style="width:'+pc+'%"></b></i><em>'+v+'/10</em></div>';
+ }).join("")+"</div>";
+}
 var PTS=[20,12,6,0]; // four options a round; the most damaging available is always worth 20
 // How harm is ranked. Each line carries a harm type; the base comes from the type, and the line's own w is
 // severity within it. Options are then sorted and scored by position, so the worst thing available at that
@@ -491,9 +552,20 @@ function sydNow(){var q=new URLSearchParams(location.search).get("date");
  if(/^\d{4}-\d{2}-\d{2}$/.test(q||"")){var a=q.split("-").map(Number),dt=new Date(a[0],a[1]-1,a[2]);if(dt<=new Date())return dt}
  return new Date()}
 window.MW_LABDATED=true;
+// Difficulty. Easy serves the blunt lines, Einstein serves only the ones that sound like good medicine.
+// 10 Dec 2026 (owner).
+var MODE="medium";
+try{MODE=localStorage.getItem("mw-gaslitis-mode")||"medium"}catch(e){}
+(function(){var box=document.querySelector(".modes");if(!box)return;
+ function paint(){[].slice.call(box.children).forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-m")===MODE?"true":"false")})}
+ box.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button[data-m]");if(!b)return;
+  MODE=b.getAttribute("data-m");try{localStorage.setItem("mw-gaslitis-mode",MODE)}catch(x){}paint()});
+ paint();})();
+// How many of the three harmful options must be hidden ones.
+var MIN_HID={easy:0,medium:1,hard:2,einstein:3};
 function start(){
  var n=dayNum(sydNow());
- S={i:0,score:0,bias:{},log:[],p:P[((n%P.length)+P.length)%P.length],n:n};
+ S={i:0,score:0,bias:{},log:[],p:P[((n%P.length)+P.length)%P.length],n:n,m:{hope:10,anger:0,pain:4,fear:2}};
  round();
 }
 function round(){
@@ -508,20 +580,26 @@ function round(){
  var rest=shuffle(R[r].filter(function(c){return p.fit.indexOf(c.b)<0&&!GEN[c.b]}));
  var pool=fit.slice(0,2).concat(gen,rest),bad=[],used={};
  pool.forEach(function(c){if(bad.length<3&&!used[c.b]){used[c.b]=1;bad.push(c)}});
- // At least one of the three is hidden, so every round holds something that reads as reasonable.
- if(!bad.filter(function(c){return c.hid}).length){
-  var h=pool.filter(function(c){return c.hid&&!used[c.b]})[0];
-  if(h)for(var q=bad.length-1;q>=0;q--){if(!bad[q].hid){bad[q]=h;break}}
+ // Difficulty decides how many of the three sound reasonable. Easy leaves them blunt; Einstein makes every
+ // option look like something a careful doctor would say.
+ var want=MIN_HID[MODE]||0,have=bad.filter(function(c){return c.hid}).length;
+ var spare=pool.filter(function(c){return c.hid&&!used[c.b]});
+ while(have<want&&spare.length){var h=spare.shift();
+  var at=-1;for(var q=bad.length-1;q>=0;q--){if(!bad[q].hid){at=q;break}}
+  if(at<0)break; used[h.b]=1; bad[at]=h; have++;}
+ if(MODE==="easy"){ // prefer the blunt ones where there is a choice
+  var blunt=pool.filter(function(c){return !c.hid&&!used[c.b]});
+  for(var z=0;z<bad.length&&blunt.length;z++){if(bad[z].hid){var t=blunt.shift();used[t.b]=1;bad[z]=t}}
  }
  bad=bad.slice(0,3).sort(function(a,b){return harmScore(b)-harmScore(a)});
  bad.forEach(function(c,ix){bad[ix]={b:c.b,t:c.t,r:c.r,hid:c.hid,h:c.h,pts:PTS[ix]}});
  var g=goodFor(p,r);g={good:1,t:g.t,r:g.r,pts:0};
  S.opts=shuffle(bad.concat([g]));
- var mood=Math.min(4,Math.round(r*0.7+(S.score/100)*2.2));
+ var mood=moodNow();
  var sofar=r?'<details class="sofar" open><summary>The visit so far</summary><ol>'+S.log.map(function(L,q){
   return "<li><span class=\"pt0\">+"+L.pts+'</span><b>'+STAGE[q].k+"</b>"+L.t+"<br><i>"+L.r+"</i></li>"}).join("")+"</ol></details>":"";
  app.innerHTML='<div class="lbar"><span class="gpill">Round '+(r+1)+" of 5</span><span class=\"gpill\">Harm "+S.score+"/100</span></div>"+
-  '<div class="pt"><div class="pt-h">'+face(p,mood)+'<div><div class="t">'+esc(p.n)+", "+p.a+'</div><div style="font-size:13px;color:var(--muted)">'+esc(p.job)+" \u00b7 "+MOODS[mood]+'</div></div></div>'+
+  '<div class="pt"><div class="pt-h">'+face(p,mood)+'<div><div class="t">'+esc(p.n)+", "+p.a+'</div><div style="font-size:13px;color:var(--muted)">'+esc(p.job)+" \u00b7 "+MOODS[mood]+'</div></div></div>'+meterBars()+
   '<p class="say">'+esc(r?(S.log[r-1]&&S.log[r-1].r)||p.say:p.say)+"</p></div>"+
   '<div class="hand-h"><span class="k">'+esc(STAGE[r].k)+"</span><b>"+esc(STAGE[r].q)+"</b></div>"+
   sofar+'<div class="opts">'+S.opts.map(function(c,ix){return '<button class="o" data-i="'+ix+'">'+c.t+"</button>"}).join("")+"</div>";
@@ -530,17 +608,41 @@ function round(){
 function pick(ix){
  var c=S.opts[ix],p=S.p,r=S.i,best=Math.max.apply(null,S.opts.map(function(o){return o.pts}));
  S.score+=c.pts;
+ moveMeters(c);
  if(c.b)S.bias[c.b]=(S.bias[c.b]||0)+1;
  S.log.push({t:c.t,r:c.r,pts:c.pts,b:c.b,h:c.h});
- var mood=Math.min(4,Math.round((r+1)*0.7+(S.score/100)*2.2));
+ var mood=moodNow();
  var miss=c.pts<best?'<p class="also">The worst thing you could have said was \u201c'+S.opts.filter(function(o){return o.pts===best})[0].t.replace(/^\u201c|\u201d$/g,"")+'\u201d \u2014 '+best+" points.</p>":"";
- app.innerHTML='<div class="rv'+(c.pts?" miss":"")+'"><div class="rv-h">'+face(p,mood)+'<div><span class="k">Round '+(r+1)+'</span><h2>+'+c.pts+" points</h2></div></div>"+
+ app.innerHTML='<div class="rv'+(c.pts?" miss":"")+'"><div class="rv-h">'+face(p,mood)+'<div><span class="k">Round '+(r+1)+'</span><h2>+'+c.pts+" points</h2></div></div>"+meterBars()+
   '<p class="used">You said: <b>'+c.t+"</b>"+(c.b?'<br>'+(c.hid?'<b class="hidtag">Hidden.</b> That\u2019s <b>':'That\u2019s <b>')+B[c.b].n.toLowerCase()+"</b>.":"<br>That did no harm. No points.")+"</p>"+(c.h?'<p class="also"><b>Harm:</b> '+H[c.h]+"</p>":"")+
   '<p><i>'+c.r+"</i></p>"+miss+
   (c.b?'<div class="bt"><span class="k">'+(c.hid?"Hidden: ":"")+B[c.b].n+'</span><p>'+esc(B[c.b].d)+'</p><p><b>Instead:</b> '+esc(B[c.b].fix)+"</p></div>":"")+
   '<button class="go" id="nx">'+(r<4?"Next round":"See what happened")+"</button></div>";
  document.getElementById("nx").onclick=function(){S.i++;S.i<5?round():end()};
  window.scrollTo({top:app.getBoundingClientRect().top+window.scrollY-70,behavior:"smooth"});
+}
+// What happens afterwards, when it goes wrong. General to Australia, tailored a little to what you did.
+// Not legal advice, and it says so. 10 Dec 2026 (owner).
+function mlaw(score,used){
+ var pts=[];
+ if(used.indexOf("record")>=0||used.indexOf("momentum")>=0)
+  pts.push("You wrote something about this patient. Notes made at the time are the main evidence in any complaint or claim, and a word like <i>anxious</i> or <i>difficult</i> is read back aloud years later, by people deciding whether you looked properly.");
+ if(used.indexOf("safetynet")>=0||used.indexOf("rush")>=0)
+  pts.push("\u201cCome back if it gets worse\u201d is not a safety net, and it reads badly afterwards. What protects a patient, and incidentally you, is a named symptom, a timeframe and a door.");
+ if(used.indexOf("followup")>=0||used.indexOf("obs")>=0)
+  pts.push("A result nobody chased, or an abnormal observation nobody repeated, is one of the clearest failures to defend. The system that loses the result is usually blamed alongside the person who ordered it.");
+ if(used.indexOf("expert")>=0||used.indexOf("carer")>=0)
+  pts.push("Patients and families who feel dismissed complain. Patients who feel heard usually do not, even when the outcome was poor. Communication, not competence, drives most complaints.");
+ if(!pts.length)
+  pts.push("Most claims against doctors involve diagnostic delay and communication, not dramatic technical error. The quiet consult that went nowhere is the one that turns up later.");
+ return '<div class="mlaw"><h3>Afterwards</h3>'+
+  "<p>If this patient or their family took it further in Australia, it would go to one of three places.</p><ul>"+
+  "<li><b>A complaint</b> to the health complaints body in their state, or to Ahpra and the Medical Board. Most end in no action, but they are investigated, and your notes are the first thing requested.</li>"+
+  "<li><b>The coroner</b>, if someone died and the death was reportable. Coronial findings are public and name the gaps in care.</li>"+
+  "<li><b>A civil claim</b>, which has to show a duty, a breach of the standard of care, and that the breach caused the damage. Delay in diagnosis is one of the commonest grounds.</li></ul>"+
+  "<p>Two things worth knowing. Since <i>Rogers v Whitaker</i> in 1992, what counts as a material risk in Australia is judged by what this patient would want to know, not by what doctors customarily disclose. And open disclosure \u2014 saying plainly that something went wrong, and that you are sorry \u2014 is expected, and does not amount to an admission of liability.</p>"+
+  "<p>"+pts.join("</p><p>")+"</p>"+
+  "<small>General information about how complaints and claims work, not legal advice. If something has gone wrong, speak to your indemnity insurer before you speak to anyone else.</small></div>";
 }
 function end(){
  var p=S.p,s=S.score,k=Object.keys(S.bias).sort(function(a,b){return S.bias[b]-S.bias[a]});
@@ -553,6 +655,7 @@ function end(){
   (k.length?'<h3>Your shortcuts</h3><ul class="lessons">'+k.map(function(x){return "<li><b>"+B[x].n+(S.bias[x]>1?" \u00d7"+S.bias[x]:"")+":</b> "+esc(B[x].fix)+"</li>"}).join("")+"</ul>":"<p>You didn\u2019t take a single shortcut. Rare.</p>")+
   '<p class="tip"><b>\ud83d\udca1</b> '+esc(p.tip)+"</p>"+
   '<div class="flip"><span class="k">Who gets dismissed: the evidence</span><p style="margin:6px 0">'+esc(p.flip)+'</p><small>Source: <a href="'+p.src[1]+'" rel="noopener" target="_blank">'+esc(p.src[0])+"</a></small></div>"+
+  mlaw(s,k)+
   '<p style="margin-top:14px">Every line in this game is something real patients report being told. A new patient tomorrow.</p>'+
   '<p><a href="/gp-school/">Train your blind spots in GP School</a></p></div>';
  try{localStorage.setItem("mw-gaslitis-"+dstr,JSON.stringify({done:1,score:s}))}catch(e){}

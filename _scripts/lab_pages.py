@@ -36,8 +36,18 @@ GAMES = [
       masc="Ivo the sceptical owl, who wants to see the evidence", small="<i>Ivo trusts randomised trials, not vibes.</i>", path="lab/bunkemia/"),
  dict(slug="gaslitis", title="Gaslitis: Dismiss the Patient, See What You Missed", desc="A role-reversal teaching game: play the dismissive doctor, then see the diagnosis you missed and who usually hears those lines.",
       a="#7A2E5C", b="#4A1A38", kick="🧪 Labs beta · Role reversal", h1="Gaslitis",
-      lede="You're the doctor. Eight patients, three things you could say. Two are shortcuts. See what each one costs.",
-      masc="Flick the gas lamp, who knows exactly what gaslighting looks like", small="<i>Ageism, weight bias, stigma, overshadowing, racial and gender bias. Every line is something real patients report hearing.</i>", path="lab/gaslitis-r8q/"),
+      lede="You\u2019re the doctor, and the aim is to do as much damage as you can. One patient a day, five rounds, four things you could say each time. At the end you find out what was actually wrong with them.",
+      tag="First of all, maximise harm.",
+      extra=('<div class="modes" role="group" aria-label="Difficulty">'
+             '<button type="button" data-m="easy">Easy<small>Obvious cruelty</small></button>'
+             '<button type="button" data-m="medium" aria-pressed="true">Medium<small>A bit of both</small></button>'
+             '<button type="button" data-m="hard">Hard<small>Mostly subtle</small></button>'
+             '<button type="button" data-m="einstein">Einstein<small>Everything sounds reasonable</small></button></div>'),
+      after=('<details class="guide disc"><summary><b>Before you play</b></summary>'
+             '<p>This is satire, and the role is deliberately the wrong way round. You play the doctor doing harm because the shortcuts are easier to recognise from the inside than from a lecture.</p>'
+             '<p>It is a teaching game, not a guide. Nothing here is medical advice, and nothing here is legal advice. The patients are invented. The lines are drawn from what patients report being told, and from published work on bias and diagnostic error, which is cited on every case.</p>'
+             '<p>If any of it is close to something that happened to you, that is because it happens often. You can complain about care in Australia through the health complaints body in your state, or to Ahpra.</p></details>'),
+      masc="Flick the gas lamp, who knows exactly what gaslighting looks like", small="<i>Every line in this game is something real patients report being told. The harder the mode, the more of them sound like good medicine.</i>", path="lab/gaslitis-r8q/"),
 ]
 VOTE_CSS = (".lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}"
             ".lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}"
@@ -48,12 +58,19 @@ VOTE_JS = ('(function(){var k="mw-labvote-%s",box=document.getElementById("lb-vo
            'function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}'
            'box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}'
            'if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();\n')
+# 10 Dec 2026 (owner): a full run rebuilt every game from source, which quietly reverted a game whose live page
+# had been edited directly. Pass slugs to rebuild only those: python3 _scripts/lab_pages.py gaslitis
+import sys
+only = [a for a in sys.argv[1:] if not a.startswith("-")]
 for G in GAMES:
+    if only and G["slug"] not in only: continue
     src = open(ROOT + "_scripts/lab_src/" + G["slug"] + ".html", encoding="utf-8").read()
     css = "\n".join(re.findall(r"<style>(.*?)</style>", src, re.S))
     css = scope(css)
     js = "\n".join(re.findall(r"<script>(.*?)</script>", src, re.S))
-    body = re.search(r'(<div id="app"></div>.*?)<script>', src, re.S).group(1)
+    # 10 Dec 2026 (owner): was anchored on <div id="app">, which silently dropped any markup above it
+    # (Gaslitis has its own heading and tagline there). Take everything between the styles and the script.
+    body = src[src.rindex("</style>") + 8:src.index("<script>")].strip()
     h = TPL
     h = re.sub(r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="https://maladywise.com/%s">' % G["path"], h)
     h = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex,nofollow">', h)
@@ -71,8 +88,12 @@ for G in GAMES:
     h = h.replace("</title>\n", "</title>\n" + og, 1)
     main = ('<main class="wrap mg-page">\n  <section class="mg-intro" id="lb-intro">\n'
             '    <img class="mg-masc" src="/assets/mascots/%s.svg" alt="%s" width="104" height="104">\n'
-            '    <p class="mg-kick">%s</p>\n    <h1>%s</h1>\n    <p class="mg-lede">%s</p>\n'
-            '    <button class="big" type="button" id="lb-play">Start</button>\n    <p class="mg-small">%s</p>\n  </section>\n'
+            '    <p class="mg-kick">%s</p>\n    <h1>%s</h1>\n'
+            + ('    <p class="mg-tag">%s</p>\n' % G["tag"] if G.get("tag") else "")
+            + '    <p class="mg-lede">%s</p>\n'
+            + ("    " + G["extra"] + "\n" if G.get("extra") else "")
+            + '    <button class="big" type="button" id="lb-play">Start</button>\n    <p class="mg-small">%s</p>\n'
+            + ("    " + G["after"] + "\n" if G.get("after") else "") + '  </section>\n'
             '  <section class="lb-game" id="lb-game" hidden>\n%s\n  </section>\n'
             '  <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span>'
             '<div><button type="button" data-v="up" aria-label="Thumbs up">\U0001F44D Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">\U0001F44E Not for me</button></div></section>\n'
