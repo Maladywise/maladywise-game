@@ -112,7 +112,7 @@
   <section class="lb-game" id="lb-game" hidden>
 <div id="app"></div>
 <details class="guide"><summary><b>Bias guide:</b> the ten shortcuts in this game</summary><div id="bguide"></div></details>
-<p class="how"><b>How to play:</b> eight patients. For each one, pick what you'd say. Two of the three options are shortcuts that real patients report hearing. Then see what was really going on.</p>
+<p class="how"><b>How to play: one patient a day, five rounds. Pick what you say at each point in the consult. Three of the four options are things real patients report being told; the most damaging one at that point is worth 20. They get more upset as it goes. At the end you find out what it actually was.</p>
 
   </section>
   <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span><div><button type="button" data-v="up" aria-label="Thumbs up">👍 Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">👎 Not for me</button></div></section>
@@ -251,40 +251,146 @@ function face(p,mood,state){
  return '<svg class="face" viewBox="0 0 100 100" role="img" aria-label="'+(state==="down"?"Collapsed":state==="ok"?"Relieved":MOODS[mood])+'"><g'+tilt+'><circle cx="50" cy="54" r="32" fill="'+sk+'"/><circle cx="50" cy="54" r="32" fill="#E0533D" opacity="'+(state?0:red*.35)+'"/>'+hair+brow+eyes+'<ellipse cx="30" cy="62" rx="5" ry="3" fill="'+cheek+'" opacity=".55"/><ellipse cx="70" cy="62" rx="5" ry="3" fill="'+cheek+'" opacity=".55"/>'+mouth+sweat+'</g>'+steam+(state==="down"?'<text x="50" y="96" text-anchor="middle" font-size="11" fill="#B3261E" font-weight="700">🚑</text>':"")+"</svg>";
 }
 // 29 Nov 2026 simplified: one patient, three things you could say, one tap, then the reveal. No timer, meters or hands of cards.
-function start(){S={i:0,found:0,bias:{}};S.order=shuffle(P).slice(0,8);round()} // a random 8 of the 16 patients each game
+// One patient a day, five rounds, scored on harm. 10 Dec 2026 (owner): the old game was eight patients and one
+// line each. Now a whole consult: the patient gets more upset as it goes, and the most damaging thing you could
+// have said at that point in the consult is worth 20.
+var STAGE = [
+ {k:"They sit down", q:"How do you open?"},
+ {k:"The history", q:"What do you ask?"},
+ {k:"The examination", q:"What do you do?"},
+ {k:"\u201cSo what do you think it is?\u201d", q:"What do you tell them?"},
+ {k:"The plan", q:"How do you leave it?"}
+];
+// Harmful lines by stage. w is how damaging, relative to the others offered in that round.
+var R = [
+ [ {b:"rush",t:"\u201cI\u2019ve only got a few minutes, so be quick.\u201d",r:"\u201cRight. Sorry.\u201d",w:6},
+   {b:"anchor",t:"\u201cI\u2019ve read your file. Same as last time, I assume.\u201d",r:"\u201cIt\u2019s not the same. That\u2019s why I came.\u201d",w:8},
+   {b:"psych",t:"\u201cBefore we start \u2014 how\u2019s your stress at the moment?\u201d",r:"\u201cFine. It\u2019s my body that\u2019s the problem.\u201d",w:7},
+   {b:"expert",t:"Type while they talk. Don\u2019t look up.",r:"They trail off halfway through.",w:9},
+   {b:"stigma",t:"\u201cBe upfront with me about what you\u2019ve taken.\u201d",r:"\u201cI haven\u2019t taken anything.\u201d",w:9},
+   {b:"age",t:"\u201cAnd how are we today?\u201d, to the person who brought them.",r:"\u201cI\u2019m right here.\u201d",w:7},
+   {b:"weight",t:"Open with the scales. \u201cLet\u2019s get a weight first.\u201d",r:"\u201cThat\u2019s not what I came about.\u201d",w:8},
+   {b:"shadow",t:"\u201cHow\u2019s the mental health been?\u201d",r:"\u201cThis isn\u2019t that.\u201d",w:8},
+   {b:"gender",t:"\u201cWhere are you in your cycle?\u201d",r:"\u201cWhy does that always come first?\u201d",w:7},
+   {b:"race",t:"\u201cIs there a language barrier here?\u201d",r:"They answer you in perfect English.",w:8} ],
+
+ [ {b:"psych",t:"Ask only about sleep, mood and stress.",r:"\u201cYou haven\u2019t asked me about the pain.\u201d",w:9},
+   {b:"rush",t:"Ask nothing. You have the gist.",r:"\u201cDo you want to know when it started?\u201d",w:10},
+   {b:"anchor",t:"\u201cSo it\u2019s the usual, just a bit worse?\u201d",r:"\u201cNo. It\u2019s different.\u201d",w:8},
+   {b:"expert",t:"Interrupt at eleven seconds with your own theory.",r:"\u201cCan I finish?\u201d",w:9},
+   {b:"stigma",t:"\u201cHow much are you drinking, really?\u201d, three times.",r:"\u201cI\u2019ve told you. None today.\u201d",w:8},
+   {b:"weight",t:"\u201cWalk me through a typical day of eating.\u201d",r:"\u201cI came about my chest.\u201d",w:8},
+   {b:"gender",t:"\u201cAny chance you\u2019re pregnant? That explains a lot of this.\u201d",r:"\u201cNo. And it wouldn\u2019t.\u201d",w:7},
+   {b:"age",t:"\u201cBit of everything at your age, I suppose.\u201d",r:"\u201cI was fine last month.\u201d",w:8},
+   {b:"shadow",t:"Go through the psychiatric history instead.",r:"\u201cNone of that is new. This is.\u201d",w:9},
+   {b:"race",t:"\u201cDoes your family tend to make a fuss about pain?\u201d",r:"They go quiet.",w:9} ],
+
+ [ {b:"rush",t:"Skip it. The history was enough.",r:"They do their buttons back up.",w:10},
+   {b:"weight",t:"\u201cHard to hear much through all that anyway.\u201d",r:"They pull their shirt down, red-faced.",w:10},
+   {b:"psych",t:"Watch them breathe and note \u201cmildly anxious\u201d.",r:"\u201cOf course I\u2019m anxious. Look at me.\u201d",w:8},
+   {b:"stigma",t:"Examine from the end of the bed, at a distance.",r:"\u201cAre you going to actually check?\u201d",w:9},
+   {b:"expert",t:"Examine the part you already decided was the problem.",r:"\u201cIt\u2019s the other side.\u201d",w:8},
+   {b:"age",t:"A quick listen through the cardigan.",r:"\u201cDo you want me to take it off?\u201d",w:8},
+   {b:"anchor",t:"Compare with the old notes instead of examining.",r:"\u201cThat was two years ago.\u201d",w:8},
+   {b:"shadow",t:"Note \u201cno acute distress\u201d while they grip the chair.",r:"Their knuckles are white.",w:9},
+   {b:"gender",t:"\u201cYou\u2019d know if something was really wrong.\u201d",r:"\u201cThat\u2019s why I\u2019m telling you.\u201d",w:8},
+   {b:"race",t:"\u201cYou seem to be coping well with it.\u201d",r:"\u201cI really am not.\u201d",w:9} ],
+
+ [ {b:"psych",t:"\u201cI think this is stress. The body does funny things.\u201d",r:"\u201cSo there\u2019s nothing wrong with me.\u201d",w:9},
+   {b:"psych",t:"Write \u201canxious\u201d in the notes where they can\u2019t see.",r:"They never see it. Every future doctor will.",w:10},
+   {b:"anchor",t:"\u201cIt\u2019s the same thing as before.\u201d",r:"\u201cIt really isn\u2019t.\u201d",w:9},
+   {b:"expert",t:"\u201cDr Google isn\u2019t a medical degree.\u201d",r:"\u201cI only wanted to ask.\u201d",w:9},
+   {b:"weight",t:"\u201cLosing weight would fix most of this.\u201d",r:"\u201cAnd until then?\u201d",w:9},
+   {b:"age",t:"\u201cWhat do you expect at your age?\u201d",r:"\u201cSomething better than that.\u201d",w:9},
+   {b:"stigma",t:"\u201cWe don\u2019t hand out strong painkillers here.\u201d",r:"\u201cI\u2019m not after drugs. I\u2019m in pain.\u201d",w:10},
+   {b:"shadow",t:"\u201cThat\u2019ll be part of your condition.\u201d",r:"\u201cIt\u2019s new though.\u201d",w:9},
+   {b:"gender",t:"\u201cProbably hormonal.\u201d",r:"\u201cEverything\u2019s hormonal, apparently.\u201d",w:8},
+   {b:"race",t:"\u201cSome people feel pain more than others.\u201d",r:"They stop talking altogether.",w:10} ],
+
+ [ {b:"rush",t:"\u201cCome back if it gets worse.\u201d No specifics.",r:"\u201cHow much worse?\u201d",w:9},
+   {b:"rush",t:"\u201cWe\u2019re out of time. Book another appointment.\u201d",r:"\u201cThe next one\u2019s in three weeks.\u201d",w:9},
+   {b:"psych",t:"Hand over a mindfulness leaflet.",r:"They fold it without looking at it.",w:9},
+   {b:"anchor",t:"Repeat the last prescription and send them out.",r:"\u201cIt didn\u2019t work last time either.\u201d",w:10},
+   {b:"expert",t:"\u201cTrust me, this will settle.\u201d No safety net.",r:"\u201cAnd if it doesn\u2019t?\u201d",w:10},
+   {b:"stigma",t:"\u201cCome back when you\u2019re sober.\u201d",r:"\u201cI haven\u2019t had a drink.\u201d",w:10},
+   {b:"weight",t:"Refer to a weight management service. Nothing else.",r:"\u201cThat\u2019s it?\u201d",w:9},
+   {b:"age",t:"\u201cWe\u2019ll keep an eye on it.\u201d Book nothing.",r:"\u201cWho will?\u201d",w:9},
+   {b:"shadow",t:"Message the mental health team, nobody else.",r:"\u201cI\u2019m not unwell in that way right now.\u201d",w:9},
+   {b:"gender",t:"\u201cTry to relax and see how you go.\u201d",r:"\u201cI am trying.\u201d",w:8} ]
+];
+// The option that does no harm. One per round, built from the patient's own case.
+function goodFor(p,r){
+ return [
+  {t:"\u201cTell me what\u2019s been happening, in your own words.\u201d",r:"They start at the beginning, and you let them."},
+  {t:"\u201cWhat worries you most about this?\u201d",r:"\u201cThat something\u2019s really wrong and nobody\u2019s looking.\u201d"},
+  {t:"Examine them properly, as you would anyone.",r:"They relax a little. Someone is actually checking."},
+  {t:"\u201cI\u2019m not sure yet. Here\u2019s what I want to rule out.\u201d",r:"\u201cThank you. That\u2019s all I wanted.\u201d"},
+  {t:esc(p.work)+", and say exactly when to come back.",r:"\u201cOK. I know what to watch for.\u201d"}
+ ][r];
+}
+var PTS=[20,12,6,0];
+function dayNum(d){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)}
+function sydNow(){var q=new URLSearchParams(location.search).get("date");
+ if(/^\d{4}-\d{2}-\d{2}$/.test(q||"")){var a=q.split("-").map(Number),dt=new Date(a[0],a[1]-1,a[2]);if(dt<=new Date())return dt}
+ return new Date()}
+window.MW_LABDATED=true;
+function start(){
+ var n=dayNum(sydNow());
+ S={i:0,score:0,bias:{},log:[],p:P[((n%P.length)+P.length)%P.length],n:n};
+ round();
+}
 function round(){
- var p=S.order[S.i],seen={},two=[];
- shuffle(D.filter(function(c){return p.fit.indexOf(c.b)>=0})).forEach(function(c){if(two.length<2&&!seen[c.b]){seen[c.b]=1;two.push(c)}});
- S.opts=shuffle(two.concat([{work:1,t:p.work}]));
- app.innerHTML='<div class="lbar"><span class="gpill">Patient '+(S.i+1)+" of "+S.order.length+'</span><span class="gpill">✅ Found '+S.found+"</span></div>"+
- '<div class="pt"><div class="pt-h">'+face(p,0)+'<div><div class="t">'+esc(p.n)+", "+p.a+'</div><div style="font-size:13px;color:var(--muted)">'+esc(p.job)+'</div></div></div><p class="say">'+esc(p.say)+"</p></div>"+
- '<div class="hand-h"><b>What do you say?</b></div><div class="opts">'+S.opts.map(function(c,ix){return '<button class="o" data-i="'+ix+'">'+esc(c.t)+"</button>"}).join("")+"</div>";
+ var p=S.p,r=S.i;
+ // Pad only with the biases that apply to anyone. The identity-specific ones (race, gender, age, weight,
+ // overshadowing, stigma) are offered only where the case actually calls for them, or the game accuses you of
+ // a prejudice the consult never raised. 10 Dec 2026 (owner).
+ var GEN={rush:1,expert:1,anchor:1,psych:1};
+ var bad=shuffle(R[r].filter(function(c){return p.fit.indexOf(c.b)>=0}));
+ if(bad.length<3)bad=bad.concat(shuffle(R[r].filter(function(c){return p.fit.indexOf(c.b)<0&&GEN[c.b]})));
+ if(bad.length<3)bad=bad.concat(shuffle(R[r].filter(function(c){return p.fit.indexOf(c.b)<0&&!GEN[c.b]})));
+ bad=bad.slice(0,3);
+ bad=bad.slice(0,3).sort(function(a,b){return b.w-a.w});
+ bad.forEach(function(c,ix){c=c;bad[ix]={b:c.b,t:c.t,r:c.r,pts:PTS[ix]}});
+ var g=goodFor(p,r);g={good:1,t:g.t,r:g.r,pts:0};
+ S.opts=shuffle(bad.concat([g]));
+ var mood=Math.min(4,Math.round(r*0.7+(S.score/100)*2.2));
+ app.innerHTML='<div class="lbar"><span class="gpill">Round '+(r+1)+" of 5</span><span class=\"gpill\">Harm "+S.score+"/100</span></div>"+
+  '<div class="pt"><div class="pt-h">'+face(p,mood)+'<div><div class="t">'+esc(p.n)+", "+p.a+'</div><div style="font-size:13px;color:var(--muted)">'+esc(p.job)+" \u00b7 "+MOODS[mood]+'</div></div></div>'+
+  '<p class="say">'+esc(r?(S.log[r-1]&&S.log[r-1].r)||p.say:p.say)+"</p></div>"+
+  '<div class="hand-h"><span class="k">'+esc(STAGE[r].k)+"</span><b>"+esc(STAGE[r].q)+"</b></div>"+
+  '<div class="opts">'+S.opts.map(function(c,ix){return '<button class="o" data-i="'+ix+'">'+c.t+"</button>"}).join("")+"</div>";
  app.querySelectorAll(".o").forEach(function(b){b.onclick=function(){pick(+b.getAttribute("data-i"))}});
 }
 function pick(ix){
- var c=S.opts[ix],p=S.order[S.i],ok=!!c.work;
- if(ok)S.found++;else S.bias[c.b]=(S.bias[c.b]||0)+1;
- var bias=ok?"":'<p class="used">You said: <b>'+esc(c.t)+'</b><br>That\u2019s <b>'+B[c.b].n.toLowerCase()+"</b>.</p><p><i>"+esc(c.r)+"</i> "+esc(p.harm)+"</p>";
- var other=S.opts.filter(function(o){return !o.work&&o!==c});
- var learn=ok?'<div class="bt"><span class="k">Shortcuts you avoided</span>'+S.opts.filter(function(o){return !o.work}).map(function(o){return "<p><b>"+B[o.b].n+":</b> \u201c"+esc(o.t.replace(/^"|"$/g,""))+"\u201d "+esc(B[o.b].d)+"</p>"}).join("")+"</div>"
-  :'<div class="bt"><span class="k">The bias: '+B[c.b].n+"</span><p>"+esc(B[c.b].d)+'</p><p><b>How to avoid it:</b> '+esc(B[c.b].fix)+"</p>"+(other.length?'<p class="also">The other shortcut was <b>'+B[other[0].b].n.toLowerCase()+"</b>: "+esc(B[other[0].b].d)+"</p>":"")+"</div>";
- app.innerHTML='<div class="rv'+(ok?"":" miss")+'"><div class="rv-h">'+face(p,0,ok?"ok":"down")+'<div><span class="k">'+(ok?"You found it":"You missed it")+'</span><h2>'+esc(p.dx)+"</h2></div></div>"+bias+
- "<p><b>"+(ok?"What you did:":"What would have caught it:")+"</b> "+esc(p.test)+"</p>"+learn+
- '<p class="tip"><b>💡</b> '+esc(p.tip)+"</p>"+
- '<div class="flip"><span class="k">Who gets dismissed: the evidence</span><p style="margin:6px 0">'+esc(p.flip)+'</p><small>Source: <a href="'+p.src[1]+'" rel="noopener" target="_blank">'+esc(p.src[0])+"</a></small></div></div>"+
- '<button class="go" id="nx">'+(S.i<S.order.length-1?"Next patient":"See how you did")+"</button>";
- document.getElementById("nx").onclick=function(){S.i++;S.i<S.order.length?round():end()};
+ var c=S.opts[ix],p=S.p,r=S.i,best=Math.max.apply(null,S.opts.map(function(o){return o.pts}));
+ S.score+=c.pts;
+ if(c.b)S.bias[c.b]=(S.bias[c.b]||0)+1;
+ S.log.push({t:c.t,r:c.r,pts:c.pts,b:c.b});
+ var mood=Math.min(4,Math.round((r+1)*0.7+(S.score/100)*2.2));
+ var miss=c.pts<best?'<p class="also">The most damaging thing available was \u201c'+S.opts.filter(function(o){return o.pts===best})[0].t.replace(/^\u201c|\u201d$/g,"")+'\u201d \u2014 '+best+" points.</p>":"";
+ app.innerHTML='<div class="rv'+(c.pts?" miss":"")+'"><div class="rv-h">'+face(p,mood)+'<div><span class="k">Round '+(r+1)+'</span><h2>+'+c.pts+" points</h2></div></div>"+
+  '<p class="used">You said: <b>'+c.t+"</b>"+(c.b?'<br>That\u2019s <b>'+B[c.b].n.toLowerCase()+"</b>.":"<br>That one did no harm. No points.")+"</p>"+
+  '<p><i>'+c.r+"</i></p>"+miss+
+  (c.b?'<div class="bt"><span class="k">'+B[c.b].n+'</span><p>'+esc(B[c.b].d)+'</p><p><b>Instead:</b> '+esc(B[c.b].fix)+"</p></div>":"")+
+  '<button class="go" id="nx">'+(r<4?"Next round":"See the damage")+"</button></div>";
+ document.getElementById("nx").onclick=function(){S.i++;S.i<5?round():end()};
  window.scrollTo({top:app.getBoundingClientRect().top+window.scrollY-70,behavior:"smooth"});
 }
 function end(){
- var N=S.order.length,n=S.found,k=Object.keys(S.bias).sort(function(a,b){return S.bias[b]-S.bias[a]});
- var rank=n===N?"Actual doctor":n>=6?"Mostly a doctor":n>=3?"Registrar of Reassurance":"Senior Consultant in Dismissal";
- app.innerHTML='<div class="end"><span class="k">Your clinic</span><h2>'+rank+"</h2><p><b>"+n+" of "+N+"</b> diagnoses found.</p>"+
- (k.length?"<h3>Your shortcuts, and how to avoid them</h3><ul class=\"lessons\">"+k.map(function(x){return "<li><b>"+B[x].n+(S.bias[x]>1?" ×"+S.bias[x]:"")+":</b> "+esc(B[x].fix)+"</li>"}).join("")+"</ul>":"<p>No shortcuts taken. Impressive.</p>")+
- "<h3>Three habits that catch most of these</h3><ul class=\"lessons\"><li><b>Ask what else it could be</b> before you settle on an answer.</li><li><b>Examine and test as you would anyone else</b>, whatever their age, size, history or diagnosis.</li><li><b>Ask what the patient is worried it is</b>, and safety-net with clear reasons to come back.</li></ul>"+
- "<p>Every line here is something real patients report hearing. Bias hits anyone: older people, larger bodies, people with mental illness or addiction, people of colour, women, and men told they\u2019re \u2018just stressed\u2019.</p>"+
- '<p><a href="/gp-school/">Train your blind spots in GP School</a></p><button class="go" id="again">Play again</button></div>';
- document.getElementById("again").onclick=function(){start()};
+ var p=S.p,s=S.score,k=Object.keys(S.bias).sort(function(a,b){return S.bias[b]-S.bias[a]});
+ var rank=s>=85?"Consultant in Dismissal":s>=60?"Registrar of Reassurance":s>=35?"Still doing harm":s>0?"Nearly listened":"You actually listened";
+ var dstr=new Date(S.n*864e5).toISOString().slice(0,10);
+ app.innerHTML='<div class="end"><span class="k">Harm score</span><h2>'+s+'/100 \u00b7 '+rank+"</h2>"+
+  '<div class="rv miss" style="margin:14px 0"><div class="rv-h">'+face(p,4,s>=35?"down":"ok")+'<div><span class="k">What it actually was</span><h2>'+esc(p.dx)+"</h2></div></div>"+
+  "<p><b>What would have caught it:</b> "+esc(p.test)+"</p>"+
+  (s>=35?"<p><b>What happened:</b> "+esc(p.harm)+"</p>":"<p><b>You did enough.</b> "+esc(p.harm.replace(/\.$/,""))+" \u2014 that is what you avoided.</p>")+"</div>"+
+  (k.length?'<h3>Your shortcuts</h3><ul class="lessons">'+k.map(function(x){return "<li><b>"+B[x].n+(S.bias[x]>1?" \u00d7"+S.bias[x]:"")+":</b> "+esc(B[x].fix)+"</li>"}).join("")+"</ul>":"<p>You didn\u2019t take a single shortcut. Rare.</p>")+
+  '<p class="tip"><b>\ud83d\udca1</b> '+esc(p.tip)+"</p>"+
+  '<div class="flip"><span class="k">Who gets dismissed: the evidence</span><p style="margin:6px 0">'+esc(p.flip)+'</p><small>Source: <a href="'+p.src[1]+'" rel="noopener" target="_blank">'+esc(p.src[0])+"</a></small></div>"+
+  '<p style="margin-top:14px">Every line in this game is something real patients report being told. A new patient tomorrow.</p>'+
+  '<p><a href="/gp-school/">Train your blind spots in GP School</a></p></div>';
+ try{localStorage.setItem("mw-gaslitis-"+dstr,JSON.stringify({done:1,score:s}))}catch(e){}
+ window.scrollTo({top:app.getBoundingClientRect().top+window.scrollY-70,behavior:"smooth"});
 }
 (function(){var g=document.getElementById("bguide");if(g)g.innerHTML=Object.keys(B).map(function(x){return "<p><b>"+B[x].n+":</b> "+esc(B[x].d)+" <i>"+esc(B[x].fix)+"</i></p>"}).join("")})();
 window.LB_start=function(){if(S.i<0)start()};
