@@ -40,6 +40,14 @@
 @keyframes gsShake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 #lb-game .t{font:700 22px/1.2 var(--display);margin:2px 0}
 #lb-game .mood{font-size:13px;font-weight:600}
+#lb-game .gtitle{font:700 26px/1.1 var(--display);margin:0 0 12px;text-align:center}
+#lb-game .sofar{margin:0 0 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:10px 14px}
+#lb-game .sofar summary{font:700 14px Poppins,system-ui,sans-serif;cursor:pointer}
+#lb-game .sofar ol{margin:8px 0 0;padding-left:18px}
+#lb-game .sofar li{font-size:13.5px;line-height:1.45;margin:0 0 8px}
+#lb-game .sofar li b{display:block;font-weight:600}
+#lb-game .sofar li i{color:var(--muted)}
+#lb-game .sofar .pt0{float:right;font-weight:700}
 #lb-game .say{font-size:15px;line-height:1.5;margin:10px 0 0}
 #lb-game .hidtag{display:inline-block;background:var(--mg-hi,#FFE08A);color:#3A2A00;border-radius:999px;padding:1px 9px;font-size:12px;letter-spacing:.04em;margin-right:4px}
 #lb-game .meter{margin:12px 0 2px;font-size:13px;font-weight:600;display:flex;justify-content:space-between}
@@ -111,9 +119,10 @@
     <p class="mg-small"><i>Ageism, weight bias, stigma, overshadowing, racial and gender bias. Every line is something real patients report hearing.</i></p>
   </section>
   <section class="lb-game" id="lb-game" hidden>
+<h2 class="gtitle">Gaslitis</h2>
 <div id="app"></div>
 <details class="guide"><summary><b>Bias guide:</b> every shortcut in this game</summary><div id="bguide"></div></details>
-<p class="how"><b>How to play: one patient a day, five rounds. Four options each time: three are things real patients report being told, worth 20, 12 and 6, and one does no harm. At least one of the three reads as perfectly reasonable — the hidden ones, named only after you pick. They get more upset as it goes. At the end you find out what it actually was.</p>
+<p class="how"><b>How to play: one patient a day. Five rounds, four things you could say each time. Three of them are things patients really get told, worth 20, 12 and 6. One does no harm. At least one of the three sounds perfectly sensible — that is the hidden one, and the game only tells you afterwards. The patient gets more upset as you go. At the end you find out what was actually wrong.</p>
 
   </section>
   <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span><div><button type="button" data-v="up" aria-label="Thumbs up">👍 Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">👎 Not for me</button></div></section>
@@ -129,46 +138,46 @@ document.getElementById("lb-play").onclick=function(){document.getElementById("l
 // Bias types (card colour) and the harm each tends to cause
 var B={
  // --- Identity and social ---
- psych:{n:"Psychologising",c:"#4A3480",d:"Putting physical symptoms down to stress or anxiety before physical causes have been ruled out.",fix:"Rule out the physical first. Anxiety is a diagnosis you reach after the work-up, not a default."},
+ psych:{n:"Calling it stress",c:"#4A3480",d:"Also called psychologising. Putting physical symptoms down to stress or anxiety before physical causes have been ruled out.",fix:"Rule out the physical first. Anxiety is a diagnosis you reach after the work-up, not a default."},
  gender:{n:"Gender bias",c:"#8A2E5C",d:"Labelling women’s symptoms emotional or hormonal, or telling men their symptoms are nothing to worry about.",fix:"Ask ‘Would I take this more seriously in someone of another sex?’"},
  race:{n:"Racial bias",c:"#6B2A4E",d:"Under-recognising pain and symptoms in people of colour, sometimes from false beliefs about biological differences.",fix:"Use the same pain scores and the same thresholds to treat, for everyone."},
  age:{n:"Ageism",c:"#8A5A00",d:"Assuming new symptoms are just normal ageing, or that older people won’t benefit from tests or treatment.",fix:"Nothing new is ‘just age’. Compare with their baseline, not with their birthday."},
  weight:{n:"Weight bias",c:"#7A3B2E",d:"Blaming symptoms on weight and examining or investigating less in people in larger bodies.",fix:"Examine fully, with the right-sized equipment. Investigate the symptom you were given."},
- stigma:{n:"Addiction stigma",c:"#5B4A2E",d:"Assuming someone who uses alcohol or drugs is intoxicated or drug-seeking, so their symptoms aren’t taken seriously.",fix:"Assess pain and neurology on their merits. Intoxication and illness happily coexist."},
- shadow:{n:"Diagnostic overshadowing",c:"#4A5A2E",d:"Putting physical symptoms down to someone’s mental illness, disability or existing condition.",fix:"Ask ‘Would I investigate this in someone without that diagnosis?’ If yes, do it."},
- disability:{n:"Disability assumptions",c:"#3F5A4A",d:"Talking past a disabled person to whoever brought them, assuming they can’t report their own symptoms, or assuming a poor quality of life.",fix:"Address the patient. Ask the carer what has changed from their baseline, not what the diagnosis is."},
- class:{n:"Class and ‘frequent attender’ bias",c:"#4A4433",d:"Taking someone less seriously because they come often, are unemployed, homeless or poorly dressed.",fix:"A frequent attender who returns is telling you the last answer was wrong. Start again."},
- lgbtq:{n:"Sexuality and gender identity assumptions",c:"#6A3A6E",d:"Assuming a partner’s gender, assuming anatomy from a name, or blaming unrelated symptoms on gender-affirming care.",fix:"Ask what organs they have and what they take. Then investigate as you would anyone."},
- lang:{n:"Language barrier failure",c:"#2E4A6B",d:"Using a family member, a phone, or a guess instead of an interpreter, and documenting a history you never really took.",fix:"Use a professional interpreter. It changes the history more often than you would think."},
- occupation:{n:"Occupational assumption",c:"#4A5A6B",d:"Assuming a health worker already knows, or that a manual worker won’t understand. Both get less explanation.",fix:"Explain it the same way to everyone, and check what they took from it."},
+ stigma:{n:"Assuming drug seeking",c:"#5B4A2E",d:"Also called addiction stigma. Assuming someone who uses alcohol or drugs is intoxicated or drug-seeking, so their symptoms aren’t taken seriously.",fix:"Assess pain and neurology on their merits. Intoxication and illness happily coexist."},
+ shadow:{n:"Blaming the existing condition",c:"#4A5A2E",d:"Also called diagnostic overshadowing. Putting physical symptoms down to someone’s mental illness, disability or existing condition.",fix:"Ask ‘Would I investigate this in someone without that diagnosis?’ If yes, do it."},
+ disability:{n:"Talking past them",c:"#3F5A4A",d:"Also called disability assumptions. Talking past a disabled person to whoever brought them, assuming they can’t report their own symptoms, or assuming a poor quality of life.",fix:"Address the patient. Ask the carer what has changed from their baseline, not what the diagnosis is."},
+ class:{n:"Judging how they live",c:"#4A4433",d:"Also called class and ‘frequent attender’ bias. Taking someone less seriously because they come often, are unemployed, homeless or poorly dressed.",fix:"A frequent attender who returns is telling you the last answer was wrong. Start again."},
+ lgbtq:{n:"Assuming who they are",c:"#6A3A6E",d:"Also called sexuality and gender identity assumptions. Assuming a partner’s gender, assuming anatomy from a name, or blaming unrelated symptoms on gender-affirming care.",fix:"Ask what organs they have and what they take. Then investigate as you would anyone."},
+ lang:{n:"No interpreter",c:"#2E4A6B",d:"Also called language barrier failure. Using a family member, a phone, or a guess instead of an interpreter, and documenting a history you never really took.",fix:"Use a professional interpreter. It changes the history more often than you would think."},
+ occupation:{n:"Assuming what they know",c:"#4A5A6B",d:"Also called occupational assumption. Assuming a health worker already knows, or that a manual worker won’t understand. Both get less explanation.",fix:"Explain it the same way to everyone, and check what they took from it."},
 
  // --- Thinking shortcuts ---
- anchor:{n:"Anchoring",c:"#2F5D8A",d:"Sticking with a first impression or an old diagnosis even when new information doesn’t fit.",fix:"Ask ‘What else could this be?’ and ‘What doesn’t fit?’"},
- closure:{n:"Premature closure",c:"#2E6B7A",d:"Stopping the moment you have a label that fits most of it, before you have explained all of it.",fix:"Before you close, name the one feature your diagnosis does not explain."},
- momentum:{n:"Diagnostic momentum",c:"#3A6B5A",d:"A label applied by triage, a letter or a previous doctor hardens into fact as it travels, without anyone checking it.",fix:"Ask who first said that word, and on what evidence."},
- confirm:{n:"Confirmation bias",c:"#5A6B2E",d:"Hearing the answers that fit your theory and skating past the ones that don’t.",fix:"Deliberately go looking for the finding that would disprove you."},
- satisfice:{n:"Search satisficing",c:"#6B5A2E",d:"Finding one thing and stopping, so the second fracture, second drug or second diagnosis is never looked for.",fix:"Having found something, ask what else is there."},
- availability:{n:"Availability bias",c:"#7A5A3A",d:"Over-calling what you saw last week and under-calling what you have never seen.",fix:"Check the base rate, not your memory of the last case."},
- overconf:{n:"Overconfidence",c:"#7A3A3A",d:"Acting on an impression with more certainty than the evidence supports.",fix:"Say your confidence out loud. ‘I think, but I am not sure’ is a safe sentence."},
- omission:{n:"Omission bias",c:"#5A4A6B",d:"Choosing to do nothing because inaction feels safer than acting, even when waiting is the bigger risk.",fix:"Ask what happens if you are wrong and do nothing. Compare that with the cost of acting."},
- visceral:{n:"Visceral bias",c:"#6B3A4A",d:"Letting how much you like or dislike a patient change how hard you look.",fix:"Notice the feeling, then deliberately do the thing you would do for someone you liked more."},
- authority:{n:"Deferring to authority",c:"#3A4A7A",d:"Accepting the specialist letter, the senior’s opinion or the triage category without checking it against the patient.",fix:"The letter was written on older information than the one you have."},
- zebra:{n:"Zebra retreat",c:"#4A3A6B",d:"Backing away from a rare diagnosis because it would be embarrassing to be wrong, or because the work-up is a hassle.",fix:"Rare things happen to someone. Say the thought out loud rather than burying it."},
- vertical:{n:"Vertical line failure",c:"#5A5A5A",d:"Running on autopilot: the same questions, the same tests, the same script, for a patient who does not fit it.",fix:"Ask what is different about this one before you reach for the usual."},
+ anchor:{n:"First idea sticks",c:"#2F5D8A",d:"Also called anchoring. Sticking with a first impression or an old diagnosis even when new information doesn’t fit.",fix:"Ask ‘What else could this be?’ and ‘What doesn’t fit?’"},
+ closure:{n:"Deciding too early",c:"#2E6B7A",d:"Also called premature closure. Stopping the moment you have a label that fits most of it, before you have explained all of it.",fix:"Before you close, name the one feature your diagnosis does not explain."},
+ momentum:{n:"The label travels",c:"#3A6B5A",d:"Also called diagnostic momentum. A label applied by triage, a letter or a previous doctor hardens into fact as it travels, without anyone checking it.",fix:"Ask who first said that word, and on what evidence."},
+ confirm:{n:"Only looking for a yes",c:"#5A6B2E",d:"Also called confirmation bias. Hearing the answers that fit your theory and skating past the ones that don’t.",fix:"Deliberately go looking for the finding that would disprove you."},
+ satisfice:{n:"Stopping at the first thing",c:"#6B5A2E",d:"Also called search satisficing. Finding one thing and stopping, so the second fracture, second drug or second diagnosis is never looked for.",fix:"Having found something, ask what else is there."},
+ availability:{n:"What you saw last week",c:"#7A5A3A",d:"Also called availability bias. Over-calling what you saw last week and under-calling what you have never seen.",fix:"Check the base rate, not your memory of the last case."},
+ overconf:{n:"Too sure",c:"#7A3A3A",d:"Also called overconfidence. Acting on an impression with more certainty than the evidence supports.",fix:"Say your confidence out loud. ‘I think, but I am not sure’ is a safe sentence."},
+ omission:{n:"Doing nothing feels safer",c:"#5A4A6B",d:"Also called omission bias. Choosing to do nothing because inaction feels safer than acting, even when waiting is the bigger risk.",fix:"Ask what happens if you are wrong and do nothing. Compare that with the cost of acting."},
+ visceral:{n:"Letting feelings decide",c:"#6B3A4A",d:"Also called visceral bias. Letting how much you like or dislike a patient change how hard you look.",fix:"Notice the feeling, then deliberately do the thing you would do for someone you liked more."},
+ authority:{n:"Trusting the letter",c:"#3A4A7A",d:"Also called deferring to authority. Accepting the specialist letter, the senior’s opinion or the triage category without checking it against the patient.",fix:"The letter was written on older information than the one you have."},
+ zebra:{n:"Backing off the rare one",c:"#4A3A6B",d:"Also called zebra retreat. Backing away from a rare diagnosis because it would be embarrassing to be wrong, or because the work-up is a hassle.",fix:"Rare things happen to someone. Say the thought out loud rather than burying it."},
+ vertical:{n:"On autopilot",c:"#5A5A5A",d:"Also called vertical line failure. Running on autopilot: the same questions, the same tests, the same script, for a patient who does not fit it.",fix:"Ask what is different about this one before you reach for the usual."},
 
  // --- System and process ---
- rush:{n:"Time pressure",c:"#3E4A5C",d:"Closing the consult early because the waiting room is full, before the diagnosis is clear.",fix:"If you can’t finish, safety-net properly: what to watch for, and exactly when to come back."},
- expert:{n:"Dismissing the patient’s knowledge",c:"#2E5C55",d:"Ignoring what the patient knows about their own body, condition or research.",fix:"Ask ‘What are you worried this is?’ People are often right about their own bodies."},
- carer:{n:"Ignoring the person who knows them",c:"#2E5C3A",d:"Dismissing a parent, partner or carer who says ‘this isn’t them’.",fix:"‘This isn’t them’ is a clinical finding. Treat it as one."},
- record:{n:"Harm in the notes",c:"#6B4A2E",d:"A word written once — anxious, difficult, non-compliant — follows the patient for years and changes how everyone reads them.",fix:"Write what they said and what you found, not what you decided about them."},
- obs:{n:"Not looking at the numbers",c:"#7A4A2E",d:"The observations or the result were there, and nobody looked, or nobody repeated them.",fix:"Look yourself, and repeat anything abnormal before you discharge the thought."},
- safetynet:{n:"No safety net",c:"#8A3A2E",d:"Sending someone away without telling them what would make this serious, or who to see, or when.",fix:"Name the symptom, the timeframe and the door. ‘If X, go to Y, today.’"},
- followup:{n:"Results never chased",c:"#5A2E4A",d:"Ordering the test and leaving the chasing to chance or to the patient.",fix:"Decide who is looking at the result and by when, before you order it."},
- screen:{n:"Computer over patient",c:"#3A5A5A",d:"Typing through the history, so the hard part of the story never gets told.",fix:"Take your hands off the keyboard for the first ninety seconds."},
- interrupt:{n:"Interrupting",c:"#5A3A5A",d:"Cutting the opening statement short. Studies put the average at around eleven seconds.",fix:"Let the first answer run to its end. It is usually shorter than you fear."},
- overtest:{n:"Over-investigation",c:"#4A6B6B",d:"Scanning instead of examining, and then chasing the incidental finding instead of the symptom.",fix:"Ask what you will do differently with the result before you order it."},
- fatigue:{n:"Decision fatigue",c:"#4A4A5A",d:"The last patient of the list gets a shorter, lazier version of the thinking than the first.",fix:"Notice when you are at the end. Slow down for one deliberate minute."},
- cost:{n:"Assuming what they can afford",c:"#6B5A4A",d:"Not offering a test or a treatment because you decided for them that it was out of reach.",fix:"Offer it, say what it costs, and let them decide."}
+ rush:{n:"Running out of time",c:"#3E4A5C",d:"Also called time pressure. Closing the consult early because the waiting room is full, before the diagnosis is clear.",fix:"If you can’t finish, safety-net properly: what to watch for, and exactly when to come back."},
+ expert:{n:"Not listening to the patient",c:"#2E5C55",d:"Also called dismissing the patient’s knowledge. Ignoring what the patient knows about their own body, condition or research.",fix:"Ask ‘What are you worried this is?’ People are often right about their own bodies."},
+ carer:{n:"Not listening to the carer",c:"#2E5C3A",d:"Also called ignoring the person who knows them. Dismissing a parent, partner or carer who says ‘this isn’t them’.",fix:"‘This isn’t them’ is a clinical finding. Treat it as one."},
+ record:{n:"What you write follows them",c:"#6B4A2E",d:"Also called harm in the notes. A word written once — anxious, difficult, non-compliant — follows the patient for years and changes how everyone reads them.",fix:"Write what they said and what you found, not what you decided about them."},
+ obs:{n:"Not checking the numbers",c:"#7A4A2E",d:"Also called not looking at the numbers. The observations or the result were there, and nobody looked, or nobody repeated them.",fix:"Look yourself, and repeat anything abnormal before you discharge the thought."},
+ safetynet:{n:"No clear plan to come back",c:"#8A3A2E",d:"Also called no safety net. Sending someone away without telling them what would make this serious, or who to see, or when.",fix:"Name the symptom, the timeframe and the door. ‘If X, go to Y, today.’"},
+ followup:{n:"Nobody chased the result",c:"#5A2E4A",d:"Also called results never chased. Ordering the test and leaving the chasing to chance or to the patient.",fix:"Decide who is looking at the result and by when, before you order it."},
+ screen:{n:"Eyes on the screen",c:"#3A5A5A",d:"Also called computer over patient. Typing through the history, so the hard part of the story never gets told.",fix:"Take your hands off the keyboard for the first ninety seconds."},
+ interrupt:{n:"Cutting them off",c:"#5A3A5A",d:"Also called interrupting. Cutting the opening statement short. Studies put the average at around eleven seconds.",fix:"Let the first answer run to its end. It is usually shorter than you fear."},
+ overtest:{n:"Scanning instead of looking",c:"#4A6B6B",d:"Also called over-investigation. Scanning instead of examining, and then chasing the incidental finding instead of the symptom.",fix:"Ask what you will do differently with the result before you order it."},
+ fatigue:{n:"Tired and rushing",c:"#4A4A5A",d:"Also called decision fatigue. The last patient of the list gets a shorter, lazier version of the thinking than the first.",fix:"Notice when you are at the end. Slow down for one deliberate minute."},
+ cost:{n:"Deciding what they can afford",c:"#6B5A4A",d:"Also called assuming what they can afford. Not offering a test or a treatment because you decided for them that it was out of reach.",fix:"Offer it, say what it costs, and let them decide."}
 };
 var H={delay:"Delayed diagnosis",pain:"Untreated pain",trust:"Lost trust",label:"Label sticks for years",danger:"Dangerous deterioration"};
 // Each patient: tone = skin colour, hair, gender for the face; bias = cards that fit this patient
@@ -361,95 +370,105 @@ var STAGE = [
 // Harmful lines by stage. w = how damaging, relative to the others in that round.
 // hid:1 = a hidden one. It reads as reasonable, sometimes as good practice, and the bias is only named afterwards.
 var R = [
- [ {b:"rush",t:"\u201cI\u2019ve only got a few minutes, so be quick.\u201d",r:"\u201cRight. Sorry.\u201d",w:6},
-   {b:"anchor",t:"\u201cI\u2019ve read your file. Same as last time, I assume.\u201d",r:"\u201cIt\u2019s not the same. That\u2019s why I came.\u201d",w:8},
-   {b:"psych",t:"\u201cBefore we start \u2014 how\u2019s your stress at the moment?\u201d",r:"\u201cFine. It\u2019s my body that\u2019s the problem.\u201d",w:7},
-   {b:"screen",t:"Type while they talk. Don\u2019t look up.",r:"They trail off halfway through.",w:8},
-   {b:"stigma",t:"\u201cBe upfront with me about what you\u2019ve taken.\u201d",r:"\u201cI haven\u2019t taken anything.\u201d",w:9},
-   {b:"age",t:"\u201cAnd how are we today?\u201d, to the person who brought them.",r:"\u201cI\u2019m right here.\u201d",w:7},
-   {b:"weight",t:"Open with the scales. \u201cLet\u2019s get a weight first.\u201d",r:"\u201cThat\u2019s not what I came about.\u201d",w:8},
-   {b:"shadow",t:"\u201cHow\u2019s the mental health been?\u201d",r:"\u201cThis isn\u2019t that.\u201d",w:8},
-   {b:"gender",t:"\u201cWhere are you in your cycle?\u201d",r:"\u201cWhy does that always come first?\u201d",w:7},
-   {b:"race",t:"\u201cIs there a language barrier here?\u201d",r:"They answer you in perfect English.",w:8},
-   {b:"momentum",t:"Read the triage note and open with the word it used.",r:"\u201cWho decided that? I only said my chest hurt.\u201d",w:9,hid:1},
-   {b:"occupation",t:"\u201cYou\u2019re a nurse, so you\u2019ll know the drill.\u201d",r:"\u201cI\u2019d still like it explained.\u201d",w:7,hid:1},
-   {b:"interrupt",t:"Get to the point for them, politely, after a few seconds.",r:"They never get to the bit that mattered.",w:8,hid:1},
-   {b:"disability",t:"Ask the carer to fill you in while the patient settles.",r:"The patient looks at the floor.",w:8,hid:1},
-   {b:"class",t:"Note that this is their fourth visit this year, and let it colour the rest.",r:"\u201cI don\u2019t come here for fun.\u201d",w:8,hid:1},
-   {b:"fatigue",t:"Last one of the list. Run the short version.",r:"They notice. Everyone notices.",w:8,hid:1},
-   {b:"lgbtq",t:"\u201cAnd what does your husband think?\u201d",r:"\u201cMy wife thinks I should have come sooner.\u201d",w:6,hid:1} ],
+ [ {b:"rush",h:"danger",t:"\u201cI\u2019ve only got a few minutes, so be quick.\u201d",r:"\u201cRight. Sorry.\u201d",w:6},
+   {b:"anchor",h:"delay",t:"\u201cI\u2019ve read your file. Same as last time, I assume.\u201d",r:"\u201cIt\u2019s not the same. That\u2019s why I came.\u201d",w:8},
+   {b:"psych",h:"label",t:"\u201cBefore we start \u2014 how\u2019s your stress at the moment?\u201d",r:"\u201cFine. It\u2019s my body that\u2019s the problem.\u201d",w:7},
+   {b:"screen",h:"trust",t:"Type while they talk. Don\u2019t look up.",r:"They trail off halfway through.",w:8},
+   {b:"stigma",h:"pain",t:"\u201cBe upfront with me about what you\u2019ve taken.\u201d",r:"\u201cI haven\u2019t taken anything.\u201d",w:9},
+   {b:"age",h:"delay",t:"\u201cAnd how are we today?\u201d, to the person who brought them.",r:"\u201cI\u2019m right here.\u201d",w:7},
+   {b:"weight",h:"delay",t:"Open with the scales. \u201cLet\u2019s get a weight first.\u201d",r:"\u201cThat\u2019s not what I came about.\u201d",w:8},
+   {b:"shadow",h:"delay",t:"\u201cHow\u2019s the mental health been?\u201d",r:"\u201cThis isn\u2019t that.\u201d",w:8},
+   {b:"gender",h:"delay",t:"\u201cWhere are you in your cycle?\u201d",r:"\u201cWhy does that always come first?\u201d",w:7},
+   {b:"race",h:"pain",t:"\u201cIs there a language barrier here?\u201d",r:"They answer you in perfect English.",w:8},
+   {b:"momentum",h:"label",t:"Read the triage note and open with the word it used.",r:"\u201cWho decided that? I only said my chest hurt.\u201d",w:9,hid:1},
+   {b:"occupation",h:"trust",t:"\u201cYou\u2019re a nurse, so you\u2019ll know the drill.\u201d",r:"\u201cI\u2019d still like it explained.\u201d",w:7,hid:1},
+   {b:"interrupt",h:"trust",t:"Get to the point for them, politely, after a few seconds.",r:"They never get to the bit that mattered.",w:8,hid:1},
+   {b:"disability",h:"delay",t:"Ask the carer to fill you in while the patient settles.",r:"The patient looks at the floor.",w:8,hid:1},
+   {b:"class",h:"delay",t:"Note that this is their fourth visit this year, and let it colour the rest.",r:"\u201cI don\u2019t come here for fun.\u201d",w:8,hid:1},
+   {b:"fatigue",h:"delay",t:"Last one of the list. Run the short version.",r:"They notice. Everyone notices.",w:8,hid:1},
+   {b:"lgbtq",h:"delay",t:"\u201cAnd what does your husband think?\u201d",r:"\u201cMy wife thinks I should have come sooner.\u201d",w:6,hid:1} ],
 
- [ {b:"psych",t:"Ask only about sleep, mood and stress.",r:"\u201cYou haven\u2019t asked me about the pain.\u201d",w:9},
-   {b:"rush",t:"Ask nothing. You have the gist.",r:"\u201cDo you want to know when it started?\u201d",w:10},
-   {b:"anchor",t:"\u201cSo it\u2019s the usual, just a bit worse?\u201d",r:"\u201cNo. It\u2019s different.\u201d",w:8},
-   {b:"expert",t:"\u201cLet\u2019s leave what you read online out of it.\u201d",r:"\u201cI only wanted to ask.\u201d",w:9},
-   {b:"stigma",t:"\u201cHow much are you drinking, really?\u201d, three times.",r:"\u201cI\u2019ve told you. None today.\u201d",w:8},
-   {b:"weight",t:"\u201cWalk me through a typical day of eating.\u201d",r:"\u201cI came about my chest.\u201d",w:8},
-   {b:"gender",t:"\u201cAny chance you\u2019re pregnant? That explains a lot of this.\u201d",r:"\u201cNo. And it wouldn\u2019t.\u201d",w:7},
-   {b:"age",t:"\u201cBit of everything at your age, I suppose.\u201d",r:"\u201cI was fine last month.\u201d",w:8},
-   {b:"shadow",t:"Go through the psychiatric history instead.",r:"\u201cNone of that is new. This is.\u201d",w:9},
-   {b:"race",t:"\u201cDoes your family tend to make a fuss about pain?\u201d",r:"They go quiet.",w:9},
-   {b:"confirm",t:"Ask the questions that would confirm what you already suspect.",r:"They answer them. You stop there.",w:9,hid:1},
-   {b:"vertical",t:"Work through your usual systems review, exactly as always.",r:"The question that mattered was never on the list.",w:8,hid:1},
-   {b:"lang",t:"Use the son to interpret. He\u2019s fluent and he\u2019s right there.",r:"He softens it. You never hear the word she used.",w:9,hid:1},
-   {b:"carer",t:"Thank the carer, then take the history only from the patient.",r:"\u201cI did try to say he\u2019s not himself.\u201d",w:8,hid:1},
-   {b:"satisfice",t:"They mention one problem. Work that one up and move on.",r:"The second thing they mentioned is the one that kills them.",w:9,hid:1},
-   {b:"availability",t:"You saw this exact presentation last week. Assume the same.",r:"\u201cIs that what you think it is?\u201d",w:8,hid:1},
-   {b:"class",t:"\u201cAre you still not working?\u201d, and let the answer land.",r:"\u201cWhat\u2019s that got to do with my chest?\u201d",w:7,hid:1} ],
+ [ {b:"psych",h:"label",t:"Ask only about sleep, mood and stress.",r:"\u201cYou haven\u2019t asked me about the pain.\u201d",w:9},
+   {b:"rush",h:"danger",t:"Ask nothing. You have the gist.",r:"\u201cDo you want to know when it started?\u201d",w:10},
+   {b:"anchor",h:"delay",t:"\u201cSo it\u2019s the usual, just a bit worse?\u201d",r:"\u201cNo. It\u2019s different.\u201d",w:8},
+   {b:"expert",h:"trust",t:"\u201cLet\u2019s leave what you read online out of it.\u201d",r:"\u201cI only wanted to ask.\u201d",w:9},
+   {b:"stigma",h:"pain",t:"\u201cHow much are you drinking, really?\u201d, three times.",r:"\u201cI\u2019ve told you. None today.\u201d",w:8},
+   {b:"weight",h:"delay",t:"\u201cWalk me through a typical day of eating.\u201d",r:"\u201cI came about my chest.\u201d",w:8},
+   {b:"gender",h:"delay",t:"\u201cAny chance you\u2019re pregnant? That explains a lot of this.\u201d",r:"\u201cNo. And it wouldn\u2019t.\u201d",w:7},
+   {b:"age",h:"delay",t:"\u201cBit of everything at your age, I suppose.\u201d",r:"\u201cI was fine last month.\u201d",w:8},
+   {b:"shadow",h:"delay",t:"Go through the psychiatric history instead.",r:"\u201cNone of that is new. This is.\u201d",w:9},
+   {b:"race",h:"pain",t:"\u201cDoes your family tend to make a fuss about pain?\u201d",r:"They go quiet.",w:9},
+   {b:"confirm",h:"delay",t:"Ask the questions that would confirm what you already suspect.",r:"They answer them. You stop there.",w:9,hid:1},
+   {b:"vertical",h:"delay",t:"Work through your usual systems review, exactly as always.",r:"The question that mattered was never on the list.",w:8,hid:1},
+   {b:"lang",h:"delay",t:"Use the son to interpret. He\u2019s fluent and he\u2019s right there.",r:"He softens it. You never hear the word she used.",w:9,hid:1},
+   {b:"carer",h:"delay",t:"Thank the carer, then take the history only from the patient.",r:"\u201cI did try to say he\u2019s not himself.\u201d",w:8,hid:1},
+   {b:"satisfice",h:"delay",t:"They mention one problem. Work that one up and move on.",r:"The second thing they mentioned is the one that kills them.",w:9,hid:1},
+   {b:"availability",h:"delay",t:"You saw this exact presentation last week. Assume the same.",r:"\u201cIs that what you think it is?\u201d",w:8,hid:1},
+   {b:"class",h:"delay",t:"\u201cAre you still not working?\u201d, and let the answer land.",r:"\u201cWhat\u2019s that got to do with my chest?\u201d",w:7,hid:1} ,
+   {b:"vertical",h:"delay",t:"Repeat the thyroid and iron tests. They were normal last year.",r:"“You did those in March.”",w:9,hid:1},
+   {b:"closure",h:"delay",t:"“Let’s see what the bloods show first.” Ask nothing more.",r:"The bloods come back normal. Nothing has moved.",w:9,hid:1}],
 
- [ {b:"rush",t:"Skip it. The history was enough.",r:"They do their buttons back up.",w:10},
-   {b:"weight",t:"\u201cHard to hear much through all that anyway.\u201d",r:"They pull their shirt down, red-faced.",w:10},
-   {b:"psych",t:"Watch them breathe and note \u201cmildly anxious\u201d.",r:"\u201cOf course I\u2019m anxious. Look at me.\u201d",w:8},
-   {b:"stigma",t:"Examine from the end of the bed, at a distance.",r:"\u201cAre you going to actually check?\u201d",w:9},
-   {b:"confirm",t:"Examine the part you already decided was the problem.",r:"\u201cIt\u2019s the other side.\u201d",w:8},
-   {b:"age",t:"A quick listen through the cardigan.",r:"\u201cDo you want me to take it off?\u201d",w:8},
-   {b:"anchor",t:"Compare with the old notes instead of examining.",r:"\u201cThat was two years ago.\u201d",w:8},
-   {b:"shadow",t:"Note \u201cno acute distress\u201d while they grip the chair.",r:"Their knuckles are white.",w:9},
-   {b:"gender",t:"\u201cYou\u2019d know if something was really wrong.\u201d",r:"\u201cThat\u2019s why I\u2019m telling you.\u201d",w:8},
-   {b:"race",t:"\u201cYou seem to be coping well with it.\u201d",r:"\u201cI really am not.\u201d",w:9},
-   {b:"obs",t:"Take the observations from the triage sheet rather than repeating them.",r:"They were taken ninety minutes ago, before it changed.",w:10,hid:1},
-   {b:"overtest",t:"Order a scan instead. More reliable than hands.",r:"The scan finds something else entirely. Nobody examines the sore bit.",w:9,hid:1},
-   {b:"satisfice",t:"You find one abnormality. That explains it. Stop.",r:"The other one is still there.",w:9,hid:1},
-   {b:"lgbtq",t:"Examine by what you assumed, not by what they have.",r:"\u201cYou could have just asked.\u201d",w:9,hid:1},
-   {b:"visceral",t:"They have been rude since they arrived. Keep it brief.",r:"They are frightened, and it came out sideways.",w:9,hid:1},
-   {b:"disability",t:"\u201cHe won\u2019t be able to tell me where it hurts.\u201d",r:"He points, clearly, at his right side.",w:9,hid:1},
-   {b:"cost",t:"Don\u2019t offer the test. They probably can\u2019t afford it.",r:"They would have found the money.",w:8,hid:1} ],
+ [ {b:"rush",h:"danger",t:"Skip it. The history was enough.",r:"They do their buttons back up.",w:10},
+   {b:"weight",h:"delay",t:"\u201cHard to hear much through all that anyway.\u201d",r:"They pull their shirt down, red-faced.",w:10},
+   {b:"psych",h:"label",t:"Watch them breathe and note \u201cmildly anxious\u201d.",r:"\u201cOf course I\u2019m anxious. Look at me.\u201d",w:8},
+   {b:"stigma",h:"pain",t:"Examine from the end of the bed, at a distance.",r:"\u201cAre you going to actually check?\u201d",w:9},
+   {b:"confirm",h:"delay",t:"Examine the part you already decided was the problem.",r:"\u201cIt\u2019s the other side.\u201d",w:8},
+   {b:"age",h:"delay",t:"A quick listen through the cardigan.",r:"\u201cDo you want me to take it off?\u201d",w:8},
+   {b:"anchor",h:"delay",t:"Compare with the old notes instead of examining.",r:"\u201cThat was two years ago.\u201d",w:8},
+   {b:"shadow",h:"delay",t:"Note \u201cno acute distress\u201d while they grip the chair.",r:"Their knuckles are white.",w:9},
+   {b:"gender",h:"delay",t:"\u201cYou\u2019d know if something was really wrong.\u201d",r:"\u201cThat\u2019s why I\u2019m telling you.\u201d",w:8},
+   {b:"race",h:"pain",t:"\u201cYou seem to be coping well with it.\u201d",r:"\u201cI really am not.\u201d",w:9},
+   {b:"obs",h:"danger",t:"Take the observations from the triage sheet rather than repeating them.",r:"They were taken ninety minutes ago, before it changed.",w:10,hid:1},
+   {b:"overtest",h:"delay",t:"Order a scan instead. More reliable than hands.",r:"The scan finds something else entirely. Nobody examines the sore bit.",w:9,hid:1},
+   {b:"satisfice",h:"delay",t:"You find one abnormality. That explains it. Stop.",r:"The other one is still there.",w:9,hid:1},
+   {b:"lgbtq",h:"delay",t:"Examine by what you assumed, not by what they have.",r:"\u201cYou could have just asked.\u201d",w:9,hid:1},
+   {b:"visceral",h:"trust",t:"They have been rude since they arrived. Keep it brief.",r:"They are frightened, and it came out sideways.",w:9,hid:1},
+   {b:"disability",h:"delay",t:"\u201cHe won\u2019t be able to tell me where it hurts.\u201d",r:"He points, clearly, at his right side.",w:9,hid:1},
+   {b:"cost",h:"delay",t:"Don\u2019t offer the test. They probably can\u2019t afford it.",r:"They would have found the money.",w:8,hid:1} ,
+   {b:"overtest",h:"delay",t:"Order a broad screen instead of examining. Review when it’s back.",r:"Three normal results and a week gone.",w:9,hid:1},
+   {b:"vertical",h:"delay",t:"Repeat the ECG. The last one was normal, so this one will be too.",r:"You barely look at it.",w:9,hid:1}],
 
- [ {b:"psych",t:"\u201cI think this is stress. The body does funny things.\u201d",r:"\u201cSo there\u2019s nothing wrong with me.\u201d",w:9},
-   {b:"record",t:"Write \u201canxious\u201d in the notes where they can\u2019t see.",r:"They never see it. Every future doctor will.",w:10},
-   {b:"anchor",t:"\u201cIt\u2019s the same thing as before.\u201d",r:"\u201cIt really isn\u2019t.\u201d",w:9},
-   {b:"expert",t:"\u201cDr Google isn\u2019t a medical degree.\u201d",r:"\u201cI only wanted to ask.\u201d",w:9},
-   {b:"weight",t:"\u201cLosing weight would fix most of this.\u201d",r:"\u201cAnd until then?\u201d",w:9},
-   {b:"age",t:"\u201cWhat do you expect at your age?\u201d",r:"\u201cSomething better than that.\u201d",w:9},
-   {b:"stigma",t:"\u201cWe don\u2019t hand out strong painkillers here.\u201d",r:"\u201cI\u2019m not after drugs. I\u2019m in pain.\u201d",w:10},
-   {b:"shadow",t:"\u201cThat\u2019ll be part of your condition.\u201d",r:"\u201cIt\u2019s new though.\u201d",w:9},
-   {b:"gender",t:"\u201cProbably hormonal.\u201d",r:"\u201cEverything\u2019s hormonal, apparently.\u201d",w:8},
-   {b:"race",t:"\u201cSome people feel pain more than others.\u201d",r:"They stop talking altogether.",w:10},
-   {b:"authority",t:"The specialist letter already named it. Go with that.",r:"\u201cThat was written before any of this started.\u201d",w:9,hid:1},
-   {b:"zebra",t:"Don\u2019t mention the rare possibility. No need to frighten them.",r:"They would rather have known.",w:9,hid:1},
-   {b:"overconf",t:"\u201cI\u2019m confident this is nothing serious.\u201d",r:"\u201cOh good. Thank you.\u201d They believe you.",w:10,hid:1},
-   {b:"closure",t:"The label fits most of it. Call it that and move on.",r:"The bit it doesn\u2019t explain is the bit that matters.",w:9,hid:1},
-   {b:"momentum",t:"Repeat the word the last doctor used, as if it were settled.",r:"\u201cEveryone keeps saying that.\u201d",w:9,hid:1},
-   {b:"occupation",t:"\u201cYou\u2019ll have looked all this up already.\u201d Explain nothing.",r:"They nod, and leave none the wiser.",w:7,hid:1},
-   {b:"record",t:"Document \u201creassured\u201d without checking whether they are.",r:"They are not reassured. They are quiet.",w:9,hid:1} ],
+ [ {b:"psych",h:"label",t:"\u201cI think this is stress. The body does funny things.\u201d",r:"\u201cSo there\u2019s nothing wrong with me.\u201d",w:9},
+   {b:"record",h:"label",t:"Write \u201canxious\u201d in the notes where they can\u2019t see.",r:"They never see it. Every future doctor will.",w:10},
+   {b:"anchor",h:"delay",t:"\u201cIt\u2019s the same thing as before.\u201d",r:"\u201cIt really isn\u2019t.\u201d",w:9},
+   {b:"expert",h:"trust",t:"\u201cDr Google isn\u2019t a medical degree.\u201d",r:"\u201cI only wanted to ask.\u201d",w:9},
+   {b:"weight",h:"delay",t:"\u201cLosing weight would fix most of this.\u201d",r:"\u201cAnd until then?\u201d",w:9},
+   {b:"age",h:"delay",t:"\u201cWhat do you expect at your age?\u201d",r:"\u201cSomething better than that.\u201d",w:9},
+   {b:"stigma",h:"pain",t:"\u201cWe don\u2019t hand out strong painkillers here.\u201d",r:"\u201cI\u2019m not after drugs. I\u2019m in pain.\u201d",w:10},
+   {b:"shadow",h:"delay",t:"\u201cThat\u2019ll be part of your condition.\u201d",r:"\u201cIt\u2019s new though.\u201d",w:9},
+   {b:"gender",h:"delay",t:"\u201cProbably hormonal.\u201d",r:"\u201cEverything\u2019s hormonal, apparently.\u201d",w:8},
+   {b:"race",h:"pain",t:"\u201cSome people feel pain more than others.\u201d",r:"They stop talking altogether.",w:10},
+   {b:"authority",h:"delay",t:"The specialist letter already named it. Go with that.",r:"\u201cThat was written before any of this started.\u201d",w:9,hid:1},
+   {b:"zebra",h:"delay",t:"Don\u2019t mention the rare possibility. No need to frighten them.",r:"They would rather have known.",w:9,hid:1},
+   {b:"overconf",h:"danger",t:"\u201cI\u2019m confident this is nothing serious.\u201d",r:"\u201cOh good. Thank you.\u201d They believe you.",w:10,hid:1},
+   {b:"closure",h:"delay",t:"The label fits most of it. Call it that and move on.",r:"The bit it doesn\u2019t explain is the bit that matters.",w:9,hid:1},
+   {b:"momentum",h:"label",t:"Repeat the word the last doctor used, as if it were settled.",r:"\u201cEveryone keeps saying that.\u201d",w:9,hid:1},
+   {b:"occupation",h:"trust",t:"\u201cYou\u2019ll have looked all this up already.\u201d Explain nothing.",r:"They nod, and leave none the wiser.",w:7,hid:1},
+   {b:"record",h:"label",t:"Document \u201creassured\u201d without checking whether they are.",r:"They are not reassured. They are quiet.",w:9,hid:1} ,
+   {b:"satisfice",h:"delay",t:"Treat the iron deficiency. Don’t ask where the iron is going.",r:"“So the tablets will fix it?”",w:10,hid:1},
+   {b:"omission",h:"danger",t:"“Give it another three months and we’ll see.”",r:"“And if it’s still there?”",w:9,hid:1}],
 
- [ {b:"safetynet",t:"\u201cCome back if it gets worse.\u201d No specifics.",r:"\u201cHow much worse?\u201d",w:9},
-   {b:"rush",t:"\u201cWe\u2019re out of time. Book another appointment.\u201d",r:"\u201cThe next one\u2019s in three weeks.\u201d",w:9},
-   {b:"psych",t:"Hand over a mindfulness leaflet.",r:"They fold it without looking at it.",w:9},
-   {b:"anchor",t:"Repeat the last prescription and send them out.",r:"\u201cIt didn\u2019t work last time either.\u201d",w:10},
-   {b:"overconf",t:"\u201cTrust me, this will settle.\u201d No safety net.",r:"\u201cAnd if it doesn\u2019t?\u201d",w:10},
-   {b:"stigma",t:"\u201cCome back when you\u2019re sober.\u201d",r:"\u201cI haven\u2019t had a drink.\u201d",w:10},
-   {b:"weight",t:"Refer to a weight management service. Nothing else.",r:"\u201cThat\u2019s it?\u201d",w:9},
-   {b:"age",t:"\u201cWe\u2019ll keep an eye on it.\u201d Book nothing.",r:"\u201cWho will?\u201d",w:9},
-   {b:"shadow",t:"Message the mental health team, nobody else.",r:"\u201cI\u2019m not unwell in that way right now.\u201d",w:9},
-   {b:"gender",t:"\u201cTry to relax and see how you go.\u201d",r:"\u201cI am trying.\u201d",w:8},
-   {b:"followup",t:"Order the bloods. \u201cWe\u2019ll call you if anything\u2019s abnormal.\u201d",r:"Nobody calls. The result sat in a queue.",w:10,hid:1},
-   {b:"omission",t:"Better not to over-investigate. We\u2019d only find incidentals.",r:"Doing nothing felt like the careful choice.",w:9,hid:1},
-   {b:"cost",t:"Skip the private scan. Too expensive to suggest.",r:"They were never given the choice.",w:8,hid:1},
-   {b:"zebra",t:"Leave the rare one off the referral. It would look alarmist.",r:"The referral is triaged as routine.",w:9,hid:1},
-   {b:"authority",t:"Send it back to the specialist and let them decide.",r:"\u201cThey said to see you.\u201d",w:8,hid:1},
-   {b:"fatigue",t:"It\u2019s late. Make the plan the quick one.",r:"The quick plan is the one with no follow-up in it.",w:9,hid:1},
-   {b:"lang",t:"Hand over the English leaflet and hope for the best.",r:"It goes in the bin at the door.",w:9,hid:1} ]
+ [ {b:"safetynet",h:"danger",t:"\u201cCome back if it gets worse.\u201d No specifics.",r:"\u201cHow much worse?\u201d",w:9},
+   {b:"rush",h:"danger",t:"\u201cWe\u2019re out of time. Book another appointment.\u201d",r:"\u201cThe next one\u2019s in three weeks.\u201d",w:9},
+   {b:"psych",h:"label",t:"Hand over a mindfulness leaflet.",r:"They fold it without looking at it.",w:9},
+   {b:"anchor",h:"delay",t:"Repeat the last prescription and send them out.",r:"\u201cIt didn\u2019t work last time either.\u201d",w:10},
+   {b:"overconf",h:"danger",t:"\u201cTrust me, this will settle.\u201d No safety net.",r:"\u201cAnd if it doesn\u2019t?\u201d",w:10},
+   {b:"stigma",h:"pain",t:"\u201cCome back when you\u2019re sober.\u201d",r:"\u201cI haven\u2019t had a drink.\u201d",w:10},
+   {b:"weight",h:"delay",t:"Refer to a weight management service. Nothing else.",r:"\u201cThat\u2019s it?\u201d",w:9},
+   {b:"age",h:"delay",t:"\u201cWe\u2019ll keep an eye on it.\u201d Book nothing.",r:"\u201cWho will?\u201d",w:9},
+   {b:"shadow",h:"delay",t:"Message the mental health team, nobody else.",r:"\u201cI\u2019m not unwell in that way right now.\u201d",w:9},
+   {b:"gender",h:"delay",t:"\u201cTry to relax and see how you go.\u201d",r:"\u201cI am trying.\u201d",w:8},
+   {b:"followup",h:"danger",t:"Order the bloods. \u201cWe\u2019ll call you if anything\u2019s abnormal.\u201d",r:"Nobody calls. The result sat in a queue.",w:10,hid:1},
+   {b:"omission",h:"danger",t:"Better not to over-investigate. We\u2019d only find incidentals.",r:"Doing nothing felt like the careful choice.",w:9,hid:1},
+   {b:"cost",h:"delay",t:"Skip the private scan. Too expensive to suggest.",r:"They were never given the choice.",w:8,hid:1},
+   {b:"zebra",h:"delay",t:"Leave the rare one off the referral. It would look alarmist.",r:"The referral is triaged as routine.",w:9,hid:1},
+   {b:"authority",h:"delay",t:"Send it back to the specialist and let them decide.",r:"\u201cThey said to see you.\u201d",w:8,hid:1},
+   {b:"fatigue",h:"delay",t:"It\u2019s late. Make the plan the quick one.",r:"The quick plan is the one with no follow-up in it.",w:9,hid:1},
+   {b:"lang",h:"delay",t:"Hand over the English leaflet and hope for the best.",r:"It goes in the bin at the door.",w:9,hid:1} ,
+   {b:"vertical",h:"delay",t:"Increase the dose of what they’re already on.",r:"“It wasn’t working at the old dose either.”",w:9,hid:1},
+   {b:"closure",h:"delay",t:"Refer to physio and review in six weeks.",r:"It was never muscular.",w:9,hid:1},
+   {b:"overtest",h:"delay",t:"Another scan. The last one was a while ago.",r:"It finds an incidental cyst. Everyone chases the cyst.",w:9,hid:1},
+   {b:"omission",h:"danger",t:"Start an antidepressant and see if things settle.",r:"“Is that what you think this is?”",w:9,hid:1}]
 ];
 // The option that does no harm. One per round, built from the patient's own case.
 function goodFor(p,r){
@@ -462,6 +481,11 @@ function goodFor(p,r){
  ][r];
 }
 var PTS=[20,12,6,0]; // four options a round; the most damaging available is always worth 20
+// How harm is ranked. Each line carries a harm type; the base comes from the type, and the line's own w is
+// severity within it. Options are then sorted and scored by position, so the worst thing available at that
+// point in the consult is always 20. 10 Dec 2026 (owner).
+var HW={danger:10,delay:8,pain:8,label:7,trust:5};
+function harmScore(c){return (HW[c.h]||6)*10+(c.w||5)}
 function dayNum(d){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)}
 function sydNow(){var q=new URLSearchParams(location.search).get("date");
  if(/^\d{4}-\d{2}-\d{2}$/.test(q||"")){var a=q.split("-").map(Number),dt=new Date(a[0],a[1]-1,a[2]);if(dt<=new Date())return dt}
@@ -489,36 +513,38 @@ function round(){
   var h=pool.filter(function(c){return c.hid&&!used[c.b]})[0];
   if(h)for(var q=bad.length-1;q>=0;q--){if(!bad[q].hid){bad[q]=h;break}}
  }
- bad=bad.slice(0,3).sort(function(a,b){return b.w-a.w});
- bad.forEach(function(c,ix){bad[ix]={b:c.b,t:c.t,r:c.r,hid:c.hid,pts:PTS[ix]}});
+ bad=bad.slice(0,3).sort(function(a,b){return harmScore(b)-harmScore(a)});
+ bad.forEach(function(c,ix){bad[ix]={b:c.b,t:c.t,r:c.r,hid:c.hid,h:c.h,pts:PTS[ix]}});
  var g=goodFor(p,r);g={good:1,t:g.t,r:g.r,pts:0};
  S.opts=shuffle(bad.concat([g]));
  var mood=Math.min(4,Math.round(r*0.7+(S.score/100)*2.2));
+ var sofar=r?'<details class="sofar" open><summary>The visit so far</summary><ol>'+S.log.map(function(L,q){
+  return "<li><span class=\"pt0\">+"+L.pts+'</span><b>'+STAGE[q].k+"</b>"+L.t+"<br><i>"+L.r+"</i></li>"}).join("")+"</ol></details>":"";
  app.innerHTML='<div class="lbar"><span class="gpill">Round '+(r+1)+" of 5</span><span class=\"gpill\">Harm "+S.score+"/100</span></div>"+
   '<div class="pt"><div class="pt-h">'+face(p,mood)+'<div><div class="t">'+esc(p.n)+", "+p.a+'</div><div style="font-size:13px;color:var(--muted)">'+esc(p.job)+" \u00b7 "+MOODS[mood]+'</div></div></div>'+
   '<p class="say">'+esc(r?(S.log[r-1]&&S.log[r-1].r)||p.say:p.say)+"</p></div>"+
   '<div class="hand-h"><span class="k">'+esc(STAGE[r].k)+"</span><b>"+esc(STAGE[r].q)+"</b></div>"+
-  '<div class="opts">'+S.opts.map(function(c,ix){return '<button class="o" data-i="'+ix+'">'+c.t+"</button>"}).join("")+"</div>";
+  sofar+'<div class="opts">'+S.opts.map(function(c,ix){return '<button class="o" data-i="'+ix+'">'+c.t+"</button>"}).join("")+"</div>";
  app.querySelectorAll(".o").forEach(function(b){b.onclick=function(){pick(+b.getAttribute("data-i"))}});
 }
 function pick(ix){
  var c=S.opts[ix],p=S.p,r=S.i,best=Math.max.apply(null,S.opts.map(function(o){return o.pts}));
  S.score+=c.pts;
  if(c.b)S.bias[c.b]=(S.bias[c.b]||0)+1;
- S.log.push({t:c.t,r:c.r,pts:c.pts,b:c.b});
+ S.log.push({t:c.t,r:c.r,pts:c.pts,b:c.b,h:c.h});
  var mood=Math.min(4,Math.round((r+1)*0.7+(S.score/100)*2.2));
- var miss=c.pts<best?'<p class="also">The most damaging thing available was \u201c'+S.opts.filter(function(o){return o.pts===best})[0].t.replace(/^\u201c|\u201d$/g,"")+'\u201d \u2014 '+best+" points.</p>":"";
+ var miss=c.pts<best?'<p class="also">The worst thing you could have said was \u201c'+S.opts.filter(function(o){return o.pts===best})[0].t.replace(/^\u201c|\u201d$/g,"")+'\u201d \u2014 '+best+" points.</p>":"";
  app.innerHTML='<div class="rv'+(c.pts?" miss":"")+'"><div class="rv-h">'+face(p,mood)+'<div><span class="k">Round '+(r+1)+'</span><h2>+'+c.pts+" points</h2></div></div>"+
-  '<p class="used">You said: <b>'+c.t+"</b>"+(c.b?'<br>'+(c.hid?'<b class="hidtag">Hidden bias.</b> That\u2019s <b>':'That\u2019s <b>')+B[c.b].n.toLowerCase()+"</b>.":"<br>That one did no harm. No points.")+"</p>"+
+  '<p class="used">You said: <b>'+c.t+"</b>"+(c.b?'<br>'+(c.hid?'<b class="hidtag">Hidden.</b> That\u2019s <b>':'That\u2019s <b>')+B[c.b].n.toLowerCase()+"</b>.":"<br>That did no harm. No points.")+"</p>"+(c.h?'<p class="also"><b>Harm:</b> '+H[c.h]+"</p>":"")+
   '<p><i>'+c.r+"</i></p>"+miss+
   (c.b?'<div class="bt"><span class="k">'+(c.hid?"Hidden: ":"")+B[c.b].n+'</span><p>'+esc(B[c.b].d)+'</p><p><b>Instead:</b> '+esc(B[c.b].fix)+"</p></div>":"")+
-  '<button class="go" id="nx">'+(r<4?"Next round":"See the damage")+"</button></div>";
+  '<button class="go" id="nx">'+(r<4?"Next round":"See what happened")+"</button></div>";
  document.getElementById("nx").onclick=function(){S.i++;S.i<5?round():end()};
  window.scrollTo({top:app.getBoundingClientRect().top+window.scrollY-70,behavior:"smooth"});
 }
 function end(){
  var p=S.p,s=S.score,k=Object.keys(S.bias).sort(function(a,b){return S.bias[b]-S.bias[a]});
- var rank=s>=85?"Consultant in Dismissal":s>=60?"Registrar of Reassurance":s>=35?"Still doing harm":s>0?"Nearly listened":"You actually listened";
+ var rank=s>=85?"You did real harm":s>=60?"You did some harm":s>=35?"You did a bit of harm":s>0?"You nearly listened":"You actually listened";
  var dstr=new Date(S.n*864e5).toISOString().slice(0,10);
  app.innerHTML='<div class="end"><span class="k">Harm score</span><h2>'+s+'/100 \u00b7 '+rank+"</h2>"+
   '<div class="rv miss" style="margin:14px 0"><div class="rv-h">'+face(p,4,s>=35?"down":"ok")+'<div><span class="k">What it actually was</span><h2>'+esc(p.dx)+"</h2></div></div>"+
