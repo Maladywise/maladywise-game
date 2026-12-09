@@ -1889,6 +1889,13 @@
 "label": "Medicine",
 "title": "Beta blockers"
 },
+"medicines-betel-nut": {
+"url": "/medicines/betel-nut/",
+"key": "cc0d9c89f308",
+"v": "b537affc",
+"label": "Medicine",
+"title": "Betel nut (areca nut)"
+},
 "medicines-biotin": {
 "url": "/medicines/biotin/",
 "key": "a04552228715",
@@ -1937,6 +1944,13 @@
 "v": "047f1747",
 "label": "Medicine",
 "title": "Calcium supplements"
+},
+"medicines-cannabis": {
+"url": "/medicines/cannabis/",
+"key": "df5d42593513",
+"v": "3c27f91b",
+"label": "Medicine",
+"title": "Cannabis (recreational)"
 },
 "medicines-cefalexin": {
 "url": "/medicines/cefalexin/",
@@ -2330,6 +2344,13 @@
 "label": "Medicine",
 "title": "Naltrexone (for alcohol)"
 },
+"medicines-nitrous-oxide": {
+"url": "/medicines/nitrous-oxide/",
+"key": "ed8d72bb55b4",
+"v": "28873ea0",
+"label": "Medicine",
+"title": "Nitrous oxide (nangs)"
+},
 "medicines-nsaids": {
 "url": "/medicines/nsaids/",
 "key": "3f394451ba50",
@@ -2434,6 +2455,13 @@
 "v": "b45e690d",
 "label": "Medicine",
 "title": "Probiotics"
+},
+"medicines-psilocybin": {
+"url": "/medicines/psilocybin/",
+"key": "3d0e986e83aa",
+"v": "3b8d6c13",
+"label": "Medicine",
+"title": "Psilocybin (magic mushrooms)"
 },
 "medicines-psyllium": {
 "url": "/medicines/psyllium/",
@@ -2603,6 +2631,13 @@
 "label": "Medicine",
 "title": "Vedolizumab"
 },
+"medicines-vitamin-b-complex": {
+"url": "/medicines/vitamin-b-complex/",
+"key": "b0435f70719f",
+"v": "c2303906",
+"label": "Medicine",
+"title": "Vitamin B complex"
+},
 "medicines-vitamin-b12-supplements": {
 "url": "/medicines/vitamin-b12-supplements/",
 "key": "34bf51752c78",
@@ -2623,6 +2658,13 @@
 "v": "dfce17e4",
 "label": "Medicine",
 "title": "Vitamin D supplements"
+},
+"medicines-vitamin-k": {
+"url": "/medicines/vitamin-k/",
+"key": "39ec1d73e001",
+"v": "be27844d",
+"label": "Medicine",
+"title": "Vitamin K"
 },
 "medicines-weight-loss-medicines": {
 "url": "/medicines/weight-loss-medicines/",

@@ -2449,6 +2449,37 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     b.addEventListener("click", function () { var on = b.getAttribute("aria-pressed") !== "true"; set(on); try { history.replaceState(null, "", on ? "#kids" : location.pathname); } catch (e) {} });
     if (location.hash === "#kids") set(true);
   }
+  // 9 Dec 2026 (owner): the Medicines list mixes prescription medicines, supplements and recreational drugs in one
+  // A–Z. These chips filter by the data-g group on each item, and hide the A–Z bar while a filter is on because
+  // the letters no longer line up. #supplements and #recreational open the list already filtered.
+  var MED_G = [["supp", "Supplements and herbs", "supplements"], ["rec", "Recreational drugs", "recreational"]];
+  function medGroups() {
+    if (location.pathname !== "/medicines/") return;
+    var ul = document.getElementById("med-list"); if (!ul || document.querySelector(".mw-gchips")) return;
+    var li = [].slice.call(ul.children).filter(function (x) { return x.tagName === "LI"; });
+    var have = {}; li.forEach(function (x) { have[x.getAttribute("data-g") || "rx"] = 1; });
+    var sets = MED_G.filter(function (g) { return have[g[0]]; }); if (!sets.length) return;
+    var h = '<div class="mw-gchips" role="group" aria-label="Filter by kind"><button type="button" data-g="" aria-pressed="true">All<small>' + li.length + "</small></button>";
+    sets.forEach(function (g) {
+      var n = li.filter(function (x) { return x.getAttribute("data-g") === g[0]; }).length;
+      h += '<button type="button" data-g="' + g[0] + '" aria-pressed="false">' + g[1] + "<small>" + n + "</small></button>";
+    });
+    h += "</div>";
+    var q = document.querySelector(".lsrch");
+    (q || ul).insertAdjacentHTML(q ? "afterend" : "beforebegin", h);
+    var box = document.querySelector(".mw-gchips");
+    function set(g) {
+      [].slice.call(box.children).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-g") === g ? "true" : "false"); });
+      li.forEach(function (x) { x.classList.toggle("mw-ghide", !!g && (x.getAttribute("data-g") || "rx") !== g); });
+      var bar = document.querySelector(".azbar"); if (bar) bar.hidden = !!g;
+      try { history.replaceState(null, "", g ? "#" + (sets.filter(function (s2) { return s2[0] === g; })[0] || [])[2] : location.pathname); } catch (e) {}
+    }
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest("button[data-g]"); if (!b) return;
+      set(b.getAttribute("aria-pressed") === "true" ? "" : b.getAttribute("data-g"));
+    });
+    sets.forEach(function (g) { if (location.hash === "#" + g[2]) set(g[0]); });
+  }
   // A–Z jump bar under the search box on the big alphabetical lists (Conditions, Medicines).
   function azBar() {
     if (!/^\/(conditions|medicines)\/$/.test(location.pathname)) return;
@@ -2619,7 +2650,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     q.value = ""; run();
   }
   function page() { try { notFound(); } catch (e) {} var sab = document.getElementById("mw-about-static"); if (sab && NORMIE && sab.getAttribute("data-normie") !== "neutral") sab.hidden = true;
-    social(); topBar(null, "/"); var slot = document.getElementById("nl-slot"); if (slot) slot.outerHTML = NL_HTML; infoExtras(); listSearch(); try { azBar(); } catch (e) {} try { kidsChip(); } catch (e) {} try { medPrint(); } catch (e) {} try { slides(); } catch (e) {} try { betaTags(); } catch (e) {} weeklyDose(); try { arcadeBox(); } catch (e) {} try { otherPagesPanel(); } catch (e) {} }
+    social(); topBar(null, "/"); var slot = document.getElementById("nl-slot"); if (slot) slot.outerHTML = NL_HTML; infoExtras(); listSearch(); try { azBar(); medGroups(); } catch (e) {} try { kidsChip(); } catch (e) {} try { medPrint(); } catch (e) {} try { slides(); } catch (e) {} try { betaTags(); } catch (e) {} weeklyDose(); try { arcadeBox(); } catch (e) {} try { otherPagesPanel(); } catch (e) {} }
   // Zebra Mail issues: card layout, a topic mascot beside every story, short headline + quieter detail (CSS in shell.css .wd)
   var WD_TOPICS = [
     [/heart|cardi|blood pressure|hypertens|ecg|stroke|cholesterol|statin/i, "arrhythmix"],
