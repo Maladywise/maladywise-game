@@ -1,5 +1,6 @@
 <style>
 .lbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.gpill.lvl{background:var(--gold);border-color:var(--gold);color:#2A1220}
 .gpill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
 .gpill.tm{font-variant-numeric:tabular-nums}
 .gpill.tm.hot{background:#B3261E;color:#fff;border-color:#B3261E}
@@ -482,19 +483,20 @@ function sydNow(){var q=new URLSearchParams(location.search).get("date");
  if(/^\d{4}-\d{2}-\d{2}$/.test(q||"")){var a=q.split("-").map(Number),dt=new Date(a[0],a[1]-1,a[2]);if(dt<=new Date())return dt}
  return new Date()}
 window.MW_LABDATED=true;
-// Difficulty. Easy serves the blunt lines, Einstein serves only the ones that sound like good medicine.
+// Difficulty follows the day, the same curve the rest of the site uses: Easy on Monday and Tuesday, Medium
+// midweek, Hard at the weekend, Genius on Sunday, and Einstein on a full moon. No buttons; the day decides.
 // 10 Dec 2026 (owner).
-var MODE="medium";
-try{MODE=localStorage.getItem("mw-gaslitis-mode")||"medium"}catch(e){}
-(function(){var box=document.querySelector(".modes");if(!box)return;
- function paint(){[].slice.call(box.children).forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-m")===MODE?"true":"false")})}
- box.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button[data-m]");if(!b)return;
-  MODE=b.getAttribute("data-m");try{localStorage.setItem("mw-gaslitis-mode",MODE)}catch(x){}paint()});
- paint();})();
+var WEEK=["Genius","Easy","Easy","Medium","Medium","Hard","Hard"];
+function levelFor(d){
+ if(window.MW_FULLMOON&&MW_FULLMOON(d))return "Einstein";
+ return WEEK[d.getDay()];
+}
+var MODE="Medium";
 // How many of the three harmful options must be hidden ones.
-var MIN_HID={easy:0,medium:1,hard:2,einstein:3};
+var MIN_HID={Easy:0,Medium:1,Hard:2,Genius:3,Einstein:3};
 function start(){
  var n=dayNum(sydNow());
+ MODE=levelFor(sydNow());
  S={i:0,score:0,bias:{},log:[],p:P[((n%P.length)+P.length)%P.length],n:n,m:{hope:10,anger:0,pain:4,fear:2}};
  round();
 }
@@ -517,7 +519,7 @@ function round(){
  while(have<want&&spare.length){var h=spare.shift();
   var at=-1;for(var q=bad.length-1;q>=0;q--){if(!bad[q].hid){at=q;break}}
   if(at<0)break; used[h.b]=1; bad[at]=h; have++;}
- if(MODE==="easy"){ // prefer the blunt ones where there is a choice
+ if(MODE==="Easy"){ // prefer the blunt ones where there is a choice
   var blunt=pool.filter(function(c){return !c.hid&&!used[c.b]});
   for(var z=0;z<bad.length&&blunt.length;z++){if(bad[z].hid){var t=blunt.shift();used[t.b]=1;bad[z]=t}}
  }
@@ -528,7 +530,7 @@ function round(){
  var mood=moodNow();
  var sofar=r?'<details class="sofar" open><summary>The visit so far</summary><ol>'+S.log.map(function(L,q){
   return "<li><span class=\"pt0\">+"+L.pts+'</span><b>'+STAGE[q].k+"</b>"+L.t+"<br><i>"+L.r+"</i></li>"}).join("")+"</ol></details>":"";
- app.innerHTML='<div class="lbar"><span class="gpill">Round '+(r+1)+" of 5</span><span class=\"gpill\">Harm "+S.score+"/100</span></div>"+
+ app.innerHTML='<div class="lbar"><span class="gpill">Round '+(r+1)+' of 5</span><span class="gpill">Harm '+S.score+'/100</span><span class="gpill lvl">'+MODE+"</span></div>"+
   '<div class="pt"><div class="pt-h">'+face(p,mood)+'<div><div class="t">'+esc(p.n)+", "+p.a+'</div><div style="font-size:13px;color:var(--muted)">'+esc(p.job)+" \u00b7 "+MOODS[mood]+'</div></div></div>'+meterBars()+
   '<p class="say">'+esc(r?(S.log[r-1]&&S.log[r-1].r)||p.say:p.say)+"</p></div>"+
   '<div class="hand-h"><span class="k">'+esc(STAGE[r].k)+"</span><b>"+esc(STAGE[r].q)+"</b></div>"+

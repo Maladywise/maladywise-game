@@ -28,6 +28,7 @@
 <style>:root{--mg-a:#7A2E5C;--mg-b:#4A1A38;--mg-hi:#FFE08A}
 #lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 #lb-game .lbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+#lb-game .gpill.lvl{background:var(--gold);border-color:var(--gold);color:#2A1220}
 #lb-game .gpill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
 #lb-game .gpill.tm{font-variant-numeric:tabular-nums}
 #lb-game .gpill.tm.hot{background:#B3261E;color:#fff;border-color:#B3261E}
@@ -123,7 +124,7 @@
 #lb-game .lb-vote div{display:flex;gap:8px;justify-content:center}
 #lb-game .lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}
 #lb-game .lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}
-.lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}.mg-intro .mg-tag{display:block;background:none;border:0;padding:0;margin:0 auto 12px;text-align:center;font:700 15px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92}.mg-warn{margin:14px auto 0;max-width:520px;border:2px solid var(--mg-hi,#FFE08A);border-radius:16px;padding:14px 16px;text-align:left;background:rgba(0,0,0,.18)}.mg-warn b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}.mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}.modes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px auto 0;max-width:420px}.modes button{flex:1 1 calc(50% - 8px);min-width:120px;min-height:44px;padding:10px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font:700 15px Poppins,system-ui,sans-serif;cursor:pointer}.modes button[aria-pressed="true"]{background:var(--mg-hi,#FFE08A);border-color:var(--mg-hi,#FFE08A);color:#2A1220}</style>
+.lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}.mg-intro .mg-tag{display:block;background:none;border:0;padding:0;margin:0 auto 12px;text-align:center;font:700 15px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92}.mg-warn{margin:14px auto 0;max-width:520px;border:2px solid var(--mg-hi,#FFE08A);border-radius:16px;padding:14px 16px;text-align:left;background:rgba(0,0,0,.18)}.mg-warn b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}.mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}</style>
 <script defer src="/assets/games.js?v=144"></script>
 <script defer src="/assets/shell.js?v=430"></script>
 <script type="application/ld+json" id="mw-share-ld">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://maladywise.com/nomulous/#webpage", "url": "https://maladywise.com/nomulous/", "name": "Nomulous: Name the Medical Eponym | Malady Wise", "image": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/nomulous.png?v=57631157", "width": 1200, "height": 630}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/nomulous.png?v=57631157", "width": 1200, "height": 630}}</script>
@@ -136,9 +137,8 @@
     <h1>Gaslitis</h1>
     <p class="mg-tag">First of all, maximise harm.</p>
     <p class="mg-lede">You’re the doctor, and the aim is to do as much damage as you can. One patient a day, five rounds, four things you could say each time. At the end you find out what was actually wrong with them.</p>
-    <div class="modes" role="group" aria-label="Difficulty"><button type="button" data-m="easy">Easy</button><button type="button" data-m="medium" aria-pressed="true">Medium</button><button type="button" data-m="hard">Hard</button><button type="button" data-m="einstein">Einstein</button></div>
     <button class="big" type="button" id="lb-play">Start</button>
-    <p class="mg-small"><i>Every line in this game is something real patients report being told. The harder the mode, the more of them sound like good medicine.</i></p>
+    <p class="mg-small"><i>Every line in this game is something real patients report being told. Easier at the start of the week, harder by the weekend — and the harder it gets, the more of them sound like good medicine.</i></p>
     <div class="mg-warn"><b>⚠ Warning: satire</b><p>The role is the wrong way round on purpose. You play the doctor doing the harm, because these shortcuts are easier to recognise from the inside than from a lecture. Doing well here means doing badly by the patient.</p><p>A teaching game, not a guide. Not medical advice, not legal advice. The patients are invented. The lines are drawn from what patients report being told, and from published work on bias and diagnostic error, cited on every case.</p><p>If any of it is close to something that happened to you, that is because it happens often. In Australia you can raise it with the health complaints body in your state, or with Ahpra.</p></div>
   </section>
   <section class="lb-game" id="lb-game" hidden>
@@ -544,19 +544,20 @@ function sydNow(){var q=new URLSearchParams(location.search).get("date");
  if(/^\d{4}-\d{2}-\d{2}$/.test(q||"")){var a=q.split("-").map(Number),dt=new Date(a[0],a[1]-1,a[2]);if(dt<=new Date())return dt}
  return new Date()}
 window.MW_LABDATED=true;
-// Difficulty. Easy serves the blunt lines, Einstein serves only the ones that sound like good medicine.
+// Difficulty follows the day, the same curve the rest of the site uses: Easy on Monday and Tuesday, Medium
+// midweek, Hard at the weekend, Genius on Sunday, and Einstein on a full moon. No buttons; the day decides.
 // 10 Dec 2026 (owner).
-var MODE="medium";
-try{MODE=localStorage.getItem("mw-gaslitis-mode")||"medium"}catch(e){}
-(function(){var box=document.querySelector(".modes");if(!box)return;
- function paint(){[].slice.call(box.children).forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-m")===MODE?"true":"false")})}
- box.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button[data-m]");if(!b)return;
-  MODE=b.getAttribute("data-m");try{localStorage.setItem("mw-gaslitis-mode",MODE)}catch(x){}paint()});
- paint();})();
+var WEEK=["Genius","Easy","Easy","Medium","Medium","Hard","Hard"];
+function levelFor(d){
+ if(window.MW_FULLMOON&&MW_FULLMOON(d))return "Einstein";
+ return WEEK[d.getDay()];
+}
+var MODE="Medium";
 // How many of the three harmful options must be hidden ones.
-var MIN_HID={easy:0,medium:1,hard:2,einstein:3};
+var MIN_HID={Easy:0,Medium:1,Hard:2,Genius:3,Einstein:3};
 function start(){
  var n=dayNum(sydNow());
+ MODE=levelFor(sydNow());
  S={i:0,score:0,bias:{},log:[],p:P[((n%P.length)+P.length)%P.length],n:n,m:{hope:10,anger:0,pain:4,fear:2}};
  round();
 }
@@ -579,7 +580,7 @@ function round(){
  while(have<want&&spare.length){var h=spare.shift();
   var at=-1;for(var q=bad.length-1;q>=0;q--){if(!bad[q].hid){at=q;break}}
   if(at<0)break; used[h.b]=1; bad[at]=h; have++;}
- if(MODE==="easy"){ // prefer the blunt ones where there is a choice
+ if(MODE==="Easy"){ // prefer the blunt ones where there is a choice
   var blunt=pool.filter(function(c){return !c.hid&&!used[c.b]});
   for(var z=0;z<bad.length&&blunt.length;z++){if(bad[z].hid){var t=blunt.shift();used[t.b]=1;bad[z]=t}}
  }
@@ -590,7 +591,7 @@ function round(){
  var mood=moodNow();
  var sofar=r?'<details class="sofar" open><summary>The visit so far</summary><ol>'+S.log.map(function(L,q){
   return "<li><span class=\"pt0\">+"+L.pts+'</span><b>'+STAGE[q].k+"</b>"+L.t+"<br><i>"+L.r+"</i></li>"}).join("")+"</ol></details>":"";
- app.innerHTML='<div class="lbar"><span class="gpill">Round '+(r+1)+" of 5</span><span class=\"gpill\">Harm "+S.score+"/100</span></div>"+
+ app.innerHTML='<div class="lbar"><span class="gpill">Round '+(r+1)+' of 5</span><span class="gpill">Harm '+S.score+'/100</span><span class="gpill lvl">'+MODE+"</span></div>"+
   '<div class="pt"><div class="pt-h">'+face(p,mood)+'<div><div class="t">'+esc(p.n)+", "+p.a+'</div><div style="font-size:13px;color:var(--muted)">'+esc(p.job)+" \u00b7 "+MOODS[mood]+'</div></div></div>'+meterBars()+
   '<p class="say">'+esc(r?(S.log[r-1]&&S.log[r-1].r)||p.say:p.say)+"</p></div>"+
   '<div class="hand-h"><span class="k">'+esc(STAGE[r].k)+"</span><b>"+esc(STAGE[r].q)+"</b></div>"+
