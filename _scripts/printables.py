@@ -36,7 +36,7 @@ CSS = """<style>
 .pr-hub{list-style:none!important;padding:0!important;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .pr-hub li{margin:0!important}.pr-hub a{display:block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
 .pr-hub b{display:block;color:var(--brand,#4A3480)}.pr-hub span{font-size:14px}
-@media screen and (max-width:520px){.pr-sheet{padding:16px 12px 12px}.pr-t th,.pr-t td{padding:6px 5px}.pr-t td.a{min-width:0}.pr-opt{display:block;margin:2px 0;white-space:normal}} /* phones: table fits the sheet (design polish 2 Dec 2026) */
+@media screen and (max-width:520px){.pr-sheet{padding:16px 12px 12px}.pr-t th,.pr-t td{padding:6px 5px}.pr-t td.a{min-width:0}.pr-opt{display:block;margin:2px 0;white-space:normal}.pr-t td.q{min-width:0;font-size:14px;line-height:1.35}.pr-t th{font-size:10px;padding:5px 2px;hyphens:auto;-webkit-hyphens:auto}.pr-t td.b{width:auto;padding:5px 2px}} /* phones: table fits the sheet (design polish 2 Dec 2026) */
 @media print{@page{size:A4;margin:14mm 14mm 12mm}
  html,body{background:#fff!important;height:auto!important}
  body>*:not(main),main>*:not(.pr-sheet),.mw-secret-pill{display:none!important}

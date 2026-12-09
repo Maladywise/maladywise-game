@@ -18,7 +18,7 @@ sys.path.insert(0, HERE)
 BASE = "https://maladywise.com"
 REV_DATE = "2026-11-08"
 REV = "Updated 8 November 2026"
-CALC_V = "2"
+CALC_V = "5"
 
 def _assets():
     """Shared stylesheet/script tags, with ?v= numbers copied from a live tools page so versions stay in step.

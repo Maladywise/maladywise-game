@@ -497,11 +497,11 @@ html[data-theme="dark"] .mw-ticket .d{color:#16121F}
 #fs-list li[id^="az-"],ul.tx li[id^="az-"]{scroll-margin-top:84px}
 @media print{.azbar{display:none}}
 .doc .lsrch,.doc #fs-q{width:100%;box-sizing:border-box;font:500 16px Poppins,system-ui,sans-serif;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);margin:6px 0 10px}
-.doc ul.fslist{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.doc ul.fslist{list-style:none;padding:0;margin:0;display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}
 .doc ul.fslist li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 14px;line-height:1.4}
 .doc ul.fslist li a{text-decoration:none;color:var(--ink)}
 .doc ul.fslist li span{display:block;font-size:13.5px;color:var(--muted)}
-@media (min-width:700px){.doc ul.fslist{grid-template-columns:1fr 1fr}}
+@media (min-width:700px){.doc ul.fslist{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .card .pill.wk{margin:4px 0 8px}
 .mw-masc-help{display:flex;align-items:center;gap:12px;margin:0 0 10px}
 .mw-masc-help img{flex:none;width:72px;height:72px;animation:mascBob 2.4s ease-in-out infinite}
@@ -1827,7 +1827,7 @@ footer.site.mwf .ft-links>*+*::before{content:none!important}footer.site.mwf .mw
 .logo,.back{display:inline-flex;align-items:center;min-height:44px}
 .printbtn,.btn,.cal-today,.dl-chips button,.cal-yr button,.chip,.play-cta{min-height:44px}
 .mwt-all,.days-jump a,.dd-go,.dl-tx>a,.hday-go,.hday-off,.hday-up,.mw-mestat,.sp-lbb{display:inline-flex;align-items:center;min-height:44px;margin-top:-11px;margin-bottom:-11px}
-@media screen{.src li{margin-bottom:6px}.src li>a{display:inline-block;padding:3px 0;min-height:24px}}
+@media screen{.src li{margin-bottom:6px}.src li>a{display:inline-block;vertical-align:top;padding:3px 0;min-height:24px}}
 details.src-fold>summary{cursor:pointer;font:600 14px var(--body);color:var(--brand);min-height:44px;display:flex;align-items:center}
 details.src-fold[open]>summary{margin-bottom:4px}
 @media (max-width:600px){
@@ -1935,3 +1935,8 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .hday.has-ic .hday-also{clear:none}
 /* Labs tiles on the home page (8 Dec 2026): ordinary puzzle tiles in their own section */
 #g-labs .t3-head span a{color:inherit;text-decoration:underline}
+/* "More medical quizzes" link lists: comfortable tap spacing, columns on wide screens (design polish 9 Dec 2026) */
+.doc nav#more ul{columns:2 240px;column-gap:24px}.doc nav#more ul:not(:has(li:nth-child(8))){columns:auto}.doc nav#more li{break-inside:avoid;margin:0 0 6px}.doc nav#more li>a{display:inline-block;vertical-align:top;padding:3px 0;min-height:24px}
+@media print{.doc nav#more{display:none}}
+/* exercise cards with no picture: let the text use the full card width (design polish 9 Dec 2026) */
+.exh .doc ol.ex>li:not(:has(.exfig)),.exh .doc ol.ex>li:last-child:nth-child(odd):not(:has(.exfig)){grid-template-columns:minmax(0,1fr)}
