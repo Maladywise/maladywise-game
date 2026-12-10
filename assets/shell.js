@@ -2289,7 +2289,11 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var gt = document.createElement("header"); gt.className = "gtitle";
       gt.style.setProperty("--ga", g.accent); gt.style.setProperty("--gad", g.accentDark);
       var spT = g.special && g.special.tagline && g.special.dow === dow && !(g.special.from && today < g.special.from) ? g.special.tagline : g.tagline;
-      gt.innerHTML = "<h1>" + g.name + (g.nmode ? ' <span class="mw-npill">\ud83d\ude42 Normie</span>' : "") + "</h1><p>" + spT + "</p>";
+      // One line under the title, not two. The tagline and the rules line said the same thing on nine games
+      // ("Find the hidden theme words" over "Find the theme words"), so where a rules line is coming, the
+      // tagline is left to the splash and the home card. 10 Dec 2026 (owner).
+      var hasRule = !!(g.help && g.help[0]) && !(NORMIE && !g.nmode);
+      gt.innerHTML = "<h1>" + g.name + (g.nmode ? ' <span class="mw-npill">\ud83d\ude42 Normie</span>' : "") + "</h1>" + (hasRule ? "" : "<p>" + spT + "</p>");
       var hd = box.querySelector(".head");
       if (hd) hd.parentNode.insertBefore(gt, hd.nextSibling); else box.insertBefore(gt, box.firstChild);
     }
