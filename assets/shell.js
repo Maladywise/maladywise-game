@@ -352,25 +352,8 @@
   // Games that count in the current mode (Normie mode: only Normie-capable games).
   function inMode(g) { return !NORMIE || !!g.nmode; }
   // Today's 3 (MW_START in games.js): live daily games in this mode, topped up from MW_ORDER. Shared by the home list and in-game "Next".
-  // Today's 3 (25 Nov 2026): Dxtective and Wordemic always; slot 3 is a special game open right now
-  // (Lunicorn on full-moon days, Toxiquest in December, Fridaemia on Fridays, Dx Gauntlet on Sundays),
-  // otherwise the most-played daily game (today's live counts, or yesterday's early in the day), with Zebritis as the fallback.
-  var SPECIAL3 = [["toxiquest", "Toxiquest", "Poison mysteries", "allergy", "#2E6B3A", "#8FD18A", 4],
-    ["dxtective-gauntlet", "Dx Gauntlet", "Ten cases, no slips", "sherlock", "#4A3480", "#B9A6E8", 8]];
-  function specialNow() {
-    if (NORMIE) return null;
-    var n = new Date(), TDAY = n.getFullYear() + "-" + (n.getMonth() + 1) + "-" + n.getDate(), fm = new Date(typeof mwFullNear === "function" ? mwFullNear(n.getTime()) : 0);
-    var open = { lunicorn: get("mw-open-lunar", "") === TDAY || fm.toDateString() === n.toDateString(), toxiquest: !!get("mw-secret-toxic", 0) || n.getMonth() === 11, fridaemia: n.getDay() === 5 && n >= new Date(2026, 11, 11), "dxtective-gauntlet": n.getDay() === 0 };
-    var h = SPECIAL3.filter(function (x) { return open[x[0]]; })[0];
-    return h ? timedG(h) : null;
-  }
-  function timedG(h) {
-    var td = (get("mw-tdone", {}) || {})[h[0]] === sydToday();
-    return { g: { id: h[0], name: h[1], kind: h[2], path: "/" + h[0] + "/", icon: '<img src="/assets/mascots/' + h[3] + '.svg" alt="" width="44" height="44" data-nolink>', accent: h[4], accentDark: h[5], dailyLine: true, timed: true, tdone: td }, min: h[6] };
-  }
-  // That weekday's specials (STYLE.md schedule): Mon Morphemia Max + Arrhythmix; Tue Glimpsathon; Wed Super Zebritis;
-  // Thu Super Comorbix + Arrhythmix; Fri Wordemic Long; Sat Long Linkase; Sun Anatomegaly Full Body.
-  var DAY3 = [["labelosis", "grandrounds"], ["morphemia", "arrhythmix"], ["glimpsis", "comorbix"], ["zebritis"], ["linkase", "arrhythmix"], ["panelysis"], ["sensitosis"]]; // Cryptoplexy left out of Today's 3 (29 Nov 2026); Fri was Sudokrine (moved to Labs 29 Nov 2026)
+  // Dead since the Today's-3 rework: SPECIAL3, specialNow, timedG and DAY3 were left behind and
+  // referenced only by each other. Removed 11 Dec 2026 (owner).
   // Release-day check for weekly and twice-weekly games (Arrhythmix): open only on their release days.
   function openToday(g) {
     var t = sydToday(); if (!g || !g.live || !inMode(g) || (g.from && g.from > t)) return false;

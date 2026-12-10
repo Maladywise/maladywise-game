@@ -92,5 +92,6 @@ html[data-theme="dark"] #tq .clues .k{color:#16121F}
 #tq .alist{display:grid;gap:6px;margin-top:10px}
 #tq .arow{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);font-size:14px}
 #tq .arow.on{border-color:var(--accent)}
-/* With the answer on screen, the countdown line is noise between the card and the Next button. */
-#tq .wrap:has(.result:not([hidden])) #tq-nextday{display:none}
+/* With the answer on screen the countdown is moved to the end of the page (tq.js), so it reads as a
+   sign-off rather than noise between the card and the Next button. 11 Dec 2026 (owner). */
+#tq .wrap:has(.result:not([hidden])) #tq-nextday{margin-top:14px;text-align:center}

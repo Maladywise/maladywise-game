@@ -5,7 +5,7 @@
    Storage: tq-stats, tq-day-YYYY-MM-DD (shell watches tq-day- for "done"). Medical only. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "4", OPEN = "2026-12-01";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "5", OPEN = "2026-12-01";
   var root = document.getElementById("tq");
   if (!document.querySelector("link[data-tq]")) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "tq.css?v=" + BUILD; l.setAttribute("data-tq", ""); document.head.appendChild(l); }
   root.innerHTML =
@@ -138,6 +138,10 @@
     var share = "Toxiquest #" + D.number + (isLive() ? "" : " (archive)") + " · " + D.difficulty + " ☠️ " + (st.win ? used + "/6" : "X/6") + "\n" + "🟥".repeat(Math.max(0, (st.win ? used : 6) - (st.win ? 1 : 0))) + (st.win ? "🟩" : "") + "\nmaladywise.com/toxiquest/";
     var pct = stats.played ? Math.round(stats.wins / stats.played * 100) : 0, max = Math.max.apply(null, stats.dist.concat([1]));
     r.hidden = false;
+    // The countdown was hidden outright once the answer showed, leaving a live, ticking element at zero
+    // height. It is worth reading at exactly that moment, so move it to the end of the page instead of
+    // leaving it in the gap between the card and the Next button. 11 Dec 2026 (owner).
+    var nd = $("nextday"); if (nd && nd.parentNode) nd.parentNode.appendChild(nd);
     r.innerHTML = '<p class="verdict ' + (st.win ? "ok" : "no") + '">' + (st.win ? "Case closed " + "★".repeat(stars) + "☆".repeat(3 - stars) : "Case unsolved") + "</p>" +
       "<h2>" + esc(C.answer) + "</h2><p class=\"tox\">" + esc(C.toxin) + "</p>" +
       '<div class="box"><p>' + C.win + "</p></div>" +
