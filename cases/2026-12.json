@@ -403,39 +403,43 @@
   "date": "2026-12-11",
   "number": 56,
   "difficulty": "Hard",
-  "title": "The slow climber",
-  "answer": "High-altitude pulmonary oedema",
+  "title": "Cold-season fever",
+  "answer": "Nipah virus encephalitis",
   "accept": [
-   "hape",
-   "high altitude pulmonary oedema",
-   "high altitude pulmonary edema",
-   "altitude pulmonary oedema",
-   "altitude pulmonary edema",
-   "high altitude oedema of the lung",
-   "high altitude lung oedema"
+   "nipah",
+   "nipah virus",
+   "nipah encephalitis",
+   "nipah virus encephalitis",
+   "nipah virus infection",
+   "nipah virus disease",
+   "niv",
+   "niv encephalitis",
+   "henipavirus",
+   "henipavirus encephalitis"
   ],
   "clues": [
    {
-    "t": "36-year-old man, a marathon runner, on day three of a fast Himalayan trek."
+    "t": "42-year-old woman from a village in western Bangladesh, four days of fever and headache."
    },
    {
-    "t": "Today he keeps falling behind. His pack feels twice as heavy."
+    "t": "Today she's drowsy and muddled. Her family say she isn't making sense."
    },
    {
-    "t": "A dry cough kept him up all night."
+    "t": "Since last night she has a cough and is short of breath."
    },
    {
-    "t": "He's breathless just sitting on his bunk. His lips look dusky."
-   },
-   {
-    "t": "SpO₂ 62% at 4,300 m · crackles at both lung bases",
+    "t": "GCS 11 · temp 39.2 °C · RR 28 · SpO₂ 90%",
     "d": 1
    },
    {
-    "t": "He has started coughing up pink, frothy sputum."
+    "t": "CSF: white cells raised (mostly lymphocytes), protein mildly raised, glucose normal",
+    "d": 1
+   },
+   {
+    "t": "About a week before she fell ill she drank fresh, raw date palm sap, collected overnight from trees where fruit bats feed."
    }
   ],
-  "pearl": "Fitness offers no protection. Low oxygen clamps the lung's blood vessels unevenly, and the high-pressure patches leak. It's the leading cause of death from altitude illness, it can come without the classic headache, and descending promptly is the key treatment."
+  "pearl": "Fruit bats (flying foxes) carry the virus without getting sick. In Bangladesh and India it spills over in the cooler months through raw date palm sap or toddy, and it can spread between people, including carers. It was first found in pig farmers in Sungai Nipah, Malaysia, in 1998–99. Death rates run 40–75%, and there's still no approved vaccine or specific drug, so early supportive care and infection control matter. Telangana in India reported deaths this week."
  },
  {
   "date": "2026-12-12",

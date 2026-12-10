@@ -5838,14 +5838,14 @@
   "theme": "Thin air",
   "questions": [
    {
-    "q": "Today is International Mountain Day. Altitude sickness usually becomes a risk above about?",
-    "a": "2,500 m",
+    "q": "In a 2009 trial at 4,340 m in Peru, an iron infusion did what to the altitude rise in lung artery pressure?",
+    "a": "Reversed about 40% of it",
     "w": [
-     "500 m",
-     "1,000 m",
-     "6,000 m"
+     "Made no difference",
+     "Roughly doubled it",
+     "Abolished it completely"
     ],
-    "e": "A lot of ski resorts sit right on the line."
+    "e": "The enzymes that sense oxygen need iron, so low iron makes the body act as if the air is even thinner. Draining iron by venesection pushed the pressure up. A timely one with iron deficiency trending (Smith et al., JAMA 2009)."
    },
    {
     "q": "Which scoring system is best known for assessing acute mountain sickness?",
@@ -5882,14 +5882,14 @@
     "e": "Pushes up your breathing by making the blood a bit more acid."
    },
    {
-    "q": "Does being fit protect against altitude sickness?",
-    "a": "No",
+    "q": "With cold-weather health alerts out in the UK this week: most deaths in cold weather are caused by?",
+    "a": "Heart and lung conditions",
     "w": [
-     "Yes, completely",
-     "Only for marathon runners",
-     "Only above 6,000 m"
+     "Hypothermia",
+     "Falls on ice",
+     "Carbon monoxide"
     ],
-    "e": "Fit people tend to go up faster, which rather makes things worse."
+    "e": "UKHSA says only about 50 UK deaths a year are directly from hypothermia. Cold raises blood pressure and clotting, so heart attacks come first, then strokes, then chest infections. Up a mountain the cold is obvious; at home it's sneakier."
    },
    {
     "q": "Who in 1975 became the first woman to summit Everest?",
