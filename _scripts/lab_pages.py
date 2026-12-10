@@ -49,7 +49,7 @@ GAMES = [
 ]
 INTRO_CSS = (".mg-intro .mg-tag{display:block;background:none;border:0;padding:0;margin:0 auto 12px;text-align:center;font:700 15px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92}"
  ".mg-warn{margin:14px auto 0;max-width:520px;border:2px solid var(--mg-hi,#FFE08A);border-radius:16px;padding:14px 16px;text-align:left;background:rgba(0,0,0,.18)}"
- ".mg-warn b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}"
+ ".mg-warn > b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}"
  ".mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}"
  ".mg-warn details{margin-top:6px}.mg-warn summary{cursor:pointer;font:700 13px Poppins,system-ui,sans-serif;color:var(--mg-hi,#FFE08A)}"
  ".mg-warn details[open] summary{margin-bottom:8px}")
