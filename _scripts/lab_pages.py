@@ -36,18 +36,23 @@ GAMES = [
       masc="Ivo the sceptical owl, who wants to see the evidence", small="<i>Ivo trusts randomised trials, not vibes.</i>", path="lab/bunkemia/"),
  dict(slug="gaslitis", title="Gaslitis: Dismiss the Patient, See What You Missed", desc="A role-reversal teaching game: play the dismissive doctor, then see the diagnosis you missed and who usually hears those lines.",
       a="#7A2E5C", b="#4A1A38", kick="🧪 Labs beta · Role reversal", h1="Gaslitis",
-      lede="You\u2019re the doctor, and the aim is to do as much damage as you can. One patient a day, five rounds, four things you could say each time. At the end you find out what was actually wrong with them.",
+      lede="You\u2019re the doctor, and the aim is to use your words and your bias to hurt the patient.",
       tag="First of all, maximise harm.",
       after=('<div class="mg-warn"><b>\u26a0 Warning: satire</b>'
-             '<p>The role is the wrong way round on purpose. You play the doctor doing the harm, because these shortcuts are easier to recognise from the inside than from a lecture. Doing well here means doing badly by the patient.</p>'
-             '<p>A teaching game, not a guide. Not medical advice, not legal advice. The patients are invented. The lines are drawn from what patients report being told, and from published work on bias and diagnostic error, cited on every case.</p>'
-             '<p>If any of it is close to something that happened to you, that is because it happens often. In Australia you can raise it with the health complaints body in your state, or with Ahpra.</p></div>'),
-      masc="Flick the gas lamp, who knows exactly what gaslighting looks like", small="<i>Every line in this game is something real patients report being told. Easier at the start of the week, harder by the weekend \u2014 and the harder it gets, the more of them sound like good medicine.</i>", path="lab/gaslitis-r8q/"),
+             '<p>The role is the wrong way round on purpose. Doing well here means doing badly by the patient.</p>'
+             '<details><summary>More</summary>'
+             '<p>You play the doctor doing the harm because these shortcuts are easier to recognise from the inside than from a lecture. Easier at the start of the week, harder by the weekend.</p>'
+             '<p>A teaching game, not a guide. Not medical advice, not legal advice. The patients are invented. Every line is something patients report being told, drawn from published work on bias and diagnostic error, cited on each case.</p>'
+             '<p>If any of it is close to something that happened to you, that is because it happens often. In Australia you can raise it with the health complaints body in your state, or with Ahpra.</p>'
+             '</details></div>'),
+      masc="Flick the gas lamp, who knows exactly what gaslighting looks like", small="", path="lab/gaslitis-r8q/"),
 ]
 INTRO_CSS = (".mg-intro .mg-tag{display:block;background:none;border:0;padding:0;margin:0 auto 12px;text-align:center;font:700 15px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92}"
  ".mg-warn{margin:14px auto 0;max-width:520px;border:2px solid var(--mg-hi,#FFE08A);border-radius:16px;padding:14px 16px;text-align:left;background:rgba(0,0,0,.18)}"
  ".mg-warn b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}"
- ".mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}")
+ ".mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}"
+ ".mg-warn details{margin-top:6px}.mg-warn summary{cursor:pointer;font:700 13px Poppins,system-ui,sans-serif;color:var(--mg-hi,#FFE08A)}"
+ ".mg-warn details[open] summary{margin-bottom:8px}")
 VOTE_CSS = (".lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}"
             ".lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}"
             ".lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}"
@@ -91,13 +96,15 @@ for G in GAMES:
             + ('    <p class="mg-tag">%s</p>\n' % G["tag"] if G.get("tag") else "")
             + '    <p class="mg-lede">%s</p>\n'
             + ("    " + G["extra"] + "\n" if G.get("extra") else "")
-            + '    <button class="big" type="button" id="lb-play">Start</button>\n    <p class="mg-small">%s</p>\n'
+            + '    <button class="big" type="button" id="lb-play">Start</button>\n'
+            + ('    <p class="mg-small">%s</p>\n' if G["small"] else "")
             + ("    " + G["after"] + "\n" if G.get("after") else "") + '  </section>\n'
             '  <section class="lb-game" id="lb-game" hidden>\n%s\n  </section>\n'
             '  <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span>'
             '<div><button type="button" data-v="up" aria-label="Thumbs up">\U0001F44D Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">\U0001F44E Not for me</button></div></section>\n'
             '  <p class="mg-foot"><a href="/">&larr; Back to the puzzles</a> · <a href="/contact/">Send feedback</a></p>\n'
-            ) % (G["slug"], G["masc"], G["kick"], G["h1"], G["lede"], G["small"], body)
+            ) % tuple([G["slug"], G["masc"], G["kick"], G["h1"], G["lede"]]
+                       + ([G["small"]] if G["small"] else []) + [body])
     i = h.index('<main class="wrap mg-page">'); j = h.index("  <footer class=\"site\">")
     h = h[:i] + main + h[j:]
     h = re.sub(r'<p class="ft-base"><span class="ft-note">[^<]*</span>', '<p class="ft-base"><span class="ft-note">A Labs beta teaching game. Education only, not advice for an individual patient.</span>', h)
