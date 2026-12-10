@@ -39,7 +39,7 @@ GAMES = [
       lede="You\u2019re the doctor, and the aim is to use your words and bias to dismiss, gaslight and harm the patient.",
       tag="First of all, maximise harm.",
       after=('<div class="mg-warn"><b>\u26a0 Warning: satire</b>'
-             '<p>The role is the wrong way round on purpose. Doing well here means doing badly by the patient.</p>'
+             '<p>The role is reversed on purpose. A high score is a patient failed.</p>'
              '<details><summary>More</summary>'
              '<p>You play the doctor doing the harm because these shortcuts are easier to recognise from the inside than from a lecture. Easier at the start of the week, harder by the weekend.</p>'
              '<p>A teaching game, not a guide. Not medical advice, not legal advice. The patients are invented. Every line is something patients report being told, drawn from published work on bias and diagnostic error, cited on each case.</p>'
