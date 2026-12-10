@@ -7,7 +7,7 @@
    CC BY-SA 4.0, via Wikimedia Commons. Derived images are shared under CC BY-SA 4.0. Check with dactylosis/check.py. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "1", TRIES = 3;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "2", TRIES = 3;
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), NAME = NORMIE ? "Dactylosis (Normie)" : "Dactylosis", PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/";
   var root = document.getElementById("dac");
   if (!document.querySelector("link[data-dac]")) {
@@ -153,7 +153,7 @@
       '<div class="strip">' + P.word.split("").map(function (c) { return '<figure><img src="' + hand(c) + '" alt="Fingerspelled ' + c + '" width="64" height="64" loading="lazy"><figcaption>' + c + "</figcaption></figure>"; }).join("") + "</div>" +
       '<div class="why"><b>' + (NORMIE ? "The word" : "What it means") + "</b><p>" + esc(P.why) + "</p></div>" +
       '<div class="pearl"><b>' + (NORMIE ? "Fun fact" : "Pearl") + "</b><p>" + esc(P.pearl) + "</p></div>" +
-      '<p style="margin:0;font-size:14px">Many words have their own sign. <a class="sb" href="' + sbLink() + '" target="_blank" rel="noopener">See how to sign “' + esc(word.toLowerCase()) + "” on Auslan Signbank &#8599;</a></p>" +
+      '<p class="sbl">Most words have their own sign; some medical terms have none, and get fingerspelled instead. <a class="sb" href="' + sbLink() + '" target="_blank" rel="noopener">Look up “' + esc(word.toLowerCase()) + "” on Auslan Signbank &#8599;</a></p>" +
       '<div class="stats"><div><b>' + stats.played + '</b><span>Played</span></div><div><b>' + pct + '</b><span>Win %</span></div><div><b>' + stats.streak + '</b><span>Streak</span></div><div><b>' + stats.best + "</b><span>Best</span></div></div>" +
       '<div class="dist">' + stats.dist.map(function (c, i) { return "<div><span>" + (i < 3 ? i + 1 : "X") + '</span><i class="' + (i === mine && isLive() ? "me" : "") + '" style="width:' + Math.max(8, Math.round(c / max * 100)) + '%">' + c + "</i></div>"; }).join("") + "</div>" +
       '<pre id="dac-share">' + esc(share) + '</pre><button class="btn" type="button" id="dac-copy">Copy result</button>';

@@ -139,6 +139,7 @@ html[data-theme="dark"] #dac .cbtn{color:#16121F}
 #dac .chart img{width:100%;max-width:84px;aspect-ratio:1;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
 #dac .chart figcaption{font:700 13px var(--body)}
 #dac .sb{display:inline-block;font-weight:600;color:var(--accent)}
+#dac .sbl{margin:10px 0 0;font-size:14px;line-height:1.5}
 #dac .learn{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--paper)}
 #dac .learn summary{cursor:pointer;font-weight:600;color:var(--accent);font-size:14px}
 #dac .learn p{margin:8px 0 0;font-size:13px;color:var(--muted)}
