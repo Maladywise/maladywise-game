@@ -251,11 +251,22 @@
     if (!cache[m]) cache[m] = fetch(BASE + PDIR + m + ".json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
     return cache[m];
   }
+  // 10 Dec 2026 (owner): Sensitosis is a Labs game now, with no new puzzles after 31 Dec 2026. Later days replay the
+  // Nov-Dec bank in order (same round for everyone that day), so it never runs dry.
+  var LAST = "2026-12-31", BANK = ["2026-11", "2026-12"];
+  function dayList(date) {
+    if (date <= LAST) return month(date.slice(0, 7));
+    return Promise.all(BANK.map(month)).then(function (ms) {
+      var all = [].concat.apply([], ms).filter(function (x) { return x.date >= ONE; }); if (!all.length) return [];
+      var k = dayNum(date) - dayNum(LAST) - 1, src = all[k % all.length];
+      return [{ date: date, number: all[all.length - 1].number + k + 1, difficulty: src.difficulty, rounds: src.rounds }];
+    });
+  }
   function prevMonth(m) { var p = m.split("-").map(Number); p[1]--; if (!p[1]) { p[1] = 12; p[0]--; } return p[0] + "-" + ("0" + p[1]).slice(-2); }
   var testsP = fetch(BASE + TFILE + "?v=" + BUILD, { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (j) { TESTS = j.tests; });
   function show(date) {
     today = date; loadDay(); P = null;
-    return Promise.all([testsP, month(date.slice(0, 7))]).then(function (a) {
+    return Promise.all([testsP, dayList(date)]).then(function (a) {
       if (NORMIE) normFoot();
       P = a[1].filter(function (x) { return x.date === date; })[0] || null;
       if (P && date >= ONE && st.g.length <= 1 && (new Date(dayNum(date) * 864e5).getUTCDay() !== 6 || date < "2026-11-21")) P = { date: P.date, number: P.number, difficulty: P.difficulty, rounds: [P.rounds.filter(function (R) { var T = TESTS[R.test] || {}; return !R.twist && !/^same\b/i.test(T.scenario || ""); })[0] || P.rounds[0]] }; // a round that stands alone

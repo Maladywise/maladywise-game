@@ -42,6 +42,8 @@ GAMES = [
      "Opens on Fridays.", "#B07A0C"),
     ("lab/bunkemia", "Bunkemia", "Myth or medicine. Tell the real thing from the nonsense.",
      "Works through its own bank of claims.", "#2E7D6B"),
+    ("sensitosis", "Sensitosis", "How good is that test really? Guess the sensitivity and specificity.",
+     "Replays its own bank of daily rounds.", "#2B7A9E"),
     ("lab/gaslitis-r8q", "Gaslitis", "Role reversal. The consultation from the other chair.",
      "Plays from its own set of scenarios.", "#B23A6F"),
 ]
