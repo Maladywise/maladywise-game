@@ -47,7 +47,10 @@ def do(slug):
         return slug, "no data"
     s = open(f, encoding="utf-8").read()
     added = []
-    if getattr(mod, "EV", None) and 'id="howwell"' not in s:
+    # Some pages already carry a verdict list under an older heading. Treat that as done too, or the page
+    # ends up with two of them. 11 Dec 2026 (owner).
+    has_ev = 'id="howwell"' in s or "What the evidence says" in s
+    if getattr(mod, "EV", None) and not has_ev:
         # sits after Used for, before Side effects
         out = insert_before(s, "Side effects", howwell(mod.EV))
         if out is None:
