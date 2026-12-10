@@ -1968,7 +1968,14 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"],
       ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "The 5pm inbox"],
       ["bunkemia", "Bunkemia", "bunkemia", "/lab/bunkemia/", "#2E6B3A", "#8FD18A", "Myth or medicine"],
-      ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"]
+      ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"],
+      // 10 Dec 2026 (owner): the archived games moved to Labs
+      ["sensitosis", "Sensitosis", "sensitosis", "/sensitosis/", "#B5540C", "#F2A35E", "Test accuracy"],
+      ["suturix", "Suturix", "suturix", "/suturix/", "#C2553A", "#EE8A6A", "Word search"],
+      ["sudokrine", "Sudokrine", "sudokrine", "/sudokrine/", "#5B7F1F", "#A6CF62", "Medical sudoku"],
+      ["cryptogenic", "Cryptoplexy", "cryptogenic", "/cryptoplexy/", "#7A3E8C", "#D59BE6", "Cryptic crossword"],
+      ["dxtective-gauntlet", "Dx Gauntlet", "dx", "/dxtective-gauntlet/", "#4A3480", "#B9A6E8", "10 cases, no slips"],
+      ["dactylosis", "Dactylosis", "dactylosis", "/dactylosis/", "#B4452F", "#F59A80", "Fingerspelling"]
     ];
     var ARCADE_T = [
       ["basil-clover", "Basil + Clover", "basil", "/basil-clover/", "#2B5E80", "#8EB8E8", "Cat chaos"],
