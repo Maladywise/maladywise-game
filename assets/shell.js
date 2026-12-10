@@ -2239,9 +2239,14 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         strip.insertAdjacentHTML("beforeend", '<button type="button" class="mwx-unfold">See all today\u2019s puzzles</button>');
         strip.querySelector(".mwx-unfold").onclick = function () { strip.classList.remove("mwx-fold"); this.remove(); };
       }
+      function nudge() {
+        var t = document.querySelector('[id$="-result"]:not([hidden])') || document.getElementById("mw-next-top");
+        if (!t) return;
+        window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 76, behavior: "smooth" });
+      }
       if (tb.getAttribute("data-h") === th) return;
       tb.innerHTML = th; tb.setAttribute("data-h", th); tb.classList.toggle("mwx-lead", !!ng);
-      if (window.MW_justDone && Date.now() - MW_justDone < 20000 && !tb.getAttribute("data-scrolled")) { tb.setAttribute("data-scrolled", "1"); setTimeout(function () { var sp = document.getElementById("mw-next-top"); if (sp) sp.scrollIntoView({ behavior: "smooth", block: "center" }); }, 3400); } // no hunting for the Next button
+      if (window.MW_justDone && Date.now() - MW_justDone < 20000 && !tb.getAttribute("data-scrolled")) { tb.setAttribute("data-scrolled", "1"); setTimeout(function () { nudge(); }, 3400); } // no hunting for the Next button
       var mb = tb.querySelector(".mwx-more2"); if (mb) mb.onclick = function () { track("next-unsolved/" + g.id, g.name + " next unsolved"); tb.remove(); r0.click(); window.scrollTo({ top: 0, behavior: "smooth" }); };
       var tl = tb.querySelector(".mwx-today"); if (tl) tl.onclick = function () { track("next-today/" + g.id, g.name + " next today"); };
       var mo = tb.querySelector(".mwx-mode"); if (mo) mo.onclick = function () { setMode(NORMIE ? "medical" : "normie"); };
