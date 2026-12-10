@@ -83,6 +83,21 @@ window.MW_GAMES = [
       "A new word arrives at midnight, Sydney time.",
       "Rarely, about one day in 50, you get an Einstein. You will know it when you see it."
     ] },
+  { id: "wordemic-long", kind: "Long word guess", name: "Wordemic Long", path: "wordemic-long/", live: true, from: "2026-12-11", store: { stats: "wl-wde-stats", day: "wl-wde-day-" },
+    tagline: "A longer medical word, every day.",
+    quip: "Eight to ten letters. Room to be wrong in.",
+    helpQuip: "More letters, more tries, more rope.",
+    accent: "#1F6F8B", accentDark: "#5CB8D4",
+    icon: '<svg viewBox="0 0 48 48" fill="#fff" aria-hidden="true"><rect x="2" y="19" width="6" height="10" rx="1.4"/><rect x="9.5" y="19" width="6" height="10" rx="1.4" opacity=".7"/><rect x="17" y="19" width="6" height="10" rx="1.4"/><rect x="24.5" y="19" width="6" height="10" rx="1.4" opacity=".7"/><rect x="32" y="19" width="6" height="10" rx="1.4"/><rect x="39.5" y="19" width="6" height="10" rx="1.4" opacity=".55"/></svg>',
+    help: [
+      "Guess the hidden medical word, eight to ten letters, with extra tries to find it.",
+      "Green: right letter, right spot. Yellow: in the word, wrong spot. Grey: not in the word.",
+      "Every guess must be a real word of today\u2019s length.",
+      "Tries rise with length: seven for eight and nine letters, eight for ten.",
+      "Difficulty rises through the week: Easy Mon-Tue, Medium Wed-Thu, Hard Fri-Sat, Genius Sun.",
+      "Its stats and streak are its own, separate from Wordemic.",
+      "A new word arrives at midnight, Sydney time."
+    ] },
   { id: "comorbix", normieMascot: true, kind: "Word groups", name: "Comorbix", path: "comorbix/", live: true, special: { dow: 4, from: "2026-12-10", short: "\ud83d\udfea Super Thu", label: "\ud83d\udfea Super Comorbix \u00b7 5 groups of 5" }, store: { stats: "cmx-stats", day: "cmx-day-", labels: ["0", "1", "2", "3", "X"], distTitle: " (mistakes per win)" },
     normie: { kind: "Word groups", tagline: "Sixteen words. Four groups. Trust no one.", quip: "Like a group chat, but everyone agrees at the end.", helpQuip: "Red herrings are deliberate. Trust no one.", help: [
       "Find four groups of four words that share something. Normie mode: everyday words, no medicine.",

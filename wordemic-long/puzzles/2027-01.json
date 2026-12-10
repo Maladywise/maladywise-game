@@ -1,0 +1,219 @@
+[
+ {
+  "date": "2027-01-01",
+  "number": 22,
+  "difficulty": "Hard",
+  "word": "ASPIRATE",
+  "definition": "To draw fluid out with suction, or to inhale something into the airway. Both meanings are in daily use, and context does all the work."
+ },
+ {
+  "date": "2027-01-02",
+  "number": 23,
+  "difficulty": "Hard",
+  "word": "TOXAEMIA",
+  "definition": "Toxins circulating in the blood. The older name for pre-eclampsia, 'toxaemia of pregnancy', survives in lay use though the mechanism turned out to be nothing of the sort."
+ },
+ {
+  "date": "2027-01-03",
+  "number": 24,
+  "difficulty": "Genius",
+  "word": "NUTRIENT",
+  "definition": "A substance the body needs for energy, growth or repair. Macronutrients are needed in bulk, micronutrients in milligrams, and both can be deficient at once."
+ },
+ {
+  "date": "2027-01-04",
+  "number": 25,
+  "difficulty": "Easy",
+  "word": "BIOPSIES",
+  "definition": "Samples of tissue taken to examine under a microscope. The plural of biopsy, from the Greek for 'view of the living'."
+ },
+ {
+  "date": "2027-01-05",
+  "number": 26,
+  "difficulty": "Easy",
+  "word": "DIAGNOSIS",
+  "definition": "Working out which disease is causing a patient's problem. From the Greek for 'knowing apart' — the work is as much ruling out as ruling in."
+ },
+ {
+  "date": "2027-01-06",
+  "number": 27,
+  "difficulty": "Medium",
+  "word": "ARRHYTHMIA",
+  "definition": "Any abnormal heart rhythm, too fast, too slow or irregular. Atrial fibrillation is the commonest sustained one, and a major cause of stroke."
+ },
+ {
+  "date": "2027-01-07",
+  "number": 28,
+  "difficulty": "Medium",
+  "word": "DUODENUM",
+  "definition": "The first stretch of small intestine, just past the stomach. Named from the Latin for twelve, because it is about twelve finger-breadths long."
+ },
+ {
+  "date": "2027-01-08",
+  "number": 29,
+  "difficulty": "Hard",
+  "word": "THORACIC",
+  "definition": "Relating to the chest. The thoracic spine has twelve vertebrae, each carrying a pair of ribs."
+ },
+ {
+  "date": "2027-01-09",
+  "number": 30,
+  "difficulty": "Hard",
+  "word": "VIRULENCE",
+  "definition": "How much damage a pathogen does once it has infected a host. It is distinct from transmissibility: a germ can spread easily and harm little, or the reverse."
+ },
+ {
+  "date": "2027-01-10",
+  "number": 31,
+  "difficulty": "Genius",
+  "word": "VASCULAR",
+  "definition": "Relating to blood vessels. Vascular dementia, the second commonest form, comes from the cumulative damage of small strokes."
+ },
+ {
+  "date": "2027-01-11",
+  "number": 32,
+  "difficulty": "Easy",
+  "word": "CLAVICLE",
+  "definition": "The collarbone, strutting the shoulder away from the chest. It is the most commonly fractured bone in the body, and the first bone to begin forming in a fetus."
+ },
+ {
+  "date": "2027-01-12",
+  "number": 33,
+  "difficulty": "Easy",
+  "word": "CARTILAGE",
+  "definition": "Firm, flexible connective tissue that cushions joints and shapes the nose and ears. It has no blood supply of its own, which is why damaged cartilage heals so poorly."
+ },
+ {
+  "date": "2027-01-13",
+  "number": 34,
+  "difficulty": "Medium",
+  "word": "JAUNDICE",
+  "definition": "Yellowing of the skin and eyes from a build-up of bilirubin. It usually shows in the whites of the eyes before the skin, which is why that is checked first."
+ },
+ {
+  "date": "2027-01-14",
+  "number": 35,
+  "difficulty": "Medium",
+  "word": "CAESAREAN",
+  "definition": "Delivery of a baby through an incision in the abdomen and uterus. The story that Julius Caesar was born this way is almost certainly a myth, since his mother lived for decades afterwards."
+ },
+ {
+  "date": "2027-01-15",
+  "number": 36,
+  "difficulty": "Hard",
+  "word": "RECEPTOR",
+  "definition": "A protein that a hormone, drug or transmitter binds to in order to act. Most drugs work by occupying one, either switching it on or blocking it."
+ },
+ {
+  "date": "2027-01-16",
+  "number": 37,
+  "difficulty": "Hard",
+  "word": "MENINGES",
+  "definition": "The three membranes wrapping the brain and spinal cord: dura, arachnoid and pia. Inflammation of them is meningitis."
+ },
+ {
+  "date": "2027-01-17",
+  "number": 38,
+  "difficulty": "Genius",
+  "word": "RHEUMATIC",
+  "definition": "Relating to rheumatism, and to rheumatic fever following untreated strep throat. Rheumatic heart disease remains far more common in Aboriginal and Torres Strait Islander communities than elsewhere in Australia."
+ },
+ {
+  "date": "2027-01-18",
+  "number": 39,
+  "difficulty": "Easy",
+  "word": "MEDICINE",
+  "definition": "Both the practice of treating illness and the substances used to do it. The word shares a root with the Latin 'mederi', to heal, which also gives us 'remedy'."
+ },
+ {
+  "date": "2027-01-19",
+  "number": 40,
+  "difficulty": "Easy",
+  "word": "ARTERIAL",
+  "definition": "Relating to the arteries, the vessels carrying blood away from the heart. Arterial blood is bright red because the haemoglobin is carrying oxygen."
+ },
+ {
+  "date": "2027-01-20",
+  "number": 41,
+  "difficulty": "Medium",
+  "word": "DERMATITIS",
+  "definition": "Inflammation of the skin, red, itchy and sometimes weeping. Contact dermatitis needs the trigger found and removed, so the history matters more than the rash."
+ },
+ {
+  "date": "2027-01-21",
+  "number": 42,
+  "difficulty": "Medium",
+  "word": "PLACENTA",
+  "definition": "The organ grown in pregnancy to pass oxygen and nutrients between mother and fetus. It is the only human organ that is built and discarded within a single lifetime."
+ },
+ {
+  "date": "2027-01-22",
+  "number": 43,
+  "difficulty": "Hard",
+  "word": "OPHTHALMIC",
+  "definition": "Relating to the eye. The ophthalmoscope, invented by Helmholtz in 1851, made the living retina visible for the first time."
+ },
+ {
+  "date": "2027-01-23",
+  "number": 44,
+  "difficulty": "Hard",
+  "word": "PHLEBITIS",
+  "definition": "Inflammation of a vein, usually with pain and redness along its line. It is a common complication of an intravenous drip left in too long."
+ },
+ {
+  "date": "2027-01-24",
+  "number": 45,
+  "difficulty": "Genius",
+  "word": "GESTATION",
+  "definition": "The period of development in the uterus. Human pregnancy is dated from the last menstrual period, so the first fortnight of a 40-week gestation precedes conception."
+ },
+ {
+  "date": "2027-01-25",
+  "number": 46,
+  "difficulty": "Easy",
+  "word": "PARALYSIS",
+  "definition": "Loss of the ability to move part of the body, usually from damage to nerves or the brain rather than to muscle. Complete loss is paralysis; partial weakness is paresis."
+ },
+ {
+  "date": "2027-01-26",
+  "number": 47,
+  "difficulty": "Easy",
+  "word": "VITAMINS",
+  "definition": "Organic compounds the body needs in tiny amounts but cannot make for itself. Casimir Funk coined the name in 1912 from 'vital amine', then the amine part turned out to be wrong for most of them and the 'e' was quietly dropped."
+ },
+ {
+  "date": "2027-01-27",
+  "number": 48,
+  "difficulty": "Medium",
+  "word": "ANEURYSM",
+  "definition": "A balloon-like bulge in a weakened artery wall. Most abdominal aortic aneurysms cause no symptoms until they leak, which is why they are screened for rather than waited on."
+ },
+ {
+  "date": "2027-01-28",
+  "number": 49,
+  "difficulty": "Medium",
+  "word": "EMBOLISM",
+  "definition": "Blockage of a vessel by something that travelled there in the blood, usually a clot. A thrombus forms where it sits; an embolus arrives from somewhere else."
+ },
+ {
+  "date": "2027-01-29",
+  "number": 50,
+  "difficulty": "Hard",
+  "word": "DYSPNOEA",
+  "definition": "The medical term for breathlessness. It is a subjective sensation, so it can be severe with normal oxygen levels and absent with low ones."
+ },
+ {
+  "date": "2027-01-30",
+  "number": 51,
+  "difficulty": "Hard",
+  "word": "BRONCHUS",
+  "definition": "One of the two main airways branching from the trachea to the lungs. The right one is wider and more vertical, so inhaled objects usually end up there."
+ },
+ {
+  "date": "2027-01-31",
+  "number": 52,
+  "difficulty": "Genius",
+  "word": "ORTHOSIS",
+  "definition": "An external device supporting or correcting a limb or the spine, such as a brace or splint. A prosthesis replaces a part; an orthosis supports one that is still there."
+ }
+]

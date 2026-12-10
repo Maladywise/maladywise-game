@@ -5,17 +5,22 @@
    Puzzles in puzzles/YYYY-MM.json (date, number, difficulty, word, definition). */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "19";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "21";
   var ROWS = 6, LEN = 5, NUMW = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
   // Normie mode: everyday words from puzzles/normie/, stats under "n-" keys.
-  var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", NAME = NORMIE ? "Wordemic (Normie)" : "Wordemic";
+  // A second page (Wordemic Long) runs this same engine from its own puzzle folder and its own stats, by
+  // setting window.MW_WDE before the script loads. Word lists stay here. 11 Dec 2026 (owner).
+  var CFG = window.MW_WDE || {};
+  var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = (CFG.pfx || "") + (NORMIE ? "n-" : ""), PDIR = CFG.dir || (NORMIE ? "puzzles/normie/" : "puzzles/"), NAME = CFG.name || (NORMIE ? "Wordemic (Normie)" : "Wordemic");
+  // In the standalone long game every answer is long, so there is no separate "long" split to keep.
+  var SPLIT = !CFG.long;
   var root = document.getElementById("wde");
   if (!document.querySelector("link[data-wde]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "wordemic.css?v=" + BUILD; l.setAttribute("data-wde", ""); document.head.appendChild(l);
   }
   root.innerHTML =
     '<div class="wrap">' +
-    ' <div class="head"><span class="eyebrow" id="wde-eyebrow">Wordemic</span><span class="badge" id="wde-badge" hidden></span></div>' +
+    ' <div class="head"><span class="eyebrow" id="wde-eyebrow">' + NAME + '</span><span class="badge" id="wde-badge" hidden></span></div>' +
     ' <p class="longtag" id="wde-long" hidden></p>' +
     ' <div class="msg" id="wde-msg" aria-live="polite"></div>' +
     ' <div class="mw-hints" id="wde-hints" aria-live="polite" hidden></div>' +
@@ -50,7 +55,7 @@
     el.textContent = isLong() ? "Guess the " + LEN + "-letter " + (NORMIE ? "" : "medical ") + "word in " + (NUMT[ROWS] || ROWS) + " tries." : SUB0;
   }
   function isLong() { return LEN !== 5; }
-  function longLabel(d) { return (LEN >= 14 ? "Super " : "") + (new Date(dayNum(d || today) * 864e5).getUTCDay() === 5 ? "Long Friday" : "Long word") + " \u00b7 " + LEN + " letters \u00b7 " + ROWS + " tries"; }
+  function longLabel(d) { return (SPLIT ? (LEN >= 14 ? "Super " : "") + (new Date(dayNum(d || today) * 864e5).getUTCDay() === 5 ? "Long Friday" : "Long word") + " \u00b7 " : "") + LEN + " letters \u00b7 " + ROWS + " tries"; }
   var KEY, st, P = null, WORDS = null;
   function loadDay() { KEY = PFX + "wde-day-" + today; st = load(KEY, { guesses: [], done: false, win: false }); }
   loadDay();
@@ -136,12 +141,12 @@
     if (!st.done) { r.hidden = true; return; }
     var word = P.word.toLowerCase();
     var grid = st.guesses.map(function (g) { return score(g, word).map(function (s) { return s === "hit" ? "\ud83d\udfe9" : s === "near" ? "\ud83d\udfe8" : "\u2b1c"; }).join(""); }).join("\n");
-    var long = isLong(), title = long ? NAME.replace("Wordemic", "Wordemic Long") : NAME;
+    var long = isLong(), title = (long && SPLIT) ? NAME.replace("Wordemic", "Wordemic Long") : NAME;
     var share = title + " #" + P.number + (isLive() ? "" : " (archive)") + " \u00b7 " + P.difficulty + " " + ICON[P.difficulty] + "  " + (st.win ? st.guesses.length : "X") + "/" + ROWS + ((st.hints || []).length ? " \u00b7 \ud83d\udca1" + st.hints.length : "") + "\n" + grid + "\nmaladywise.com";
-    var S = long ? lstats : stats, dist = S.dist, pct = S.played ? Math.round(S.wins / S.played * 100) : 0, max = Math.max.apply(null, dist.concat([1])), mine = st.win ? st.guesses.length - 1 : ROWS;
+    var S = (long && SPLIT) ? lstats : stats, dist = S.dist, pct = S.played ? Math.round(S.wins / S.played * 100) : 0, max = Math.max.apply(null, dist.concat([1])), mine = st.win ? st.guesses.length - 1 : ROWS;
     r.hidden = false;
     r.innerHTML = "<h2>" + P.word + '</h2><p class="def">' + P.definition + "</p>" +
-      (long ? '<p class="lsub">Long Friday stats</p>' : "") +
+      (long && SPLIT ? '<p class="lsub">Long Friday stats</p>' : "") +
       '<div class="stats"><div><b>' + S.played + '</b><span>Played</span></div><div><b>' + pct + '</b><span>Win %</span></div><div><b>' + stats.streak + '</b><span>Streak</span></div><div><b>' + (long ? (S.best ? S.best + "/" + ROWS : "\u2013") : S.best) + "</b><span>" + (long ? "Best go" : "Best") + "</span></div></div>" +
       '<div class="dist">' + dist.map(function (n, i) { return "<div><span>" + (i < dist.length - 1 ? i + 1 : "X") + '</span><i class="' + (i === mine && isLive() ? "me" : "") + '" style="width:' + Math.max(8, Math.round(n / max * 100)) + '%">' + n + "</i></div>"; }).join("") + "</div>" +
       '<pre id="wde-share">' + share + '</pre><button class="btn" type="button" id="wde-copy">Copy result</button>';
@@ -240,7 +245,7 @@
   // ---------- load ----------
   var cache = {};
   function month(m) {
-    if (!cache[m]) cache[m] = fetch(BASE + PDIR + m + ".json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
+    if (!cache[m]) cache[m] = fetch(new URL(PDIR + m + ".json", BASE).href, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
     return cache[m];
   }
   function prevMonth(m) { var p = m.split("-").map(Number); p[1]--; if (!p[1]) { p[1] = 12; p[0]--; } return p[0] + "-" + ("0" + p[1]).slice(-2); }
@@ -259,7 +264,7 @@
       pkIn.maxLength = LEN; buildBoard();
       subtitle(); setTimeout(subtitle, 0); setTimeout(subtitle, 600);
       $("long").hidden = !isLong(); $("long").textContent = isLong() ? longLabel(date) : "";
-      $("eyebrow").textContent = (isLive() ? "Wordemic" : "Archive") + " \u00b7 #" + P.number + " \u00b7 " + nice(date);
+      $("eyebrow").textContent = (isLive() ? NAME : "Archive") + " \u00b7 #" + P.number + " \u00b7 " + nice(date);
       var b = $("badge"); b.hidden = false; b.className = "badge " + P.difficulty; b.innerHTML = (P.difficulty === "Einstein" ? "<svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4\" transform=\"rotate(60 12 12)\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4\" transform=\"rotate(120 12 12)\"/><circle cx=\"12\" cy=\"12\" r=\"1.8\" fill=\"currentColor\"/></svg>" : "") + P.difficulty; root.classList.toggle("einstein", P.difficulty === "Einstein");
       if (!isLive()) say(st.done ? "Archive puzzle. Already done." : "Archive puzzle. Doesn't count towards your streak.");
       else if (st.done) say(st.win ? "Solved. Come back tomorrow." : "You've had your go. Back tomorrow.");
