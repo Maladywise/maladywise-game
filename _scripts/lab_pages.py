@@ -36,7 +36,7 @@ GAMES = [
       masc="Ivo the sceptical owl, who wants to see the evidence", small="<i>Ivo trusts randomised trials, not vibes.</i>", path="lab/bunkemia/"),
  dict(slug="gaslitis", title="Gaslitis: Dismiss the Patient, See What You Missed", desc="A role-reversal teaching game: play the dismissive doctor, then see the diagnosis you missed and who usually hears those lines.",
       a="#7A2E5C", b="#4A1A38", kick="🧪 Labs beta · Role reversal", h1="Gaslitis",
-      lede="You\u2019re the doctor, and the aim is to use your words and your bias to hurt the patient.",
+      lede="You\u2019re the doctor, and the aim is to use your words and bias to dismiss, gaslight and harm the patient.",
       tag="First of all, maximise harm.",
       after=('<div class="mg-warn"><b>\u26a0 Warning: satire</b>'
              '<p>The role is the wrong way round on purpose. Doing well here means doing badly by the patient.</p>'
