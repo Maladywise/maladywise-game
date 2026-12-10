@@ -422,7 +422,7 @@
   window.MW_nextUnplayed = nextUnplayed;
   // "Keep playing" / "Take a break" lists (29 Nov 2026): match the home page, so no Labs games, and weekly games only on
   // their release day; about 5 games, today's unfinished first (in play order), then done ones to fill.
-  var BREAK_LAB = { sudokrine: 1, stackulus: 1, nomulous: 1, gaslitis: 1, bunkemia: 1, sensitosis: 1 };
+  var BREAK_LAB = { sudokrine: 1, stackulus: 1, nomulous: 1, gaslitis: 1, bunkemia: 1, sensitosis: 1, suturix: 1, cryptogenic: 1, dactylosis: 1, "dxtective-gauntlet": 1 };
   function breakList(exId, n) {
     var t = sydToday(), dw = new Date(t + "T12:00:00").getDay(), sk = get("mw-skip-" + t, []) || [];
     var gl = (window.MW_GAMES || []).filter(function (x) {
@@ -1482,9 +1482,11 @@
   // sending people there as "another Labs game" led to a locked page, and it made the count say six against five.
   var LABS_PAGES = [["nomulous", "Nomulous", "/nomulous/"], ["triagic", "Triagic", "/triagic/"],
     ["fridaemia", "Fridaemia", "/fridaemia/"], ["bunkemia", "Bunkemia", "/lab/bunkemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
-    ["sensitosis", "Sensitosis", "/sensitosis/"]]; // 10 Dec 2026 (owner): Sensitosis moved from archived to Labs
+    ["sensitosis", "Sensitosis", "/sensitosis/"], ["suturix", "Suturix", "/suturix/"], ["sudokrine", "Sudokrine", "/sudokrine/"],
+    ["cryptogenic", "Cryptoplexy", "/cryptoplexy/"], ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
+    ["dactylosis", "Dactylosis", "/dactylosis/"]]; // 10 Dec 2026 (owner): every archived game moved to Labs
   // Labs games built on the daily-game engine already get Next / More / Skip and a Past puzzles list, so no second bar.
-  var LABS_OWNBAR = { sensitosis: 1 };
+  var LABS_OWNBAR = { sensitosis: 1, suturix: 1, sudokrine: 1, cryptogenic: 1, dactylosis: 1 };
   // 9 Dec 2026 (owner): Labs games got a thin bar (next game, all Labs, home) while daily games got Next / More /
   // Skip. Same panel for both now. A Labs page says how it serves past days: window.MW_LABPAST = fn (the game shows
   // its own list, e.g. Bunkemia) or window.MW_LABDATED = true (the game reads ?date=, so the shell lists the dates).
@@ -1516,8 +1518,10 @@
       '<a class="mwx-skip mwx-pill2" href="/">Today\u2019s puzzles<small>the daily run</small></a>' +
       '</div><div id="mw-labspast"></div></div>';
     // 10 Dec 2026 (owner): straight under the game, not down past the share card and puzzles list
-    var anchor = main.querySelector("p.how") || main.querySelector(".lb-vote") || main.querySelector(".mg-foot") || main.querySelector("footer.site");
-    if (anchor) anchor.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
+    var anchor = main.querySelector("p.how") || main.querySelector(".lb-vote") || main.querySelector(".mg-foot"), mgEnd = main.querySelector(".mg-end");
+    if (anchor) anchor.insertAdjacentHTML("beforebegin", html);
+    else if (mgEnd) mgEnd.insertAdjacentHTML("afterend", html); // e.g. Dx Gauntlet: straight under the game
+    else if ((anchor = main.querySelector("footer.site"))) anchor.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
     var bar = document.getElementById("mw-labsfoot");
     var mb = bar.querySelector(".mwx-more2");
     if (mb) mb.onclick = function () { track("labs-past/" + me[0], me[1] + " past days"); if (typeof window.MW_LABPAST === "function") window.MW_LABPAST(); else labsPast(me[1]); };
@@ -2302,7 +2306,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=2"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
     if (medOnly || q.get("date") || q.get("play") !== null || sp.hasAttribute("data-skip")) { start(); return; }
     sp.style.setProperty("--accent", accentOf(g));
-    var archNote = LABS_OWNBAR[g.id] ? '<p class="mw-archived">\ud83e\uddea <b>Labs.</b> Not part of the daily run, and it won\u2019t touch your streak. <a href="/labs/">More Labs games \u203a</a> <a href="/">Today\u2019s games \u203a</a></p>' : g.archived ? '<p class="mw-archived">\ud83d\udce6 <b>Archived game.</b> No new puzzles, but past ones still work. <a href="/">Today\u2019s games \u203a</a></p>' : "";
+    var archNote = LABS_PAGES.some(function (x) { return x[0] === g.id; }) ? '<p class="mw-archived">\ud83e\uddea <b>Labs.</b> Not part of the daily run, and it won\u2019t touch your streak. <a href="/labs/">More Labs games \u203a</a> <a href="/">Today\u2019s games \u203a</a></p>' : g.archived ? '<p class="mw-archived">\ud83d\udce6 <b>Archived game.</b> No new puzzles, but past ones still work. <a href="/">Today\u2019s games \u203a</a></p>' : "";
     var einToday = (!g.weekly && !g.dailyLine || (((g.nmode ? window.MW_EINSTEIN_N : window.MW_EINSTEIN) || {})[g.id] || []).indexOf(today) >= 0) && diffFor(g, today, dow) === "Einstein";
     sp.innerHTML = '<div class="splash-in">' + archNote + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + (g.id === "toxiquest" ? mascImg(g.id, "", 44) : g.icon) + "</div><h1 class=\"sp-title\">" + g.name + "</h1><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
       '<button class="big" type="button" id="mw-play">' + (st && st.done ? "Review" : "Play") + "</button>" +

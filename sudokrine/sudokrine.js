@@ -426,7 +426,22 @@
 
   // ---------- load ----------
   var cache = {};
+  // 10 Dec 2026 (owner): a Labs game now, so no new puzzles get written. Months after 2027-03 replay the existing
+  // bank in order (same puzzle for everyone each day, numbering carries on), so it never runs dry.
+  var LASTM = "2027-03", BANKM = ["2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03"];
   function month(m) {
+    if (m > LASTM) {
+      if (!cache[m]) cache[m] = Promise.all(BANKM.map(month)).then(function (ms) {
+        var all = [].concat.apply([], ms).filter(function (x) { return x && x.date; }); if (!all.length) return [];
+        var last = all[all.length - 1], p = m.split("-").map(Number), nd = new Date(Date.UTC(p[0], p[1], 0)).getUTCDate(), out = [];
+        for (var d = 1; d <= nd; d++) {
+          var ds = m + "-" + ("0" + d).slice(-2), k = dayNum(ds) - dayNum(last.date) - 1; if (k < 0) continue;
+          var o = {}, s = all[k % all.length]; for (var q in s) o[q] = s[q]; o.date = ds; o.number = (last.number || all.length) + k + 1; out.push(o);
+        }
+        return out;
+      });
+      return cache[m];
+    }
     if (!cache[m]) cache[m] = fetch(BASE + "puzzles/" + m + ".json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
     return cache[m];
   }

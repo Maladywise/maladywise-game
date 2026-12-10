@@ -189,6 +189,15 @@
   keyboard(); nextNote();
   fetch(BASE + FILE + "?v=" + BUILD, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (list) {
     ALL = Array.isArray(list) ? list : [];
+    // 10 Dec 2026 (owner): a Labs game now. Saturdays after the last written cryptic replay the bank in order.
+    var bank = ALL.slice().sort(function (a, b) { return dayNum(a.date) - dayNum(b.date); });
+    if (bank.length && !NORMIE) {
+      var lastC = bank[bank.length - 1];
+      for (var w = dayNum(lastC.date) + 7, k = 0; w <= dayNum(REAL); w += 7, k++) {
+        var o = {}, s0 = bank[k % bank.length]; for (var q in s0) o[q] = s0[q];
+        o.date = new Date(w * 864e5).toISOString().slice(0, 10); o.number = lastC.number + k + 1; ALL.push(o);
+      }
+    }
     var live = ALL.filter(function (x) { return dayNum(x.date) <= dayNum(REAL); });
     if (!live.length && ALL.length) { REAL = ALL.slice().sort(function (a, b) { return dayNum(a.date) - dayNum(b.date); })[0].date; }
     show(qd && /^\d{4}-\d{2}-\d{2}$/.test(qd) ? sat(qd) : REAL);
