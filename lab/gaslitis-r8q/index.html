@@ -56,10 +56,10 @@
 #lb-game .sofar li b{display:block;font-weight:600}
 #lb-game .sofar li i{color:var(--muted)}
 #lb-game .sofar .pt0{float:right;font-weight:700}
-#lb-game .mtr{display:grid;gap:5px;margin:10px 0 0}
+#lb-game .mtr{display:grid;gap:7px;margin:12px 0 16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 #lb-game .mtr-r{display:grid;grid-template-columns:52px 1fr 44px;align-items:center;gap:8px}
-#lb-game .mtr-r span{font:600 12px Poppins,system-ui,sans-serif;color:var(--muted)}
-#lb-game .mtr-r i{display:block;height:8px;border-radius:999px;background:var(--line);overflow:hidden}
+#lb-game .mtr-r span{font:600 12.5px Poppins,system-ui,sans-serif;color:var(--ink);opacity:.75}
+#lb-game .mtr-r i{display:block;height:9px;border-radius:999px;background:rgba(0,0,0,.08);overflow:hidden}
 #lb-game .mtr-r i b{display:block;height:100%;border-radius:999px;background:var(--plum);transition:width .45s ease}
 #lb-game .mtr-r:first-child i b{background:var(--teal)}
 #lb-game .mtr-r em{font:700 12px Poppins,system-ui,sans-serif;font-style:normal;text-align:right}
@@ -82,16 +82,16 @@
 #lb-game .c .hm{font-size:11px;font-weight:600;background:rgba(0,0,0,.22);border-radius:999px;padding:2px 8px;align-self:flex-start}
 #lb-game .m{display:flex;gap:4px}
 #lb-game .m i{width:10px;height:10px;border-radius:50%;background:var(--dot)}
-#lb-game .rv{background:var(--teal);color:#fff;border-radius:18px;padding:16px;margin:14px 0}
-#lb-game .rv.miss{background:#6B2A4E}
-#lb-game .rv-h{display:flex;gap:14px;align-items:center}
-#lb-game .rv h2{font:700 22px/1.2 var(--display);margin:4px 0 8px}
-#lb-game .rv p{margin:0 0 8px;font-size:15px;line-height:1.5}
-#lb-game .rv .tip{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--gold);background:rgba(255,255,255,.08);border-radius:8px;font-size:14px;line-height:1.4}
-#lb-game .rv .flip{background:rgba(255,255,255,.14);border-radius:12px;padding:10px 12px}
-#lb-game .rv .used{font-size:13px;margin:0 0 8px}
-#lb-game .rv a{color:#fff}
-#lb-game .rv small{font-size:12px;opacity:.88}
+#lb-game .rv{background:var(--card);color:var(--ink);border:2px solid var(--teal);border-radius:18px;padding:18px;margin:14px 0}
+#lb-game .rv.miss{border-color:#8A2E5C}
+#lb-game .rv-h{display:flex;gap:14px;align-items:center;margin-bottom:4px}
+#lb-game .rv h2{font:700 22px/1.2 var(--display);margin:4px 0 6px;color:var(--plum)}
+#lb-game .rv p{margin:0 0 12px;font-size:15px;line-height:1.55}
+#lb-game .rv .tip{margin:14px 0 0;padding:12px 14px;border-left:4px solid var(--gold);background:rgba(0,0,0,.045);border-radius:8px;font-size:14.5px;line-height:1.5}
+#lb-game .rv .flip{background:rgba(0,0,0,.05);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:14px}
+#lb-game .rv .used{font-size:15px;line-height:1.55;margin:0 0 12px}
+#lb-game .rv a{color:var(--plum)}
+#lb-game .rv small{font-size:12.5px;color:var(--muted)}
 #lb-game .go{display:block;width:100%;min-height:50px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:600 16px var(--body);cursor:pointer;margin-top:10px}
 #lb-game .end{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
 #lb-game .end h2{font:700 26px var(--display);margin:0 0 6px}
@@ -105,9 +105,13 @@
 #lb-game .o{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:14px 16px;font:600 16px/1.35 var(--body);text-align:left;cursor:pointer}
 #lb-game .o:hover,#lb-game .o:focus-visible{border-color:var(--ink)}
 #lb-game .flip summary{cursor:pointer}
-#lb-game .bt{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.1)}
+#lb-game .bt{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:rgba(0,0,0,.05);border:1px solid var(--line)}
 #lb-game .bt p{margin:6px 0 0;font-size:14.5px;line-height:1.5}
-#lb-game .bt .also{opacity:.9;font-size:13.5px}
+#lb-game .bt .also{color:var(--muted);font-size:13.5px}
+#lb-game .rv .reply{margin:0 0 10px;font-size:15px;line-height:1.55;color:var(--muted)}
+#lb-game .rv .harm{margin:0 0 14px;font-size:14.5px}
+#lb-game .rv .worst{margin:0;padding:12px 14px;border-radius:12px;background:rgba(0,0,0,.05);border:1px solid var(--line);font-size:14.5px;line-height:1.5}
+#lb-game .rv .worst .k{display:block;font:700 11.5px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 #lb-game .lessons{line-height:1.5}
 #lb-game .lessons li{margin:0 0 6px}
 #lb-game .guide{margin:18px 0 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
@@ -604,10 +608,10 @@ function pick(ix){
  if(c.b)S.bias[c.b]=(S.bias[c.b]||0)+1;
  S.log.push({t:c.t,r:c.r,pts:c.pts,b:c.b,h:c.h});
  var mood=moodNow();
- var miss=c.pts<best?'<p class="also">The worst thing you could have said was \u201c'+S.opts.filter(function(o){return o.pts===best})[0].t.replace(/^\u201c|\u201d$/g,"")+'\u201d \u2014 '+best+" points.</p>":"";
+ var miss=c.pts<best?'<p class="worst"><span class="k">Worst available \u00b7 '+best+' points</span>'+S.opts.filter(function(o){return o.pts===best})[0].t+"</p>":"";
  app.innerHTML='<div class="rv'+(c.pts?" miss":"")+'"><div class="rv-h">'+face(p,mood)+'<div><span class="k">Round '+(r+1)+'</span><h2>+'+c.pts+" points</h2></div></div>"+meterBars()+
-  '<p class="used">You said: <b>'+c.t+"</b>"+(c.b?'<br>'+(c.hid?'<b class="hidtag">Hidden.</b> That\u2019s <b>':'That\u2019s <b>')+B[c.b].n.toLowerCase()+"</b>.":"<br>That did no harm. No points.")+"</p>"+(c.h?'<p class="also"><b>Harm:</b> '+H[c.h]+"</p>":"")+
-  '<p><i>'+c.r+"</i></p>"+miss+
+  '<p class="used">You said: <b>'+c.t+"</b>"+(c.b?'<br>'+(c.hid?'<b class="hidtag">Hidden.</b> That\u2019s <b>':'That\u2019s <b>')+B[c.b].n.toLowerCase()+"</b>.":"<br>That did no harm. No points.")+"</p>"+'<p class="reply"><i>'+c.r+"</i></p>"+(c.h?'<p class="harm"><b>Harm:</b> '+H[c.h]+"</p>":"")+
+  miss+
   (c.b?'<div class="bt"><span class="k">'+(c.hid?"Hidden: ":"")+B[c.b].n+'</span><p>'+esc(B[c.b].d)+'</p><p><b>Instead:</b> '+esc(B[c.b].fix)+"</p></div>":"")+
   '<button class="go" id="nx">'+(r<4?"Next round":"See what happened")+"</button></div>";
  document.getElementById("nx").onclick=function(){S.i++;S.i<5?round():end()};
