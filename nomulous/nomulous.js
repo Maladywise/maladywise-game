@@ -36,8 +36,8 @@
   var Q = picks.map(function (it) { return { it: it, type: N % 3 === 2 && !echo(it) ? "mean" : "name" }; }), LOG = [];
   var KIND = { sign: "Sign", test: "Test", triad: "Triad", syndrome: "Syndrome" };
   function same(it) { return it[1] === "triad" || it[1] === "syndrome" ? ["triad", "syndrome"] : ["sign", "test"]; }
-  function toTop() { // after Next/Finish, bring the new question (or result) back into view, below the sticky header
-    var el = !$("nm-game").hidden ? $("nm-game") : $("nm-end"); if (!el) return;
+  function toTop() { // after Next, bring the new question (or result) back into view, below the sticky header
+    var el = $("nm-game"); if (!el) return;
     var y = el.getBoundingClientRect().top + window.pageYOffset - 90;
     if (window.pageYOffset > y) window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
   }
@@ -63,30 +63,26 @@
         if (!ok) b.classList.add("no"); else score++;
         marks.push(ok ? "🟢" : "🔴"); $("nm-s").textContent = score; LOG[idx] = { it: it, ok: ok, pick: b.textContent, type: q.type };
         var fact = (window.NOMULOUS_FACTS || {})[it[0]];
-        $("nm-why").innerHTML = '<div class="mg-why nm-one"><p><b>' + (ok ? "Named it." : "Not quite.") + " " + G.esc(it[0]) + ":</b> " + G.esc(it[3]) + "." + (q.type === "mean" ? " " + G.esc(it[2]) : "") + '</p><p>&#128220; ' + hist(it[4]) + "</p>" + (fact ? '<p>&#128161; ' + G.esc(fact) + "</p>" : "") + acc(it) + "</div>" +
-          '<p style="text-align:right;margin-top:10px"><button class="big mg-next" type="button" id="nm-next">' + (idx + 1 < Q.length ? "Next" : "Finish") + "</button></p>";
-        $("nm-next").onclick = function () { idx++; if (idx < Q.length) card(); else end(); toTop(); };
-        $("nm-next").focus();
+        // 10 Dec 2026 (owner): emoji lines get a hanging indent (wrapped text lines up after the icon, not under it),
+        // and the last question has no Finish button: the result is saved on answering and Share sits right here,
+        // so the Next / More / Skip bar (shell.js, placed just under the game) is the next thing on screen.
+        var last = idx + 1 >= Q.length;
+        $("nm-why").innerHTML = '<div class="mg-why nm-one"><p><b>' + (ok ? "Named it." : "Not quite.") + " " + G.esc(it[0]) + ":</b> " + G.esc(it[3]) + "." + (q.type === "mean" ? " " + G.esc(it[2]) : "") + '</p><p class="nm-ln"><span class="nm-ic">&#128220;</span><span>' + hist(it[4]) + "</span></p>" + (fact ? '<p class="nm-ln"><span class="nm-ic">&#128161;</span><span>' + G.esc(fact) + "</span></p>" : "") + acc(it) + "</div>" +
+          (last ? '<div class="nm-done"><span>Today: <b>' + score + "/" + Q.length + "</b> " + marks.join("") + '</span><button class="mg-sbtn" type="button" id="nm-share">Share</button></div>'
+            : '<p style="text-align:right;margin-top:10px"><button class="big mg-next" type="button" id="nm-next">Next</button></p>');
+        if (last) { record(); $("nm-share").onclick = shareIt; }
+        else { $("nm-next").onclick = function () { idx++; card(); toTop(); }; $("nm-next").focus(); }
       };
     });
   }
-  var VERDICT = ["Anonymous. Back to the textbook.", "Named it. Your name goes on a sign."];
-  function end() {
+  function record() {
     var first = !G.get(KEY, null);
     G.set(KEY, { score: score, marks: marks.join("") });
     if (first && window.MW_liveDone) window.MW_liveDone("nomulous"); // counts towards "popular today" on the home page (first finish of the day only)
-    $("nm-game").hidden = true; $("nm-end").hidden = false;
-    $("nm-final").textContent = score + "/" + Q.length;
-    $("nm-verdict").textContent = VERDICT[score];
-    // Every answer, with what it means (25 Nov 2026)
-    var rv = $("nm-review"); if (!rv) { rv = document.createElement("div"); rv.id = "nm-review"; rv.className = "nm-review"; $("nm-end").appendChild(rv); }
-    rv.innerHTML = '<p class="mg-q" style="margin-top:14px">All the answers</p><ol class="nm-rv">' + LOG.map(function (x) {
-      return "<li><b>" + (x.ok ? "🟢 " : "🔴 ") + G.esc(x.it[0]) + "</b>: " + G.esc(x.it[3]) + "." + (x.ok ? "" : " <small>(you said " + G.esc(x.pick) + ")</small>") + '<br><span class="nm-rd">' + G.esc(x.it[2]) + "</span></li>";
-    }).join("") + "</ol>";
-    $("nm-share").onclick = function () { G.share("Nomulous " + DAY + " 🏛️ " + score + "/" + Q.length + "\n" + marks.join("") + "\nName the sign. maladywise.com/nomulous/"); };
   }
-  function start() { idx = 0; score = 0; marks = []; LOG = []; var rv0 = $("nm-review"); if (rv0) rv0.innerHTML = ""; r = G.rng("nomulous-" + DAY); $("nm-s").textContent = 0; $("nm-intro").hidden = true; $("nm-end").hidden = true; $("nm-game").hidden = false; card(); }
+  function shareIt() { G.share("Nomulous " + DAY + " 🏛️ " + score + "/" + Q.length + "\n" + marks.join("") + "\nName the sign. maladywise.com/nomulous/"); }
+  function start() { idx = 0; score = 0; marks = []; LOG = []; r = G.rng("nomulous-" + DAY); $("nm-s").textContent = 0; $("nm-intro").hidden = true; $("nm-game").hidden = false; card(); }
   var done = G.get(KEY, null);
   if (done) { $("nm-play").textContent = "Play again"; $("nm-best").innerHTML = "Today: <b>" + done.score + "/" + Q.length + "</b> " + (done.marks || ""); }
-  $("nm-play").onclick = start; $("nm-again").onclick = start;
+  $("nm-play").onclick = start;
 })();

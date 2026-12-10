@@ -1512,7 +1512,8 @@
       '<a class="mwx-skip mwx-pill2" href="/labs/">All Labs<small>' + LABS_PAGES.length + " games</small></a>" +
       '<a class="mwx-skip mwx-pill2" href="/">Today\u2019s puzzles<small>the daily run</small></a>' +
       '</div><div id="mw-labspast"></div></div>';
-    var anchor = main.querySelector("p.how") || main.querySelector(".lb-vote") || main.querySelector("footer.site");
+    // 10 Dec 2026 (owner): straight under the game, not down past the share card and puzzles list
+    var anchor = main.querySelector("p.how") || main.querySelector(".lb-vote") || main.querySelector(".mg-foot") || main.querySelector("footer.site");
     if (anchor) anchor.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
     var bar = document.getElementById("mw-labsfoot");
     var mb = bar.querySelector(".mwx-more2");
