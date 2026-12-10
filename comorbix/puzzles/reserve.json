@@ -448,5 +448,54 @@
     ]
    }
   ]
+ },
+ {
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Aviation pioneers",
+    "level": 1,
+    "words": [
+     "EARHART",
+     "WRIGHT",
+     "BLERIOT",
+     "COLEMAN"
+    ],
+    "info": "Amelia Earhart, the Wright brothers, Louis Blériot, Bessie Coleman (first Black woman pilot)."
+   },
+   {
+    "label": "Flying Doctor pioneers",
+    "level": 2,
+    "words": [
+     "FLYNN",
+     "TRAEGER",
+     "AFFLECK",
+     "WELCH"
+    ],
+    "info": "Royal Flying Doctor Service, 1928: John Flynn's idea, Alfred Traeger's pedal radio, Arthur Affleck flew, Dr Kenyon St Vincent Welch was first doctor."
+   },
+   {
+    "label": "Gas laws",
+    "level": 3,
+    "words": [
+     "BOYLE",
+     "DALTON",
+     "HENRY",
+     "CHARLES"
+    ],
+    "info": "Boyle (pressure-volume), Dalton (partial pressures), Henry (gas dissolving: the bends), Charles (volume-temperature)."
+   },
+   {
+    "label": "Hidden AIR",
+    "level": 4,
+    "words": [
+     "HAIRLINE FRACTURE",
+     "DAIRY",
+     "STAIRS",
+     "DESPAIR"
+    ],
+    "info": "Each hides AIR: hAIRline fracture, dAIRy, stAIRs, despAIR."
+   }
+  ]
  }
 ]

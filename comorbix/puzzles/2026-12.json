@@ -753,6 +753,57 @@
   "difficulty": "Medium",
   "groups": [
    {
+    "label": "Parts of the eye",
+    "level": 1,
+    "words": [
+     "IRIS",
+     "LENS",
+     "RETINA",
+     "CORNEA"
+    ],
+    "info": "Light passes through the cornea, pupil and lens to the retina. The iris sets the pupil’s size."
+   },
+   {
+    "label": "Snow ___",
+    "level": 2,
+    "words": [
+     "BLINDNESS",
+     "GLOBE",
+     "LEOPARD",
+     "DROP"
+    ],
+    "info": "Snow blindness is photokeratitis: UV reflected off snow sunburns the cornea. Fitting, with cold-health alerts across northern England this month."
+   },
+   {
+    "label": "Invented languages",
+    "level": 3,
+    "words": [
+     "ESPERANTO",
+     "VOLAPUK",
+     "KLINGON",
+     "DOTHRAKI"
+    ],
+    "info": "Eye doctor L. L. Zamenhof, born on this day in 1859, launched Esperanto in 1887. Volapük came first (1879); Klingon and Dothraki were built for the screen."
+   },
+   {
+    "label": "Eponymous pupils",
+    "level": 4,
+    "words": [
+     "ARGYLL ROBERTSON",
+     "MARCUS GUNN",
+     "ADIE",
+     "HORNER"
+    ],
+    "info": "Argyll Robertson: accommodates but doesn’t react (neurosyphilis). Marcus Gunn: relative afferent defect. Adie: big, tonic pupil. Horner: small pupil with ptosis."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "number": 61,
+  "difficulty": "Medium",
+  "groups": [
+   {
     "label": "Hearing tests",
     "level": 1,
     "words": [
@@ -799,57 +850,6 @@
   ]
  },
  {
-  "date": "2026-12-16",
-  "number": 61,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Aviation pioneers",
-    "level": 1,
-    "words": [
-     "EARHART",
-     "WRIGHT",
-     "BLERIOT",
-     "COLEMAN"
-    ],
-    "info": "Amelia Earhart, the Wright brothers, Louis Blériot, Bessie Coleman (first Black woman pilot)."
-   },
-   {
-    "label": "Flying Doctor pioneers",
-    "level": 2,
-    "words": [
-     "FLYNN",
-     "TRAEGER",
-     "AFFLECK",
-     "WELCH"
-    ],
-    "info": "Royal Flying Doctor Service, 1928: John Flynn's idea, Alfred Traeger's pedal radio, Arthur Affleck flew, Dr Kenyon St Vincent Welch was first doctor."
-   },
-   {
-    "label": "Gas laws",
-    "level": 3,
-    "words": [
-     "BOYLE",
-     "DALTON",
-     "HENRY",
-     "CHARLES"
-    ],
-    "info": "Boyle (pressure-volume), Dalton (partial pressures), Henry (gas dissolving: the bends), Charles (volume-temperature)."
-   },
-   {
-    "label": "Hidden AIR",
-    "level": 4,
-    "words": [
-     "HAIRLINE FRACTURE",
-     "DAIRY",
-     "STAIRS",
-     "DESPAIR"
-    ],
-    "info": "Each hides AIR: hAIRline fracture, dAIRy, stAIRs, despAIR."
-   }
-  ]
- },
- {
   "date": "2026-12-17",
   "number": 62,
   "difficulty": "Hard",
@@ -879,16 +879,16 @@
     "info": "Scurvy (vitamin C), beriberi and Wernicke (B1), pellagra (B3), rickets (vitamin D)."
    },
    {
-    "label": "Explorers",
+    "label": "Pioneering aviators",
     "level": 3,
     "words": [
-     "COOK",
-     "DRAKE",
-     "MAGELLAN",
-     "TASMAN",
-     "COLUMBUS"
+     "EARHART",
+     "COLEMAN",
+     "BLERIOT",
+     "LINDBERGH",
+     "JOHNSON"
     ],
-    "info": "Cook, Drake, Magellan, Tasman, Columbus. Scurvy killed more sailors than battles did."
+    "info": "Amelia Earhart; Bessie Coleman, the first African-American woman to earn a pilot’s licence (1921); Louis Blériot (Channel, 1909); Charles Lindbergh (solo Atlantic, 1927); Amy Johnson (solo England to Australia, 1930). The Wrights first flew on this day in 1903."
    },
    {
     "label": "Eponymous neuroanatomy",

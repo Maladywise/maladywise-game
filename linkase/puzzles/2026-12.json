@@ -230,6 +230,19 @@
   "number": 62,
   "difficulty": "Hard",
   "chain": [
+   "JET",
+   "LAG",
+   "PHASE",
+   "SHIFT",
+   "KEY",
+   "HOLE"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "number": 63,
+  "difficulty": "Hard",
+  "chain": [
    "CULTURAL",
    "SAFETY",
    "PIN",
@@ -239,32 +252,19 @@
   ]
  },
  {
-  "date": "2026-12-18",
-  "number": 63,
-  "difficulty": "Hard",
-  "chain": [
-   "CHRISTMAS",
-   "ISLAND",
-   "HOPPING",
-   "MAD",
-   "COW",
-   "PAT"
-  ]
- },
- {
   "date": "2026-12-19",
   "number": 64,
   "difficulty": "Medium",
   "chain": [
-   "FLIGHT",
-   "PATH",
-   "LAB",
-   "RAT",
-   "TRAP",
-   "DOOR",
-   "STOP",
-   "WATCH",
-   "DOG"
+   "SNOW",
+   "WHITE",
+   "CHRISTMAS",
+   "LIGHTS",
+   "OUT",
+   "BREAK",
+   "FAST",
+   "FOOD",
+   "POISONING"
   ],
   "long": true
  },

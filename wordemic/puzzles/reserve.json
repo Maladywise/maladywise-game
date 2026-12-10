@@ -49,5 +49,15 @@
   "difficulty": "Genius",
   "word": "GERMS",
   "definition": "Everyday word for microbes. Ignaz Semmelweis cut deaths on his maternity ward by making doctors wash their hands, decades before germ theory was accepted."
+ },
+ {
+  "difficulty": "Medium",
+  "word": "BENDS",
+  "definition": "Decompression sickness: nitrogen bubbles in blood and tissues after surfacing too fast. Flying soon after a dive can bring them on too."
+ },
+ {
+  "difficulty": "Hard",
+  "word": "ARRHYTHMIA",
+  "definition": "An abnormal heart rhythm: too fast, too slow or irregular. Atrial fibrillation is the most common; a pulse check and a 12-lead ECG catch most of them."
  }
 ]
