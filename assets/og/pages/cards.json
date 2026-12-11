@@ -20,6 +20,13 @@
 "label": "Condition",
 "title": "Acne"
 },
+"acute-angle-closure-glaucoma": {
+"url": "/acute-angle-closure-glaucoma/",
+"key": "4f5f2d18c13f",
+"v": "bfa68d33",
+"label": "Condition",
+"title": "Acute angle-closure glaucoma"
+},
 "addisons-disease": {
 "url": "/addisons-disease/",
 "key": "f14d5fa6b5cd",
@@ -538,12 +545,26 @@
 "label": "Condition",
 "title": "Cervical Cancer"
 },
+"charles-bonnet-syndrome": {
+"url": "/charles-bonnet-syndrome/",
+"key": "b6ad83b660fb",
+"v": "c94b7d41",
+"label": "Condition",
+"title": "Charles Bonnet syndrome"
+},
 "chickenpox": {
 "url": "/chickenpox/",
 "key": "8e998bca2473",
 "v": "fb092b85",
 "label": "Condition",
 "title": "Chickenpox"
+},
+"chikungunya": {
+"url": "/chikungunya/",
+"key": "2c43c2732010",
+"v": "d2132c73",
+"label": "Condition",
+"title": "Chikungunya"
 },
 "cholesterol": {
 "url": "/cholesterol/",
@@ -733,6 +754,13 @@
 "v": "b638407e",
 "label": "Condition",
 "title": "COVID-19"
+},
+"cpvt": {
+"url": "/cpvt/",
+"key": "07028d9d8341",
+"v": "450d16c9",
+"label": "Condition",
+"title": "Catecholaminergic polymorphic ventricular tachycardia"
 },
 "cradle-cap": {
 "url": "/cradle-cap/",
@@ -1000,12 +1028,26 @@
 "label": "Condition",
 "title": "Dry Eye"
 },
+"ear-barotrauma": {
+"url": "/ear-barotrauma/",
+"key": "f4cbaea67001",
+"v": "5e3d0aea",
+"label": "Condition",
+"title": "Ear barotrauma"
+},
 "ear-infection": {
 "url": "/ear-infection/",
 "key": "8ed4c49e1a3f",
 "v": "8849251b",
 "label": "Condition",
 "title": "Middle Ear Infection in Children"
+},
+"early-childhood-caries": {
+"url": "/early-childhood-caries/",
+"key": "e0bf784a8eca",
+"v": "e4f353d6",
+"label": "Condition",
+"title": "Early childhood caries"
 },
 "earwax": {
 "url": "/earwax/",
@@ -1048,6 +1090,13 @@
 "v": "60b6f6fe",
 "label": "Condition",
 "title": "Eosinophilic Oesophagitis (EoE)"
+},
+"epiglottitis": {
+"url": "/epiglottitis/",
+"key": "dcf47f17e4fd",
+"v": "831650ae",
+"label": "Condition",
+"title": "Epiglottitis"
 },
 "erectile-dysfunction": {
 "url": "/erectile-dysfunction/",
@@ -3603,6 +3652,13 @@
 "v": "8ca81b73",
 "label": "Condition",
 "title": "Restless Legs"
+},
+"rheumatic-mitral-stenosis": {
+"url": "/rheumatic-mitral-stenosis/",
+"key": "8e1619e1b36e",
+"v": "c6520f5c",
+"label": "Condition",
+"title": "Rheumatic mitral stenosis"
 },
 "riboflavin": {
 "url": "/riboflavin/",
