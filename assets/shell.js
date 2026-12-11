@@ -2221,6 +2221,18 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         }
         tb = document.getElementById("mw-next-top");
       }
+      // 11 Dec 2026 (owner): order the answer panel as answer, then the solve rate, then the next
+      // buttons, then sharing. The share row ships inside the result panel, so it sat between the
+      // answer and everything else; move it below the next bar. The crowd bar already anchors just
+      // above the next bar, so it lands straight under the answer once the share row is out of the way.
+      try {
+        var rpn = box.querySelector('[id$="-result"]:not([hidden])');
+        var shr = rpn && rpn.querySelector(".mw-sharerow");
+        if (shr && tb && tb.parentNode && !shr.hasAttribute("data-mwmoved")) {
+          shr.setAttribute("data-mwmoved", "1");
+          tb.parentNode.insertBefore(shr, tb.nextSibling);
+        }
+      } catch (e) {}
       // One clear next step (27 Nov 2026): the Next button leads; the full list folds behind "See all".
       if (ng && !strip.getAttribute("data-fold")) {
         strip.setAttribute("data-fold", "1"); strip.classList.add("mwx-fold");
