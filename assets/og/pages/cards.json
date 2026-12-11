@@ -489,6 +489,13 @@
 "label": "Condition",
 "title": "Cannabis"
 },
+"carotid-artery-dissection": {
+"url": "/carotid-artery-dissection/",
+"key": "d9c07f223b5d",
+"v": "cde620e0",
+"label": "Condition",
+"title": "Carotid artery dissection"
+},
 "carpal-tunnel": {
 "url": "/carpal-tunnel/",
 "key": "7455b31d9243",
@@ -1014,6 +1021,20 @@
 "label": "Condition",
 "title": "Erectile Dysfunction"
 },
+"ergotism": {
+"url": "/ergotism/",
+"key": "ec2339238279",
+"v": "fa965ca2",
+"label": "Condition",
+"title": "Ergotism"
+},
+"erythema-ab-igne": {
+"url": "/erythema-ab-igne/",
+"key": "508d9b3dd98a",
+"v": "5542fbd5",
+"label": "Condition",
+"title": "Erythema ab igne"
+},
 "erythema-nodosum": {
 "url": "/erythema-nodosum/",
 "key": "dec7b98c9a0b",
@@ -1125,6 +1146,13 @@
 "v": "c488c4dc",
 "label": "Condition",
 "title": "Explaining ADHD and Autism to Kids"
+},
+"fabry-disease": {
+"url": "/fabry-disease/",
+"key": "b754da8af67b",
+"v": "c66a0d28",
+"label": "Condition",
+"title": "Fabry disease"
 },
 "fatty-liver": {
 "url": "/fatty-liver/",
@@ -1244,6 +1272,13 @@
 "v": "3079029f",
 "label": "Condition",
 "title": "Gastro (Gastroenteritis)"
+},
+"giant-cell-arteritis": {
+"url": "/giant-cell-arteritis/",
+"key": "cd319fd2184d",
+"v": "3f976800",
+"label": "Condition",
+"title": "Giant cell arteritis"
 },
 "gilbert-syndrome": {
 "url": "/gilbert-syndrome/",
@@ -2869,6 +2904,13 @@
 "label": "Condition",
 "title": "Niacin (Vitamin B3) and Pellagra"
 },
+"nipah-virus": {
+"url": "/nipah-virus/",
+"key": "fe979abf5a6a",
+"v": "2797156a",
+"label": "Condition",
+"title": "Nipah virus"
+},
 "off-label-medicines": {
 "url": "/off-label-medicines/",
 "key": "e4c532fe5fc0",
@@ -3184,6 +3226,13 @@
 "label": "Condition",
 "title": "Premature Birth"
 },
+"primary-hyperparathyroidism": {
+"url": "/primary-hyperparathyroidism/",
+"key": "1d26e14e7b38",
+"v": "b555085a",
+"label": "Condition",
+"title": "Primary hyperparathyroidism"
+},
 "printables-adhd-criteria": {
 "url": "/printables/adhd-criteria/",
 "key": "7e366ad173e2",
@@ -3442,6 +3491,13 @@
 "v": "6b0978db",
 "label": "Condition",
 "title": "Rosacea"
+},
+"ross-river-virus": {
+"url": "/ross-river-virus/",
+"key": "2550669ba3b0",
+"v": "44cb3f6f",
+"label": "Condition",
+"title": "Ross River virus"
 },
 "rotator-cuff": {
 "url": "/rotator-cuff/",
@@ -4247,6 +4303,13 @@
 "v": "67506841",
 "label": "Specialists",
 "title": "Vascular surgery"
+},
+"spondylolysis": {
+"url": "/spondylolysis/",
+"key": "ea8b7415bb1a",
+"v": "bf642a69",
+"label": "Condition",
+"title": "Spondylolysis"
 },
 "sponsorship": {
 "url": "/sponsorship/",
