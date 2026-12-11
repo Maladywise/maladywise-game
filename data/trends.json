@@ -2511,6 +2511,32 @@
     "triviosis"
    ],
    "note": "trends-google.json fetched 2026-12-10T07:55Z (fresh). Retired HAPE Dxtective case 'The slow climber' could be reused on a later date (not within 180 days of Opacitis HAPE 2026-12-11 unless judged fine per game). Skipped: Osborn waves (Arrhythmix hypothermia 18 Dec, Triviosis 6 Jan), cyanogenic foods list (Comorbix and Triviosis 2 Dec), magnesium (used 10 Dec), PJ.2.1 variant, measles symptoms, norovirus, kratom, named people (William Rush, Stuart Scott, Andrew Tate)."
+  },
+  {
+   "date": "2026-12-12",
+   "main_theme": "Universal Health Coverage Day (priority 3), already built across Triviosis, Zebritis, Comorbix, Gridectomy, Morphemia (HEALTHCARE), Dxtective, Panelysis, Glimpsis and Anatomegaly by the monthly build; Jamhuri Day (Kenya) nods kept.",
+   "source": "world day",
+   "terms_used": [
+    "WHO WASH report (8 Dec 2026: ~3.8 million deaths prevented since 2000, ~1.2 million WASH-linked deaths in 2023): Triviosis Q2 replaces 'Health for All by 2000'",
+    "Guyana validated for eliminating mother-to-child transmission of HIV and syphilis (PAHO/WHO, 1 Dec 2026): Triviosis Q9 replaces the 'half the world lacks essential services' question, which duplicated the already-scheduled 9am UHC MCQ",
+    "Chapare haemorrhagic fever, Bolivia (13 cases, 6 deaths in 2026 to 8 Nov; UKHSA outbreaks week 48, PAHO 4 Dec): Comorbix 'New World arenaviruses' (CHAPARE, MACHUPO, JUNIN, GUANARITO) replaces 'Anagrams of organs'; LASSA left out (Comorbix 8 Dec)",
+    "polio (US Health trend) / new cVDPV1 outbreak in Syria (WHO, 23 Nov 2026): Wordemic POLIO swapped in from 2027-04-01; SENNA moved to 2027-04-01",
+    "World Malaria Report (9 Dec 2026: 287 million cases, 634,000 deaths in 2025): Anatomegaly spleen round explanation",
+    "9am MCQ: already scheduled (UHC coverage), left as is"
+   ],
+   "niche_terms": [
+    "Chapare virus / New World arenaviruses",
+    "Guyana EMTCT validation",
+    "WHO WASH lives-saved estimate",
+    "cVDPV1 Syria"
+   ],
+   "games": [
+    "triviosis",
+    "comorbix",
+    "wordemic",
+    "anatomegaly"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-11T08:44Z via workflow dispatch. Considered but not used: Namibia trachoma elimination (2 Dec; Triviosis already has trachoma on 15 and 18 Dec), Nipah, apricot kernels/cyanide, UKHSA cold alerts, PJ.2.1 variant (all used this week), measles symptoms, H5N1 Oregon dairy case, mpox clade Ib in South America, 'ChatGPT spots stroke' (no verified source). Skipped named people (Eamonn Holmes, Carly Simon, Diane Sawyer)."
   }
  ],
  "suggested_days": [
