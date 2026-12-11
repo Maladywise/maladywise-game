@@ -1,5 +1,6 @@
 /* Wordemic: guess the five-letter medical word in six tries.
-   Long Friday: Fridays use a longer word (7 to 10 letters, hard cap 10 since 29 Nov 2026). The engine reads the length from the answer
+   Longer words: retired from daily Wordemic on 11 Dec 2026 and moved to Wordemic Long. Past Fridays
+   in the archive are still long, so the length handling stays. The engine reads the length from the answer
    (tries: 5 letters 6, 6-9 letters 7, 10-13 letters 8, 14-15 letters 9; anything over 15 would wrap onto two lines, but answers are capped at 15)
    and loads words.txt (5) or wordsN.txt (other lengths; no list = any letters accepted).
    Puzzles in puzzles/YYYY-MM.json (date, number, difficulty, word, definition). */
@@ -45,9 +46,9 @@
   var today = (q && /^\d{4}-\d{2}-\d{2}$/.test(q)) ? q : REAL;
   function isLive() { return today === REAL; }
   var SKEY = PFX + "wde-stats", stats = load(SKEY, { played: 0, wins: 0, streak: 0, best: 0, last: null, dist: [0, 0, 0, 0, 0, 0, 0] });
-  // Long Friday extras live in their own key; the main streak still counts every day. best = fewest guesses.
+  // Legacy long days keep their own stats key; the main streak still counts every day. best = fewest guesses.
   var LKEY = PFX + "wde-long-stats", lstats = load(LKEY, { played: 0, wins: 0, best: 0, last: null, dist: [0, 0, 0, 0, 0, 0, 0, 0] });
-  // Long Friday: the title's subtitle names today's length and tries, e.g. "Guess the 15-letter medical word in nine tries."
+  // The subtitle names today's length and tries, e.g. "Guess the 15-letter medical word in nine tries."
   var SUB0 = null, NUMT = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
   function subtitle() {
     var el = document.querySelector(".gtitle p"); if (!el) return;

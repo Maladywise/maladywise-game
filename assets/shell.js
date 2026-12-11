@@ -776,8 +776,8 @@
     ["gr20", "🎓", "Grand Master", "Score 20 out of 20 in Grand Rounds.", "", "gr20", 1],
     ["allg", "🧭", "True Generalist", "Play every daily game at least once.", "", "allgames", 1],
     ["bull", "🎯", "Bullseye", "Solve Wordemic in one guess. Suspicious, but impressive.", "", "bull", 1],
-    ["long", "📏", "Long Haul", "Solve a Long Friday Wordemic.", "", "long", 1],
-    ["long10", "🦒", "Long Legs", "Solve ten Long Friday Wordemics.", "", "long", 10],
+    ["long", "📏", "Long Haul", "Solve a Wordemic Long.", "", "long", 1],
+    ["long10", "🦒", "Long Legs", "Solve ten Wordemic Longs.", "", "long", 10],
     ["cat1", "🐈", "Blanket Biter", "Score 10,000 in Basil + Clover.", "global", "basil", 10000],
     ["cat2", "🛋️", "Bench Legend", "Beat all ten rounds of Basil + Clover.", "global", "basilwon", 1],
     ["od1", "🧤", "Scrubbed In", "Play a game of Stackulus.", "global", "odgames", 1],
@@ -930,7 +930,7 @@
       gr20: cnt("grandrounds", function (v) { return (v.sa || 0) >= 20; }),
       allgames: daily.length && daily.every(function (id) { return rows.some(function (r) { return r.g.id === id && r.played; }); }) ? 1 : 0,
       bull: cnt("wordemic", function (v) { return v.win && (v.guesses || []).length === 1; }),
-      long: cnt("wordemic", function (v) { return v.win && ((v.guesses || [])[0] || "").length === 8; }),
+      long: cnt("wordemic-long", function (v) { return v.win; }) + cnt("wordemic", function (v) { return v.win && ((v.guesses || [])[0] || "").length >= 7; }),
       basil: get("mw-basil-best2", 0) || 0, basilwon: get("mw-basil-won", 0) ? 1 : 0,
       losses: Object.keys(rec).reduce(function (a, id) { var R = rec[id]; return a + Object.keys(R).filter(function (d) { return R[d].done && R[d].win === false; }).length; }, 0),
       owl: log.filter(function (x) { return x.h >= 0 && x.h < 4; }).length,
@@ -2305,7 +2305,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }
     }
     if (window.MW_ABOUT_N) aboutBlock();
-    else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=2"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
+    else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=3"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
     if (medOnly || q.get("date") || q.get("play") !== null || sp.hasAttribute("data-skip")) { start(); return; }
     sp.style.setProperty("--accent", accentOf(g));
     var archNote = LABS_PAGES.some(function (x) { return x[0] === g.id; }) ? '<p class="mw-archived">\ud83e\uddea <b>Labs.</b> Not part of the daily run, and it won\u2019t touch your streak. <a href="/labs/">More Labs games \u203a</a> <a href="/">Today\u2019s games \u203a</a></p>' : g.archived ? '<p class="mw-archived">\ud83d\udce6 <b>Archived game.</b> No new puzzles, but past ones still work. <a href="/">Today\u2019s games \u203a</a></p>' : "";
