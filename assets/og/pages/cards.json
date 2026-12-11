@@ -517,6 +517,13 @@
 "label": "Condition",
 "title": "Burns and scalds"
 },
+"buruli-ulcer": {
+"url": "/buruli-ulcer/",
+"key": "3a66b8067251",
+"v": "bd5fe82d",
+"label": "Condition",
+"title": "Buruli ulcer"
+},
 "button-batteries": {
 "url": "/button-batteries/",
 "key": "42dd2d2ad7e0",
@@ -1049,6 +1056,13 @@
 "label": "Condition",
 "title": "Lowering Your Dementia Risk"
 },
+"dengue-fever": {
+"url": "/dengue-fever/",
+"key": "830e2497684d",
+"v": "75fad54a",
+"label": "Condition",
+"title": "Dengue fever"
+},
 "depression": {
 "url": "/depression/",
 "key": "f1f09ae83092",
@@ -1315,6 +1329,13 @@
 "label": "Condition",
 "title": "Fabry disease"
 },
+"falciparum-malaria": {
+"url": "/falciparum-malaria/",
+"key": "e673bb8ac764",
+"v": "9bcf2d43",
+"label": "Condition",
+"title": "Falciparum malaria"
+},
 "fat-embolism-syndrome": {
 "url": "/fat-embolism-syndrome/",
 "key": "bdeb9a12b1fd",
@@ -1546,6 +1567,13 @@
 "label": "Condition",
 "title": "Gout"
 },
+"guillain-barre-syndrome": {
+"url": "/guillain-barre-syndrome/",
+"key": "48bd73b0a837",
+"v": "affb4806",
+"label": "Condition",
+"title": "Guillain-Barre syndrome"
+},
 "h-pylori": {
 "url": "/h-pylori/",
 "key": "b587c0a12e4b",
@@ -1650,6 +1678,13 @@
 "v": "8e61c2a2",
 "label": "Condition",
 "title": "Heparin-induced thrombocytopenia"
+},
+"hepatitis-a": {
+"url": "/hepatitis-a/",
+"key": "a29523efb426",
+"v": "36bd353a",
+"label": "Condition",
+"title": "Hepatitis A"
 },
 "hereditary-angioedema": {
 "url": "/hereditary-angioedema/",
@@ -4815,6 +4850,13 @@
 "label": "Condition",
 "title": "Testicular Lumps and Self-Checks"
 },
+"tetanus": {
+"url": "/tetanus/",
+"key": "23218b5dba2b",
+"v": "a5377872",
+"label": "Condition",
+"title": "Tetanus"
+},
 "thallium": {
 "url": "/thallium/",
 "key": "b40b13bc0c99",
@@ -4955,6 +4997,13 @@
 "label": "Condition",
 "title": "Tourette Syndrome"
 },
+"toxic-shock-syndrome": {
+"url": "/toxic-shock-syndrome/",
+"key": "8d90bb1c03c5",
+"v": "355d03b4",
+"label": "Condition",
+"title": "Toxic shock syndrome"
+},
 "travel-vaccines": {
 "url": "/travel-vaccines/",
 "key": "03796b2ba152",
@@ -4996,6 +5045,13 @@
 "v": "e5b88525",
 "label": "Condition",
 "title": "Type 2 Diabetes"
+},
+"typhoid": {
+"url": "/typhoid/",
+"key": "8019f38d5b67",
+"v": "3b13d871",
+"label": "Condition",
+"title": "Typhoid"
 },
 "ulcerative-colitis": {
 "url": "/ulcerative-colitis/",
