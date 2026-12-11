@@ -2008,8 +2008,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var daily = MW_GAMES.filter(function (g) { return g.live && !g.weekly && inMode(g); }), n = daily.length;
       var d = daily.filter(function (g) { var st = readStats(g); return st && st.done; }).length;
       // 5 Dec 2026: one line of numbers. The visitor and puzzle counts drop in from the live stats.
-      return '<div class="mwprog"><div class="mwline"><p class="mw-live" hidden></p>' +
-        '<span class="mwline-r">' + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a>' + streakPill() + installChip() + '</span>' + "</div></div>";
+      // 11 Dec 2026 (owner): the puzzle count and its comment sit to the right of the streak. It is a span
+      // rather than a p because the parser hoists a block element out of the inline row.
+      return '<div class="mwprog"><div class="mwline">' +
+        '<span class="mwline-r">' + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a>' + streakPill() + '<span class="mw-live" hidden></span>' + installChip() + '</span>' + "</div></div>";
     }
     // Health days chip (data/health-days.json). Days and weeks only; months are background themes.
     // Region-specific events show only in that region: tag "au" or a name ending "(Australia)"/"(NSW)" = Australia (time zone or en-AU);
