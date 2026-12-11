@@ -216,7 +216,7 @@
     else {
       var r = n / h.expect, k = 0;
       for (var i = 0; i < HEAT.length; i++) if (r >= HEAT[i][0]) k = i;
-      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="' + HEAT[k][NORMIE ? 3 : 2] + ". About " + Math.round(r * 100) + '% of the usual pace for this time of day." aria-label="' + n + " puzzles solved today. " + HEAT[k][NORMIE ? 3 : 2] + '">' + num + (rec ? "" : " " + HEAT[k][1]) + "</span>"; // 4 Dec 2026: emoji only, wording in the tooltip, so the meta row stays on one line // 2 Dec 2026 (owner): 🧩 number, then the varying emoji and comment
+      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="' + HEAT[k][NORMIE ? 3 : 2] + ". About " + Math.round(r * 100) + '% of the usual pace for this time of day." aria-label="' + n + " puzzles solved today. " + HEAT[k][NORMIE ? 3 : 2] + '">' + num + (rec ? "" : " " + HEAT[k][1] + " " + HEAT[k][NORMIE ? 3 : 2].split(".")[0]) + "</span>"; // 4 Dec 2026: emoji only, wording in the tooltip, so the meta row stays on one line // 2 Dec 2026 (owner): 🧩 number, then the varying emoji and comment
     }
     // New all-time daily record: Code purple shows as well, and stays for the rest of the day
     if (rec)
@@ -2001,7 +2001,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     function streakPill() {
       var sk = siteStreak();
-      var nudge = sk.n === 0 ? "Start one today" : sk.today ? "" : "Play today to keep it";
+      var nudge = sk.n === 0 ? "" : sk.today ? "" : "Play today to keep it"; // 11 Dec 2026 (owner): nothing to say to someone who has not started
       return '<span class="mwstreak">\ud83d\udd25 <b>' + sk.n + "-day</b> streak" + (nudge ? '<i class="mws-n">. ' + nudge + "</i>" : "") + "</span>";
     }
     function progress() {
