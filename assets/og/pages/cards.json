@@ -48,6 +48,13 @@
 "label": "Condition",
 "title": "Acute cholecystitis"
 },
+"acute-pancreatitis": {
+"url": "/acute-pancreatitis/",
+"key": "571f4d2f1413",
+"v": "9395400c",
+"label": "Condition",
+"title": "Acute pancreatitis"
+},
 "acute-rheumatic-fever": {
 "url": "/acute-rheumatic-fever/",
 "key": "ebd20c2118de",
@@ -726,6 +733,13 @@
 "v": "5955cc86",
 "label": "Condition",
 "title": "Ciguatera poisoning"
+},
+"coarctation-of-the-aorta": {
+"url": "/coarctation-of-the-aorta/",
+"key": "4fb5c30dd63e",
+"v": "ee979355",
+"label": "Condition",
+"title": "Coarctation of the aorta"
 },
 "cobalt": {
 "url": "/cobalt/",
@@ -3289,6 +3303,13 @@
 "label": "Condition",
 "title": "Mumps"
 },
+"murray-valley-encephalitis": {
+"url": "/murray-valley-encephalitis/",
+"key": "044eabb1d2d0",
+"v": "03d9180f",
+"label": "Condition",
+"title": "Murray Valley encephalitis"
+},
 "myasthenia-gravis": {
 "url": "/myasthenia-gravis/",
 "key": "8fceb290b0c7",
@@ -3540,6 +3561,13 @@
 "v": "e9c39c9c",
 "label": "Condition",
 "title": "Perioral Dermatitis"
+},
+"peritonsillar-abscess": {
+"url": "/peritonsillar-abscess/",
+"key": "c4bfbfd0e28e",
+"v": "47b29ba6",
+"label": "Condition",
+"title": "Peritonsillar abscess"
 },
 "phaeochromocytoma": {
 "url": "/phaeochromocytoma/",
@@ -4955,6 +4983,13 @@
 "label": "Policy",
 "title": "Sponsorship and advertising"
 },
+"spontaneous-pneumothorax": {
+"url": "/spontaneous-pneumothorax/",
+"key": "2c64b38e54b1",
+"v": "20a5426e",
+"label": "Condition",
+"title": "Spontaneous pneumothorax"
+},
 "stiff-person-syndrome": {
 "url": "/stiff-person-syndrome/",
 "key": "15e7ad977fd7",
@@ -5228,6 +5263,13 @@
 "label": "Condition",
 "title": "Travel Vaccines"
 },
+"trench-fever": {
+"url": "/trench-fever/",
+"key": "5ca06111d8d9",
+"v": "4dacb9c1",
+"label": "Condition",
+"title": "Trench fever"
+},
 "trench-foot": {
 "url": "/trench-foot/",
 "key": "0d7c42017f0a",
@@ -5319,6 +5361,13 @@
 "label": "Condition",
 "title": "Vasovagal syncope"
 },
+"viral-myocarditis": {
+"url": "/viral-myocarditis/",
+"key": "fe0758be707a",
+"v": "98d1ae9d",
+"label": "Condition",
+"title": "Viral myocarditis"
+},
 "vitamin-a": {
 "url": "/vitamin-a/",
 "key": "d8f92f1673b3",
@@ -5360,6 +5409,13 @@
 "v": "5a0ce3d4",
 "label": "Condition",
 "title": "Vitamin K"
+},
+"von-willebrand-disease": {
+"url": "/von-willebrand-disease/",
+"key": "d833e715e791",
+"v": "7c4f8d3c",
+"label": "Condition",
+"title": "Von Willebrand disease"
 },
 "warts": {
 "url": "/warts/",
