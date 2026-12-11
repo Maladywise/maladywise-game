@@ -2001,8 +2001,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     function streakPill() {
       var sk = siteStreak();
-      var nudge = sk.n === 0 ? "" : sk.today ? "" : "Play today to keep it"; // 11 Dec 2026 (owner): nothing to say to someone who has not started
-      return '<span class="mwstreak">\ud83d\udd25 <b>' + sk.n + "-day</b> streak" + (nudge ? '<i class="mws-n">. ' + nudge + "</i>" : "") + "</span>";
+      // 11 Dec 2026 (owner): the streak stands on its own. The "Play today to keep it" nudge is gone.
+      return '<span class="mwstreak">\ud83d\udd25 <b>' + sk.n + '-day</b> streak</span>';
     }
     function progress() {
       var daily = MW_GAMES.filter(function (g) { return g.live && !g.weekly && inMode(g); }), n = daily.length;

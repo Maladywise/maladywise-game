@@ -1937,8 +1937,7 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
   .t3d{max-width:46px}
 }
 /* The site stats, streak and My stats sit on one row; the streak nudge goes first when space runs out */
-.mwstreak .mws-n{font-style:normal}
-@media (max-width:460px){.mwstreak .mws-n{display:none}.mwline{gap:4px 9px;font-size:12.5px}.mwline .mw-live{gap:9px}}
+@media (max-width:460px){.mwline{gap:4px 9px;font-size:12.5px}.mwline .mw-live{gap:9px}}
 @media (max-width:339px){.mwline .mw-heat small,.mwstreak b + *{font-size:0}.mw-mestat{font-size:12px}}
 /* World day blurb: icon left, "Today's themes" heading, day on its own line (7 Dec 2026) */
 .hday-slim .hs-t .hs-h{display:block;margin:0 0 2px}
