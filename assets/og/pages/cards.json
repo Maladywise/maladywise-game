@@ -41,6 +41,20 @@
 "label": "Condition",
 "title": "Acute appendicitis"
 },
+"acute-cholecystitis": {
+"url": "/acute-cholecystitis/",
+"key": "54cafb32f10d",
+"v": "929205ad",
+"label": "Condition",
+"title": "Acute cholecystitis"
+},
+"acute-rheumatic-fever": {
+"url": "/acute-rheumatic-fever/",
+"key": "ebd20c2118de",
+"v": "8efd16e8",
+"label": "Condition",
+"title": "Acute rheumatic fever"
+},
 "addisons-disease": {
 "url": "/addisons-disease/",
 "key": "f14d5fa6b5cd",
@@ -1357,6 +1371,13 @@
 "label": "Condition",
 "title": "Falciparum malaria"
 },
+"familial-mediterranean-fever": {
+"url": "/familial-mediterranean-fever/",
+"key": "d22e4e5f1a94",
+"v": "781283ff",
+"label": "Condition",
+"title": "Familial Mediterranean fever"
+},
 "fat-embolism-syndrome": {
 "url": "/fat-embolism-syndrome/",
 "key": "bdeb9a12b1fd",
@@ -1588,6 +1609,13 @@
 "label": "Condition",
 "title": "Gout"
 },
+"graves-disease": {
+"url": "/graves-disease/",
+"key": "608c1307c453",
+"v": "61e9276e",
+"label": "Condition",
+"title": "Graves' disease"
+},
 "guillain-barre-syndrome": {
 "url": "/guillain-barre-syndrome/",
 "key": "48bd73b0a837",
@@ -1791,6 +1819,13 @@
 "label": "Condition",
 "title": "Holiday heart syndrome"
 },
+"hypertrophic-cardiomyopathy": {
+"url": "/hypertrophic-cardiomyopathy/",
+"key": "cb7db4f67541",
+"v": "16116c85",
+"label": "Condition",
+"title": "Hypertrophic cardiomyopathy"
+},
 "ibs": {
 "url": "/ibs/",
 "key": "7649818922ec",
@@ -1860,6 +1895,13 @@
 "v": "df77273b",
 "label": "Condition",
 "title": "Irukandji syndrome"
+},
+"japanese-encephalitis": {
+"url": "/japanese-encephalitis/",
+"key": "cdf326b9fc33",
+"v": "f25f774e",
+"label": "Condition",
+"title": "Japanese encephalitis"
 },
 "jet-lag": {
 "url": "/jet-lag/",
@@ -3618,6 +3660,13 @@
 "label": "Condition",
 "title": "Porphyria"
 },
+"post-streptococcal-glomerulonephritis": {
+"url": "/post-streptococcal-glomerulonephritis/",
+"key": "3c9cb143c551",
+"v": "aa660513",
+"label": "Condition",
+"title": "Post-streptococcal glomerulonephritis"
+},
 "pots": {
 "url": "/pots/",
 "key": "a0ebaa54617b",
@@ -4863,6 +4912,13 @@
 "v": "2762aaf5",
 "label": "Condition",
 "title": "Sunspots and Skin Checks"
+},
+"takayasu-arteritis": {
+"url": "/takayasu-arteritis/",
+"key": "9a0f9610aaab",
+"v": "a6449b7d",
+"label": "Condition",
+"title": "Takayasu arteritis"
 },
 "takotsubo-cardiomyopathy": {
 "url": "/takotsubo-cardiomyopathy/",
