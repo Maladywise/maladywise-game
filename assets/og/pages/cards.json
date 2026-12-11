@@ -48,6 +48,13 @@
 "label": "Condition",
 "title": "Acute cholecystitis"
 },
+"acute-mesenteric-ischaemia": {
+"url": "/acute-mesenteric-ischaemia/",
+"key": "3bb0e0bc7500",
+"v": "614bcab8",
+"label": "Condition",
+"title": "Acute mesenteric ischaemia"
+},
 "acute-pancreatitis": {
 "url": "/acute-pancreatitis/",
 "key": "571f4d2f1413",
@@ -208,6 +215,13 @@
 "v": "a53e8f4e",
 "label": "Condition",
 "title": "Aortic dissection"
+},
+"apathetic-hyperthyroidism": {
+"url": "/apathetic-hyperthyroidism/",
+"key": "d8f5fdf20eaf",
+"v": "201c3665",
+"label": "Condition",
+"title": "Apathetic hyperthyroidism"
 },
 "arsenic": {
 "url": "/arsenic/",
@@ -649,6 +663,13 @@
 "v": "925abbee",
 "label": "Condition",
 "title": "Cauda equina syndrome"
+},
+"cellulitis": {
+"url": "/cellulitis/",
+"key": "b8371f6291ee",
+"v": "4afadb78",
+"label": "Condition",
+"title": "Cellulitis"
 },
 "cervical-cancer": {
 "url": "/cervical-cancer/",
@@ -1126,6 +1147,13 @@
 "label": "Deep dive for clinicians · #9",
 "title": "Type 2 diabetes"
 },
+"deep-vein-thrombosis": {
+"url": "/deep-vein-thrombosis/",
+"key": "6fbf913c0c55",
+"v": "b9d4a9bb",
+"label": "Condition",
+"title": "Deep vein thrombosis"
+},
 "dementia-prevention": {
 "url": "/dementia-prevention/",
 "key": "a7cd679fcb96",
@@ -1140,12 +1168,26 @@
 "label": "Condition",
 "title": "Dengue fever"
 },
+"dental-abscess": {
+"url": "/dental-abscess/",
+"key": "6d6d713ffe25",
+"v": "880ead5e",
+"label": "Condition",
+"title": "Dental abscess"
+},
 "depression": {
 "url": "/depression/",
 "key": "f1f09ae83092",
 "v": "e0769ab2",
 "label": "Condition",
 "title": "Depression"
+},
+"diabetic-foot-osteomyelitis": {
+"url": "/diabetic-foot-osteomyelitis/",
+"key": "995b8f3f4ae8",
+"v": "b07b49f0",
+"label": "Condition",
+"title": "Diabetic foot osteomyelitis"
 },
 "diabetic-ketoacidosis": {
 "url": "/diabetic-ketoacidosis/",
@@ -1665,6 +1707,13 @@
 "label": "Condition",
 "title": "Gout"
 },
+"granulomatosis-with-polyangiitis": {
+"url": "/granulomatosis-with-polyangiitis/",
+"key": "419f8ba0cc03",
+"v": "e4bb8bd8",
+"label": "Condition",
+"title": "Granulomatosis with polyangiitis"
+},
 "graves-disease": {
 "url": "/graves-disease/",
 "key": "608c1307c453",
@@ -2098,6 +2147,13 @@
 "v": "d736fb4b",
 "label": "Fact sheet",
 "title": "Long COVID"
+},
+"long-qt-syndrome": {
+"url": "/long-qt-syndrome/",
+"key": "7058f7c80424",
+"v": "7458aeb5",
+"label": "Condition",
+"title": "Long QT syndrome"
 },
 "low-libido-men": {
 "url": "/low-libido-men/",
@@ -3758,12 +3814,26 @@
 "label": "Condition",
 "title": "Post-streptococcal glomerulonephritis"
 },
+"posterior-circulation-stroke": {
+"url": "/posterior-circulation-stroke/",
+"key": "73b0f724827a",
+"v": "a4df0c28",
+"label": "Condition",
+"title": "Posterior circulation stroke"
+},
 "pots": {
 "url": "/pots/",
 "key": "a0ebaa54617b",
 "v": "8d5d62b6",
 "label": "Condition",
 "title": "POTS"
+},
+"pre-eclampsia": {
+"url": "/pre-eclampsia/",
+"key": "61411635a17a",
+"v": "d5d8e4ec",
+"label": "Condition",
+"title": "Pre-eclampsia"
 },
 "prediabetes": {
 "url": "/prediabetes/",
@@ -4982,6 +5052,13 @@
 "v": "ad759038",
 "label": "Policy",
 "title": "Sponsorship and advertising"
+},
+"spontaneous-coronary-artery-dissection": {
+"url": "/spontaneous-coronary-artery-dissection/",
+"key": "220d18d858d7",
+"v": "b0ee3d72",
+"label": "Condition",
+"title": "Spontaneous coronary artery dissection"
 },
 "spontaneous-pneumothorax": {
 "url": "/spontaneous-pneumothorax/",
