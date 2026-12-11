@@ -55,6 +55,13 @@
 "label": "Condition",
 "title": "ADHD in Children"
 },
+"adpkd": {
+"url": "/adpkd/",
+"key": "9ea6b924743c",
+"v": "8cca245e",
+"label": "Condition",
+"title": "Autosomal dominant polycystic kidney disease"
+},
 "alcohol": {
 "url": "/alcohol/",
 "key": "c6b50fa8bb03",
@@ -545,6 +552,13 @@
 "label": "Condition",
 "title": "Cervical Cancer"
 },
+"chagas-disease": {
+"url": "/chagas-disease/",
+"key": "584451ab2023",
+"v": "92d579dd",
+"label": "Condition",
+"title": "Chagas disease"
+},
 "charles-bonnet-syndrome": {
 "url": "/charles-bonnet-syndrome/",
 "key": "b6ad83b660fb",
@@ -831,6 +845,13 @@
 "v": "c445bf44",
 "label": "Condition",
 "title": "De Quervain’s Tenosynovitis"
+},
+"decompression-sickness": {
+"url": "/decompression-sickness/",
+"key": "0cea027b4d6f",
+"v": "34e030d0",
+"label": "Condition",
+"title": "Decompression sickness"
 },
 "deep-dives": {
 "url": "/deep-dives/",
@@ -1629,6 +1650,13 @@
 "v": "061e005d",
 "label": "Condition",
 "title": "Hives and Swelling"
+},
+"holiday-heart-syndrome": {
+"url": "/holiday-heart-syndrome/",
+"key": "f552b0c3305c",
+"v": "332ac056",
+"label": "Condition",
+"title": "Holiday heart syndrome"
 },
 "ibs": {
 "url": "/ibs/",
@@ -3093,6 +3121,13 @@
 "label": "Exercise handout",
 "title": "Osteoporosis Exercises"
 },
+"otosclerosis": {
+"url": "/otosclerosis/",
+"key": "adb673695ac5",
+"v": "2f769284",
+"label": "Condition",
+"title": "Otosclerosis"
+},
 "ovarian-cancer": {
 "url": "/ovarian-cancer/",
 "key": "c44eca7f5bc4",
@@ -3211,6 +3246,13 @@
 "v": "7bafe3fd",
 "label": "Condition",
 "title": "Pharmacogenomic Testing"
+},
+"phossy-jaw": {
+"url": "/phossy-jaw/",
+"key": "7d0ca0ebf8cc",
+"v": "68219cac",
+"label": "Condition",
+"title": "Phossy jaw"
 },
 "physiology-quiz-bone": {
 "url": "/physiology-quiz/bone/",
@@ -3351,6 +3393,13 @@
 "v": "2c7c82a4",
 "label": "Condition",
 "title": "Pneumonia"
+},
+"podoconiosis": {
+"url": "/podoconiosis/",
+"key": "aa2998ecd33a",
+"v": "52662a1e",
+"label": "Condition",
+"title": "Podoconiosis"
 },
 "polymyalgia": {
 "url": "/polymyalgia/",
@@ -4828,6 +4877,13 @@
 "v": "64a5ac3c",
 "label": "Fact sheet",
 "title": "Varicose veins"
+},
+"vasovagal-syncope": {
+"url": "/vasovagal-syncope/",
+"key": "089acfa9024d",
+"v": "ce3a1df9",
+"label": "Condition",
+"title": "Vasovagal syncope"
 },
 "vitamin-a": {
 "url": "/vitamin-a/",
