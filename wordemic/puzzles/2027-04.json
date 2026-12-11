@@ -1,0 +1,23 @@
+[
+ {
+  "date": "2027-04-01",
+  "number": 167,
+  "difficulty": "Medium",
+  "word": "POLIO",
+  "definition": "A virus that can paralyse. Vaccination has cut cases by more than 99%."
+ },
+ {
+  "date": "2027-04-02",
+  "number": 168,
+  "difficulty": "Hard",
+  "word": "MYOMA",
+  "definition": "Benign tumour of muscle. The one in the uterus is better known as a fibroid. Not to be confused with myopia, however blurry that guess was."
+ },
+ {
+  "date": "2027-04-03",
+  "number": 169,
+  "difficulty": "Hard",
+  "word": "TOUCH",
+  "definition": "The sense Braille readers use: fingertip receptors can feel a raised dot far smaller than a grain of rice."
+ }
+]

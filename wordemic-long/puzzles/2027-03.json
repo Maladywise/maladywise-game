@@ -45,8 +45,8 @@
   "date": "2027-03-07",
   "number": 87,
   "difficulty": "Genius",
-  "word": "HISTAMINE",
-  "definition": "The chemical released by mast cells that produces the itch, swelling and redness of an allergic reaction. It is also a neurotransmitter, which is why older antihistamines make you drowsy."
+  "word": "TEMAZEPAM",
+  "definition": "A short-acting benzodiazepine prescribed for insomnia. Its gel capsules were widely injected in the 1990s, causing limb-threatening clots, and the formulation was withdrawn."
  },
  {
   "date": "2027-03-08",
@@ -94,8 +94,8 @@
   "date": "2027-03-14",
   "number": 94,
   "difficulty": "Genius",
-  "word": "ULCERATION",
-  "definition": "The forming of an ulcer, a break through the surface of skin or a mucous membrane. Pressure ulcers are largely preventable, which is why they are tracked as a quality measure."
+  "word": "GENTAMICIN",
+  "definition": "An aminoglycoside antibiotic for serious Gram-negative infection, dosed by levels because it damages kidneys and hearing. The vestibular damage it causes can be permanent."
  },
  {
   "date": "2027-03-15",
@@ -143,8 +143,8 @@
   "date": "2027-03-21",
   "number": 101,
   "difficulty": "Genius",
-  "word": "DERMATITIS",
-  "definition": "Inflammation of the skin, red, itchy and sometimes weeping. Contact dermatitis needs the trigger found and removed, so the history matters more than the rash."
+  "word": "NIFEDIPINE",
+  "definition": "A calcium channel blocker used for hypertension and anal fissure, and off-label to relax the uterus in preterm labour. Short-acting forms dropped pressure so fast they fell out of use."
  },
  {
   "date": "2027-03-22",
@@ -166,5 +166,54 @@
   "difficulty": "Medium",
   "word": "PLATELET",
   "definition": "A cell fragment in blood that plugs damaged vessels and starts clotting. They have no nucleus, and survive only about ten days in the circulation."
+ },
+ {
+  "date": "2027-03-25",
+  "number": 105,
+  "difficulty": "Medium",
+  "word": "ONCOLOGY",
+  "definition": "The branch of medicine dealing with cancer. The name comes from the Greek 'onkos', a mass or bulk."
+ },
+ {
+  "date": "2027-03-26",
+  "number": 106,
+  "difficulty": "Hard",
+  "word": "PHLEBOTOMY",
+  "definition": "Drawing blood from a vein. For centuries it was done as a treatment for almost everything; today it is diagnostic, apart from a few conditions such as haemochromatosis where removing blood genuinely helps."
+ },
+ {
+  "date": "2027-03-27",
+  "number": 107,
+  "difficulty": "Hard",
+  "word": "THROMBOSIS",
+  "definition": "The formation of a clot inside a blood vessel. Virchow's triad of slow flow, vessel injury and sticky blood still explains why it happens."
+ },
+ {
+  "date": "2027-03-28",
+  "number": 108,
+  "difficulty": "Genius",
+  "word": "RHEUMATIC",
+  "definition": "Relating to rheumatism, and to rheumatic fever following untreated strep throat. Rheumatic heart disease remains far more common in Aboriginal and Torres Strait Islander communities than elsewhere in Australia."
+ },
+ {
+  "date": "2027-03-29",
+  "number": 109,
+  "difficulty": "Easy",
+  "word": "CEREBRAL",
+  "definition": "Relating to the cerebrum, the large upper part of the brain. The cerebral cortex is only a few millimetres thick, folded to fit far more surface area inside the skull."
+ },
+ {
+  "date": "2027-03-30",
+  "number": 110,
+  "difficulty": "Easy",
+  "word": "PARALYSIS",
+  "definition": "Loss of the ability to move part of the body, usually from damage to nerves or the brain rather than to muscle. Complete loss is paralysis; partial weakness is paresis."
+ },
+ {
+  "date": "2027-03-31",
+  "number": 111,
+  "difficulty": "Medium",
+  "word": "ENTERITIS",
+  "definition": "Inflammation of the small intestine, usually from infection, causing diarrhoea and cramping pain. Add the stomach and it becomes gastroenteritis."
  }
 ]
