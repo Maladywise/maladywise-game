@@ -71,6 +71,8 @@ html[data-theme="dark"] #wde .key[data-k="enter"]{background:#7E68C8}
 @media (max-width:600px){#wde .wrap{gap:8px;padding-bottom:12px} #wde .board,#wde .row{gap:5px} #wde .tile{width:min(52px,13.5vw);height:min(52px,13.5vw)} #wde .key{height:48px} #wde .key[data-k="enter"]{height:42px} #wde .kb{gap:5px} #wde .pk-tog{padding:4px 12px;font-size:12px}}
 /* Long Friday: 8 letters x 7 rows. Tiles shrink to fit a 360px phone with no sideways scroll. */
 #wde .longtag{margin:-4px 0 0;font:700 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:var(--soft);padding:4px 12px;border-radius:999px;white-space:nowrap}
+#wde .xlink{margin:14px 0 0;text-align:center;font-size:14px}
+#wde .xlink a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
 #wde .lsub{margin:0;font:600 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 #wde.long .board,#wde.long .row{gap:4px}
 #wde.long .row{grid-template-columns:repeat(var(--cols,var(--n,8)),auto)}

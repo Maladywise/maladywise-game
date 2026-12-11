@@ -5,7 +5,7 @@
    Puzzles in puzzles/YYYY-MM.json (date, number, difficulty, word, definition). */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "21";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "22";
   var ROWS = 6, LEN = 5, NUMW = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
   // Normie mode: everyday words from puzzles/normie/, stats under "n-" keys.
   // A second page (Wordemic Long) runs this same engine from its own puzzle folder and its own stats, by
@@ -149,7 +149,8 @@
       (long && SPLIT ? '<p class="lsub">Long Friday stats</p>' : "") +
       '<div class="stats"><div><b>' + S.played + '</b><span>Played</span></div><div><b>' + pct + '</b><span>Win %</span></div><div><b>' + stats.streak + '</b><span>Streak</span></div><div><b>' + (long ? (S.best ? S.best + "/" + ROWS : "\u2013") : S.best) + "</b><span>" + (long ? "Best go" : "Best") + "</span></div></div>" +
       '<div class="dist">' + dist.map(function (n, i) { return "<div><span>" + (i < dist.length - 1 ? i + 1 : "X") + '</span><i class="' + (i === mine && isLive() ? "me" : "") + '" style="width:' + Math.max(8, Math.round(n / max * 100)) + '%">' + n + "</i></div>"; }).join("") + "</div>" +
-      '<pre id="wde-share">' + share + '</pre><button class="btn" type="button" id="wde-copy">Copy result</button>';
+      '<pre id="wde-share">' + share + '</pre><button class="btn" type="button" id="wde-copy">Copy result</button>' +
+      (CFG.long ? "" : '<p class="xlink"><a href="/wordemic-long/">Want a longer word? Play Wordemic Long \u2192</a></p>');
     $("copy").onclick = function () {
       var b = this;
       function sel() { var rg = document.createRange(); rg.selectNodeContents($("share")); var w = getSelection(); w.removeAllRanges(); w.addRange(rg); b.textContent = "Selected. Copy it"; }

@@ -618,6 +618,9 @@
     return { cls: "cb-lose", ms: 4800, html: '<svg class="cb-x" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><path d="M38 38 L82 82"/><path d="M82 38 L38 82"/></svg>' +
       '<div class="cb-big">' + (G && !NORMIE && Math.random() < 0.8 ? G.big[0] : lpick(NORMIE ? LOSE.bigN : LOSE.big)) + '</div><p class="cb-cap">' + cap + "</p>" + masc };
   }
+  // Wordemic Long shares Wordemic's scenes and lose lines; only the mascot and copy differ.
+  SCENES["wordemic-long"] = SCENES.wordemic;
+  LOSE_G["wordemic-long"] = LOSE_G.wordemic;
   function celebrate(id, st) {
     if (!st) return; var f = SCENES[id];
     var sc0 = f ? f(st) : null; if (sc0 && st.win !== false) { sc0.html += mascotCheer(id, Array.isArray(st.guesses) ? st.guesses.length === 1 : /\bgold\b/.test(sc0.cls || "")); sc0.ms = (sc0.ms || 2600) + 2000; }
@@ -657,7 +660,7 @@
   window.MW_wardSweep = wardSweep;
   // Share hooks (22 Nov 2026): one short line on shared results so friends know what it is at a glance.
   (function () {
-    var HOOK = { wordemic: "The daily word game for doctors", comorbix: "Daily grouping game for doctors", morphemia: "Word-building game for doctors", gridectomy: "Daily medical mini crossword", suturix: "Daily medical word search", sudokrine: "Sudoku with a medical twist", linkase: "Daily medical word chain", dxtective: "Daily diagnosis detective game", triviosis: "Daily medical trivia", cryptoplexy: "Medical cryptic crossword", zebritis: "Rarer answers score more", panelysis: "Daily blood test game", arrhythmix: "ECG reading game", glimpsis: "Spot the sign", opacitis: "X-ray reading game", "grand-rounds": "Sunday medical quiz", grandrounds: "Sunday medical quiz", sensitosis: "How good is that test?", anatomegaly: "Daily anatomy game", "dxtective-gauntlet": "Ten cases, no slips" };
+    var HOOK = { wordemic: "The daily word game for doctors", "wordemic-long": "The daily long word game for doctors", comorbix: "Daily grouping game for doctors", morphemia: "Word-building game for doctors", gridectomy: "Daily medical mini crossword", suturix: "Daily medical word search", sudokrine: "Sudoku with a medical twist", linkase: "Daily medical word chain", dxtective: "Daily diagnosis detective game", triviosis: "Daily medical trivia", cryptoplexy: "Medical cryptic crossword", zebritis: "Rarer answers score more", panelysis: "Daily blood test game", arrhythmix: "ECG reading game", glimpsis: "Spot the sign", opacitis: "X-ray reading game", "grand-rounds": "Sunday medical quiz", grandrounds: "Sunday medical quiz", sensitosis: "How good is that test?", anatomegaly: "Daily anatomy game", "dxtective-gauntlet": "Ten cases, no slips" };
     var HOOK_N = { wordemic: "Daily word game", comorbix: "Daily grouping game", morphemia: "Daily word-building game", gridectomy: "Daily mini crossword", suturix: "Daily word search", sudokrine: "Sudoku with a twist", linkase: "Daily word chain", dxtective: "Daily mystery game", triviosis: "Daily trivia, weird and wonderful", cryptoplexy: "Weekly cryptic crossword", zebritis: "Rarer answers score more" };
     var seg = location.pathname.split("/")[1] || "", hook = (NORMIE ? HOOK_N : HOOK)[seg];
     if (!hook) return;

@@ -3,77 +3,168 @@
   "date": "2027-03-01",
   "number": 81,
   "difficulty": "Easy",
-  "word": "EPILEPSY",
-  "definition": "A tendency to recurrent seizures from abnormal electrical activity in the brain. One seizure is not epilepsy; the diagnosis needs a lasting predisposition to more."
+  "word": "INSOMNIA",
+  "definition": "Persistent trouble falling asleep, staying asleep or waking too early, with daytime consequences. Cognitive behavioural therapy outperforms sleeping tablets for long-term insomnia."
  },
  {
   "date": "2027-03-02",
   "number": 82,
   "difficulty": "Easy",
-  "word": "IMPLANTS",
-  "definition": "Devices or tissue placed into the body to replace, support or monitor a structure. Modern hip implants commonly last 20 years or more."
+  "word": "BIOPSIES",
+  "definition": "Samples of tissue taken to examine under a microscope. The plural of biopsy, from the Greek for 'view of the living'."
  },
  {
   "date": "2027-03-03",
   "number": 83,
   "difficulty": "Medium",
-  "word": "EPIGLOTTIS",
-  "definition": "The flap of cartilage that folds over the windpipe when you swallow. Infection of it can close the airway in hours, and Hib vaccination made it a rarity in children."
+  "word": "SCOLIOSIS",
+  "definition": "A sideways curvature of the spine. Most adolescent cases have no identified cause, and the forward bend test remains the simplest way to spot it."
  },
  {
   "date": "2027-03-04",
   "number": 84,
   "difficulty": "Medium",
-  "word": "PSORIASIS",
-  "definition": "A chronic immune skin condition producing thick, scaly plaques. It is linked to arthritis, and to cardiovascular risk, so it is rarely only skin deep."
+  "word": "VENTRICLE",
+  "definition": "A chamber: either of the two lower pumping chambers of the heart, or the fluid-filled spaces of the brain. The left ventricle has the thickest wall, because it pumps to the whole body."
  },
  {
   "date": "2027-03-05",
   "number": 85,
   "difficulty": "Hard",
-  "word": "OXYTOCIN",
-  "definition": "A hormone driving uterine contractions and milk let-down, released in labour and breastfeeding. Its popular billing as the 'love hormone' badly oversimplifies it."
+  "word": "DYSPNOEA",
+  "definition": "The medical term for breathlessness. It is a subjective sensation, so it can be severe with normal oxygen levels and absent with low ones."
  },
  {
   "date": "2027-03-06",
   "number": 86,
   "difficulty": "Hard",
-  "word": "DIURETIC",
-  "definition": "A drug that makes the kidneys pass more urine, used in heart failure and high blood pressure. Caffeine and alcohol are mild ones."
+  "word": "SALMONELLA",
+  "definition": "A bacterium causing gastroenteritis, and in typhoid a far more serious systemic illness. It is named after Daniel Salmon, though his assistant Theobald Smith did the work."
  },
  {
   "date": "2027-03-07",
   "number": 87,
   "difficulty": "Genius",
-  "word": "SALIVARY",
-  "definition": "Relating to the glands producing saliva. There are three major pairs — parotid, submandibular and sublingual — making well over a litre a day."
+  "word": "HISTAMINE",
+  "definition": "The chemical released by mast cells that produces the itch, swelling and redness of an allergic reaction. It is also a neurotransmitter, which is why older antihistamines make you drowsy."
  },
  {
   "date": "2027-03-08",
   "number": 88,
   "difficulty": "Easy",
-  "word": "DEMENTIA",
-  "definition": "A progressive decline in memory and thinking severe enough to interfere with daily life. It is a syndrome, not a single disease: Alzheimer's is the commonest cause, not a synonym."
+  "word": "VITAMINS",
+  "definition": "Organic compounds the body needs in tiny amounts but cannot make for itself. Casimir Funk coined the name in 1912 from 'vital amine', then the amine part turned out to be wrong for most of them and the 'e' was quietly dropped."
  },
  {
   "date": "2027-03-09",
   "number": 89,
   "difficulty": "Easy",
-  "word": "FRACTURE",
-  "definition": "A break in a bone, from a hairline crack to a shattered end. A fracture and a break are the same thing in medicine, despite a stubborn public belief that one is worse than the other."
+  "word": "DEMENTIA",
+  "definition": "A progressive decline in memory and thinking severe enough to interfere with daily life. It is a syndrome, not a single disease: Alzheimer's is the commonest cause, not a synonym."
  },
  {
   "date": "2027-03-10",
   "number": 90,
   "difficulty": "Medium",
-  "word": "GANGRENE",
-  "definition": "Tissue death from loss of blood supply or severe infection. Dry gangrene follows poor circulation; wet gangrene involves infection and moves much faster."
+  "word": "PSORIASIS",
+  "definition": "A chronic immune skin condition producing thick, scaly plaques. It is linked to arthritis, and to cardiovascular risk, so it is rarely only skin deep."
  },
  {
   "date": "2027-03-11",
   "number": 91,
   "difficulty": "Medium",
-  "word": "PROSTATE",
-  "definition": "A walnut-sized gland below the bladder in men, producing fluid that makes up part of semen. It is frequently misspelt 'prostrate', which means lying face down."
+  "word": "LEUKAEMIA",
+  "definition": "Cancer of the blood-forming tissue, flooding the marrow and blood with abnormal white cells. The name comes from the Greek for 'white blood'."
+ },
+ {
+  "date": "2027-03-12",
+  "number": 92,
+  "difficulty": "Hard",
+  "word": "AMNIOTIC",
+  "definition": "Relating to the fluid-filled sac surrounding the fetus. The fluid is largely fetal urine by the second half of pregnancy."
+ },
+ {
+  "date": "2027-03-13",
+  "number": 93,
+  "difficulty": "Hard",
+  "word": "DIASTOLE",
+  "definition": "The phase when the heart relaxes and fills. It is the lower of the two blood pressure numbers, and the phase in which the heart muscle gets its own blood supply."
+ },
+ {
+  "date": "2027-03-14",
+  "number": 94,
+  "difficulty": "Genius",
+  "word": "ULCERATION",
+  "definition": "The forming of an ulcer, a break through the surface of skin or a mucous membrane. Pressure ulcers are largely preventable, which is why they are tracked as a quality measure."
+ },
+ {
+  "date": "2027-03-15",
+  "number": 95,
+  "difficulty": "Easy",
+  "word": "MIGRAINE",
+  "definition": "A headache disorder with throbbing pain, often one-sided, frequently with nausea and dislike of light. The name is a worn-down form of 'hemicrania', Greek for half the skull."
+ },
+ {
+  "date": "2027-03-16",
+  "number": 96,
+  "difficulty": "Easy",
+  "word": "TOXAEMIA",
+  "definition": "Toxins circulating in the blood. The older name for pre-eclampsia, 'toxaemia of pregnancy', survives in lay use though the mechanism turned out to be nothing of the sort."
+ },
+ {
+  "date": "2027-03-17",
+  "number": 97,
+  "difficulty": "Medium",
+  "word": "ANEURYSM",
+  "definition": "A balloon-like bulge in a weakened artery wall. Most abdominal aortic aneurysms cause no symptoms until they leak, which is why they are screened for rather than waited on."
+ },
+ {
+  "date": "2027-03-18",
+  "number": 98,
+  "difficulty": "Medium",
+  "word": "GALLSTONE",
+  "definition": "A hard deposit formed in the gallbladder, usually of cholesterol. Most cause no trouble at all, which is why finding one does not automatically explain someone's pain."
+ },
+ {
+  "date": "2027-03-19",
+  "number": 99,
+  "difficulty": "Hard",
+  "word": "THROMBUS",
+  "definition": "A blood clot formed in place inside a vessel. Virchow's triad — slow flow, vessel injury and sticky blood — still explains why they form."
+ },
+ {
+  "date": "2027-03-20",
+  "number": 100,
+  "difficulty": "Hard",
+  "word": "PROSTHESIS",
+  "definition": "An artificial replacement for a missing body part. The oldest known functional one is a wooden Egyptian toe, around 3,000 years old, showing wear from being walked on."
+ },
+ {
+  "date": "2027-03-21",
+  "number": 101,
+  "difficulty": "Genius",
+  "word": "DERMATITIS",
+  "definition": "Inflammation of the skin, red, itchy and sometimes weeping. Contact dermatitis needs the trigger found and removed, so the history matters more than the rash."
+ },
+ {
+  "date": "2027-03-22",
+  "number": 102,
+  "difficulty": "Easy",
+  "word": "ARRHYTHMIA",
+  "definition": "Any abnormal heart rhythm, too fast, too slow or irregular. Atrial fibrillation is the commonest sustained one, and a major cause of stroke."
+ },
+ {
+  "date": "2027-03-23",
+  "number": 103,
+  "difficulty": "Easy",
+  "word": "TUBERCULIN",
+  "definition": "Purified protein from TB bacteria, injected into the skin for the Mantoux test. A raised lump days later means the immune system has met tuberculosis before, which is not the same as having it now."
+ },
+ {
+  "date": "2027-03-24",
+  "number": 104,
+  "difficulty": "Medium",
+  "word": "PLATELET",
+  "definition": "A cell fragment in blood that plugs damaged vessels and starts clotting. They have no nucleus, and survive only about ten days in the circulation."
  }
 ]
