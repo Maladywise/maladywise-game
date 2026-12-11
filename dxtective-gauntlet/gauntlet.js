@@ -1,10 +1,15 @@
-/* Dxtective Gauntlet: Uncle Sherlock's Sunday challenge. Ten past Dxtective cases in a row, the same for everyone that week.
+/* Dxtective Gauntlet: Uncle Sherlock's Friday challenge. Ten past Dxtective cases in a row, the same for everyone that week.
    Pick the diagnosis from four. Fewer clues = more points (clue 1 = 6 points ... clue 6 = 1). One wrong answer ends the run.
-   Beat Sherlock's score to win. Open Sundays only (local time); ?t=open opens it for testing. Cases come from /cases/YYYY-MM.json (past dates only). */
+   Beat Sherlock's score to win. A new set of ten lands every Friday; the set stays open all week. Cases come from /cases/YYYY-MM.json (past dates only). */
 (function () {
   "use strict";
   var G = window.MG, $ = G.$;
-  var T = new Date(), DAY = G.localDay(T), WEEK = G.week(T), KEY = "mw-gauntlet-" + WEEK;
+  var T = new Date(), DAY = G.localDay(T);
+  // The set turns over on Friday. MG.week is ISO, so it flips on a Monday; shifting the date three
+  // days forward moves that boundary to Friday without touching the shared helper, which other games
+  // use. Friday to Thursday now shares one index. 11 Dec 2026 (owner).
+  var FRI = new Date(T); FRI.setDate(FRI.getDate() + 3);
+  var WEEK = G.week(FRI), KEY = "mw-gauntlet-" + WEEK;
   var TEST = /[?&]t=open/.test(location.search);
   var OPEN = true; // 29 Nov 2026: open every day; still one new set of ten cases each week
   var r = G.rng("gauntlet-" + WEEK), TARGET = 30 + Math.floor(r() * 13);
@@ -13,8 +18,8 @@
     ok1: ["First clue? Hmm. Lucky.", "Elementary. Annoyingly.", "My antlers are twitching."],
     ok: ["Correct. Carry on.", "Adequate.", "I’d have got it a clue earlier.", "Fine. Next."],
     no: ["Ha! The game is up.", "Dear me. Back to the textbooks.", "My antlers win again."],
-    win: ["Well played. You may keep the hat.", "I concede. This week."],
-    lose: ["Sherlock wins this week. New cases next week."]
+    win: ["Well played. You may keep the hat.", "I concede. Until Friday."],
+    lose: ["Sherlock wins this week. New cases Friday."]
   };
   function line(k) { var a = SAY[k]; return a[Math.floor(Math.random() * a.length)]; }
   var AUTO = 0, CASES = [], SET = [], idx = 0, score = 0, shown = 1, marks = [];
@@ -85,7 +90,7 @@
     $("gt-intro").hidden = true; $("gt-end").hidden = true; $("gt-game").hidden = false;
     $("gt-say").textContent = line("start"); card(true);
   }
-  function nextSunday() { var n = new Date(T); n.setDate(n.getDate() + ((7 - n.getDay()) % 7 || 7)); return n.toLocaleDateString("en-AU", { weekday: "long", day: "numeric", month: "long" }); }
+  function nextFriday() { var n = new Date(T); n.setDate(n.getDate() + ((5 - n.getDay() + 7) % 7 || 7)); return n.toLocaleDateString("en-AU", { weekday: "long", day: "numeric", month: "long" }); }
 
   var want = 0; // the site splash's Play button starts the run as soon as the cases load
   window.MW_onPlay = function () { want = 1; if (!$("gt-play").disabled) start(); };
@@ -93,7 +98,7 @@
   if (done) $("gt-best").innerHTML = "This week: <b>" + done.score + " v " + TARGET + "</b> " + (done.marks || "") + (done.win ? " 🏆" : "");
   if (!OPEN) {
     $("gt-play").disabled = true;
-    $("gt-lock").hidden = false; $("gt-lock").textContent = "Uncle Sherlock visits on Sundays. Next challenge: " + nextSunday() + ", all day, your time.";
+    $("gt-lock").hidden = false; $("gt-lock").textContent = "Uncle Sherlock sets his cases on Fridays. Next set: " + nextFriday() + ", all day, your time.";
     return;
   }
   $("gt-play").textContent = "Loading cases…"; $("gt-play").disabled = true;

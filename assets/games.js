@@ -335,13 +335,13 @@ window.MW_XGAMES = [
   { id: "dxtective-gauntlet", extra: true, back: "/", kind: "Weekly diagnosis challenge", name: "Dx Gauntlet", path: "dxtective-gauntlet/",
     tagline: "Ten cases in a row. One slip and it’s over.",
     quip: "Uncle Sherlock, a giant elk in a deerstalker, has set the cases. He thinks you’ll crack by case four.",
-    dailyLine: "New cases every week. Play any day.",
+    dailyLine: "A new set of ten every Friday. Play any day.",
     helpQuip: "Fewer clues, more points. More nerve, more glory.",
     help: [
       "Ten past Dxtective cases in a row, the same for everyone that week.",
       "Read the clue, then pick the diagnosis from four. Clue 1 is worth 6 points, down to 1 point on clue 6.",
       "One wrong answer ends the run.",
-      "Beat Uncle Sherlock’s score to win the week. Play as often as you like; a new set arrives every week."
+      "Beat Uncle Sherlock’s score to win the week. Play as often as you like; a new set arrives every Friday."
     ],
     accent: "#4A3480", accentDark: "#B9A6E8",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="11"/><path d="M29 29l11 11"/><path d="M16 21l4 4 7-8"/></svg>' }
