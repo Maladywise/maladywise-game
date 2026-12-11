@@ -2009,7 +2009,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var d = daily.filter(function (g) { var st = readStats(g); return st && st.done; }).length;
       // 5 Dec 2026: one line of numbers. The visitor and puzzle counts drop in from the live stats.
       return '<div class="mwprog"><div class="mwline"><p class="mw-live" hidden></p>' +
-        '<span class="mwline-r">' + streakPill() + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a>' + installChip() + '</span>' + "</div></div>";
+        '<span class="mwline-r">' + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a>' + streakPill() + installChip() + '</span>' + "</div></div>";
     }
     // Health days chip (data/health-days.json). Days and weeks only; months are background themes.
     // Region-specific events show only in that region: tag "au" or a name ending "(Australia)"/"(NSW)" = Australia (time zone or en-AU);

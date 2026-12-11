@@ -5,7 +5,7 @@
    Puzzles in puzzles/YYYY-MM.json (date, number, difficulty, word, definition). */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "22";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "23";
   var ROWS = 6, LEN = 5, NUMW = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
   // Normie mode: everyday words from puzzles/normie/, stats under "n-" keys.
   // A second page (Wordemic Long) runs this same engine from its own puzzle folder and its own stats, by
@@ -55,7 +55,7 @@
     el.textContent = isLong() ? "Guess the " + LEN + "-letter " + (NORMIE ? "" : "medical ") + "word in " + (NUMT[ROWS] || ROWS) + " tries." : SUB0;
   }
   function isLong() { return LEN !== 5; }
-  function longLabel(d) { return (SPLIT ? (LEN >= 14 ? "Super " : "") + (new Date(dayNum(d || today) * 864e5).getUTCDay() === 5 ? "Long Friday" : "Long word") + " \u00b7 " : "") + LEN + " letters \u00b7 " + ROWS + " tries"; }
+  function longLabel(d) { return LEN + " letters \u00b7 " + ROWS + " tries"; }
   var KEY, st, P = null, WORDS = null;
   function loadDay() { KEY = PFX + "wde-day-" + today; st = load(KEY, { guesses: [], done: false, win: false }); }
   loadDay();
@@ -146,7 +146,7 @@
     var S = (long && SPLIT) ? lstats : stats, dist = S.dist, pct = S.played ? Math.round(S.wins / S.played * 100) : 0, max = Math.max.apply(null, dist.concat([1])), mine = st.win ? st.guesses.length - 1 : ROWS;
     r.hidden = false;
     r.innerHTML = "<h2>" + P.word + '</h2><p class="def">' + P.definition + "</p>" +
-      (long && SPLIT ? '<p class="lsub">Long Friday stats</p>' : "") +
+      (long && SPLIT ? '<p class="lsub">Long word stats</p>' : "") +
       '<div class="stats"><div><b>' + S.played + '</b><span>Played</span></div><div><b>' + pct + '</b><span>Win %</span></div><div><b>' + stats.streak + '</b><span>Streak</span></div><div><b>' + (long ? (S.best ? S.best + "/" + ROWS : "\u2013") : S.best) + "</b><span>" + (long ? "Best go" : "Best") + "</span></div></div>" +
       '<div class="dist">' + dist.map(function (n, i) { return "<div><span>" + (i < dist.length - 1 ? i + 1 : "X") + '</span><i class="' + (i === mine && isLive() ? "me" : "") + '" style="width:' + Math.max(8, Math.round(n / max * 100)) + '%">' + n + "</i></div>"; }).join("") + "</div>" +
       '<pre id="wde-share">' + share + '</pre><button class="btn" type="button" id="wde-copy">Copy result</button>' +
