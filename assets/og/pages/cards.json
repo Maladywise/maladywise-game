@@ -34,6 +34,13 @@
 "label": "Condition",
 "title": "Acute angle-closure glaucoma"
 },
+"acute-appendicitis": {
+"url": "/acute-appendicitis/",
+"key": "88a1a9acc6a7",
+"v": "bb9f8b39",
+"label": "Condition",
+"title": "Acute appendicitis"
+},
 "addisons-disease": {
 "url": "/addisons-disease/",
 "key": "f14d5fa6b5cd",
@@ -503,6 +510,13 @@
 "label": "Condition",
 "title": "Bronchiolitis"
 },
+"brucellosis": {
+"url": "/brucellosis/",
+"key": "1e65f9615ed2",
+"v": "6c4bc27c",
+"label": "Condition",
+"title": "Brucellosis"
+},
 "bunions": {
 "url": "/bunions/",
 "key": "077b8917a53e",
@@ -572,6 +586,13 @@
 "v": "45f2e20d",
 "label": "Condition",
 "title": "Carpal Tunnel Syndrome"
+},
+"cat-scratch-disease": {
+"url": "/cat-scratch-disease/",
+"key": "48b3a7173683",
+"v": "e434bec1",
+"label": "Condition",
+"title": "Cat-scratch disease"
 },
 "cauda-equina-syndrome": {
 "url": "/cauda-equina-syndrome/",
@@ -1924,6 +1945,13 @@
 "label": "Condition",
 "title": "Lead Exposure and Lead Poisoning"
 },
+"leprosy": {
+"url": "/leprosy/",
+"key": "47d4698d9eb2",
+"v": "c2001e74",
+"label": "Condition",
+"title": "Leprosy"
+},
 "leptospirosis": {
 "url": "/leptospirosis/",
 "key": "b42eb99c0499",
@@ -3149,6 +3177,13 @@
 "label": "Condition",
 "title": "Mouth Ulcers"
 },
+"mumps": {
+"url": "/mumps/",
+"key": "2f026803edaf",
+"v": "98b49637",
+"label": "Condition",
+"title": "Mumps"
+},
 "myasthenia-gravis": {
 "url": "/myasthenia-gravis/",
 "key": "8fceb290b0c7",
@@ -3274,6 +3309,13 @@
 "v": "82cfcb31",
 "label": "Exercise handout",
 "title": "Osteoporosis Exercises"
+},
+"otitis-externa": {
+"url": "/otitis-externa/",
+"key": "419d35419076",
+"v": "929bd260",
+"label": "Condition",
+"title": "Swimmer's ear (otitis externa)"
 },
 "otosclerosis": {
 "url": "/otosclerosis/",
@@ -3786,6 +3828,13 @@
 "label": "Condition",
 "title": "Prostate Cancer"
 },
+"psittacosis": {
+"url": "/psittacosis/",
+"key": "bd960aeba1b9",
+"v": "d5b0d2ee",
+"label": "Condition",
+"title": "Psittacosis"
+},
 "psoriasis": {
 "url": "/psoriasis/",
 "key": "52ed16084035",
@@ -4058,6 +4107,13 @@
 "v": "c0659f41",
 "label": "Condition",
 "title": "Seeing a Psychologist"
+},
+"septic-arthritis": {
+"url": "/septic-arthritis/",
+"key": "c01865da3699",
+"v": "ddc64893",
+"label": "Condition",
+"title": "Septic arthritis"
 },
 "sexually-transmitted-infections": {
 "url": "/sexually-transmitted-infections/",
