@@ -493,13 +493,13 @@
     "name": "Dr Sandeep Tewari",
     "specialty": "Orthopaedic surgery (adult and paediatric)",
     "practice": "Private rooms, Adamstown",
-    "address": "214 Brunker Road, Adamstown NSW 2289",
+    "address": "Shop 5a, Adamstown Plaza, 281-293 Brunker Road, Adamstown NSW 2289",
     "suburb": "Adamstown",
     "phone": "02 4952 7400",
     "fax": "02 4952 7854",
     "email": "",
     "ereferral": "",
-    "website": "http://www.tewariortho.com.au",
+    "website": "https://www.adamstownspecialists.com.au/",
     "interests": [
      "Hip and knee surgery incl. joint replacement and ACL reconstruction",
      "Foot and ankle surgery",
@@ -512,10 +512,12 @@
      "wait": "",
      "ages": "children and adults",
      "hospitals": [
-      "Lingard Private Hospital",
-      "Maitland Private Hospital",
       "John Hunter Hospital",
-      "John Hunter Children's Hospital"
+      "John Hunter Children's Hospital",
+      "Royal Newcastle Centre",
+      "Belmont Hospital",
+      "Lingard Private Hospital",
+      "Newcastle Private Hospital"
      ],
      "languages": [],
      "after_hours": null,
@@ -525,9 +527,10 @@
     "inclusive": [],
     "sources": [
      "https://lingardprivate.com.au/specialists/dr-sandeep-tewari",
-     "https://lingardprivate.com.au/specialties/orthopaedics"
+     "https://lingardprivate.com.au/specialties/orthopaedics",
+     "https://www.adamstownspecialists.com.au/contact"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1020,7 +1023,7 @@
     "sources": [
      "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-joshua-hunt/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1526,7 +1529,7 @@
      "https://specialists.healthscope.com.au/newcastle",
      "https://www.trinityspecialist.com.au/team/dr-simon-abson/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

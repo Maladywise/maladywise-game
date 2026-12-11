@@ -310,7 +310,7 @@
      "https://www.healthshare.com.au/profile/professional/145421-dr-peter-davies/",
      "https://www.huntereyesurgeons.com/locations (team: https://www.huntereyesurgeons.com/our-team)"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1393,7 +1393,7 @@
     "sources": [
      "https://www.ivf.com.au/clinics/hunter-ivf"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1425,7 +1425,7 @@
     "sources": [
      "https://www.ivf.com.au/clinics/hunter-ivf"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2463,7 +2463,7 @@
     "sources": [
      "https://www.hunterspine.com.au/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    }
   ]
@@ -2766,7 +2766,7 @@
      "https://www.hunterspine.com.au/",
      "https://www.hunterspine.com.au/treatments-services/spine-surgeon/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    }
   ]
@@ -3042,7 +3042,7 @@
     "phone": "02 4062 8860",
     "fax": "02 4062 8878",
     "email": "admin@urocarenew.com.au",
-    "ereferral": "",
+    "ereferral": "Medical Objects or HealthLink (as stated)",
     "website": "https://www.urologycarenewcastle.com.au/",
     "interests": [
      "Urological cancer",
@@ -3065,9 +3065,10 @@
     ],
     "sources": [
      "https://www.urologycarenewcastle.com.au/",
-     "https://specialists.healthscope.com.au/specialist/alison-blatt-med0001180592"
+     "https://specialists.healthscope.com.au/specialist/alison-blatt-med0001180592",
+     "https://www.urologycarenewcastle.com.au/contact-8"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -3885,7 +3886,7 @@
     "address": "Ground Floor, 37 Llewellyn Street, Merewether NSW 2291",
     "suburb": "Merewether",
     "phone": "02 4062 8444",
-    "fax": "",
+    "fax": "02 4062 8443",
     "email": "admin@hunterwl.com.au",
     "ereferral": "",
     "website": "https://www.hunterweightloss.com.au/dr-patrick-mcquillan",
@@ -3902,7 +3903,8 @@
      "wait": "",
      "ages": "",
      "hospitals": [
-      "Newcastle Private Hospital"
+      "Newcastle Private Hospital",
+      "Maitland Private Hospital"
      ],
      "languages": [],
      "after_hours": null,
@@ -3912,9 +3914,10 @@
     "inclusive": [],
     "sources": [
      "https://specialists.healthscope.com.au/specialist/dr-patrick-mcquillan",
-     "https://www.hunterweightloss.com.au/dr-patrick-mcquillan"
+     "https://www.hunterweightloss.com.au/dr-patrick-mcquillan",
+     "https://www.hunterweightloss.com.au/contact"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -4389,7 +4392,7 @@
     "address": "Suite 2, Cambridge Building, Newcastle Private Hospital, 14 Lookout Road, New Lambton Heights NSW 2305",
     "suburb": "New Lambton Heights",
     "phone": "02 4956 3440",
-    "fax": "",
+    "fax": "02 4027 5678",
     "email": "appointment@neurosurgeon.asia",
     "ereferral": "",
     "website": "https://neurosurgeon.asia",
@@ -4406,7 +4409,8 @@
      "ages": "",
      "hospitals": [
       "Newcastle Private Hospital (Director of Neurosurgery)",
-      "John Hunter Hospital"
+      "John Hunter Hospital",
+      "Lingard Private Hospital"
      ],
      "languages": [],
      "after_hours": null,
@@ -4416,9 +4420,10 @@
     "inclusive": [],
     "sources": [
      "https://specialists.healthscope.com.au/specialist/mitchell-hansen-med0001192626",
-     "https://threebestrated.com.au/neurosurgeons-in-newcastle-nsw"
+     "https://threebestrated.com.au/neurosurgeons-in-newcastle-nsw",
+     "https://neurosurgeon.asia/locations/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -4912,7 +4917,7 @@
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/",
      "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-bahador-asadi-khansari/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -4951,7 +4956,7 @@
     "sources": [
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -4988,7 +4993,7 @@
     "sources": [
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5021,7 +5026,7 @@
     "sources": [
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5054,7 +5059,7 @@
     "sources": [
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5087,7 +5092,7 @@
     "sources": [
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5121,7 +5126,7 @@
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/",
      "https://prod2.ramsayhealth.com.au/en/specialists-and-practitioners/dr-alan-weiss"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5410,7 +5415,7 @@
     "sources": [
      "https://www.ramsaymentalhealth.com.au/en/our-locations/Mental-health-clinics/nsw-locations/lakeside/find-a-psychiatrist-link-to-search/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5688,7 +5693,7 @@
      "https://www.newcastlepaediatric.com.au/",
      "https://www.newcastlepaediatric.com.au/information-for-new-referrals/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5727,7 +5732,7 @@
      "https://www.newcastlepaediatric.com.au/",
      "https://www.newcastlepaediatric.com.au/information-for-new-referrals/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5766,7 +5771,7 @@
      "https://www.newcastlepaediatric.com.au/",
      "https://www.newcastlepaediatric.com.au/information-for-new-referrals/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5799,7 +5804,7 @@
      "https://www.hunterent.com.au/your-team/",
      "https://www.newcastlepaediatric.com.au/information-for-new-referrals/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5834,7 +5839,7 @@
      "https://www.newcastlepaediatric.com.au/",
      "https://www.newcastlepaediatric.com.au/information-for-new-referrals/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -6215,7 +6220,7 @@
      "https://www.newcastlepaediatric.com.au/our-team/",
      "https://www.newcastlepaediatric.com.au/our-team/dr-alison-freeth/"
     ],
-    "checked": "9 November 2026"
+    "checked": "12 December 2026"
    },
    {
     "name": "Dr Coen Butters",
@@ -6673,7 +6678,7 @@
     "sources": [
      "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/child-and-family-health/child-development"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

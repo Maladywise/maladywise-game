@@ -290,13 +290,13 @@
     "name": "Dr Ashwinder Anand",
     "specialty": "Psychiatrist",
     "practice": "Newpsych",
-    "address": "15 Queen Street",
+    "address": "Level 2 and Level 4, 77 Hunter Street, Newcastle NSW 2300",
     "suburb": "Cooks Hill",
     "phone": "02 4926 5005",
-    "fax": "",
+    "fax": "02 4927 0915",
     "email": "",
     "ereferral": "",
-    "website": "https://www.doctify.com/au/specialist/ashwinder-anand",
+    "website": "https://www.newpsych.com.au/ashwinder-anand",
     "interests": [
      "ADHD"
     ],
@@ -311,16 +311,17 @@
      "weekend": null,
      "ndis": null,
      "medicare_cdm": null,
-     "new_patients": null,
-     "np_note": "",
+     "new_patients": false,
+     "np_note": "Practice page shows a \"BOOKS CLOSED\" notice next to his name (as stated)",
      "np_checked": ""
     },
     "inclusive": [],
     "sources": [
      "https://www.doctify.com/au/specialist/ashwinder-anand",
-     "https://www.newpsych.com.au/our-team"
+     "https://www.newpsych.com.au/our-team",
+     "https://www.newpsych.com.au/ashwinder-anand"
     ],
-    "checked": "2026-11-10",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    }
   ]
@@ -792,7 +793,7 @@
     "sources": [
      "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-nick-bull/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -898,7 +899,10 @@
      "bulk_billing": "unknown",
      "wait": "",
      "ages": "",
-     "hospitals": [],
+     "hospitals": [
+      "Newcastle Private Hospital",
+      "Hunter Valley Private Hospital"
+     ],
      "languages": [],
      "after_hours": null,
      "weekend": null,
@@ -910,9 +914,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://www.newcastleent.com"
+     "https://www.newcastleent.com",
+     "https://specialists.healthscope.com.au/specialist/thyaparan-thiruchelvam"
     ],
-    "checked": "2026-11-10",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1857,7 +1862,7 @@
     "sources": [
      "https://lambtonphysio.com.au"
     ],
-    "checked": "2026-11-10",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2286,7 +2291,7 @@
     "practice": "Vitality in Movement",
     "address": "Mayfield and Warners Bay; 128 Chelmsford Rd, Charmhaven (Central Coast)",
     "suburb": "Mayfield",
-    "phone": "",
+    "phone": "0483 944 960",
     "fax": "",
     "email": "",
     "ereferral": "",
@@ -2298,7 +2303,7 @@
     ],
     "practical": {
      "telehealth": null,
-     "bulk_billing": "unknown",
+     "bulk_billing": "no",
      "wait": "",
      "ages": "",
      "hospitals": [],
@@ -2313,9 +2318,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://vitalityinmovement.com.au"
+     "https://vitalityinmovement.com.au",
+     "https://vitalityinmovement.com.au/contact-us/"
     ],
-    "checked": "2026-11-10",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2796,7 +2802,7 @@
     "sources": [
      "https://www.gmhc.com.au"
     ],
-    "checked": "2026-11-10",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -3260,7 +3266,7 @@
     "address": "Newcastle",
     "suburb": "Newcastle",
     "phone": "02 4072 7082",
-    "fax": "",
+    "fax": "02 8367 5187",
     "email": "",
     "ereferral": "",
     "website": "https://sanapsych.com.au",
@@ -3285,9 +3291,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://sanapsych.com.au"
+     "https://sanapsych.com.au",
+     "https://sanapsych.com.au/about-us-%2F-contact"
     ],
-    "checked": "2026-11-10",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

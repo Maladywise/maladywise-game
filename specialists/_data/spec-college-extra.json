@@ -83,7 +83,7 @@
      "https://forsterprivate.cms.healthecare.com.au/specialists/dr-paul-ainsworth",
      "https://doccy.com.au/specialist/newcastle/urologist"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -544,7 +544,7 @@
     "sources": [
      "https://specialists.healthscope.com.au/specialist/yamini-yadav"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -998,7 +998,7 @@
      "https://www.doctify.com/au/practice/hunter-neurosurgery",
      "https://www.canrefer.org.au/specialists/peter-spittaler"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1392,7 +1392,7 @@
      "https://www.personaleyes.com.au/locations/morisset",
      "https://www.personaleyes.com.au/our-doctors-and-ophthalmologists/proffessor-andrew-white"
     ],
-    "checked": "9 November 2026"
+    "checked": "12 December 2026"
    }
   ]
  },
@@ -1840,7 +1840,7 @@
      "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-michael-catanach/",
      "https://www.surgeons.org/Profile/dr-michael-catanach"
     ],
-    "checked": "2026-11-20",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    }
   ]
@@ -2275,10 +2275,10 @@
     "name": "Dr Andrew Walkom",
     "specialty": "General paediatrics",
     "practice": "The Newcastle Paediatric Clinic",
-    "address": "Newcastle Private Hospital, 14 Lookout Road, New Lambton Heights NSW 2305",
+    "address": "Suite 2, Level 1, Newcastle Specialist Centre, 26 Lookout Road, New Lambton Heights NSW 2305",
     "suburb": "New Lambton Heights",
     "phone": "02 4952 6599",
-    "fax": "",
+    "fax": "02 4952 6659",
     "email": "",
     "ereferral": "",
     "website": "https://newcastlepaediatric.com.au",
@@ -2299,9 +2299,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://specialists.healthscope.com.au/specialist/andrew-walkom-med0001668079"
+     "https://specialists.healthscope.com.au/specialist/andrew-walkom-med0001668079",
+     "https://www.newcastlepaediatric.com.au/contact/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

@@ -188,7 +188,7 @@
     "sources": [
      "https://specialists.healthscope.com.au/specialist/patrick-diu-med0001184115"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -505,7 +505,7 @@
     "phone": "02 4056 1120",
     "fax": "02 4989 6460",
     "email": "",
-    "ereferral": "",
+    "ereferral": "Medical Objects; online referral form on practice website",
     "website": "https://khancardiology.com.au",
     "interests": [
      "Heart failure",
@@ -534,9 +534,10 @@
     "inclusive": [],
     "sources": [
      "https://lingardprivate.com.au/specialists/dr-arshad-khan",
-     "https://www.khancardiology.com.au/"
+     "https://www.khancardiology.com.au/",
+     "https://www.khancardiology.com.au/contact.html"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1142,7 +1143,7 @@
     "sources": [
      "https://www.nsw.gov.au/departments-and-agencies/hnelhd/services/outpatient-services"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1935,7 +1936,7 @@
      "https://www.ramsayhealth.com.au/Specialists/lake-macquarie-private-hospital/neurology/108887/professor-chris-levi",
      "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/professor-chris-levi/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2392,7 +2393,7 @@
      "https://www.neurosciences.com.au/contact-us/",
      "https://www.neurosciences.com.au/contact-us-2-locations/ (team list: https://www.neurosciences.com.au/our-specialists/)"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2847,7 +2848,7 @@
      "https://www.ramsayhealth.com.au/Specialists/lake-macquarie-private-hospital/gastroenterology/106720/dr-georgia-edwards",
      "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-georgia-edwards/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -4023,7 +4024,7 @@
      "https://www.allergy.org.au/patients/locate-a-specialist/nsw/item/dr-rani-bhatia-2",
      "http://www.paedallergynewcastle.com.au"
     ],
-    "checked": "19 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -4422,7 +4423,7 @@
     "sources": [
      "https://specialists.healthscope.com.au/specialist/lee-laycock"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    }
   ]
@@ -5217,14 +5218,14 @@
    {
     "name": "Dr Anne Capp",
     "specialty": "Radiation oncologist",
-    "practice": "Calvary Mater Newcastle Radiation Oncology (listed on Canrefer)",
-    "address": "Level 2, Calvary Mater Newcastle, cnr Edith and Platt Streets, Waratah NSW 2298",
-    "suburb": "Waratah",
-    "phone": "02 4014 3125",
-    "fax": "02 4014 3660",
+    "practice": "GenesisCare Newcastle (Lake Macquarie Private Hospital) / Maitland",
+    "address": "Lake Macquarie Private Hospital, 36 Pacific Highway, Gateshead NSW 2290",
+    "suburb": "Gateshead",
+    "phone": "02 4918 4500",
+    "fax": "02 4918 4510",
     "email": "",
     "ereferral": "",
-    "website": "",
+    "website": "https://www.genesiscare.com/au/our-doctors/anne-capp",
     "interests": [],
     "practical": {
      "telehealth": null,
@@ -5232,8 +5233,8 @@
      "wait": "",
      "ages": "",
      "hospitals": [
-      "Calvary Mater Newcastle",
-      "GenesisCare Newcastle (Lake Macquarie Private Hospital)"
+      "GenesisCare Newcastle (Lake Macquarie Private Hospital)",
+      "GenesisCare Maitland (30 Metford Road, East Maitland)"
      ],
      "languages": [],
      "after_hours": null
@@ -5243,9 +5244,10 @@
      "https://www.canrefer.org.au/services/calvary-mater-newcastle",
      "https://www.canrefer.org.au/specialists/anne-capp",
      "https://www.canrefer.org.au/Services/GenesisCare-Newcastle",
-     "https://www.canrefer.org.au/services/calvary-mater-newcastle-cancer-centre (phone/fax/address); https://www.canrefer.org.au/Services/Calvary-Mater-Newcastle (lists all 12 radiation oncologists)"
+     "https://www.canrefer.org.au/services/calvary-mater-newcastle-cancer-centre (phone/fax/address); https://www.canrefer.org.au/Services/Calvary-Mater-Newcastle (lists all 12 radiation oncologists)",
+     "https://www.genesiscare.com/au/our-doctors/anne-capp"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -5633,7 +5635,7 @@
     "sources": [
      "https://www.canrefer.org.au/Services/GenesisCare-Newcastle"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

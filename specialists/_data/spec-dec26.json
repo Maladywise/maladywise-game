@@ -1,0 +1,92 @@
+{
+ "cardiology": {
+  "name": "Cardiology",
+  "people": [
+   {
+    "name": "Dr Shawn Kelly",
+    "specialty": "Cardiologist (interventional cardiology)",
+    "practice": "Outreach Hearts, Elm Road Family Clinic",
+    "address": "Unit 9, 240-260 Hillsborough Road, Warners Bay NSW 2282",
+    "suburb": "Warners Bay",
+    "phone": "1300 241 431",
+    "fax": "",
+    "email": "admin@outreachhearts.com.au",
+    "ereferral": "",
+    "website": "https://outreachhearts.com.au",
+    "interests": [
+     "Valvular and ischaemic heart disease",
+     "Diagnostic angiography and percutaneous coronary intervention",
+     "Coronary atherectomy and lithotripsy",
+     "Right heart catheterisation",
+     "Transoesophageal and general echocardiography",
+     "Diagnostic stress testing",
+     "Cardioversion"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "",
+     "hospitals": [
+      "Lake Macquarie Private Hospital",
+      "Newcastle Private Hospital"
+     ],
+     "languages": [],
+     "after_hours": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "inclusive": [],
+    "sources": [
+     "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-shawn-kelly/",
+     "https://specialists.healthscope.com.au/specialist/dr-shawn-kelly"
+    ],
+    "checked": "12 December 2026",
+    "ahpra": "not checked"
+   }
+  ]
+ },
+ "cardiothoracic-surgery": {
+  "name": "Cardiothoracic surgery",
+  "people": [
+   {
+    "name": "Dr Robert Grant",
+    "specialty": "Cardiothoracic surgery",
+    "practice": "Hunter Heart and Lung",
+    "address": "11/12 Mitchell Street, Merewether NSW 2291",
+    "suburb": "Merewether",
+    "phone": "02 4074 6320",
+    "fax": "",
+    "email": "reception@drgrant.com.au",
+    "ereferral": "",
+    "website": "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-robert-grant/",
+    "interests": [
+     "Total arterial anaortic off-pump coronary artery surgery",
+     "Minimally invasive procedures (MIDCAB, sternal-sparing mitral and aortic valve surgery, thoracoscopic and robotic thoracic surgery)",
+     "Indigenous health"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "",
+     "hospitals": [
+      "Lake Macquarie Private Hospital",
+      "Newcastle Private Hospital"
+     ],
+     "languages": [],
+     "after_hours": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "inclusive": [],
+    "sources": [
+     "https://www.ramsayhealth.com.au/en/specialists-and-practitioners/dr-robert-grant/",
+     "https://specialists.healthscope.com.au/specialist/dr-robert-grant"
+    ],
+    "checked": "12 December 2026",
+    "ahpra": "not checked"
+   }
+  ]
+ }
+}

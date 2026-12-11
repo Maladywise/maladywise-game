@@ -173,7 +173,7 @@
     "name": "Bernard Goldman Psychology",
     "specialty": "Psychology (Clinical)",
     "practice": "Bernard Goldman Psychology",
-    "address": "Swansea (Lake Macquarie) NSW",
+    "address": "29 Bay Street, Swansea NSW 2281",
     "suburb": "Swansea",
     "phone": "0427 710 155",
     "fax": "",
@@ -201,9 +201,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://www.bernardgoldmanpsychology.com/"
+     "https://www.bernardgoldmanpsychology.com/",
+     "https://www.bernardgoldmanpsychology.com/contact-1"
     ],
-    "checked": "9 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -714,7 +715,7 @@
     "sources": [
      "https://www.essencepsychology.com.au/"
     ],
-    "checked": "9 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1168,7 +1169,7 @@
     "address": "Suite A, Level 1, 118 Belford Street, Broadmeadow NSW 2292",
     "suburb": "Broadmeadow",
     "phone": "02 4940 7295",
-    "fax": "02 4961 0709",
+    "fax": "02 9058 8193",
     "email": "ashley@myhealthymindpsychology.com.au",
     "ereferral": "",
     "website": "https://myhealthymindpsychology.com.au/",
@@ -1195,7 +1196,7 @@
     "sources": [
      "https://myhealthymindpsychology.com.au/contact/"
     ],
-    "checked": "9 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1727,7 +1728,7 @@
     "sources": [
      "https://www.thebasehealth.com.au/"
     ],
-    "checked": "9 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2216,7 +2217,7 @@
     "sources": [
      "https://www.remotetherapy.com.au/referrers"
     ],
-    "checked": "9 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

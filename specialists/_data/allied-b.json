@@ -169,7 +169,7 @@
      "https://auspath.org.au/providers/",
      "https://www.ahpra.gov.au/Registration/Registers-of-Practitioners.aspx"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": {
      "profession": "Psychologist",
      "checked": "9 November 2026"
@@ -699,7 +699,7 @@
     "practice": "The Nourish Club",
     "address": "Level 2, Unit 4, 363 Hillsborough Road, Warners Bay NSW 2282 (Beam Health building)",
     "suburb": "Warners Bay",
-    "phone": "",
+    "phone": "0493 065 417",
     "fax": "",
     "email": "hello@thenourishclub.com.au",
     "ereferral": "",
@@ -724,9 +724,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://www.thenourishclub.com.au/"
+     "https://www.thenourishclub.com.au/",
+     "https://www.thenourishclub.com.au/contact"
     ],
-    "checked": "2026-11-20",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1010,7 +1011,7 @@
      "https://archive.adea.com.au/?p=12460427",
      "https://www.doctify.com/au/practice/hunter-diabetes-centre"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1181,11 +1182,11 @@
     "practice": "Sanctuary Continence Nursing and Health Support",
     "address": "Tighes Hill NSW 2297 (home visits; covers Newcastle, Hunter and Central Coast)",
     "suburb": "Tighes Hill",
-    "phone": "",
+    "phone": "0404 677 473",
     "fax": "",
     "email": "",
     "ereferral": "",
-    "website": "",
+    "website": "https://www.sanctuarycontinencenursing.com.au/",
     "interests": [
      "Bladder and bowel",
      "Catheter care (indwelling, suprapubic, intermittent self-catheterisation)",
@@ -1207,9 +1208,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://www.continence.org.au/node/11328"
+     "https://www.continence.org.au/node/11328",
+     "https://www.continence.org.au/help-and-support/find-a-service-provider/sanctuary-continence-nursing-and-health-support/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

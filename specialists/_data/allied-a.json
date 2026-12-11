@@ -49,7 +49,7 @@
      "https://completepelvicfloorphysiotherapy.com.au/",
      "https://completepelvicfloorphysiotherapy.com.au/men-4/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -290,7 +290,7 @@
      "Chronic pelvic pain"
     ],
     "practical": {
-     "telehealth": null,
+     "telehealth": true,
      "bulk_billing": "unknown",
      "wait": "",
      "ages": "",
@@ -306,9 +306,10 @@
      "States female continence and pelvic floor physiotherapists"
     ],
     "sources": [
-     "https://backinmotion.com.au/cessnock/continence-physiotherapy"
+     "https://backinmotion.com.au/cessnock/continence-physiotherapy",
+     "https://backinmotion.com.au/cessnock"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -536,7 +537,7 @@
     "practice": "Flow Neuro Allied Therapy",
     "address": "6/23 Mitchell Drive, East Maitland NSW 2323",
     "suburb": "East Maitland",
-    "phone": "",
+    "phone": "0494 885 949",
     "fax": "",
     "email": "",
     "ereferral": "",
@@ -562,7 +563,7 @@
     "sources": [
      "https://www.flowneurotherapy.com.au/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -761,7 +762,7 @@
      "https://www.physioinq.com.au/kids-physio-newcastle",
      "https://www.physioinq.com.au/mobile/nsw/newcastle/neuro-physiotherapy"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -928,7 +929,7 @@
      "https://www.trinityspecialist.com.au/team/anna-perkins-physiotherapist-trinity-specialist-clinic-newcastle-nsw/",
      "https://www.trinityspecialist.com.au/teamcategory/allied-health-specialists/"
     ],
-    "checked": "11 November 2026"
+    "checked": "12 December 2026"
    },
    {
     "name": "Tailor Allied Health – Physiotherapy",
@@ -1049,7 +1050,7 @@
     "sources": [
      "https://clinic.ethoshealth.com.au/exercise-physiology/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -1544,7 +1545,7 @@
      "https://hunterpodiatry.com.au/about-us/our-team",
      "https://hunterpodiatry.com.au/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2074,7 +2075,7 @@
     "sources": [
      "https://www.beingbecomingot.com.au/"
     ],
-    "checked": "2026-10-31",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2222,15 +2223,15 @@
      "after_hours": null,
      "ndis": true,
      "medicare_cdm": null,
-     "new_patients": null,
-     "np_note": ""
+     "new_patients": true,
+     "np_note": "Currently accepting new referrals for all services (as stated)"
     },
     "inclusive": [],
     "sources": [
      "https://www.hctherapy.com.au/speech-pathology",
      "https://www.hctherapy.com.au/"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -2558,14 +2559,15 @@
      "after_hours": null,
      "ndis": true,
      "medicare_cdm": null,
-     "new_patients": null,
-     "np_note": ""
+     "new_patients": true,
+     "np_note": "Contact page says the clinic is accepting new referrals for OT, speech pathology and physiotherapy; new clients complete an online intake form (as stated)"
     },
     "inclusive": [],
     "sources": [
-     "https://www.hctherapy.com.au/speech-pathology"
+     "https://www.hctherapy.com.au/speech-pathology",
+     "https://www.hctherapy.com.au/contact"
     ],
-    "checked": "11 November 2026",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
@@ -3102,9 +3104,9 @@
     "name": "Communicate Connect Speech Pathology",
     "specialty": "Speech Pathology (adult)",
     "practice": "Communicate Connect Speech Pathology",
-    "address": "Belmont NSW 2280 (clinic; street address not on website)",
+    "address": "14 High Street, Belmont NSW 2280",
     "suburb": "Belmont",
-    "phone": "",
+    "phone": "02 4945 1819",
     "fax": "",
     "email": "",
     "ereferral": "",
@@ -3129,13 +3131,14 @@
      "ndis": true,
      "medicare_cdm": null,
      "new_patients": null,
-     "np_note": "Phone not listed on the website: book through the website."
+     "np_note": ""
     },
     "inclusive": [],
     "sources": [
-     "https://www.ccspeech.com.au/"
+     "https://www.ccspeech.com.au/",
+     "https://www.ccspeech.com.au/contact"
     ],
-    "checked": "2026-11-15",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {

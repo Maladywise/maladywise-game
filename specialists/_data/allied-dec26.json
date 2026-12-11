@@ -1,0 +1,85 @@
+{
+ "physiotherapy": {
+  "name": "Physiotherapy",
+  "people": [
+   {
+    "name": "Back In Motion Kurri Kurri",
+    "specialty": "Physiotherapy; exercise physiology; remedial massage",
+    "practice": "Back In Motion Kurri Kurri",
+    "address": "Room 2/114 Barton Street, Kurri Kurri NSW 2327",
+    "suburb": "Kurri Kurri",
+    "phone": "02 4937 4964",
+    "fax": "",
+    "email": "cessnock@backinmotion.com.au",
+    "ereferral": "",
+    "website": "https://backinmotion.com.au/kurri-kurri",
+    "interests": [
+     "Pelvic floor and continence physiotherapy",
+     "Workers compensation and motor vehicle accident claims",
+     "DVA services",
+     "Exercise rehabilitation and clinical exercise"
+    ],
+    "practical": {
+     "telehealth": true,
+     "bulk_billing": "unknown",
+     "wait": "",
+     "ages": "",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": null,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "inclusive": [],
+    "sources": [
+     "https://backinmotion.com.au/kurri-kurri"
+    ],
+    "checked": "12 December 2026",
+    "ahpra": "not checked"
+   }
+  ]
+ },
+ "occupational-therapy-paediatric": {
+  "name": "Occupational therapy (children)",
+  "people": [
+   {
+    "name": "Everyday Independence (Maitland hub, Beresfield)",
+    "specialty": "Occupational therapy, speech pathology, physiotherapy, early childhood supports",
+    "practice": "Everyday Independence",
+    "address": "5A/11 Kinta Drive, Beresfield NSW 2322",
+    "suburb": "Beresfield",
+    "phone": "1300 179 131",
+    "fax": "",
+    "email": "",
+    "ereferral": "",
+    "website": "https://everydayind.com.au/location/maitland",
+    "interests": [
+     "Early childhood supports",
+     "Positive behaviour support",
+     "Functional capacity assessments"
+    ],
+    "practical": {
+     "telehealth": null,
+     "bulk_billing": "unknown",
+     "wait": "Waitlists listed for occupational therapy and speech pathology",
+     "ages": "Children, teens and adults; early childhood supports up to age 9",
+     "hospitals": [],
+     "languages": [],
+     "after_hours": null,
+     "ndis": true,
+     "medicare_cdm": null,
+     "new_patients": null,
+     "np_note": ""
+    },
+    "inclusive": [],
+    "sources": [
+     "https://everydayind.com.au/location/maitland"
+    ],
+    "checked": "12 December 2026",
+    "ahpra": "not checked"
+   }
+  ]
+ }
+}

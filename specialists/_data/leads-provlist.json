@@ -146,7 +146,7 @@
     "website": "https://www.trudymurphy.com",
     "interests": [],
     "practical": {
-     "telehealth": null,
+     "telehealth": true,
      "bulk_billing": "unknown",
      "wait": "",
      "ages": "16 and over",
@@ -162,9 +162,10 @@
     },
     "inclusive": [],
     "sources": [
-     "https://www.trudymurphy.com"
+     "https://www.trudymurphy.com",
+     "https://www.trudymurphy.com/contact/"
     ],
-    "checked": "2026-11-27",
+    "checked": "12 December 2026",
     "ahpra": "not checked"
    },
    {
