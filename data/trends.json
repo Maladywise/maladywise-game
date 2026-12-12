@@ -2537,6 +2537,25 @@
     "anatomegaly"
    ],
    "note": "trends-google.json fetched fresh 2026-12-11T08:44Z via workflow dispatch. Considered but not used: Namibia trachoma elimination (2 Dec; Triviosis already has trachoma on 15 and 18 Dec), Nipah, apricot kernels/cyanide, UKHSA cold alerts, PJ.2.1 variant (all used this week), measles symptoms, H5N1 Oregon dairy case, mpox clade Ib in South America, 'ChatGPT spots stroke' (no verified source). Skipped named people (Eamonn Holmes, Carly Simon, Diane Sawyer)."
+  },
+  {
+   "date": "2026-12-13",
+   "main_theme": "Flu vaccine effectiveness this winter (GB Health trend 'flu vaccine efficacy older adults'; UKHSA blog 10 Dec 2026: early VE against hospital admission ~45% ages 2-17, ~35% 18-64, ~25% 65+, drifted A(H1N1)). First human defibrillation (Beck, 1947) is priority 4, so the monthly build's resuscitation content stays as the nod (Triviosis 6 Qs, Zebritis 2 prompts, Comorbix 3 groups, Dxtective CPVT, Panelysis, Anatomegaly, Gridectomy unchanged).",
+   "source": "trend",
+   "terms_used": [
+    "flu vaccine effectiveness (GB Health): Triviosis Q2 UKHSA early 2026-27 VE by age replaces Prévost and Batelli",
+    "flu and heart attack (AU Health 'cardiologist'): Triviosis Q5 Kwong NEJM 2018 incidence ratio 6.05 replaces Lown; Q6 IAMI trial (Circulation 2021, death 4.9% to 2.9%) replaces Mirowski",
+    "influenza antivirals: Zebritis prompt 'Name an antiviral approved somewhere to treat influenza' (Jones et al., Antiviral Research 2022; umifenovir unicorn) replaces Schwartz score",
+    "influenza etymology: Comorbix group 'Contain FLU' (FLUTTER, FLUKE, FLUCLOXACILLIN, INFLUENCE; Merriam-Webster) replaces 'Hidden AMP'",
+    "swine flu / A(H1N1): Linkase chain SWINE FLU SEASON PASS WORD SEARCH replaces CARDIAC ARREST WARRANT OFFICER TRAINING CAMP",
+    "balantidiasis (US all trends): Triviosis Q8 Balantidium coli pig reservoir, only human ciliate (CDC DPDx) replaces Kouwenhoven",
+    "9am MCQ: already scheduled (shockable rhythm), left as is"
+   ],
+   "niche_terms": [
+    "balantidiasis",
+    "flu vaccine efficacy older adults",
+    "influenza antivirals (laninamivir, umifenovir)"
+   ]
   }
  ],
  "suggested_days": [

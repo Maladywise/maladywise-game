@@ -6055,7 +6055,7 @@
   "date": "2026-12-13",
   "number": 57,
   "difficulty": "Genius",
-  "theme": "Clear! Restarting hearts",
+  "theme": "Shocks and flu shots",
   "questions": [
    {
     "q": "On this date in 1947, JAMA published Claude Beck\u2019s report of the first successful defibrillation of a human heart. The patient was?",
@@ -6068,14 +6068,14 @@
     "e": "In Cleveland, with paddles held directly on the open heart and a home-built machine. The boy recovered fully."
    },
    {
-    "q": "Which two Geneva physiologists showed in 1899 that electric shocks could stop ventricular fibrillation in dogs?",
-    "a": "Pr\u00e9vost and Batelli",
+    "q": "Early UKHSA figures for winter 2026\u201327 put flu vaccine protection against hospital admission in over-65s at about?",
+    "a": "25%",
     "w": [
-     "Einthoven and Lewis",
-     "Starling and Bayliss",
-     "Hodgkin and Huxley"
+     "45%",
+     "65%",
+     "85%"
     ],
-    "e": "The idea then sat largely ignored for about half a century, which is a long time to leave a good idea on hold."
+    "e": "About 45% in children aged 2\u201317 and 35% in adults 18\u201364, against a drifted A(H1N1) strain (UKHSA, 10 Dec 2026). Modest, but last winter\u2019s vaccines prevented about 100,000 admissions in England."
    },
    {
     "q": "Belfast cardiologist Frank Pantridge changed emergency care in the 1960s by?",
@@ -6098,24 +6098,24 @@
     "e": "A tiny vulnerable window of a few tens of milliseconds. It happens mostly in young athletes, and takes astonishing bad luck."
    },
    {
-    "q": "Bernard Lown made a major advance in the early 1960s with?",
-    "a": "The DC defibrillator and synchronised cardioversion",
+    "q": "In a 2018 Ontario study, the rate of heart attack in the week after laboratory-confirmed flu was about?",
+    "a": "Six times higher",
     "w": [
-     "Beta blockers",
-     "Coronary bypass surgery",
-     "The automatic external defibrillator"
+     "Twice as high",
+     "Three times higher",
+     "Twenty times higher"
     ],
-    "e": "Direct current turned out far safer than AC. He also co-founded the group that won the 1985 Nobel Peace Prize."
+    "e": "An incidence ratio of 6.05 for the first 7 days after a positive flu test (Kwong et al., NEJM 2018). One more reason cardiologists like the flu jab."
    },
    {
-    "q": "Who led the development of the implantable cardioverter-defibrillator, first used in a patient in 1980?",
-    "a": "Michel Mirowski",
+    "q": "In the IAMI trial, flu vaccine given within 72 hours of a heart attack or PCI cut one-year all-cause death from 4.9% to?",
+    "a": "2.9%",
     "w": [
-     "Paul Zoll",
-     "Earl Bakken",
-     "Wilson Greatbatch"
+     "4.5%",
+     "1.2%",
+     "3.9%"
     ],
-    "e": "Many colleagues called it impractical. It has since rescued many people from sudden death."
+    "e": "2,532 patients, placebo-controlled (Circulation 2021). The combined rate of death, heart attack or stent thrombosis fell from 7.2% to 5.3%."
    },
    {
     "q": "The face of the Resusci Anne CPR doll came from the death mask of?",
@@ -6128,14 +6128,14 @@
     "e": "L\u2019Inconnue de la Seine. Often called the most-kissed face in the world, and nobody ever learned her name."
    },
    {
-    "q": "The landmark 1960 JAMA paper on closed-chest cardiac massage was led by William Kouwenhoven, who was trained as?",
-    "a": "An electrical engineer",
+    "q": "Balantidium coli, the only ciliate known to infect humans, has which main animal reservoir?",
+    "a": "Pigs",
     "w": [
-     "A cardiologist",
-     "A paramedic",
-     "An anaesthetist"
+     "Cattle",
+     "Sheep",
+     "Chickens"
     ],
-    "e": "Johns Hopkins, with Jude and Knickerbocker. Sometimes you need someone who doesn\u2019t know it can\u2019t be done."
+    "e": "Spread by the faecal\u2013oral route. Most people never have symptoms, but it can cause dysentery and, untreated, perforate the colon (CDC)."
    },
    {
     "q": "A 2018 study of cardiac arrests in public found bystander CPR was given less often to?",
