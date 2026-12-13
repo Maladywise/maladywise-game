@@ -44,6 +44,23 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - Mix sexes across cases; a woman's symptoms are never "probably anxiety" because she is a woman. Where it fits, flip the stereotype (the missed heart attack, the missed coeliac, the missed endometriosis).
 - "Hysteria" only ever appears as history being critiqued.
 
+## Clear enough for an autistic or ADHD reader (owner's rule, 13 Dec 2026; applies to EVERY page, sheet, quiz, case and post)
+
+This is a writing rule, not an accessibility bolt-on, and it makes the content better for everyone. A reader who takes language literally, or who runs out of attention three paragraphs in, is the reader these rules are written for.
+
+- **Give the number.** Never "most people", "often", "may help", "can reduce". Write "about 7 in 10", "about 1 in 20", "cuts pain by around 30%". If the number is not known, say "nobody has measured this properly" — that is information. Hedging is not.
+- **Say how well a treatment works, in plain words, every time one is named.** "Helps about 1 in 3 people", "shortens it by about a day", "works for roughly half, and nobody can predict who". Where the evidence is thin, say so in the same sentence. No NNT, no odds ratios, no relative risk without the absolute number beside it.
+- **Time gets numbers too.** Not "soon", "a while", "shortly". Write "2 to 3 days", "within an hour", "6 to 12 weeks before you notice anything".
+- **Humour must be literally true.** This is the one place sass and this rule meet. Sarcasm and irony say the opposite of the words used, and a literal reader gets the opposite meaning: cut them. Everything else stays — absurd-but-true facts, wordplay, understatement, exasperation on the patient's behalf, the condition itself as the target. "Feel like punching the next person who tells you to just try yoga? Fair." is literal and lands. "Oh, brilliant, another blood test" does not.
+- **No unexplained idiom or metaphor.** A metaphor that carries real explanatory weight is fine if the plain fact sits next to it. Decorative idiom goes.
+- **Never "just".** "Just try yoga", "just relax", "just take it easy" minimises, and these readers have heard it their whole lives. Quote it only when the point is that it is unhelpful.
+- **One idea per paragraph, and keep them short.** Lead each list item with a bolded label so it can be scanned rather than read.
+- **Put the answer first.** The lede says the thing. Do not build to it.
+- **Say what happens next.** What the appointment involves, what the test feels like, how long it takes, what the result means, who rings whom. Uncertainty about process is its own symptom.
+- **Keep structure predictable.** The same headings in the same order across sheets of the same type, so a returning reader knows where to look without rereading.
+- **Nothing that moves, flashes or plays on its own.** Motion starts on a click, and respects prefers-reduced-motion.
+- **Neuro-affirming by default,** per the psychogenic-labels rule above: different, not deficient; sensory overload, meltdown and shutdown, not "behaviour".
+
 ## Healthy, regular representation (no quotas)
 - NO fixed quotas. Ignore any "at least half" figure mentioned in a task prompt. The goal is healthy, regular, natural coverage, not 1 in 20 like before, and not forced into every puzzle.
 - Rough guide: women should feature often (people, patients, discoveries, sport) across every game each week; the groups below should each appear several times a month across the games.
