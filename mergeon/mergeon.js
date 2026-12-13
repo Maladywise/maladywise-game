@@ -12,7 +12,7 @@
    (brnd groups, qrnd quirks, drnd drift, hrnd hidden finds, xrnd drain); nothing new draws from rnd. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "81";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "84";
   var root = document.getElementById("mrg");
   if (!document.querySelector("link[data-mrg]")) {
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "mergeon.css?v=" + BUILD; l.setAttribute("data-mrg", ""); document.head.appendChild(l);
@@ -541,6 +541,15 @@
     return out;
   }
   function aName(lv) { var n = O[lv].n; return n === "Lungs" ? "a pair of Lungs" : (/^[AEIOU]/.test(n) ? "an " : "a ") + n; }
+  function nName(lv, k) { // 13 Dec 2026 (owner): "2 Bladders", "3 pairs of Lungs"
+    if (!k || k < 2) return aName(lv);
+    var n = O[lv].n; return k + " " + (n === "Lungs" ? "pairs of Lungs" : n + "s");
+  }
+  function wardMade() { // how many pieces at or above this ward's target have been made this run
+    if (WARD === null) return 0; var lv = WARDS[WARD].lv, t = 0;
+    for (var i = lv; i < madeN.length; i++) t += madeN[i] || 0;
+    return t;
+  }
 
   // ---------- physics ----------
   var M = window.Matter, E = M.Engine, B = M.Bodies, C = M.Composite, Ev = M.Events, Bd = M.Body;
@@ -591,6 +600,8 @@
       if (WW.line) LINE = WW.line;
       if (WW.flip) O.forEach(function (q, i) { q.r = FLIPR[i]; }); // upside-down round: microbe biggest, brain smallest
       if (WW.mini) O.forEach(function (q) { q.r = Math.round(q.r * 0.72); }); }
+    // 13 Dec 2026 (owner): one ward is black and white. A CSS filter on the canvas, so it costs nothing to draw.
+    try { $("cv").classList.toggle("bw", !!(WARD !== null && WARDS[WARD].bw)); } catch (e) {}
     if (ZEN) { SP = ""; MUT = null; GOALS = null; OUT = false; RX = false; tgt = -1; }
     if (epicOn()) { EPK.forEach(function (p) { delete WARDS[WARD][p]; }); epicN = 0; epicAt = 12; EPW = epicWaves(); }
     if (EPIC) { SKIN = ""; epicSeen = {}; epicT = 0; chainRow(); }
@@ -674,6 +685,7 @@
       var x = wild ? a.position.x : (a.position.x + b.position.x) / 2, y = wild ? a.position.y : (a.position.y + b.position.y) / 2;
       chain = now - lastMT <= 1200 ? chain + 1 : 1; lastMT = now; if (chain > bestChain) bestChain = chain;
       var pts, n = lv + 1, big = lv === O.length - 1;
+      madeN[n] = (madeN[n] || 0) + 1; // 13 Dec 2026: counted before the ward win check, so a "make 2" ward sees this one
       if (big) { pts = 100; score += pts; TL.merge += pts; toast(pick(POPS)); confetti(); sfx("big"); }
       else {
         var o = add(n, x, y), v = wild ? a.velocity : { x: (a.velocity.x + b.velocity.x) / 2, y: Math.min(a.velocity.y, b.velocity.y) };
@@ -685,10 +697,10 @@
         if (BIG && WARD === null && !ZEN && n === O.length - 1 && !finished) { finished = true; score += FIN_BONUS; TL.merge += FIN_BONUS; floatTxt(W / 2, H / 2 - 40, "+" + fmt(FIN_BONUS)); toastBig(NORMIE ? "WHALE OF A RUN!" : "DISCHARGED!"); confetti(); sfx("target"); setTimeout(function () { if (!over) end(); }, 1600); }
         collect(n);
         if (tgt >= 0 && n === tgt && !tgtHit) hitTarget();
-        if (WARD !== null && !WARDS[WARD].boss && n >= WARDS[WARD].lv) wardWin();
+        if (WARD !== null && !WARDS[WARD].boss && n >= WARDS[WARD].lv && wardMade() >= (WARDS[WARD].need || 1)) wardWin(); // 13 Dec 2026 (owner): some wards want more than one
       }
       var L = TIER(Math.min(n, O.length - 1));
-      madeN[n] = (madeN[n] || 0) + 1; nMerge++; if (!big) learnFact(n); if (mut("slowmo")) slowN = 24;
+      nMerge++; if (!big) learnFact(n); if (mut("slowmo")) slowN = 24;
       hidMerge(x, y, n); wardFind(x, y, n);
       if (BOSS) { kidHit(x, y, n); abxHit(x, y, n); bossHit(x, y, n); vaxEarn(n); }
       burst(x, y, L); chainFloat(x, y, pts, chain);
@@ -1196,15 +1208,15 @@
   // lv: piece to make; mut: a weekly mutation id; sp: a weekly special; boss: boss HP; set: organ set unlocked by clearing it.
   var WARDS = [
     // 27 Nov 2026: targets up a level or two, and every ward has a drop limit (dl)
-    { n: ["Admissions", "Rock pools"], lv: 5, dl: 30, d: ["A gentle first shift.", "A gentle first dip."] },
-    { n: ["Paediatrics", "Splash park"], lv: 5, dl: 28, mut: "bouncy" },
-    { n: ["Night shift", "Midnight reef"], lv: 6, dl: 40, mut: "lights", set: "hall" },
-    { n: ["Respiratory", "Windy bay"], lv: 6, dl: 38, mut: "gust" },
+    { n: ["Admissions", "Rock pools"], lv: 5, need: 2, dl: 34, d: ["A gentle first shift, but two patients need you.", "A gentle first dip. Two of them."] },
+    { n: ["Paediatrics", "Splash park"], lv: 6, dl: 34, mut: "bouncy" },
+    { n: ["Night shift", "Midnight reef"], lv: 6, dl: 34, mut: "lights", set: "hall" },
+    { n: ["Respiratory", "Windy bay"], lv: 6, need: 2, dl: 46, mut: "gust" },
     { n: ["Isolation ward", "The wreck"], boss: 14, st: 0, dl: 60, abx: 8, kids: 3, eat: 1, d: ["A superbug has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Every 5–15 drops an antibiotic falls from the sky and stays put for the whole fight. If one touches the bug, it evolves (red last-line: twice). Merge next to them to bin them.", "A grumpy kraken has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Sponges fall from the sky and stay put. If one touches the kraken, it grows (red mega sponges: twice). Merge next to them to bin them."] },
-    { n: ["Cardiology", "The current"], lv: 7, dl: 50, mut: "flow", set: "easter" },
-    { n: ["Space medicine", "Moon pool"], lv: 7, dl: 50, sp: "micro" },
-    { n: ["Blood bank", "Potluck"], lv: 7, dl: 48, sp: "blood" },
-    { n: ["ICU", "Storm deck"], lv: 8, dl: 70, mut: "quake", set: "xmas" },
+    { n: ["Cardiology", "The current"], lv: 7, dl: 46, mut: "flow", set: "easter" },
+    { n: ["Space medicine", "Moon pool"], lv: 7, dl: 46, sp: "micro" },
+    { n: ["Blood bank", "Potluck"], lv: 7, dl: 44, sp: "blood" },
+    { n: ["ICU", "Storm deck"], lv: 8, dl: 64, mut: "quake", set: "xmas" },
     { n: ["The final round", "The deep"], boss: 22, st: 1, dl: 80, abx: 6, kids: 4, eat: 2, mut: "heavy", d: ["It's back as MRSA, on a heavy day. More last-line antibiotics fall, and each near it turns it into something worse: VRE, then CRE.", "The kraken is back, crosser, on a heavy day. More mega sponges fall, and each near it makes it bigger and angrier."] },
     // 28 Nov 2026: wards 11-20, two twists at once, and new ward types (flip, mini, low line, timer)
     { n: ["Upside down", "Topsy-turvy"], lv: 8, dl: 60, flip: true, d: ["Everything’s flipped. Microbes are huge and the brain is tiny, so every merge frees up room.", "Everything’s flipped. Plankton are huge and whales are tiny, so every merge frees up room."] },
@@ -1233,7 +1245,7 @@
     { n: ["Rheumatology", "Crab corner"], lv: 9, dl: 70, mut: "slippery", find: "bigtoe", d: ["Joints are slippery today. Make a Liver.", "Slippery rocks. Make a whale."] },
     { n: ["Bird flu", "Gull island"], boss: 26, st: 0, vil: "birdflu", shape: "virus", bn: "bird flu", noAbx: true, morph: true, morphTxt: "IT JUMPED: ", cure: ["Antiviral", "💊", "Antiviral! Oseltamivir works best when it’s started within 48 hours of symptoms.", "an antiviral"], dl: 75, kids: 4, eat: 2, mut: "gust", d: ["H5N1 bird flu has jumped species. It’s a virus, so no antibiotics fall. Earn antivirals, pop the virions, and watch it adapt as you hurt it.", "A windy island kraken."] },
     { n: ["Endocrinology", "Lantern bay"], lv: 9, dl: 70, mut: "lights", find: "thyroid", d: ["Hormones flicker: the lights keep going out. Make a Liver.", "Lights out. Make a whale."] },
-    { n: ["Rheumatology", "Tide pools"], lv: 9, dl: 70, mut: "flow", find: "cartilage", d: ["Everything glides like a well-oiled joint. Make a Liver.", "Everything drifts. Make a whale."] },
+    { n: ["Radiology", "Moonless night"], lv: 9, dl: 72, bw: true, find: "cartilage", d: ["You are reading films today, so the board is black and white. Radiographs have no colour either: shape, size and edges are the whole diagnosis. Make a Liver.", "The moon is out. Everything is black and white. Go by shape and size. Make a whale."] },
     { n: ["Anthrax lab", "Wreck site"], boss: 30, st: 0, vil: "anthrax", bn: "anthrax", abxGood: true, morph: true, morphTxt: "IT CHANGED: ", cure: ["Antitoxin", "💉", "Antitoxin! Antibodies that block anthrax toxin are given in severe cases, alongside antibiotics.", "an antitoxin"], dl: 75, abx: 5, kids: 3, eat: 1, mut: "heavy", d: ["A bacterium that antibiotics DO treat. For once, land the falling antibiotics right on it. Its spores hatch into babies: pop them.", "A heavy wreck. Sponges help this time."] },
     { n: ["Spinal unit", "Eel garden"], lv: 9, dl: 70, flip: true, find: "spinalcord", d: ["Upside down: brains are small and microbes are big. Make a Liver.", "Topsy-turvy. Make a whale."] },
     { n: ["ICU", "Deep trench"], lv: 9, time: 180, mut: "quake", find: "adrenal", d: ["Everything shakes and the clock’s running. Make a Liver in 3 minutes.", "Shaky and timed."] },
@@ -1266,13 +1278,14 @@
     if (w.flip) t.push(NORMIE ? "🙃 Topsy-turvy: plankton are huge and whales are tiny." : "🙃 Upside down: microbes are huge and the brain is tiny.");
     if (w.mini) t.push(NORMIE ? "🔬 Tiny: everything is smaller." : "🔬 Tiny patients: every piece is smaller.");
     if (w.box) t.push(NORMIE ? "📦 Crates: everything is a rectangle." : "🧪 Specimen jars: every organ is a rectangle.");
+    if (w.bw) t.push(NORMIE ? "⚫ Black and white: no colour, so go by shape and size." : "🩻 Film view: the board is black and white, so tell the organs apart by shape and size, not colour.");
     if (w.line) t.push("📉 Low ceiling: the danger line is much lower.");
     if (w.time) t.push("⏱️ Against the clock: no drop limit, just " + (w.time / 60) + " minutes.");
     if (w.boss) t.push(NORMIE ? "🫧 Make a turtle or bigger to earn a calm potion, then land it on the kraken." : (w.cure ? w.cure[1] + " Make a Bladder or bigger to earn " + w.cure[3] + ", then land it on the " + BN(w) + " to knock it back a stage. It waits on the board until you use it." : "💉 Make a Bladder or bigger to earn a vaccine, then land it on the " + BN(w) + " to knock it back a stage."));
     if (w.kids) t.push(NORMIE ? "🐙 The kraken grabs touching creatures, and baby krakens grab smaller ones. Merge next to a grabbed creature to save it, or next to a baby to pop it." : "🦠 The " + BN(w) + " infects touching organs, and baby bugs eat the smallest organs, growing with each one. Merge next to an infected organ to save it, or next to a baby to pop it.");
     return t.join(" ");
   }
-  function wardGoal(w) { if (w.epic) return "Make a Brain while every bug attacks"; return (w.boss ? (NORMIE ? "Beat the kraken" : "Beat the " + BN(w)) : "Make " + aName(w.lv)) + (w.time ? " in " + (w.time / 60) + " minutes" : w.dl ? " in " + w.dl + " drops" : ""); }
+  function wardGoal(w) { if (w.epic) return "Make a Brain while every bug attacks"; return (w.boss ? (NORMIE ? "Beat the kraken" : "Beat the " + BN(w)) : "Make " + nName(w.lv, w.need)) + (w.time ? " in " + (w.time / 60) + " minutes" : w.dl ? " in " + w.dl + " drops" : ""); }
   function timeLeft() { return WARD !== null && WARDS[WARD].time ? Math.max(0, WARDS[WARD].time - Math.floor(steps / 60)) : -1; }
   var lastTL = -1, outOfTime = false;
   function timeTick() {
@@ -1282,7 +1295,11 @@
   }
   function mmss(t) { return Math.floor(t / 60) + ":" + ("0" + t % 60).slice(-2); }
   function dropsLeft() { return WARD !== null && WARDS[WARD].dl ? Math.max(0, WARDS[WARD].dl + bonusDl - drops) : -1; }
-  function wardNote() { if (WARD === null) return; var w = WARDS[WARD], l = dropsLeft(), t = timeLeft(); $("mode").textContent = "Ward " + (WARD + 1) + ": " + wn(w) + " · " + wardGoal(w) + (t >= 0 ? " · " + mmss(t) + " left" : l >= 0 ? " · " + l + " drops left" : ""); }
+  function wardNote() {
+    if (WARD === null) return; var w = WARDS[WARD], l = dropsLeft(), t = timeLeft();
+    var made = w.need > 1 && !w.boss ? " · " + Math.min(wardMade(), w.need) + " of " + w.need + " made" : ""; // 13 Dec 2026 (owner): say where you are
+    $("mode").textContent = "Ward " + (WARD + 1) + ": " + wn(w) + " · " + wardGoal(w) + made + (t >= 0 ? " · " + mmss(t) + " left" : l >= 0 ? " · " + l + " drops left" : "");
+  }
   var outOfDrops = false, graceS = 0, limbo = 0; // limbo: after a ward is lost the board keeps moving for 25 s, in case of a miracle
   var MIRACLE = NORMIE ? [
     { t: "🌊 A freak wave!", d: "A wave rolled in and finished the job for you.", lv: 6 },

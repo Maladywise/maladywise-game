@@ -291,3 +291,7 @@ html[data-theme="dark"] .mrg-help-card h2,html[data-theme="dark"] .mrg-help-more
 #mrg.desk .skins .sk-sec{align-items:flex-start}#mrg.desk .skins .sk-ic{justify-content:flex-start}
 #mrg.desk .board{align-self:start}
 #mrg.desk .skins .sk-h{width:26px;height:26px;font-size:11px}#mrg.desk .skins .sk-h img{width:21px;height:21px}#mrg.desk .skins .sk-ic{gap:3px;max-width:300px}
+
+/* 13 Dec 2026 (owner): the black-and-white ward. Shape and size are the only clues. Slight extra contrast
+   so the outlines still read once the colour is gone. */
+#mrg #mrg-cv.bw{filter:grayscale(1) contrast(1.12)}
