@@ -18,7 +18,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VAGUE = re.compile(r"\b(may help|can help|may reduce|can reduce|may improve|helps with|is effective|"
                    r"works well|appears to|tends to|is thought to|most people|many people|some people|"
                    r"often|sometimes|usually|a while|soon|shortly)\b", re.I)
-NUM = re.compile(r"\b\d+(?:\.\d+)?\s*(?:%|per cent)|\b\d+ in \d+\b|\bone in \d+\b", re.I)
+# 13 Dec 2026: any real quantity counts, not only percentages. "2 to 3 cycles", "686 women",
+# "6 to 12 weeks", "2.5 times as likely" are all the thing we are asking writers for. Bare years
+# (2021 guideline) and list numbering are not, so four-digit years are excluded.
+NUM = re.compile(r"\b\d+(?:\.\d+)?\s*(?:%|per cent)"
+                 r"|\b\d+ (?:in|of|to|out of) \d+\b"
+                 r"|\\bone in \\d+\\b"
+                 r"|\b\d+(?:\.\d+)?\s*(?:times|fold|mg|g|mmol|mmHg|kg|cm|mm|ml|units|hours|minutes|days|weeks|months|years|cycles|people|women|men|children|trials|participants)\b",
+                 re.I)
 JUST = re.compile(r"\bjust (try|relax|take it easy|get on with|push through|calm down)\b", re.I)
 # Sarcasm markers: the shapes it takes in this kind of copy. Deliberately narrow; a human reads the hits.
 SARC = re.compile(r"\b(oh[, ]+(?:brilliant|great|wonderful|lovely)|how nice|what could possibly go wrong|"
