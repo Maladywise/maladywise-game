@@ -445,7 +445,7 @@ window.MW_secrets = function (checkBadges, esc2, get, set, mwFullNear, root, syd
         var k = document.createElement("div"); k.className = "mw-kip"; k.setAttribute("aria-hidden", "true");
         k.innerHTML = '<img src="/assets/mascots/sleep.svg" alt="" width="84" height="84"><span>z</span><span>z</span><span>z</span>';
         document.body.appendChild(k);
-        pill("😴 You’ve been in the waiting room a while. Kip fell asleep.", 4200);
+        // 13 Dec 2026 (owner): Kip still nods off, but no toast announces it. Spotting him is the joke.
         function wake() { k.classList.add("out"); setTimeout(function () { k.remove(); }, 500); ["mousemove", "keydown", "touchstart", "scroll"].forEach(function (ev) { removeEventListener(ev, wake); }); }
         setTimeout(function () { ["mousemove", "keydown", "touchstart", "scroll"].forEach(function (ev) { addEventListener(ev, wake, { passive: true }); }); }, 800);
       }
