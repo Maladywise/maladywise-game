@@ -702,15 +702,15 @@
   "difficulty": "Easy",
   "groups": [
    {
-    "label": "The four humours",
+    "label": "Ways the body loses heat",
     "level": 1,
     "words": [
-     "BLOOD",
-     "PHLEGM",
-     "YELLOW BILE",
-     "BLACK BILE"
+     "RADIATION",
+     "CONDUCTION",
+     "CONVECTION",
+     "EVAPORATION"
     ],
-    "info": "Hippocrates and Galen: illness came from an imbalance of the four humours."
+    "info": "Radiation does most of the work at rest in cool air. Once the air is hotter than skin, evaporation of sweat is the only route left."
    },
    {
     "label": "Mostly abandoned treatments",
@@ -724,15 +724,15 @@
     "info": "Bloodletting survives only for a few conditions, such as haemochromatosis."
    },
    {
-    "label": "Causes of a severe sore throat",
+    "label": "Viruses bats can pass to people",
     "level": 3,
     "words": [
-     "EPIGLOTTITIS",
-     "QUINSY",
-     "GLANDULAR FEVER",
-     "TONSILLITIS"
+     "HENDRA",
+     "NIPAH",
+     "RABIES",
+     "MARBURG"
     ],
-    "info": "Epiglottitis and quinsy can block the airway. Drooling and muffled voice are red flags."
+    "info": "Flying-foxes carry Hendra virus and Australian bat lyssavirus, a close cousin of rabies. In a heatwave, leave stressed bats to trained, vaccinated wildlife carers."
    },
    {
     "label": "Blood ___",

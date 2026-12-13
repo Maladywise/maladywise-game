@@ -521,38 +521,39 @@
   "date": "2026-12-14",
   "number": 59,
   "difficulty": "Easy",
-  "title": "Leaning in",
-  "answer": "Epiglottitis",
+  "title": "Knock-off time",
+  "answer": "Heat exhaustion",
   "accept": [
-   "epiglottitis",
-   "acute epiglottitis",
-   "supraglottitis",
-   "acute supraglottitis",
-   "supraglottic infection"
+   "heat exhaustion",
+   "heat-exhaustion",
+   "heat prostration",
+   "heat exhaustion syndrome",
+   "water-depletion heat exhaustion",
+   "salt-depletion heat exhaustion"
   ],
   "clues": [
    {
-    "t": "44-year-old man with the worst sore throat of his life, come on over a few hours."
+    "t": "52-year-old woman feels weak, sick and light-headed at the end of a long working day."
    },
    {
-    "t": "He can't swallow his own saliva and is spitting into a tissue."
+    "t": "She's had a pounding headache since lunch, and painful cramps in both calves."
    },
    {
-    "t": "His voice sounds as though he's talking through a hot potato."
+    "t": "She's drenched, pale and clammy, and desperately thirsty."
    },
    {
-    "t": "He's sitting bolt upright, leaning forward on his hands with his chin pushed out."
+    "t": "She's a roof plumber and has been on a tin roof all day. She is alert and fully oriented."
    },
    {
-    "t": "Temp 39.4°C · a high-pitched noise when he breathes in",
+    "t": "HR 112 · BP 104/66 lying, 86/58 standing · temp 38.4 °C",
     "d": 1
    },
    {
-    "t": "Lateral neck X-ray: a swollen 'thumb' above the airway",
+    "t": "Glucose 6.2 mmol/L · sodium 138 mmol/L · ECG: sinus tachycardia only",
     "d": 1
    }
   ],
-  "pearl": "The Hib vaccine has made it far rarer in children, so adults are now a larger share of cases. George Washington's fatal throat illness in 1799 is often put down to it. His doctors, doing their best by the standards of the day, drew off a large share of his blood."
+  "pearl": "Heat exhaustion means thirst, cramps, headache, nausea and dizziness with a clear head, and a temperature that is normal or under 40 °C. Confusion, a seizure or a temperature of 40 °C or more means heatstroke, which is an emergency. Rest somewhere cool, lie flat and drink an oral rehydration solution. If she isn't better within 30 to 60 minutes, she needs an emergency department."
  },
  {
   "date": "2026-12-15",
