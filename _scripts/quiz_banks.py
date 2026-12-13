@@ -276,6 +276,11 @@ def run():
         bank_attr = ' data-bank="/data/quizbank/%s.json"' % qid
         if len(extra) < MIN_EXTRA:
             t = s.replace(bank_attr, "")
+            # 13 Dec 2026: dropping the bank used to leave the old JSON on disk. Nothing loaded it, but it
+            # sat there going stale and showing up in audits as if it were live. Take it with us.
+            stale = os.path.join(OUT, qid + ".json")
+            if os.path.exists(stale):
+                os.remove(stale)
         else:
             json.dump({"id": qid, "extra": extra}, open(os.path.join(OUT, qid + ".json"), "w"), ensure_ascii=False, separators=(",", ":"))
             t = s if bank_attr in s else s.replace('<section class="qk"', '<section class="qk"' + bank_attr, 1)
