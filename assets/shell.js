@@ -1825,7 +1825,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var tag = sp ? g.special.short : g.weekly ? (g.relday ? shortDay(g.relday) : "Weekly") : g.live && !g.dailyLine && diffFor(g, today, dow) === "Einstein" ? EIN : !g.live ? "Soon" : "";
       var t = g.live ? "a" : "div";
       return "<" + t + ' class="tl' + (dn ? " done" : "") + (off ? " tl-off" : "") + (g.live ? "" : " soon") + '" data-g="' + g.id + '" style="--accent:' + accentOf(g) + '"' + (g.live ? ' href="' + g.path + '"' : "") + ">" +
-        (tag ? '<span class="tl-tag"' + (tag === EIN ? ' title="Einstein day" aria-label="Einstein day"' : "") + ">" + tag + "</span>" : "") // 13 Dec 2026: the bare atom meant nothing on its own + '<span class="tl-ic">' + ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest" ? mascImg(g.id, "", 46) : g.icon) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : "") + "</span>" +
+        // 13 Dec 2026: the bare Einstein atom meant nothing on its own, so it carries a label now
+        (tag ? '<span class="tl-tag"' + (tag === EIN ? ' title="Einstein day" aria-label="Einstein day"' : "") + ">" + tag + "</span>" : "") + '<span class="tl-ic">' + ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest" ? mascImg(g.id, "", 46) : g.icon) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : "") + "</span>" +
         "<b>" + g.name + "</b><small>" + (g.kind || "") + "</small>" + (chip || "") + "</" + t + ">";
     }
     // Games the player has hidden (mw-hide-games). They move to the "Hidden games" section below Arcade and can be shown again.
