@@ -1024,7 +1024,7 @@
       }
       var jx = 0, ja = 0, js = 1;
       if (SP === "sick" && o.lv < O.length && !quiet()) { if (QUIRK[o.lv] === "fib") { ja = 0.05 * Math.sin(now / 32); js = 1 + 0.03 * Math.sin(now / 21); } if (o.shiv > steps) jx = 1.6 * Math.sin(now / 16); if (o.rat > steps) jx = 1.2 * Math.sin(now / 12); if (QUIRK[o.lv] === "sway") ja = 0.06 * Math.sin(now / 400); }
-      var fa = o.ab !== undefined && o.abS !== undefined ? Math.max(0.12, Math.min(1, (ABX_LIFE - (steps - o.abS)) / ABX_FADE)) : 1; // antibiotics fade before they wear off
+      var fa = 1; // 13 Dec 2026 (owner): cures no longer wear off, so nothing fades. They leave only on the cap or the boss
       if (fa < 1) { ctx.save(); ctx.globalAlpha = fa; }
       if (o.box) jarDraw(o, dark);
       organ(o.lv, o.position.x + jx, o.position.y, o.angle + ja, 1, o.off, (o.sw || 1) * js, o);
@@ -1200,7 +1200,7 @@
     { n: ["Paediatrics", "Splash park"], lv: 5, dl: 28, mut: "bouncy" },
     { n: ["Night shift", "Midnight reef"], lv: 6, dl: 40, mut: "lights", set: "hall" },
     { n: ["Respiratory", "Windy bay"], lv: 6, dl: 38, mut: "gust" },
-    { n: ["Isolation ward", "The wreck"], boss: 14, st: 0, dl: 60, abx: 8, kids: 3, eat: 1, d: ["A superbug has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Every 5–15 drops an antibiotic falls from the sky; it wears off after 10 seconds. If one touches the bug, it evolves (red last-line: twice). Merge next to them to bin them.", "A grumpy kraken has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Sponges fall from the sky and stay put. If one touches the kraken, it grows (red mega sponges: twice). Merge next to them to bin them."] },
+    { n: ["Isolation ward", "The wreck"], boss: 14, st: 0, dl: 60, abx: 8, kids: 3, eat: 1, d: ["A superbug has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Every 5–15 drops an antibiotic falls from the sky and stays put for the whole fight. If one touches the bug, it evolves (red last-line: twice). Merge next to them to bin them.", "A grumpy kraken has moved in. Merge next to it to hurt it and shove it. Pin it against a wall for double damage. Sponges fall from the sky and stay put. If one touches the kraken, it grows (red mega sponges: twice). Merge next to them to bin them."] },
     { n: ["Cardiology", "The current"], lv: 7, dl: 50, mut: "flow", set: "easter" },
     { n: ["Space medicine", "Moon pool"], lv: 7, dl: 50, sp: "micro" },
     { n: ["Blood bank", "Potluck"], lv: 7, dl: 48, sp: "blood" },
@@ -1268,7 +1268,7 @@
     if (w.box) t.push(NORMIE ? "📦 Crates: everything is a rectangle." : "🧪 Specimen jars: every organ is a rectangle.");
     if (w.line) t.push("📉 Low ceiling: the danger line is much lower.");
     if (w.time) t.push("⏱️ Against the clock: no drop limit, just " + (w.time / 60) + " minutes.");
-    if (w.boss) t.push(NORMIE ? "🫧 Make a turtle or bigger to earn a calm potion, then land it on the kraken." : (w.cure ? w.cure[1] + " Make a Bladder or bigger to earn " + w.cure[3] + ", then land it on the " + BN(w) + " to knock it back a stage." : "💉 Make a Bladder or bigger to earn a vaccine, then land it on the " + BN(w) + " to knock it back a stage."));
+    if (w.boss) t.push(NORMIE ? "🫧 Make a turtle or bigger to earn a calm potion, then land it on the kraken." : (w.cure ? w.cure[1] + " Make a Bladder or bigger to earn " + w.cure[3] + ", then land it on the " + BN(w) + " to knock it back a stage. It waits on the board until you use it." : "💉 Make a Bladder or bigger to earn a vaccine, then land it on the " + BN(w) + " to knock it back a stage."));
     if (w.kids) t.push(NORMIE ? "🐙 The kraken grabs touching creatures, and baby krakens grab smaller ones. Merge next to a grabbed creature to save it, or next to a baby to pop it." : "🦠 The " + BN(w) + " infects touching organs, and baby bugs eat the smallest organs, growing with each one. Merge next to an infected organ to save it, or next to a baby to pop it.");
     return t.join(" ");
   }
@@ -1822,8 +1822,11 @@
     { n: "Last-line", s: "L", c: "#D2384A", reach: 85, evo: 2, pts: 30, f: "Last-line (like a carbapenem): kept for emergencies. Overuse breeds the scariest bugs." }
   ];
   function abxPick(w) { var m = w && w.st ? [0.35, 0.4, 0.25] : [0.6, 0.3, 0.1], x = Math.random(); return x < m[0] ? 0 : x < m[0] + m[1] ? 1 : 2; }
-  // 29 Nov 2026 (owner): one antibiotic every 5–15 organ drops (random), not on a timer; each one wears off after 10 s.
-  var ABX_LIFE = 600, ABX_FADE = 180; // steps (60 a second): 10 s, fading over the last 3 s
+  // 29 Nov 2026 (owner): one antibiotic every 5–15 organ drops (random), not on a timer.
+  // 13 Dec 2026 (owner): they no longer wear off. One lands and stays for the whole boss, so you have to
+  // deal with it rather than wait it out. ABX_CAP stops a long ward burying the board: past that many on
+  // screen the oldest one goes, because a board you cannot play is worse than an antibiotic that vanishes.
+  var ABX_CAP = 10; // most cures allowed on the board at once; past that the oldest goes, so the board stays playable
   function abxSky(b) { // after the chosen number of drops: warn 1 s ahead at the landing column, then drop one from the top
     if (!drops) return; // nothing falls until the player starts
     var w = WARDS[WARD] || {};
@@ -1840,11 +1843,29 @@
       b.wk = undefined; b.abxT = undefined; b.abxAt = drops + 5 + Math.floor(Math.random() * 11);
     }
   }
-  function abxDecay(b) { // antibiotics wear off after 10 s and vanish
-    pieces().forEach(function (q) {
-      if (q.lv !== CURE || q.ab === undefined || q.gone || q.abS === undefined || steps - q.abS < ABX_LIFE) return;
+  function abxDecay(b) { // antibiotics stay for the whole boss; only an overflowing board sheds the oldest
+    var live = pieces().filter(function (q) { return q.lv === CURE && q.ab !== undefined && !q.gone && q.abS !== undefined; });
+    if (live.length <= ABX_CAP) return;
+    live.sort(function (x, y) { return x.abS - y.abS; });
+    live.slice(0, live.length - ABX_CAP).forEach(function (q) {
       q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q));
-      if (!b.decT) { b.decT = 1; toast(NORMIE ? "Sponges dry up after 10 seconds." : "Antibiotics wear off after 10 seconds."); }
+    });
+    if (!b.decT) { b.decT = 1; toast(NORMIE ? "Too many sponges. The oldest washed away." : "Board full of antibiotics. The oldest one expired."); }
+  }
+  function cureDecay(b) { // 13 Dec 2026 (owner): an earned cure (antifungal, antiviral) used to be binned 2.2 s after it
+    // settled. It now waits on the board for the whole fight, so you can save it. Same cap as the antibiotics.
+    var live = pieces().filter(function (q) { return q.lv === CURE && q.ab === undefined && !q.gone; });
+    if (live.length <= ABX_CAP) return;
+    live.sort(function (x, y) { return (x.fresh || 0) - (y.fresh || 0); });
+    live.slice(0, live.length - ABX_CAP).forEach(function (q) {
+      q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q));
+    });
+    if (!b.decT) { b.decT = 1; toast(NORMIE ? "Too many sponges. The oldest washed away." : "Board full of cures. The oldest one expired."); }
+  }
+  function abxClear() { // the boss is down: the leftovers go with it
+    pieces().forEach(function (q) {
+      if (q.lv !== CURE || q.gone) return;
+      q.gone = true; C.remove(engine.world, q); poof(q.position.x, q.position.y, rad(q));
     });
   }
   function abxDraw(o, now) { // coloured ring and a strength letter on a falling antibiotic
@@ -1918,7 +1939,7 @@
     b.x0 = Math.max(lim[0], Math.min(lim[1], b.x0 + dir * 24)); // shoved away from the merge
     floatTxt(b.body.position.x, b.body.position.y - b.r - 10, (pinned ? "Pinned! " : "") + "−" + dmg); shakeBoard(1); sfx("pop", 6); buzz(20);
     if (b.hp <= 0) {
-      kidsClear(); b.dead = true; C.remove(engine.world, b.body); poof(b.body.position.x, b.body.position.y, b.r); confetti(); sfx("big");
+      kidsClear(); abxClear(); b.dead = true; C.remove(engine.world, b.body); poof(b.body.position.x, b.body.position.y, b.r); confetti(); sfx("big");
       var pts = 50 * b.max + (b.st > (WARDS[WARD].st || 0) ? 0 : 200); score += pts; TL.merge += pts; floatTxt(W / 2, H / 2, "+" + pts); hud();
       toastBig(NORMIE ? "KRAKEN DOWN!" : BSTAGE[b.st].n.toUpperCase() + " BEATEN!"); if (epicOn()) epicCleared(); else setTimeout(wardWin, 900);
     } else {
@@ -1941,7 +1962,7 @@
       else { var o = add(Math.min(b.st, 2), nx + (Math.random() < 0.5 ? -1 : 1) * 20, b.body.position.y - b.r - 20); Bd.setVelocity(o, { x: (Math.random() - 0.5) * 3, y: -6 }); o.fresh = performance.now(); floatTxt(nx, b.body.position.y - b.r - 30, NORMIE ? "blub!" : "cough!"); }
     }
     if (b.ph % 20 === 0) { wbcTick(b); abxDecay(b); abxHeal(); bossInfect(b); if (b.kids && b.kids.length) kidInfect(b); }
-    if (b.ph % 20 === 0) { var now = performance.now(); pieces().forEach(function (q) { if (q.lv === CURE && q.ab === undefined && !q.gone && q.fresh && now - q.fresh > 2200 && Math.abs(q.velocity.y) < 0.6) { q.gone = true; merges.push([q, q, "cure"]); } }); }
+    if (b.ph % 20 === 0) cureDecay(b); // 13 Dec 2026 (owner): earned cures stay too; only the cap sheds them
   }
   // ---------- baby bugs (28 Nov 2026): block the pile, eat small pieces, popped by merges next to them ----------
   var KID_R = 18, KID_MAX = 30, B_INF = 360, K_INF = 300; // 28 Nov 2026: infections take 6 s (boss) or 5 s (baby) to kill an organ
