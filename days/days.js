@@ -280,7 +280,9 @@
 
   // data/world-days.json = famous non-health days (festivals, religious and UN days): calendar-only, never puzzle themes.
   function get(u) { return fetch(u, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
-  Promise.all([get("/data/health-days.json"), get("/data/world-days.json")])
+  // 13 Dec 2026 (owner): days-view.json is health-days.json minus the fields this page never reads
+  // (build-only keys and the frozen Normie overrides). Falls back to the full file if it is missing.
+  Promise.all([get("/data/days-view.json").then(function (v) { return v || get("/data/health-days.json"); }), get("/data/world-days.json")])
     .then(function (js) {
       if (!js[0]) throw new Error("health-days.json failed");
       var all = (js[0].days || []).concat((js[1] && js[1].days) || []);

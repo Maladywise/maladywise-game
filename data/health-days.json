@@ -17818,6 +17818,737 @@
     "blurb": "A bonus day that only turns up every four years. Happy birthday, leaplings.",
     "theme": "Frogs, leaping, calendars, birthdays"
    }
+  },
+  {
+   "id": "hijab",
+   "name": "World Hijab Day",
+   "kind": "day",
+   "rule": "02-01",
+   "dates": {
+    "2026": {
+     "start": "2026-02-01"
+    },
+    "2027": {
+     "start": "2027-02-01"
+    },
+    "2028": {
+     "start": "2028-02-01"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://worldhijabday.com",
+   "blurb": "Started in New York in 2013 to invite women of all faiths to try a hijab for a day. Now marked in over 140 countries.",
+   "icon": "star",
+   "fun": "Millions of women wear one every day. One day a year, everyone else is invited to try.",
+   "puzzle_theme": "Cultural safety in consultations: chaperones, modesty during examinations, who else is in the room"
+  },
+  {
+   "id": "dickens",
+   "name": "Charles Dickens born, 1812",
+   "kind": "day",
+   "rule": "02-07",
+   "dates": {
+    "2026": {
+     "start": "2026-02-07"
+    },
+    "2027": {
+     "start": "2027-02-07"
+    },
+    "2028": {
+     "start": "2028-02-07"
+    }
+   },
+   "tags": [
+    "history",
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.bl.uk/people/charles-dickens",
+   "blurb": "He gave medicine a syndrome without meaning to. Joe, the fat boy in The Pickwick Papers, snored through everything, which is why obesity hypoventilation was called Pickwickian syndrome for a century.",
+   "icon": "owl",
+   "fun": "A novelist with no medical training described a sleep disorder so well that doctors named it after his book.",
+   "puzzle_theme": "Sleep apnoea, obesity hypoventilation, Victorian public health, cholera and the Great Stink"
+  },
+  {
+   "id": "saferinternet",
+   "name": "Safer Internet Day",
+   "kind": "day",
+   "rule": "2nd Tue Feb",
+   "dates": {
+    "2026": {
+     "start": "2026-02-10"
+    },
+    "2027": {
+     "start": "2027-02-09"
+    },
+    "2028": {
+     "start": "2028-02-08"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.saferinternetday.org",
+   "blurb": "Second Tuesday of February, marked in about 180 countries. The health angle is the one nobody plans for: what people find when they search their symptoms at 2am.",
+   "icon": "chat-calm",
+   "fun": "The internet diagnosed you already. Today is about what it got wrong.",
+   "puzzle_theme": "Health misinformation, screen time, cyberbullying, what Dr Google gets wrong"
+  },
+  {
+   "id": "valentines",
+   "name": "Valentine's Day",
+   "kind": "day",
+   "rule": "02-14",
+   "dates": {
+    "2026": {
+     "start": "2026-02-14"
+    },
+    "2027": {
+     "start": "2027-02-14"
+    },
+    "2028": {
+     "start": "2028-02-14"
+    }
+   },
+   "tags": [
+    "fun",
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.britannica.com/topic/Valentines-Day",
+   "blurb": "Also International Book Giving Day, which is arguably the better one. Either way, the heart gets all the attention today.",
+   "icon": "heart-rainbow",
+   "fun": "Hearts everywhere. None of them the right shape.",
+   "puzzle_theme": "The heart: anatomy, broken heart syndrome, the chemistry of attraction, cardiac myths"
+  },
+  {
+   "id": "consumerrights",
+   "name": "World Consumer Rights Day",
+   "kind": "day",
+   "rule": "03-15",
+   "dates": {
+    "2026": {
+     "start": "2026-03-15"
+    },
+    "2027": {
+     "start": "2027-03-15"
+    },
+    "2028": {
+     "start": "2028-03-15"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.consumersinternational.org",
+   "blurb": "Kennedy told the US Congress in 1962 that consumers were the one group nobody listened to. Health products are where the claims get boldest and the evidence thinnest.",
+   "icon": "lifebuoy",
+   "fun": "The label says clinically proven. Proven by whom, in how many people, against what?",
+   "puzzle_theme": "Supplement claims, misleading health advertising, what 'clinically proven' actually means"
+  },
+  {
+   "id": "conscience",
+   "name": "International Day of Conscience",
+   "kind": "day",
+   "rule": "04-05",
+   "dates": {
+    "2026": {
+     "start": "2026-04-05"
+    },
+    "2027": {
+     "start": "2027-04-05"
+    },
+    "2028": {
+     "start": "2028-04-05"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.un.org/en/observances/conscience-day",
+   "blurb": "A UN day for acting on what you believe is right. Medicine has its own version, and it gets complicated fast.",
+   "icon": "hands-heart",
+   "fun": "Knowing the right thing and doing it are different skills.",
+   "puzzle_theme": "Medical ethics, conscientious objection, whistleblowing, duty of care"
+  },
+  {
+   "id": "sportpeace",
+   "name": "International Day of Sport for Development and Peace",
+   "kind": "day",
+   "rule": "04-06",
+   "dates": {
+    "2026": {
+     "start": "2026-04-06"
+    },
+    "2027": {
+     "start": "2027-04-06"
+    },
+    "2028": {
+     "start": "2028-04-06"
+    }
+   },
+   "tags": [
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.un.org/en/observances/sport-day",
+   "blurb": "Chosen for the opening of the first modern Olympics in Athens, 1896. Sport as medicine, rather than sport as spectacle.",
+   "icon": "kangaroo",
+   "fun": "The most under-prescribed treatment in medicine has no patent and no side effects worth mentioning.",
+   "puzzle_theme": "Exercise as treatment, sports injuries, the evidence for movement in chronic disease"
+  },
+  {
+   "id": "unicorn",
+   "name": "National Unicorn Day",
+   "kind": "day",
+   "rule": "04-09",
+   "dates": {
+    "2026": {
+     "start": "2026-04-09"
+    },
+    "2027": {
+     "start": "2027-04-09"
+    },
+    "2028": {
+     "start": "2028-04-09"
+    }
+   },
+   "tags": [
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.trvst.world/awareness-dates/a-bit-of-fun/national-unicorn-day/",
+   "blurb": "Medicine teaches you to think horses, not zebras. Nobody mentions unicorns. Ziggy has opinions about this.",
+   "icon": "zebra-rare",
+   "fun": "When you hear hoofbeats, think horses. Unless it has a horn.",
+   "puzzle_theme": "Rare diagnoses, the narwhal tusk sold as a unicorn horn, one-in-a-million presentations"
+  },
+  {
+   "id": "heritage",
+   "name": "World Heritage Day",
+   "kind": "day",
+   "rule": "04-18",
+   "dates": {
+    "2026": {
+     "start": "2026-04-18"
+    },
+    "2027": {
+     "start": "2027-04-18"
+    },
+    "2028": {
+     "start": "2028-04-18"
+    }
+   },
+   "tags": [
+    "culture",
+    "history"
+   ],
+   "priority": 4,
+   "link": "https://www.icomos.org",
+   "blurb": "The International Day for Monuments and Sites. Some of the oldest surviving human records are medical ones.",
+   "icon": "candle",
+   "fun": "Someone drilled a hole in a skull 7,000 years ago, and the patient lived long enough for the bone to heal.",
+   "puzzle_theme": "Ancient medicine: trepanation, the Edwin Smith papyrus, Roman surgical instruments"
+  },
+  {
+   "id": "chineselang",
+   "name": "UN Chinese Language Day",
+   "kind": "day",
+   "rule": "04-20",
+   "dates": {
+    "2026": {
+     "start": "2026-04-20"
+    },
+    "2027": {
+     "start": "2027-04-20"
+    },
+    "2028": {
+     "start": "2028-04-20"
+    }
+   },
+   "tags": [
+    "culture",
+    "country"
+   ],
+   "priority": 4,
+   "link": "https://www.un.org/en/observances/chinese-language-day",
+   "blurb": "Marks Guyu, the day honouring Cangjie, the mythical inventor of Chinese characters.",
+   "icon": "teacup",
+   "fun": "A 1,600-year-old Chinese text for fevers led to the malaria drug that won a Nobel Prize in 2015.",
+   "puzzle_theme": "Artemisinin and the Nobel Prize, traditional Chinese medicine and the evidence, acupuncture trials"
+  },
+  {
+   "id": "creativity",
+   "name": "World Creativity and Innovation Day",
+   "kind": "day",
+   "rule": "04-21",
+   "dates": {
+    "2026": {
+     "start": "2026-04-21"
+    },
+    "2027": {
+     "start": "2027-04-21"
+    },
+    "2028": {
+     "start": "2028-04-21"
+    }
+   },
+   "tags": [
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.un.org/en/observances/creativity-and-innovation-day",
+   "blurb": "Most medical breakthroughs look obvious afterwards and absurd at the time.",
+   "icon": "dex-lab",
+   "fun": "The pacemaker was invented by a man building a heart-rhythm recorder who reached for the wrong resistor.",
+   "puzzle_theme": "Accidental discoveries: penicillin, the pacemaker, warfarin from spoiled sweet clover"
+  },
+  {
+   "id": "ipday",
+   "name": "World Intellectual Property Day",
+   "kind": "day",
+   "rule": "04-26",
+   "dates": {
+    "2026": {
+     "start": "2026-04-26"
+    },
+    "2027": {
+     "start": "2027-04-26"
+    },
+    "2028": {
+     "start": "2028-04-26"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.wipo.int/ip-outreach/en/ipday/",
+   "blurb": "Also International Chernobyl Disaster Remembrance Day. Patents decide who can afford a medicine, and for how long.",
+   "icon": "syringe",
+   "fun": "Banting sold the insulin patent for one dollar. He said it belonged to the world, not to him.",
+   "puzzle_theme": "Drug patents and generics, the insulin patent sold for a dollar, radiation exposure"
+  },
+  {
+   "id": "bloomsday",
+   "name": "Bloomsday",
+   "kind": "day",
+   "rule": "06-16",
+   "dates": {
+    "2026": {
+     "start": "2026-06-16"
+    },
+    "2027": {
+     "start": "2027-06-16"
+    },
+    "2028": {
+     "start": "2028-06-16"
+    }
+   },
+   "tags": [
+    "culture",
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.museum.ie",
+   "blurb": "The entire action of Joyce's Ulysses happens on this day in 1904. Readers retrace it through Dublin, usually with a drink.",
+   "icon": "teacup",
+   "fun": "One novel. One day. 265,000 words. Bloom starts his with a grilled kidney.",
+   "puzzle_theme": "Alcohol, the liver, Dublin's medical history, kidneys (Bloom's famous breakfast)"
+  },
+  {
+   "id": "romani",
+   "name": "Romani Holocaust Memorial Day",
+   "kind": "day",
+   "rule": "08-02",
+   "dates": {
+    "2026": {
+     "start": "2026-08-02"
+    },
+    "2027": {
+     "start": "2027-08-02"
+    },
+    "2028": {
+     "start": "2028-08-02"
+    }
+   },
+   "tags": [
+    "history"
+   ],
+   "priority": 4,
+   "link": "https://www.ushmm.org",
+   "blurb": "Marks the night in 1944 when the remaining Roma and Sinti at Auschwitz-Birkenau were murdered. Remembered quietly, and too little.",
+   "icon": "candle",
+   "fun": "A genocide that went largely unacknowledged for fifty years."
+  },
+  {
+   "id": "watermelon",
+   "name": "Watermelon Day",
+   "kind": "day",
+   "rule": "08-03",
+   "dates": {
+    "2026": {
+     "start": "2026-08-03"
+    },
+    "2027": {
+     "start": "2027-08-03"
+    },
+    "2028": {
+     "start": "2028-08-03"
+    }
+   },
+   "tags": [
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.timeanddate.com/holidays/fun/watermelon-day",
+   "blurb": "Ninety-two per cent water, which is the whole point in August.",
+   "icon": "apple",
+   "fun": "Ninety-two per cent water and still somehow a fruit worth eating.",
+   "puzzle_theme": "Hydration, citrulline and blood vessels, fruit sugar, what counts as a serving"
+  },
+  {
+   "id": "hiroshima",
+   "name": "Hiroshima Day",
+   "kind": "day",
+   "rule": "08-06",
+   "dates": {
+    "2026": {
+     "start": "2026-08-06"
+    },
+    "2027": {
+     "start": "2027-08-06"
+    },
+    "2028": {
+     "start": "2028-08-06"
+    }
+   },
+   "tags": [
+    "history"
+   ],
+   "priority": 4,
+   "link": "https://www.icanw.org",
+   "blurb": "At 8.15am in 1945 the first atomic bomb used in war was dropped on Hiroshima. The medical consequences ran for decades.",
+   "icon": "candle",
+   "fun": "The survivors, the hibakusha, were studied for the rest of their lives. Much of what we know about radiation comes from them."
+  },
+  {
+   "id": "slavetrade",
+   "name": "International Day for the Remembrance of the Slave Trade and its Abolition",
+   "kind": "day",
+   "rule": "08-23",
+   "dates": {
+    "2026": {
+     "start": "2026-08-23"
+    },
+    "2027": {
+     "start": "2027-08-23"
+    },
+    "2028": {
+     "start": "2028-08-23"
+    }
+   },
+   "tags": [
+    "history"
+   ],
+   "priority": 4,
+   "link": "https://www.unesco.org",
+   "blurb": "Marks the 1791 uprising in Saint-Domingue. Its medical legacy is still in the room.",
+   "icon": "hands-heart",
+   "fun": "Race correction sat inside kidney function equations until very recently. Some of medicine's assumptions took two centuries to question."
+  },
+  {
+   "id": "bananasplit",
+   "name": "Banana Split Day",
+   "kind": "day",
+   "rule": "08-25",
+   "dates": {
+    "2026": {
+     "start": "2026-08-25"
+    },
+    "2027": {
+     "start": "2027-08-25"
+    },
+    "2028": {
+     "start": "2028-08-25"
+    }
+   },
+   "tags": [
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://nationaldaycalendar.com/national-banana-split-day-august-25/",
+   "blurb": "Invented in 1904 by a 23-year-old apprentice pharmacist in Pennsylvania, behind the counter of a chemist shop.",
+   "icon": "apple",
+   "fun": "Invented by a pharmacist. Medicine's finest contribution to dessert.",
+   "puzzle_theme": "Potassium, latex-fruit syndrome, why bananas are mildly radioactive"
+  },
+  {
+   "id": "unisport",
+   "name": "International Day of University Sport",
+   "kind": "day",
+   "rule": "09-20",
+   "dates": {
+    "2026": {
+     "start": "2026-09-20"
+    },
+    "2027": {
+     "start": "2027-09-20"
+    },
+    "2028": {
+     "start": "2028-09-20"
+    }
+   },
+   "tags": [
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.fisu.net",
+   "blurb": "A UNESCO day for sport on campus. Young athletes are the group where screening arguments get heated.",
+   "icon": "kangaroo",
+   "fun": "The fittest people in the building are occasionally the ones most at risk.",
+   "puzzle_theme": "Sudden cardiac death screening, concussion, overtraining, the student athlete"
+  },
+  {
+   "id": "gintonic",
+   "name": "International Gin and Tonic Day",
+   "kind": "day",
+   "rule": "10-19",
+   "dates": {
+    "2026": {
+     "start": "2026-10-19"
+    },
+    "2027": {
+     "start": "2027-10-19"
+    },
+    "2028": {
+     "start": "2028-10-19"
+    }
+   },
+   "tags": [
+    "fun",
+    "history"
+   ],
+   "priority": 4,
+   "link": "https://nationaldaycalendar.com/celebrations/international-gin-and-tonic-day-october-19/",
+   "blurb": "The most successful medicine-delivery system ever devised. Tonic water carried quinine, gin made it drinkable.",
+   "icon": "cadi-bowl",
+   "fun": "British officers in India had to take quinine for malaria. It was unbearably bitter. Someone added gin.",
+   "puzzle_theme": "Quinine and malaria, cinchona bark, G6PD deficiency, drugs from plants"
+  },
+  {
+   "id": "deadday",
+   "name": "Day of the Dead",
+   "kind": "day",
+   "rule": "11-02",
+   "dates": {
+    "2026": {
+     "start": "2026-11-02"
+    },
+    "2027": {
+     "start": "2027-11-02"
+    },
+    "2028": {
+     "start": "2028-11-02"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.unesco.org",
+   "blurb": "Dia de los Muertos. Mexican families gather at graves with marigolds, food and photographs. Death treated as a visit rather than an ending.",
+   "icon": "candle",
+   "fun": "Not a sad day. The dead are expected, and the table is set for them.",
+   "puzzle_theme": "Grief, bereavement, how different cultures handle dying, palliative care"
+  },
+  {
+   "id": "chloroform",
+   "name": "Chloroform first used, 1847",
+   "kind": "day",
+   "rule": "11-04",
+   "dates": {
+    "2026": {
+     "start": "2026-11-04"
+    },
+    "2027": {
+     "start": "2027-11-04"
+    },
+    "2028": {
+     "start": "2028-11-04"
+    }
+   },
+   "tags": [
+    "history",
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.rcpe.ac.uk",
+   "blurb": "On the evening of 4 November 1847 James Young Simpson and two colleagues sat down in his Edinburgh dining room and inhaled chloroform to see what it did. They woke up on the floor.",
+   "icon": "syringe",
+   "fun": "He had been looking for something better than ether. His niece was at the table. Within months chloroform was in use across Britain.",
+   "puzzle_theme": "Anaesthesia: ether and chloroform, how anaesthetics work, airway management, consent"
+  },
+  {
+   "id": "envwar",
+   "name": "International Day for Preventing the Exploitation of the Environment in War",
+   "kind": "day",
+   "rule": "11-06",
+   "dates": {
+    "2026": {
+     "start": "2026-11-06"
+    },
+    "2027": {
+     "start": "2027-11-06"
+    },
+    "2028": {
+     "start": "2028-11-06"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.un.org/en/observances/environment-war-day",
+   "blurb": "Wars poison water, soil and air long after they end, and people keep getting sick.",
+   "icon": "lifebuoy",
+   "fun": "The fighting stops. The contamination does not."
+  },
+  {
+   "id": "lucyday",
+   "name": "Lucy discovered, 1974",
+   "kind": "day",
+   "rule": "11-24",
+   "dates": {
+    "2026": {
+     "start": "2026-11-24"
+    },
+    "2027": {
+     "start": "2027-11-24"
+    },
+    "2028": {
+     "start": "2028-11-24"
+    }
+   },
+   "tags": [
+    "history",
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.si.edu",
+   "blurb": "Also the day On the Origin of Species went on sale in 1859, and sold out. Lucy gave us a skeleton that walked upright 3.2 million years ago.",
+   "icon": "tess-bone",
+   "fun": "She was named after the Beatles song playing in camp that night. Standing upright cost us our backs.",
+   "puzzle_theme": "Evolution and disease, why bipedalism gave us back pain, the appendix, wisdom teeth"
+  },
+  {
+   "id": "endvaw",
+   "name": "International Day for the Elimination of Violence against Women",
+   "kind": "day",
+   "rule": "11-25",
+   "dates": {
+    "2026": {
+     "start": "2026-11-25"
+    },
+    "2027": {
+     "start": "2027-11-25"
+    },
+    "2028": {
+     "start": "2028-11-25"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.un.org/en/observances/ending-violence-against-women-day",
+   "blurb": "The start of 16 Days of Activism, running to Human Rights Day on 10 December.",
+   "icon": "ribbon-orange",
+   "fun": "One in three women worldwide. The consultation may be the only place she is asked."
+  },
+  {
+   "id": "redplanet",
+   "name": "Red Planet Day",
+   "kind": "day",
+   "rule": "11-28",
+   "dates": {
+    "2026": {
+     "start": "2026-11-28"
+    },
+    "2027": {
+     "start": "2027-11-28"
+    },
+    "2028": {
+     "start": "2028-11-28"
+    }
+   },
+   "tags": [
+    "fun"
+   ],
+   "priority": 4,
+   "link": "https://www.timeanddate.com/holidays/fun/red-planet-day",
+   "blurb": "Mariner 4 launched for Mars on this day in 1964 and sent back the first close-up pictures of another planet.",
+   "icon": "star",
+   "fun": "Months in zero gravity reshape the eyeball and thin the bones. Mars is a long way away.",
+   "puzzle_theme": "Space medicine: bone loss, fluid shifts, the eye changes astronauts come back with"
+  },
+  {
+   "id": "bodhi",
+   "name": "Bodhi Day",
+   "kind": "day",
+   "rule": "12-08",
+   "dates": {
+    "2026": {
+     "start": "2026-12-08"
+    },
+    "2027": {
+     "start": "2027-12-08"
+    },
+    "2028": {
+     "start": "2028-12-08"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.britannica.com/topic/Bodhi-Day",
+   "blurb": "Marks the morning the Buddha is said to have reached enlightenment under a fig tree after 49 days of sitting still.",
+   "icon": "brain",
+   "fun": "Forty-nine days under a tree. Modern trials settle for eight weeks.",
+   "puzzle_theme": "Meditation and the evidence, mindfulness in chronic pain, what sitting still does to a brain"
+  },
+  {
+   "id": "anticorruption",
+   "name": "International Anti-Corruption Day",
+   "kind": "day",
+   "rule": "12-09",
+   "dates": {
+    "2026": {
+     "start": "2026-12-09"
+    },
+    "2027": {
+     "start": "2027-12-09"
+    },
+    "2028": {
+     "start": "2028-12-09"
+    }
+   },
+   "tags": [
+    "culture"
+   ],
+   "priority": 4,
+   "link": "https://www.un.org/en/observances/anti-corruption-day",
+   "blurb": "Also the International Day of Commemoration of the Victims of Genocide. Medicine's version of corruption is quieter than most.",
+   "icon": "stethoscope",
+   "fun": "Always ask who paid for the study. It is on the last page, in the smallest type.",
+   "puzzle_theme": "Conflicts of interest, drug company marketing, ghostwritten papers, who funded the trial"
   }
  ]
 }
