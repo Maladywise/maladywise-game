@@ -1861,7 +1861,8 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .tl.tl-play b{color:#fff;font-size:14px;font-weight:700}
 .tl.tl-play small{color:#fff;opacity:.9;min-height:0}
 /* the white disc mirrors the tinted square every game tile puts its mascot in, so it reads as part of the grid */
-.tl.tl-play .tl-ic{width:50px;height:50px;border-radius:50%;background:#fff;color:var(--brand,#4A3480);font:400 22px/1 Poppins,system-ui,sans-serif;padding-left:3px}
+.tl.tl-play .tl-ic{width:56px;height:56px;border-radius:50%;background:#fff;color:var(--brand,#4A3480)}
+.tl.tl-play .tl-ic svg{width:34px;height:34px;margin-left:3px}
 .tl.tl-play:hover{transform:translateY(-1px)}
 html[data-theme="dark"] .tl.tl-play{background:linear-gradient(160deg,#8E74DD 0%,#7B61C9 55%,#5B47A0 100%);border-color:#7B61C9;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
 html[data-theme="dark"] .tl.tl-play .tl-ic{color:#5B47A0}

@@ -1715,7 +1715,7 @@
       var all = runGames(), left = playLeft();
       if (!all.length || !left.length) return "";
       var first = left.length === all.length;
-      return '<a class="tl tl-play" href="' + left[0].path + '?play"><span class="tl-ic">\u25b6</span>' +
+      return '<a class="tl tl-play" href="' + left[0].path + '?play"><span class="tl-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2 19 12 8 18.8Z" fill="currentColor"/></svg></span>' +
         "<b>" + (first ? "Play all " + all.length : "Keep going") + "</b><small>" + (first ? "In order" : left.length + " left") + "</small></a>";
     }
 
@@ -1825,7 +1825,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var tag = sp ? g.special.short : g.weekly ? (g.relday ? shortDay(g.relday) : "Weekly") : g.live && !g.dailyLine && diffFor(g, today, dow) === "Einstein" ? EIN : !g.live ? "Soon" : "";
       var t = g.live ? "a" : "div";
       return "<" + t + ' class="tl' + (dn ? " done" : "") + (off ? " tl-off" : "") + (g.live ? "" : " soon") + '" data-g="' + g.id + '" style="--accent:' + accentOf(g) + '"' + (g.live ? ' href="' + g.path + '"' : "") + ">" +
-        (tag ? '<span class="tl-tag">' + tag + "</span>" : "") + '<span class="tl-ic">' + ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest" ? mascImg(g.id, "", 46) : g.icon) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : "") + "</span>" +
+        (tag ? '<span class="tl-tag"' + (tag === EIN ? ' title="Einstein day" aria-label="Einstein day"' : "") + ">" + tag + "</span>" : "") // 13 Dec 2026: the bare atom meant nothing on its own + '<span class="tl-ic">' + ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest" ? mascImg(g.id, "", 46) : g.icon) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : "") + "</span>" +
         "<b>" + g.name + "</b><small>" + (g.kind || "") + "</small>" + (chip || "") + "</" + t + ">";
     }
     // Games the player has hidden (mw-hide-games). They move to the "Hidden games" section below Arcade and can be shown again.
