@@ -1885,12 +1885,14 @@ html[data-theme="dark"] .t3-done-b a{background:#7B61C9}
 .mw-rule1{margin:4px 0 12px;font-size:14px;line-height:1.4;color:var(--muted)}
 .mw-rule1-more{border:0;background:none;padding:0;color:var(--brand);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 /* Home: game row under Play all (4 Dec 2026) */
-.t3-dots{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:14px 0 0;max-width:392px;justify-items:start}
+.t3-dots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px;margin:14px 0 0;max-width:420px;justify-items:center}
 .t3-body{display:grid;gap:0}
-.t3d{position:relative;width:100%;max-width:40px;aspect-ratio:1;border-radius:12px;background:var(--accent);display:grid;place-items:center;opacity:.9}
+.t3d{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;min-width:0;opacity:.9;text-decoration:none}
+.t3d-t{position:relative;width:40px;height:40px;border-radius:12px;background:var(--accent);display:grid;place-items:center}
+.t3d-n{font:500 9.5px/1.25 Poppins,system-ui,sans-serif;color:var(--muted,#6B5A93);text-align:center;max-width:100%;min-height:24px;hyphens:none}
 .t3d-ic svg{width:22px;height:22px}
 .t3d.done{opacity:.45}
-.t3d .tick{position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;border-radius:50%;background:#2F7D4A;color:#fff;font:700 11px/18px Poppins,system-ui,sans-serif;text-align:center;border:2px solid var(--bg)}
+.t3d-t .tick{position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;border-radius:50%;background:#2F7D4A;color:#fff;font:700 11px/18px Poppins,system-ui,sans-serif;text-align:center;border:2px solid var(--bg)}
 /* One main-button colour (4 Dec 2026): Play, Play all and Next all use the brand purple */
 #mw-play.big,.t3-all{background:var(--brand,#4A3480)!important;color:#fff!important}
 html[data-theme="dark"] #mw-play.big,html[data-theme="dark"] .t3-all{background:#7B61C9!important}
@@ -1934,7 +1936,7 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
   .t3s .t3-body{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
   .t3-all{margin:0;max-width:360px;flex:0 0 auto}
   .t3-dots{grid-auto-flow:column;grid-template-columns:none;justify-content:start;max-width:none;margin:0;flex:1 1 320px}
-  .t3d{max-width:46px}
+  .t3d-t{width:46px;height:46px}
 }
 /* The site stats, streak and My stats sit on one row; the streak nudge goes first when space runs out */
 @media (max-width:460px){.mwline{gap:4px 9px;font-size:12.5px}.mwline .mw-live{gap:9px}}
@@ -1953,3 +1955,9 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 @media print{.doc nav#more{display:none}}
 /* exercise cards with no picture: let the text use the full card width (design polish 9 Dec 2026) */
 .exh .doc ol.ex>li:not(:has(.exfig)),.exh .doc ol.ex>li:last-child:nth-child(odd):not(:has(.exfig)){grid-template-columns:minmax(0,1fr)}
+
+/* 13 Dec 2026 (owner): the 'Also:' line on /conditions/ was a comma-run of five links. One per line. */
+.fs-also{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px}
+.fs-also li{font-size:14.5px;line-height:1.35}
+.fs-also a{text-decoration:none}
+.fs-also a b{text-decoration:underline}

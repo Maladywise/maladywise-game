@@ -1712,8 +1712,12 @@
     function todays3(list) {
       var all = runGames();
       if (!all.length) return "";
+      // 13 Dec 2026 (owner): the row used to be anonymous coloured squares. Nobody could tell a blood-test
+      // game from a crossword, and search engines got no anchor text out of any of them. Names underneath.
       var dots = all.map(function (g, i) { var st = readStats(g), dn = st && st.done;
-        return '<a class="t3d' + (dn ? " done" : "") + '" href="' + g.path + '" style="--accent:' + accentOf(g) + '" title="' + g.name + (dn ? " (done)" : "") + '" aria-label="' + (i + 1) + ". " + g.name + (dn ? ", done" : "") + '"><span class="t3d-ic">' + g.icon + "</span>" + (dn ? '<span class="tick" aria-hidden="true">\u2713</span>' : "") + "</a>"; }).join("");
+        return '<a class="t3d' + (dn ? " done" : "") + '" href="' + g.path + '" style="--accent:' + accentOf(g) + '" title="' + g.name + (dn ? " (done)" : "") + '" aria-label="' + (i + 1) + ". " + g.name + (dn ? ", done" : "") + '">' +
+          '<span class="t3d-t"><span class="t3d-ic">' + g.icon + "</span>" + (dn ? '<span class="tick" aria-hidden="true">\u2713</span>' : "") + "</span>" +
+          '<span class="t3d-n">' + g.name + "</span></a>"; }).join("");
       return '<section class="t3s" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s puzzles</h2><span>~3 min each</span></div>' +
         '<div class="t3-body">' + playAll() + '<div class="t3-dots">' + dots + "</div></div></section>";
     }
@@ -2002,6 +2006,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function streakPill() {
       var sk = siteStreak();
       // 11 Dec 2026 (owner): the streak stands on its own. The "Play today to keep it" nudge is gone.
+      // 13 Dec 2026 (owner): nothing to show before the first day. A "0-day streak" greets a first-time
+      // visitor with their own failure, so the pill only appears once there is a streak to show.
+      if (!sk.n) return "";
       return '<span class="mwstreak">\ud83d\udd25 <b>' + sk.n + '-day</b> streak</span>';
     }
     function progress() {
@@ -2795,7 +2802,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (get("mw-theme", "system") === "system") root.setAttribute("data-theme", "dark");
       root.classList.add("mw-night");
       flag("nightmode");
-      if (document.querySelector("#mrg, canvas, [data-game], .mg-page, main.game")) return; // 28 Nov 2026: never pop over a game board
+      // 13 Dec 2026 (owner): never pop over a game board, and never over a content page either. Someone
+      // reading a fact sheet about their own infection at 1am does not need a bat telling them to go to bed.
+      if (document.querySelector("#mrg, canvas, [data-game], .mg-page, main.game, main.doc")) return;
       if (!sessionStorage || sessionStorage.getItem("mw-night-seen")) return;
       try { sessionStorage.setItem("mw-night-seen", "1"); } catch (e) {}
       setTimeout(function () { pill('<img src="/assets/mascots/grandrounds.svg" alt="" width="28" height="28"> Night shift. Locum’s on. Go to bed soon.', 4200); }, 1200);
