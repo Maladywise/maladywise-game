@@ -174,7 +174,13 @@ def page(path, title, desc, main):
     h = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, h)
     foot = ('<footer class="site">\n<p class="ft-base"><span class="ft-note">General education, not personal medical advice.</span> '
             '<span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>\n')
-    out = h + '<main class="wrap doc">\n' + main + "\n" + CSS + '\n<p class="meta">Updated %s.</p>\n' % TODAY + foot + '</main>\n<script defer src="/assets/boot.js?v=1" data-mw="page"></script>\n</body>\n</html>\n'
+    # 13 Dec 2026 (owner): these diagrams are original drawings, so they are given away under CC BY 4.0.
+    # Saying so on the page is how a reuser finds out they are allowed to, and how the attribution
+    # comes back to the site. Standalone files live in assets/signs-cc/ (see _scripts/signs_export.py).
+    lic = ('<p class="meta sg-lic">The diagrams on this page are original drawings, free to reuse and adapt under '
+           '<a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> '
+           'with credit to Malady Wise. <a href="/signs/#reuse">How to reuse them</a>.</p>\n')
+    out = h + '<main class="wrap doc">\n' + main + "\n" + CSS + '\n' + lic + '<p class="meta">Updated %s.</p>\n' % TODAY + foot + '</main>\n<script defer src="/assets/boot.js?v=1" data-mw="page"></script>\n</body>\n</html>\n'
     os.makedirs(ROOT + path, exist_ok=True); open(ROOT + path + "index.html", "w", encoding="utf-8").write(out)
 
 def block(n):
@@ -221,7 +227,19 @@ hub = ('<p class="meta"><a href="/medical-games/">Learn</a> \u00b7 Eponymous sig
        '<p><a class="sg-play" href="/nomulous/">&#129408; Test yourself with Nomulous</a></p>\n<ul class="sg-hub">' +
        "".join('<li><a href="/signs/%s/">%s</a><small>%s</small></li>' % (f, E(t), E(l)) for f, t, _d, l, _s in GROUPS) + "</ul>\n" +
        '<h2>Every sign</h2>\n<ul class="sg-toc">' +
-       "".join('<li><a href="/signs/%s/#%s">%s</a></li>' % (f, slug(n), E(n)) for f, _t, _d, _l, ss in GROUPS for n in ss) + "</ul>")
+       "".join('<li><a href="/signs/%s/#%s">%s</a></li>' % (f, slug(n), E(n)) for f, _t, _d, _l, ss in GROUPS for n in ss) + "</ul>\n" +
+       # 13 Dec 2026 (owner): the diagrams are ours to give away, so the terms are stated plainly in one place.
+       '<h2 id="reuse">Reusing the diagrams</h2>\n'
+       '<p>Every diagram on these pages was drawn from scratch for Malady Wise. Nothing was traced, copied or '
+       'adapted from an atlas, a textbook or a photograph. That means we can hand them over.</p>\n'
+       '<p>They are released under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">'
+       'Creative Commons Attribution 4.0</a>. You may use them anywhere, including commercially, and you may '
+       'change them. The one condition is credit:</p>\n'
+       '<blockquote><p>Diagram by Malady Wise (maladywise.com), CC BY 4.0</p></blockquote>\n'
+       '<p>Teaching slides, student notes, posters, handouts, Wikipedia articles: all fine, no need to ask. '
+       'If you do use one somewhere interesting we would like to hear about it.</p>\n'
+       '<p class="meta">A diagram explains the idea. It is not a substitute for being taught the examination '
+       'by someone watching your hands.</p>')
 page("signs/", "Eponymous Medical Signs Explained, with Diagrams",
      "Murphy\u2019s, McBurney\u2019s, Babinski, Kernig, Spurling, Allen\u2019s and more: famous medical signs explained simply with diagrams, history and accuracy.", hub)
 print("signs: %d regional pages, 1 hub, %d redirects" % (made, sum(len(g[4]) for g in GROUPS)))
