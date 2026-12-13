@@ -1701,33 +1701,22 @@
         '<div class="cfoot"><span class="play">' + btn + '</span><span class="status">' + status + "</span></div>" + "</div></" + tag + ">";
     }
     // Start here: today's 3 (MW_START in games.js), topped up from MW_ORDER if one is missing in this mode.
-    function startList() { return startIds(); }
     function homeTop() {
       var H = window.MW_HOME || {}, line = (NORMIE ? H.taglineN : H.tagline) || (NORMIE ? "Free daily puzzles. No medicine required." : "Free daily medical puzzles, made by a GP.");
       return '<section class="mw-top" id="puzzles"><div class="mt-meta"><span class="mt-day">' + nice(today, { weekday: "short", day: "numeric", month: "short" }) + '</span><span class="pill daypill d-' + DIFF[dow] + '">' + DIFF[dow] + '</span><span class="nextin">New <b id="mw-count">' + countdown() + '</b></span></div>' +
         '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : '<a class="mt-cats" href="/basil-clover/" aria-label="Basil + Clover arcade game"><img src="/assets/mascots/basil.svg?v=2" alt="" width="54" height="70"><img src="/assets/mascots/clover.svg?v=1" alt="" width="52" height="68"></a>') + "</div>" +
         "</section>"; // the day's quip line and the Einstein badge count moved off the home page (24 Nov 2026; badges live on My stats)
     }
-    // 4 Dec 2026: one hero button (Play all in order) and a row of today's games with ticks, instead of a separate "today's 3" list.
-    function todays3(list) {
-      var all = runGames();
-      if (!all.length) return "";
-      // 13 Dec 2026 (owner): the row used to be anonymous coloured squares. Nobody could tell a blood-test
-      // game from a crossword, and search engines got no anchor text out of any of them. Names underneath.
-      var dots = all.map(function (g, i) { var st = readStats(g), dn = st && st.done;
-        return '<a class="t3d' + (dn ? " done" : "") + '" href="' + g.path + '" style="--accent:' + accentOf(g) + '" title="' + g.name + (dn ? " (done)" : "") + '" aria-label="' + (i + 1) + ". " + g.name + (dn ? ", done" : "") + '">' +
-          '<span class="t3d-t"><span class="t3d-ic">' + g.icon + "</span>" + (dn ? '<span class="tick" aria-hidden="true">\u2713</span>' : "") + "</span>" +
-          '<span class="t3d-n">' + g.name + "</span></a>"; }).join("");
-      return '<section class="t3s" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s puzzles</h2><span>~3 min each</span></div>' +
-        '<div class="t3-body">' + playAll() + '<div class="t3-dots">' + dots + "</div></div></section>";
-    }
+    // 13 Dec 2026 (owner): the small named icon row is gone and the hero button is now the first tile in the
+    // puzzle grid, the same square as every game. One section, one heading, nothing repeated.
     // One tap into the whole run (4 Dec 2026): first unfinished game in play order; Next on each game walks the rest.
-    function playAll() {
-      var all = runGames();
-      var left = all.filter(function (g) { var r = readStats(g); return !(r && r.done); });
-      if (!all.length) return "";
-      if (!left.length) return doneCard(all.length);
-      return '<a class="t3-all" href="' + left[0].path + '?play">\u25b6 ' + (left.length === all.length ? "Play all " + all.length + " in order" : "Keep going: " + left.length + " left") + "<small>" + (left.length === all.length ? "Starts with " : "Next: ") + left[0].name + "</small></a>";
+    function playLeft() { var all = runGames(); return all.filter(function (g) { var r = readStats(g); return !(r && r.done); }); }
+    function playTile() { // tile 1 of the grid: start the run, or carry on where you left off
+      var all = runGames(), left = playLeft();
+      if (!all.length || !left.length) return "";
+      var first = left.length === all.length;
+      return '<a class="tl tl-play" href="' + left[0].path + '?play"><span class="tl-ic">\u25b6</span>' +
+        "<b>" + (first ? "Play all " + all.length : "Keep going") + "</b><small>" + (first ? "In order" : left.length + " left") + "</small></a>";
     }
 
     // 9 Dec 2026 (owner): finishing the day used to end on "See you at midnight", which is a dead end and no reward.
@@ -1869,8 +1858,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (dgid && items.some(function (it) { return it.id === dgid && it.live; })) BADGE[dgid] = ["\u2b50", "Game of the day", "gotd"];
       if (!items.length) return "";
       function chip(b) { return '<span class="tl-hot ' + b[2] + '" title="Today\u2019s headline puzzle">' + b[0] + " " + b[1] + "</span>"; }
-      return '<section class="tls" id="g-more"><div class="t3-head"><h2>More daily puzzles</h2>' + (NORMIE ? '<span>No medicine required.</span>' : "") + '</div>' +
-        '<div class="tl-grid">' + items.map(function (it) {
+      var all = runGames(), swept = all.length && !playLeft().length;
+      return '<section class="tls" id="g-more" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s daily puzzles</h2><span>~3 min each</span></div>' +
+        (swept ? doneCard(all.length) : "") +
+        '<div class="tl-grid">' + playTile() + items.map(function (it) {
           var bd = BADGE[it.id], c = bd ? chip(bd) : "", h = it.g ? tile(it.g, c) : it.h ? timedTile(it.h, true, it.done, c) : extraTile(it.x, it.done, c);
           return bd ? h.replace('class="tl', 'class="tl tl-' + bd[2]) : h;
         }).join("") + hiddenTiles(false) + "</div></section>"; // closed timed games sit at the end with their HIDDEN stamp (24 Nov 2026)
@@ -2106,10 +2097,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     if (shc) shc.parentNode.removeChild(shc);
     var snav = document.querySelector(".static-nav"); // static hub links (static_nav.py): kept in the footer across redraws
     function draw() {
-      var t3 = startList();
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
-      main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() + todays3(t3) + progress() +
-        tiles([]) + homeBottom() + arcadeTiles() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
+      main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() +
+        tiles([]) + progress() + homeBottom() + arcadeTiles() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));

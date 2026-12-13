@@ -1855,10 +1855,13 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .sp-lines a,.mw-ab-more a,.wd li a.wu{display:inline-flex;align-items:center;min-height:44px;margin-top:-12px;margin-bottom:-12px}
 .masc-link{display:inline-block;min-width:44px;min-height:44px}
 .mz-nav a{display:inline-flex;align-items:center;min-height:44px} /* design polish 2 Dec 2026: 44px tap targets on sign and mascot prev/next */
-/* Play all in order (4 Dec 2026) */
-.t3-all{display:flex;flex-direction:column;align-items:center;gap:2px;margin:12px auto 0;max-width:420px;padding:14px 22px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 17px var(--body);text-decoration:none;text-align:center}
-.t3-all small{font:500 12px var(--body);opacity:.8}
-.t3-all.done{background:none;color:var(--muted);font-size:15px;padding:6px}
+/* 13 Dec 2026 (owner): Play all is now the first square in the puzzle grid, the same size as a game tile,
+   in the brand purple so it reads as the way in rather than a fifteenth game. */
+.tl.tl-play{background:var(--brand,#4A3480);border-color:var(--brand,#4A3480);color:#fff;justify-content:center}
+.tl.tl-play b{color:#fff}
+.tl.tl-play small{color:#fff;opacity:.85}
+.tl.tl-play .tl-ic{font-size:26px;line-height:1}
+html[data-theme="dark"] .tl.tl-play{background:#7B61C9;border-color:#7B61C9}
 /* 9 Dec 2026 (owner): the finish card that replaces "See you at midnight" when every daily puzzle is done. */
 .t3-done{margin:12px auto 0;max-width:460px;padding:16px 18px;border-radius:18px;text-align:center;background:var(--card,#fff);border:1px solid var(--line,#E7E2F0)}
 .t3-done-h{margin:0;font:700 19px var(--head,var(--body));color:var(--ink)}
@@ -1884,18 +1887,9 @@ html[data-theme="dark"] .t3-done-b a{background:#7B61C9}
 /* One-line rules under the game title (4 Dec 2026) */
 .mw-rule1{margin:4px 0 12px;font-size:14px;line-height:1.4;color:var(--muted)}
 .mw-rule1-more{border:0;background:none;padding:0;color:var(--brand);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
-/* Home: game row under Play all (4 Dec 2026) */
-.t3-dots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px;margin:14px 0 0;max-width:420px;justify-items:center}
-.t3-body{display:grid;gap:0}
-.t3d{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;min-width:0;opacity:.9;text-decoration:none}
-.t3d-t{position:relative;width:40px;height:40px;border-radius:12px;background:var(--accent);display:grid;place-items:center}
-.t3d-n{font:500 9.5px/1.25 Poppins,system-ui,sans-serif;color:var(--muted,#6B5A93);text-align:center;max-width:100%;min-height:24px;hyphens:none}
-.t3d-ic svg{width:22px;height:22px}
-.t3d.done{opacity:.45}
-.t3d-t .tick{position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;border-radius:50%;background:#2F7D4A;color:#fff;font:700 11px/18px Poppins,system-ui,sans-serif;text-align:center;border:2px solid var(--bg)}
-/* One main-button colour (4 Dec 2026): Play, Play all and Next all use the brand purple */
-#mw-play.big,.t3-all{background:var(--brand,#4A3480)!important;color:#fff!important}
-html[data-theme="dark"] #mw-play.big,html[data-theme="dark"] .t3-all{background:#7B61C9!important}
+/* One main-button colour (4 Dec 2026): Play and Next use the brand purple */
+#mw-play.big{background:var(--brand,#4A3480)!important;color:#fff!important}
+html[data-theme="dark"] #mw-play.big{background:#7B61C9!important}
 html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 /* Wordemic celebration: flipping tiles (4 Dec 2026) */
 .cb-tiles{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;max-width:92vw}
@@ -1915,7 +1909,6 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .cb-tiles{flex-wrap:nowrap}
 .cb-tiles i{width:min(46px,calc((90vw - 6px * (var(--n,5) - 1)) / var(--n,5)));height:auto;aspect-ratio:46/52;font-size:min(30px,calc(60vw / var(--n,5)))}
 /* Mascot-image icons (Toxiquest's pufferfish) sit inside the coloured icon tiles */
-.t3d-ic img{width:30px;height:30px;display:block}
 #splash .tile img,.mwx-ic img{width:76%;height:76%;display:block}
 /* Footer wordmark is a link home: same look as the plain text it replaced */
 .ft-tag .ft-brand{color:inherit;text-decoration:none}
@@ -1931,12 +1924,6 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
   .t3s .t3-head{justify-content:flex-start;gap:4px 16px}
   .t3s .t3-head span{align-self:flex-end}
   .mwprog .mwline{max-width:none}
-  /* 5 Dec 2026 (owner): the button and the icon row sat in a narrow left column with half the
-     width empty beside them. On desktop they share one row, so the block fills its width. */
-  .t3s .t3-body{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
-  .t3-all{margin:0;max-width:360px;flex:0 0 auto}
-  .t3-dots{grid-auto-flow:column;grid-template-columns:none;justify-content:start;max-width:none;margin:0;flex:1 1 320px}
-  .t3d-t{width:46px;height:46px}
 }
 /* The site stats, streak and My stats sit on one row; the streak nudge goes first when space runs out */
 @media (max-width:460px){.mwline{gap:4px 9px;font-size:12.5px}.mwline .mw-live{gap:9px}}
