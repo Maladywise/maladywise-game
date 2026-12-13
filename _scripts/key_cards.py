@@ -518,7 +518,7 @@ CARDS = [
     game("suturix", "Suturix", "Word search", "Find the theme words and the spangram.", ["mascots/suturix.svg"], g_suturix(), "suturix", extra_urls=archives("suturix")),
     game("morphemia", "Morphemia", "Word-building game", "Seven letters. Medical words score double.", ["mascots/morphemia.svg"], g_morphemia(), "morphemia", extra_urls=archives("morphemia")),
     game("arrhythmix", "Arrhythmix", "ECG game", "Read the ECG. Name the rhythm in three tries.", ["mascots/arrhythmix.svg"], g_arrhythmix(), "arrhythmix",
-         foot="Free · new ECG every Monday and Thursday", extra_urls=archives("arrhythmix")),
+         foot="Free · new ECG every Monday, Wednesday and Friday", extra_urls=archives("arrhythmix")),
     game("anatomegaly", "Anatomegaly", "Anatomy game", "Five body parts. Name every one.", ["mascots/labelosis.svg"], g_anatomegaly(), "anatomegaly", extra_urls=archives("anatomegaly")),
     game("sensitosis", "Sensitosis", "Tests and signs", "How good are real medical tests? Slide your guess.", ["mascots/sensitosis.svg"], g_sensitosis(), "sensitosis", extra_urls=archives("sensitosis")),
     game("cryptoplexy", "Cryptoplexy", "Cryptic crossword", "A medical cryptic, with every clue explained.", ["mascots/cryptogenic.svg"], g_cryptoplexy(), "cryptoplexy",

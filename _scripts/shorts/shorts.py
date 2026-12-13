@@ -154,7 +154,7 @@ def data_for(series, p):
         ecg["marks"], ecg["boxes"] = h.get("marks", []), h.get("boxes", [])
         opts, ok = _options(p["answer"], p.get("options", []), seed)
         return {"vignette": p["vignette"], "ecg": ecg, "seed": p.get("seed") or p["date"], "features": p["features"][:3],
-                "options": opts, "correct": ok, "end_line": "New ECG every Monday and Thursday"}
+                "options": opts, "correct": ok, "end_line": "New ECG every Monday, Wednesday and Friday"}
     if series == "sign":
         im = p["img"]
         opts, ok = _options(p["answer"], p.get("wrong", []), seed)
@@ -193,7 +193,7 @@ def post_text(series, p):
         opts = ["10 seconds. One ECG. Four options.\n\n%s\n\nRead the strip before the clock runs out. Fictional case, computer-generated ECG. #ECG" % p["vignette"],
                 "10 seconds. One ECG. Four options.\n\n%s\n\nFictional case, computer-generated ECG. #ECG" % p["vignette"],
                 "10 seconds. One ECG. Four options. Read the strip before the clock runs out. Fictional case, computer-generated ECG. #ECG"]
-        reply = "New ECG every Monday and Thursday → " + url
+        reply = "New ECG every Monday, Wednesday and Friday → " + url
     elif series == "sign":
         c = credit(p).replace(" · ", " (") + ")"
         opts = ["Spot the sign. %s\n\nFour options, five seconds. Your gut call?\n\n%s #MedEd" % (p["context"], c),

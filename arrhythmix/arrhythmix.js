@@ -1,6 +1,6 @@
-/* Arrhythmix: read the ECG. TWICE WEEKLY (medical: Monday and Thursday; Normie charts: Thursday only): one fictional case + generated ECG per release day, 00:00 Sydney.
+/* Arrhythmix: read the ECG. THREE A WEEK (medical: Monday, Wednesday and Friday; Normie charts: Thursday only): one fictional case + generated ECG per release day, 00:00 Sydney.
    Pick the diagnosis from six options in three tries.
-   Puzzles in puzzles/puzzles.json: [{date (a Monday or Thursday; Normie: Thursday), number, difficulty, seed, vignette, ecg, highlight, options, answer, hints, explanation, features, pearl}].
+   Puzzles in puzzles/puzzles.json: [{date (a release day; Normie: Thursday), number, difficulty, seed, vignette, ecg, highlight, options, answer, hints, explanation, features, pearl}].
    puzzles/reserve.json holds spare puzzles (no date/number) for future release days. "seed" keeps each trace's noise stable when it's re-dated.
    ECGs are drawn by ecg.js (window.ARX_ECG).
    Normie mode ("mystery chart"): puzzles/normie.json (+ normie-reserve.json spares), same keys but a "chart" object instead of
@@ -52,6 +52,11 @@
   function back(n) { for (var k = 0; k < 7; k++) if (rdFor(n - k).indexOf(new Date((n - k) * 864e5).getUTCDay()) >= 0) return k; return 0; }
   function thu(d) { var n = dayNum(d); return iso(n - back(n)); } // most recent release day <= d
   function prevRel(d) { var n = dayNum(d) - 1; return iso(n - back(n)); }
+  function nextRelW() { // 13 Dec 2026: name the next release day instead of assuming two a week
+    var n = dayNum(sydToday());
+    for (var k = 1; k <= 7; k++) { var d = new Date((n + k) * 864e5); if (rdFor(n + k).indexOf(d.getUTCDay()) >= 0) return k === 1 ? "tomorrow" : ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][d.getUTCDay()]; }
+    return "soon";
+  }
   var LAUNCH = NORMIE ? "2026-10-29" : "2026-10-19", PRE = sydToday() < LAUNCH;
   var REAL = thu(sydToday()), q = new URLSearchParams(location.search).get("date");
   var today = (q && /^\d{4}-\d{2}-\d{2}$/.test(q)) ? thu(q) : REAL;
@@ -270,7 +275,7 @@
       $("vig").textContent = P.vignette;
       drawEcg();
       if (!isLive()) say(st.done ? "Archive " + U + ". Already read." : "Archive " + U + ". Doesn’t count towards your streak.");
-      else if (st.done) say(st.win ? (NORMIE ? "Cracked it. New chart next Thursday." : "Read and reported. New ECG next " + (new Date(dayNum(REAL) * 864e5).getUTCDay() === 4 ? "Monday." : "Thursday.")) : "You’ve had your go. New " + U + " soon.");
+      else if (st.done) say(st.win ? (NORMIE ? "Cracked it. New chart next Thursday." : "Read and reported. New ECG " + nextRelW() + ".") : "You’ve had your go. New " + U + " soon.");
       render(); renderArchive();
     });
   }

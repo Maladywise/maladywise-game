@@ -328,6 +328,13 @@
 "label": "Exercise handout",
 "title": "Lower Back Stretches"
 },
+"bascule-syndrome": {
+"url": "/bascule-syndrome/",
+"key": "bea0244a7808",
+"v": "2a72e6eb",
+"label": "Fact sheet",
+"title": "BASCULE syndrome"
+},
 "bedwetting": {
 "url": "/bedwetting/",
 "key": "5478a3388a85",
@@ -1002,8 +1009,8 @@
 },
 "deep-dives": {
 "url": "/deep-dives/",
-"key": "cc7c2a3533c1",
-"v": "8be602d5",
+"key": "8bfe74ca6a49",
+"v": "4d38ea92",
 "label": "Deep dives for clinicians",
 "title": "Evidence-dense topic reviews"
 },
@@ -1093,10 +1100,10 @@
 },
 "deep-dives-me-cfs": {
 "url": "/deep-dives/me-cfs/",
-"key": "d4cfb5a238f6",
-"v": "ce874e4e",
+"key": "5b15b3f3b8be",
+"v": "8186350f",
 "label": "Deep dive for clinicians · #11",
-"title": "ME/CFS"
+"title": "ME/CFS (Chronic Fatigue Syndrome): Deep Dive"
 },
 "deep-dives-mould": {
 "url": "/deep-dives/mould/",
