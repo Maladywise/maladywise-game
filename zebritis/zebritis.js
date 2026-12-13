@@ -8,7 +8,7 @@
    Ties share a rank number. Never reorder a: saved picks are indices into it. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "18", TRIES = 3, WIN = 24;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "19", TRIES = 3, WIN = 24;
   var root = document.getElementById("zbr");
   // Normie mode: everyday prompts from puzzles/normie/, stats under "n-" keys (tracking prefixed "normie/" by the shell).
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", FIRST = NORMIE ? "2026-10-24" : "2026-10-18";
@@ -202,7 +202,7 @@
   function renderResult() {
     var r = $("result"), s = score(), max = P.prompts.length * 20;
     var em = P.prompts.map(function (x, i) { var p = st.picks[i]; return p >= 0 ? TIER[x.a[p][1]].e : "\u274c"; }).join("");
-    var share = (P.prompts.length > 3 ? "Super Zebritis" : "Zebritis") + (NORMIE ? " (Normie)" : "") + " #" + P.number + (isLive() ? "" : " (archive)") + "\n" + em + " " + s + "/" + max + "\nmaladywise.com";
+    var share = "Zebritis" + (NORMIE ? " (Normie)" : "") + " #" + P.number + (isLive() ? "" : " (archive)") + "\n" + em + " " + s + "/" + max + "\nmaladywise.com";
     var pct = stats.played ? Math.round(stats.wins / stats.played * 100) : 0;
     var verdict = P.prompts.some(function (x, i) { var p = st.picks[i]; return p >= 0 && x.a[p][1] >= 18; }) ? "A unicorn sighting. Mythical. Unbearable." : sc3(s) >= 45 ? "A dazzle of zebras. Unbearable." : sc3(s) >= 36 ? "Strong stripes. Consultant material." : sc3(s) >= 24 ? "Solid. A few stripes showing." : s >= 1 ? "Mostly horses. Safe, sensible, forgettable." : "Nothing on the list. Bold strategy.";
     r.hidden = false;
@@ -313,7 +313,7 @@
       if (!P) { $("card").hidden = false; $("card").innerHTML = NORMIE && window.MW_noNormie ? MW_noNormie("prompts") : '<p class="note">No prompts for this day. The zebras are resting.</p>'; $("prog").innerHTML = ""; $("result").hidden = true; renderArchive(); return; }
       if (P.spare && st.swap !== undefined && st.swap !== null) P.prompts[st.swap] = P.spare;
       $("eyebrow").textContent = (isLive() ? "Zebritis" : "Archive") + " \u00b7 #" + P.number + " \u00b7 " + nice(P.date);
-      $("badge").textContent = (P.prompts.length > 3 ? "Super \u00b7 " : "") + (P.difficulty || ""); $("badge").className = "badge" + (P.difficulty === "Einstein" ? " ein" : "");
+      $("badge").textContent = P.difficulty || ""; $("badge").className = "badge" + (P.difficulty === "Einstein" ? " ein" : "");
       zLive = {}; render(); renderArchive(); zFetch(d);
     });
   }

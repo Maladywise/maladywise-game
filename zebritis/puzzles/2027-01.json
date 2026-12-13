@@ -304,6 +304,172 @@
       "Sofrito"
      ]
     ]
+   },
+   {
+    "q": "Name one of the eight Millennium Development Goals",
+    "note": "The UN's eight goals for 2000 to 2015, three of which were about health. They were replaced by the 17 Sustainable Development Goals.",
+    "a": [
+     [
+      "Eradicate extreme poverty and hunger",
+      1,
+      [
+       "end poverty",
+       "poverty and hunger"
+      ],
+      "Millennium Development Goals"
+     ],
+     [
+      "Achieve universal primary education",
+      3,
+      [
+       "primary education",
+       "universal education"
+      ],
+      "Millennium Development Goals"
+     ],
+     [
+      "Reduce child mortality",
+      3,
+      [
+       "child mortality"
+      ],
+      "Millennium Development Goals"
+     ],
+     [
+      "Improve maternal health",
+      3,
+      [
+       "maternal health"
+      ],
+      "Millennium Development Goals"
+     ],
+     [
+      "Promote gender equality and empower women",
+      6,
+      [
+       "gender equality"
+      ],
+      "Millennium Development Goals"
+     ],
+     [
+      "Combat HIV/AIDS, malaria and other diseases",
+      6,
+      [
+       "hiv aids and malaria",
+       "combat disease"
+      ],
+      "Millennium Development Goals"
+     ],
+     [
+      "Ensure environmental sustainability",
+      10,
+      [
+       "environmental sustainability"
+      ],
+      "Millennium Development Goals"
+     ],
+     [
+      "Develop a global partnership for development",
+      20,
+      [
+       "global partnership"
+      ],
+      "Millennium Development Goals"
+     ]
+    ]
+   },
+   {
+    "q": "Name a country the equator runs through",
+    "note": "The equator crosses 13 countries: seven in Africa, three in South America and three island nations.",
+    "a": [
+     [
+      "Brazil",
+      1,
+      [],
+      "Brazil"
+     ],
+     [
+      "Kenya",
+      1,
+      [],
+      "Kenya"
+     ],
+     [
+      "Indonesia",
+      1,
+      [],
+      "Indonesia"
+     ],
+     [
+      "Ecuador",
+      1,
+      [],
+      "Ecuador"
+     ],
+     [
+      "Colombia",
+      3,
+      [],
+      "Colombia"
+     ],
+     [
+      "Uganda",
+      3,
+      [],
+      "Uganda"
+     ],
+     [
+      "Somalia",
+      3,
+      [],
+      "Somalia"
+     ],
+     [
+      "Democratic Republic of the Congo",
+      6,
+      [
+       "drc",
+       "dr congo",
+       "congo kinshasa"
+      ],
+      "Democratic Republic of the Congo"
+     ],
+     [
+      "Gabon",
+      6,
+      [],
+      "Gabon"
+     ],
+     [
+      "Maldives",
+      6,
+      [],
+      "Maldives"
+     ],
+     [
+      "Kiribati",
+      10,
+      [],
+      "Kiribati"
+     ],
+     [
+      "Republic of the Congo",
+      10,
+      [
+       "congo brazzaville"
+      ],
+      "Republic of the Congo"
+     ],
+     [
+      "Sao Tome and Principe",
+      20,
+      [
+       "sao tome",
+       "sao tome & principe"
+      ],
+      "São Tomé and Príncipe"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -695,6 +861,153 @@
       3,
       [],
       "Cytokinesis"
+     ]
+    ]
+   },
+   {
+    "q": "Name a type of epithelium",
+    "note": "Epithelia are named by the shape of the cells and by how many layers there are.",
+    "a": [
+     [
+      "Simple squamous",
+      1,
+      [
+       "squamous"
+      ],
+      "Epithelium"
+     ],
+     [
+      "Stratified squamous",
+      1,
+      [],
+      "Epithelium"
+     ],
+     [
+      "Simple columnar",
+      3,
+      [
+       "columnar"
+      ],
+      "Epithelium"
+     ],
+     [
+      "Simple cuboidal",
+      3,
+      [
+       "cuboidal"
+      ],
+      "Epithelium"
+     ],
+     [
+      "Transitional",
+      6,
+      [
+       "urothelium"
+      ],
+      "Transitional epithelium"
+     ],
+     [
+      "Pseudostratified columnar",
+      6,
+      [
+       "pseudostratified"
+      ],
+      "Pseudostratified columnar epithelium"
+     ],
+     [
+      "Stratified cuboidal",
+      10,
+      [],
+      "Epithelium"
+     ],
+     [
+      "Stratified columnar",
+      20,
+      [],
+      "Epithelium"
+     ]
+    ]
+   },
+   {
+    "q": "Name a branch of the abdominal aorta",
+    "note": "The abdominal aorta gives off three unpaired visceral branches, paired visceral and parietal branches, and ends by splitting into the common iliac arteries.",
+    "a": [
+     [
+      "Renal artery",
+      1,
+      [],
+      "Renal artery"
+     ],
+     [
+      "Coeliac trunk",
+      3,
+      [
+       "celiac trunk",
+       "coeliac artery",
+       "celiac axis"
+      ],
+      "Celiac artery"
+     ],
+     [
+      "Superior mesenteric artery",
+      3,
+      [
+       "sma"
+      ],
+      "Superior mesenteric artery"
+     ],
+     [
+      "Inferior mesenteric artery",
+      3,
+      [
+       "ima"
+      ],
+      "Inferior mesenteric artery"
+     ],
+     [
+      "Common iliac artery",
+      6,
+      [],
+      "Common iliac artery"
+     ],
+     [
+      "Gonadal artery",
+      6,
+      [
+       "testicular artery",
+       "ovarian artery"
+      ],
+      "Gonadal artery"
+     ],
+     [
+      "Lumbar arteries",
+      6,
+      [
+       "lumbar artery"
+      ],
+      "Lumbar arteries"
+     ],
+     [
+      "Inferior phrenic artery",
+      10,
+      [],
+      "Inferior phrenic arteries"
+     ],
+     [
+      "Middle suprarenal artery",
+      10,
+      [
+       "middle adrenal artery"
+      ],
+      "Middle suprarenal artery"
+     ],
+     [
+      "Median sacral artery",
+      20,
+      [
+       "middle sacral artery"
+      ],
+      "Median sacral artery"
      ]
     ]
    }
@@ -1093,6 +1406,128 @@
       "Germany",
       10,
       "7,310"
+     ]
+    ]
+   },
+   {
+    "q": "Name a cell type found in the lining of the stomach",
+    "note": "The gastric glands hold several specialised cells, each with its own secretion.",
+    "a": [
+     [
+      "Parietal cell",
+      1,
+      [
+       "oxyntic cell"
+      ],
+      "Parietal cell"
+     ],
+     [
+      "Chief cell",
+      3,
+      [
+       "peptic cell",
+       "zymogenic cell"
+      ],
+      "Gastric chief cell"
+     ],
+     [
+      "Mucous neck cell",
+      6,
+      [
+       "mucous cell"
+      ],
+      "Gastric glands"
+     ],
+     [
+      "G cell",
+      6,
+      [
+       "gastrin cell"
+      ],
+      "G cell"
+     ],
+     [
+      "D cell",
+      10,
+      [
+       "delta cell",
+       "somatostatin cell"
+      ],
+      "Delta cell"
+     ],
+     [
+      "Enterochromaffin-like cell",
+      20,
+      [
+       "ecl cell",
+       "enterochromaffin like"
+      ],
+      "Enterochromaffin-like cell"
+     ]
+    ]
+   },
+   {
+    "q": "Name one of the Seven Summits, the highest peak on each continent",
+    "note": "The classic Bass list: the highest mountain on each of the seven continents.",
+    "a": [
+     [
+      "Mount Everest",
+      1,
+      [
+       "everest",
+       "sagarmatha",
+       "chomolungma"
+      ],
+      "Mount Everest"
+     ],
+     [
+      "Kilimanjaro",
+      1,
+      [
+       "mount kilimanjaro"
+      ],
+      "Mount Kilimanjaro"
+     ],
+     [
+      "Denali",
+      3,
+      [
+       "mount mckinley"
+      ],
+      "Denali"
+     ],
+     [
+      "Aconcagua",
+      6,
+      [
+       "mount aconcagua"
+      ],
+      "Aconcagua"
+     ],
+     [
+      "Mount Elbrus",
+      6,
+      [
+       "elbrus"
+      ],
+      "Mount Elbrus"
+     ],
+     [
+      "Mount Kosciuszko",
+      10,
+      [
+       "kosciuszko"
+      ],
+      "Mount Kosciuszko"
+     ],
+     [
+      "Vinson Massif",
+      20,
+      [
+       "mount vinson",
+       "vinson"
+      ],
+      "Mount Vinson"
      ]
     ]
    }
@@ -1538,6 +1973,138 @@
       "229 gold"
      ]
     ]
+   },
+   {
+    "q": "Name a planet of the Solar System",
+    "note": "The eight planets, in order from the Sun. Pluto was reclassified as a dwarf planet in 2006.",
+    "a": [
+     [
+      "Earth",
+      1,
+      [],
+      "Earth"
+     ],
+     [
+      "Mars",
+      1,
+      [],
+      "Mars"
+     ],
+     [
+      "Jupiter",
+      1,
+      [],
+      "Jupiter"
+     ],
+     [
+      "Saturn",
+      1,
+      [],
+      "Saturn"
+     ],
+     [
+      "Venus",
+      3,
+      [],
+      "Venus"
+     ],
+     [
+      "Mercury",
+      3,
+      [],
+      "Mercury (planet)"
+     ],
+     [
+      "Uranus",
+      6,
+      [],
+      "Uranus"
+     ],
+     [
+      "Neptune",
+      20,
+      [],
+      "Neptune"
+     ]
+    ]
+   },
+   {
+    "q": "Name a blood group, counting the Rh type",
+    "note": "The eight common ABO and Rhesus D combinations. O positive is the most common worldwide; AB negative is the rarest.",
+    "a": [
+     [
+      "O positive",
+      1,
+      [
+       "o+",
+       "o pos"
+      ],
+      "ABO blood group system"
+     ],
+     [
+      "A positive",
+      1,
+      [
+       "a+",
+       "a pos"
+      ],
+      "ABO blood group system"
+     ],
+     [
+      "B positive",
+      3,
+      [
+       "b+",
+       "b pos"
+      ],
+      "ABO blood group system"
+     ],
+     [
+      "O negative",
+      3,
+      [
+       "o-",
+       "o neg"
+      ],
+      "ABO blood group system"
+     ],
+     [
+      "A negative",
+      6,
+      [
+       "a-",
+       "a neg"
+      ],
+      "ABO blood group system"
+     ],
+     [
+      "AB positive",
+      6,
+      [
+       "ab+",
+       "ab pos"
+      ],
+      "ABO blood group system"
+     ],
+     [
+      "B negative",
+      10,
+      [
+       "b-",
+       "b neg"
+      ],
+      "ABO blood group system"
+     ],
+     [
+      "AB negative",
+      20,
+      [
+       "ab-",
+       "ab neg"
+      ],
+      "ABO blood group system"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -1936,6 +2503,184 @@
       "Kidney cancer",
       10,
       "218,671"
+     ]
+    ]
+   },
+   {
+    "q": "Name a lead on a standard 12-lead ECG",
+    "note": "Six limb leads (I, II, III, aVR, aVL, aVF) and six chest leads (V1 to V6).",
+    "a": [
+     [
+      "Lead II",
+      1,
+      [
+       "ii"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "Lead I",
+      1,
+      [
+       "i"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "V1",
+      3,
+      [
+       "lead v1"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "V5",
+      3,
+      [
+       "lead v5"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "Lead III",
+      3,
+      [
+       "iii"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "aVR",
+      6,
+      [
+       "avr"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "aVF",
+      6,
+      [
+       "avf"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "V2",
+      6,
+      [
+       "lead v2"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "V6",
+      6,
+      [
+       "lead v6"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "aVL",
+      10,
+      [
+       "avl"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "V4",
+      10,
+      [
+       "lead v4"
+      ],
+      "Electrocardiography"
+     ],
+     [
+      "V3",
+      20,
+      [
+       "lead v3"
+      ],
+      "Electrocardiography"
+     ]
+    ]
+   },
+   {
+    "q": "Name a phase of the Moon",
+    "note": "The eight principal phases of the lunar cycle, from new moon back to new moon.",
+    "a": [
+     [
+      "Full moon",
+      1,
+      [],
+      "Full moon"
+     ],
+     [
+      "New moon",
+      1,
+      [],
+      "New moon"
+     ],
+     [
+      "Crescent moon",
+      3,
+      [
+       "crescent"
+      ],
+      "Lunar phase"
+     ],
+     [
+      "Half moon",
+      3,
+      [
+       "quarter moon"
+      ],
+      "Lunar phase"
+     ],
+     [
+      "First quarter",
+      6,
+      [
+       "first quarter moon"
+      ],
+      "Lunar phase"
+     ],
+     [
+      "Last quarter",
+      6,
+      [
+       "third quarter"
+      ],
+      "Lunar phase"
+     ],
+     [
+      "Waxing gibbous",
+      10,
+      [],
+      "Lunar phase"
+     ],
+     [
+      "Waning gibbous",
+      10,
+      [],
+      "Lunar phase"
+     ],
+     [
+      "Waxing crescent",
+      10,
+      [],
+      "Lunar phase"
+     ],
+     [
+      "Waning crescent",
+      20,
+      [
+       "old moon"
+      ],
+      "Lunar phase"
      ]
     ]
    }
@@ -3278,6 +4023,243 @@
       "19,556"
      ]
     ]
+   },
+   {
+    "q": "Name a word from the NATO phonetic alphabet",
+    "note": "The 26 code words used worldwide in radio and aviation, one for each letter.",
+    "a": [
+     [
+      "Alpha",
+      1,
+      [
+       "alfa"
+      ],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Bravo",
+      1,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Charlie",
+      1,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Delta",
+      1,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Echo",
+      1,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Tango",
+      1,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Golf",
+      3,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Hotel",
+      3,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Foxtrot",
+      3,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Romeo",
+      3,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Whiskey",
+      3,
+      [
+       "whisky"
+      ],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Zulu",
+      3,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "India",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Juliett",
+      6,
+      [
+       "juliet"
+      ],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Kilo",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Lima",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Mike",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "November",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Oscar",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Papa",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Victor",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Yankee",
+      6,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Quebec",
+      10,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Sierra",
+      10,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "Uniform",
+      10,
+      [],
+      "NATO phonetic alphabet"
+     ],
+     [
+      "X-ray",
+      20,
+      [
+       "xray"
+      ],
+      "NATO phonetic alphabet"
+     ]
+    ]
+   },
+   {
+    "q": "Name a species of great ape",
+    "note": "The family Hominidae holds eight living species: humans, two chimpanzees, two gorillas and three orangutans. The Tapanuli orangutan was only described in 2017.",
+    "a": [
+     [
+      "Human",
+      1,
+      [
+       "homo sapiens",
+       "people"
+      ],
+      "Human"
+     ],
+     [
+      "Chimpanzee",
+      1,
+      [
+       "chimp",
+       "common chimpanzee"
+      ],
+      "Chimpanzee"
+     ],
+     [
+      "Bonobo",
+      3,
+      [
+       "pygmy chimpanzee"
+      ],
+      "Bonobo"
+     ],
+     [
+      "Western gorilla",
+      6,
+      [
+       "lowland gorilla",
+       "western lowland gorilla"
+      ],
+      "Western gorilla"
+     ],
+     [
+      "Eastern gorilla",
+      6,
+      [
+       "mountain gorilla"
+      ],
+      "Eastern gorilla"
+     ],
+     [
+      "Bornean orangutan",
+      6,
+      [],
+      "Bornean orangutan"
+     ],
+     [
+      "Sumatran orangutan",
+      10,
+      [],
+      "Sumatran orangutan"
+     ],
+     [
+      "Tapanuli orangutan",
+      20,
+      [],
+      "Tapanuli orangutan"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -3809,6 +4791,140 @@
       "Dorsolateral fasciculus"
      ]
     ]
+   },
+   {
+    "q": "Name a rank in the Linnaean classification of living things",
+    "note": "The eight main ranks, from the broadest to the narrowest. Mnemonics for them are a biology-class tradition.",
+    "a": [
+     [
+      "Species",
+      1,
+      [],
+      "Species"
+     ],
+     [
+      "Kingdom",
+      1,
+      [],
+      "Kingdom (biology)"
+     ],
+     [
+      "Family",
+      3,
+      [
+       "family rank"
+      ],
+      "Family (biology)"
+     ],
+     [
+      "Genus",
+      3,
+      [],
+      "Genus"
+     ],
+     [
+      "Class",
+      6,
+      [
+       "class rank"
+      ],
+      "Class (biology)"
+     ],
+     [
+      "Order",
+      6,
+      [
+       "order rank"
+      ],
+      "Order (biology)"
+     ],
+     [
+      "Phylum",
+      6,
+      [
+       "division"
+      ],
+      "Phylum"
+     ],
+     [
+      "Domain",
+      20,
+      [],
+      "Domain (biology)"
+     ]
+    ]
+   },
+   {
+    "q": "Name a mineral on the Mohs scale of hardness",
+    "note": "Ten reference minerals from 1 (talc, scratched by a fingernail) to 10 (diamond, which scratches everything else).",
+    "a": [
+     [
+      "Diamond",
+      1,
+      [],
+      "Diamond"
+     ],
+     [
+      "Talc",
+      1,
+      [],
+      "Talc"
+     ],
+     [
+      "Quartz",
+      3,
+      [],
+      "Quartz"
+     ],
+     [
+      "Gypsum",
+      6,
+      [],
+      "Gypsum"
+     ],
+     [
+      "Calcite",
+      6,
+      [],
+      "Calcite"
+     ],
+     [
+      "Fluorite",
+      6,
+      [],
+      "Fluorite"
+     ],
+     [
+      "Topaz",
+      6,
+      [],
+      "Topaz"
+     ],
+     [
+      "Corundum",
+      10,
+      [
+       "ruby",
+       "sapphire"
+      ],
+      "Corundum"
+     ],
+     [
+      "Apatite",
+      10,
+      [],
+      "Apatite"
+     ],
+     [
+      "Orthoclase",
+      20,
+      [
+       "orthoclase feldspar",
+       "feldspar"
+      ],
+      "Orthoclase"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -4205,6 +5321,200 @@
       "Circadian rhythm sleep disorder"
      ]
     ]
+   },
+   {
+    "q": "Name a force on the Beaufort wind scale",
+    "note": "Thirteen steps, force 0 to force 12, each defined by what the wind does to the sea and the land.",
+    "a": [
+     [
+      "Hurricane",
+      1,
+      [
+       "hurricane force",
+       "force 12"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Gale",
+      1,
+      [
+       "force 8"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Calm",
+      3,
+      [
+       "force 0"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Storm",
+      3,
+      [
+       "force 10"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Breeze",
+      3,
+      [
+       "moderate breeze"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Strong breeze",
+      6,
+      [
+       "force 6"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Light air",
+      6,
+      [
+       "force 1"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Fresh breeze",
+      6,
+      [
+       "force 5"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Near gale",
+      10,
+      [
+       "force 7",
+       "moderate gale"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Strong gale",
+      10,
+      [
+       "force 9"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Light breeze",
+      10,
+      [
+       "force 2"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Gentle breeze",
+      10,
+      [
+       "force 3"
+      ],
+      "Beaufort scale"
+     ],
+     [
+      "Violent storm",
+      20,
+      [
+       "force 11"
+      ],
+      "Beaufort scale"
+     ]
+    ]
+   },
+   {
+    "q": "Name a constellation of the zodiac",
+    "note": "The twelve zodiac constellations of the classical tradition. A thirteenth, Ophiuchus, sits on the ecliptic but never got a sign.",
+    "a": [
+     [
+      "Leo",
+      1,
+      [],
+      "Leo (constellation)"
+     ],
+     [
+      "Scorpio",
+      1,
+      [
+       "scorpius"
+      ],
+      "Scorpius"
+     ],
+     [
+      "Taurus",
+      1,
+      [],
+      "Taurus (constellation)"
+     ],
+     [
+      "Gemini",
+      3,
+      [],
+      "Gemini (constellation)"
+     ],
+     [
+      "Aries",
+      3,
+      [],
+      "Aries (constellation)"
+     ],
+     [
+      "Cancer",
+      3,
+      [],
+      "Cancer (constellation)"
+     ],
+     [
+      "Virgo",
+      3,
+      [],
+      "Virgo (constellation)"
+     ],
+     [
+      "Pisces",
+      6,
+      [],
+      "Pisces (constellation)"
+     ],
+     [
+      "Libra",
+      6,
+      [],
+      "Libra (constellation)"
+     ],
+     [
+      "Aquarius",
+      6,
+      [],
+      "Aquarius (constellation)"
+     ],
+     [
+      "Sagittarius",
+      10,
+      [],
+      "Sagittarius (constellation)"
+     ],
+     [
+      "Capricorn",
+      20,
+      [
+       "capricornus"
+      ],
+      "Capricornus"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -4592,6 +5902,144 @@
       20,
       [],
       "WHO Regional Office for Africa"
+     ]
+    ]
+   },
+   {
+    "q": "Name a Couinaud segment of the liver",
+    "note": "Couinaud divided the liver into eight segments, each with its own blood supply and bile drainage, which is what makes modern liver surgery possible. They are numbered with Roman numerals I to VIII.",
+    "a": [
+     [
+      "Segment IV",
+      3,
+      [
+       "segment 4",
+       "quadrate lobe",
+       "4a",
+       "4b"
+      ],
+      "Couinaud classification"
+     ],
+     [
+      "Segment I",
+      3,
+      [
+       "segment 1",
+       "caudate lobe"
+      ],
+      "Couinaud classification"
+     ],
+     [
+      "Segment VIII",
+      6,
+      [
+       "segment 8"
+      ],
+      "Couinaud classification"
+     ],
+     [
+      "Segment VII",
+      6,
+      [
+       "segment 7"
+      ],
+      "Couinaud classification"
+     ],
+     [
+      "Segment II",
+      6,
+      [
+       "segment 2"
+      ],
+      "Couinaud classification"
+     ],
+     [
+      "Segment V",
+      10,
+      [
+       "segment 5"
+      ],
+      "Couinaud classification"
+     ],
+     [
+      "Segment VI",
+      10,
+      [
+       "segment 6"
+      ],
+      "Couinaud classification"
+     ],
+     [
+      "Segment III",
+      20,
+      [
+       "segment 3"
+      ],
+      "Couinaud classification"
+     ]
+    ]
+   },
+   {
+    "q": "Name one of the Seven Wonders of the Ancient World",
+    "note": "The classical list compiled by Greek writers. Only the Great Pyramid of Giza still stands.",
+    "a": [
+     [
+      "Great Pyramid of Giza",
+      1,
+      [
+       "pyramid of giza",
+       "great pyramid"
+      ],
+      "Great Pyramid of Giza"
+     ],
+     [
+      "Hanging Gardens of Babylon",
+      1,
+      [
+       "hanging gardens"
+      ],
+      "Hanging Gardens of Babylon"
+     ],
+     [
+      "Colossus of Rhodes",
+      3,
+      [
+       "colossus"
+      ],
+      "Colossus of Rhodes"
+     ],
+     [
+      "Lighthouse of Alexandria",
+      6,
+      [
+       "pharos of alexandria",
+       "pharos"
+      ],
+      "Lighthouse of Alexandria"
+     ],
+     [
+      "Statue of Zeus at Olympia",
+      6,
+      [
+       "statue of zeus"
+      ],
+      "Statue of Zeus at Olympia"
+     ],
+     [
+      "Temple of Artemis at Ephesus",
+      10,
+      [
+       "temple of artemis"
+      ],
+      "Temple of Artemis"
+     ],
+     [
+      "Mausoleum at Halicarnassus",
+      20,
+      [
+       "mausoleum of mausolus"
+      ],
+      "Mausoleum at Halicarnassus"
      ]
     ]
    }
@@ -5042,6 +6490,133 @@
      ]
     ],
     "src": "Wikipedia, Composition of the human body (70 kg adult)"
+   },
+   {
+    "q": "Name a fontanelle on a newborn's skull",
+    "note": "Six soft spots where the skull bones have not yet met. The anterior one is the last to close, usually between 9 and 18 months.",
+    "a": [
+     [
+      "Anterior fontanelle",
+      1,
+      [
+       "bregma",
+       "soft spot"
+      ],
+      "Fontanelle"
+     ],
+     [
+      "Posterior fontanelle",
+      3,
+      [
+       "lambda"
+      ],
+      "Fontanelle"
+     ],
+     [
+      "Right sphenoidal fontanelle",
+      10,
+      [
+       "sphenoidal fontanelle",
+       "anterolateral fontanelle",
+       "pterion"
+      ],
+      "Fontanelle"
+     ],
+     [
+      "Left sphenoidal fontanelle",
+      10,
+      [],
+      "Fontanelle"
+     ],
+     [
+      "Right mastoid fontanelle",
+      10,
+      [
+       "mastoid fontanelle",
+       "posterolateral fontanelle",
+       "asterion"
+      ],
+      "Fontanelle"
+     ],
+     [
+      "Left mastoid fontanelle",
+      20,
+      [],
+      "Fontanelle"
+     ]
+    ]
+   },
+   {
+    "q": "Name a member state of ASEAN",
+    "note": "The Association of Southeast Asian Nations has ten members. Timor-Leste has been accepted in principle but has not yet formally joined.",
+    "a": [
+     [
+      "Thailand",
+      1,
+      [],
+      "Thailand"
+     ],
+     [
+      "Indonesia",
+      1,
+      [],
+      "Indonesia"
+     ],
+     [
+      "Singapore",
+      1,
+      [],
+      "Singapore"
+     ],
+     [
+      "Vietnam",
+      1,
+      [],
+      "Vietnam"
+     ],
+     [
+      "Malaysia",
+      3,
+      [],
+      "Malaysia"
+     ],
+     [
+      "Philippines",
+      3,
+      [],
+      "Philippines"
+     ],
+     [
+      "Cambodia",
+      6,
+      [],
+      "Cambodia"
+     ],
+     [
+      "Myanmar",
+      6,
+      [
+       "burma"
+      ],
+      "Myanmar"
+     ],
+     [
+      "Laos",
+      10,
+      [
+       "lao pdr"
+      ],
+      "Laos"
+     ],
+     [
+      "Brunei",
+      20,
+      [
+       "brunei darussalam"
+      ],
+      "Brunei"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -5490,6 +7065,171 @@
      ]
     ],
     "src": "NCD-RisC, Lancet 2020 (2019 estimates)"
+   },
+   {
+    "q": "Name an independent country in the Caribbean",
+    "note": "Thirteen sovereign island states sit in the Caribbean. Puerto Rico, Martinique and the Cayman Islands are territories, not independent countries.",
+    "a": [
+     [
+      "Cuba",
+      1,
+      [],
+      "Cuba"
+     ],
+     [
+      "Jamaica",
+      1,
+      [],
+      "Jamaica"
+     ],
+     [
+      "Haiti",
+      1,
+      [],
+      "Haiti"
+     ],
+     [
+      "Dominican Republic",
+      3,
+      [],
+      "Dominican Republic"
+     ],
+     [
+      "Barbados",
+      3,
+      [],
+      "Barbados"
+     ],
+     [
+      "Bahamas",
+      3,
+      [
+       "the bahamas"
+      ],
+      "The Bahamas"
+     ],
+     [
+      "Trinidad and Tobago",
+      3,
+      [
+       "trinidad"
+      ],
+      "Trinidad and Tobago"
+     ],
+     [
+      "Saint Lucia",
+      6,
+      [
+       "st lucia"
+      ],
+      "Saint Lucia"
+     ],
+     [
+      "Grenada",
+      6,
+      [],
+      "Grenada"
+     ],
+     [
+      "Antigua and Barbuda",
+      6,
+      [
+       "antigua"
+      ],
+      "Antigua and Barbuda"
+     ],
+     [
+      "Dominica",
+      10,
+      [],
+      "Dominica"
+     ],
+     [
+      "Saint Vincent and the Grenadines",
+      10,
+      [
+       "st vincent"
+      ],
+      "Saint Vincent and the Grenadines"
+     ],
+     [
+      "Saint Kitts and Nevis",
+      20,
+      [
+       "st kitts"
+      ],
+      "Saint Kitts and Nevis"
+     ]
+    ]
+   },
+   {
+    "q": "Name a layer of the skin",
+    "note": "Five layers of epidermis (four in thin skin, which has no stratum lucidum), then the dermis and the fat layer beneath it.",
+    "a": [
+     [
+      "Dermis",
+      1,
+      [],
+      "Dermis"
+     ],
+     [
+      "Epidermis",
+      1,
+      [],
+      "Epidermis"
+     ],
+     [
+      "Stratum corneum",
+      3,
+      [
+       "horny layer"
+      ],
+      "Stratum corneum"
+     ],
+     [
+      "Hypodermis",
+      6,
+      [
+       "subcutis",
+       "subcutaneous fat",
+       "superficial fascia"
+      ],
+      "Subcutaneous tissue"
+     ],
+     [
+      "Stratum basale",
+      6,
+      [
+       "basal layer",
+       "stratum germinativum"
+      ],
+      "Stratum basale"
+     ],
+     [
+      "Stratum spinosum",
+      10,
+      [
+       "prickle cell layer"
+      ],
+      "Stratum spinosum"
+     ],
+     [
+      "Stratum granulosum",
+      10,
+      [
+       "granular layer"
+      ],
+      "Stratum granulosum"
+     ],
+     [
+      "Stratum lucidum",
+      20,
+      [
+       "clear layer"
+      ],
+      "Stratum lucidum"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -6645,6 +8385,124 @@
       "São Tomé and Príncipe"
      ]
     ]
+   },
+   {
+    "q": "Name a cardinal movement of labour",
+    "note": "The seven movements a baby makes through the birth canal, in order, as taught in obstetrics.",
+    "a": [
+     [
+      "Descent",
+      1,
+      [],
+      "Childbirth"
+     ],
+     [
+      "Flexion",
+      3,
+      [],
+      "Childbirth"
+     ],
+     [
+      "Engagement",
+      3,
+      [],
+      "Childbirth"
+     ],
+     [
+      "Extension",
+      6,
+      [],
+      "Childbirth"
+     ],
+     [
+      "Expulsion",
+      6,
+      [],
+      "Childbirth"
+     ],
+     [
+      "Internal rotation",
+      10,
+      [],
+      "Childbirth"
+     ],
+     [
+      "External rotation",
+      20,
+      [
+       "restitution"
+      ],
+      "Childbirth"
+     ]
+    ]
+   },
+   {
+    "q": "Name a tropical cyclone basin",
+    "note": "Meteorologists divide the world's cyclone activity into seven basins. The same storm is called a hurricane, a typhoon or a cyclone depending on which one it forms in.",
+    "a": [
+     [
+      "North Atlantic",
+      1,
+      [
+       "atlantic",
+       "north atlantic basin"
+      ],
+      "Tropical cyclone basins"
+     ],
+     [
+      "Western Pacific",
+      3,
+      [
+       "northwest pacific",
+       "west pacific",
+       "western north pacific"
+      ],
+      "Tropical cyclone basins"
+     ],
+     [
+      "Eastern Pacific",
+      6,
+      [
+       "northeast pacific",
+       "east pacific"
+      ],
+      "Tropical cyclone basins"
+     ],
+     [
+      "North Indian Ocean",
+      6,
+      [
+       "north indian"
+      ],
+      "Tropical cyclone basins"
+     ],
+     [
+      "South-West Indian Ocean",
+      10,
+      [
+       "southwest indian ocean",
+       "south west indian"
+      ],
+      "Tropical cyclone basins"
+     ],
+     [
+      "Australian region",
+      10,
+      [
+       "australia",
+       "south east indian"
+      ],
+      "Tropical cyclone basins"
+     ],
+     [
+      "South Pacific",
+      20,
+      [
+       "south pacific basin"
+      ],
+      "Tropical cyclone basins"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -6963,6 +8821,111 @@
      ]
     ],
     "src": "UNESCO Index Translationum"
+   },
+   {
+    "q": "Name an intrinsic muscle of the larynx",
+    "note": "The muscles inside the larynx that move the vocal cords. All but one are supplied by the recurrent laryngeal nerve.",
+    "a": [
+     [
+      "Cricothyroid",
+      3,
+      [],
+      "Cricothyroid muscle"
+     ],
+     [
+      "Posterior cricoarytenoid",
+      3,
+      [
+       "pca"
+      ],
+      "Posterior cricoarytenoid muscle"
+     ],
+     [
+      "Thyroarytenoid",
+      6,
+      [
+       "vocalis"
+      ],
+      "Thyroarytenoid muscle"
+     ],
+     [
+      "Lateral cricoarytenoid",
+      6,
+      [],
+      "Lateral cricoarytenoid muscle"
+     ],
+     [
+      "Transverse arytenoid",
+      10,
+      [
+       "interarytenoid",
+       "arytenoid"
+      ],
+      "Arytenoid muscle"
+     ],
+     [
+      "Oblique arytenoid",
+      20,
+      [],
+      "Arytenoid muscle"
+     ]
+    ]
+   },
+   {
+    "q": "Name one of the New7Wonders of the World",
+    "note": "The seven chosen by global public vote in 2007, with the Great Pyramid of Giza given honorary status outside the vote.",
+    "a": [
+     [
+      "Great Wall of China",
+      1,
+      [
+       "great wall"
+      ],
+      "Great Wall of China"
+     ],
+     [
+      "Taj Mahal",
+      1,
+      [],
+      "Taj Mahal"
+     ],
+     [
+      "Machu Picchu",
+      3,
+      [],
+      "Machu Picchu"
+     ],
+     [
+      "Colosseum",
+      3,
+      [
+       "roman colosseum"
+      ],
+      "Colosseum"
+     ],
+     [
+      "Christ the Redeemer",
+      6,
+      [
+       "christ the redeemer statue"
+      ],
+      "Christ the Redeemer"
+     ],
+     [
+      "Petra",
+      10,
+      [],
+      "Petra"
+     ],
+     [
+      "Chichen Itza",
+      20,
+      [
+       "chichén itzá"
+      ],
+      "Chichen Itza"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -7367,6 +9330,182 @@
      ]
     ],
     "src": "Kirin Holdings, Global Beer Consumption by Country 2024"
+   },
+   {
+    "q": "Name one of the twelve labours of Hercules",
+    "note": "The twelve tasks set for Heracles, as listed by the Greek writer Apollodorus.",
+    "a": [
+     [
+      "Slay the Nemean lion",
+      1,
+      [
+       "nemean lion",
+       "lion"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Slay the Lernaean Hydra",
+      1,
+      [
+       "hydra",
+       "lernaean hydra"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Clean the Augean stables",
+      3,
+      [
+       "augean stables",
+       "stables"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Capture the Cretan Bull",
+      6,
+      [
+       "cretan bull"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Capture Cerberus",
+      6,
+      [
+       "cerberus"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Capture the Erymanthian Boar",
+      6,
+      [
+       "erymanthian boar",
+       "boar"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Capture the Ceryneian Hind",
+      10,
+      [
+       "ceryneian hind",
+       "golden hind"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Slay the Stymphalian birds",
+      10,
+      [
+       "stymphalian birds"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Steal the girdle of Hippolyta",
+      10,
+      [
+       "girdle of hippolyta",
+       "belt of hippolyta"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Steal the apples of the Hesperides",
+      10,
+      [
+       "apples of the hesperides",
+       "golden apples"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Steal the mares of Diomedes",
+      10,
+      [
+       "mares of diomedes"
+      ],
+      "Labours of Hercules"
+     ],
+     [
+      "Steal the cattle of Geryon",
+      20,
+      [
+       "cattle of geryon",
+       "geryon"
+      ],
+      "Labours of Hercules"
+     ]
+    ]
+   },
+   {
+    "q": "Name a country that has hosted the Summer Olympic Games since 2000",
+    "note": "Seven Games from Sydney 2000 to Paris 2024, in seven different countries.",
+    "a": [
+     [
+      "Australia",
+      1,
+      [
+       "sydney"
+      ],
+      "2000 Summer Olympics"
+     ],
+     [
+      "United Kingdom",
+      1,
+      [
+       "uk",
+       "britain",
+       "london",
+       "great britain"
+      ],
+      "2012 Summer Olympics"
+     ],
+     [
+      "Japan",
+      3,
+      [
+       "tokyo"
+      ],
+      "2020 Summer Olympics"
+     ],
+     [
+      "France",
+      3,
+      [
+       "paris"
+      ],
+      "2024 Summer Olympics"
+     ],
+     [
+      "China",
+      3,
+      [
+       "beijing"
+      ],
+      "2008 Summer Olympics"
+     ],
+     [
+      "Brazil",
+      6,
+      [
+       "rio",
+       "rio de janeiro"
+      ],
+      "2016 Summer Olympics"
+     ],
+     [
+      "Greece",
+      20,
+      [
+       "athens"
+      ],
+      "2004 Summer Olympics"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -7968,6 +10107,132 @@
      ]
     ],
     "src": "World Bank, R&D expenditure (% of GDP), 2023"
+   },
+   {
+    "q": "Name a ligament that holds the uterus in place",
+    "note": "The uterus is slung in the pelvis by several ligaments. Only some of them do real mechanical work; the round ligament is the one that stretches painfully in pregnancy.",
+    "a": [
+     [
+      "Round ligament",
+      1,
+      [
+       "round ligament of the uterus"
+      ],
+      "Round ligament of uterus"
+     ],
+     [
+      "Broad ligament",
+      3,
+      [],
+      "Broad ligament of the uterus"
+     ],
+     [
+      "Ovarian ligament",
+      6,
+      [
+       "ligament of the ovary"
+      ],
+      "Ovarian ligament"
+     ],
+     [
+      "Uterosacral ligament",
+      6,
+      [],
+      "Uterosacral ligament"
+     ],
+     [
+      "Suspensory ligament of the ovary",
+      10,
+      [
+       "infundibulopelvic ligament",
+       "ip ligament"
+      ],
+      "Suspensory ligament of the ovary"
+     ],
+     [
+      "Cardinal ligament",
+      20,
+      [
+       "transverse cervical ligament",
+       "mackenrodt's ligament"
+      ],
+      "Cardinal ligament"
+     ]
+    ]
+   },
+   {
+    "q": "Name a nerve that comes off the brachial plexus",
+    "note": "The plexus runs from the C5 to T1 roots to five terminal branches, with several named branches leaving along the way.",
+    "a": [
+     [
+      "Median nerve",
+      1,
+      [],
+      "Median nerve"
+     ],
+     [
+      "Ulnar nerve",
+      1,
+      [],
+      "Ulnar nerve"
+     ],
+     [
+      "Radial nerve",
+      1,
+      [],
+      "Radial nerve"
+     ],
+     [
+      "Axillary nerve",
+      3,
+      [
+       "circumflex nerve"
+      ],
+      "Axillary nerve"
+     ],
+     [
+      "Musculocutaneous nerve",
+      6,
+      [],
+      "Musculocutaneous nerve"
+     ],
+     [
+      "Long thoracic nerve",
+      6,
+      [
+       "nerve to serratus anterior"
+      ],
+      "Long thoracic nerve"
+     ],
+     [
+      "Suprascapular nerve",
+      10,
+      [],
+      "Suprascapular nerve"
+     ],
+     [
+      "Thoracodorsal nerve",
+      10,
+      [
+       "nerve to latissimus dorsi"
+      ],
+      "Thoracodorsal nerve"
+     ],
+     [
+      "Medial pectoral nerve",
+      10,
+      [
+       "pectoral nerve"
+      ],
+      "Medial pectoral nerve"
+     ],
+     [
+      "Dorsal scapular nerve",
+      20,
+      [],
+      "Dorsal scapular nerve"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -8458,6 +10723,108 @@
       "Derek Shepherd"
      ]
     ]
+   },
+   {
+    "q": "Name a chess piece",
+    "note": "Six kinds of piece on each side of a chessboard.",
+    "a": [
+     [
+      "Queen",
+      1,
+      [],
+      "Queen (chess)"
+     ],
+     [
+      "King",
+      1,
+      [],
+      "King (chess)"
+     ],
+     [
+      "Pawn",
+      1,
+      [],
+      "Pawn (chess)"
+     ],
+     [
+      "Knight",
+      3,
+      [
+       "horse"
+      ],
+      "Knight (chess)"
+     ],
+     [
+      "Rook",
+      6,
+      [
+       "castle"
+      ],
+      "Rook (chess)"
+     ],
+     [
+      "Bishop",
+      20,
+      [],
+      "Bishop (chess)"
+     ]
+    ]
+   },
+   {
+    "q": "Name a type of joint in the human body",
+    "note": "The synovial joints, grouped by the shape of the surfaces and the movement they allow.",
+    "a": [
+     [
+      "Ball and socket joint",
+      1,
+      [
+       "ball and socket"
+      ],
+      "Ball-and-socket joint"
+     ],
+     [
+      "Hinge joint",
+      1,
+      [
+       "hinge"
+      ],
+      "Hinge joint"
+     ],
+     [
+      "Pivot joint",
+      3,
+      [
+       "pivot"
+      ],
+      "Pivot joint"
+     ],
+     [
+      "Saddle joint",
+      6,
+      [
+       "saddle"
+      ],
+      "Saddle joint"
+     ],
+     [
+      "Gliding joint",
+      10,
+      [
+       "plane joint",
+       "planar joint"
+      ],
+      "Plane joint"
+     ],
+     [
+      "Condyloid joint",
+      20,
+      [
+       "ellipsoid joint",
+       "condylar joint"
+      ],
+      "Condyloid joint"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -8890,6 +11257,104 @@
        "Bruch membrane"
       ],
       "Bruch's membrane"
+     ]
+    ]
+   },
+   {
+    "q": "Name a continent",
+    "note": "The seven-continent model used in most English-speaking countries. Some other traditions count six, or five.",
+    "a": [
+     [
+      "Africa",
+      1,
+      [],
+      "Africa"
+     ],
+     [
+      "Asia",
+      1,
+      [],
+      "Asia"
+     ],
+     [
+      "Europe",
+      1,
+      [],
+      "Europe"
+     ],
+     [
+      "Australia",
+      3,
+      [
+       "oceania"
+      ],
+      "Australia (continent)"
+     ],
+     [
+      "North America",
+      3,
+      [],
+      "North America"
+     ],
+     [
+      "South America",
+      6,
+      [],
+      "South America"
+     ],
+     [
+      "Antarctica",
+      20,
+      [],
+      "Antarctica"
+     ]
+    ]
+   },
+   {
+    "q": "Name a noble gas",
+    "note": "Group 18 of the periodic table: six stable gases plus radioactive oganesson, which has only ever been made a few atoms at a time.",
+    "a": [
+     [
+      "Helium",
+      1,
+      [],
+      "Helium"
+     ],
+     [
+      "Neon",
+      1,
+      [],
+      "Neon"
+     ],
+     [
+      "Argon",
+      3,
+      [],
+      "Argon"
+     ],
+     [
+      "Xenon",
+      6,
+      [],
+      "Xenon"
+     ],
+     [
+      "Radon",
+      6,
+      [],
+      "Radon"
+     ],
+     [
+      "Krypton",
+      10,
+      [],
+      "Krypton"
+     ],
+     [
+      "Oganesson",
+      20,
+      [],
+      "Oganesson"
      ]
     ]
    }
@@ -9979,6 +12444,156 @@
       "Bulboid corpuscle"
      ]
     ]
+   },
+   {
+    "q": "Name a phase of the menstrual cycle",
+    "note": "The cycle is described two ways at once: by what the ovary is doing (follicular, ovulation, luteal) and by what the lining of the uterus is doing (menstrual, proliferative, secretory).",
+    "a": [
+     [
+      "Ovulation",
+      1,
+      [
+       "ovulatory phase"
+      ],
+      "Menstrual cycle"
+     ],
+     [
+      "Menstruation",
+      1,
+      [
+       "menstrual phase",
+       "period",
+       "menses"
+      ],
+      "Menstruation"
+     ],
+     [
+      "Luteal phase",
+      3,
+      [],
+      "Luteal phase"
+     ],
+     [
+      "Follicular phase",
+      3,
+      [],
+      "Follicular phase"
+     ],
+     [
+      "Proliferative phase",
+      10,
+      [],
+      "Menstrual cycle"
+     ],
+     [
+      "Secretory phase",
+      20,
+      [],
+      "Menstrual cycle"
+     ]
+    ]
+   },
+   {
+    "q": "Name a birthstone of the calendar months",
+    "note": "The modern birthstone list, one gem for each month, standardised by the American jewellery trade in 1912 and tweaked since.",
+    "a": [
+     [
+      "Diamond",
+      1,
+      [
+       "april"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Ruby",
+      1,
+      [
+       "july"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Emerald",
+      1,
+      [
+       "may"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Sapphire",
+      3,
+      [
+       "september"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Opal",
+      3,
+      [
+       "october"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Pearl",
+      3,
+      [
+       "june"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Amethyst",
+      6,
+      [
+       "february"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Garnet",
+      6,
+      [
+       "january"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Topaz",
+      6,
+      [
+       "november"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Turquoise",
+      10,
+      [
+       "december"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Peridot",
+      10,
+      [
+       "august"
+      ],
+      "Birthstone"
+     ],
+     [
+      "Aquamarine",
+      20,
+      [
+       "march"
+      ],
+      "Birthstone"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -10464,6 +13079,139 @@
       "Infective endocarditis"
      ]
     ]
+   },
+   {
+    "q": "Name a dural venous sinus of the skull",
+    "note": "Blood leaving the brain drains through channels in the dura, not through ordinary veins, before reaching the internal jugular vein.",
+    "a": [
+     [
+      "Superior sagittal sinus",
+      1,
+      [
+       "sagittal sinus"
+      ],
+      "Superior sagittal sinus"
+     ],
+     [
+      "Cavernous sinus",
+      3,
+      [],
+      "Cavernous sinus"
+     ],
+     [
+      "Transverse sinus",
+      3,
+      [],
+      "Transverse sinus"
+     ],
+     [
+      "Sigmoid sinus",
+      6,
+      [],
+      "Sigmoid sinus"
+     ],
+     [
+      "Straight sinus",
+      6,
+      [],
+      "Straight sinus"
+     ],
+     [
+      "Inferior sagittal sinus",
+      6,
+      [],
+      "Inferior sagittal sinus"
+     ],
+     [
+      "Confluence of sinuses",
+      10,
+      [
+       "torcular herophili",
+       "torcula"
+      ],
+      "Confluence of sinuses"
+     ],
+     [
+      "Superior petrosal sinus",
+      10,
+      [],
+      "Superior petrosal sinus"
+     ],
+     [
+      "Occipital sinus",
+      10,
+      [],
+      "Occipital sinus"
+     ],
+     [
+      "Inferior petrosal sinus",
+      20,
+      [],
+      "Inferior petrosal sinus"
+     ]
+    ]
+   },
+   {
+    "q": "Name a member of BRICS",
+    "note": "The group began as Brazil, Russia, India and China, added South Africa in 2010, and expanded again from 2024.",
+    "a": [
+     [
+      "Brazil",
+      1,
+      [],
+      "BRICS"
+     ],
+     [
+      "Russia",
+      1,
+      [],
+      "BRICS"
+     ],
+     [
+      "India",
+      1,
+      [],
+      "BRICS"
+     ],
+     [
+      "China",
+      1,
+      [],
+      "BRICS"
+     ],
+     [
+      "South Africa",
+      3,
+      [],
+      "BRICS"
+     ],
+     [
+      "Egypt",
+      6,
+      [],
+      "BRICS"
+     ],
+     [
+      "Iran",
+      6,
+      [],
+      "BRICS"
+     ],
+     [
+      "Ethiopia",
+      10,
+      [],
+      "BRICS"
+     ],
+     [
+      "United Arab Emirates",
+      20,
+      [
+       "uae"
+      ],
+      "BRICS"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -10866,6 +13614,107 @@
      ]
     ],
     "src": "WEF Global Gender Gap Report 2025"
+   },
+   {
+    "q": "Name a type of necrosis",
+    "note": "Pathologists name necrosis by how the dead tissue looks down the microscope, and each pattern points to a different cause.",
+    "a": [
+     [
+      "Coagulative necrosis",
+      1,
+      [
+       "coagulative"
+      ],
+      "Necrosis"
+     ],
+     [
+      "Caseous necrosis",
+      3,
+      [
+       "caseous",
+       "cheesy necrosis"
+      ],
+      "Caseous necrosis"
+     ],
+     [
+      "Liquefactive necrosis",
+      3,
+      [
+       "liquefactive",
+       "colliquative"
+      ],
+      "Liquefactive necrosis"
+     ],
+     [
+      "Gangrenous necrosis",
+      6,
+      [
+       "gangrene",
+       "gangrenous"
+      ],
+      "Gangrene"
+     ],
+     [
+      "Fat necrosis",
+      6,
+      [
+       "fat"
+      ],
+      "Fat necrosis"
+     ],
+     [
+      "Fibrinoid necrosis",
+      20,
+      [
+       "fibrinoid"
+      ],
+      "Fibrinoid necrosis"
+     ]
+    ]
+   },
+   {
+    "q": "Name an official language of the United Nations",
+    "note": "Six official languages, set in 1946 apart from Arabic, which was added in 1973.",
+    "a": [
+     [
+      "English",
+      1,
+      [],
+      "Official languages of the United Nations"
+     ],
+     [
+      "French",
+      1,
+      [],
+      "Official languages of the United Nations"
+     ],
+     [
+      "Spanish",
+      1,
+      [],
+      "Official languages of the United Nations"
+     ],
+     [
+      "Chinese",
+      3,
+      [
+       "mandarin"
+      ],
+      "Official languages of the United Nations"
+     ],
+     [
+      "Russian",
+      6,
+      [],
+      "Official languages of the United Nations"
+     ],
+     [
+      "Arabic",
+      20,
+      [],
+      "Official languages of the United Nations"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -11346,6 +14195,129 @@
       "Ehlers–Danlos syndrome"
      ]
     ]
+   },
+   {
+    "q": "Name a named coronary artery or one of its main branches",
+    "note": "Two coronary arteries leave the aorta, and the named branches off them are what interventional cardiologists talk about all day.",
+    "a": [
+     [
+      "Left anterior descending artery",
+      1,
+      [
+       "lad",
+       "anterior interventricular artery"
+      ],
+      "Left anterior descending artery"
+     ],
+     [
+      "Right coronary artery",
+      1,
+      [
+       "rca"
+      ],
+      "Right coronary artery"
+     ],
+     [
+      "Left circumflex artery",
+      3,
+      [
+       "circumflex",
+       "lcx"
+      ],
+      "Left circumflex artery"
+     ],
+     [
+      "Left main coronary artery",
+      6,
+      [
+       "left main",
+       "lmca",
+       "left coronary artery"
+      ],
+      "Left coronary artery"
+     ],
+     [
+      "Posterior descending artery",
+      6,
+      [
+       "pda",
+       "posterior interventricular artery"
+      ],
+      "Posterior interventricular artery"
+     ],
+     [
+      "Obtuse marginal branch",
+      10,
+      [
+       "obtuse marginal",
+       "om"
+      ],
+      "Left circumflex artery"
+     ],
+     [
+      "Diagonal branch",
+      10,
+      [
+       "diagonal"
+      ],
+      "Left anterior descending artery"
+     ],
+     [
+      "Sinoatrial nodal artery",
+      20,
+      [
+       "sa nodal artery",
+       "sinus node artery"
+      ],
+      "Right coronary artery"
+     ]
+    ]
+   },
+   {
+    "q": "Name a structure of the basal ganglia",
+    "note": "The deep grey matter nuclei that tune movement. Damage here causes the slowness of Parkinson's or the involuntary movements of Huntington's.",
+    "a": [
+     [
+      "Substantia nigra",
+      1,
+      [],
+      "Substantia nigra"
+     ],
+     [
+      "Caudate nucleus",
+      3,
+      [
+       "caudate"
+      ],
+      "Caudate nucleus"
+     ],
+     [
+      "Putamen",
+      3,
+      [],
+      "Putamen"
+     ],
+     [
+      "Globus pallidus",
+      6,
+      [
+       "pallidum"
+      ],
+      "Globus pallidus"
+     ],
+     [
+      "Subthalamic nucleus",
+      10,
+      [],
+      "Subthalamic nucleus"
+     ],
+     [
+      "Nucleus accumbens",
+      20,
+      [],
+      "Nucleus accumbens"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -11700,6 +14672,119 @@
        "His"
       ],
       "Histidine"
+     ]
+    ]
+   },
+   {
+    "q": "Name a species of bear",
+    "note": "Eight living species of bear. The giant panda eats almost nothing but bamboo, but it is a bear all the same.",
+    "a": [
+     [
+      "Polar bear",
+      1,
+      [],
+      "Polar bear"
+     ],
+     [
+      "Brown bear",
+      1,
+      [
+       "grizzly bear",
+       "grizzly"
+      ],
+      "Brown bear"
+     ],
+     [
+      "Giant panda",
+      1,
+      [
+       "panda"
+      ],
+      "Giant panda"
+     ],
+     [
+      "American black bear",
+      3,
+      [
+       "black bear"
+      ],
+      "American black bear"
+     ],
+     [
+      "Asian black bear",
+      6,
+      [
+       "moon bear"
+      ],
+      "Asian black bear"
+     ],
+     [
+      "Sun bear",
+      6,
+      [],
+      "Sun bear"
+     ],
+     [
+      "Sloth bear",
+      10,
+      [],
+      "Sloth bear"
+     ],
+     [
+      "Spectacled bear",
+      20,
+      [
+       "andean bear"
+      ],
+      "Spectacled bear"
+     ]
+    ]
+   },
+   {
+    "q": "Name a category of the Nobel Prize",
+    "note": "Five prizes in Alfred Nobel's will, plus the economics prize added by Sweden's central bank in 1968.",
+    "a": [
+     [
+      "Peace",
+      1,
+      [
+       "nobel peace prize"
+      ],
+      "Nobel Peace Prize"
+     ],
+     [
+      "Physiology or Medicine",
+      1,
+      [
+       "medicine"
+      ],
+      "Nobel Prize in Physiology or Medicine"
+     ],
+     [
+      "Literature",
+      3,
+      [],
+      "Nobel Prize in Literature"
+     ],
+     [
+      "Physics",
+      3,
+      [],
+      "Nobel Prize in Physics"
+     ],
+     [
+      "Chemistry",
+      6,
+      [],
+      "Nobel Prize in Chemistry"
+     ],
+     [
+      "Economic Sciences",
+      20,
+      [
+       "economics"
+      ],
+      "Nobel Memorial Prize in Economic Sciences"
      ]
     ]
    }
@@ -12113,6 +15198,102 @@
        "Air sacs"
       ],
       "Pulmonary alveolus"
+     ]
+    ]
+   },
+   {
+    "q": "Name a mosquito genus that spreads disease to people",
+    "note": "Only a handful of the 3,500 mosquito species matter medically, and they sort into a few genera. Aedes is the daytime biter behind dengue; Anopheles carries malaria at night.",
+    "a": [
+     [
+      "Anopheles",
+      1,
+      [],
+      "Anopheles"
+     ],
+     [
+      "Aedes",
+      1,
+      [],
+      "Aedes"
+     ],
+     [
+      "Culex",
+      3,
+      [],
+      "Culex"
+     ],
+     [
+      "Mansonia",
+      10,
+      [],
+      "Mansonia"
+     ],
+     [
+      "Haemagogus",
+      10,
+      [],
+      "Haemagogus"
+     ],
+     [
+      "Psorophora",
+      10,
+      [],
+      "Psorophora"
+     ],
+     [
+      "Sabethes",
+      20,
+      [],
+      "Sabethes"
+     ]
+    ]
+   },
+   {
+    "q": "Name a country in Central America",
+    "note": "Seven countries make up the land bridge between Mexico and Colombia.",
+    "a": [
+     [
+      "Costa Rica",
+      1,
+      [],
+      "Costa Rica"
+     ],
+     [
+      "Panama",
+      1,
+      [],
+      "Panama"
+     ],
+     [
+      "Guatemala",
+      3,
+      [],
+      "Guatemala"
+     ],
+     [
+      "Honduras",
+      3,
+      [],
+      "Honduras"
+     ],
+     [
+      "Nicaragua",
+      6,
+      [],
+      "Nicaragua"
+     ],
+     [
+      "El Salvador",
+      10,
+      [],
+      "El Salvador"
+     ],
+     [
+      "Belize",
+      20,
+      [],
+      "Belize"
      ]
     ]
    }
@@ -13291,6 +16472,119 @@
       "Sudan"
      ]
     ]
+   },
+   {
+    "q": "Name a glial cell of the nervous system",
+    "note": "The supporting cells of the nervous system, which outnumber neurons. Four types sit in the brain and spinal cord; two more are out in the peripheral nerves.",
+    "a": [
+     [
+      "Astrocyte",
+      1,
+      [],
+      "Astrocyte"
+     ],
+     [
+      "Microglia",
+      3,
+      [
+       "microglial cell"
+      ],
+      "Microglia"
+     ],
+     [
+      "Oligodendrocyte",
+      3,
+      [],
+      "Oligodendrocyte"
+     ],
+     [
+      "Schwann cell",
+      3,
+      [
+       "neurolemmocyte"
+      ],
+      "Schwann cell"
+     ],
+     [
+      "Ependymal cell",
+      10,
+      [
+       "ependymocyte"
+      ],
+      "Ependyma"
+     ],
+     [
+      "Satellite glial cell",
+      10,
+      [
+       "satellite cell"
+      ],
+      "Satellite glial cell"
+     ],
+     [
+      "Radial glia",
+      20,
+      [
+       "radial glial cell"
+      ],
+      "Radial glial cell"
+     ]
+    ]
+   },
+   {
+    "q": "Name a brain wave band seen on an EEG",
+    "note": "Brain activity is described by frequency bands, each named with a Greek letter and each typical of a different state, from deep sleep to concentration.",
+    "a": [
+     [
+      "Alpha waves",
+      1,
+      [
+       "alpha"
+      ],
+      "Alpha wave"
+     ],
+     [
+      "Beta waves",
+      3,
+      [
+       "beta"
+      ],
+      "Beta wave"
+     ],
+     [
+      "Delta waves",
+      3,
+      [
+       "delta"
+      ],
+      "Delta wave"
+     ],
+     [
+      "Theta waves",
+      6,
+      [
+       "theta"
+      ],
+      "Theta wave"
+     ],
+     [
+      "Gamma waves",
+      10,
+      [
+       "gamma"
+      ],
+      "Gamma wave"
+     ],
+     [
+      "Mu waves",
+      20,
+      [
+       "mu",
+       "sensorimotor rhythm"
+      ],
+      "Mu wave"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -13829,6 +17123,160 @@
       "Montreal Cognitive Assessment"
      ]
     ]
+   },
+   {
+    "q": "Name a nucleus or nuclear group of the thalamus",
+    "note": "The thalamus is the relay station for almost everything heading to the cortex, and each nucleus handles its own traffic.",
+    "a": [
+     [
+      "Lateral geniculate nucleus",
+      3,
+      [
+       "lgn",
+       "lateral geniculate body"
+      ],
+      "Lateral geniculate nucleus"
+     ],
+     [
+      "Medial geniculate nucleus",
+      6,
+      [
+       "mgn",
+       "medial geniculate body"
+      ],
+      "Medial geniculate nucleus"
+     ],
+     [
+      "Ventral posterolateral nucleus",
+      6,
+      [
+       "vpl"
+      ],
+      "Ventral posterolateral nucleus"
+     ],
+     [
+      "Anterior nucleus",
+      6,
+      [
+       "anterior nuclear group"
+      ],
+      "Anterior nuclei of thalamus"
+     ],
+     [
+      "Mediodorsal nucleus",
+      10,
+      [
+       "dorsomedial nucleus",
+       "md"
+      ],
+      "Mediodorsal nucleus"
+     ],
+     [
+      "Ventral posteromedial nucleus",
+      10,
+      [
+       "vpm"
+      ],
+      "Ventral posteromedial nucleus"
+     ],
+     [
+      "Pulvinar",
+      10,
+      [],
+      "Pulvinar nuclei"
+     ],
+     [
+      "Ventral lateral nucleus",
+      20,
+      [
+       "vl"
+      ],
+      "Ventral lateral nucleus"
+     ]
+    ]
+   },
+   {
+    "q": "Name a disease caused by lack of a vitamin",
+    "note": "Each classic deficiency disease traces back to one missing vitamin, and most were worked out by watching sailors, prisoners or mill workers get sick on a narrow diet.",
+    "a": [
+     [
+      "Scurvy",
+      1,
+      [
+       "vitamin c deficiency"
+      ],
+      "Scurvy"
+     ],
+     [
+      "Rickets",
+      1,
+      [
+       "vitamin d deficiency"
+      ],
+      "Rickets"
+     ],
+     [
+      "Beriberi",
+      3,
+      [
+       "thiamine deficiency",
+       "vitamin b1 deficiency"
+      ],
+      "Beriberi"
+     ],
+     [
+      "Pellagra",
+      3,
+      [
+       "niacin deficiency",
+       "vitamin b3 deficiency"
+      ],
+      "Pellagra"
+     ],
+     [
+      "Osteomalacia",
+      6,
+      [],
+      "Osteomalacia"
+     ],
+     [
+      "Pernicious anaemia",
+      6,
+      [
+       "b12 deficiency",
+       "megaloblastic anaemia",
+       "pernicious anemia"
+      ],
+      "Pernicious anemia"
+     ],
+     [
+      "Wernicke's encephalopathy",
+      10,
+      [
+       "wernicke korsakoff",
+       "wernickes encephalopathy"
+      ],
+      "Wernicke encephalopathy"
+     ],
+     [
+      "Night blindness",
+      10,
+      [
+       "xerophthalmia",
+       "vitamin a deficiency"
+      ],
+      "Vitamin A deficiency"
+     ],
+     [
+      "Neural tube defects",
+      20,
+      [
+       "spina bifida",
+       "folate deficiency"
+      ],
+      "Folate deficiency"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -14282,6 +17730,123 @@
       "Strongyloides stercoralis"
      ]
     ]
+   },
+   {
+    "q": "Name a subspecies of tiger",
+    "note": "Six subspecies survive and three are extinct. All of them together number only a few thousand in the wild.",
+    "a": [
+     [
+      "Bengal tiger",
+      1,
+      [
+       "indian tiger",
+       "royal bengal tiger"
+      ],
+      "Bengal tiger"
+     ],
+     [
+      "Siberian tiger",
+      1,
+      [
+       "amur tiger"
+      ],
+      "Siberian tiger"
+     ],
+     [
+      "Sumatran tiger",
+      3,
+      [],
+      "Sumatran tiger"
+     ],
+     [
+      "South China tiger",
+      6,
+      [],
+      "South China tiger"
+     ],
+     [
+      "Indochinese tiger",
+      10,
+      [],
+      "Indochinese tiger"
+     ],
+     [
+      "Malayan tiger",
+      20,
+      [],
+      "Malayan tiger"
+     ]
+    ]
+   },
+   {
+    "q": "Name a pneumoconiosis, a lung disease caused by breathing dust",
+    "note": "Each one is named for the dust that caused it. Most are occupational, and most are entirely preventable.",
+    "a": [
+     [
+      "Asbestosis",
+      1,
+      [
+       "asbestos lung"
+      ],
+      "Asbestosis"
+     ],
+     [
+      "Silicosis",
+      1,
+      [],
+      "Silicosis"
+     ],
+     [
+      "Coal workers' pneumoconiosis",
+      3,
+      [
+       "black lung",
+       "coal workers pneumoconiosis"
+      ],
+      "Coal workers' pneumoconiosis"
+     ],
+     [
+      "Berylliosis",
+      6,
+      [
+       "chronic beryllium disease"
+      ],
+      "Berylliosis"
+     ],
+     [
+      "Byssinosis",
+      10,
+      [
+       "brown lung",
+       "cotton worker's lung"
+      ],
+      "Byssinosis"
+     ],
+     [
+      "Siderosis",
+      10,
+      [
+       "welder's lung"
+      ],
+      "Siderosis"
+     ],
+     [
+      "Talcosis",
+      10,
+      [
+       "talc lung"
+      ],
+      "Talcosis"
+     ],
+     [
+      "Stannosis",
+      20,
+      [
+       "tin oxide lung"
+      ],
+      "Stannosis"
+     ]
+    ]
    }
   ],
   "spare": {
@@ -14647,6 +18212,175 @@
        "Cellular senescence"
       ],
       "The Hallmarks of Cancer"
+     ]
+    ]
+   },
+   {
+    "q": "Name a layer of the cerebral cortex",
+    "note": "The neocortex is six cells deep, numbered I at the surface to VI at the white matter. The primary visual cortex splits layer IV again, which is why it looks stripy.",
+    "a": [
+     [
+      "Molecular layer",
+      3,
+      [
+       "layer i",
+       "layer 1",
+       "plexiform layer"
+      ],
+      "Cerebral cortex"
+     ],
+     [
+      "Internal pyramidal layer",
+      6,
+      [
+       "layer v",
+       "layer 5"
+      ],
+      "Cerebral cortex"
+     ],
+     [
+      "External granular layer",
+      6,
+      [
+       "layer ii",
+       "layer 2"
+      ],
+      "Cerebral cortex"
+     ],
+     [
+      "Internal granular layer",
+      6,
+      [
+       "layer iv",
+       "layer 4"
+      ],
+      "Cerebral cortex"
+     ],
+     [
+      "External pyramidal layer",
+      10,
+      [
+       "layer iii",
+       "layer 3"
+      ],
+      "Cerebral cortex"
+     ],
+     [
+      "Multiform layer",
+      20,
+      [
+       "layer vi",
+       "layer 6",
+       "polymorphic layer",
+       "fusiform layer"
+      ],
+      "Cerebral cortex"
+     ]
+    ]
+   },
+   {
+    "q": "Name a drug class used to treat high blood pressure",
+    "note": "The main antihypertensive classes. Guidelines usually start with one of the first four and add from there.",
+    "a": [
+     [
+      "ACE inhibitors",
+      1,
+      [
+       "ace inhibitor",
+       "acei",
+       "ramipril",
+       "perindopril"
+      ],
+      "ACE inhibitor"
+     ],
+     [
+      "Beta blockers",
+      1,
+      [
+       "beta blocker",
+       "metoprolol",
+       "atenolol"
+      ],
+      "Beta blocker"
+     ],
+     [
+      "Calcium channel blockers",
+      1,
+      [
+       "ccb",
+       "amlodipine",
+       "calcium antagonist"
+      ],
+      "Calcium channel blocker"
+     ],
+     [
+      "Thiazide diuretics",
+      3,
+      [
+       "thiazide",
+       "indapamide",
+       "hydrochlorothiazide"
+      ],
+      "Thiazide"
+     ],
+     [
+      "Angiotensin receptor blockers",
+      3,
+      [
+       "arb",
+       "candesartan",
+       "telmisartan",
+       "sartans"
+      ],
+      "Angiotensin II receptor blocker"
+     ],
+     [
+      "Mineralocorticoid receptor antagonists",
+      6,
+      [
+       "spironolactone",
+       "aldosterone antagonist",
+       "eplerenone"
+      ],
+      "Antimineralocorticoid"
+     ],
+     [
+      "Alpha blockers",
+      10,
+      [
+       "alpha blocker",
+       "prazosin",
+       "doxazosin"
+      ],
+      "Alpha blocker"
+     ],
+     [
+      "Central alpha agonists",
+      10,
+      [
+       "clonidine",
+       "methyldopa",
+       "moxonidine"
+      ],
+      "Alpha-2 adrenergic receptor agonist"
+     ],
+     [
+      "Direct vasodilators",
+      10,
+      [
+       "hydralazine",
+       "minoxidil"
+      ],
+      "Vasodilator"
+     ],
+     [
+      "Direct renin inhibitors",
+      20,
+      [
+       "aliskiren",
+       "renin inhibitor"
+      ],
+      "Renin inhibitor"
      ]
     ]
    }

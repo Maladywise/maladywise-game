@@ -86,6 +86,14 @@ This is a writing rule, not an accessibility bolt-on, and it makes the content b
 - Normie mode can use the plain, fun version (animal facts, plants, nature) with nothing medical.
 - Current news nods: every daily build and the trending refresh work in a few nods to this week's health and science news (from data/trends.json and the latest Weekly Dose), themed sideways and never giving an answer away. Keep tragedies factual and kind.
 
+## Zebritis: five prompts a day (owner's rule, 14 Dec 2026)
+
+- Every day has **five** prompts, not three. This starts 1 January 2027; days before that stay as built.
+- There is no Super Zebritis any more. Wednesday is an ordinary five-prompt day.
+- Each prompt keeps the usual shape: a closed, complete answer list, every answer scored 1, 3, 6, 10 or 20 by rarity, and **exactly one answer at 20** (the unicorn).
+- Lists of four or five answers are too thin for a five-prompt day to feel varied. Aim for eight or more, and keep a mix of list lengths across the five.
+- Spread the five across different areas, so a day is not five anatomy lists in a row.
+
 ## Quiz options: no free answers (owner's rule, 13 Dec 2026; applies to EVERY quiz page, bank question and Triviosis set)
 
 From playing the fatty liver quiz: several questions could be answered without knowing anything, because the options gave it away. A player should have to know the fact. `python3 _scripts/quiz_check.py` lists the offenders.
@@ -115,7 +123,7 @@ From playing the fatty liver quiz: several questions could be answered without k
 - Re-check each fact against a reputable source before publishing and write all wording fresh (no quoting books).
 
 ## Weekly specials: one long or extra version per game (owner's rule, 14 Nov 2026)
-- Mon: Morphemia Max (nine letters). Tue: Glimpsathon (ten images). Wed: Super Zebritis (five prompts). Thu: Super Comorbix (five groups of five, five mistakes, "super": true, moved from Tue on 5 Dec 2026; build overlapping groups where some words fit two groups but only one full solution works). Fri: Wordemic Long Friday. Sat: Long Linkase (moved from Thu on 5 Dec 2026). Sun: Anatomegaly Full Body (all five diagrams). Arrhythmix runs Mon, Wed and Fri (owner, 6 Dec 2026; was Mon and Thu, and the planned Tue/Thu/Sun switch was dropped). The 112 future ECGs were re-dated onto Mon/Wed/Fri in order; past dates untouched. Normie Arrhythmix is still Thursdays, because Normie is frozen.
+- Mon: Morphemia Max (nine letters). Tue: Glimpsathon (ten images). Wed: no Zebritis special (Super Zebritis retired 14 Dec 2026, owner: every day is five prompts now). Thu: Super Comorbix (five groups of five, five mistakes, "super": true, moved from Tue on 5 Dec 2026; build overlapping groups where some words fit two groups but only one full solution works). Fri: Wordemic Long Friday. Sat: Long Linkase (moved from Thu on 5 Dec 2026). Sun: Anatomegaly Full Body (all five diagrams). Arrhythmix runs Mon, Wed and Fri (owner, 6 Dec 2026; was Mon and Thu, and the planned Tue/Thu/Sun switch was dropped). The 112 future ECGs were re-dated onto Mon/Wed/Fri in order; past dates untouched. Normie Arrhythmix is still Thursdays, because Normie is frozen.
 - Long Linkase (every Saturday, from 5 Dec 2026; was Thursday): chain of 9 words (7 hidden, 7 strikes), "long": true in the day’s JSON. Every adjacent pair must be a real compound or common phrase. The monthly puzzle build writes Saturdays this way.
 - Sensitosis and Anatomegaly day files always hold five rounds. On ordinary days the game shows one (Sensitosis: the first standalone round; Anatomegaly: the first round with a diagram), so put the best standalone item first.
 - Still to come (need engine work): Big Grid Gridectomy, a longer Suturix board, Panelysis and Opacitis double days, Dxtective Hard Case. Don't fake these in puzzle files.

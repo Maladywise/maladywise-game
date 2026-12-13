@@ -367,7 +367,7 @@
   window.MW_openToday = openToday;
   // Game of the day (5 Dec 2026, owner): each weekday has one headline game, and it takes slot 3 of Today's 3,
   // after Dxtective and Wordemic. Sydney weekday, JS getDay (0 = Sun).
-  // Sun Anatomegaly Full Body; Mon Arrhythmix; Tue Glimpsathon; Wed Super Zebritis; Thu Super Comorbix;
+  // Sun Anatomegaly Full Body; Mon Arrhythmix; Tue Glimpsathon; Wed Zebritis; Thu Super Comorbix;
   // Fri Wordemic Long (already slot 2, so slot 3 falls through to MW_ORDER); Sat Long Linkase.
   var DAYGAME = ["labelosis", "arrhythmix", "glimpsis", "zebritis", "comorbix", "wordemic", "linkase"];
   function dayGameId() { var t = sydToday(); return DAYGAME[new Date(dayNum(t) * 864e5).getUTCDay()] || ""; }
@@ -732,7 +732,7 @@
     ["century", "💯", "Centurion", "Solve 100 puzzles."],
     ["einstein", "⚛️", "Einstein", "Solve an Einstein-day puzzle (about one day in 50)."],
     ["unicorn", "🦄", "Unicorn Hunter", "Find a Zebritis unicorn: the single rarest answer."],
-    ["superzeb", "🦓", "Super Zebritis", "Finish a five-prompt Super Zebritis Wednesday."],
+    ["superzeb", "🦓", "Five Prompts", "Finish a five-prompt Zebritis round."],
     ["sunday", "🦇", "Sunday Scholar", "Score 18 or more in Grand Rounds."],
     ["cryptic", "🕵️", "Cryptic Crusader", "Finish a Cryptoplexy without giving up."],
     ["clean", "🧼", "Clean Sheet", "Solve Comorbix with zero mistakes."],
