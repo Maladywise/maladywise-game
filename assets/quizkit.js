@@ -72,10 +72,20 @@
     var autoT = null, autoI = null, hold = false;
     function stopAuto() { clearTimeout(autoT); clearInterval(autoI); autoT = autoI = null; qs.forEach(function (q) { var b = q.querySelector(".qk-next"); if (b && b._lab) b.textContent = b._lab; }); }
     function autoNext(qi, btn) {
-      stopAuto(); if (qi === qs.length - 1) return;
+      // 13 Dec 2026 (owner): the last question used to sit there waiting for a click. It now runs the
+      // same 3-second countdown and goes to the score page by itself.
+      stopAuto();
+      var last = qi === qs.length - 1;
       btn._lab = btn._lab || btn.textContent; var left = 3;
       btn.textContent = btn._lab + " (" + left + ")";
-      autoI = setInterval(function () { if (hold) return; left--; if (left > 0) btn.textContent = btn._lab + " (" + left + ")"; else { stopAuto(); if (cur === qi) show(qi + 1, true); } }, 1000);
+      autoI = setInterval(function () {
+        if (hold) return;
+        left--;
+        if (left > 0) { btn.textContent = btn._lab + " (" + left + ")"; return; }
+        stopAuto();
+        if (cur !== qi) return;
+        if (last) end(); else show(qi + 1, true);
+      }, 1000);
     }
     qs.forEach(function (q) { var fb = q.querySelector(".qk-fb"); if (fb) { fb.addEventListener("mouseenter", function () { hold = true; }); fb.addEventListener("mouseleave", function () { hold = false; }); } });
     document.addEventListener("keydown", function (e) {
@@ -96,7 +106,7 @@
     function show(i, scroll) {
       qs.forEach(function (q, j) { q.classList.toggle("cur", j === i); });
       cur = i; upd();
-      if (scroll) { var top = bar.getBoundingClientRect().top; if (top < 60 || top > window.innerHeight * 0.5) bar.scrollIntoView({ behavior: "smooth", block: "start" }); }
+      if (scroll) { var top = bar.getBoundingClientRect().top; if (top < 60 || top > window.innerHeight * 0.5) scrollTo_(bar); }
     }
     function end() {
       var n = qs.length, p = score / n, k = "qk-best-" + id, best = +get(k) || 0;
@@ -123,7 +133,9 @@
       };
       box.querySelector(".again").onclick = function () { location.hash = sec.id || ""; location.reload(); };
       box.querySelector(".rv").onclick = function () { sec.classList.add("rev"); this.hidden = true; };
-      box.scrollIntoView({ behavior: "smooth", block: "start" });
+      // 13 Dec 2026 (owner): block:"start" put the score under the sticky site header, so the panel
+      // opened half cut off. Scroll by hand, allowing for whatever is pinned to the top.
+      scrollTo_(box);
       try { if (window.gtag) gtag("event", "quiz_complete", { quiz: id, score: score, of: n }); } catch (e) {}
     }
     show(0, false);
@@ -150,6 +162,23 @@
   var PER_PLAY = 15;
   function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c]; }); }
   function sydToday() { try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney" }).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  function headroom() {
+    // Height of whatever is pinned to the top right now (the site header, a sticky bar), plus a gap.
+    var h = 0;
+    [].forEach.call(document.querySelectorAll("header, .bar, [data-mw-sticky]"), function (el) {
+      var cs = getComputedStyle(el);
+      if (cs.position !== "sticky" && cs.position !== "fixed") return;
+      var r = el.getBoundingClientRect();
+      if (r.top <= 2 && r.height) h = Math.max(h, r.bottom);
+    });
+    return h + 12;
+  }
+  function scrollTo_(el) {
+    try {
+      var y = window.pageYOffset + el.getBoundingClientRect().top - headroom();
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+    } catch (e) { try { el.scrollIntoView(); } catch (e2) {} }
+  }
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function bankItem(q) {
     var opts = shuffle([q.a].concat(q.w)), ai = opts.indexOf(q.a), li = h("li", "qk-q");
@@ -159,6 +188,26 @@
       (q.src ? ' <small class="qk-src">From <a href="' + esc(q.href || "/triviosis/archive/") + '">' + esc(q.src) + "</a>.</small>" : "") + "</span></p></details>";
     return li;
   }
+  function qkey(li) {
+    // Two fingerprints per question: the stem, and the text of the correct answer. Either colliding
+    // means the player would be asked the same thing twice.
+    function flat(t) { return String(t || "").replace(/<[^>]*>/g, " ").replace(/[^a-z0-9 ]/gi, "").replace(/\s+/g, " ").trim().toLowerCase(); }
+    var stem = li.querySelector(".qk-p"), opts = li.querySelectorAll(".qk-opts > li"), ai = +li.getAttribute("data-a");
+    var ans = opts && opts[ai] ? opts[ai] : null;
+    return [flat(stem && stem.textContent), flat(ans && ans.textContent)];
+  }
+  function dedupe(items) {
+    var seenQ = {}, seenA = {}, out = [];
+    items.forEach(function (li) {
+      var k = qkey(li), q = k[0], a = k[1];
+      if (q && seenQ[q]) return;
+      if (a && a.length > 3 && seenA[a]) return;
+      if (q) seenQ[q] = 1;
+      if (a) seenA[a] = 1;
+      out.push(li);
+    });
+    return out;
+  }
   function bank(sec, go) {
     var url = sec.getAttribute("data-bank"), list = sec.querySelector(".qk-list");
     if (!url || !list || !window.fetch || !window.Promise) return go(sec);
@@ -167,7 +216,10 @@
       if (done) return; done = true; clearTimeout(t);
       var today = sydToday(), own = [].slice.call(list.querySelectorAll(".qk-q"));
       var extra = (b.extra || []).filter(function (q) { return q.d && q.d <= today; }).map(bankItem);
-      var all = shuffle(own.concat(extra)), n = Math.min(PER_PLAY, all.length);
+      // 13 Dec 2026 (owner): a round must never ask the same thing twice. The page's own questions and the
+      // bank's are written separately, so the same fact can arrive from both in different words. Drop any
+      // question whose wording or whose correct answer is already in the round.
+      var all = dedupe(shuffle(own.concat(extra))), n = Math.min(PER_PLAY, all.length);
       own.forEach(function (q) { q.parentNode.removeChild(q); });
       all.slice(0, n).forEach(function (q, i) { var lab = q.querySelector(".qk-n"); if (lab) lab.textContent = "Question " + (i + 1) + " of " + n; list.appendChild(q); });
       sec.setAttribute("data-banked", own.length + extra.length);

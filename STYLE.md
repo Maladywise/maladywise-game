@@ -86,6 +86,19 @@ This is a writing rule, not an accessibility bolt-on, and it makes the content b
 - Normie mode can use the plain, fun version (animal facts, plants, nature) with nothing medical.
 - Current news nods: every daily build and the trending refresh work in a few nods to this week's health and science news (from data/trends.json and the latest Weekly Dose), themed sideways and never giving an answer away. Keep tragedies factual and kind.
 
+## Quiz options: no free answers (owner's rule, 13 Dec 2026; applies to EVERY quiz page, bank question and Triviosis set)
+
+From playing the fatty liver quiz: several questions could be answered without knowing anything, because the options gave it away. A player should have to know the fact. `python3 _scripts/quiz_check.py` lists the offenders.
+
+- **Every distractor must be something a reasonable person could believe.** No throwaways: "Weight loss doesn't help", "Nothing at all", "A misdiagnosis that needs no treatment". A wrong option that nobody would pick is not an option, it is padding.
+- **Same category as the answer.** If the answer is a liver score, the other three are liver scores, not eGFR and HbA1c. If the answer is an antibiotic, the others are antibiotics. Pulling distractors from unrelated domains lets a player find the answer by elimination without knowing it.
+- **Never three negatives and one positive, or the reverse.** "No, only with obesity / Only children can / Only heavy drinkers can / Yes, especially with diabetes..." is a free mark. If the answer is "yes", at least two distractors are affirmative too, each wrong for its own reason.
+- **Keep the options about the same length.** The correct answer is routinely the longest and most qualified one, which is a tell experienced quizzers play on. Either trim the answer or give the distractors the same level of detail.
+- **Don't let the quiz's own subject appear only in the answer.** On a coeliac quiz, "coeliac antibodies" standing among three unrelated tests answers itself.
+- **No "all of the above" or "none of the above".**
+- **Avoid absolutes in distractors** ("always", "never", "100%"), which trained guessers know are usually wrong.
+- **A question must not repeat another in the same round,** in wording or in what it tests. The engine drops duplicates by stem and by correct answer, but write them distinct in the first place.
+
 ## Einstein and Genius must be genuinely hard
 - Einstein puzzles in every game must be clearly harder than Genius: obscure but real and fair (specialist, archaic or rare terms; rare letters; no gimmes). If a doctor would get it in one look, it's not Einstein.
 - Wordemic: take Einstein answers from tier 1 of wordemic/hard-bank.json first, Genius Sunday answers from tier 1 then tier 2, and Hard days may use tier 3. Remove each word from the bank once it's used. When the bank runs low, add similar words (obscure anatomy, archaic terms, histology, rare signs) and add every new answer to wordemic/words.txt.
