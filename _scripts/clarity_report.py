@@ -43,18 +43,30 @@ def body_text(path):
     return re.sub(r"<[^>]+>", " ", t)
 
 
+def unbacked(text):
+    """Hedges that have no number anywhere in their own sentence.
+
+    13 Dec 2026: "helps most people who try it, roughly doubling the chance of a response" is fine --
+    the hedge is carrying a number. "may help some people" is not. Counting every hedge punished
+    pages for adding numbers, which is the opposite of the point."""
+    out = []
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        if NUM.search(sent):
+            continue
+        out += [m.group(0) for m in VAGUE.finditer(sent)]
+    return out
+
+
 def main():
     limit = 25
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
-    rows, no_num, sarc_hits, just_hits = [], 0, [], []
+    rows, no_num, just_hits = [], 0, []
     for slug, path in pages():
         b = body_text(path)
-        n, v = len(NUM.findall(b)), len(VAGUE.findall(b))
+        n, v = len(NUM.findall(b)), len(unbacked(b))
         if n == 0:
             no_num += 1
-        for m in SARC.finditer(b):
-            sarc_hits.append((slug, m.group(0).strip()))
         for m in JUST.finditer(b):
             just_hits.append((slug, m.group(0).strip()))
         rows.append((v - n, n, v, slug))
@@ -62,15 +74,14 @@ def main():
     total = len(rows)
     print("%d fact sheets" % total)
     print("  no number anywhere:        %d (%.0f%%)" % (no_num, 100.0 * no_num / total if total else 0))
-    print("  vaguer than numerate:      %d" % sum(1 for r in rows if r[2] > r[1]))
-    print("  possible sarcasm:          %d" % len(sarc_hits))
+    print("  unbacked hedges:           %d" % sum(r[2] for r in rows))
     print('  minimising "just":         %d' % len(just_hits))
-    print("\nWorst first (vague minus numbers, numbers, vague, page):")
+    print("\nWorst first (unbacked hedges minus numbers, numbers, hedges, page):")
     for score, n, v, slug in rows[:limit]:
         if score <= 0:
             break
         print("  %+3d  %2d numbers  %2d vague  /%s/" % (score, n, v, slug))
-    for name, hits in (("Possible sarcasm", sarc_hits), ('Minimising "just"', just_hits)):
+    for name, hits in (('Minimising "just"', just_hits),):
         if hits:
             print("\n%s:" % name)
             for slug, txt in hits[:limit]:
