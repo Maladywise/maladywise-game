@@ -1857,11 +1857,15 @@ footer.site .ft-links a{display:inline-flex;align-items:center;justify-content:c
 .mz-nav a{display:inline-flex;align-items:center;min-height:44px} /* design polish 2 Dec 2026: 44px tap targets on sign and mascot prev/next */
 /* 13 Dec 2026 (owner): Play all is now the first square in the puzzle grid, the same size as a game tile,
    in the brand purple so it reads as the way in rather than a fifteenth game. */
-.tl.tl-play{background:var(--brand,#4A3480);border-color:var(--brand,#4A3480);color:#fff;justify-content:center}
-.tl.tl-play b{color:#fff}
-.tl.tl-play small{color:#fff;opacity:.85}
-.tl.tl-play .tl-ic{font-size:26px;line-height:1}
-html[data-theme="dark"] .tl.tl-play{background:#7B61C9;border-color:#7B61C9}
+.tl.tl-play{background:linear-gradient(160deg,#5B3F9B 0%,var(--brand,#4A3480) 55%,#3A2766 100%);border-color:var(--brand,#4A3480);color:#fff;justify-content:center;box-shadow:0 8px 20px -6px rgba(74,52,128,.55)}
+.tl.tl-play b{color:#fff;font-size:14px;font-weight:700}
+.tl.tl-play small{color:#fff;opacity:.9;min-height:0}
+/* the white disc mirrors the tinted square every game tile puts its mascot in, so it reads as part of the grid */
+.tl.tl-play .tl-ic{width:50px;height:50px;border-radius:50%;background:#fff;color:var(--brand,#4A3480);font:400 22px/1 Poppins,system-ui,sans-serif;padding-left:3px}
+.tl.tl-play:hover{transform:translateY(-1px)}
+html[data-theme="dark"] .tl.tl-play{background:linear-gradient(160deg,#8E74DD 0%,#7B61C9 55%,#5B47A0 100%);border-color:#7B61C9;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
+html[data-theme="dark"] .tl.tl-play .tl-ic{color:#5B47A0}
+@media (prefers-reduced-motion:reduce){.tl.tl-play:hover{transform:none}}
 /* 9 Dec 2026 (owner): the finish card that replaces "See you at midnight" when every daily puzzle is done. */
 .t3-done{margin:12px auto 0;max-width:460px;padding:16px 18px;border-radius:18px;text-align:center;background:var(--card,#fff);border:1px solid var(--line,#E7E2F0)}
 .t3-done-h{margin:0;font:700 19px var(--head,var(--body));color:var(--ink)}
