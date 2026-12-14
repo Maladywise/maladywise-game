@@ -937,6 +937,97 @@
 "label": "Condition",
 "title": "Muscle Cramps"
 },
+"criteria-coeliac-disease": {
+"url": "/criteria/coeliac-disease/",
+"key": "ce6f6f1f9341",
+"v": "248ae394",
+"label": "Exercise handout",
+"title": "Coeliac disease"
+},
+"criteria-fibromyalgia": {
+"url": "/criteria/fibromyalgia/",
+"key": "c8ef3616aad2",
+"v": "aa56f712",
+"label": "Exercise handout",
+"title": "Fibromyalgia"
+},
+"criteria-giant-cell-arteritis": {
+"url": "/criteria/giant-cell-arteritis/",
+"key": "21aa2d3d956f",
+"v": "3757f0fe",
+"label": "Exercise handout",
+"title": "Giant cell arteritis"
+},
+"criteria-gout": {
+"url": "/criteria/gout/",
+"key": "2ef886881069",
+"v": "c97af8f5",
+"label": "Exercise handout",
+"title": "Gout"
+},
+"criteria-heds": {
+"url": "/criteria/heds/",
+"key": "703d95f56609",
+"v": "c2941fa4",
+"label": "Exercise handout",
+"title": "Hypermobile Ehlers-Danlos syndrome (hEDS)"
+},
+"criteria-lupus": {
+"url": "/criteria/lupus/",
+"key": "3336795e767a",
+"v": "ff29f0ce",
+"label": "Exercise handout",
+"title": "Systemic lupus erythematosus (SLE)"
+},
+"criteria-mcas": {
+"url": "/criteria/mcas/",
+"key": "dd971206d1f4",
+"v": "54b0556c",
+"label": "Exercise handout",
+"title": "Mast cell activation syndrome (MCAS)"
+},
+"criteria-me-cfs": {
+"url": "/criteria/me-cfs/",
+"key": "5f5c8a0971ff",
+"v": "8c94f5e3",
+"label": "Exercise handout",
+"title": "ME/CFS"
+},
+"criteria-mental-health-scales": {
+"url": "/criteria/mental-health-scales/",
+"key": "5e756f52b9ff",
+"v": "e13ccdfd",
+"label": "Exercise handout",
+"title": "Mental health scales you can print free"
+},
+"criteria-polymyalgia-rheumatica": {
+"url": "/criteria/polymyalgia-rheumatica/",
+"key": "ccd126088c99",
+"v": "28994dea",
+"label": "Exercise handout",
+"title": "Polymyalgia rheumatica"
+},
+"criteria-pots": {
+"url": "/criteria/pots/",
+"key": "a560f08d0c06",
+"v": "dd937250",
+"label": "Exercise handout",
+"title": "Postural orthostatic tachycardia syndrome"
+},
+"criteria-rheumatoid-arthritis": {
+"url": "/criteria/rheumatoid-arthritis/",
+"key": "16383cec324a",
+"v": "a7cd0d9e",
+"label": "Exercise handout",
+"title": "Rheumatoid arthritis"
+},
+"criteria-sjogrens": {
+"url": "/criteria/sjogrens/",
+"key": "57888cfb9bee",
+"v": "773d73f6",
+"label": "Exercise handout",
+"title": "Sjögren’s"
+},
 "crohns-disease": {
 "url": "/crohns-disease/",
 "key": "b24e8ffaf35f",
@@ -1734,6 +1825,13 @@
 "v": "affb4806",
 "label": "Condition",
 "title": "Guillain-Barre syndrome"
+},
+"guinea-worm": {
+"url": "/guinea-worm/",
+"key": "6f4f2bec2d79",
+"v": "c8e2047a",
+"label": "Condition",
+"title": "Guinea Worm"
 },
 "h-pylori": {
 "url": "/h-pylori/",
