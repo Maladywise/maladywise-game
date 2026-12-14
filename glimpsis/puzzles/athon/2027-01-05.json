@@ -4,7 +4,7 @@
  "items": [
   {
    "difficulty": "Easy",
-   "context": "A nurse in Kumasi has had fever and an itchy rash spreading over her back for two days.",
+   "context": "A nurse with fever and an itchy rash spreading over her back for two days.",
    "img": {
     "url": "img/athon/2027-01-05-01.jpg",
     "source": "CDC Public Health Image Library",
@@ -19,15 +19,16 @@
     "Measles",
     "Mpox",
     "Smallpox",
-    "Hand, foot and mouth disease",
+    "Disseminated shingles",
     "Insect bites"
    ],
    "why": "Crops of spots at different stages (red papules, blisters, crusts) scattered over the trunk.",
-   "pearl": "Lesions at mixed stages in one area is the classic clue, unlike smallpox where they all match. Adults often have a rougher illness than children."
+   "pearl": "Lesions at mixed stages in one area is the classic clue, unlike smallpox where they all match. Adults often have a rougher illness than children.",
+   "look": "Spots at different stages at once: red bumps, blisters and crusts side by side."
   },
   {
    "difficulty": "Easy",
-   "context": "A teenager in a crowded boarding school has itched for weeks, worst at night, and so has her roommate.",
+   "context": "A teenager who has itched for weeks, worst at night.",
    "img": {
     "url": "img/athon/2027-01-05-02.jpg",
     "source": "Wikimedia Commons",
@@ -43,14 +44,15 @@
     "Contact dermatitis",
     "Insect bites",
     "Dermatitis herpetiformis",
-    "Hand, foot and mouth disease"
+    "Atopic eczema"
    ],
    "why": "Small papules and excoriations clustered in the finger webs, a favourite spot for the mite.",
-   "pearl": "Intense itch that is worse at night, plus itchy contacts, is the giveaway. Everyone in the household is treated at the same time to stop reinfection."
+   "pearl": "Intense itch that is worse at night, plus itchy contacts, is the giveaway. Everyone in the household is treated at the same time to stop reinfection.",
+   "look": "Tiny burrows and bumps in the finger webs and wrists."
   },
   {
    "difficulty": "Easy",
-   "context": "A young man in Cebu has a sore, red, swollen edge to his big toenail after trimming it short.",
+   "context": "A young man with a sore, red, swollen edge to his big toenail.",
    "img": {
     "url": "img/athon/2027-01-05-03.jpg",
     "source": "Wikimedia Commons",
@@ -69,11 +71,12 @@
     "Pyogenic granuloma"
    ],
    "why": "Red, swollen nail folds overlapping the nail edges of the big toe.",
-   "pearl": "Cutting nails short and curved, and tight shoes, push the nail edge into the skin. Cutting straight across helps prevent it."
+   "pearl": "Cutting nails short and curved, and tight shoes, push the nail edge into the skin. Cutting straight across helps prevent it.",
+   "look": "The nail edge digging into a swollen, red nail fold, sometimes with overgrown tissue."
   },
   {
    "difficulty": "Medium",
-   "context": "A 30-year-old woman in Singapore found a smooth bald patch while having her hair cut.",
+   "context": "A 30-year-old woman found a smooth bald patch while having her hair cut.",
    "img": {
     "url": "img/athon/2027-01-05-04.jpg",
     "source": "CDC Public Health Image Library",
@@ -92,11 +95,12 @@
     "Syphilitic alopecia"
    ],
    "why": "A sharply defined bald patch with smooth, normal-looking skin: no scale, redness or scarring.",
-   "pearl": "It is autoimmune, and hair usually regrows, sometimes white at first. Short broken 'exclamation mark' hairs at the edge are a helpful clue."
+   "pearl": "It is autoimmune, and hair usually regrows, sometimes white at first. Short broken 'exclamation mark' hairs at the edge are a helpful clue.",
+   "look": "A round, completely smooth bald patch with no scale. Short 'exclamation mark' hairs at the edge."
   },
   {
    "difficulty": "Medium",
-   "context": "A man in Lagos has a greasy, flaky rash spreading down from his hairline onto his neck.",
+   "context": "A man with a greasy, flaky rash along his hairline and neck.",
    "img": {
     "url": "img/athon/2027-01-05-05.jpg",
     "source": "CDC Public Health Image Library",
@@ -115,11 +119,12 @@
     "Pityriasis versicolor"
    ],
    "why": "Greasy yellow-white scale on the nape and hair margin, an oily 'seborrhoeic' area.",
-   "pearl": "It is linked to Malassezia yeast and favours the scalp, eyebrows, nose folds and chest. Severe or sudden cases can be a sign of HIV."
+   "pearl": "It is linked to Malassezia yeast and favours the scalp, eyebrows, nose folds and chest. Severe or sudden cases can be a sign of HIV.",
+   "look": "Greasy yellowish scale on red skin in oily areas: scalp, hairline, eyebrows, beside the nose."
   },
   {
    "difficulty": "Medium",
-   "context": "A boy on long-term seizure medicine has gums that keep swelling over his teeth.",
+   "context": "A boy on long-term medication whose gums keep swelling over his teeth.",
    "img": {
     "url": "img/athon/2027-01-05-06.jpg",
     "source": "CDC Public Health Image Library",
@@ -132,17 +137,18 @@
    "answer": "Gingival overgrowth",
    "wrong": [
     "Gingivitis",
-    "Scorbutic gums",
+    "Scurvy",
     "Leukaemic gum infiltration",
-    "Pregnancy epulis",
+    "Hereditary gingival fibromatosis",
     "Periodontal abscess"
    ],
    "why": "Firm, thickened gum tissue creeping over the crowns of the teeth.",
-   "pearl": "Phenytoin, ciclosporin and calcium-channel blockers are classic drug causes. Good oral hygiene limits it, and it can regress if the drug is changed."
+   "pearl": "Phenytoin, ciclosporin and calcium-channel blockers are classic drug causes. Good oral hygiene limits it, and it can regress if the drug is changed.",
+   "look": "Firm gum swelling over the teeth, worst between them. Phenytoin, ciclosporin and nifedipine cause it."
   },
   {
    "difficulty": "Hard",
-   "context": "A man living with untreated HIV has painless purple patches on his heel.",
+   "context": "A man with painless purple patches on his heel.",
    "img": {
     "url": "img/athon/2027-01-05-07.jpg",
     "source": "CDC Public Health Image Library",
@@ -161,11 +167,12 @@
     "Lichen planus"
    ],
    "why": "Violaceous macules and plaques on the foot, a favourite site for this tumour.",
-   "pearl": "It is driven by human herpesvirus 8 and is an AIDS-defining illness. Lesions often shrink once antiretroviral therapy restores immunity."
+   "pearl": "It is driven by human herpesvirus 8 and is an AIDS-defining illness. Lesions often shrink once antiretroviral therapy restores immunity.",
+   "look": "Purple-brown patches and plaques that don't blanch, often on the feet and legs."
   },
   {
    "difficulty": "Hard",
-   "context": "A teenager's thigh skin has slowly become hard, shiny and pale in a band down to the knee.",
+   "context": "A teenager whose thigh skin has slowly become firm and shiny.",
    "img": {
     "url": "img/athon/2027-01-05-08.jpg",
     "source": "CDC Public Health Image Library",
@@ -184,11 +191,12 @@
     "Eosinophilic fasciitis"
    ],
    "why": "A linear band of thickened, depigmented, shiny skin running along the limb.",
-   "pearl": "Morphoea is localised scleroderma: skin hardens, but internal organs are spared. Linear forms crossing joints can limit movement, so early care matters."
+   "pearl": "Morphoea is localised scleroderma: skin hardens, but internal organs are spared. Linear forms crossing joints can limit movement, so early care matters.",
+   "look": "Smooth, hardened, shiny skin, sometimes with a lilac edge while it is still active."
   },
   {
    "difficulty": "Hard",
-   "context": "A woman on dialysis for years has an exquisitely painful, dark patch spreading on her belly.",
+   "context": "A woman in her 60s with an exquisitely painful, dark patch spreading on her belly.",
    "img": {
     "url": "img/athon/2027-01-05-09.jpg",
     "source": "Wikimedia Commons",
@@ -207,11 +215,12 @@
     "Bruising"
    ],
    "why": "Lacy purple (retiform) purpura with a central black area of skin necrosis in fatty skin.",
-   "pearl": "It mostly affects people with kidney failure on dialysis: calcium builds up in tiny skin vessels and blocks them. The pain is severe and the outlook is serious, often because of infection."
+   "pearl": "It mostly affects people with kidney failure on dialysis: calcium builds up in tiny skin vessels and blocks them. The pain is severe and the outlook is serious, often because of infection.",
+   "look": "Net-like purple patches turning into black, dead skin in fatty areas. Usually in kidney failure."
   },
   {
    "difficulty": "Genius",
-   "context": "A pig farmer in rural Peru notices something floating in his vision.",
+   "context": "A man in rural Peru notices something floating in his vision.",
    "img": {
     "url": "img/athon/2027-01-05-10.jpg",
     "source": "CDC Public Health Image Library",
@@ -230,7 +239,8 @@
     "Onchocerciasis"
    ],
    "why": "A translucent larval cyst with a white scolex inside the eye.",
-   "pearl": "It comes from swallowing pork tapeworm eggs, passed on by people who carry the adult worm. Cysts also form under the skin, in muscle and, most seriously, in the brain."
+   "pearl": "It comes from swallowing pork tapeworm eggs, passed on by people who carry the adult worm. Cysts also form under the skin, in muscle and, most seriously, in the brain.",
+   "look": "A see-through cyst inside the eye with a white dot in it: the larva's head."
   }
  ]
 }

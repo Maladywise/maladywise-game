@@ -4,7 +4,7 @@
  "items": [
   {
    "difficulty": "Easy",
-   "context": "A 70-year-old woman in Brisbane has a burning, blistering band on one side of her back.",
+   "context": "A 70-year-old woman with a burning, blistering band on one side of her back.",
    "img": {
     "url": "img/athon/2027-01-12-01.jpg",
     "source": "CDC Public Health Image Library",
@@ -18,16 +18,17 @@
    "wrong": [
     "Contact dermatitis",
     "Chickenpox",
-    "Insect bites",
+    "Herpes simplex",
     "Impetigo",
     "Dermatitis herpetiformis"
    ],
    "why": "Grouped vesicles in a band following one dermatome, on one side only.",
-   "pearl": "It is reactivated chickenpox virus. Pain can start days before the rash, and vaccination lowers the risk of nerve pain afterwards."
+   "pearl": "It is reactivated chickenpox virus. Pain can start days before the rash, and vaccination lowers the risk of nerve pain afterwards.",
+   "look": "Grouped blisters on a red base in a stripe that stops at the midline."
   },
   {
    "difficulty": "Easy",
-   "context": "A man with advanced HIV finds swallowing painful and his mouth coated.",
+   "context": "A man who finds swallowing painful and his mouth coated.",
    "img": {
     "url": "img/athon/2027-01-12-02.jpg",
     "source": "CDC Public Health Image Library",
@@ -42,15 +43,16 @@
     "Leukoplakia",
     "Diphtheria",
     "Oral lichen planus",
-    "Tonsillitis",
+    "Oral hairy leukoplakia",
     "Aphthous ulcers"
    ],
    "why": "Creamy white-yellow plaques on red mucosa that can be wiped off.",
-   "pearl": "Thrush is a Candida yeast overgrowth. Extensive thrush in an adult with no clear cause should prompt a check for HIV, diabetes or inhaled steroid use."
+   "pearl": "Thrush is a Candida yeast overgrowth. Extensive thrush in an adult with no clear cause should prompt a check for HIV, diabetes or inhaled steroid use.",
+   "look": "Creamy white plaques that wipe off, leaving raw red patches."
   },
   {
    "difficulty": "Easy",
-   "context": "A 68-year-old ex-smoker in Fiji is being checked for weight loss and a cough.",
+   "context": "A 68-year-old ex-smoker being checked for weight loss and a cough.",
    "img": {
     "url": "img/athon/2027-01-12-03.jpg",
     "source": "Wikimedia Commons",
@@ -69,11 +71,12 @@
     "Paronychia"
    ],
    "why": "Bulbous fingertips with loss of the normal angle where the nail meets the skin.",
-   "pearl": "Clubbing in an adult should prompt a search for lung cancer, chronic lung infection, or heart and bowel disease. Loss of the diamond-shaped gap between back-to-back nails is a quick bedside test."
+   "pearl": "Clubbing in an adult should prompt a search for lung cancer, chronic lung infection, or heart and bowel disease. Loss of the diamond-shaped gap between back-to-back nails is a quick bedside test.",
+   "look": "The angle where the nail meets the skin is lost, and the fingertip is bulbous."
   },
   {
    "difficulty": "Medium",
-   "context": "A boy in the Solomon Islands has one swollen, painless finger; others in his village have skin sores.",
+   "context": "A boy with one swollen, painless finger for several weeks.",
    "img": {
     "url": "img/athon/2027-01-12-04.jpg",
     "source": "Wikimedia Commons",
@@ -92,11 +95,12 @@
     "Paronychia"
    ],
    "why": "Diffuse 'sausage' swelling of a whole digit rather than a single joint.",
-   "pearl": "Causes include sickle cell disease, psoriatic arthritis, tuberculosis and yaws, which can inflame the bone of the finger. Yaws is cured by a single dose of an antibiotic."
+   "pearl": "Causes include sickle cell disease, psoriatic arthritis, tuberculosis and yaws, which can inflame the bone of the finger. Yaws is cured by a single dose of an antibiotic.",
+   "look": "The whole finger swollen like a sausage, not just one joint."
   },
   {
    "difficulty": "Medium",
-   "context": "A girl in Cape Town with a weeks-long cough now has tender red lumps on both shins.",
+   "context": "A girl with tender red lumps on both shins.",
    "img": {
     "url": "img/athon/2027-01-12-05.jpg",
     "source": "CDC Public Health Image Library",
@@ -115,11 +119,12 @@
     "Henoch–Schönlein purpura"
    ],
    "why": "Tender, poorly defined red nodules on both shins.",
-   "pearl": "It is a reaction in the fat under the skin. Triggers include streptococcal throat infection, tuberculosis, sarcoidosis, bowel disease, pregnancy and some drugs, and the lumps heal without scarring."
+   "pearl": "It is a reaction in the fat under the skin. Triggers include streptococcal throat infection, tuberculosis, sarcoidosis, bowel disease, pregnancy and some drugs, and the lumps heal without scarring.",
+   "look": "Tender, warm, bruise-like lumps on both shins that don't break down."
   },
   {
    "difficulty": "Medium",
-   "context": "A boy was hit in the eye by a cricket ball an hour ago; his vision is blurred.",
+   "context": "A boy was hit in the eye by a ball an hour ago. His vision is blurred.",
    "img": {
     "url": "img/athon/2027-01-12-06.jpg",
     "source": "Wikimedia Commons",
@@ -138,11 +143,12 @@
     "Corneal abrasion"
    ],
    "why": "Blood settled in the lower anterior chamber with a flat upper level.",
-   "pearl": "Blood in the front chamber after trauma needs same-day eye review. Rebleeding and raised eye pressure are the main risks, especially in sickle cell disease."
+   "pearl": "Blood in the front chamber after trauma needs same-day eye review. Rebleeding and raised eye pressure are the main risks, especially in sickle cell disease.",
+   "look": "Blood settled as a level in the front of the eye, below the cornea."
   },
   {
    "difficulty": "Hard",
-   "context": "A young man in Manila has a non-itchy rash on both palms a few weeks after a sore healed.",
+   "context": "A young man with a non-itchy rash on both palms.",
    "img": {
     "url": "img/athon/2027-01-12-07.jpg",
     "source": "CDC Public Health Image Library",
@@ -161,11 +167,12 @@
     "Tinea manuum"
    ],
    "why": "Scattered round papules with collars of scale over both palms.",
-   "pearl": "A rash on the palms and soles should always raise syphilis. It is easy to test for and cured with penicillin."
+   "pearl": "A rash on the palms and soles should always raise syphilis. It is easy to test for and cured with penicillin.",
+   "look": "Copper-coloured, scaly spots on the palms and soles that don't itch."
   },
   {
    "difficulty": "Hard",
-   "context": "An 18-year-old in Chennai has firm lumps over the knuckles; a parent had a heart attack at 40.",
+   "context": "An 18-year-old with firm lumps over the knuckles.",
    "img": {
     "url": "img/athon/2027-01-12-08.jpg",
     "source": "Wikimedia Commons",
@@ -184,11 +191,12 @@
     "Ganglion cysts"
    ],
    "why": "Smooth, firm nodules over the finger extensor tendons and knuckles in a young person.",
-   "pearl": "Tendon xanthomas (knuckles, Achilles) strongly suggest familial hypercholesterolaemia. Close relatives should have their cholesterol checked too."
+   "pearl": "Tendon xanthomas (knuckles, Achilles) strongly suggest familial hypercholesterolaemia. Close relatives should have their cholesterol checked too.",
+   "look": "Firm nodules in the tendons over the knuckles or Achilles. Think familial high cholesterol."
   },
   {
    "difficulty": "Hard",
-   "context": "A 1960s field team photographs a feverish patient whose spots all look the same.",
+   "context": "A feverish patient, photographed in the 1960s.",
    "img": {
     "url": "img/athon/2027-01-12-09.jpg",
     "source": "CDC Public Health Image Library",
@@ -207,7 +215,8 @@
     "Scabies"
    ],
    "why": "Deep, firm, round pustules all at the same stage of development.",
-   "pearl": "Smallpox was declared eradicated in 1980 after a global vaccination campaign. Mpox can look similar, so lesion stage and history matter."
+   "pearl": "Smallpox was declared eradicated in 1980 after a global vaccination campaign. Mpox can look similar, so lesion stage and history matter.",
+   "look": "Deep, firm pustules all at the same stage, densest on the face and limbs."
   },
   {
    "difficulty": "Genius",
@@ -230,7 +239,8 @@
     "Leprosy"
    ],
    "why": "A slowly enlarging red-brown nodular plaque on the face with central scarring.",
-   "pearl": "This is a chronic form of skin tuberculosis. Pressing with a glass slide shows 'apple-jelly' nodules, and untreated plaques leave scars."
+   "pearl": "This is a chronic form of skin tuberculosis. Pressing with a glass slide shows 'apple-jelly' nodules, and untreated plaques leave scars.",
+   "look": "A red-brown plaque. Press a glass slide on it and it shows 'apple jelly' nodules."
   }
  ]
 }

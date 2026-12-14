@@ -161,3 +161,6 @@ html[data-motion="reduce"] #glm *{animation:none!important;scroll-behavior:auto!
 #glm .imgbox{overflow:hidden;isolation:isolate}
 #glm .imgbox::before{content:"";position:absolute;inset:-24px;background:var(--fill,none) center/cover no-repeat;filter:blur(22px) brightness(.75) saturate(1.1);z-index:-1}
 #glm .imgbox img{position:relative}
+
+#glm .spfb .look{font-size:14px}
+#glm .spfb .pearl p{font-size:14px}

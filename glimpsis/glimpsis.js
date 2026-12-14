@@ -6,12 +6,12 @@
    images self-hosted in img/normie/, "n-" storage keys, no medicine. Missing Normie file -> MW_noNormie. Check with glimpsis/check.py.
    Practice ("Sign spotting practice"): 5 random PAST daily images a round, one pick each, never counts (no stats, streaks or shares).
    Glimpsathon ("Ten on Tuesday", from 2026-11-17): puzzles/athon/YYYY-MM-DD.json (Normie: puzzles/athon/normie/) =
-   {date, number, items:[10 x {difficulty, context?, img:{url, source, page, author, licence, licence_url, alt}, answer, wrong:[5], why, pearl}]},
+   {date, number, items:[10 x {difficulty, context?, img:{url, source, page, author, licence, licence_url, alt}, answer, wrong:[5], why, look?, pearl}]},
    items ramp 3 Easy, 3 Medium, 3 Hard, 1 Genius; images in img/athon/(normie/)YYYY-MM-DD-NN.jpg. One pick each, one scored go,
    stored in "glm-athon-<date>" (separate from daily stats). */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "9", TRIES = 3;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "10", TRIES = 3;
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), NAME = NORMIE ? "Glimpsis (Normie)" : "Glimpsis", PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/";
   var NT = { q: "What is it?", foot: "Real close-ups and microscope images of everyday things, animals and plants, from Wikimedia Commons under free licences (public domain, CC0, CC BY, CC BY-SA), credited under each image. Just for fun.", alt: "Mystery close-up for today’s puzzle", unit: "close-up" };
   var root = document.getElementById("glm");
@@ -241,7 +241,14 @@
     if (!s.t0 && !s.done) { s.t0 = Date.now(); put(aKey(A.date), s); }
     SP = { kind: "athon", A: A, items: A.items, picks: s.picks.slice(), s: s, i: Math.min(s.picks.length, A.items.length), shown: false };
     spShow(true); spRender();
-    clearInterval(spTimer); spTimer = setInterval(function () { var c = $("clock"); if (c && SP && SP.kind === "athon" && !SP.s.done) c.textContent = "⏱ " + mmss((Date.now() - SP.s.t0) / 1000); }, 1000);
+    // 15 Dec 2026: the clock only counts time on the page. Time away (tab hidden, or page closed and reopened) is skipped.
+    if (!s.done && s.seen && Date.now() - s.seen > 5000) { s.t0 += Date.now() - s.seen; } s.seen = Date.now(); put(aKey(A.date), s);
+    clearInterval(spTimer); spTimer = setInterval(function () {
+      if (!SP || SP.kind !== "athon" || SP.s.done) return;
+      var now = Date.now(); if (document.hidden) return;
+      if (now - SP.s.seen > 5000) SP.s.t0 += now - SP.s.seen; SP.s.seen = now; put(aKey(SP.A.date), SP.s);
+      var c = $("clock"); if (c) c.textContent = "⏱ " + mmss((now - SP.s.t0) / 1000);
+    }, 1000);
   }
   var PRAC_KEY = PFX + "glm-prac-seen";
   function startPractice() {
@@ -293,7 +300,7 @@
         return '<button type="button" class="opt' + cls + '" data-o="' + esc(o) + '"' + (done ? " disabled" : "") + ">" + esc(o) + "</button>";
       }).join("") + "</div>" +
       (done ? '<div class="spfb ' + (p === it.answer ? "ok" : "no") + '" id="glm-spfb"><p class="verdict ' + (p === it.answer ? "ok" : "no") + '">' + (p === it.answer ? "Spotted" : "Not quite. It’s " + esc(it.answer)) + "</p>" + (SP.sass ? '<p class="sass">' + esc(SP.sass) + "</p>" : "") +
-        "<p>" + esc(it.why) + "</p>" + (!a && it.pearl ? '<div class="pearl"><b>' + (NORMIE ? "Fun fact" : "Teaching pearl") + "</b><p>" + esc(it.pearl) + "</p></div>" : "") +
+        "<p>" + esc(it.why) + "</p>" + (it.look ? '<p class="look"><b>Look for:</b> ' + esc(it.look) + "</p>" : "") + (it.pearl ? '<div class="pearl"><b>' + (NORMIE ? "Fun fact" : "Teaching pearl") + "</b><p>" + esc(it.pearl) + "</p></div>" : "") + // 15 Dec 2026: pearl on every answer card, not only in the end list
         '<button type="button" class="btn" id="glm-snext">' + (i + 1 < n ? "Next image →" : a ? "See your score" : "Finish round") + "</button></div>" : "") +
       '<p class="note"><button type="button" class="lnk" id="glm-sback">← Back to today’s Glimpsis</button>' + (a && !SP.s.done ? " Your progress is saved." : "") + "</p>";
     var box = $("sbox"); box.onclick = function () { zoom(srcOf(it.img, 2000)); }; box.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); zoom(srcOf(it.img, 2000)); } };
@@ -303,7 +310,7 @@
     else $("sopts").onclick = function (e) {
       var b = e.target.closest(".opt"); if (!b || SP.picks[i] != null) return;
       var o = b.getAttribute("data-o"); SP.picks[i] = o;
-      if (a) { SP.s.picks = SP.picks.slice(); if (SP.picks.length >= n && SP.picks.every(function (x) { return x != null; })) { SP.s.done = true; SP.s.t1 = Date.now(); } put(aKey(SP.A.date), SP.s); }
+      if (a) { SP.s.picks = SP.picks.slice(); if (SP.picks.length >= n && SP.picks.every(function (x) { return x != null; })) { var nw = Date.now(); if (SP.s.seen && nw - SP.s.seen > 5000) SP.s.t0 += nw - SP.s.seen; SP.s.done = true; SP.s.t1 = nw; } put(aKey(SP.A.date), SP.s); }
       SP.sass = o === it.answer ? pick(["Sharp eyes.", "Nailed it.", "One look. Done.", "Textbook spot."]) : pick(SASS.wrong);
       spRender();
     };
@@ -313,7 +320,7 @@
     var rows = SP.items.map(function (it, i) {
       var p = SP.picks[i], ok = p === it.answer; if (ok) sc++;
       return '<li class="' + (ok ? "ok" : "no") + '"><img src="' + esc(srcOf(it.img, 240)) + '" alt="' + esc(it.img.alt || it.answer) + '" loading="lazy" referrerpolicy="no-referrer"><div><b>' + (i + 1) + ". " + esc(it.answer) + (ok ? " ✓" : " ✕") + "</b>" +
-        (!ok && p ? '<small class="yours">You picked: ' + esc(p) + "</small>" : "") + "<p>" + esc(a ? it.pearl : it.why) + '</p><small class="credit">' + spCredit(it.img, true) + "</small></div></li>";
+        (!ok && p ? '<small class="yours">You picked: ' + esc(p) + "</small>" : "") + '<small class="credit">' + spCredit(it.img, true) + "</small></div></li>"; // 15 Dec 2026: slim recap (the teaching is on each answer card now)
     }).join("");
     var grid = SP.items.map(function (it, i) { return SP.picks[i] === it.answer ? "🟩" : "🟥"; }).join("");
     var secs = a ? (SP.s.t1 - SP.s.t0) / 1000 : 0;
