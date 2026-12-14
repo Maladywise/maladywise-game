@@ -171,8 +171,22 @@
     return cache[m];
   }
   function prevMonth(m) { var p = m.split("-").map(Number); p[1]--; if (!p[1]) { p[1] = 12; p[0]--; } return p[0] + "-" + ("0" + p[1]).slice(-2); }
+  // From 15 Dec 2026 (owner): on Tuesdays Glimpsathon replaces the daily image (10 images, not 11). Finishing it counts as
+  // that day's Glimpsis (done tick, streak), so the home page and "next game" buttons treat it like any other day.
+  var TUE_FROM = "2026-12-15";
+  function tueOnly(d) { return isAthonDay(d) && d >= TUE_FROM; }
   function show(date) {
     today = date; loadDay(); P = null;
+    if (tueOnly(date)) return athonFile(date).then(function (A) {
+      if (!A || !A.items || !A.items.length) return showDaily(date);
+      $("play").hidden = true; $("result").hidden = true; $("badge").hidden = true; say("");
+      $("eyebrow").textContent = (isLive() ? "Glimpsathon" : "Archive") + " · #" + A.number + " · " + nice(date);
+      $("report").innerHTML = '<p class="empty">Tuesday is Glimpsathon: ten images instead of one. Back to a single image tomorrow.</p>';
+      renderArchive(); renderXbox(); startAthon(A);
+    });
+    return showDaily(date);
+  }
+  function showDaily(date) {
     return month(date.slice(0, 7)).then(function (list) {
       P = list.filter(function (x) { return x.date === date; })[0] || null;
       if (!P) {
@@ -192,7 +206,7 @@
   function renderArchive() {
     var m = REAL.slice(0, 7);
     Promise.all([prevMonth(m) < (NORMIE ? "2026-11" : "2026-10") ? Promise.resolve([]) : month(prevMonth(m)), month(m)]).then(function (ls) {
-      var past = [].concat(ls[0], ls[1]).filter(function (x) { return x.date < REAL; }).reverse();
+      var past = [].concat(ls[0], ls[1]).filter(function (x) { return x.date < REAL && !tueOnly(x.date); }).reverse(); // replaced Tuesday dailies stay unseen (practice pool still uses them)
       var rows = past.map(function (x) {
         var s = load(PFX + "glm-day-" + x.date, null), mark = !s || !s.done ? "" : s.win ? " ✓" : " ✕";
         return '<button type="button" class="arow' + (x.date === today ? " on" : "") + '" data-d="' + x.date + '"><span>#' + x.number + " · " + nice(x.date) + mark + '</span><span class="badge ' + x.difficulty + '">' + x.difficulty + "</span></button>";
@@ -225,7 +239,7 @@
       var s = load(aKey(d), null), n = A.items.length, sc = s ? s.picks.filter(function (p, i) { return A.items[i] && p === A.items[i].answer; }).length : 0;
       var btn = !s || !s.picks.length ? "Start Glimpsathon" : s.done ? "See your " + sc + "/" + n : "Carry on (" + s.picks.length + "/" + n + ")";
       x.innerHTML = '<p class="xt">🔎 Today is Glimpsathon: ' + n + " " + AUNIT + ", one go</p>" +
-        '<p class="xs">Ten on Tuesday, #' + esc(A.number) + ". Easy to Genius, one pick each. The clock is just for fun. Today’s daily image is still below.</p>" +
+        '<p class="xs">Ten on Tuesday, #' + esc(A.number) + ". Easy to Genius, one pick each. The clock is just for fun." + (tueOnly(d) ? " It replaces the daily image today." : " Today’s daily image is still below.") + "</p>" +
         '<button type="button" class="btn" id="glm-xgo">' + btn + "</button>";
       x.hidden = false;
       $("xgo").onclick = function () { startAthon(A); };
@@ -249,6 +263,19 @@
       if (now - SP.s.seen > 5000) SP.s.t0 += now - SP.s.seen; SP.s.seen = now; put(aKey(SP.A.date), SP.s);
       var c = $("clock"); if (c) c.textContent = "⏱ " + mmss((now - SP.s.t0) / 1000);
     }, 1000);
+  }
+  function athonCounts(A, picks) {
+    if (!tueOnly(A.date) || A.date !== REAL) return;
+    var sc = picks.filter(function (p, i) { return A.items[i] && p === A.items[i].answer; }).length, win = sc >= Math.ceil(A.items.length / 2);
+    var dk = PFX + "glm-day-" + A.date, d0 = load(dk, null);
+    if (d0 && d0.done) return; // already played today's single image before the switch
+    if (stats.last !== A.date) {
+      var yest = stats.last && dayNum(A.date) - dayNum(stats.last) === 1;
+      stats.played++; if (win) stats.wins++;
+      stats.streak = win ? (yest ? stats.streak + 1 : 1) : 0; stats.best = Math.max(stats.best, stats.streak);
+      stats.last = A.date; put(SKEY, stats); // tries-per-solve chart left alone: it's about single images
+    }
+    put(dk, { picks: [], done: true, win: win, athon: sc });
   }
   var PRAC_KEY = PFX + "glm-prac-seen";
   function startPractice() {
@@ -302,7 +329,7 @@
       (done ? '<div class="spfb ' + (p === it.answer ? "ok" : "no") + '" id="glm-spfb"><p class="verdict ' + (p === it.answer ? "ok" : "no") + '">' + (p === it.answer ? "Spotted" : "Not quite. It’s " + esc(it.answer)) + "</p>" + (SP.sass ? '<p class="sass">' + esc(SP.sass) + "</p>" : "") +
         "<p>" + esc(it.why) + "</p>" + (it.look ? '<p class="look"><b>Look for:</b> ' + esc(it.look) + "</p>" : "") + (it.pearl ? '<div class="pearl"><b>' + (NORMIE ? "Fun fact" : "Teaching pearl") + "</b><p>" + esc(it.pearl) + "</p></div>" : "") + // 15 Dec 2026: pearl on every answer card, not only in the end list
         '<button type="button" class="btn" id="glm-snext">' + (i + 1 < n ? "Next image →" : a ? "See your score" : "Finish round") + "</button></div>" : "") +
-      '<p class="note"><button type="button" class="lnk" id="glm-sback">← Back to today’s Glimpsis</button>' + (a && !SP.s.done ? " Your progress is saved." : "") + "</p>";
+      '<p class="note"><button type="button" class="lnk" id="glm-sback">' + (a && tueOnly(SP.A.date) ? "← Practice and past images" : "← Back to today’s Glimpsis") + '</button>' + (a && !SP.s.done ? " Your progress is saved." : "") + "</p>";
     var box = $("sbox"); box.onclick = function () { zoom(srcOf(it.img, 2000)); }; box.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); zoom(srcOf(it.img, 2000)); } };
     box.querySelector("img").onerror = function () { box.innerHTML = '<p class="err">The image didn’t load. Try refreshing.</p>'; };
     $("sback").onclick = function () { spShow(false); renderXbox(); };
@@ -310,7 +337,7 @@
     else $("sopts").onclick = function (e) {
       var b = e.target.closest(".opt"); if (!b || SP.picks[i] != null) return;
       var o = b.getAttribute("data-o"); SP.picks[i] = o;
-      if (a) { SP.s.picks = SP.picks.slice(); if (SP.picks.length >= n && SP.picks.every(function (x) { return x != null; })) { var nw = Date.now(); if (SP.s.seen && nw - SP.s.seen > 5000) SP.s.t0 += nw - SP.s.seen; SP.s.done = true; SP.s.t1 = nw; } put(aKey(SP.A.date), SP.s); }
+      if (a) { SP.s.picks = SP.picks.slice(); if (SP.picks.length >= n && SP.picks.every(function (x) { return x != null; })) { var nw = Date.now(); if (SP.s.seen && nw - SP.s.seen > 5000) SP.s.t0 += nw - SP.s.seen; SP.s.done = true; SP.s.t1 = nw; athonCounts(SP.A, SP.picks); } put(aKey(SP.A.date), SP.s); }
       SP.sass = o === it.answer ? pick(["Sharp eyes.", "Nailed it.", "One look. Done.", "Textbook spot."]) : pick(SASS.wrong);
       spRender();
     };
@@ -333,12 +360,12 @@
       '<ol class="splist">' + rows + "</ol>" +
       (a ? '<pre id="glm-sshare">' + esc(share) + '</pre>' : "") +
       '<div class="btns">' + (a ? '<button class="btn" type="button" id="glm-scopy">Copy result</button>' : '<button class="btn" type="button" id="glm-again">Another round</button>') +
-      '<button class="btn ghost" type="button" id="glm-sback">Back to today’s Glimpsis</button></div>' +
+      '<button class="btn ghost" type="button" id="glm-sback">' + (a && tueOnly(SP.A.date) ? "Practice and past images" : "Back to today’s Glimpsis") + '</button></div>' +
       (a ? '<p class="note">One scored go per Tuesday. Want more? <button type="button" class="lnk" id="glm-sprac">Practise on past images</button>.</p>' : '<p class="note">Practice rounds don’t change your stats, streak or shares.</p>') +
       // Keep playing (24 Nov 2026): Glimpsathon's end screen was a dead end. Today's daily first, then the next unplayed game.
       (function () {
         var dailyDone = !!(load(PFX + "glm-day-" + REAL, null) || {}).done, nx = window.MW_nextUnplayed ? MW_nextUnplayed("glimpsis") : [], h = "";
-        if (!dailyDone) h += '<button class="btn solid" type="button" id="glm-sdaily">Now today’s Glimpsis ›</button>';
+        if (!dailyDone && !(a && tueOnly(SP.A.date))) h += '<button class="btn solid" type="button" id="glm-sdaily">Now today’s Glimpsis ›</button>';
         if (nx[0]) h += '<a class="btn' + (dailyDone ? " solid" : "") + '" href="/' + nx[0].path + '?play">Next: ' + esc(nx[0].name) + " ›</a>";
         h += '<a class="btn ghost" href="/">All puzzles</a>';
         return '<div class="btns glm-keep" style="margin-top:12px">' + h + "</div>";
