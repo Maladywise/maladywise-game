@@ -1100,8 +1100,8 @@
 },
 "deep-dives": {
 "url": "/deep-dives/",
-"key": "8bfe74ca6a49",
-"v": "4d38ea92",
+"key": "241e8cf016de",
+"v": "cbe0a410",
 "label": "Deep dives for clinicians",
 "title": "Evidence-dense topic reviews"
 },
@@ -1230,6 +1230,13 @@
 "v": "3b881afe",
 "label": "Deep dive for clinicians · #4",
 "title": "Prostate cancer"
+},
+"deep-dives-smell-disorders": {
+"url": "/deep-dives/smell-disorders/",
+"key": "38be0cb547f4",
+"v": "09d0fb7f",
+"label": "Deep dive for clinicians · #21",
+"title": "Smell disorders: deep dive"
 },
 "deep-dives-stroke": {
 "url": "/deep-dives/stroke/",

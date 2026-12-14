@@ -128,6 +128,7 @@ EXERCISES = {
 
 # deep dive folder -> (file name, alt / short caption)
 DEEP_DIVES = {
+    "smell-disorders": ("smell-disorders-anosmia-pathway-diagram", "Smell disorders diagram: nasal airway, olfactory epithelium, cribriform plate, bulb and brain, and where causes act"),
     "crps": ("complex-regional-pain-syndrome-crps-mechanism-diagram", "CRPS diagram: trigger, inflammation, IgG hypothesis, small-fibre and autonomic change, cortical remapping, Budapest"),
     "fibromyalgia": ("fibromyalgia-small-fibre-central-amplification-mechanism-diagram", "Fibromyalgia diagram: vulnerability, small-fibre loss, IgG hypothesis, central amplification, widespread pain and symptoms"),
     "chronic-pain": ("chronic-pain-central-sensitisation-nociplastic-mechanism-diagram", "Chronic pain diagram: injury, peripheral and central sensitisation, descending control, brain appraisal, chronic pain types"),
