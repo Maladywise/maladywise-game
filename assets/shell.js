@@ -2081,7 +2081,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       });
       var lead = normal[0] || on.filter(sens)[0], first = lead.dates[yr].start === today, quiet = sens(lead) || (lead.priority || 9) >= 4; // priority 4+ = a small nod, never the main day
       var themed = !NORMIE && !quiet && lead.puzzle_theme && (lead.kind === "day" || first) && !/puzzle/i.test(lead.blurb || "");
-      var one = function (t) { var m = /^[\s\S]*?[.!?](?=\s|$)/.exec(t || ""); return m ? m[0] : (t || ""); }; // first sentence only (5 Dec 2026)
+      var one = function (t) { t = t || ""; var re = /[.!?](?=\s|$)/g, m; while ((m = re.exec(t))) { var w = t.slice(0, m.index).split(/\s+/).pop(); if (m[0] === "." && /^([A-Z]|Dr|Mr|Mrs|Ms|St|Prof|Sr|Jr|vs|etc|e\.g|i\.e|No|approx|c)$/.test(w)) continue; return t.slice(0, m.index + 1); } return t; }; // first sentence only (5 Dec 2026); skips initials and abbreviations like "L. L." or "Dr." (15 Dec 2026)
       var nm = function (x) { return esc2(regionOf(x) ? x.name.replace(/\s*\([^()]+\)\s*$/, "") : x.name); };
       var also = normal.filter(function (x) { // several other days, most important first
         if (x === lead || (x.priority || 9) > 4) return false;
