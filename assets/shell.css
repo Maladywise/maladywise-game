@@ -1959,3 +1959,6 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .mt-meta .mt-r{margin-left:auto;display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;justify-content:flex-end}
 .mt-meta .mt-r .mw-mestat{font-size:13px}
 .mt-meta .mt-r .mwstreak,.mt-meta .mt-r .mw-live{font-size:12.5px}
+
+/* 14 Dec 2026 (owner): My stats moved onto the puzzle heading row, where "~3 min each" used to sit. */
+.t3-head .mw-mestat{font-size:13px;white-space:nowrap}

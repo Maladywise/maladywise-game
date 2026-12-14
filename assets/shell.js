@@ -1705,7 +1705,7 @@
       var H = window.MW_HOME || {}, line = (NORMIE ? H.taglineN : H.tagline) || (NORMIE ? "Free daily puzzles. No medicine required." : "Free daily medical puzzles, made by a GP.");
       return '<section class="mw-top" id="puzzles"><div class="mt-meta"><span class="mt-day">' + nice(today, { weekday: "short", day: "numeric", month: "short" }) + '</span><span class="pill daypill d-' + DIFF[dow] + '">' + DIFF[dow] + '</span><span class="nextin">New <b id="mw-count">' + countdown() + '</b></span>' +
         // 14 Dec 2026 (owner): My stats and the puzzle counter ride on the date line, pushed to the right.
-        '<span class="mt-r">' + streakPill() + '<span class="mw-live" hidden></span><a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a></span></div>' +
+        '<span class="mt-r">' + streakPill() + '<span class="mw-live" hidden></span></span></div>' +
         '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : '<a class="mt-cats" href="/basil-clover/" aria-label="Basil + Clover arcade game"><img src="/assets/mascots/basil.svg?v=2" alt="" width="54" height="70"><img src="/assets/mascots/clover.svg?v=1" alt="" width="52" height="68"></a>') + "</div>" +
         "</section>"; // the day's quip line and the Einstein badge count moved off the home page (24 Nov 2026; badges live on My stats)
     }
@@ -1862,7 +1862,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (!items.length) return "";
       function chip(b) { return '<span class="tl-hot ' + b[2] + '" title="Today\u2019s headline puzzle">' + b[0] + " " + b[1] + "</span>"; }
       var all = runGames(), swept = all.length && !playLeft().length;
-      return '<section class="tls" id="g-more" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s daily puzzles</h2><span>~3 min each</span></div>' +
+      return '<section class="tls" id="g-more" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s daily puzzles</h2><a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a></div>' +
         (swept ? doneCard(all.length) : "") +
         '<div class="tl-grid">' + playTile() + items.map(function (it) {
           var bd = BADGE[it.id], c = bd ? chip(bd) : "", h = it.g ? tile(it.g, c) : it.h ? timedTile(it.h, true, it.done, c) : extraTile(it.x, it.done, c);
