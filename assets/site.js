@@ -3,37 +3,7 @@ window.MW_HOME = {
   beta: false, // Beta tags on menu items and page titles (shell.js betaTags): true to show
   // Top menu. Items with "items" are dropdowns (grouped lists in the phone menu).
   // Item flags: "au" = Australian visitors only; "medical" = hidden in Normie mode. Same menu in Medical and Normie.
-  nav: [
-    { t: "Puzzles", tn: "Games", items: [
-      { t: "Today’s puzzles", href: "/", d: "New every midnight" },
-      { t: "Practice quizzes", href: "/quizzes/", d: "Anatomy, ECG, X-ray, words" },
-      { t: "All games", href: "/medical-games/", d: "Every game, plus past puzzles" },
-      { t: "Arcade", href: "/medical-games/", d: "Basil + Clover, Stackulus, Mergeon" }
-    ] },
-    { t: "For patients", medical: true, items: [
-      { t: "Patients’ hub", href: "/patients/", d: "Pain, fatigue, ADHD and more" },
-      { t: "Conditions", href: "/conditions/", d: "Plain-English fact sheets" },
-      { t: "Medicines", href: "/medicines/", d: "What it does, what to watch" },
-      { t: "Exercises", href: "/exercises/", d: "Printable rehab plans" },
-      { t: "Neurodiversity", href: "/neurodiversity/", d: "ADHD, autism and more, strengths first" },
-      { t: "Printables", href: "/printables/", d: "Checklists and questionnaires" },
-      { t: "Specialists", href: "/specialists/", d: "Newcastle + Hunter Region", au: true }
-    ] },
-    { t: "For doctors", medical: true, items: [
-      { t: "Doctors’ hub", href: "/doctors/", d: "All clinician tools" },
-      { t: "Deep dives", href: "/deep-dives/", d: "Evidence-dense topic reviews" },
-      { t: "GP School", href: "/gp-school/", d: "Free, game-style GP training" },
-      { t: "Tools", href: "/tools/", d: "Calculators, scribes and apps" },
-      { t: "Zebra Atlas", href: "/rare-conditions/", d: "Rare conditions, ranked by rarity" },
-      { t: "Clinical signs", href: "/signs/", d: "Eponymous signs, with diagrams" },
-      { t: "Diagnostic criteria", href: "/criteria/", d: "Printable checklists, with sources" }
-    ] },
-    { t: "News", items: [
-      { t: "Weekly Dose", href: "/zebra-mail/", d: "Zebra Mail: the week in health" },
-      { t: "Health Calendar", href: "/days/", d: "Today and coming up" },
-      { t: "Research", href: "/research/", d: "New studies and trials to watch" }
-    ] }
-  ],
+  nav: null, // moved to shell.js (window.MW_NAV) on 15 Dec 2026 so game pages get the full top menu too
   tagline: "Free daily medical puzzles, made by a GP.",
   taglineN: "Free daily puzzles. No medicine required.",
   // Home "Start here: today's 3" now lives in games.js (MW_START), so game pages can follow the same order.

@@ -1520,7 +1520,39 @@
   // script had set MW_LABPAST / MW_LABDATED, and the past-days button never appeared.
   if (document.readyState === "complete") labsFoot(); else document.addEventListener("DOMContentLoaded", labsFoot);
 
-  // ---------- top menu (MW_HOME.nav in site.js): links and dropdown groups ----------
+  // ---------- top menu (window.MW_NAV, below): links and dropdown groups. Same menu on every page, games included (15 Dec 2026). ----------
+  // Item flags: "au" = Australian visitors only; "medical" = hidden in Normie mode.
+  window.MW_NAV = [
+    { t: "Puzzles", tn: "Games", items: [
+      { t: "Today’s puzzles", href: "/", d: "New every midnight" },
+      { t: "Practice quizzes", href: "/quizzes/", d: "Anatomy, ECG, X-ray, words" },
+      { t: "All games", href: "/medical-games/", d: "Every game, plus past puzzles" },
+      { t: "Arcade", href: "/medical-games/", d: "Basil + Clover, Stackulus, Mergeon" }
+    ] },
+    { t: "For patients", medical: true, items: [
+      { t: "Patients’ hub", href: "/patients/", d: "Pain, fatigue, ADHD and more" },
+      { t: "Conditions", href: "/conditions/", d: "Plain-English fact sheets" },
+      { t: "Medicines", href: "/medicines/", d: "What it does, what to watch" },
+      { t: "Exercises", href: "/exercises/", d: "Printable rehab plans" },
+      { t: "Neurodiversity", href: "/neurodiversity/", d: "ADHD, autism and more, strengths first" },
+      { t: "Printables", href: "/printables/", d: "Checklists and questionnaires" },
+      { t: "Specialists", href: "/specialists/", d: "Newcastle + Hunter Region", au: true }
+    ] },
+    { t: "For doctors", medical: true, items: [
+      { t: "Doctors’ hub", href: "/doctors/", d: "All clinician tools" },
+      { t: "Deep dives", href: "/deep-dives/", d: "Evidence-dense topic reviews" },
+      { t: "GP School", href: "/gp-school/", d: "Free, game-style GP training" },
+      { t: "Tools", href: "/tools/", d: "Calculators, scribes and apps" },
+      { t: "Zebra Atlas", href: "/rare-conditions/", d: "Rare conditions, ranked by rarity" },
+      { t: "Clinical signs", href: "/signs/", d: "Eponymous signs, with diagrams" },
+      { t: "Diagnostic criteria", href: "/criteria/", d: "Printable checklists, with sources" }
+    ] },
+    { t: "News", items: [
+      { t: "Weekly Dose", href: "/zebra-mail/", d: "Zebra Mail: the week in health" },
+      { t: "Health Calendar", href: "/days/", d: "Today and coming up" },
+      { t: "Research", href: "/research/", d: "New studies and trials to watch" }
+    ] }
+  ];
   // Specialists directory is Newcastle/Hunter only: show the link to NSW/ACT time zone (closest a browser can tell without asking for location)
   var TZ_N = null;
   function myTz() { if (TZ_N === null) { try { TZ_N = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { TZ_N = ""; } } return TZ_N; }
@@ -1550,7 +1582,7 @@
   }
   function navHTML() {
     var n = 0;
-    return MW_HOME.nav.map(function (it) { // same menu in Medical and Normie
+    return MW_NAV.map(function (it) { // same menu in Medical and Normie
       if (!it.items) return '<a class="navlink' + (navHere(it.href) ? " on" : "") + '" href="' + it.href + '"' + (navHere(it.href) ? ' aria-current="page"' : "") + ">" + it.t + "</a>";
       var sub = it.items.filter(function (x) { return !(x.au && !inLocal()); }), on = sub.some(function (x) { return navHere(x.href); }), id = "mw-dd" + (n++);
       return '<div class="nav-dd' + (on ? " on" : "") + '"><button type="button" class="navlink nav-btn' + (on ? " on" : "") + '" aria-expanded="false" aria-controls="' + id + '">' + it.t +
@@ -1643,9 +1675,10 @@
     var ARC = !g && /^\/(stackulus|mergeon|basil-clover)\//.test(location.pathname); // arcade games get the same back-arrow bar as the daily games
     var sub = window.MW_HOME ? "" : "<span>" + MW_SITE.sub + "</span>";
     var bar = el('<header class="bar"><div class="bar-in">' +
-      (g || ARC ? '<a class="back" href="' + (g ? g.back || "../" : "/") + '" aria-label="Back to ' + MW_SITE.name + '">' + I.back + '<span class="back-t">' + MW_SITE.name + '</span><span class="back-mw" aria-hidden="true">MW</span>' + season() + "</a>" : '<a class="logo" href="' + (home || "/") + '">' + MW_SITE.name + season() + sub + "</a>") +
+      // 15 Dec 2026 (owner): games keep the full site menu (logo + Puzzles / For patients / For doctors / News), not just a back arrow.
+      '<a class="logo" href="' + (home || "/") + '">' + MW_SITE.name + season() + (g || ARC ? "" : sub) + "</a>" +
       '<nav class="tools" aria-label="Tools">' + modeSwitch() +
-      (!g && window.MW_HOME ? '<div class="navwrap" id="mw-nav"><button type="button" class="nav-search" data-a="search">' + I.search + '<span>Search the site</span></button>' + navHTML() +
+      (window.MW_NAV ? '<div class="navwrap" id="mw-nav"><button type="button" class="nav-search" data-a="search">' + I.search + '<span>Search the site</span></button>' + navHTML() +
         '<a class="subpill" href="#newsletter" data-a="sub">Subscribe</a></div><button class="icon-btn burger" data-a="menu" aria-label="Menu" aria-expanded="false" aria-controls="mw-nav">' + I.menu + "</button>" : "") +
       (g ? '<button class="icon-btn" data-a="help" aria-label="How to play">' + I.help + "</button>" +
            (g.extra ? "" : '<span class="mw-morewrap"><button class="icon-btn" data-a="more" aria-label="Stats and past puzzles" aria-expanded="false">' + I.stats + "</button>" + // 4 Dec 2026: stats and past puzzles share one button
@@ -2282,6 +2315,16 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   }
   // ---------- Puzzle runs (5 Dec 2026, owner) ----------
 
+  // Splash "not this one?" list (15 Dec 2026, owner): the rest of today's puzzles under the Play button, so the page isn't a dead end.
+  function spMore(g) {
+    if (BREAK_LAB[g.id] || g.archived) return "";
+    var bl = breakList(g.id, 99), ls = bl.list.filter(function (o) { return openToday(o.g); }); if (!ls.length) return ""; bl.left = ls.filter(function (o) { return !(o.st && o.st.done); }).length; // openToday: no Lunicorn off the full moon, no off-day weeklies, same as the home page
+    return '<section class="mwx sp-more"><div class="mwx-head"><b>Or try another</b><span>' + (bl.left ? bl.left + " more today" : "All done today. Show-off.") + '</span></div><div class="mwx-list">' +
+      ls.map(function (o) {
+        var done = o.st && o.st.done;
+        return '<a class="mwx-row' + (done ? " done" : "") + '" href="/' + o.g.path + '" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + o.g.icon + '</span><span class="mwx-nm">' + o.g.name + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
+      }).join("") + '</div><a class="mwx-all" href="/">All puzzles</a></section>';
+  }
   function game(id) { setTimeout(social, 0); archiveLink(id);
     var g = MW_GAMES.filter(function (x) { return x.id === id; })[0] || (window.MW_XGAMES || []).filter(function (x) { return x.id === id; })[0]; window.MW_curGame = g; // MW_XGAMES: extra games (Dx Gauntlet, Toxiquest) with the normal game page, kept out of the daily lists
     var gbx = document.getElementById("game"); if (g && gbx && gbx.getAttribute("data-back")) g = Object.assign({}, g, { back: gbx.getAttribute("data-back") }); // e.g. Toxiquest case pages go back to the calendar
@@ -2339,7 +2382,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     sp.innerHTML = '<div class="splash-in">' + archNote + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + (g.id === "toxiquest" ? mascImg(g.id, "", 44) : g.icon) + "</div><h1 class=\"sp-title\">" + g.name + "</h1><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
       '<button class="big" type="button" id="mw-play">' + (st && st.done ? "Review" : "Play") + "</button>" +
       '<div class="meta"><b>' + nice(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</b><br>" + (g.dailyLine ? g.dailyLine : g.weekly ? (g.weeklyLine || "A new quiz every Monday. Ten questions, one theme.") : "Today: " + diffFor(g, today, dow) + ". " + DIFFQ[diffFor(g, today, dow)]) +
-      (st && st.s.streak ? " &middot; Streak &#128293; " + st.s.streak : "") + "</div><p class=\"mw-live\" hidden></p></div>";
+      (st && st.s.streak ? " &middot; Streak &#128293; " + st.s.streak : "") + "</div><p class=\"mw-live\" hidden></p></div>" + spMore(g);
+    sp.classList.add("has-more");
     document.getElementById("mw-play").onclick = start; liveShow();
     window.MW_onTheme = function () { sp.style.setProperty("--accent", accentOf(g)); };
   }
