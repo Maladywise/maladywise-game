@@ -18,6 +18,7 @@ HEAD = HEAD.replace('<link rel="stylesheet" href="/tools/calckit/calc.css?v=2">\
 CSS = """<style>
 .cr-kind{display:inline-block;font:600 11px/1 Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--accent,#F1ECF8);color:var(--brand,#4A3480);margin-bottom:8px}
 .cr-kind.cls{background:#FFF1E0;color:#8A5A00}
+.cr-kind.ref{background:#E6F2EC;color:#1F6B47}
 .cr-part{border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:14px 16px;margin:14px 0;background:var(--card,#fff)}
 .cr-part h3{margin:0 0 2px;font:600 16px/1.35 Poppins,system-ui,sans-serif}
 .cr-need{font:600 12px/1.4 Poppins,system-ui,sans-serif;color:var(--brand,#4A3480);margin:0 0 8px}
@@ -53,8 +54,9 @@ def crumb(*bits):
     return '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Learn</a> &middot; ' + " &middot; ".join(bits) + "</nav>\n"
 
 def sheet(c):
-    kind = ('<span class="cr-kind cls">Classification criteria</span>' if c["kind"] == "classification"
-            else '<span class="cr-kind">Diagnostic criteria</span>')
+    labels = {"classification": '<span class="cr-kind cls">Classification criteria</span>',
+              "reference": '<span class="cr-kind ref">Reference</span>'}
+    kind = labels.get(c["kind"], '<span class="cr-kind">Diagnostic criteria</span>')
     parts = ""
     for p in c["parts"]:
         need = '<p class="cr-need">%s</p>' % E(p["need"]) if p["need"] else ""
@@ -77,8 +79,9 @@ def hub():
     body = ('<h1>Diagnostic criteria</h1>\n<p class="lede">The published criteria for conditions where the diagnosis '
             'turns on a checklist, restated plainly and built to print on one page. Every set links to the original.</p>\n'
             '<p class="cr-caveat"><b>Why no DSM.</b> The American Psychiatric Association holds copyright in the wording '
-            'of the DSM-5 criteria, so they are not reproduced here. The ICD-11 descriptions are free to quote, and will '
-            'be added for the mental health conditions.</p>\n')
+            'of the DSM-5 criteria, so they are not reproduced here, and the ICD-11 licence forbids derivative versions, '
+            'which is what a paraphrase would be. The mental health page links to the free ICD-11 text instead, and '
+            'gives the validated scales that <em>are</em> free to print.</p>\n')
     for g, items in groups.items():
         body += "<h2>%s</h2>\n<ul class=\"cr-grid\">" % E(g)
         for c in items:
