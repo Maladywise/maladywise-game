@@ -2579,6 +2579,37 @@
     "flying-fox heat stress / Australian bat lyssavirus",
     "Hendra virus"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "main_theme": "Tick-linked mammalian meat allergy (AU Health trend 'tick bite meat allergy australia'; CSIRO-led study of 14,075 Australian alpha-gal tests, page updated 13-14 Dec 2026). Zamenhof Day is priority 4, so the monthly build's eye content stays as the nod (Dxtective AACG, Glimpsis, Opacitis, Anatomegaly, Panelysis GCA, Linkase, Morphemia, 2 Zebritis prompts, Comorbix eye groups, 5 Triviosis Qs).",
+   "source": "trend",
+   "terms_used": [
+    "alpha-gal (AU Health): Triviosis Q2 replaces 'leading cause of blindness = cataract', which duplicated the already-scheduled 9am MCQ",
+    "mammalian meat allergy 3-6 h delay (CSIRO 2026): Triviosis Q3 replaces cornea transplant",
+    "paralysis tick Ixodes holocyclus, freeze don't pull (CSIRO / National Allergy Council): Triviosis Q6 replaces 'pupil = little doll' (duplicated Anatomegaly and Wordemic PUPIL)",
+    "cetuximab alpha-gal anaphylaxis (Chung, NEJM 2008): Triviosis Q10 replaces Snellen",
+    "rotavirus (US Health; UKHSA week 50: England reports 36% above 5-season average, vaccine July 2013, infant infections -77%): Triviosis Q8 replaces Pingelap",
+    "tick-borne diseases: Zebritis 'Name a disease that ticks can pass to people in the US' (CDC list of 16; 364D rickettsiosis unicorn) replaces Greek alphabet",
+    "hives: Wordemic WHEAL replaces PUPIL (duplicated Anatomegaly round 2 answer)",
+    "mammal-derived products: Comorbix 'Made from mammals' (GELATINE LANOLIN RENNET CATGUT) replaces 'Snow ___'",
+    "red meat: Gridectomy RARE clue",
+    "9am MCQ: already scheduled (Zamenhof / cataract), left as is"
+   ],
+   "niche_terms": [
+    "cetuximab and alpha-gal",
+    "364D rickettsiosis / Pacific Coast tick fever",
+    "paralysis tick freezing advice",
+    "UKHSA rotavirus above average"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "wordemic",
+    "comorbix",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched 2026-12-14T08:17Z (fresh, 7:17pm Sydney). Skipped: Bondi terror attack (AU top list; sensitive, not puzzle material), Havana syndrome (political), 'ozempic breasts' and named people (Lindsey Vonn, Mark Labbett, John Malkovich), flu/H1N1 and PJ.2.1 (used 13-14 Dec), H5 dairy worker conjunctivitis in Oregon (would have given away Glimpsis's conjunctivitis answer), mpox first case in Bangladesh, snake (AU 10K) for another day."
   }
  ],
  "suggested_days": [
