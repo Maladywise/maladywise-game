@@ -121,7 +121,7 @@ html[data-motion="reduce"] #glm *{animation:none!important;scroll-behavior:auto!
 /* phones: picture plus answers on one screen */
 @media (max-width:600px){#glm .wrap{gap:8px} #glm .imgbox{min-height:160px} #glm .imgbox img{max-height:32svh} #glm .msg:empty,#glm .hints:empty{display:none} #glm .opts{grid-template-columns:1fr 1fr;gap:6px} #glm .opt{font-size:13.5px;padding:8px 10px;min-height:44px}}
 /* practice + Glimpsathon */
-#glm .btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#glm .btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
 #glm .btn.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
 #glm .lnk{font:inherit;background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer}
 #glm .pbar{display:grid;justify-items:center;gap:4px;text-align:center}
