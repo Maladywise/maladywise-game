@@ -378,7 +378,9 @@
   var LAB_G = { sudokrine: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
-    ["dx", "wordemic", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
+    // 14 Dec 2026 (owner): the game of the day sits 4th, after Dxtective, Wordemic and Wordemic Long,
+    // so the run plays in the same order the tiles are shown.
+    ["dx", "wordemic", "wordemic-long", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
       var g = by(id); if (g && openToday(g) && out.indexOf(g) < 0) out.push(g);
     });
     return out;
@@ -1856,6 +1858,14 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         return (isPinned(a.id) - isPinned(b.id)) || (a.done - b.done) ||
                (pop ? pc(b) - pc(a) : 0) || (a.i - b.i);
       }); // Mergeon and Basil + Clover always last
+      // 14 Dec 2026 (owner): then lift the game of the day to 4th, behind Dxtective, Wordemic and Wordemic Long.
+      // Only while it is unplayed, so a finished one still sinks to the bottom with the rest.
+      (function () {
+        var d = dayGameId(); if (!d) return;
+        var at = -1;
+        for (var i = 0; i < items.length; i++) if (items[i].id === d) { at = i; break; }
+        if (at > 3 && !items[at].done && !isPinned(items[at].id)) items.splice(3, 0, items.splice(at, 1)[0]);
+      })();
       // 5 Dec 2026 (owner): the flame badges are gone. One badge only: the game of the day for this weekday.
       var BADGE = {}, dgid = dayGameId();
       if (dgid && items.some(function (it) { return it.id === dgid && it.live; })) BADGE[dgid] = ["\u2b50", "Game of the day", "gotd"];
