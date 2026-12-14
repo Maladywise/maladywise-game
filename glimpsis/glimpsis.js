@@ -299,7 +299,6 @@
     var box = $("sbox"); box.onclick = function () { zoom(srcOf(it.img, 2000)); }; box.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); zoom(srcOf(it.img, 2000)); } };
     box.querySelector("img").onerror = function () { box.innerHTML = '<p class="err">The image didn’t load. Try refreshing.</p>'; };
     $("sback").onclick = function () { spShow(false); renderXbox(); };
-    if ($("sdaily")) $("sdaily").onclick = function () { spShow(false); renderXbox(); };
     if (done) { $("snext").onclick = function () { SP.i++; SP.sass = ""; spRender(); $("sprint").scrollIntoView({ behavior: "smooth", block: "start" }); }; var fb = $("spfb"); if (fb.scrollIntoView) fb.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
     else $("sopts").onclick = function (e) {
       var b = e.target.closest(".opt"); if (!b || SP.picks[i] != null) return;
@@ -318,7 +317,7 @@
     }).join("");
     var grid = SP.items.map(function (it, i) { return SP.picks[i] === it.answer ? "🟩" : "🟥"; }).join("");
     var secs = a ? (SP.s.t1 - SP.s.t0) / 1000 : 0;
-    var share = a ? ANAME + " #" + SP.A.number + (SP.A.date < REAL ? " (archive)" : "") + " 🔎 " + sc + "/" + n + "\n" + grid.slice(0, 10) + grid.slice(10) + "\n⏱ " + mmss(secs) + "\nmaladywise.com/glimpsis/" : "";
+    var share = a ? ANAME + " #" + SP.A.number + (SP.A.date < REAL ? " (archive)" : "") + " 🔎 " + sc + "/" + n + "\n" + grid.slice(0, 10) + "\n" + grid.slice(10) + "\n⏱ " + mmss(secs) + "\nmaladywise.com/glimpsis/" : "";
     var verdict = sc === n ? "Perfect run" : sc >= n * 0.8 ? "Sharp eyes" : sc >= n / 2 ? "Solid spotting" : "Tough set";
     el.innerHTML = spHead() +
       '<div class="result"><p class="verdict ' + (sc >= n / 2 ? "ok" : "no") + '">' + verdict + (a ? "" : " · Practice: doesn’t count") + "</p>" +
@@ -339,6 +338,8 @@
       })() + "</div>";
     clearInterval(spTimer);
     $("sback").onclick = function () { spShow(false); renderXbox(); };
+    // 15 Dec 2026: this button had no handler here (it was wired on the per-image screen instead), so it did nothing.
+    if ($("sdaily")) $("sdaily").onclick = function () { spShow(false); if (today !== REAL) show(REAL); else renderXbox(); var r = $("report"); if (r) r.scrollIntoView({ behavior: "smooth", block: "start" }); };
     if ($("again")) $("again").onclick = function () { startPractice(); };
     if ($("sprac")) $("sprac").onclick = function () { startPractice(); };
     if ($("scopy")) $("scopy").onclick = function () {
