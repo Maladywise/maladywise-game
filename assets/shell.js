@@ -186,7 +186,7 @@
   function livePing() { if (document.hidden || PRIVATE_PAGE) return; try { fetch(LIVE.url + "/ping?id=" + LIVE.id + "&g=" + encodeURIComponent(liveGame()) + "&p=" + encodeURIComponent(location.pathname) + liveTz(), { method: "POST", mode: "cors", keepalive: true }).catch(function () {}); } catch (e) {} }
   // Heat level for "games played today": today's count vs the usual pace for this time of day (server: d.heat).
   var HEAT = [ // [min ratio of the usual pace, emoji, Medical comment, Normie comment, colour band h0–h5] (20 levels, Nov 2026)
-    [0, "\ud83e\udd97", "It\u2019s awfully quiet around here today", "Tumbleweeds", 0],
+    [0, "\ud83e\udd97", "Awfully quiet in here. Not a soul about.", "Tumbleweeds", 0],
     [0.25, "\ud83e\udd10", "Anaemic. Pale, tired and short of players.", "Crickets", 0],
     [0.4, "\u2744\ufe0f", "Hypothermic. Warm blankets, stat.", "Sleepy start", 0],
     [0.55, "\ud83d\udca4", "Bradycardic but stable", "Slow and steady", 1],
