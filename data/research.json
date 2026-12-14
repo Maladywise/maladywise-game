@@ -2,6 +2,48 @@
  "_about": "Research hub data. The weekly research task adds a new week at the TOP of weeks[] (3-5 studies) and keeps trials[] current. Build with: python3 _scripts/build_research.py worldwide.items lists studies or citizen-science projects anyone can join online from any country (verified on official pages).",
  "weeks": [
   {
+   "week": "8–14 December 2026",
+   "date": "2026-12-14",
+   "studies": [
+    {
+     "title": "Exercise may lower the chance of an MS relapse",
+     "what": "A review in the Journal of Neurology, Neurosurgery & Psychiatry pooled 87 randomised trials with 5,022 people with multiple sclerosis. About 5% of people in exercise groups had a relapse during the trials, compared with about 7% in comparison groups: a 27% lower relative risk. The type of exercise and whether the program ran for more or less than 10 weeks made little difference.",
+     "sowhat": "If you've got MS, regular exercise looks safe and may even help keep relapses at bay, on top of your usual treatment. Pick something you enjoy and check with your neurologist or a physio about pacing it.",
+     "evidence": "Moderate",
+     "evnote": "many randomised trials, but most were short, and relapses weren't usually their main focus",
+     "source": "BMJ Group summary of the JNNP review (9 Dec 2026)",
+     "url": "https://bmjgroup.com/exercise-likely-lessens-relapse-risk-in-multiple-sclerosis-ms/"
+    },
+    {
+     "title": "Short bursts of huffing and puffing linked to lower dementia risk",
+     "what": "A UK Biobank study in the British Journal of Sports Medicine tracked 103,684 middle-aged adults who wore an activity tracker for a week and didn't do structured exercise. Over about 7 years there were 280 dementia cases. About 2 minutes a day of short, vigorous bursts in everyday life (think stairs or a brisk dash for the bus) was linked to a 28% lower dementia risk, and about 4.5 minutes a day to roughly half the risk.",
+     "sowhat": "Taking the stairs two at a time won't hurt and might help. But this can't prove the bursts protect the brain: people in the early, silent stages of dementia may simply move less. It's a bonus, not a replacement for regular exercise.",
+     "evidence": "Weak",
+     "evnote": "large observational study; can't show cause and effect; only one week of activity data",
+     "source": "BMJ Group summary of the British Journal of Sports Medicine paper (9 Dec 2026)",
+     "url": "https://bmjgroup.com/1-2-min-bursts-of-incidental-vigorous-physical-activity-may-substantially-lower-dementia-risk/"
+    },
+    {
+     "title": "Some women with early HER2-positive breast cancer skipped surgery safely, so far",
+     "what": "AMATERAS-BC, a Japanese trial presented at the San Antonio Breast Cancer Symposium, treated 353 women with small, node-negative HER2-positive breast cancer with chemo plus targeted drugs first. The 195 women with no detectable cancer left on scans (and biopsy, for some) skipped surgery and had radiotherapy instead. After a median 4.3 years, 98.5% were free of cancer spread and 3-year survival was 99%. Local recurrence was 3.1%, and most of those were treated with surgery.",
+     "sowhat": "Promising, but not the new normal. The researchers say it hasn't been shown to match surgery, follow-up is still short, and it only applies to a narrow group. If you're in this situation, it's a question for your breast cancer team, not a reason to cancel surgery.",
+     "evidence": "Early",
+     "evnote": "no randomised comparison with surgery; one country; short follow-up",
+     "source": "AACR news release (10 Dec 2026)",
+     "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/some-women-with-early-stage-her2-positive-breast-cancer-with-no-detectable-disease-after-treatment-may-skip-surgery/"
+    },
+    {
+     "title": "A break from HER2 drugs after years of control in advanced breast cancer",
+     "what": "STOP-HER2, a small trial presented at the San Antonio Breast Cancer Symposium, followed 52 people with metastatic HER2-positive breast cancer who'd had no growth for at least 3 years on HER2-targeted drugs and chose to stop, alongside 30 who kept going. One year after stopping, 88.5% were alive with no cancer growth. All 19 who had no tumour DNA in their blood at the start stayed progression-free.",
+     "sowhat": "For a small, carefully chosen group, a treatment break might one day be an option. It's far too early to stop anything on your own: this was small, short and not randomised, and longer follow-up is planned.",
+     "evidence": "Early",
+     "evnote": "small, non-randomised trial with only 1 year of follow-up",
+     "source": "AACR news release (11 Dec 2026)",
+     "url": "https://aacr.org/about-the-aacr/newsroom/news-releases/patients-with-metastatic-her2-positive-breast-cancer-who-experienced-durable-responses-to-her2-targeted-therapy-may-stop-treatment-after-three-years"
+    }
+   ]
+  },
+  {
    "week": "1–7 December 2026",
    "date": "2026-12-07",
    "studies": [
@@ -224,8 +266,8 @@
  "trials": [
   {
    "name": "TRIUMPH (retatrutide)",
-   "q": "A weekly triple-hormone weight-loss injection. Phase 3 trials showed about 20–28% weight loss at 80 weeks in people without diabetes.",
-   "when": "Not filed yet; US approval filing still planned for the first quarter of 2027",
+   "q": "A weekly triple-hormone weight-loss injection. Phase 3 trials showed about 20–28% weight loss at 80 weeks in people without diabetes, and in December 2026 it beat tirzepatide head to head (25.7% vs 20.3%), with more people stopping due to side effects.",
+   "when": "Not filed yet; US approval filing planned by the first quarter of 2027",
    "url": "https://www.biopharmadive.com/news/lilly-retatrutide-fda-application-obesity-drug-results/825987/"
   },
   {
@@ -260,16 +302,8 @@
   }
  ],
  "recruiting": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "local": [
-   {
-    "name": "The BEYOND Study: COPD in non-smokers",
-    "what": "Looks at what drives COPD in people who don't smoke, compared with people without lung disease.",
-    "who": "Non-smoking adults with COPD, and non-smoking adults without COPD.",
-    "org": "HMRI",
-    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/the-beyond-study/",
-    "mode": "One visit of 1.5–2 hours at HMRI after a phone screen; possibly a second visit."
-   },
    {
     "name": "Minimising steroid tablets in asthma",
     "what": "Tests a more personalised asthma plan to cut the need for prednisolone courses.",
@@ -381,6 +415,30 @@
     "org": "HMRI",
     "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/assisted-reproductive-technology-in-multiple-sclerosis-and-neuromyelitis-optica-spectrum-disorders-artims/",
     "mode": "Survey plus a phone or video call; optional group chat."
+   },
+   {
+    "name": "New Australian Eating Survey (AES26)",
+    "what": "Tests a new food questionnaire against food diaries and recalls to see if it measures what people usually eat.",
+    "who": "Adults 18+ with internet access (not pregnant or breastfeeding, not smoking or vaping; other exclusions apply).",
+    "org": "HMRI / University of Newcastle",
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/new-australian-eating-survey-aes26-a-pilot-study/",
+    "mode": "Online surveys plus three visits over 6 months at the Callaghan campus."
+   },
+   {
+    "name": "Diabetic foot ulcer trial",
+    "what": "Tests an experimental skin-cell therapy added to standard wound care for foot ulcers that won't heal.",
+    "who": "Adults 18–85 with type 1 or type 2 diabetes and a foot ulcer present for at least 12 weeks.",
+    "org": "HMRI / Hunter New England Clinical Trials",
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/diabetic-foot-ulcer-clinical-trial/",
+    "mode": "Regular clinic visits in the Hunter. Contact details are on the listing."
+   },
+   {
+    "name": "Diabeating Nutrition",
+    "what": "Tests whether telehealth dietitian sessions help people on GLP-1 medicines eat well and control blood glucose.",
+    "who": "Adults with type 2 diabetes taking a GLP-1 medicine.",
+    "org": "HMRI / University of Newcastle",
+    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/diabeating-nutrition/",
+    "mode": "Two visits at the Callaghan campus, blood tests, online surveys and video consults."
    }
   ],
   "online": [
@@ -407,14 +465,6 @@
     "org": "HMRI / University of Newcastle",
     "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/enhancing-nutrition-for-cancer-survivors-online-survey/",
     "mode": "Online or by phone, anywhere in Australia."
-   },
-   {
-    "name": "Youth Vaping Prevention Study",
-    "what": "Tests text messages and surveys to help young teens steer clear of vaping.",
-    "who": "A parent or guardian and their child aged 12–15 together, including kids who've never vaped.",
-    "org": "HMRI / University of Newcastle",
-    "url": "https://hmri.org.au/get-involved/participate-in-research/join-a-research-study/youth-vaping-prevention-study/",
-    "mode": "Online and by text, anywhere in Australia."
    },
    {
     "name": "Dietary reporting: app vs paper",
@@ -483,7 +533,7 @@
   ]
  },
  "worldwide": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "items": [
    {
     "name": "Autism Research Centre volunteer database",
