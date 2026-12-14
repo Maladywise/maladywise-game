@@ -25,7 +25,8 @@ window.MW_HOME = {
       { t: "GP School", href: "/gp-school/", d: "Free, game-style GP training" },
       { t: "Tools", href: "/tools/", d: "Calculators, scribes and apps" },
       { t: "Zebra Atlas", href: "/rare-conditions/", d: "Rare conditions, ranked by rarity" },
-      { t: "Clinical signs", href: "/signs/", d: "Eponymous signs, with diagrams" }
+      { t: "Clinical signs", href: "/signs/", d: "Eponymous signs, with diagrams" },
+      { t: "Diagnostic criteria", href: "/criteria/", d: "Printable checklists, with sources" }
     ] },
     { t: "News", items: [
       { t: "Weekly Dose", href: "/zebra-mail/", d: "Zebra Mail: the week in health" },
