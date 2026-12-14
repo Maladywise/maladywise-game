@@ -37,8 +37,11 @@ def pages():
         p = os.path.join(ROOT, d, "index.html")
         if d.startswith((".", "_")) or not os.path.isfile(p):
             continue
-        head = open(p, encoding="utf-8", errors="ignore").read(4000)
-        if "MedicalCondition" in head or "MedicalWebPage" in head:
+        txt = open(p, encoding="utf-8", errors="ignore").read()
+        # 14 Dec 2026: hubs and tool pages carry MedicalWebPage too, so the old test counted /shop/ and
+        # /site-stats/ as fact sheets with no numbers. A real sheet wears the "Fact sheet" label twice,
+        # once in the breadcrumb and once as the eyebrow above the title.
+        if txt.count(">Fact sheet<") >= 2:
             yield d, p
 
 
@@ -68,12 +71,13 @@ def main():
     limit = 25
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
-    rows, no_num, just_hits = [], 0, []
+    rows, no_num, just_hits, bare = [], 0, [], []
     for slug, path in pages():
         b = body_text(path)
         n, v = len(NUM.findall(b)), len(unbacked(b))
         if n == 0:
             no_num += 1
+            bare.append(slug)
         for m in JUST.finditer(b):
             just_hits.append((slug, m.group(0).strip()))
         rows.append((v - n, n, v, slug))
@@ -83,6 +87,12 @@ def main():
     print("  no number anywhere:        %d (%.0f%%)" % (no_num, 100.0 * no_num / total if total else 0))
     print("  unbacked hedges:           %d" % sum(r[2] for r in rows))
     print('  minimising "just":         %d' % len(just_hits))
+    # 14 Dec 2026: the ranking below punishes long pages, because a longer page holds more hedges whatever
+    # its numbers. The list of pages with no number at all is the honest target, so it goes first.
+    if bare:
+        print("\nNo number anywhere (fix these first):")
+        for slug in sorted(bare):
+            print("  /%s/" % slug)
     print("\nWorst first (unbacked hedges minus numbers, numbers, hedges, page):")
     for score, n, v, slug in rows[:limit]:
         if score <= 0:
