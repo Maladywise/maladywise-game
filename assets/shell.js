@@ -216,7 +216,10 @@
     else {
       var r = n / h.expect, k = 0;
       for (var i = 0; i < HEAT.length; i++) if (r >= HEAT[i][0]) k = i;
-      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="' + HEAT[k][NORMIE ? 3 : 2] + ". About " + Math.round(r * 100) + '% of the usual pace for this time of day." aria-label="' + n + " puzzles solved today. " + HEAT[k][NORMIE ? 3 : 2] + '">' + num + (rec ? "" : " " + HEAT[k][1] + " " + HEAT[k][NORMIE ? 3 : 2].split(".")[0]) + "</span>"; // 4 Dec 2026: emoji only, wording in the tooltip, so the meta row stays on one line // 2 Dec 2026 (owner): 🧩 number, then the varying emoji and comment
+      out = '<span class="mw-heat h' + HEAT[k][4] + '" title="' + HEAT[k][NORMIE ? 3 : 2] + ". About " + Math.round(r * 100) + '% of the usual pace for this time of day." aria-label="' + n + " puzzles solved today. " + HEAT[k][NORMIE ? 3 : 2] + '">' + num + (rec ? "" : ' <span class="mw-heat-c">' + HEAT[k][1] + " " + HEAT[k][NORMIE ? 3 : 2].split(".")[0] + "</span>") + "</span>";
+    // 15 Dec 2026 (owner): the emoji and comment live in their own span so the stylesheet can drop
+    // them on a phone, where the date line has no room, and keep them on a desktop. The colour band
+    // and the tooltip carry how busy the day is either way.
     }
     // New all-time daily record: Code purple shows as well, and stays for the rest of the day
     if (rec)

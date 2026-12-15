@@ -1956,10 +1956,12 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 
 /* 14 Dec 2026 (owner): My stats and the puzzle counter sit on the date line, pushed right. On a phone they
    wrap to their own line rather than squeezing the date, and stay right-aligned there. */
-/* 15 Dec 2026 (owner): the streak and My stats moved to the Today’s Puzzles row, so the right-push
-   left the puzzle counter alone on a second line, pinned right and reading as part of the headline.
-   It now flows straight after the countdown and wraps left, under the date. */
-.mt-meta .mt-r{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;justify-content:flex-start;min-width:0}
+/* 15 Dec 2026 (owner): the counter chip sits at the right end of the date line. On a phone that
+   line has no room for the heat comment as well, so only the count shows there (see .mw-heat-c);
+   from 760px up the comment comes back and the two still share one line. */
+.mt-meta .mt-r{margin-left:auto;display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;justify-content:flex-end;min-width:0}
+.mw-heat-c{display:none}
+@media (min-width:760px){.mw-heat-c{display:inline}}
 .mt-meta .mt-r .mw-mestat{font-size:13px}
 .mt-meta .mt-r .mwstreak,.mt-meta .mt-r .mw-live{font-size:12.5px}
 
