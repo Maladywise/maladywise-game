@@ -1962,6 +1962,9 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 
 /* 14 Dec 2026 (owner): My stats moved onto the puzzle heading row, where "~3 min each" used to sit. */
 .t3-head .mw-mestat{font-size:13px;white-space:nowrap}
+/* 15 Dec 2026 (owner): the streak pill sits left of My stats in the Today’s Puzzles heading row. */
+.t3-head .t3-right{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;justify-content:flex-end}
+.t3-head .t3-right .mwstreak{font-size:12.5px;color:var(--muted)}
 
 /* 15 Dec 2026 (owner): splash keeps the rest of today's puzzles below Play, so it isn't a dead end */
 .splash.has-more{min-height:0;display:block;padding:20px 0 8px}
