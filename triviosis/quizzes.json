@@ -6379,7 +6379,7 @@
   "date": "2026-12-16",
   "number": 60,
   "difficulty": "Medium",
-  "theme": "Roll over, Beethoven: hearing",
+  "theme": "Wired for sound: caffeine, ears and the news",
   "questions": [
    {
     "q": "Today is Beethoven’s likely birthday. Contralto Caroline Unger is said to have turned him round to see the applause he couldn’t hear at the premiere of?",
@@ -6392,44 +6392,24 @@
     "e": "Vienna, 1824. It’s a story that’s been polished by years of retelling, but nobody wants to give it up."
    },
    {
-    "q": "A 2023 DNA study of locks of Beethoven’s hair found what about the cause of his deafness?",
-    "a": "No clear genetic cause",
+    "q": "In the 2026 US Monitoring the Future survey, what share of 12th graders (17 to 18 years old) said they have an energy drink or energy shot every day?",
+    "a": "About 1 in 4",
     "w": [
-     "He had otosclerosis",
-     "He had Ménière’s disease",
-     "He had Paget’s disease"
+     "About 1 in 50",
+     "About 1 in 12",
+     "About 1 in 2"
     ],
-    "e": "It did find hepatitis B and a strong risk of liver disease. The deafness kept its secret."
+    "e": "It was 23%, and 19% of 8th graders (13 to 14 years old). Daily use rose in every grade over five years, while most teenagers kept saying no to alcohol, cannabis and nicotine."
    },
    {
-    "q": "Otosclerosis causes hearing loss mainly by fixing which bone in place?",
-    "a": "The stapes",
+    "q": "Newborn intensive care units give caffeine to very premature babies to treat what?",
+    "a": "Pauses in breathing",
     "w": [
-     "The malleus",
-     "The incus",
-     "The temporal bone"
+     "Low blood sugar",
+     "Newborn jaundice",
+     "A slow heartbeat"
     ],
-    "e": "A sticky footplate. Women are affected more, and it can get worse in pregnancy."
-   },
-   {
-    "q": "Which two bedside tests use a 512 Hz tuning fork to check hearing?",
-    "a": "Rinne and Weber",
-    "w": [
-     "Romberg and Hallpike",
-     "Schirmer and Tinel",
-     "Epley and Dix"
-    ],
-    "e": "Between them, they separate conductive loss from sensorineural loss. Very cheap, surprisingly clever."
-   },
-   {
-    "q": "Under WHO’s 2021 grading, normal hearing means thresholds below about?",
-    "a": "20 dB",
-    "w": [
-     "5 dB",
-     "40 dB",
-     "60 dB"
-    ],
-    "e": "About 1.5 billion people live with some hearing loss. WHO says it’s going up."
+    "e": "It’s called apnoea of prematurity. Caffeine blocks adenosine, which wakes up the brain’s drive to breathe. In a trial of 2,006 babies it also cut chronic lung disease by about a third."
    },
    {
     "q": "Orthopaedic surgeon Tony Cicoria developed a sudden passion for piano and composing after?",
@@ -6442,14 +6422,24 @@
     "e": "Hit through a payphone in 1994. Sacks tells the story in ‘Musicophilia’."
    },
    {
-    "q": "British musician Clive Wearing was left with a memory of only seconds after an infection in 1985, yet could still conduct. What was the infection?",
-    "a": "Herpes simplex encephalitis",
+    "q": "On 11 December 2026 the US approved the first drug for pyruvate dehydrogenase complex deficiency, a rare inherited energy disorder. It lowers the build-up of what?",
+    "a": "Lactate",
     "w": [
-     "Bacterial meningitis",
-     "Lyme disease",
-     "Neurosyphilis"
+     "Ammonia",
+     "Uric acid",
+     "Homocysteine"
     ],
-    "e": "His love for his wife Deborah also survived. A striking example of how musical memory lives apart."
+    "e": "Sodium dichloroacetate takes the brake off the enzyme that feeds pyruvate into the cell’s power stations. Less pyruvate is left over to become lactate. The main trial had 34 children."
+   },
+   {
+    "q": "Which common medicine slows the body’s clearance of caffeine, so one coffee lasts longer?",
+    "a": "The combined pill",
+    "w": [
+     "Paracetamol",
+     "Loratadine",
+     "Amoxicillin"
+    ],
+    "e": "Oestrogen slows CYP1A2, the liver enzyme that clears caffeine. In two small studies its half-life rose from about 5 to 6 hours to about 8 to 11. Smoking does the opposite."
    },
    {
     "q": "Scottish percussionist Evelyn Glennie, profoundly deaf since about age 12, is known for playing?",
@@ -6462,6 +6452,16 @@
     "e": "She describes hearing as a form of touch, and has Grammys to show for it."
    },
    {
+    "q": "Shamonda virus turned up in British cattle for the first time in October 2026. What mainly spreads it?",
+    "a": "Biting midges",
+    "w": [
+     "Hard ticks",
+     "House flies",
+     "Raw milk"
+    ],
+    "e": "It can cause fever, a sudden drop in milk, and lost or malformed calves. The same family of midges spreads bluetongue. French health authorities have not identified a risk to the general public."
+   },
+   {
     "q": "Boxers and wrestlers get ‘cauliflower ear’ when a blow to the ear causes?",
     "a": "Blood to pool over the cartilage",
     "w": [
@@ -6472,14 +6472,14 @@
     "e": "The haematoma lifts the cartilage’s lining, which is its blood supply; left undrained, the cartilage dies and scars into lumps. Timely, after this month’s heavyweight bout in Cardiff."
    },
    {
-    "q": "In Sydney in 1941, Norman Gregg noticed many babies with cataracts, and went on to link them to which infection in pregnancy?",
-    "a": "Rubella",
+    "q": "England’s one-off MenB vaccine offer for 18 and 19 year olds closes to first doses on 31 December. Compared with peers who aren’t at uni, how likely are first-year students to get meningococcal disease?",
+    "a": "About 7 times as likely",
     "w": [
-     "Measles",
-     "Chickenpox",
-     "Mumps"
+     "About the same",
+     "About twice as likely",
+     "About 70 times as likely"
     ],
-    "e": "Hearing loss turned out to be part of the picture too. It’s why children are now vaccinated. Mothers’ memories gave him the first clue."
+    "e": "New friends, shared halls and close contact help the bacteria spread. By 31 October, 28% of that age group had had a first dose. Health agencies say fever, severe headache or a rash that doesn’t fade needs urgent care."
    }
   ]
  },

@@ -2610,6 +2610,36 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched 2026-12-14T08:17Z (fresh, 7:17pm Sydney). Skipped: Bondi terror attack (AU top list; sensitive, not puzzle material), Havana syndrome (political), 'ozempic breasts' and named people (Lindsey Vonn, Mark Labbett, John Malkovich), flu/H1N1 and PJ.2.1 (used 13-14 Dec), H5 dairy worker conjunctivitis in Oregon (would have given away Glimpsis's conjunctivitis answer), mpox first case in Bangladesh, snake (AU 10K) for another day."
+  },
+  {
+   "date": "2026-12-16",
+   "main_theme": "Caffeine and energy drinks (US Health trend 'energy drink' 5,000+, +1000%: Monitoring the Future 2026, NIH release 11 Dec: daily energy drink or shot use 19% of 8th, 22% of 10th, 23% of 12th graders; n=21,368). Beethoven's birthday is priority 4, so the monthly build's hearing content stays as the nod (Dxtective, Anatomegaly, Panelysis, Linkase, Morphemia, 2 Zebritis prompts, 2 Comorbix groups, 4 Triviosis Qs).",
+   "source": "trend",
+   "terms_used": [
+    "energy drinks (NIH, Monitoring the Future 2026): Triviosis Q2 replaces Beethoven hair DNA (the already-scheduled 9am MCQ gives it away)",
+    "caffeine for apnoea of prematurity (CAP trial): Triviosis Q3 replaces otosclerosis/stapes (gave away Dxtective)",
+    "combined pill slows caffeine clearance (Patwardhan 1980, Abernethy 1985): Triviosis Q6 replaces Rinne/Weber (duplicated Comorbix)",
+    "sodium dichloroacetate, first FDA approval for PDC deficiency (11 Dec 2026): Triviosis Q5 replaces WHO hearing grades",
+    "MenB vaccine (GB Health 'meningitis vaccine'; UKHSA 12 Nov 2026): Triviosis Q10 replaces Norman Gregg",
+    "Shamonda virus in GB cattle (Welsh Government, Farmers Weekly): Triviosis Q8 replaces Clive Wearing",
+    "caffeine: Zebritis 'DSM-5 caffeine intoxication' (inexhaustibility unicorn) replaces parts of the large intestine",
+    "energy drinks: Comorbix 'On energy drink labels' replaces 'Causes of hearing loss' (listed the Dxtective answer)",
+    "caffeine: Wordemic TONIC (Smithsonian: Coca-Cola 'brain tonic' 1886) replaces INCUS; Gridectomy SEED and TENSE clues",
+    "9am MCQ: already scheduled (noise and hearing), left as is"
+   ],
+   "niche_terms": [
+    "pyruvate dehydrogenase complex deficiency / sodium dichloroacetate",
+    "Shamonda virus",
+    "caffeine and CYP1A2"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "gridectomy",
+    "wordemic"
+   ],
+   "note": "trends-google.json fetched 2026-12-15T08:45Z (fresh, 7:45pm Sydney). Skipped: named people and their families' diagnoses, 'ozempic breasts', tick bite meat allergy (main theme 15 Dec), Perijove (14 Dec), mystery virus (no verified story). Arrhythmix left alone: swapping in the coffee bigeminy strip would break the 180-day gap for sinus arrhythmia."
   }
  ],
  "suggested_days": [
