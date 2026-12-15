@@ -21,10 +21,22 @@ VAGUE = re.compile(r"\b(may help|can help|may reduce|can reduce|may improve|help
 # 13 Dec 2026: any real quantity counts, not only percentages. "2 to 3 cycles", "686 women",
 # "6 to 12 weeks", "2.5 times as likely" are all the thing we are asking writers for. Bare years
 # (2021 guideline) and list numbering are not, so four-digit years are excluded.
-NUM = re.compile(r"\b\d+(?:\.\d+)?\s*(?:%|per cent)"
-                 r"|\b\d+ (?:in|of|to|out of) \d+\b"
-                 r"|\\bone in \\d+\\b"
-                 r"|\b\d+(?:\.\d+)?\s*(?:times|fold|mg|g|mmol|mmHg|kg|cm|mm|ml|units|hours|minutes|days|weeks|months|years|cycles|people|women|men|children|trials|participants)\b",
+# 15 Dec 2026: two bugs found while working the numberless list. The "one in N" branch was
+# double-escaped, so it matched the literal text rather than the pattern, and the unit list was
+# too short: "190 million children", "3,000 micrograms" and "700 to 900 mcg a day" all counted as
+# no number at all, which put pages like /vitamin-a/ on the fix-these-first list by mistake.
+_D = r"\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?"
+_UNIT = (r"times|fold|mg|mcg|micrograms?|\u00b5g|g|kg|mmol|mmHg|cm|mm|ml|L|IU|units|"
+         r"seconds|minutes|hours|days|weeks|months|years|cycles|doses|"
+         r"people|patients|women|men|children|adults|babies|infants|adolescents|students|volunteers|cases|deaths|episodes|operations|scans|samples|trials|studies|participants")
+NUM = re.compile(r"\b(?:" + _D + r")\s*(?:%|per cent)"
+                 r"|\b(?:" + _D + r") (?:in|of|to|out of) (?:" + _D + r")\b"
+                 r"|\bone in (?:" + _D + r")\b"
+                 r"|\b(?:" + _D + r")\s*(?:million|billion|thousand)\b"
+                 # a few descriptive words may sit between the figure and its noun:
+                 # "78 autistic university students", "251 trial participants".
+                 r"|\b(?:" + _D + r")(?: [a-z-]+){0,3} (?:" + _UNIT + r")\b"
+                 r"|\b(?:" + _D + r")\s*(?:" + _UNIT + r")\b",
                  re.I)
 JUST = re.compile(r"\bjust (try|relax|take it easy|get on with|push through|calm down)\b", re.I)
 # Sarcasm markers: the shapes it takes in this kind of copy. Deliberately narrow; a human reads the hits.
