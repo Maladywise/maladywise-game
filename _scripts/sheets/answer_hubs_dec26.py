@@ -6,7 +6,8 @@ def _list(items):
 
 body = ("<p class=\"lede\">Five free daily word games built from medical vocabulary. New puzzles every day at midnight, Sydney time. No sign-up, no app, no ads.</p>\n"
  "<h2>The games</h2>\n" + _list([
-  ("Wordemic", "/wordemic/", "guess the five-letter medical word in six tries, Wordle-style. Fridays are an eight-letter Long Friday."),
+  ("Wordemic", "/wordemic/", "guess the five-letter medical word in six tries."),
+  ("Wordemic Long", "/wordemic-long/", "the same game with a longer word, eight to ten letters, with extra tries."),
   ("Comorbix", "/comorbix/", "sixteen medical terms hide four groups of four, Connections-style, with lookalike red herrings."),
   ("Gridectomy", "/gridectomy/", "a five-by-five medical mini crossword."),
   ("Linkase", "/linkase/", "a word chain where each medical word links to the next."),

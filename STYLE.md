@@ -123,20 +123,16 @@ From playing the fatty liver quiz: several questions could be answered without k
 - Re-check each fact against a reputable source before publishing and write all wording fresh (no quoting books).
 
 ## Weekly specials: one long or extra version per game (owner's rule, 14 Nov 2026)
-- Mon: Morphemia Max (nine letters). Tue: Glimpsathon (ten images). Wed: no Zebritis special (Super Zebritis retired 14 Dec 2026, owner: every day is five prompts now). Thu: Super Comorbix (five groups of five, five mistakes, "super": true, moved from Tue on 5 Dec 2026; build overlapping groups where some words fit two groups but only one full solution works). Fri: Wordemic Long Friday. Sat: Long Linkase (moved from Thu on 5 Dec 2026). Sun: Anatomegaly Full Body (all five diagrams). Arrhythmix runs Mon, Wed and Fri (owner, 6 Dec 2026; was Mon and Thu, and the planned Tue/Thu/Sun switch was dropped). The 112 future ECGs were re-dated onto Mon/Wed/Fri in order; past dates untouched. Normie Arrhythmix is still Thursdays, because Normie is frozen.
+- Mon: Morphemia Max (nine letters). Tue: Glimpsathon (ten images). Wed: no Zebritis special (Super Zebritis retired 14 Dec 2026, owner: every day is five prompts now). Thu: Super Comorbix (five groups of five, five mistakes, "super": true, moved from Tue on 5 Dec 2026; build overlapping groups where some words fit two groups but only one full solution works). Fri: no Wordemic special (Long Friday retired; Wordemic Long is daily). Sat: Long Linkase (moved from Thu on 5 Dec 2026). Sun: Anatomegaly Full Body (all five diagrams). Arrhythmix runs Mon, Wed and Fri (owner, 6 Dec 2026; was Mon and Thu, and the planned Tue/Thu/Sun switch was dropped). The 112 future ECGs were re-dated onto Mon/Wed/Fri in order; past dates untouched. Normie Arrhythmix is still Thursdays, because Normie is frozen.
 - Long Linkase (every Saturday, from 5 Dec 2026; was Thursday): chain of 9 words (7 hidden, 7 strikes), "long": true in the day’s JSON. Every adjacent pair must be a real compound or common phrase. The monthly puzzle build writes Saturdays this way.
 - Sensitosis and Anatomegaly day files always hold five rounds. On ordinary days the game shows one (Sensitosis: the first standalone round; Anatomegaly: the first round with a diagram), so put the best standalone item first.
 - Still to come (need engine work): Big Grid Gridectomy, a longer Suturix board, Panelysis and Opacitis double days, Dxtective Hard Case. Don't fake these in puzzle files.
 
-## Wordemic: Long Friday
-- Every Friday (Sydney date) from 2026-11-06, Wordemic is "Long Friday" in both Medical and Normie modes. All other days stay 5 letters, 6 guesses. The game reads the length from the answer.
-- From 2026-11-20 the Friday word length varies (owner request, Nov 2026): anywhere from 7 to 15 letters. Mix lengths across the month; don't repeat a length on consecutive Fridays; roughly one 14–15-letter "monster" a month (e.g. GASTROENTERITIS, ECHOCARDIOGRAM; Normie e.g. CONGRATULATIONS). 8 letters is still fine sometimes.
-- Hard cap: no Wordemic answer is ever longer than 15 letters, Einstein included. Beyond that there are almost no real words, so players couldn't type a single guess except the answer.
-- Tries scale with length (the engine does this): 5 letters 6, 6-9 letters 7, 10-13 letters 8, 14-15 letters 9.
-- Friday answers are scheduled to 2027-03-26 in the monthly files (Normie too). When building a month, keep any existing Friday entries, fill the other days around them, sort by date, and keep numbering by date (Medical #1 = 2026-10-17; Normie #9 = 2026-11-01).
-- From April 2027, write a new long answer for every Friday: Medical = a real medical word with Australian/British spelling (no US-only spellings), mixing familiar and harder words, ideally tied to the day's theme; Normie = an everyday non-medical word. Usual one or two-sentence "definition", plain English, facts checked.
+## Wordemic and Wordemic Long
+- Long Friday is retired (owner, 14 and 16 Dec 2026). Daily Wordemic is five letters and six tries EVERY day, Fridays and Einstein days included. Never write a longer answer in wordemic/puzzles/ and never mention "longer words on Fridays" in site copy or X posts.
+- Longer words live in Wordemic Long (/wordemic-long/), daily since 11 Dec 2026: eight to ten letters, puzzles in wordemic-long/puzzles/. Tries: 7 for eight or nine letters, 8 for ten.
+- Past long Fridays stay in the Wordemic archive, so the engine still handles other lengths.
 - Guess lists: every length needs wordemic/wordsN.txt (lowercase, one per line, sorted); words6-7 and words9-15 are built from suturix/words.txt + dictionary/medical-au.txt (words8.txt as before). Add every new answer to its list. Run `python3 wordemic/check.py` after every Wordemic change (it must print OK).
-- Einstein can land on a Friday: use a genuinely hard word (e.g. PSAMMOMA 2027-01-15, SYRINGOMYELIA 2027-02-26) and add the date to MW_EINSTEIN as usual.
 - words8.txt sources: the site's Suturix and medical word lists, Webster's 2nd (public domain, via the MIT english-words package), plus plurals and verb forms of those words found in the wordfreq frequency list.
 
 ## Normie Morphemia daily theme (from 2026-11-19)
@@ -430,7 +426,7 @@ From playing the fatty liver quiz: several questions could be answered without k
 ## Weekly big versions (Big Gridectomy, Suturix Long)
 - Sundays: Big Gridectomy, a 7x7 crossword (rows[7], "big": true), in Medical and Normie. Same format as the daily grid; the engine sizes itself from rows. No 2-letter answers; avoid abbreviations and proper nouns.
 - Saturdays: Suturix Long, a 7-wide by 10-tall grid (rows[10] of 7 letters, "long": true), 70 letters, spangram edge to edge, Medical and Normie. Same word/path format as daily. Paths must not cross diagonally.
-- Other weekly specials: Mon Morphemia Max, Wed Super Zebritis, Thu Super Comorbix, Fri Wordemic Long, Sat Long Linkase.
+- Other weekly specials: Mon Morphemia Max, Wed Super Zebritis, Thu Super Comorbix, Sat Long Linkase. (Wordemic Long is daily, not a Friday special.)
 - This overrides any "Gridectomy 5x5" or fixed Suturix size in task prompts: the monthly puzzle build MUST write a Big Gridectomy every Sunday and a Suturix Long every Saturday (both modes), and the weekly topical refresh must keep those sizes and flags if it swaps one.
 
 

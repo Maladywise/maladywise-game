@@ -62,13 +62,13 @@ window.MW_GAMES = [
       "Rarely, about one day in 50, you get an Einstein. You will know it when you see it."
     ] },
   { id: "wordemic", normieMascot: true, kind: "Word guess", name: "Wordemic", path: "wordemic/", live: true, store: { stats: "wde-stats", day: "wde-day-" },
-    normie: { kind: "Word guess", tagline: "Guess the word in six tries (longer words on Fridays).", quip: "Everyday words. No Latin required.", help: [
+    normie: { kind: "Word guess", tagline: "Guess the word in six tries.", quip: "Everyday words. No Latin required.", help: [
       "Guess the hidden five-letter word in six tries. Normie mode: everyday words, no medicine.",
       "Green: right letter, right spot. Yellow: in the word, wrong spot. Grey: not in the word.",
       "Every guess must be a real five-letter word.",
       "A new word arrives at midnight, Sydney time."
     ] },
-    tagline: "Guess the medical word in six tries (longer words on Fridays).",
+    tagline: "Guess the medical word in six tries.",
     quip: "Your med school fees, finally paying off.",
     helpQuip: "Made-up words get rejected. And roasted.",
     accent: "#2E7D6B", accentDark: "#4FB39C",

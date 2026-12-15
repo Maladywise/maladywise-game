@@ -120,6 +120,7 @@ footer.site .ft-links>a,.ft-links>button{display:inline-block;padding:5px 1px;te
 .splash p{margin:0;font-size:18px;line-height:1.45;color:var(--ink)}
 .splash .meta{font-size:14px;color:var(--muted);line-height:1.5}
 .splash .meta b{color:var(--ink)}
+.splash .meta .sp-streak{display:block;white-space:nowrap}
 .big{font:600 16px var(--body);min-width:200px;padding:14px 28px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
 .big.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 

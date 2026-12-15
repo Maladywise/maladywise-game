@@ -2386,7 +2386,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     sp.innerHTML = '<div class="splash-in">' + archNote + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + (g.id === "toxiquest" ? mascImg(g.id, "", 44) : g.icon) + "</div><h1 class=\"sp-title\">" + g.name + "</h1><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
       '<button class="big" type="button" id="mw-play">' + (st && st.done ? "Review" : "Play") + "</button>" +
       '<div class="meta"><b>' + nice(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</b><br>" + (g.dailyLine ? g.dailyLine : g.weekly ? (g.weeklyLine || "A new quiz every Monday. Ten questions, one theme.") : "Today: " + diffFor(g, today, dow) + ". " + DIFFQ[diffFor(g, today, dow)]) +
-      (st && st.s.streak ? " &middot; Streak &#128293; " + st.s.streak : "") + "</div><p class=\"mw-live\" hidden></p></div>" + spMore(g);
+      (st && st.s.streak ? '<span class="sp-streak">Streak &#128293; ' + st.s.streak + "</span>" : "") + "</div><p class=\"mw-live\" hidden></p></div>" + spMore(g);
     sp.classList.add("has-more");
     document.getElementById("mw-play").onclick = start; liveShow();
     window.MW_onTheme = function () { sp.style.setProperty("--accent", accentOf(g)); };
