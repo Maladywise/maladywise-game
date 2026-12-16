@@ -112,6 +112,9 @@
     var nMed = st.found.filter(function (w) { return P.medical.indexOf(w) >= 0; }).length;
     $("fcount").textContent = "You have found " + st.found.length + " word" + (st.found.length === 1 ? "" : "s") + (nMed ? " \u00b7 " + nMed + (NORMIE ? " theme" : " medical") : "");
     var showAll = (!isLive() && st.reveal) || st.gaveUp;
+    // 17 Dec 2026 (owner): when the words are revealed they sit above the result panel, so the
+    // end-of-game scroll has to anchor here or it lands past them (same fix as Comorbix).
+    if (showAll) $("found").setAttribute("data-mwreveal", "1"); else $("found").removeAttribute("data-mwreveal");
     hintUI();
     var list = (showAll ? P.words : st.found.slice().sort());
     $("words").innerHTML = list.map(function (w) {
