@@ -2120,11 +2120,19 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var themed = !NORMIE && !quiet && lead.puzzle_theme && (lead.kind === "day" || first) && !/puzzle/i.test(lead.blurb || "");
       var one = function (t) { t = t || ""; var re = /[.!?](?=\s|$)/g, m; while ((m = re.exec(t))) { var w = t.slice(0, m.index).split(/\s+/).pop(); if (m[0] === "." && /^([A-Z]|Dr|Mr|Mrs|Ms|St|Prof|Sr|Jr|vs|etc|e\.g|i\.e|No|approx|c)$/.test(w)) continue; return t.slice(0, m.index + 1); } return t; }; // first sentence only (5 Dec 2026); skips initials and abbreviations like "L. L." or "Dr." (15 Dec 2026)
       var nm = function (x) { return esc2(regionOf(x) ? x.name.replace(/\s*\([^()]+\)\s*$/, "") : x.name); };
-      var also = normal.filter(function (x) { // several other days, most important first
-        if (x === lead || (x.priority || 9) > 4) return false;
-        if (x.kind === "month" || x.kind === "week") return dayNum(today) - dayNum(x.dates[yr].start) < 7; // 7 Dec 2026: a month only in its first week, so it does not repeat for 28 days
-        return true;
-      }).slice(0, 5);
+      // 16 Dec 2026 (owner): the list was empty on 63 days out of 90, so priority 5 now counts too, and
+      // a month or week already under way fills in when the day itself has fewer than two others. It
+      // stays off busy days, so Movember does not ride along for 30 days. Empty on 40 days out of 90.
+      var pick = function (ongoing) {
+        return normal.filter(function (x) { // several other days, most important first
+          if (x === lead || (x.priority || 9) > 5) return false;
+          var run = (x.kind === "month" || x.kind === "week") && dayNum(today) - dayNum(x.dates[yr].start) >= 7;
+          return ongoing ? run : !run;
+        });
+      };
+      var also = pick(false);
+      if (also.length < 2) also = also.concat(pick(true));
+      also = also.slice(0, 4);
       var html = quiet ? '<section class="hday quiet"><p><b>' + nm(lead) + ".</b> " + esc2(lead.blurb || "") + (lead.page && !NORMIE ? ' <a href="' + esc2(lead.page) + '">Fact sheet</a>' : "") + "</p></section>" :
         '<section class="hday' + (lead.icon ? " has-ic" : "") + '">' + (lead.icon ? '<img class="hday-ic" src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="84" height="84">' : "") + '<span class="hday-k">Today\u2019s puzzle themes</span>' +
         // 16 Dec 2026 (owner): the other days are separate sentences, up to four, and run on from the
