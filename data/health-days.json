@@ -19244,7 +19244,7 @@
      "start": "2029-02-01"
     }
    },
-   "blurb": "Alexander Selkirk was rescued from his island on this day in 1709 after four years alone. He was in better health than the crew who found him.",
+   "blurb": "Marks the rescue of Alexander Selkirk in 1709, after four years alone on an island. He was in better health than the crew who found him.",
    "puzzle_theme": "Scurvy, isolation, vitamin C, nutrition at sea",
    "icon": "lifebuoy",
    "priority": 5,
@@ -19419,7 +19419,7 @@
      "start": "2029-02-12"
     }
    },
-   "blurb": "Born 1812, the same day as Darwin. Tall, long-limbed, and still argued over as a possible case of Marfan syndrome.",
+   "blurb": "Born 1809, the same day as Darwin. Tall, long-limbed, and still argued over as a possible case of Marfan syndrome.",
    "puzzle_theme": "Marfan syndrome, connective tissue, aortic root",
    "icon": "giraffe",
    "priority": 5,
@@ -19554,19 +19554,19 @@
    "id": "toni-morrison",
    "name": "Toni Morrison's birthday",
    "kind": "day",
-   "rule": "02-19",
+   "rule": "02-18",
    "dates": {
     "2026": {
-     "start": "2026-02-19"
+     "start": "2026-02-18"
     },
     "2027": {
-     "start": "2027-02-19"
+     "start": "2027-02-18"
     },
     "2028": {
-     "start": "2028-02-19"
+     "start": "2028-02-18"
     },
     "2029": {
-     "start": "2029-02-19"
+     "start": "2029-02-18"
     }
    },
    "blurb": "Born 1931. \"If there's a book that you want to read, but it hasn't been written yet, then you must write it.\"",
@@ -22804,19 +22804,19 @@
    "id": "confucius",
    "name": "Confucius's birthday",
    "kind": "day",
-   "rule": "09-29",
+   "rule": "09-28",
    "dates": {
     "2026": {
-     "start": "2026-09-29"
+     "start": "2026-09-28"
     },
     "2027": {
-     "start": "2027-09-29"
+     "start": "2027-09-28"
     },
     "2028": {
-     "start": "2028-09-29"
+     "start": "2028-09-28"
     },
     "2029": {
-     "start": "2029-09-29"
+     "start": "2029-09-28"
     }
    },
    "blurb": "Marked across East Asia. \"The strength of a nation derives from the integrity of the home.\"",
@@ -24504,22 +24504,22 @@
    "id": "clara-immerwahr",
    "name": "Clara Immerwahr's birthday",
    "kind": "day",
-   "rule": "03-08",
+   "rule": "06-21",
    "dates": {
     "2026": {
-     "start": "2026-03-08"
+     "start": "2026-06-21"
     },
     "2027": {
-     "start": "2027-03-08"
+     "start": "2027-06-21"
     },
     "2028": {
-     "start": "2028-03-08"
+     "start": "2028-06-21"
     },
     "2029": {
-     "start": "2029-03-08"
+     "start": "2029-06-21"
     }
    },
-   "blurb": "Born 1870, the first woman to earn a chemistry doctorate in Germany, and fought her husband's work on poison gas.",
+   "blurb": "Born 1870, the first German woman awarded a doctorate in chemistry, and she fought her husband's work on poison gas.",
    "puzzle_theme": "Women in science, chemical weapons, research ethics",
    "icon": "dex-lab",
    "priority": 5,
@@ -24698,6 +24698,31 @@
    "puzzle_theme": "Alveoli, surface area, gas exchange, lung structure",
    "icon": "canary",
    "priority": 5,
+   "tags": []
+  },
+  {
+   "id": "food-waste-day",
+   "name": "International Day of Awareness of Food Loss and Waste",
+   "kind": "day",
+   "rule": "09-29",
+   "dates": {
+    "2026": {
+     "start": "2026-09-29"
+    },
+    "2027": {
+     "start": "2027-09-29"
+    },
+    "2028": {
+     "start": "2028-09-29"
+    },
+    "2029": {
+     "start": "2029-09-29"
+    }
+   },
+   "blurb": "A UN day. Roughly a fifth of the world's food is thrown away while hundreds of millions go hungry.",
+   "puzzle_theme": "Food security, malnutrition, food safety, waste",
+   "icon": "apple",
+   "priority": 4,
    "tags": []
   }
  ]
