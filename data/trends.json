@@ -2640,6 +2640,38 @@
     "wordemic"
    ],
    "note": "trends-google.json fetched 2026-12-15T08:45Z (fresh, 7:45pm Sydney). Skipped: named people and their families' diagnoses, 'ozempic breasts', tick bite meat allergy (main theme 15 Dec), Perijove (14 Dec), mystery virus (no verified story). Arrhythmix left alone: swapping in the coffee bigeminy strip would break the 180-day gap for sinus arrhythmia."
+  },
+  {
+   "date": "2026-12-17",
+   "main_theme": "IV 'wellness' infusions (AU Health trend 'iv wellness infusions hospitalisations australia', 10,000+, +1000%: TGA and Ahpra warning, six people in NSW and Victoria hospitalised after compounded IV infusions thought to contain unapproved glutathione; ABC 15 Dec 2026). First powered flight and National Maple Syrup Day are priority 4, so the monthly build's flight content stays as the nod (Dxtective, Panelysis, Wordemic, Anatomegaly, Gridectomy, 4 Triviosis Qs, 2 Zebritis prompts, Comorbix aviators).",
+   "source": "trend",
+   "terms_used": [
+    "IV wellness infusions / glutathione (AU Health): Triviosis Q4 replaces divers waiting to fly (its answer was the same as Dxtective's that day)",
+    "IV fluid history, Thomas Latta 1832: Triviosis Q2 replaces '12 seconds' (given away by the scheduled 9am MCQ thread and the home-page blurb)",
+    "first FDA-approved multi-cancer blood test (US Health 'galleri cancer test' 20,000+; FDA release 15 Dec 2026): Triviosis Q6 replaces Paul Bert",
+    "injection fevers, Florence Seibert: Triviosis Q7 replaces cosmic radiation",
+    "ianalumab for severe Sjögren's disease (FDA approval announced 15 Dec 2026): Triviosis Q9 replaces Mae Jemison",
+    "IV vitamin C and glucose meters (PMC10692626): Triviosis Q10 replaces John Stapp",
+    "cannula complications (MSD Manual): Zebritis prompt 2 replaces the gas laws, whose note hinted at Dxtective's answer",
+    "butterfly needle: Linkase BUTTERFLY NEEDLE POINT OUT BREAK DOWN replaces JET LAG chain (duplicated the Gridectomy clue)",
+    "vitamins: Comorbix Vitamins and Deficiency groups were already scheduled, kept; riboflavin note added",
+    "wellness tonics: Gridectomy JELLY clue (royal jelly)",
+    "9am MCQ: already scheduled (oxygen on planes), left as is"
+   ],
+   "niche_terms": [
+    "glutathione infusions",
+    "ianalumab / BAFF in Sjögren's disease",
+    "multi-cancer blood test (DNA methylation)",
+    "vitamin C and glucose meter interference"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "linkase",
+    "comorbix",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched 2026-12-16T08:29Z (fresh, 7:29pm Sydney). Skipped: named people (Christina Applegate, Lindsey Vonn, Katie Price's mum and others), 'vaccine monitoring' (political), PJ.2.1 Perijove (used 14 Dec), energy drinks, PDCD and MenB (used 16 Dec). The TGA alert page itself couldn't be opened; facts taken from ABC News and The New Daily."
   }
  ],
  "suggested_days": [

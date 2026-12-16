@@ -6487,18 +6487,8 @@
   "date": "2026-12-17",
   "number": 61,
   "difficulty": "Medium",
-  "theme": "Twelve seconds in the air",
+  "theme": "Drips, trips and blood tests",
   "questions": [
-   {
-    "q": "On this date in 1903 at Kitty Hawk, Orville Wright’s first powered flight lasted about?",
-    "a": "12 seconds",
-    "w": [
-     "2 seconds",
-     "2 minutes",
-     "20 minutes"
-    ],
-    "e": "Less time than most people spend finding their boarding pass."
-   },
    {
     "q": "Wilbur Wright died in 1912 of which infection?",
     "a": "Typhoid",
@@ -6510,14 +6500,34 @@
     "e": "Orville had nearly died of it in 1896, with Wilbur nursing him while reading up on flight."
    },
    {
-    "q": "In aviation medicine, ‘time of useful consciousness’ is?",
-    "a": "How long you can act sensibly after losing oxygen",
+    "q": "In the 1832 cholera epidemic, Scottish doctor Thomas Latta treated dying patients with something new. What was it?",
+    "a": "Salty water into a vein",
     "w": [
-     "The length of a pilot’s duty period",
-     "How long you can stay awake on a long-haul flight",
-     "The time to recover after a faint"
+     "Chloride of lime by mouth",
+     "A healthy person’s blood",
+     "Ice baths every hour"
+    ],
+    "e": "The first person rallied, then died within hours. He kept going, and about a third of those he treated pulled through. The Lancet published his results in June 1832. The humble drip starts here."
+   },
+   {
+    "q": "In aviation medicine, ‘time of useful consciousness’ is?",
+    "a": "Time you can act after losing oxygen",
+    "w": [
+     "Time a pilot may stay on duty",
+     "Time you can stay awake on a long flight",
+     "Time taken to recover after a faint"
     ],
     "e": "At 40,000 feet, it’s only about 15 to 20 seconds. Hence those masks."
+   },
+   {
+    "q": "This month six Australians needed hospital care after ‘wellness’ infusions thought to contain glutathione. The body makes its own glutathione from glutamate, cysteine and?",
+    "a": "Glycine",
+    "w": [
+     "Leucine",
+     "Tyrosine",
+     "Lysine"
+    ],
+    "e": "It’s a three-amino-acid antioxidant, especially concentrated in the liver. The TGA says it has not assessed the infused products for safety, quality or effectiveness, and that there’s little evidence for many of the advertised benefits. The cause is still being investigated."
    },
    {
     "q": "A 2013 NEJM study of in-flight medical emergencies found the most common problem was?",
@@ -6530,34 +6540,24 @@
     "e": "Over a third of the calls. And often a doctor was already on board, pretending to read."
    },
    {
-    "q": "Divers are told to wait before flying, mainly to avoid?",
-    "a": "Decompression sickness",
+    "q": "On 15 December the US approved the first blood test that screens for many cancers at once. What does it look for?",
+    "a": "Chemical tags on loose DNA",
     "w": [
-     "Ruptured eardrums",
-     "Nitrogen narcosis",
-     "Oxygen toxicity"
+     "Antibodies against tumours",
+     "Whole cancer cells in blood",
+     "Sugars shed by tumours"
     ],
-    "e": "Lower pressure in the cabin can bring nitrogen bubbles out of solution. It’s an unwise way to end a holiday."
+    "e": "Cancer DNA carries its own pattern of methylation. In two large trials the test found about 1 in 3 cancers (31.6% and 35%) and wrongly flagged fewer than 3 in 1,000 people without cancer. A clear result doesn’t rule cancer out, so usual screening still matters."
    },
    {
-    "q": "Who is regarded as the father of aviation medicine, for his 1878 book on barometric pressure?",
-    "a": "Paul Bert",
+    "q": "In the 1920s, patients often got sudden fevers after injections. Biochemist Florence Seibert traced most of them to?",
+    "a": "Bacteria in the distilled water",
     "w": [
-     "Louis Pasteur",
-     "Claude Bernard",
-     "John Scott Haldane"
+     "Rust from the steel needles",
+     "Glass dust from the bottles",
+     "Air bubbles in the tubing"
     ],
-    "e": "He showed low oxygen, not low pressure itself, caused the trouble. Two balloonists died in 1875 before his warning reached them."
-   },
-   {
-    "q": "Airline crew get a higher yearly dose of?",
-    "a": "Cosmic ionising radiation",
-    "w": [
-     "Microwaves",
-     "Ultraviolet A through the windows",
-     "Radon"
-    ],
-    "e": "Less atmosphere overhead, less shielding. It’s why crew are counted as radiation workers in some countries."
+    "e": "She found it during her PhD at Yale, then built a still that kept the contamination out. Sterile is not enough: bits of dead bacteria can cause fever too."
    },
    {
     "q": "The WHO project that studied blood clot risk on flights was named after the Wrights: WRIGHT. It found that after a flight over 4 hours the risk of a clot roughly?",
@@ -6567,27 +6567,27 @@
      "Increased tenfold",
      "Fell"
     ],
-    "e": "WHO Research Into Global Hazards of Travel. The absolute risk remains low. That is one very committed acronym."
+    "e": "WHO Research Into Global Hazards of Travel. The absolute risk stays low: about 1 clot for every 6,000 trips over 4 hours. That is one very committed acronym."
    },
    {
-    "q": "Mae Jemison, the first African American woman in space, was also trained as a?",
-    "a": "Doctor",
+    "q": "This week the US approved the first targeted drug for severe Sjögren’s disease, which dries out the eyes and mouth. Which cells does it remove?",
+    "a": "B cells",
     "w": [
-     "Pharmacist",
-     "Dentist",
-     "Paramedic"
+     "T cells",
+     "Mast cells",
+     "Neutrophils"
     ],
-    "e": "She had also worked for the Peace Corps in Sierra Leone and Liberia. Her CV makes everyone else’s look thin."
+    "e": "It also blocks BAFF, a survival signal those cells depend on. The gain was modest: 2.8 points better than placebo on a disease activity score at 48 weeks, in people with more active disease."
    },
    {
-    "q": "US Air Force doctor John Stapp famously rode a rocket sled to test?",
-    "a": "How much deceleration a person could survive",
+    "q": "Very large doses of vitamin C through a vein can do what to some finger-prick glucose meters?",
+    "a": "Make them read too high",
     "w": [
-     "Whether pilots could stay awake at speed",
-     "The strength of parachutes",
-     "A new jet fuel"
+     "Make them read too low",
+     "Make them show an error",
+     "Make them read ketones"
     ],
-    "e": "46.2 G in 1954, with damage to his eyes and wrists. He also pushed hard for car seatbelts."
+    "e": "Vitamin C hands electrons to the test strip, which counts them as sugar. In one person with severe kidney disease the meter read up to 4.9 mmol/L too high. The danger is insulin nobody needed. A lab test isn’t fooled."
    }
   ]
  },
