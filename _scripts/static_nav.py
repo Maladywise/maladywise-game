@@ -288,6 +288,11 @@ def postbuild():
     and copy each card into the page's JSON-LD and "Share this page" block."""
     run()
     try:
+        import qr_codes      # printed sheets: draw any missing QR code
+        qr_codes.main()
+    except Exception as e:
+        print("qr_codes skipped: %s" % e)
+    try:
         import og_cards
         og_cards.update_meta()
         import key_cards

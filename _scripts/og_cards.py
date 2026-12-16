@@ -72,6 +72,13 @@ SECTIONS = {
     "mental-health-check": ("Tool", "days/heart-calm.svg"),
     "specialists": ("Specialists", "days/cadi-rod.svg"),
 }
+SUBS = {
+    "printables": ("Printable", "days/octavia-tools.svg"),
+    "criteria": ("Diagnostic criteria", "days/stethoscope.svg"),
+    "physiology-quiz": ("Practice quiz", "mascots/triviosis.svg"),
+    "runs": ("Puzzle run", "mascots/dx.svg"),
+    "signs": ("Eponymous signs", "mascots/nomulous.svg"),
+}
 # Pages outside those sections (hubs and one-offs): (label, title, subtitle, icon)
 SPECIAL = {
     "/blood-tests/": ("Blood tests", "Blood test results explained", "What high and low results mean, in plain English", "mascots/panelysis.svg"),
@@ -152,13 +159,15 @@ def spec_for(u, p, pages=None):
     if u.startswith("/mascots/") and u.count("/") == 3:  # one page per mascot: her own drawing on the card
         try:
             h = open(os.path.join(ROOT, u.strip("/"), "index.html"), encoding="utf-8").read()
-            m = re.search(r'class="mz-hero"><img src="/assets/(mascots/[^"?]+)[^"]*"[^>]*><div><h1>([^<]+)</h1><p class="mz-role">([^<]+)</p>', h)
+            m = re.search(r'class="mz-hero"><img src="/assets/(mascots/[^"?]+)[^"]*"[^>]*><div><h1>([^<]+)</h1><p class="mz-role">(?:<a [^>]*>)?([^<]+)(?:</a>)?</p>', h)
             if m: return ("Malady Wise mascots", html.unescape(m.group(2)), html.unescape(m.group(3)), m.group(1))
         except OSError:
             pass
     if p["sec"] not in SECTIONS or u in static_nav.HUBS:
         return None
     label, icon = SECTIONS[p["sec"]]
+    if p["sec"] == "sub":   # folders that aren't handouts
+        label, icon = SUBS.get(u.split("/")[1], (label, icon))
     if p["sec"] == "deep-dives":
         d = og_card_data(p)
         if d:

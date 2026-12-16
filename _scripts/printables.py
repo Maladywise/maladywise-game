@@ -16,6 +16,7 @@ CSS = """<style>
 .pr-btn{font:600 15px var(--body);border:0;border-radius:999px;padding:11px 20px;background:var(--brand,#4A3480);color:var(--card,#fff);cursor:pointer}
 .pr-sheet{background:#fff;color:#1d1a24;border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:20px 20px 16px;font-size:14px;line-height:1.5}
 .pr-sheet li,.pr-sheet p,.pr-sheet td,.pr-sheet th,.pr-sheet span,.pr-sheet h3{color:#1d1a24}.pr-sheet li{font-size:1em!important;line-height:inherit}
+.pr-sheet a{color:#4A3480}.pr-bar a{display:inline-flex;align-items:center;min-height:44px}
 .pr-brand{margin:0 0 4px;font:700 10.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#6B5A93}
 .pr-sheet h2{font-size:18px;line-height:1.25;margin:0 0 10px;color:#2E1F57}.pr-sheet .pr-sub{margin:0 0 10px;color:#3b3646}
 .pr-who{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin:0 0 14px}.pr-who span{border-bottom:1px solid #8a8496;padding:8px 0 2px;color:#555;font-size:12px}
@@ -36,7 +37,7 @@ CSS = """<style>
 .pr-hub{list-style:none!important;padding:0!important;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .pr-hub li{margin:0!important}.pr-hub a{display:block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
 .pr-hub b{display:block;color:var(--brand,#4A3480)}.pr-hub span{font-size:14px}
-@media screen and (max-width:520px){.pr-sheet{padding:16px 12px 12px}.pr-t th,.pr-t td{padding:6px 5px}.pr-t td.a{min-width:0}.pr-opt{display:block;margin:2px 0;white-space:normal}.pr-t td.q{min-width:0;font-size:14px;line-height:1.35}.pr-t th{font-size:10px;padding:5px 2px;hyphens:auto;-webkit-hyphens:auto}.pr-t td.b{width:auto;padding:5px 2px}} /* phones: table fits the sheet (design polish 2 Dec 2026) */
+@media screen and (max-width:520px){.pr-sheet{padding:16px 12px 12px}.pr-t th,.pr-t td{padding:6px 5px}.pr-t td.a{min-width:0}.pr-opt{display:block;margin:2px 0;white-space:normal}.pr-t td.q{min-width:0;font-size:14px;line-height:1.35}.pr-t th{font-size:10px;letter-spacing:-.01em;padding:5px 2px;hyphens:manual;-webkit-hyphens:manual}.pr-t td.b{width:auto;padding:5px 2px}} /* phones: table fits the sheet (design polish 2 Dec 2026) */
 @media print{@page{size:A4;margin:14mm 14mm 12mm}
  html,body{background:#fff!important;height:auto!important}
  body>*:not(main),main>*:not(.pr-sheet),.mw-secret-pill{display:none!important}

@@ -16,7 +16,7 @@ HEAD = re.sub(r'<script type="application/ld\+json".*?</script>\n?', "", HEAD, f
 HEAD = HEAD.replace('<link rel="stylesheet" href="/tools/calckit/calc.css?v=2">\n', "")
 
 CSS = """<style>
-.cr-kind{display:inline-block;font:600 11px/1 Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--accent,#F1ECF8);color:var(--brand,#4A3480);margin-bottom:8px}
+.cr-kind{display:inline-block;margin-top:4px;font:600 11px/1 Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--accent,#F1ECF8);color:var(--brand,#4A3480);margin-bottom:8px}
 .cr-kind.cls{background:#FFF1E0;color:#8A5A00}
 .cr-kind.ref{background:#E6F2EC;color:#1F6B47}
 .cr-part{border:1px solid var(--line,#E7E0F2);border-radius:14px;padding:14px 16px;margin:14px 0;background:var(--card,#fff)}
@@ -32,6 +32,9 @@ CSS = """<style>
 .cr-grid b{display:block;color:var(--ink,#2B2340);font:600 15px/1.3 Poppins,system-ui,sans-serif}
 .cr-grid small{color:var(--muted,#6B5A93)}
 @media print{.cr-part{break-inside:avoid;border-color:#999}.cr-part li::before{border-color:#333;opacity:1}nav,footer,.mw-print,.cr-back{display:none!important}}
+html[data-theme="dark"] .cr-kind{background:#2E2448;color:#C9B8F2}html[data-theme="dark"] .cr-kind.cls{background:#3A2C12;color:#F3CF8E}html[data-theme="dark"] .cr-kind.ref{background:#16352A;color:#9FDDBD}html[data-theme="dark"] .cr-caveat{background:#2A2340}
+.cr-cols .cr-part li{padding-left:18px}.cr-cols .cr-part li::before{left:2px;top:15px;width:0;height:0;border:3px solid var(--brand,#4A3480);border-radius:50%;opacity:1}
+@media print{main.doc::before{content:"MALADY WISE · MALADYWISE.COM/CRITERIA";display:block;font:600 8pt Poppins,system-ui,sans-serif;letter-spacing:.14em;color:#2B2340;margin:0 0 3mm}.cr-cols{columns:2;column-gap:5mm}.cr-cols .cr-part{margin:0 0 3mm;padding:8px 12px}.cr-cols .cr-part li{padding-top:3px;padding-bottom:3px;line-height:1.35}.cr-cols .cr-part li::before{top:8px}.cr-cols~.cr-caveat{margin:6px 0}}
 </style>"""
 
 def page(path, title, desc, main, crumb):
@@ -62,12 +65,14 @@ def sheet(c):
         need = '<p class="cr-need">%s</p>' % E(p["need"]) if p["need"] else ""
         lis = "".join("<li>%s</li>" % i for i in p["items"])
         parts += '<section class="cr-part"><h3>%s</h3>%s<ul>%s</ul></section>\n' % (E(p["h"]), need, lis)
+    if c["kind"] == "reference":   # cut-offs to read, not boxes to tick; two columns in print so it fits one A4 page
+        parts = '<div class="cr-cols">\n' + parts + "</div>\n"
     src = "".join('<li><a href="%s" rel="noopener">%s</a></li>' % (E(u), E(t)) for t, u in c["src"])
     note = ("" if c["kind"] != "classification" else
             '<p class="cr-caveat"><b>These are classification criteria.</b> They were written to decide who enters a '
             'research study, so they are deliberately strict. Someone can have the condition and not meet them. '
             'Use them to structure your thinking, never to refuse a diagnosis.</p>\n')
-    return ('<p class="mw-print"><a href="javascript:window.print()">\U0001f5a8 Print or save as PDF</a></p>\n'
+    return ('<p class="mw-print"><button class="printbtn" type="button" onclick="window.print()">\U0001f5a8 Print or save as PDF</button></p>\n'
             '%s\n<h1>%s</h1>\n<p class="lede">%s</p>\n<p class="meta">%s</p>\n%s%s'
             '<p class="cr-caveat">%s</p>\n<h2>Source</h2>\n<ul class="src">%s</ul>\n'
             % (kind, E(c["name"]), E(c["what"]), E(c["year"]), note, parts, c["caveat"], src))

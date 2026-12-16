@@ -52,7 +52,7 @@ def _fix(url, hero):
 _CSS = ('<style>.mcg{list-style:none!important;margin:12px 0 24px!important;padding:0!important;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}'
         '.mcg li{margin:0!important}.mcg a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:16px;padding:14px 10px;text-decoration:none;color:var(--ink);height:100%;box-sizing:border-box;transition:border-color .15s,transform .15s}'
         '.mcg a:hover,.mcg a:focus-visible{border-color:var(--brand,#4A3480);transform:translateY(-2px)}.mcg img{width:84px;height:84px}.mcg b{font-size:17px}.mcg span{font-size:12.5px;color:var(--muted,#5C4E7E);line-height:1.35}'
-        '.mcg i{font-style:normal;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent,#4A3480)}</style>\n')
+        '.mcg i{font-style:normal;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand,#4A3480)}</style>\n')
 def _tile(a):
     k, name, role, href, what, vibe, story, cheer, kind, slug = a
     return ('<li><a href="/mascots/%s/"><img src="/assets/mascots/%s.svg" alt="" width="84" height="84" loading="lazy"><b>%s</b><i>%s</i><span>%s</span></a></li>'
@@ -97,19 +97,19 @@ def _sec(title, intro, items):
 _MCSS = ('<style>.mz-grid{display:grid;gap:14px;margin:12px 0 26px}'
          '.mz-card{background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:16px;padding:12px 14px;scroll-margin-top:96px}'
          '.mz-hd{display:flex;gap:14px;align-items:flex-start}.mz-hd img{flex:none;width:96px;height:96px}'
-         '.mz-hd h3{margin:0;font-size:21px}.mz-role{margin:1px 0 0;font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4A3480)}'
-         '.mz-vibe{margin:5px 0 0;font-size:15px}.mz-go{display:inline-block;margin-top:7px;font-weight:600;font-size:14px}'
-         '.mz-more{margin-top:10px}.mz-more summary{cursor:pointer;font-weight:600;color:var(--accent,#4A3480);font-size:14px}'
+         '.mz-hd h3{margin:0;font-size:21px}.mz-role{margin:1px 0 0;font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--brand,#4A3480)}'
+         '.mz-vibe{margin:5px 0 0;font-size:15px}.mz-go{display:inline-flex;align-items:center;min-height:44px;margin-bottom:-8px;font-weight:600;font-size:14px}'
+         '.mz-more{margin-top:0}.mz-card .mz-more{margin-bottom:-12px}.mz-more summary{cursor:pointer;font-weight:600;color:var(--brand,#4A3480);font-size:14px}'
          '.mz-more p{font-size:15px;line-height:1.6}.mz-ck{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6B5A93);margin:14px 0 4px}'
          '.mz-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:10px 0 12px}'
-         '.mz-facts div{background:var(--bg,#FAF7F2);border-radius:11px;padding:8px 10px}.mz-facts dt{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#4A3480)}'
+         '.mz-facts div{background:var(--bg,#FAF7F2);border-radius:11px;padding:8px 10px}.mz-facts dt{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand,#4A3480)}'
          '.mz-facts dd{margin:2px 0 0;font-size:14.5px;line-height:1.4}'
          '.mz-cheer{list-style:none!important;padding:0!important;display:grid;gap:6px;margin:0 0 4px!important}.mz-cheer li{margin:0!important;background:var(--bg,#FAF7F2);border-radius:10px;padding:7px 10px;font-style:italic;font-size:14px}'
          '.mz-moods{list-style:none!important;padding:0!important;margin:4px 0 10px!important;display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(74px,1fr))}'
          '.mz-moods li{margin:0!important;text-align:center;font-size:11.5px;color:var(--muted,#6B5A93)}.mz-moods img{display:block;margin:0 auto}'
          '.mz-more video{display:block;margin:8px auto 0;width:min(100%,320px);height:auto;border-radius:14px;background:#1B1430}'
          '.mz-jump{list-style:none!important;padding:0!important;display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px!important}.mz-jump li{margin:0!important}'
-         '.mz-jump a{display:inline-block;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:999px;padding:5px 11px;text-decoration:none;font-size:13.5px}'
+         '.mz-jump a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center;box-sizing:border-box;background:var(--card,#fff);border:1px solid var(--line,#E7E0F2);border-radius:999px;padding:5px 11px;text-decoration:none;font-size:13.5px}'
          '@media(max-width:520px){.mz-hd img{width:76px;height:76px}.mz-hd h3{font-size:19px}}</style>\n')
 
 body = ('<p class="lede">Every Malady Wise puzzle has a mascot, and every part of the site has a host. Open a card to read her story.</p>\n'

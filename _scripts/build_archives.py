@@ -510,8 +510,8 @@ STYLE = """<style>
 .ar-fig{margin:0;flex:none;width:160px}
 .ar-fig img{width:160px;height:auto;max-height:200px;object-fit:cover;border-radius:10px;display:block;background:var(--line)}
 .ar-fig figcaption{margin-top:4px;line-height:1.35}
-.ar-play{display:inline-block;margin-top:6px;font-weight:600;font-size:14px}
-.ar-top{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.ar-hub{font-weight:600;font-size:14px}
+.ar-play{display:inline-flex;align-items:center;min-height:44px;margin-bottom:-10px;font-weight:600;font-size:14px}
+.ar-top{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.ar-hub{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:14px}
 .doc .ar-top a.btn{text-decoration:none;display:inline-block;background:var(--brand);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px}
 :root[data-theme="dark"] .doc .ar-top a.btn{color:#16121F}
 @media (max-width:520px){.ar-img{flex-direction:column}.ar-fig,.ar-fig img{width:100%;max-width:320px}}

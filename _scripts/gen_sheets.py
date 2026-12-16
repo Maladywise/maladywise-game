@@ -50,6 +50,7 @@ def ladder(title, intro, steps, foot="Costs are rough Australian prices and vary
     for c, lab, t, txt, w, co, hl, wf, sass in steps:
         out += ('<li><span class="ev %s">%s</span><b>%s</b>%s<dl><dt>Works</dt><dd>%s</dd><dt>Cost</dt><dd>%s</dd><dt>How long</dt><dd>%s</dd>'
                 '<dt>Watch for</dt><dd>%s</dd></dl>%s</li>') % (c, lab, t, txt, w, co, hl, wf, '<p class="sass">%s</p>' % sass if sass else "")
+    out = re.sub(r"<dt>[^<]*</dt><dd>\s*</dd>", "", out)   # no label without an answer
     return out + "</ol>\n<p class=\"evkey\">%s</p>\n" % foot
 
 

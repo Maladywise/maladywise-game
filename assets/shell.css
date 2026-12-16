@@ -1990,3 +1990,21 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .splash .sp-more .mwx-list{grid-template-columns:1fr}
 }
 @media (min-width:1000px){ .bar .tools > .mw-morewrap,.bar .tools > [data-a=help],.bar .tools > [data-a=settings]{order:3} }
+
+/* 16 Dec 2026, design polish */
+.doc ul.skip.evl li{padding-left:14px}
+html.medp-on .medp .medp-cols ul.skip.evl>li{padding-left:0!important}
+html.medp-on .medp .medp-cols ul.skip.evl>li::before{display:none!important} /* no red cross beside "works well" */
+.doc ul.res li{position:relative}.doc ul.res li a::after{content:"";position:absolute;inset:0;border-radius:12px} /* whole card is the link */
+.tl.tl-off{opacity:1}.tl.tl-off .tl-ic{opacity:.5}.tl.tl-off b,.tl.tl-off small{color:var(--muted)}
+.mw-gchips button,.qk-rounds a{min-height:44px;box-sizing:border-box}.qk-rounds a{display:inline-flex;align-items:center}
+@media (max-width:600px){
+  .mwx-row{gap:8px}.mwx-nm{white-space:normal;line-height:1.25;text-overflow:clip}
+  .mwt-tx span{white-space:normal}
+  .tl-hot.gotd{white-space:normal;text-overflow:clip;padding:1px 4px;max-width:calc(100% + 10px);margin-inline:-5px}
+  footer.site.mwf .mwf-row a{min-height:44px;padding:0}
+  .mw-install button#mw-install-go,.mwline .nl-x{min-height:44px}.mwline .nl-x{min-width:44px}
+}
+.mw-allg.mw-allg-shut>h2#archived{display:none} /* no heading for a folded-away list */
+.mw-gchips+.azbar{margin-top:10px}
+.mw-archived a,.mg-foot a{color:var(--brand)}

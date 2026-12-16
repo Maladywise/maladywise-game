@@ -6,6 +6,7 @@ def opts(items):
     for gr, name, what, ev, how, watch in items:
         c, lab = G[gr]
         out += ('<li><span class="ev %s">%s</span><b>%s</b>%s<dl><dt>Evidence</dt><dd>%s</dd><dt>How</dt><dd>%s</dd><dt>Watch for</dt><dd>%s</dd></dl></li>' % (c, lab, name, what, ev, how, watch))
+    out = out.replace("<dt>How</dt><dd></dd>", "").replace("<dt>Watch for</dt><dd></dd>", "")   # no label without an answer
     return out + "</ol>\n"
 def sec(t, intro, items): return "<h2>%s</h2>\n<p class=\"evkey\">%s</p>\n%s" % (t, intro, opts(items))
 CR = lambda last, url: [("Malady Wise", "/"), ("Conditions", "/conditions/"), (last, url)]

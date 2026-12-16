@@ -7,6 +7,7 @@ def opts(items):
         c, lab = G[gr]
         out += ('<li><span class="ev %s">%s</span><b>%s</b>%s<dl><dt>Evidence</dt><dd>%s</dd><dt>How</dt><dd>%s</dd><dt>Watch for</dt><dd>%s</dd></dl></li>'
                 % (c, lab, name, what, ev, how, watch))
+    out = out.replace("<dt>How</dt><dd></dd>", "").replace("<dt>Watch for</dt><dd></dd>", "")   # no label without an answer
     return out + "</ol>\n"
 
 def sec(t, intro, items):

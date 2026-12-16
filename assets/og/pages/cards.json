@@ -939,93 +939,93 @@
 },
 "criteria-coeliac-disease": {
 "url": "/criteria/coeliac-disease/",
-"key": "ce6f6f1f9341",
-"v": "248ae394",
-"label": "Exercise handout",
+"key": "19db0f5866d9",
+"v": "5c9245a2",
+"label": "Diagnostic criteria",
 "title": "Coeliac disease"
 },
 "criteria-fibromyalgia": {
 "url": "/criteria/fibromyalgia/",
-"key": "c8ef3616aad2",
-"v": "aa56f712",
-"label": "Exercise handout",
+"key": "4c95c9b5c914",
+"v": "fc4071ae",
+"label": "Diagnostic criteria",
 "title": "Fibromyalgia"
 },
 "criteria-giant-cell-arteritis": {
 "url": "/criteria/giant-cell-arteritis/",
-"key": "21aa2d3d956f",
-"v": "3757f0fe",
-"label": "Exercise handout",
+"key": "84653cae0a4d",
+"v": "3f467a4b",
+"label": "Diagnostic criteria",
 "title": "Giant cell arteritis"
 },
 "criteria-gout": {
 "url": "/criteria/gout/",
-"key": "2ef886881069",
-"v": "c97af8f5",
-"label": "Exercise handout",
+"key": "e8fbf3a9b3ac",
+"v": "529700bf",
+"label": "Diagnostic criteria",
 "title": "Gout"
 },
 "criteria-heds": {
 "url": "/criteria/heds/",
-"key": "703d95f56609",
-"v": "c2941fa4",
-"label": "Exercise handout",
+"key": "5fbf83b3f76a",
+"v": "e2df4222",
+"label": "Diagnostic criteria",
 "title": "Hypermobile Ehlers-Danlos syndrome (hEDS)"
 },
 "criteria-lupus": {
 "url": "/criteria/lupus/",
-"key": "3336795e767a",
-"v": "ff29f0ce",
-"label": "Exercise handout",
+"key": "b68862957cee",
+"v": "cc4d1771",
+"label": "Diagnostic criteria",
 "title": "Systemic lupus erythematosus (SLE)"
 },
 "criteria-mcas": {
 "url": "/criteria/mcas/",
-"key": "dd971206d1f4",
-"v": "54b0556c",
-"label": "Exercise handout",
+"key": "9d08380746b9",
+"v": "f8420912",
+"label": "Diagnostic criteria",
 "title": "Mast cell activation syndrome (MCAS)"
 },
 "criteria-me-cfs": {
 "url": "/criteria/me-cfs/",
-"key": "5f5c8a0971ff",
-"v": "8c94f5e3",
-"label": "Exercise handout",
+"key": "8164869471e4",
+"v": "62cf78d3",
+"label": "Diagnostic criteria",
 "title": "ME/CFS"
 },
 "criteria-mental-health-scales": {
 "url": "/criteria/mental-health-scales/",
-"key": "5e756f52b9ff",
-"v": "e13ccdfd",
-"label": "Exercise handout",
+"key": "c1d9cf6d08f1",
+"v": "2010e574",
+"label": "Diagnostic criteria",
 "title": "Mental health scales you can print free"
 },
 "criteria-polymyalgia-rheumatica": {
 "url": "/criteria/polymyalgia-rheumatica/",
-"key": "ccd126088c99",
-"v": "28994dea",
-"label": "Exercise handout",
+"key": "200ee1734d19",
+"v": "84450190",
+"label": "Diagnostic criteria",
 "title": "Polymyalgia rheumatica"
 },
 "criteria-pots": {
 "url": "/criteria/pots/",
-"key": "a560f08d0c06",
-"v": "dd937250",
-"label": "Exercise handout",
+"key": "778730e37169",
+"v": "03684333",
+"label": "Diagnostic criteria",
 "title": "Postural orthostatic tachycardia syndrome"
 },
 "criteria-rheumatoid-arthritis": {
 "url": "/criteria/rheumatoid-arthritis/",
-"key": "16383cec324a",
-"v": "a7cd0d9e",
-"label": "Exercise handout",
+"key": "41cf2b210849",
+"v": "b1c742f2",
+"label": "Diagnostic criteria",
 "title": "Rheumatoid arthritis"
 },
 "criteria-sjogrens": {
 "url": "/criteria/sjogrens/",
-"key": "57888cfb9bee",
-"v": "773d73f6",
-"label": "Exercise handout",
+"key": "1e4a57b6eaa0",
+"v": "4ab8552b",
+"label": "Diagnostic criteria",
 "title": "Sjögren’s"
 },
 "crohns-disease": {
@@ -2367,30 +2367,30 @@
 },
 "mascots-fizz": {
 "url": "/mascots/fizz/",
-"key": "f3e11b37632a",
-"v": "6c4779cf",
-"label": "Exercise handout",
+"key": "930e9aac66c1",
+"v": "24ce4a1b",
+"label": "Malady Wise mascots",
 "title": "Fizz"
 },
 "mascots-shelby": {
 "url": "/mascots/shelby/",
-"key": "3edeb55b53d0",
-"v": "e1ca5711",
-"label": "Exercise handout",
+"key": "4e1943aed7f5",
+"v": "a0e487df",
+"label": "Malady Wise mascots",
 "title": "Shelby"
 },
 "mascots-sherlock": {
 "url": "/mascots/sherlock/",
-"key": "3404e2cc68a3",
-"v": "a706c56e",
-"label": "Exercise handout",
+"key": "307c16b2200e",
+"v": "90440ea8",
+"label": "Malady Wise mascots",
 "title": "Uncle Sherlock"
 },
 "mascots-tilly": {
 "url": "/mascots/tilly/",
-"key": "a361179e6adb",
-"v": "beb835ae",
-"label": "Exercise handout",
+"key": "cfda67dfa26c",
+"v": "54c23faa",
+"label": "Malady Wise mascots",
 "title": "Tilly"
 },
 "mastocytosis": {
@@ -3760,100 +3760,100 @@
 },
 "physiology-quiz-bone": {
 "url": "/physiology-quiz/bone/",
-"key": "494fa4520764",
-"v": "83d4b6dd",
-"label": "Exercise handout",
+"key": "831a8da6490a",
+"v": "38894863",
+"label": "Practice quiz",
 "title": "Bone Physiology Quiz"
 },
 "physiology-quiz-bowel": {
 "url": "/physiology-quiz/bowel/",
-"key": "4fb789a6fb83",
-"v": "8b3a98f7",
-"label": "Exercise handout",
+"key": "1c45622f497c",
+"v": "85770599",
+"label": "Practice quiz",
 "title": "Bowel Physiology Quiz"
 },
 "physiology-quiz-brain": {
 "url": "/physiology-quiz/brain/",
-"key": "9d2dafa724d2",
-"v": "764d1e99",
-"label": "Exercise handout",
+"key": "52633f801deb",
+"v": "c9a73945",
+"label": "Practice quiz",
 "title": "Brain Physiology Quiz"
 },
 "physiology-quiz-ear": {
 "url": "/physiology-quiz/ear/",
-"key": "08732261957e",
-"v": "a103725a",
-"label": "Exercise handout",
+"key": "710b44ecf5c8",
+"v": "5779c932",
+"label": "Practice quiz",
 "title": "Ear Physiology Quiz"
 },
 "physiology-quiz-eye": {
 "url": "/physiology-quiz/eye/",
-"key": "ea3395307d6e",
-"v": "60c8f52b",
-"label": "Exercise handout",
+"key": "f0450e450b6e",
+"v": "bd32f428",
+"label": "Practice quiz",
 "title": "Eye Physiology Quiz"
 },
 "physiology-quiz-heart": {
 "url": "/physiology-quiz/heart/",
-"key": "0c60111e154d",
-"v": "74294667",
-"label": "Exercise handout",
+"key": "fc68561019a3",
+"v": "3c5569a7",
+"label": "Practice quiz",
 "title": "Heart Physiology Quiz"
 },
 "physiology-quiz-kidney": {
 "url": "/physiology-quiz/kidney/",
-"key": "01b005d4d1fa",
-"v": "155dccf2",
-"label": "Exercise handout",
+"key": "63bbdcf02e77",
+"v": "57d9db7d",
+"label": "Practice quiz",
 "title": "Kidney Physiology Quiz"
 },
 "physiology-quiz-liver": {
 "url": "/physiology-quiz/liver/",
-"key": "926c824763e4",
-"v": "55dc0936",
-"label": "Exercise handout",
+"key": "15651575abf2",
+"v": "e04466d3",
+"label": "Practice quiz",
 "title": "Liver Physiology Quiz"
 },
 "physiology-quiz-lung": {
 "url": "/physiology-quiz/lung/",
-"key": "166a9321c4f0",
-"v": "9e89b0f1",
-"label": "Exercise handout",
+"key": "7389a3b3b9c9",
+"v": "4984d532",
+"label": "Practice quiz",
 "title": "Lung Physiology Quiz"
 },
 "physiology-quiz-mouth": {
 "url": "/physiology-quiz/mouth/",
-"key": "e49942208085",
-"v": "f3124a04",
-"label": "Exercise handout",
+"key": "54545bc7bedd",
+"v": "a2197e6b",
+"label": "Practice quiz",
 "title": "Mouth Physiology Quiz"
 },
 "physiology-quiz-nose": {
 "url": "/physiology-quiz/nose/",
-"key": "24ab6ad1570c",
-"v": "8a27f0a9",
-"label": "Exercise handout",
+"key": "a222beee3eb0",
+"v": "c1ce053d",
+"label": "Practice quiz",
 "title": "Nose Physiology Quiz"
 },
 "physiology-quiz-pancreas": {
 "url": "/physiology-quiz/pancreas/",
-"key": "d3f14bad5692",
-"v": "9008de92",
-"label": "Exercise handout",
+"key": "798fac7f10a2",
+"v": "81289489",
+"label": "Practice quiz",
 "title": "Pancreas Physiology Quiz"
 },
 "physiology-quiz-skin": {
 "url": "/physiology-quiz/skin/",
-"key": "a48cd6c69279",
-"v": "e8ff2983",
-"label": "Exercise handout",
+"key": "6419d08fec83",
+"v": "a0b9789f",
+"label": "Practice quiz",
 "title": "Skin Physiology Quiz"
 },
 "physiology-quiz-teeth": {
 "url": "/physiology-quiz/teeth/",
-"key": "33c53281c263",
-"v": "7cdbee2e",
-"label": "Exercise handout",
+"key": "e59acbfbe325",
+"v": "3e010f62",
+"label": "Practice quiz",
 "title": "Teeth Physiology Quiz"
 },
 "pilonidal-sinus": {
@@ -3991,170 +3991,170 @@
 },
 "printables-adhd-criteria": {
 "url": "/printables/adhd-criteria/",
-"key": "7e366ad173e2",
-"v": "025551b8",
-"label": "Exercise handout",
+"key": "537a14e410aa",
+"v": "ec87d497",
+"label": "Printable",
 "title": "Printable ADHD criteria checklist"
 },
 "printables-asrs": {
 "url": "/printables/asrs/",
-"key": "6bd7f6cb9dbb",
-"v": "84a6f1c1",
-"label": "Exercise handout",
+"key": "0513515ae6e5",
+"v": "fdf278ce",
+"label": "Printable",
 "title": "Printable ASRS screener"
 },
 "printables-audit": {
 "url": "/printables/audit/",
-"key": "c3be4d9ad903",
-"v": "2f1d9d35",
-"label": "Exercise handout",
+"key": "f224080c5c72",
+"v": "f4e7ab1c",
+"label": "Printable",
 "title": "Printable AUDIT"
 },
 "printables-autism-criteria": {
 "url": "/printables/autism-criteria/",
-"key": "822b1f1ea8d8",
-"v": "8095f347",
-"label": "Exercise handout",
+"key": "2612d6b0e220",
+"v": "330c23bd",
+"label": "Printable",
 "title": "Printable Autism criteria checklist"
 },
 "printables-beighton-score": {
 "url": "/printables/beighton-score/",
-"key": "5b6bd4171e2b",
-"v": "32c86698",
-"label": "Exercise handout",
+"key": "543a3741bd0e",
+"v": "4907aa60",
+"label": "Printable",
 "title": "Printable Beighton score"
 },
 "printables-depression-criteria": {
 "url": "/printables/depression-criteria/",
-"key": "2a11949123bf",
-"v": "8086ecb8",
-"label": "Exercise handout",
+"key": "d79a4394e8c6",
+"v": "a183d5f7",
+"label": "Printable",
 "title": "Printable Depression criteria checklist"
 },
 "printables-epds": {
 "url": "/printables/epds/",
-"key": "811f9b064a8c",
-"v": "d62fe782",
-"label": "Exercise handout",
+"key": "d9fdb4e49d23",
+"v": "7a912546",
+"label": "Printable",
 "title": "Printable EPDS"
 },
 "printables-falls-risk": {
 "url": "/printables/falls-risk/",
-"key": "831e651d163d",
-"v": "141da7f5",
-"label": "Exercise handout",
+"key": "3ef9324f0fc9",
+"v": "5f6295d9",
+"label": "Printable",
 "title": "Printable Falls risk check"
 },
 "printables-fibromyalgia-criteria": {
 "url": "/printables/fibromyalgia-criteria/",
-"key": "c6ac9255a0ea",
-"v": "99a82f21",
-"label": "Exercise handout",
+"key": "bc91abf14798",
+"v": "6601ad36",
+"label": "Printable",
 "title": "Printable Fibromyalgia criteria"
 },
 "printables-gad-7": {
 "url": "/printables/gad-7/",
-"key": "a905d9f33dba",
-"v": "2d0613cb",
-"label": "Exercise handout",
+"key": "b83e9c91dd87",
+"v": "cb106a22",
+"label": "Printable",
 "title": "Printable GAD-7"
 },
 "printables-gca-criteria": {
 "url": "/printables/gca-criteria/",
-"key": "cc97b1a03e62",
-"v": "a5de4ec0",
-"label": "Exercise handout",
+"key": "c1d733996b7b",
+"v": "7899df30",
+"label": "Printable",
 "title": "Printable Giant cell arteritis criteria"
 },
 "printables-heds-criteria": {
 "url": "/printables/heds-criteria/",
-"key": "64c29fe918d8",
-"v": "2129125e",
-"label": "Exercise handout",
+"key": "bf3c1275bc49",
+"v": "d0736b9e",
+"label": "Printable",
 "title": "Printable hEDS criteria"
 },
 "printables-ibs-criteria": {
 "url": "/printables/ibs-criteria/",
-"key": "1d96dd038081",
-"v": "7df03604",
-"label": "Exercise handout",
+"key": "49bb0744792e",
+"v": "dd709a73",
+"label": "Printable",
 "title": "Printable IBS criteria (Rome IV)"
 },
 "printables-k10": {
 "url": "/printables/k10/",
-"key": "3ddfeab55db4",
-"v": "9840a0a3",
-"label": "Exercise handout",
+"key": "05ef1241eb1e",
+"v": "993150ac",
+"label": "Printable",
 "title": "Printable K10"
 },
 "printables-mcas-criteria": {
 "url": "/printables/mcas-criteria/",
-"key": "853ae2eeb470",
-"v": "165a2879",
-"label": "Exercise handout",
+"key": "a520a706ceec",
+"v": "8c373c4b",
+"label": "Printable",
 "title": "Printable MCAS criteria"
 },
 "printables-mecfs-criteria": {
 "url": "/printables/mecfs-criteria/",
-"key": "aba7786f6aa4",
-"v": "c71a8103",
-"label": "Exercise handout",
+"key": "1ff8e21dc208",
+"v": "98cc51c8",
+"label": "Printable",
 "title": "Printable ME/CFS criteria"
 },
 "printables-new-af-checklist": {
 "url": "/printables/new-af-checklist/",
-"key": "4cebf7b4d230",
-"v": "aad3f7a8",
-"label": "Exercise handout",
+"key": "aa37d3d81346",
+"v": "297515c0",
+"label": "Printable",
 "title": "New AF work-up checklist"
 },
 "printables-pcos-criteria": {
 "url": "/printables/pcos-criteria/",
-"key": "090fbf3c59be",
-"v": "a282488f",
-"label": "Exercise handout",
+"key": "a9fe271c3961",
+"v": "62f44d60",
+"label": "Printable",
 "title": "Printable PCOS criteria"
 },
 "printables-phq-9": {
 "url": "/printables/phq-9/",
-"key": "ba1123ce54e3",
-"v": "44a56293",
-"label": "Exercise handout",
+"key": "9c5dad698bf2",
+"v": "148b2cab",
+"label": "Printable",
 "title": "Printable PHQ-9"
 },
 "printables-pmdd-criteria": {
 "url": "/printables/pmdd-criteria/",
-"key": "e568d8b37150",
-"v": "c09cf5ad",
-"label": "Exercise handout",
+"key": "7907268df3ba",
+"v": "f5ba1c51",
+"label": "Printable",
 "title": "Printable PMDD criteria checklist"
 },
 "printables-pmr-criteria": {
 "url": "/printables/pmr-criteria/",
-"key": "23388fc684bb",
-"v": "9687bb05",
-"label": "Exercise handout",
+"key": "e6523da260ba",
+"v": "92774f65",
+"label": "Printable",
 "title": "Printable Polymyalgia rheumatica criteria"
 },
 "printables-pots-stand-test": {
 "url": "/printables/pots-stand-test/",
-"key": "5827a682c708",
-"v": "51904615",
-"label": "Exercise handout",
+"key": "9c623d224fa8",
+"v": "bce4ccf1",
+"label": "Printable",
 "title": "POTS stand test record sheet"
 },
 "printables-ra-criteria": {
 "url": "/printables/ra-criteria/",
-"key": "9778f22e6771",
-"v": "cbfab669",
-"label": "Exercise handout",
+"key": "da17fef4f86f",
+"v": "7b2863be",
+"label": "Printable",
 "title": "Printable Rheumatoid arthritis criteria"
 },
 "printables-stop-bang": {
 "url": "/printables/stop-bang/",
-"key": "e499a0379857",
-"v": "3865ab79",
-"label": "Exercise handout",
+"key": "87d36e370145",
+"v": "a7350b64",
+"label": "Printable",
 "title": "Printable STOP-Bang"
 },
 "progressive-supranuclear-palsy": {
@@ -4327,58 +4327,58 @@
 },
 "runs-cardiology": {
 "url": "/runs/cardiology/",
-"key": "6cbdf0fce2e4",
-"v": "9d328007",
-"label": "Exercise handout",
+"key": "d6d99a41b000",
+"v": "a44fbdfa",
+"label": "Puzzle run",
 "title": "Cardiology puzzle run"
 },
 "runs-dermatology": {
 "url": "/runs/dermatology/",
-"key": "7be95f59aa4c",
-"v": "574166ab",
-"label": "Exercise handout",
+"key": "dd7b97861f05",
+"v": "28b8737c",
+"label": "Puzzle run",
 "title": "Dermatology puzzle run"
 },
 "runs-endocrinology": {
 "url": "/runs/endocrinology/",
-"key": "99bd8f2af1a6",
-"v": "50d2d077",
-"label": "Exercise handout",
+"key": "2ece82e53ec3",
+"v": "e94d10a0",
+"label": "Puzzle run",
 "title": "Endocrinology puzzle run"
 },
 "runs-gastroenterology": {
 "url": "/runs/gastroenterology/",
-"key": "432309fbbd49",
-"v": "968e80ad",
-"label": "Exercise handout",
+"key": "f0b82f2ffb97",
+"v": "8091da1d",
+"label": "Puzzle run",
 "title": "Gastroenterology puzzle run"
 },
 "runs-haematology": {
 "url": "/runs/haematology/",
-"key": "7b2aa562a930",
-"v": "e70110c8",
-"label": "Exercise handout",
+"key": "8c26d5227ca3",
+"v": "ea4c7b44",
+"label": "Puzzle run",
 "title": "Haematology puzzle run"
 },
 "runs-infectious-disease": {
 "url": "/runs/infectious-disease/",
-"key": "cb35388edf09",
-"v": "ae4f08d1",
-"label": "Exercise handout",
+"key": "6a64f4f2c2ba",
+"v": "a690a2a8",
+"label": "Puzzle run",
 "title": "Infectious disease puzzle run"
 },
 "runs-neurology": {
 "url": "/runs/neurology/",
-"key": "7c32dec9c969",
-"v": "0dc7c307",
-"label": "Exercise handout",
+"key": "2bbad267bc88",
+"v": "6d033ba5",
+"label": "Puzzle run",
 "title": "Neurology puzzle run"
 },
 "runs-respiratory": {
 "url": "/runs/respiratory/",
-"key": "4508cbbc911f",
-"v": "fe7832fa",
-"label": "Exercise handout",
+"key": "bc71544a19bf",
+"v": "dc17fffb",
+"label": "Puzzle run",
 "title": "Respiratory puzzle run"
 },
 "sarcoidosis": {
@@ -4516,44 +4516,44 @@
 },
 "signs-abdomen": {
 "url": "/signs/abdomen/",
-"key": "a16229b47193",
-"v": "ee626a58",
-"label": "Exercise handout",
+"key": "ccf4daa7bf8e",
+"v": "89b98a68",
+"label": "Eponymous signs",
 "title": "Abdominal Signs"
 },
 "signs-brain-and-nerves": {
 "url": "/signs/brain-and-nerves/",
-"key": "13eaa3e60bce",
-"v": "dd1b01c8",
-"label": "Exercise handout",
+"key": "7aadf9404241",
+"v": "632545a7",
+"label": "Eponymous signs",
 "title": "Neurological Signs"
 },
 "signs-ears-and-balance": {
 "url": "/signs/ears-and-balance/",
-"key": "30efeb71167d",
-"v": "d8a2189f",
-"label": "Exercise handout",
+"key": "70104e7420a6",
+"v": "b893591a",
+"label": "Eponymous signs",
 "title": "Hearing and Balance Tests"
 },
 "signs-hip-knee-and-foot": {
 "url": "/signs/hip-knee-and-foot/",
-"key": "f51d7a767bb7",
-"v": "b5e7e7e2",
-"label": "Exercise handout",
+"key": "be3adbaf9591",
+"v": "435fe9fa",
+"label": "Eponymous signs",
 "title": "Hip, Knee and Foot Tests"
 },
 "signs-shoulder-and-hand": {
 "url": "/signs/shoulder-and-hand/",
-"key": "8d491427cfe9",
-"v": "44d3688e",
-"label": "Exercise handout",
+"key": "465c23c2ad78",
+"v": "b7687059",
+"label": "Eponymous signs",
 "title": "Shoulder, Elbow and Hand Tests"
 },
 "signs-skin-nails-and-circulation": {
 "url": "/signs/skin-nails-and-circulation/",
-"key": "edf689cd6efa",
-"v": "11138878",
-"label": "Exercise handout",
+"key": "52254491621c",
+"v": "72f4aff4",
+"label": "Eponymous signs",
 "title": "Skin, Nail and Circulation Signs"
 },
 "sinusitis": {
