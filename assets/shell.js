@@ -371,8 +371,8 @@
   // Game of the day (5 Dec 2026, owner): each weekday has one headline game, and it takes slot 3 of Today's 3,
   // after Dxtective and Wordemic. Sydney weekday, JS getDay (0 = Sun).
   // Sun Anatomegaly Full Body; Mon Arrhythmix; Tue Glimpsathon; Wed none (Super Zebritis retired, owner 16 Dec 2026); Thu Super Comorbix;
-  // Fri Wordemic Long (already slot 2, so slot 3 falls through to MW_ORDER); Sat Long Linkase.
-  var DAYGAME = ["labelosis", "arrhythmix", "glimpsis", "", "comorbix", "wordemic", "linkase"];
+  // Fri none (Long Friday retired, owner 16 Dec 2026); Sat Long Linkase.
+  var DAYGAME = ["labelosis", "arrhythmix", "glimpsis", "", "comorbix", "", "linkase"];
   function dayGameId() { var t = sydToday(); return DAYGAME[new Date(dayNum(t) * 864e5).getUTCDay()] || ""; }
   window.MW_dayGameId = dayGameId;
   // Today's run (4 Dec 2026): one fixed order (MW_ORDER in games.js). Home shows the first 3; Next walks the rest.
