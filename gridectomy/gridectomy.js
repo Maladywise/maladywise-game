@@ -98,6 +98,9 @@
       h += '<div class="' + cls + '" data-r="' + r + '" data-c="' + c + '" role="gridcell">' + (nums[k] ? "<i>" + nums[k] + "</i>" : "") + "<b>" + esc(st.g[r][c] || "") + "</b></div>";
     }
     $("grid").innerHTML = h; $("grid").style.gridTemplateColumns = "repeat(" + N() + ",minmax(0,1fr))"; root.classList.toggle("big", big());
+    // 17 Dec 2026 (owner): the filled grid IS the answer, and it sits above the result panel, so the
+    // end-of-game scroll has to anchor here or it lands past it (same fix as Comorbix).
+    if (st.done) $("grid").setAttribute("data-mwreveal", "1"); else $("grid").removeAttribute("data-mwreveal");
     $("ctext").innerHTML = e && !st.done ? "<b>" + e.n + (sel.dir === "a" ? "A" : "D") + "</b> " + esc(e.clue) : (st.done ? (NORMIE ? "Done. Clues below for the replay." : "Done. Clues below for the post-mortem.") : "");
     var cl = ["a", "d"].map(function (d) {
       var list = d === "a" ? P.across : P.down;
