@@ -172,27 +172,27 @@
   },
   {
    "difficulty": "Hard",
-   "context": "A teenager whose thigh skin has slowly become firm and shiny.",
+   "context": "A young man whose skin has looked like this since he was a baby.",
    "img": {
     "url": "img/athon/2027-01-05-08.jpg",
     "source": "CDC Public Health Image Library",
-    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24354",
-    "author": "CDC/ Dr. Hudson (cropped)",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=14921",
+    "author": "CDC/ Richard S. Hibbets (cropped)",
     "licence": "Public domain",
     "licence_url": "",
-    "alt": "A thigh and knee with a long band of pale, shiny, scarred-looking skin."
+    "alt": "Close view of skin covered in a regular mosaic of dark, plate-like scales with pale cracks between them."
    },
-   "answer": "Morphoea",
+   "answer": "Ichthyosis",
    "wrong": [
-    "Vitiligo",
-    "Lichen sclerosus",
-    "Burn scar",
-    "Necrobiosis lipoidica",
-    "Eosinophilic fasciitis"
+    "Asteatotic eczema",
+    "Atopic eczema",
+    "Lichen simplex chronicus",
+    "Confluent and reticulated papillomatosis",
+    "Dermatitis neglecta"
    ],
-   "why": "A linear band of thickened, depigmented, shiny skin running along the limb.",
-   "pearl": "Morphoea is localised scleroderma: skin hardens, but internal organs are spared. Linear forms crossing joints can limit movement, so early care matters.",
-   "look": "Smooth, hardened, shiny skin, sometimes with a lilac edge while it is still active."
+   "why": "A regular mosaic of dark, plate-like scales with pale lines between them, and no redness.",
+   "pearl": "This is the X-linked type, caused by a missing enzyme (steroid sulfatase), so it mostly affects boys. The same missing enzyme in the placenta can delay labour. Daily moisturisers and scale-softening creams help.",
+   "look": "Fish-like scales in a regular pattern, without redness. Asteatotic eczema has red cracks, like crazy paving."
   },
   {
    "difficulty": "Hard",

@@ -124,27 +124,27 @@
   },
   {
    "difficulty": "Medium",
-   "context": "Itchy red spots on the forearms the morning after a swim in a lake.",
+   "context": "A 24-year-old with patches that have slowly spread over the shoulder for a few months.",
    "img": {
     "url": "img/athon/2026-12-22-06.jpg",
     "source": "CDC Public Health Image Library",
-    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=5249",
-    "author": "CDC/ Dr. Mae Mekvin",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24357",
+    "author": "CDC/ Dr. Hudson (cropped)",
     "licence": "Public domain",
     "licence_url": "",
-    "alt": "The inner forearm with several scattered small red bumps."
+    "alt": "A shoulder and armpit with confluent tan-pink patches and small scattered spots."
    },
-   "answer": "Swimmer's itch",
+   "answer": "Pityriasis versicolor",
    "wrong": [
-    "Seabather's eruption",
-    "Hot tub folliculitis",
-    "Mosquito bites",
-    "Flea bites",
-    "Papular urticaria"
+    "Vitiligo",
+    "Pityriasis alba",
+    "Pityriasis rosea",
+    "Erythrasma",
+    "Tinea corporis"
    ],
-   "why": "Scattered itchy red papules on skin that was exposed to fresh water.",
-   "pearl": "Tiny larvae of bird parasites burrow into the skin and die there, so the rash settles by itself. Seabather's eruption, by contrast, is under the swimsuit.",
-   "look": "Scattered small red bumps on skin that was uncovered in the water. Skin under swimwear is spared."
+   "why": "Merging tan-pink patches with small round satellite spots on the shoulder and upper arm.",
+   "pearl": "Caused by a yeast that lives on most people's skin, so it often comes back. Patches can be paler or darker than the skin around them, and the colour can take months to even out after treatment has worked.",
+   "look": "Flat patches that join up, with small round spots at the edges and a fine scale when stretched or scratched."
   },
   {
    "difficulty": "Hard",
@@ -220,27 +220,27 @@
   },
   {
    "difficulty": "Genius",
-   "context": "A man who lived in Southeast Asia decades ago gets an itchy line on his lower back that comes and goes.",
+   "context": "An adult with an intensely itchy rash on both arms that has come and gone for years.",
    "img": {
     "url": "img/athon/2026-12-22-10.jpg",
     "source": "CDC Public Health Image Library",
-    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=5224",
-    "author": "CDC/ Dr. Mae Melvin (cropped)",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=20243",
+    "author": "CDC/ Robert S. Craig (cropped)",
     "licence": "Public domain",
     "licence_url": "",
-    "alt": "The lower back with a faint, raised, wavy pale line running across the skin."
+    "alt": "Both forearms covered in clusters of small blisters, raw spots and dark healed marks."
    },
-   "answer": "Larva currens",
+   "answer": "Dermatitis herpetiformis",
    "wrong": [
-    "Cutaneous larva migrans",
-    "Gnathostomiasis",
-    "Dermatographism",
-    "Scabies burrow",
-    "Loiasis"
+    "Bullous pemphigoid",
+    "Pemphigus vulgaris",
+    "Eczema herpeticum",
+    "Bullous impetigo",
+    "Scabies"
    ],
-   "why": "A faint, wavy, raised track on the lower trunk from larvae racing through the skin.",
-   "pearl": "Strongyloides can re-infect its host for decades. The track moves centimetres per hour, far faster than hookworm larva migrans, and steroids can trigger a deadly hyperinfection.",
-   "look": "A raised, itchy, wavy line near the buttocks or lower back that moves centimetres an hour and fades within days."
+   "why": "Clusters of small blisters, raw scratched spots and dark healed marks, matching on the outer side of both forearms.",
+   "pearl": "This is coeliac disease showing up in the skin, and many people with it have no gut symptoms. A gluten-free diet treats the cause but can take months or longer to clear the rash; dapsone can ease the itch within days.",
+   "look": "Grouped small blisters and scratch marks, the same on both sides, over the elbows, knees, buttocks or scalp."
   }
  ]
 }

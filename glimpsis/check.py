@@ -43,9 +43,12 @@ def check(files, normie):
             key = i.get("file") or i.get("url")
             if key in seen: err(f"{w} image reused from {seen[key]}")
             seen[key] = d
-            for k2 in {i.get("page"), key}:
+            # From 15 Dec 2026 Glimpsathon replaces the Tuesday daily, so that daily is never shown as a puzzle: its image and answer are free for a Glimpsathon.
+            if not normie and dd.weekday() == 1 and dd >= datetime.date(2026, 12, 15): shown = False
+            else: shown = True
+            for k2 in ({i.get("page"), key} if shown else ()):
                 if k2: IMGKEYS[k2] = ("N " if normie else "") + d
-            DAILY[normie].append((dd, norm_ans(p.get("answer")), norm_ans(p.get("answer")).split(" (")[0]))
+            if shown: DAILY[normie].append((dd, norm_ans(p.get("answer")), norm_ans(p.get("answer")).split(" (")[0]))
             if a in ans and (dd - ans[a]).days < 180: err(f"{w} answer repeats within 180 days ({ans[a]})")
             ans[a] = dd
             if normie:

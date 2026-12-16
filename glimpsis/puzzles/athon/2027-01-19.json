@@ -196,51 +196,51 @@
   },
   {
    "difficulty": "Hard",
-   "context": "A farmer with diabetes has had fever for weeks after the monsoon and now has a tender lump on his belly.",
+   "context": "An adult with months of tiredness and sore joints. This is the back of one eye.",
    "img": {
     "url": "img/athon/2027-01-19-09.jpg",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:One_of_the_melioidosis_abscesses_on_the_abdomen.jpg",
-    "author": "Kahandawaarachchi et al. (cropped)",
-    "licence": "CC BY 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by/4.0",
-    "alt": "Skin of the side of the abdomen with a dusky, slightly raised, round swelling."
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=20478",
+    "author": "CDC/ Lucille H. Young",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A view of the retina showing the pale optic disc, branching vessels and several fluffy white patches."
    },
-   "answer": "Melioidosis",
+   "answer": "Cotton wool spots",
    "wrong": [
-    "Tuberculosis",
-    "Staphylococcal abscess",
-    "Amoebic abscess",
-    "Actinomycosis",
-    "Lipoma"
+    "Hard exudates",
+    "Drusen",
+    "Roth spots",
+    "Myelinated nerve fibres",
+    "Cytomegalovirus retinitis"
    ],
-   "why": "A deep, dusky abscess in a diabetic rice farmer with long fever: classic soil-borne infection of the wet tropics.",
-   "pearl": "Caused by Burkholderia pseudomallei in wet soil and water across South and South-East Asia and northern Australia. Diabetes is the biggest risk factor, and cases peak in the rainy season.",
-   "look": "A deep abscess in someone with diabetes and soil or water exposure in the tropics."
+   "why": "Several fluffy white patches with soft, blurred edges, lying close to the retinal vessels.",
+   "pearl": "Each spot is a tiny patch of nerve layer that has lost its blood supply. Diabetes and high blood pressure are the usual causes. This patient had lupus, and HIV is another cause to think of.",
+   "look": "White patches with soft, feathery edges. Hard exudates are yellower, smaller and sharp-edged."
   },
   {
    "difficulty": "Genius",
-   "context": "A child with fever and a faint, pink, ring-shaped rash that comes and goes.",
+   "context": "An 11-year-old with an itchy rash that has been spreading for years.",
    "img": {
     "url": "img/athon/2027-01-19-10.jpg",
-    "source": "Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Erythema_marginatum.jpg",
-    "author": "Adsie (cropped)",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "alt": "A child's arm with faint pink rings and wavy lines on the skin."
+    "source": "CDC Public Health Image Library",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=12188",
+    "author": "CDC/ Wallace N. McLeod, M.D.; Bob Craig (cropped)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "alt": "A brown-skinned leg with several flat-topped, oval, greyish-purple patches with fine white edges, and a few short lines."
    },
-   "answer": "Erythema marginatum",
+   "answer": "Lichen planus",
    "wrong": [
-    "Erythema multiforme",
-    "Urticaria",
-    "Erythema annulare centrifugum",
-    "Tinea corporis",
-    "Erythema migrans"
+    "Plaque psoriasis",
+    "Discoid eczema",
+    "Pityriasis rosea",
+    "Secondary syphilis",
+    "Discoid lupus"
    ],
-   "why": "Faint pink rings and arcs with pale centres on the arm, more obvious when the skin is warm.",
-   "pearl": "A major sign of acute rheumatic fever, which can follow strep throat or skin sores. The rash doesn't itch, comes and goes, and spares the face; Aboriginal, Torres Strait Islander and Pacific communities have some of the world's highest rates of rheumatic fever.",
-   "look": "Faint pink rings with clear centres on the trunk, appearing with warmth and gone within hours."
+   "why": "Flat-topped, sharply edged, grey-violet patches with a fine white sheen, and some in short lines where the skin was scratched.",
+   "pearl": "On brown and black skin, lichen planus often looks grey, brown or deep violet, not the pink-purple shown in most textbooks. It often leaves dark marks that outlast the itch. Check the mouth too.",
+   "look": "Flat-topped, shiny, violet or grey patches with fine white lines, sometimes in streaks along scratches."
   }
  ]
 }

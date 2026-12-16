@@ -76,27 +76,27 @@
   },
   {
    "difficulty": "Medium",
-   "context": "Very itchy red bumps around the waistband after a walk outdoors.",
+   "context": "A 45-year-old whose gums bleed with brushing.",
    "img": {
     "url": "img/athon/2026-12-29-04.jpg",
     "source": "CDC Public Health Image Library",
-    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=20203",
-    "author": "CDC/ P. Parsons (cropped)",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=19466",
+    "author": "CDC",
     "licence": "Public domain",
     "licence_url": "",
-    "alt": "A lower belly with many small red bumps and streaks clustered along the waistband area."
+    "alt": "Retracted lips showing inflamed, swollen gums, brown deposits at the gum line and gaps between teeth."
    },
-   "answer": "Chigger bites",
+   "answer": "Periodontitis",
    "wrong": [
-    "Bed bug bites",
-    "Scabies",
-    "Flea bites",
-    "Contact dermatitis",
-    "Folliculitis"
+    "Gingival overgrowth",
+    "Scurvy",
+    "Necrotising ulcerative gingivitis",
+    "Leukaemic gum infiltration",
+    "Dental caries"
    ],
-   "why": "Clusters of intensely itchy red papules where clothing is tight, such as the waistband.",
-   "pearl": "Larval mites crawl up from grass and bite where clothes press on the skin. They do not burrow or stay in the skin, despite the myth.",
-   "look": "Clusters of itchy red bumps where clothing is tight: waistband, sock line, groin."
+   "why": "Red, swollen gums, heavy build-up at the gum line, exposed tooth roots and gaps between the teeth.",
+   "pearl": "Severe gum disease affects about one in five adults worldwide and is a major cause of tooth loss. It has a two-way link with diabetes, and smoking makes it worse.",
+   "look": "Gums pulling away from the teeth, with roots showing and new gaps. Gingivitis is red gums without that loss."
   },
   {
    "difficulty": "Medium",
