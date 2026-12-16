@@ -2127,20 +2127,21 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }).slice(0, 5);
       var html = quiet ? '<section class="hday quiet"><p><b>' + nm(lead) + ".</b> " + esc2(lead.blurb || "") + (lead.page && !NORMIE ? ' <a href="' + esc2(lead.page) + '">Fact sheet</a>' : "") + "</p></section>" :
         '<section class="hday' + (lead.icon ? " has-ic" : "") + '">' + (lead.icon ? '<img class="hday-ic" src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="84" height="84">' : "") + '<span class="hday-k">Today\u2019s puzzle themes</span>' +
-        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") + "</p>" +
-        // 16 Dec 2026 (owner): list the other days as separate sentences, up to four, rather than two
-        // names run together with a comma.
-        (also.length ? '<p class="hday-also">Also: ' + also.slice(0, 4).map(function (x) { return (x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : nm(x)) + "."; }).join(" ") + "</p>" : "") +
+        // 16 Dec 2026 (owner): the other days are separate sentences, up to four, and run on from the
+        // blurb in the same paragraph and the same colour rather than sitting on a muted line below.
+        "<h2>" + nm(lead) + "</h2><p>" + esc2(lead.blurb || "") +
+        (also.length ? ' <span class="hday-also">Also: ' + also.slice(0, 4).map(function (x) { return (x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + nm(x) + "</a>" : nm(x)) + "."; }).join(" ") + "</span>" : "") + "</p>" +
         (lead.page && !NORMIE ? '<div class="hday-row"><span class="hday-btns"><a class="hday-go" href="' + esc2(lead.page) + '">Read our fact sheet</a></span></div>' : "") + "</section>";
       // Slim one-line version (24 Nov 2026) unless it's a headline day: a single day (not a week), today, priority 1-2.
       var headline = !quiet && lead.kind !== "week" && first && (lead.priority || 9) <= 2;
       if (!headline) {
         var go = lead.page && !NORMIE ? '<a href="' + esc2(lead.page) + '">Fact sheet ›</a>' : "";
         html = '<section class="hday-slim">' + (lead.icon ? '<img src="/assets/days/' + esc2(lead.icon) + '.svg" alt="" width="30" height="30">' : "") +
-          '<span class="hs-t"><span class="rd-k hs-h">Today\u2019s puzzle themes</span><b>' + nm(lead) + "</b>" + (lead.blurb ? '<span class="hs-b">' + esc2(one(lead.blurb)) + "</span>" : "") + "" +
-          // a few other days and months alongside (27 Nov 2026)
-          // 16 Dec 2026 (owner): one sentence each, up to four, instead of names run together.
-          (also.length ? '<span class="hs-also">Also: ' + also.slice(0, 4).map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return (x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t) + "."; }).join(" ") + "</span>" : "") + "</span>" +
+          '<span class="hs-t"><span class="rd-k hs-h">Today\u2019s puzzle themes</span><b>' + nm(lead) + "</b>" +
+          // 16 Dec 2026 (owner): the other days sit inside the blurb's own line, so they run on
+          // from it in the same colour instead of dropping to a muted line below.
+          ((lead.blurb || also.length) ? '<span class="hs-b">' + esc2(one(lead.blurb || "")) +
+          (also.length ? ' <span class="hs-also">Also: ' + also.slice(0, 4).map(function (x) { var t = nm(x) + (x.kind === "month" && !/month/i.test(x.name) ? " month" : ""); return (x.page && !NORMIE ? '<a href="' + esc2(x.page) + '">' + t + "</a>" : t) + "."; }).join(" ") + "</span>" : "") + "</span>" : "") + "</span>" +
           (go ? '<span class="hs-l">' + go + "</span>" : "") + "</section>";
       }
       slot.innerHTML = html;

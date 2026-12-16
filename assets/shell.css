@@ -416,7 +416,8 @@ html[data-theme="dark"] .cb-big{color:#CFC6E3}
 .hday p{margin:0;font-size:14px;line-height:1.5}
 .hday b{font-weight:600}
 .hday a{color:var(--brand)}
-.hday-also{color:var(--muted)}
+/* 16 Dec 2026 (owner): runs on from the blurb, same colour. */
+.hday-also{color:inherit}
 .hday-go{justify-self:start;margin-top:2px;padding:7px 16px;border-radius:999px;background:var(--brand);color:#fff!important;text-decoration:none;font-weight:600;font-size:14px}
 :root[data-theme="dark"] .hday-go{color:#16121F!important}
 .hday.quiet{background:var(--card);border-left-color:var(--muted)}
@@ -1798,7 +1799,7 @@ a[href*="fridaemia"] .t3-ic,.tl[data-g="fridaemia"] .tl-ic{background:#F6DFA4!im
 :root[data-theme="dark"] .hday-slim .hs-th{color:#C9B6F2}
 .hday-slim{align-items:flex-start}
 .hday-slim .hs-l{align-self:center}
-.hday-slim .hs-also{display:block;font-size:13px;margin-top:2px;color:var(--muted)}.hday-slim .hs-also a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
+.hday-slim .hs-also{font-size:14px;line-height:1.4;color:inherit}.hday-slim .hs-also a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
 .mw-strip-t{padding-top:16px;border-top:1px solid var(--line)}.mw-strip-t .tl-ic svg{width:30px;height:30px}
 /* 29 Nov 2026: footer tidy-up (one clean block; overrides the older stacked footer rules) */
 footer.site.mwf{display:block;text-align:left;padding:20px 0 16px;margin-top:32px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
