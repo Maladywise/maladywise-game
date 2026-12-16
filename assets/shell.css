@@ -1977,4 +1977,16 @@ html[data-theme="dark"] .mwx-today{background:#7B61C9!important}
 .splash.has-more .splash-in{margin:0 auto}
 .splash .sp-more{max-width:520px;margin:28px auto 0;text-align:left}
 .splash .sp-more .mwx-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* 16 Dec 2026 (owner): tighter tiles on phones so "Wordemic Long" and "Anatomegaly" show in full */
+@media (max-width:429px){
+.splash .sp-more .mwx-row{padding-left:8px;padding-right:8px;gap:7px}
+.splash .sp-more .mwx-nm{font-size:13px;letter-spacing:-.01em}
+}
+@media (max-width:384px){
+.splash .sp-more .mwx-ic{flex-basis:26px;height:26px}
+.splash .sp-more .mwx-row{padding-left:6px;padding-right:6px;gap:5px}
+}
+@media (max-width:359px){
+.splash .sp-more .mwx-list{grid-template-columns:1fr}
+}
 @media (min-width:1000px){ .bar .tools > .mw-morewrap,.bar .tools > [data-a=help],.bar .tools > [data-a=settings]{order:3} }
