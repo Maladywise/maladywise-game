@@ -383,7 +383,7 @@
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
     // 14 Dec 2026 (owner): the game of the day sits 4th, after Dxtective, Wordemic and Wordemic Long,
     // so the run plays in the same order the tiles are shown.
-    ["dx", "wordemic", "wordemic-long", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
+    ["dx", "wordemic", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
       var g = by(id); if (g && openToday(g) && out.indexOf(g) < 0) out.push(g);
     });
     return out;

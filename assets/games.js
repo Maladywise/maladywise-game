@@ -370,7 +370,13 @@ window.MW_XGAMES = [
     ],
     accent: "#2E6B3A", accentDark: "#8FD18A",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7h10M21 7v12L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L27 19V7"/><path d="M15 31h18"/><circle cx="21" cy="36" r="1.4" fill="#fff"/><circle cx="27" cy="35" r="1.4" fill="#fff"/></svg>' });
-  window.MW_ORDER = ["dx", "wordemic", "wordemic-long", "glimpsis", "opacitis", "labelosis", "zebritis", "grandrounds", "panelysis", "arrhythmix", "lunicorn", "comorbix", "linkase", "gridectomy", "morphemia", "toxiquest", "triviosis"];
+  // 16 Dec 2026 (owner): reordered from a day of real numbers. Reach falls steadily down the run,
+  // so the two weakest finishers were sitting where fewest people ever got to them: Triviosis last
+  // (20 reached it, 4 finished) and Morphemia near it (28% finished). The fast, visual games that
+  // people actually finish now come early, the long ones sit in the middle, and the run ends on
+  // Toxiquest, which 48% finish. Wordemic Long moved off third for the same reason: a long word
+  // game straight after a word game, finished by 30%, right where momentum should be building.
+  window.MW_ORDER = ["dx", "wordemic", "glimpsis", "opacitis", "zebritis", "labelosis", "panelysis", "arrhythmix", "grandrounds", "comorbix", "triviosis", "linkase", "gridectomy", "wordemic-long", "morphemia", "lunicorn", "toxiquest"];
   // 5 Dec 2026: Mergeon and Basil + Clover sit in the one list with the rest, but always last, and they never take a heat badge.
   window.MW_PINNED = ["mergeon", "basil-clover"];
   window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["glimpsis", 3]], normie: MW_START.normie };
