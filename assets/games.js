@@ -55,8 +55,8 @@ window.MW_GAMES = [
     accent: "#4A3480", accentDark: "#8E74D6",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="4"/><path d="M18 8V6h12v2M24 18v12M18 24h12"/></svg>',
     help: [
-      "Read the first clue and type your diagnosis.",
-      "Each wrong guess (or Next clue) unlocks another clue. You get six.",
+      "Six clues, one diagnosis. Wrong guesses unlock the rest.",
+      "Type your diagnosis, or press Next clue to unlock one without guessing.",
       "Difficulty rises through the week: Easy Mon-Tue, Medium Wed-Thu, Hard Fri-Sat, Genius Sun.",
       "A new case arrives at midnight, Sydney time. Past cases live in the archive.",
       "Rarely, about one day in 50, you get an Einstein. You will know it when you see it."

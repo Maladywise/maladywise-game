@@ -21,7 +21,9 @@
     '<div class="wrap">' +
     ' <div class="top"><div class="row"><span class="eyebrow" id="dxw-eyebrow">Dxtective \u00b7 Daily case</span><span class="badge" id="dxw-badge" hidden></span></div>' +
     (NORMIE ? '  <h1>Dxtective <span class="mw-npill" style="position:relative;top:-4px;margin-left:4px">\ud83d\ude42 Normie</span></h1>' : '  <h1>Dxtective</h1>') +
-    (NORMIE ? '  <p class="sub">What am I? Six clues, one thing. Wrong guesses unlock clues.</p></div>' : '  <p class="sub">Six clues. One diagnosis. Wrong guesses unlock clues.</p></div>') +
+    // 16 Dec 2026 (owner): the tagline said the same thing as the rules line underneath it, so the
+    // title block now closes here and the one rules line (with How to play) carries it.
+    "</div>" +
         ' <section class="slip" aria-live="polite">' +
     '  <div class="slip-head"><span class="case-title" id="dxw-title">' + (NORMIE ? "Loading\u2026" : "Scrubbing in\u2026") + '</span><div class="dots" id="dxw-dots"></div></div>' +
     '  <ol class="clues" id="dxw-clues"></ol>' +
