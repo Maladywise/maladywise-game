@@ -79,6 +79,7 @@
       h += remaining().map(function (w) { return '<button type="button" class="t' + (w.length > 10 ? " long" : "") + (P.super && /\S{11,}/.test(w) ? " xl" : "") + (sel.indexOf(w) >= 0 ? " on" : "") + '" data-w="' + esc(w) + '">' + esc(w) + "</button>"; }).join("");
     }
     var grid = $("grid"); grid.innerHTML = h;
+    if (st.done) grid.setAttribute("data-mwreveal", "1"); else grid.removeAttribute("data-mwreveal");
     if (shake) { grid.classList.remove("shake"); void grid.offsetWidth; grid.classList.add("shake"); }
     var m = ""; for (var i = 0; i < MAXM; i++) m += '<i class="' + (i < st.mistakes ? "used" : "") + '"></i>';
     $("mist").innerHTML = st.done ? "" : "Mistakes left " + m;

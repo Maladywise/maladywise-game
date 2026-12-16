@@ -2301,7 +2301,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         strip.querySelector(".mwx-unfold").onclick = function () { strip.classList.remove("mwx-fold"); this.remove(); };
       }
       function nudge() {
-        var t = document.querySelector('[id$="-result"]:not([hidden])') || document.getElementById("mw-next-top");
+        // 17 Dec 2026 (owner): some games reveal the answers ABOVE the result panel (Comorbix puts
+        // them in the grid), so anchoring on the result panel scrolled straight past them. A game
+        // can mark its reveal with data-mwreveal and that wins.
+        var t = document.querySelector('[data-mwreveal]') || document.querySelector('[id$="-result"]:not([hidden])') || document.getElementById("mw-next-top");
         if (!t) return;
         window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 76, behavior: "smooth" });
       }
