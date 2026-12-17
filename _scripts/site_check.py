@@ -132,7 +132,7 @@ def url_to_file(loc):
 
 def main():
     pages = list(walk((".html",)))
-    issues = {k: [] for k in ("links", "drift", "meta", "bigimg", "alt", "sitemap", "json")}
+    issues = {k: [] for k in ("links", "drift", "meta", "bigimg", "alt", "sitemap", "json", "long")}
     versions = {}      # asset -> {page: [versions]}
     parsed = {}
     for p in pages:
@@ -204,6 +204,23 @@ def main():
             except Exception as e:
                 issues["json"].append(f"{r}: {e}")
 
+    # 17 Dec 2026 (owner): a 261-character Comorbix blurb made the answer reveal taller than the
+    # screen, so the end-of-game scroll could not show the answers and the Next button together.
+    for f in walk((".json",)):
+        r = rel(f).replace(os.sep, "/")
+        if not r.startswith("comorbix/puzzles/"):
+            continue
+        try:
+            with open(f, encoding="utf-8") as fh:
+                days = json.load(fh)
+        except Exception:
+            continue
+        for day in days if isinstance(days, list) else []:
+            for g in day.get("groups", []):
+                n = len(g.get("info", "") or "")
+                if n > 160:
+                    issues["long"].append(f"{r} {day.get('date', '?')} {g.get('label', '?')}: info {n} chars (max 160)")
+
     labels = {
         "links": "1. Broken internal links",
         "drift": "2. Asset version drift",
@@ -212,6 +229,7 @@ def main():
         "alt": "4b. <img> without alt",
         "sitemap": "5. Sitemap problems",
         "json": "6. JSON parse failures",
+        "long": "7. Comorbix answer blurbs over 160 characters",
     }
     total = 0
     print(f"Checked {len(pages)} HTML pages.")

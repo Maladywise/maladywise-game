@@ -8,15 +8,17 @@ body = ("<p class=\"lede\">Five free daily word games built from medical vocabul
  "<h2>The games</h2>\n" + _list([
   ("Wordemic", "/wordemic/", "guess the five-letter medical word in six tries."),
   ("Wordemic Long", "/wordemic-long/", "the same game with a longer word, eight to ten letters, with extra tries."),
-  ("Comorbix", "/comorbix/", "sixteen medical terms hide four groups of four, Connections-style, with lookalike red herrings."),
+  ("Comorbix", "/comorbix/", "sixteen medical terms hide four groups of four, with lookalike red herrings."),
   ("Gridectomy", "/gridectomy/", "a five-by-five medical mini crossword."),
   ("Linkase", "/linkase/", "a word chain where each medical word links to the next."),
   ("Morphemia", "/morphemia/", "make as many words as you can from seven letters; medical words score double."),
  ]) +
  "<h2>Who they suit</h2>\n<p>Medical, nursing and allied health students learning terminology, clinicians wanting a five-minute break, and anyone who likes word puzzles with a twist. Early-week puzzles use everyday health words; Sundays get clinical.</p>\n"
  "<h2>How they differ from general word games</h2>\n<p>Every answer is a real medical or health word, and most puzzles explain the answer when you finish, so you learn something each day. Spelling is Australian/British, with US spellings accepted where you type an answer.</p>\n")
-page("/medical-word-games/", "Free Medical Word Games (Daily)", "Free daily medical word games: a medical Wordle-style game, a Connections-style grouping game, a mini crossword, a word chain and a word-building game.",
+page("/medical-word-games/", "Free Medical Word Games (Daily)", "Free daily medical word games: a five-letter guessing game, a grouping game, a mini crossword, a word chain and a word-building game.",
      "Free medical word games", "Medical word games", "Games", [("Malady Wise", "/"), ("Medical games", "/medical-games/"), ("Medical word games", "/medical-word-games/")],
+     # 17 Dec 2026 (owner): the one approved exception to the no-trademarked-game-names rule. It is the
+     # phrase people actually search, and only this FAQ question uses it. Nowhere else on the site.
      body, [("Is there a medical version of Wordle?", "Yes. Wordemic is a free daily medical word game: guess the five-letter medical word in six tries."),
             ("Are these games free?", "Yes. Free in your browser, with no sign-up, no download and no ads.")],
      [], [("All games", "/medical-games/"), ("Quizzes", "/quizzes/")], audience="Patient", about_type="WebPage")

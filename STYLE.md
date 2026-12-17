@@ -426,6 +426,8 @@ From playing the fatty liver quiz: several questions could be answered without k
 ## Weekly big versions (Big Gridectomy, Suturix Long)
 - Sundays: Big Gridectomy, a 7x7 crossword (rows[7], "big": true), in Medical and Normie. Same format as the daily grid; the engine sizes itself from rows. No 2-letter answers; avoid abbreviations and proper nouns.
 - Saturdays: Suturix Long, a 7-wide by 10-tall grid (rows[10] of 7 letters, "long": true), 70 letters, spangram edge to edge, Medical and Normie. Same word/path format as daily. Paths must not cross diagonally.
+- **No trademarked game names in site copy** (Wordle, Connections, Spelling Bee, Strands), with ONE approved exception (owner, 17 Dec 2026): the FAQ question "Is there a medical version of Wordle?" on /medical-word-games/, because that is the phrase people search. Nowhere else, including meta descriptions and game blurbs.
+- Comorbix group blurbs ("info") must be **160 characters or fewer** (owner, 17 Dec 2026). Longer ones made the answer reveal taller than a phone screen, so the end-of-game scroll could not show the answers and the Next button together. site_check.py enforces this.
 - Other weekly specials: Mon Morphemia Max, Thu Super Comorbix, Sat Long Linkase. (Wordemic Long is daily, not a Friday special.)
 - This overrides any "Gridectomy 5x5" or fixed Suturix size in task prompts: the monthly puzzle build MUST write a Big Gridectomy every Sunday and a Suturix Long every Saturday (both modes), and the weekly topical refresh must keep those sizes and flags if it swaps one.
 
