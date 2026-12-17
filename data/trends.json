@@ -2672,6 +2672,37 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched 2026-12-16T08:29Z (fresh, 7:29pm Sydney). Skipped: named people (Christina Applegate, Lindsey Vonn, Katie Price's mum and others), 'vaccine monitoring' (political), PJ.2.1 Perijove (used 14 Dec), energy drinks, PDCD and MenB (used 16 Dec). The TGA alert page itself couldn't be opened; facts taken from ABC News and The New Daily."
+  },
+  {
+   "date": "2026-12-18",
+   "main_theme": "International Migrants Day (priority 3, gentle): migrant and refugee health. The monthly build already themed the day (Dxtective, Wordemic, Opacitis, Panelysis, Linkase, Morphemia, 2 Zebritis prompts, 2 Comorbix groups, Gridectomy, 5 Triviosis Qs), so this run wove in trends and removed giveaways.",
+   "source": "world day",
+   "terms_used": [
+    "travel vaccine (US Health; ABC News 14 Dec 2026): Triviosis Q2 yellow fever certificate valid from 10 days, for life (CDC, TravelHealthPro) replaces '1 in 30' (given away by the home-page blurb)",
+    "give blood / blood donation (GB Health; NHSBT Amber Alert 16 Dec 2026, Ro critically low): Triviosis Q3 sickle cell disease replaces the 1951 convention (duplicated the Zebritis prompt)",
+    "chikungunya caught locally in France, 218 cases (ECDC 4 Dec 2026): Triviosis Q5 tiger mosquito and used tyres (ECDC factsheet) replaces Strongyloides (gave away Panelysis)",
+    "US measles elimination status lost (PAHO 17 Nov 2026): Triviosis Q7 12 months replaces Chagas/kissing bugs (gave away Dxtective)",
+    "anthrax, Kenya hippo meat (US 20,000+, AU and GB Health; AP/CBS 16 Dec 2026): Triviosis Q8 woolsorters (PMC3222232) replaces trachoma (same answer as 15 Dec)",
+    "Triviosis Q9 Mary Mallon now asks who traced her, George Soper (PMC3959940); typhoid was the answer on 17 Dec",
+    "malaria prevention for travel: Zebritis prompt 2 'side effect of mefloquine' (Lariam UK SmPC, MHRA; pneumonitis unicorn) replaces refugee host countries",
+    "rare blood types: Comorbix 'Blood group systems' (DUFFY KELL KIDD LUTHERAN) replaces 'Vaccines often needing catch-up'; CHAGAS becomes YAWS and the strongyloides mention is removed (gave away Dxtective and Panelysis)",
+    "travel hygiene: Gridectomy CLEAN clue",
+    "9am MCQ: already scheduled (latent TB), left as is"
+   ],
+   "niche_terms": [
+    "Ro blood subtype shortage",
+    "locally acquired chikungunya in France / tiger mosquito",
+    "woolsorters' disease",
+    "mefloquine side effects",
+    "blood group systems beyond ABO"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-17T08:46Z (7:46pm Sydney). Sensitive: deaths in the Kenya outbreak not mentioned in the puzzle; disease news linked to freight, food and travel, never to migrants. Skipped: named people, Logan Hospital, Kent meningitis (MenB used 16 Dec), PJ.2.1 Perijove (14 Dec), Galleri and IV infusions (17 Dec), 'vaccine monitoring' (political)."
   }
  ],
  "suggested_days": [

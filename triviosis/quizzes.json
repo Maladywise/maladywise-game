@@ -6595,20 +6595,10 @@
   "date": "2026-12-18",
   "number": 62,
   "difficulty": "Hard",
-  "theme": "On the move: migrant health",
+  "theme": "On the move: migrant health and the news",
   "questions": [
    {
-    "q": "Today is International Migrants Day. Roughly how many people worldwide live outside the country they were born in?",
-    "a": "About 1 in 30",
-    "w": [
-     "About 1 in 300",
-     "About 1 in 10",
-     "About 1 in 3"
-    ],
-    "e": "About 300 million people. Many are the workers and carers health systems rely on."
-   },
-   {
-    "q": "New migrants often arrive healthier than people born in their new country. This is known as?",
+    "q": "Today is International Migrants Day. New migrants often arrive healthier than people born in their new country. This is known as?",
     "a": "The healthy migrant effect",
     "w": [
      "The salmon bias",
@@ -6618,14 +6608,24 @@
     "e": "The advantage tends to fade with time, as diets, stress and access to care catch up."
    },
    {
-    "q": "Which year’s UN convention still gives the global legal definition of a refugee?",
-    "a": "1951",
+    "q": "Travel vaccines are in the news before the holidays. A first yellow fever certificate becomes valid how long after the jab?",
+    "a": "10 days",
     "w": [
-     "1919",
-     "1975",
-     "2001"
+     "2 days",
+     "28 days",
+     "3 months"
     ],
-    "e": "Written after World War II, with a 1967 protocol extending it around the globe."
+    "e": "Then it lasts for life. Certificates used to run out after 10 years, until the WHO rule changed in July 2016."
+   },
+   {
+    "q": "England’s blood service issued an Amber Alert this week. Ro blood, one of the types running critically low, matters most to people with?",
+    "a": "Sickle cell disease",
+    "w": [
+     "Haemophilia A",
+     "Acute leukaemia",
+     "Haemochromatosis"
+    ],
+    "e": "Many need regular, closely matched transfusions. Ro is about 10 times more common in people of Black heritage, so a wide mix of donors matters."
    },
    {
     "q": "Interferon-gamma release assays are often used to screen new arrivals for latent TB because, unlike skin tests, they?",
@@ -6638,14 +6638,14 @@
     "e": "Many people from high-TB countries have had BCG. Blood test, one visit."
    },
    {
-    "q": "Which roundworm can keep reinfecting the same person for decades, and turn dangerous if they’re given steroids?",
-    "a": "Strongyloides stercoralis",
+    "q": "France has recorded 218 locally caught chikungunya cases this year. The tiger mosquito that can spread it crossed the world mainly as eggs in?",
+    "a": "Used tyres",
     "w": [
-     "Ascaris lumbricoides",
-     "Enterobius vermicularis",
-     "Trichuris trichiura"
+     "Banana crates",
+     "Ship ballast water",
+     "Second-hand clothing"
     ],
-    "e": "Autoinfection is its unusual trick. That’s why people from endemic regions may be tested before immune-suppressing treatment."
+    "e": "Freight did most of the work. Some eggs also travelled with lucky bamboo plants, to Belgium, the Netherlands and California."
    },
    {
     "q": "A person who moved from a malarial region months ago has a fever. Which malaria species can hide in the liver and relapse long after?",
@@ -6658,38 +6658,38 @@
     "e": "Hypnozoites, the sleeping liver stage. Ovale can do it too. Falciparum tends not to wait around."
    },
    {
-    "q": "Chagas disease, found in Latin American migrants worldwide, is spread by?",
-    "a": "Kissing bugs",
+    "q": "In November the US lost its measles elimination status. That happens when one strain keeps circulating without a break for at least?",
+    "a": "12 months",
     "w": [
-     "Tsetse flies",
-     "Sandflies",
-     "Blackflies"
+     "3 months",
+     "6 months",
+     "24 months"
     ],
-    "e": "Named for Brazilian doctor Carlos Chagas, who in 1909 described the bug, the parasite and the disease all at once."
+    "e": "Bolivia and Mexico lost theirs at the same review. Two doses of measles vaccine is the usual schedule, and it’s worth checking before travel."
    },
    {
-    "q": "Ellis Island doctors used a buttonhook to turn back immigrants’ eyelids, looking for?",
-    "a": "Trachoma",
+    "q": "Anthrax is in the news after people in Kenya fell ill from infected wild meat. Breathed-in anthrax was once nicknamed after which workers?",
+    "a": "Woolsorters",
     "w": [
-     "Conjunctivitis from dust",
-     "Vitamin A deficiency",
-     "Tear duct cancer"
+     "Tanners",
+     "Shepherds",
+     "Ropemakers"
     ],
-    "e": "A diagnosis could mean being sent straight back. A very brisk exam with lifelong consequences."
+    "e": "Sorters in Bradford, England, breathed in spores from imported alpaca and mohair fleece. Cases near there date back to 1846."
    },
    {
-    "q": "Mary Mallon, an Irish immigrant cook in New York, was held in isolation for about 26 years for carrying which infection?",
-    "a": "Typhoid",
+    "q": "Mary Mallon, an Irish immigrant cook in New York, spent 26 years in isolation as a healthy typhoid carrier. Who traced the outbreaks to her?",
+    "a": "A sanitary engineer",
     "w": [
-     "Cholera",
-     "Diphtheria",
-     "Scarlet fever"
+     "A newspaper reporter",
+     "A police detective",
+     "A hospital matron"
     ],
-    "e": "Healthy carriers were barely understood. Her story raises hard questions about stigma as well as hygiene."
+    "e": "George Soper checked her past employers: typhoid had struck seven of eight households. Her story still raises hard questions about stigma."
    },
    {
     "q": "A new arrival has no vaccination records. Guidelines generally advise?",
-    "a": "Assume they’re unvaccinated and start catch-up doses",
+    "a": "Treat as unvaccinated and start catch-up doses",
     "w": [
      "Wait until the records can be traced",
      "Leave it if they are currently well",

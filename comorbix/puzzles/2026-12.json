@@ -923,37 +923,37 @@
   "difficulty": "Hard",
   "groups": [
    {
-    "label": "Vaccines often needing catch-up",
-    "level": 1,
-    "words": [
-     "MMR",
-     "POLIO",
-     "DTPA",
-     "VARICELLA"
-    ],
-    "info": "Catch-up vaccines are free in Australia for refugees and some migrants."
-   },
-   {
     "label": "New-arrival refugee health screen",
-    "level": 2,
+    "level": 1,
     "words": [
      "TB",
      "HEPATITIS C",
      "HIV",
      "MALARIA"
     ],
-    "info": "Screening after arrival often includes TB, hepatitis B and C, HIV, strongyloides and malaria."
+    "info": "Screening after arrival often includes TB, hepatitis B and C and HIV, plus malaria for people from some regions."
+   },
+   {
+    "label": "Blood group systems",
+    "level": 2,
+    "words": [
+     "DUFFY",
+     "KELL",
+     "KIDD",
+     "LUTHERAN"
+    ],
+    "info": "Red cells carry far more than ABO and Rh. Close matching matters most for people who need transfusions for life."
    },
    {
     "label": "Neglected tropical diseases",
     "level": 3,
     "words": [
-     "CHAGAS",
+     "YAWS",
      "LEISHMANIASIS",
      "TRACHOMA",
      "BURULI ULCER"
     ],
-    "info": "Chagas (kissing bugs), leishmaniasis (sandflies), trachoma (leading infectious blindness), Buruli ulcer (also in Victoria)."
+    "info": "Yaws (a skin and bone infection), leishmaniasis (sandflies), trachoma (blindness), Buruli ulcer (also in Victoria, Australia)."
    },
    {
     "label": "Hidden countries",
