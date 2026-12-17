@@ -2585,6 +2585,35 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     });
     sets.forEach(function (g) { if (location.hash === "#" + g[2]) set(g[0]); });
   }
+  // 18 Dec 2026 (owner): /conditions/ rendered all 440 fact sheets at once, about 32,000px on a phone,
+  // roughly 38 screens to reach the footer. Show a first page of them with a button for the rest.
+  // Everything stays in the DOM, so search, the A–Z bar and crawlers are unaffected.
+  function listFold() {
+    if (!/^\/(conditions|medicines)\/$/.test(location.pathname)) return;
+    var ul = document.querySelector("#fs-list, main.doc ul.tx"); if (!ul || ul.dataset.folded) return;
+    var li = [].slice.call(ul.children).filter(function (e) { return e.tagName === "LI"; });
+    if (li.length < 60) return;
+    ul.dataset.folded = "1";
+    var SHOW = 30;
+    li.forEach(function (e, i) { if (i >= SHOW) e.classList.add("fs-fold"); });
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "mw-allg-tog"; btn.textContent = "Show all " + li.length + " \u2193";
+    ul.parentNode.insertBefore(btn, ul.nextSibling);
+    function openAll() {
+      if (!ul.dataset.folded) return;
+      delete ul.dataset.folded;
+      li.forEach(function (e) { e.classList.remove("fs-fold"); });
+      btn.parentNode.removeChild(btn);
+    }
+    btn.addEventListener("click", openAll);
+    var q = document.getElementById("fs-q") || document.querySelector("main.doc .lsrch");
+    if (q) q.addEventListener("input", openAll);                       // searching needs the whole list
+    document.addEventListener("click", function (e) {                  // so does jumping to a letter
+      if (e.target.closest && e.target.closest(".azbar a")) openAll();
+    });
+    if (location.hash) openAll();
+  }
+
   // A–Z jump bar under the search box on the big alphabetical lists (Conditions, Medicines).
   function azBar() {
     if (!/^\/(conditions|medicines)\/$/.test(location.pathname)) return;
@@ -2755,7 +2784,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     q.value = ""; run();
   }
   function page() { try { notFound(); } catch (e) {} var sab = document.getElementById("mw-about-static"); if (sab && NORMIE && sab.getAttribute("data-normie") !== "neutral") sab.hidden = true;
-    social(); topBar(null, "/"); var slot = document.getElementById("nl-slot"); if (slot) slot.outerHTML = NL_HTML; infoExtras(); listSearch(); try { azBar(); medGroups(); } catch (e) {} try { kidsChip(); } catch (e) {} try { medPrint(); } catch (e) {} try { slides(); } catch (e) {} try { betaTags(); } catch (e) {} weeklyDose(); try { arcadeBox(); } catch (e) {} try { otherPagesPanel(); } catch (e) {} }
+    social(); topBar(null, "/"); var slot = document.getElementById("nl-slot"); if (slot) slot.outerHTML = NL_HTML; infoExtras(); listSearch(); try { azBar(); listFold(); medGroups(); } catch (e) {} try { kidsChip(); } catch (e) {} try { medPrint(); } catch (e) {} try { slides(); } catch (e) {} try { betaTags(); } catch (e) {} weeklyDose(); try { arcadeBox(); } catch (e) {} try { otherPagesPanel(); } catch (e) {} }
   // Zebra Mail issues: card layout, a topic mascot beside every story, short headline + quieter detail (CSS in shell.css .wd)
   var WD_TOPICS = [
     [/heart|cardi|blood pressure|hypertens|ecg|stroke|cholesterol|statin/i, "arrhythmix"],

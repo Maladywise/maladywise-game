@@ -440,9 +440,9 @@ def archives(path):
 
 CARDS = [
     hub("home", "/", "Free daily medical puzzles", "Curiosity is contagious",
-        "Diagnose, read the ECG, name the scan, crack the cryptic.",
+        "Diagnose, read the ECG, name the scan, find the four groups.",
         ["mascots/dx.svg", "mascots/wordemic.svg", "mascots/comorbix.svg", "mascots/opacitis.svg?v=2", "mascots/arrhythmix.svg",
-         "mascots/triviosis.svg", "mascots/cryptogenic.svg", "mascots/panelysis.svg", "mascots/zebritis.svg"],
+         "mascots/triviosis.svg", "mascots/glimpsis.svg", "mascots/panelysis.svg", "mascots/zebritis.svg"],
         file="assets/share.png", foot="New puzzles every day. Always free.", big=True,
         urls=["/", "/about/", "/contact/", "/privacy/", "/disclaimer/", "/rare-conditions/"]),
     hub("medical-games", "/medical-games/", "Medical games and quizzes", "All the puzzles",
