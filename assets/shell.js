@@ -2229,6 +2229,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var nx = el('<div class="mwx-next" hidden></div>'); strip.insertBefore(nx, strip.querySelector(".mwx-list"));
     function rowDate(r) { return r.getAttribute("data-d") || r.getAttribute("data-w"); }
     var pageDay = sydToday(); // the day this page opened on, so passing midnight doesn't hide the buttons
+    var stuckAt = Date.now();
+    function stuckReady() { return Date.now() - stuckAt > 60000; }
     function nextUnsolved() {
       if (!g.store || !g.store.day) return;
       var rows = Array.prototype.slice.call(arch.querySelectorAll(".arow")), t = sydToday(), cur = (rows.filter(function (r) { return r.classList.contains("on"); })[0]);
@@ -2253,7 +2255,11 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         (ng && left.length > 1 ? '<button type="button" class="mwx-skip mwx-pill2">Skip next<small>' + ng.name + '</small></button>' : "") +
         (NORMIE && (g.normie || g.nmode) ? '<button type="button" class="mwx-mode mwx-pill2">' + (NORMIE ? "\ud83e\ude7a Medical version" : "\ud83d\ude42 Normie version") + '<small>of ' + g.name + '</small></button>' : "") + '</div>';
       // Before finishing (4 Dec 2026): the same Next / More / Skip buttons sit under the puzzle, for when you're stuck or bored.
-      if (!done && (ng || r0)) {
+      // 17 Dec 2026 (owner): they were there from the first second, so on a long game the way out was on
+      // screen before the first question was answered. The three worst-completed games in the run are the
+      // three longest ones. Hold the box back until they have had a go: a minute on the puzzle, or any
+      // a minute on the puzzle. "Stuck or bored" takes a little while to happen.
+      if (!done && (ng || r0) && stuckReady()) {
         if (!stk) { strip.insertAdjacentHTML("beforebegin", '<div id="mw-stuck" class="mwx-nexttop mwx-lead mwx-early"></div>'); stk = document.getElementById("mw-stuck"); }
         if (stk.getAttribute("data-h") !== th) {
           stk.innerHTML = th; stk.setAttribute("data-h", th);
