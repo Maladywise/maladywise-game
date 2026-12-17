@@ -11,6 +11,7 @@ fits, that one is used; the rest are drawn here to match.
   python3 _scripts/quiz_mascots.py --force   # redraw them all
   python3 _scripts/quiz_mascots.py --pages   # also put them on the quiz pages
 """
+import math
 import os
 import re
 import sys
@@ -230,6 +231,121 @@ def anatomy():
     )
 
 
+# ---------- more organs and objects, for the condition quizzes ----------
+
+def thyroid():
+    return svg(
+        body("M50 30 Q44 20 30 20 Q10 20 10 44 Q10 66 30 72 Q46 76 48 56 L48 44 "
+             "L52 44 L52 56 Q54 76 70 72 Q90 66 90 44 Q90 20 70 20 Q56 20 50 30Z", "#C57BD6")
+        + shine("M20 38 Q24 28 34 26", "#E9C4F2")
+        + '<path d="M48 44 h4" stroke="' + OUTLINE + '" stroke-width="3"/>'
+        + face(50, 50, 0.9)
+    )
+
+
+def adrenal():
+    return svg(
+        body("M26 86 Q10 78 10 58 Q10 36 28 32 Q44 30 48 46 Q52 64 44 78 Q38 90 26 86Z", "#8E5FC0")
+        + body("M24 34 Q18 18 34 14 Q50 12 54 24 Q56 32 46 34 Q34 36 24 34Z", "#F7C948")
+        + shine("M18 52 Q20 42 28 38", "#C9A6E8")
+        + face(30, 62, 0.86)
+    )
+
+
+def pancreas():
+    return svg(
+        body("M12 56 Q10 38 30 36 Q52 34 70 44 Q90 54 94 68 Q96 80 84 80 Q70 80 58 72 "
+             "Q44 64 30 66 Q14 68 12 56Z", "#F2A65A")
+        + shine("M22 48 Q28 42 40 42", "#FFD9A8")
+        + '<path d="M60 52 Q66 60 64 68" stroke="#C97A2E" stroke-width="3" fill="none" ' + RND + '/>'
+        + face(32, 52, 0.82)
+    )
+
+
+def joint():
+    return svg(
+        thick("M40 4 L40 32", BONE, 24, 18)
+        + thick("M50 70 L50 96", BONE, 22, 16)
+        + body("M40 32 m-18 0 a18 18 0 1 0 36 0 a18 18 0 1 0-36 0", BONE)
+        + body("M30 46 Q50 42 62 52 Q72 62 66 72 Q56 82 42 76 Q28 68 30 46Z", "#8FD9C4")
+        + shine("M34 54 Q40 50 48 52", "#CFF2E7", 4)
+        + face(48, 62, 0.82)
+    )
+
+
+def skin():
+    return svg(
+        body("M14 20 h72 q8 0 8 8 v44 q0 8-8 8 h-72 q-8 0-8-8 v-44 q0-8 8-8Z", "#F3BE97")
+        + '<path d="M6 60 h88" stroke="' + OUTLINE + '" stroke-width="3"/>'
+        + '<rect x="6" y="60" width="88" height="20" rx="0" fill="#F7D7A8" opacity=".0"/>'
+        + '<path d="M18 68 q6-6 12 0 t12 0 t12 0 t12 0 t12 0" stroke="#D9915F" stroke-width="3" fill="none" ' + RND + '/>'
+        + '<circle cx="26" cy="34" r="5" fill="#E8604F" stroke="' + OUTLINE + '" stroke-width="2.5"/>'
+        + '<circle cx="76" cy="40" r="4" fill="#E8604F" stroke="' + OUTLINE + '" stroke-width="2.5"/>'
+        + shine("M16 30 Q18 24 26 23", "#FFDCC2", 4)
+        + face(50, 40, 0.9)
+    )
+
+
+def uterus():
+    return svg(
+        thick("M28 34 Q12 26 6 12", "#E07FA8", 9, 5)
+        + thick("M72 34 Q88 26 94 12", "#E07FA8", 9, 5)
+        + body("M6 12 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0-16 0", "#F5A9C8", 2.6)
+        + body("M94 12 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0-16 0", "#F5A9C8", 2.6)
+        + body("M30 30 Q50 22 70 30 Q82 44 78 64 Q72 86 50 90 Q28 86 22 64 Q18 44 30 30Z", "#F07FA8")
+        + body("M42 88 h16 v8 h-16Z", "#F07FA8", 2.6)
+        + shine("M32 44 Q34 34 44 31", "#FFC2D6")
+        + face(50, 56)
+    )
+
+
+def nerve():
+    return svg(
+        thick("M62 50 L96 50", "#7FC4E8", 9, 5)
+        + "".join(thick("M%d %d L%d %d" % (34 + int(12 * math.cos(a)), 50 + int(12 * math.sin(a)),
+                                           34 + int(30 * math.cos(a)), 50 + int(30 * math.sin(a))),
+                        "#7FC4E8", 8, 4.5)
+                 for a in (2.1, 2.6, 3.14, 3.7, 4.2))
+        + '<circle cx="78" cy="50" r="9" fill="#F7C948" stroke="' + OUTLINE + '" stroke-width="3"/>'
+        + body("M34 50 m-22 0 a22 22 0 1 0 44 0 a22 22 0 1 0-44 0", "#7FC4E8")
+        + shine("M22 40 Q24 30 34 28", "#CDEBFA")
+        + face(34, 50, 0.92)
+    )
+
+
+def scanner():
+    return svg(
+        body("M8 20 h84 q8 0 8 8 v44 q0 8-8 8 h-84 q-8 0-8-8 v-44 q0-8 8-8Z", "#9FB6CC")
+        + '<circle cx="50" cy="50" r="26" fill="#2F3B4A" stroke="' + OUTLINE + '" stroke-width="3"/>'
+        + '<circle cx="50" cy="50" r="17" fill="#EAF2F8" stroke="' + OUTLINE + '" stroke-width="2.6"/>'
+        + body("M22 84 h56 v10 h-56Z", "#E6ECF2", 2.6)
+        + shine("M12 32 Q14 26 22 25", "#D4E2EE", 4)
+        + face(50, 50, 0.78)
+    )
+
+
+def xray_film():
+    return svg(
+        body("M14 8 h72 q8 0 8 8 v68 q0 8-8 8 h-72 q-8 0-8-8 v-68 q0-8 8-8Z", "#2F3B5A")
+        + '<path d="M50 24 v46M34 34 q16 10 32 0M30 48 q20 12 40 0M34 62 q16 10 32 0" '
+          'stroke="#8FB6E0" stroke-width="3.4" fill="none" ' + RND + '/>'
+        + '<path d="M24 28 q-6 22 2 42M76 28 q6 22-2 42" stroke="#8FB6E0" stroke-width="3.4" fill="none" ' + RND + '/>'
+        + shine("M16 20 Q18 14 26 13", "#5E7FA8", 4)
+        + face(50, 50, 0.82)
+    )
+
+
+def probe():
+    return svg(
+        body("M18 86 Q6 86 6 72 Q6 56 24 40 Q42 24 56 24 Q70 24 70 38 Q70 54 52 70 Q34 86 18 86Z",
+             "#7FB8E8")
+        + body("M60 20 L84 6 Q92 14 86 24 L68 36Z", "#4E7FB8")
+        + '<path d="M20 70 q10 2 14 10M34 56 q10 2 14 10" stroke="#4E7FB8" stroke-width="3" fill="none" ' + RND + '/>'
+        + shine("M20 62 Q24 52 34 48", "#C7E2FA")
+        + face(36, 58, 0.82)
+    )
+
+
 # slug -> (how it is drawn, alt text). A string means "take Mergeon's own drawing".
 QUIZZES = {
     "anatomy": (anatomy, "a friendly anatomy model"),
@@ -250,6 +366,70 @@ QUIZZES = {
     "upper-limb": (upper_limb, "a smiling arm"),
     "lower-limb": (lower_limb, "a smiling leg"),
     "dermatomes": (dermatomes, "a torso in dermatome bands"),
+    # the condition and skill quizzes (18 Dec 2026, owner)
+    "thyroid": (thyroid, "a smiling thyroid gland"),
+    "adrenal": (adrenal, "an adrenal gland on its kidney"),
+    "pancreas": (pancreas, "a smiling pancreas"),
+    "joint": (joint, "a smiling joint"),
+    "skin": (skin, "a patch of skin"),
+    "uterus": (uterus, "a smiling uterus"),
+    "nerve": (nerve, "a smiling nerve cell"),
+    "scanner": (scanner, "a friendly scanner"),
+    "xray-film": (xray_film, "a chest X-ray"),
+    "probe": (probe, "an ultrasound probe"),
+    "microbe": ("microbe", "a smiling microbe"),
+    "blood-drop": ("blood-drop", "a smiling blood drop"),
+    "liver": ("liver", "a smiling liver"),
+    "kidney": ("kidney", "a smiling kidney"),
+    "bladder": ("bladder", "a smiling bladder"),
+    "gallbladder": ("gallbladder", "a smiling gallbladder"),
+    "stomach": ("stomach", "a smiling stomach"),
+}
+
+
+# ---------- which mascot each quiz page gets (18 Dec 2026, owner) ----------
+# Mergeon's own organ first, then one of the site's traditional mascots where it fits,
+# then one of the drawings above. A traditional mascot is given as "site:<name>".
+QUIZ_PAGES = {
+    "anaemia-quiz": "blood-drop", "low-ferritin-quiz": "blood-drop", "low-b12-quiz": "blood-drop",
+    "high-cholesterol-quiz": "blood-drop", "high-potassium-quiz": "blood-drop",
+    "high-alt-quiz": "liver", "fatty-liver-quiz": "liver", "haemochromatosis-quiz": "liver",
+    "wilson-disease-quiz": "liver",
+    "kidney-function-quiz": "kidney", "kidney-stones-quiz": "kidney", "uti-quiz": "bladder",
+    "ibs-quiz": "stomach", "coeliac-disease-quiz": "stomach",
+    "heart-attack-quiz": "heart", "atrial-fibrillation-quiz": "heart",
+    "high-blood-pressure-quiz": "heart", "pots-quiz": "heart",
+    "asthma-quiz": "lungs", "copd-quiz": "lungs", "sarcoidosis-quiz": "lungs",
+    "stroke-quiz": "brain", "migraine-quiz": "brain", "huntingtons-disease-quiz": "brain",
+    "infectious-diseases-quiz": "microbe", "kawasaki-disease-quiz": "microbe",
+    "hypothyroidism-quiz": "thyroid", "high-tsh-quiz": "thyroid",
+    "addisons-disease-quiz": "adrenal", "cushings-syndrome-quiz": "adrenal",
+    "type-2-diabetes-quiz": "pancreas",
+    "gout-quiz": "joint", "osteoporosis-quiz": "joint", "ehlers-danlos-syndrome-quiz": "joint",
+    "eczema-quiz": "skin", "psoriasis-quiz": "skin", "shingles-quiz": "skin",
+    "pcos-quiz": "uterus", "endometriosis-quiz": "uterus", "perimenopause-quiz": "uterus",
+    "multiple-sclerosis-quiz": "nerve", "guillain-barre-syndrome-quiz": "nerve",
+    "myasthenia-gravis-quiz": "nerve",
+    "ct-quiz": "scanner", "mri-quiz": "scanner", "nuclear-medicine-quiz": "scanner",
+    "x-ray-quiz": "xray-film", "ultrasound-quiz": "probe",
+    # the site's traditional mascots, where one already fits
+    "adhd-quiz": "site:mentalhealth", "sleep-apnoea-quiz": "site:sleep",
+    "pharmacology-quiz": "site:medicines", "off-label-medicines-quiz": "site:medicines",
+    "dosage-calculation-quiz": "site:medicines", "first-aid-quiz": "site:emergency",
+    "vitamin-d-quiz": "site:nutrition", "ecg-quiz": "site:arrhythmix",
+    "medical-terminology-quiz": "site:morphemia", "medical-abbreviations-quiz": "site:wordemic",
+    "atypical-presentations-quiz": "site:dx", "physiology-quiz": "site:gpschool",
+    "lupus-quiz": "site:zebritis", "marfan-syndrome-quiz": "site:zebritis",
+}
+
+# the alt text for the traditional mascots used above, taken from where the site already uses them
+SITE_ALT = {
+    "mentalhealth": "a mascot for mental health", "sleep": "a sleepy mascot",
+    "medicines": "a pill mascot", "emergency": "an emergency mascot",
+    "nutrition": "a food mascot", "arrhythmix": "Riff, the ECG heart",
+    "morphemia": "the word-building mascot", "wordemic": "Vira, the word germ",
+    "dx": "Dex, the fox detective", "gpschool": "the GP School mascot",
+    "zebritis": "the rare-diagnosis zebra",
 }
 
 
@@ -320,7 +500,34 @@ def pages():
         if ok:
             open(p, "w", encoding="utf-8").write(html)
             done += 1
-    print("quiz_mascots: %d quiz page(s) given a mascot" % done)
+    print("quiz_mascots: %d anatomy page(s) given a mascot" % done)
+
+    # every other quiz page
+    done = skipped = 0
+    for slug, who in sorted(QUIZ_PAGES.items()):
+        f = os.path.join(ROOT, slug, "index.html")
+        if not os.path.exists(f):
+            print("  no page for " + slug)
+            continue
+        html = open(f, encoding="utf-8").read()
+        if "mw-sec-hero" in html:
+            skipped += 1
+            continue
+        m = re.search(r"<h1([^>]*)>(.*?)</h1>", html, re.S)
+        if not m:
+            skipped += 1
+            continue
+        if who.startswith("site:"):
+            name = who[5:]
+            img = ('<img class="mw-qm-hero" src="/assets/mascots/%s.svg" width="64" height="64" '
+                   'alt="%s" loading="lazy" decoding="async">' % (name, SITE_ALT.get(name, "")))
+        else:
+            img = _img(who, "mw-qm-hero", 64)
+        hero = ('<div class="mw-sec-hero" style="display:flex;align-items:center;gap:12px;margin:8px 0 4px">'
+                + img + '<h1%s style="margin:0">%s</h1></div>' % (m.group(1), m.group(2)))
+        open(f, "w", encoding="utf-8").write(html[:m.start()] + hero + html[m.end():])
+        done += 1
+    print("quiz_mascots: %d quiz page(s) given a mascot, %d already had one" % (done, skipped))
 
 
 def main():
