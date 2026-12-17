@@ -209,9 +209,10 @@ svg.ecg .hl-tag.t2{fill:var(--hl2)}
 /* keyboard tip (desktop only) */
 .qk-keys{display:none;margin:-4px 0 8px;font-size:12.5px;color:var(--muted)}
 @media (hover:hover) and (pointer:fine){.qk-keys{display:block}}
-/* desktop: wider quiz for picture and ECG quizzes, picture left and answers right, so no scrolling to answer; text-only quizzes keep the reading column (9 Dec 2026) */
+/* desktop: picture and ECG quizzes put the picture left and the answers right, so there is no scrolling
+   to answer. 18 Dec 2026 (owner): they used to break out to 1060px, far wider than the 640px reading
+   column above them, which looked wrong. They now keep the reading column like every other quiz. */
 @media (min-width:1000px){
-  .qk.qk-on:has(.qk-art,.qk-ecg,figure){width:min(1060px,calc(100vw - 64px));position:relative;left:50%;transform:translateX(-50%)}
   .qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg){display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);column-gap:28px;grid-auto-flow:row dense;align-items:start}
   .qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg)>*{grid-column:1}
   .qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg)>.qk-opts,.qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg)>.qk-fb,.qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg)>.qk-next{grid-column:2}
@@ -219,6 +220,9 @@ svg.ecg .hl-tag.t2{fill:var(--hl2)}
   .qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg)>.qk-fb{grid-row:5/span 3}
   .qk.qk-on .qk-q.cur:has(.qk-art,.qk-ecg)>.qk-next{grid-row:8}
   .qk.qk-on .qk-q.cur .qk-art svg{max-height:52vh;width:auto;max-width:100%;margin:0 auto;display:block}
+  /* a 12-lead needs 620px of its own, which does not fit beside the answers in the reading column:
+     give it the whole card and put the answers underneath (18 Dec 2026) */
+  .qk.qk-on .qk-q.cur:has(.qk-ecg.twelve){display:block}
 }
 /* question bank source credit (30 Nov 2026) */
 .qk-src{display:block;margin-top:4px;opacity:.75;font-size:.85em}
