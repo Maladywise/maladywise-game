@@ -391,45 +391,66 @@ QUIZZES = {
 # Mergeon's own organ first, then one of the site's traditional mascots where it fits,
 # then one of the drawings above. A traditional mascot is given as "site:<name>".
 QUIZ_PAGES = {
-    "anaemia-quiz": "blood-drop", "low-ferritin-quiz": "blood-drop", "low-b12-quiz": "blood-drop",
-    "high-cholesterol-quiz": "blood-drop", "high-potassium-quiz": "blood-drop",
+    # --- the organ or structure is the subject: use the drawing ---
     "high-alt-quiz": "liver", "fatty-liver-quiz": "liver", "haemochromatosis-quiz": "liver",
     "wilson-disease-quiz": "liver",
     "kidney-function-quiz": "kidney", "kidney-stones-quiz": "kidney", "uti-quiz": "bladder",
     "ibs-quiz": "stomach", "coeliac-disease-quiz": "stomach",
     "heart-attack-quiz": "heart", "atrial-fibrillation-quiz": "heart",
-    "high-blood-pressure-quiz": "heart", "pots-quiz": "heart",
+    "high-blood-pressure-quiz": "heart",
     "asthma-quiz": "lungs", "copd-quiz": "lungs", "sarcoidosis-quiz": "lungs",
-    "stroke-quiz": "brain", "migraine-quiz": "brain", "huntingtons-disease-quiz": "brain",
-    "infectious-diseases-quiz": "microbe", "kawasaki-disease-quiz": "microbe",
     "hypothyroidism-quiz": "thyroid", "high-tsh-quiz": "thyroid",
     "addisons-disease-quiz": "adrenal", "cushings-syndrome-quiz": "adrenal",
     "type-2-diabetes-quiz": "pancreas",
-    "gout-quiz": "joint", "osteoporosis-quiz": "joint", "ehlers-danlos-syndrome-quiz": "joint",
     "eczema-quiz": "skin", "psoriasis-quiz": "skin", "shingles-quiz": "skin",
     "pcos-quiz": "uterus", "endometriosis-quiz": "uterus", "perimenopause-quiz": "uterus",
-    "multiple-sclerosis-quiz": "nerve", "guillain-barre-syndrome-quiz": "nerve",
-    "myasthenia-gravis-quiz": "nerve",
-    "ct-quiz": "scanner", "mri-quiz": "scanner", "nuclear-medicine-quiz": "scanner",
+    "infectious-diseases-quiz": "microbe",
     "x-ray-quiz": "xray-film", "ultrasound-quiz": "probe",
-    # the site's traditional mascots, where one already fits
-    "adhd-quiz": "site:mentalhealth", "sleep-apnoea-quiz": "site:sleep",
-    "pharmacology-quiz": "site:medicines", "off-label-medicines-quiz": "site:medicines",
-    "dosage-calculation-quiz": "site:medicines", "first-aid-quiz": "site:emergency",
-    "vitamin-d-quiz": "site:nutrition", "ecg-quiz": "site:arrhythmix",
-    "medical-terminology-quiz": "site:morphemia", "medical-abbreviations-quiz": "site:wordemic",
-    "atypical-presentations-quiz": "site:dx", "physiology-quiz": "site:gpschool",
-    "lupus-quiz": "site:zebritis", "marfan-syndrome-quiz": "site:zebritis",
+    "ct-quiz": "scanner", "nuclear-medicine-quiz": "scanner",
+    "ehlers-danlos-syndrome-quiz": "joint",
+    # --- a whole field or kind of work is the subject: the cast member who hosts it ---
+    "stroke-quiz": "site:neurology",              # Nalu, neurology
+    "migraine-quiz": "site:neurology",
+    "multiple-sclerosis-quiz": "site:neurology",
+    "huntingtons-disease-quiz": "site:neurology",
+    "guillain-barre-syndrome-quiz": "site:neurology",
+    "myasthenia-gravis-quiz": "site:neurology",
+    "gout-quiz": "site:ortho",                    # Hugo, orthopaedics and bone
+    "osteoporosis-quiz": "site:ortho",
+    "adhd-quiz": "site:mentalhealth",             # Otto, mental health
+    "sleep-apnoea-quiz": "site:sleep",            # Kip, sleep
+    "first-aid-quiz": "site:emergency",           # Zola, emergency and first aid
+    "vitamin-d-quiz": "site:nutrition",           # Fig, nutrition and diet
+    "pots-quiz": "site:layla",                    # Layla, pacing and fatigue
+    "pharmacology-quiz": "site:medicines",        # Yuki, medicines
+    "off-label-medicines-quiz": "site:medicines",
+    "dosage-calculation-quiz": "site:medicines",
+    "mri-quiz": "site:opacitis",                  # Lumo, reading scans
+    "ecg-quiz": "site:arrhythmix",                # Riff, the ECG heart
+    "medical-terminology-quiz": "site:morphemia",  # Bea, word building
+    "medical-abbreviations-quiz": "site:wordemic",  # Vira, the word germ
+    "atypical-presentations-quiz": "site:dx",     # Dex, GP diagnostician
+    "physiology-quiz": "anatomy",
+    "lupus-quiz": "site:zebritis",                # Ziggy, the rare ones
+    "marfan-syndrome-quiz": "site:zebritis",
+    "kawasaki-disease-quiz": "site:zebritis",
+    # --- blood tests are Ruby's beat ---
+    "anaemia-quiz": "site:panelysis", "low-ferritin-quiz": "site:panelysis",
+    "low-b12-quiz": "site:panelysis", "high-cholesterol-quiz": "site:panelysis",
+    "high-potassium-quiz": "site:panelysis",
 }
 
-# the alt text for the traditional mascots used above, taken from where the site already uses them
+# the cast, as the mascots page introduces them
 SITE_ALT = {
-    "mentalhealth": "a mascot for mental health", "sleep": "a sleepy mascot",
-    "medicines": "a pill mascot", "emergency": "an emergency mascot",
-    "nutrition": "a food mascot", "arrhythmix": "Riff, the ECG heart",
-    "morphemia": "the word-building mascot", "wordemic": "Vira, the word germ",
-    "dx": "Dex, the fox detective", "gpschool": "the GP School mascot",
-    "zebritis": "the rare-diagnosis zebra",
+    "neurology": "Nalu, the neurology hammerhead", "ortho": "Hugo, the orthopaedics dog",
+    "mentalhealth": "Otto, the mental health mascot", "sleep": "Kip, the sleep koala",
+    "emergency": "Zola, the emergency mascot", "nutrition": "Fig, the nutrition hedgehog",
+    "layla": "Layla, the pacing and fatigue sloth", "medicines": "Yuki, the medicines mascot",
+    "opacitis": "Lumo, the see-through jellyfish", "arrhythmix": "Riff, a heart with headphones",
+    "morphemia": "Bea, the nurse bee", "wordemic": "Vira, the word germ",
+    "dx": "Dex, the fox detective", "zebritis": "Ziggy, the rare-diagnosis zebra",
+    "panelysis": "Ruby, the blood-drop vampire", "dental": "Kiri, the dental shark",
+    "exercises": "Jett, the exercise kangaroo", "research": "Mei, the lab mouse",
 }
 
 
@@ -528,6 +549,36 @@ def pages():
         open(f, "w", encoding="utf-8").write(html[:m.start()] + hero + html[m.end():])
         done += 1
     print("quiz_mascots: %d quiz page(s) given a mascot, %d already had one" % (done, skipped))
+
+    # keep the cards on /quizzes/ showing the same mascot as the page they open
+    f = os.path.join(ROOT, "quizzes", "index.html")
+    html = open(f, encoding="utf-8").read()
+    n = [0]
+
+    def sync(m):
+        slug = m.group(1).strip("/")
+        if slug.startswith("anatomy-quiz/"):
+            who = slug.split("/", 1)[1]
+            if who not in QUIZZES:
+                return m.group(0)
+        else:
+            who = "anatomy" if slug == "anatomy-quiz" else QUIZ_PAGES.get(slug)
+        if not who:
+            return m.group(0)
+        if who.startswith("site:"):
+            src, alt = "/assets/mascots/%s.svg" % who[5:], SITE_ALT.get(who[5:], "")
+        else:
+            src, alt = "/assets/mascots/quiz/%s.svg" % who, QUIZZES[who][1]
+        if m.group(2) == src:
+            return m.group(0)
+        n[0] += 1
+        return ('<a class="dh-c" href="%s"><img src="%s" width="48" height="48" alt="%s" loading="lazy">'
+                % (m.group(1), src, alt))
+
+    html = re.sub(r'<a class="dh-c" href="(/[a-z0-9-]+/(?:[a-z0-9-]+/)?)"><img src="(/assets/mascots/[a-z0-9/-]+\.svg)"[^>]*>',
+                  sync, html)
+    open(f, "w", encoding="utf-8").write(html)
+    print("quiz_mascots: %d card(s) on /quizzes/ brought into line" % n[0])
 
 
 def main():
