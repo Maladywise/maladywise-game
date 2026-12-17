@@ -81,12 +81,19 @@ svg.ecg .hl-tag.t2{fill:var(--hl2)}
 .qk-rounds a{padding:8px 14px;border-radius:999px;border:1.5px solid var(--brand);color:var(--brand);text-decoration:none;font-weight:600;font-size:14px}
 /* hub cards */
 .qk-cards{list-style:none;margin:12px 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+
 .doc .qk-cards{padding:0}.doc .qk-cards li{margin:0}
 .qk-cards a{display:block;height:100%;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}
 .qk-cards a:hover{border-color:var(--brand)}
 .qk-cards b{display:block;font:700 17px var(--title);color:var(--brand)}
 .qk-cards span{display:block;font-size:14px;color:var(--muted);line-height:1.45;margin-top:2px}
 .qk-cards small{display:block;margin-top:6px;font-size:12.5px;font-weight:600;color:var(--ink)}
+/* 18 Dec 2026 (owner): every quiz has its own mascot, beside its h1 and on its card. */
+.qk-cards a{display:grid;grid-template-columns:52px 1fr;column-gap:12px;align-items:start}
+.qk-cards a>.qk-cm{grid-column:1;grid-row:1/span 3;align-self:center;width:52px;height:52px}
+.qk-cards a>:not(.qk-cm){grid-column:2}
+.mw-qm-hero{flex:0 0 auto}
+
 .qk-cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:18px 0}
 .doc .qk-ref li{font-size:15px}
 .qk-ref b{font-weight:600}
