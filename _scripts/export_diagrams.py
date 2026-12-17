@@ -128,6 +128,7 @@ EXERCISES = {
 
 # deep dive folder -> (file name, alt / short caption)
 DEEP_DIVES = {
+    "mast-cell-disorders": ("mast-cell-disorders-mcas-diagnosis-tryptase-flowchart", "Mast cell disorders flowchart: symptoms, paired tryptase, the 20% plus 2 rule, MCAS criteria and clonal clues"),
     "smell-disorders": ("smell-disorders-anosmia-pathway-diagram", "Smell disorders diagram: nasal airway, olfactory epithelium, cribriform plate, bulb and brain, and where causes act"),
     "crps": ("complex-regional-pain-syndrome-crps-mechanism-diagram", "CRPS diagram: trigger, inflammation, IgG hypothesis, small-fibre and autonomic change, cortical remapping, Budapest"),
     "fibromyalgia": ("fibromyalgia-small-fibre-central-amplification-mechanism-diagram", "Fibromyalgia diagram: vulnerability, small-fibre loss, IgG hypothesis, central amplification, widespread pain and symptoms"),
