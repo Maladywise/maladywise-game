@@ -58,5 +58,15 @@
   "difficulty": "Hard",
   "word": "ARRHYTHMIA",
   "definition": "An abnormal heart rhythm: too fast, too slow or irregular. Atrial fibrillation is the most common; a pulse check and a 12-lead ECG catch most of them."
+ },
+ {
+  "difficulty": "Medium",
+  "word": "RENAL",
+  "definition": "Relating to the kidneys, from the Latin renes. Renal colic, the pain of a moving kidney stone, starts in the flank."
+ },
+ {
+  "difficulty": "Hard",
+  "word": "RADON",
+  "definition": "Radioactive gas given off as radium decays in rock and soil, and a leading cause of lung cancer after smoking. Half-life 3.8 days."
  }
 ]

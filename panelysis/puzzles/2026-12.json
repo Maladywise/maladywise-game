@@ -2642,129 +2642,123 @@
   "date": "2026-12-22",
   "number": 58,
   "difficulty": "Easy",
-  "patient": "Arjun, 34, male",
-  "story": "Home from three months in Chennai with family. Ten days of fever, night sweats and pain under his right ribs that gets worse when he breathes in. Had a bout of bloody diarrhoea a month ago. An ultrasound shows a single large liver lesion.",
+  "patient": "Meera, 63, female",
+  "story": "Two days after a hip replacement, she's sitting up, eating toast and finishing the sudoku. A glucose 5% drip is still running into her left arm. The lab phones in a panic about this morning's blood sample.",
   "theme": "Ramanujan's birthday",
   "panels": [
    {
-    "name": "Blood tests",
+    "name": "This morning's sample",
     "rows": [
      [
-      "White cells",
-      "16.8",
-      "×10⁹/L",
-      "4.0–11.0",
+      "Glucose (random)",
+      "46.6",
+      "mmol/L",
+      "3.0–7.7",
       "H"
      ],
      [
-      "Eosinophils",
-      "0.2",
-      "×10⁹/L",
-      "<0.5",
-      ""
-     ],
-     [
-      "Haemoglobin",
-      "124",
-      "g/L",
-      "130–180",
+      "Sodium",
+      "119",
+      "mmol/L",
+      "135–145",
       "L"
      ],
      [
-      "CRP",
-      "184",
-      "mg/L",
-      "<5",
-      "H"
+      "Potassium",
+      "3.7",
+      "mmol/L",
+      "3.5–5.2",
+      ""
      ],
      [
-      "ALP",
-      "268",
-      "U/L",
-      "30–110",
-      "H"
+      "Calcium",
+      "1.99",
+      "mmol/L",
+      "2.10–2.60",
+      "L"
      ],
      [
-      "ALT",
+      "Albumin",
+      "32",
+      "g/L",
+      "35–50",
+      "L"
+     ],
+     [
+      "Creatinine",
       "58",
-      "U/L",
-      "<40",
-      "H"
-     ],
-     [
-      "Bilirubin",
-      "16",
       "µmol/L",
-      "<20",
+      "45–90",
       ""
      ]
     ]
    },
    {
-    "name": "Serology",
+    "name": "For comparison",
     "rows": [
      [
-      "Entamoeba histolytica serology",
-      "Positive",
-      "",
-      "Negative",
-      "!"
-     ],
-     [
-      "Echinococcus (hydatid) serology",
-      "Negative",
-      "",
-      "Negative",
+      "Fingerprick glucose (right hand, now)",
+      "5.9",
+      "mmol/L",
+      "3.0–7.7",
       ""
      ],
      [
-      "Blood cultures",
-      "No growth",
-      "",
-      "No growth",
+      "Blood ketones (now)",
+      "0.1",
+      "mmol/L",
+      "<0.6",
       ""
      ],
      [
-      "AFP",
-      "3",
-      "µg/L",
-      "<10",
+      "Sodium (yesterday)",
+      "140",
+      "mmol/L",
+      "135–145",
+      ""
+     ],
+     [
+      "Albumin (yesterday)",
+      "38",
+      "g/L",
+      "35–50",
       ""
      ]
     ]
    }
   ],
-  "answer": "Amoebic liver abscess",
+  "answer": "Sample contaminated by the drip",
   "wrong": [
-   "Pyogenic liver abscess",
-   "Hydatid cyst",
-   "Liver cancer (hepatocellular carcinoma)",
-   "Acute hepatitis A",
-   "Ascending cholangitis"
+   "Hyperosmolar hyperglycaemic state",
+   "New type 1 diabetes",
+   "SIADH after surgery",
+   "Stress hyperglycaemia",
+   "Adrenal crisis"
   ],
   "hints": [
    [
-    "Fever, right upper belly pain, and one lesion in the liver. Which lab test names the bug?",
+    "These numbers belong to someone very unwell. She's eating toast. Compare the two glucose results.",
     [
-     "Entamoeba histolytica serology"
+     "Glucose (random)",
+     "Fingerprick glucose (right hand, now)"
     ]
    ],
    [
-    "Sterile blood cultures argue against a bacterial abscess. Hydatid and liver cancer tests are clear.",
+    "Sodium and albumin both fell by about 15% overnight, as if something had watered them down.",
     [
-     "Blood cultures",
-     "Echinococcus (hydatid) serology",
-     "AFP"
+     "Sodium",
+     "Sodium (yesterday)",
+     "Albumin"
     ]
    ]
   ],
   "key": [
-   "Entamoeba histolytica serology",
-   "Blood cultures",
-   "ALP"
+   "Glucose (random)",
+   "Fingerprick glucose (right hand, now)",
+   "Sodium"
   ],
-  "why": "Travel to an endemic area, recent dysentery, fever, right upper belly pain, a single liver lesion, a raised white count and ALP, negative blood cultures and positive Entamoeba serology. The amoeba travels from the bowel to the liver. It's an amoebic liver abscess. Bacterial abscesses more often have positive cultures, and hydatid cysts are usually slow and fever-free unless they rupture.",
-  "pearl": "In 1994, doctor D.A.B. Young studied Srinivasa Ramanujan's records and concluded that the great mathematician's fatal illness in 1920 was probably hepatic amoebiasis, not the tuberculosis long assumed. He had dysentery years before going to England."
+  "why": "A glucose of 46.6 in a woman who looks well, with a fingerprick reading of 5.9 at the same time. Sodium and albumin have dropped by the same proportion since yesterday, which is dilution. The blood was taken from the arm with the glucose drip, so drip fluid got into the tube. A hyperosmolar state or new diabetes would show on the fingerprick too, and low sodium from SIADH wouldn't raise the glucose. A fresh sample from the other arm settles it.",
+  "pearl": "Glucose 5% contains about 278 mmol/L of glucose, so if only 15% of the sample is drip fluid, the result looks terrifying. Saline drips do the opposite trick and push chloride up. Ramanujan, born on this day in 1887, could spot a number that didn't belong. So can you."
  },
  {
   "date": "2026-12-23",

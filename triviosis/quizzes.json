@@ -6932,14 +6932,14 @@
     "e": "The vagus nerve does most of the work here. A bit like you, on your sofa."
    },
    {
-    "q": "Cortisol, the body’s main stress hormone, comes from the?",
-    "a": "Adrenal cortex",
+    "q": "Which brain network is busiest when your mind wanders, and quieter in experienced meditators?",
+    "a": "Default mode network",
     "w": [
-     "Pineal gland",
-     "Thyroid",
-     "Pancreas"
+     "Salience network",
+     "Dorsal attention network",
+     "Frontoparietal network"
     ],
-    "e": "It has a useful daily rhythm, and is not, as your wellness app insists, a villain."
+    "e": "A 2011 brain scan study found its main hubs less active in experienced meditators, across three kinds of meditation. It’s also busy when you replay an awkward chat from 2014."
    },
    {
     "q": "Who coined the phrase ‘fight or flight’ in the early 20th century?",
@@ -6962,14 +6962,14 @@
     "e": "Eight weeks, a lot of sitting. A molecular biologist by training, as it happens."
    },
    {
-    "q": "‘Box breathing’ means breathing in, holding, breathing out and holding for?",
-    "a": "Equal counts",
+    "q": "Europe’s women’s handball championship has just finished. In the first study of elite handball, in 1990, women tore their ACL at how many times the rate of men?",
+    "a": "About 2.6 times",
     "w": [
-     "Longer each time",
-     "As long as you can",
-     "Exactly one minute each"
+     "About 1.2 times",
+     "About 10 times",
+     "About half"
     ],
-    "e": "Usually a count of four each. Popular in the military, and in dreadful meetings."
+    "e": "That was 0.82 tears per 1,000 playing hours against 0.31. A later trial in 1,837 young players found a structured warm-up cut acute knee and ankle injuries by nearly half."
    },
    {
     "q": "The best-studied, most effective treatment for a specific phobia, such as of spiders or needles, is?",
@@ -7030,17 +7030,17 @@
   "theme": "Numbers and notebooks",
   "questions": [
    {
-    "q": "Today is Ramanujan’s birthday. The Indian maths genius died in 1920, aged 32, and his illness, long blamed on TB, is now thought more likely to have been?",
-    "a": "Amoebic liver abscess",
+    "q": "The BMJ’s 2026 Christmas issue showed that half of Santa’s ‘naughtiest’ children look nice a year later, even if nothing has changed. This is called?",
+    "a": "Regression to the mean",
     "w": [
-     "Malaria",
-     "Stomach cancer",
-     "Pernicious anaemia"
+     "The placebo effect",
+     "Survivorship bias",
+     "The Hawthorne effect"
     ],
-    "e": "D.A.B. Young’s 1994 review argued for hepatic amoebiasis, caught years earlier in India and very treatable by then."
+    "e": "In the simulation, 30 of the 61 naughtiest children moved off the list by chance alone. Extreme results tend to drift back towards average, which is why trials need a control group."
    },
    {
-    "q": "Visiting Ramanujan in hospital, G.H. Hardy mentioned his taxi’s dull number. Ramanujan said it was the smallest sum of two cubes in two ways. What was it?",
+    "q": "Ramanujan was born on this day in 1887. When G.H. Hardy visited him in hospital and mentioned a dull taxi number, he replied it was the smallest sum of two cubes in two ways. Which number?",
     "a": "1729",
     "w": [
      "1089",
@@ -7071,13 +7071,13 @@
    },
    {
     "q": "A Type II error is?",
-    "a": "A false negative: missing a real effect",
+    "a": "A false negative",
     "w": [
      "A false positive",
-     "A typo in the data",
-     "Using the wrong test"
+     "A sampling error",
+     "A rounding error"
     ],
-    "e": "Type I sees things that aren’t there. Type II misses what is."
+    "e": "It misses an effect that’s really there. Type I sees one that isn’t."
    },
    {
     "q": "The conventional threshold for ‘statistical significance’ is a p-value below?",
@@ -7085,7 +7085,7 @@
     "w": [
      "0.5",
      "0.005",
-     "5"
+     "0.01"
     ],
     "e": "Ronald Fisher suggested it as a convenient choice in the 1920s, not as a law of nature."
    },
@@ -7120,14 +7120,14 @@
     "e": "About 68% are within one. A very tidy bell, but real patients rarely read the textbook."
    },
    {
-    "q": "In 1858, who became the first woman elected to the Royal Statistical Society?",
-    "a": "Florence Nightingale",
+    "q": "In the 1950s, Oxford doctor Alice Stewart compared 1,000 pairs of children and linked childhood cancer to what during pregnancy?",
+    "a": "Abdominal X-rays",
     "w": [
-     "Ada Lovelace",
-     "Mary Somerville",
-     "Marie Curie"
+     "Flu infections",
+     "Regular aspirin",
+     "Severe anaemia"
     ],
-    "e": "Her diagrams made politicians understand mortality rates. Some of them, anyway."
+    "e": "Mothers of children who had died of cancer reported X-rays in pregnancy far more often. Many experts didn’t believe her. A US study of over 700,000 children backed her up in 1962."
    }
   ]
  },
@@ -7138,14 +7138,14 @@
   "theme": "Spare kidneys",
   "questions": [
    {
-    "q": "On this date in 1954, the first successful kidney transplant took place in Boston, led by?",
-    "a": "Joseph Murray",
+    "q": "Joseph Murray’s team did the first successful kidney transplant on this day in 1954. What kind of surgeon was he?",
+    "a": "Plastic surgeon",
     "w": [
-     "Christiaan Barnard",
-     "Thomas Starzl",
-     "Roy Calne"
+     "Urologist",
+     "Vascular surgeon",
+     "Cardiac surgeon"
     ],
-    "e": "Ronald Herrick gave a kidney to his identical twin Richard. Murray later won a Nobel Prize."
+    "e": "Skin grafts for burned soldiers got him thinking about rejection. Ronald Herrick gave a kidney to his identical twin Richard, and Murray shared a Nobel Prize in 1990."
    },
    {
     "q": "Willem Kolff built the first working dialysis machine in the occupied Netherlands, using membranes made from?",
@@ -7201,7 +7201,7 @@
     "q": "When a kidney is transplanted, what normally happens to the person’s own kidneys?",
     "a": "They’re usually left in place",
     "w": [
-     "They’re always removed",
+     "They’re removed beforehand",
      "Only the left one is removed",
      "They’re moved to the pelvis"
     ],
@@ -7266,14 +7266,14 @@
     "e": "Handy for comparing a mince pie to anything at all on a label from Australia."
    },
    {
-    "q": "Which of these contains about 29 kJ per gram, more than carbs or protein?",
-    "a": "Alcohol",
+    "q": "Fat holds about 37 kJ per gram. Roughly how many does alcohol hold?",
+    "a": "29",
     "w": [
-     "Fibre",
-     "Water",
-     "Vitamin C"
+     "4",
+     "17",
+     "44"
     ],
-    "e": "Second only to fat, at about 37 kJ per gram. The festive punch has a lot to answer for."
+    "e": "Second only to fat, and well above carbs and protein at about 17. The festive punch has a lot to answer for."
    },
    {
     "q": "For most adults, the largest share of daily energy use goes on?",
@@ -7289,9 +7289,9 @@
     "q": "Brown fat makes heat using a protein called?",
     "a": "Uncoupling protein 1",
     "w": [
-     "Leptin",
-     "Ghrelin",
-     "Insulin"
+     "Heat shock protein 70",
+     "Adiponectin",
+     "Myosin heavy chain"
     ],
     "e": "It lets protons bypass ATP production and burn fuel for warmth. Also known as thermogenin."
    },
@@ -7306,24 +7306,24 @@
     "e": "They tested rations on themselves first. Their book ‘The Composition of Foods’ became the dietitian’s bible."
    },
    {
-    "q": "Why are button batteries such a risk if swallowed, especially at Christmas?",
-    "a": "They can burn through the oesophagus within hours",
+    "q": "Today’s full moon is the closest of 2026. In its Christmas 2000 issue, the BMJ ran two studies asking if animals bite people more at full moon. They found?",
+    "a": "Opposite answers",
     "w": [
-     "They make children dizzy",
-     "They block the bowel for months",
-     "They release mercury into the blood"
+     "More bites in both",
+     "Fewer bites in both",
+     "No link in either"
     ],
-    "e": "Burns can begin within about 2 hours. They’re in a lot of toys, cards and remote controls this time of year."
+    "e": "In Bradford, England, animal bites rose around the full moon. In Australia, hospital admissions for dog bites didn’t, and peaked around New Year instead."
    },
    {
-    "q": "‘Holiday heart syndrome’, first described by Philip Ettinger in 1978, is an arrhythmia after?",
-    "a": "Heavy drinking",
+    "q": "The BMJ’s 2026 Christmas issue has a trial in 3,220 people waking from anaesthesia in Germany. What were some of them offered?",
+    "a": "Ice lollies",
     "w": [
-     "Eating rich food",
-     "Long-haul travel",
-     "Too much caffeine"
+     "Carol singing",
+     "Peppermint tea",
+     "Heated slippers"
     ],
-    "e": "Often atrial fibrillation. The tinsel is not to blame."
+    "e": "They didn’t leave recovery any sooner: 92 minutes against 90. Fewer were given anti-sickness drugs on ice lolly days, 81% against 85%."
    },
    {
     "q": "A 2018 BMJ study from Sweden found heart attack risk peaked around which occasion and time?",
@@ -7336,14 +7336,14 @@
     "e": "Up 37%, on a Swedish register of nearly 300,000 cases. A busy night for cardiologists, and not only Santa."
    },
    {
-    "q": "Blaming the turkey’s tryptophan for your post-Christmas lunch sleep is?",
-    "a": "A myth: turkey has no more than many other meats",
+    "q": "Turkey gets the blame for the post-lunch slump because it contains which amino acid?",
+    "a": "Tryptophan",
     "w": [
-     "True: turkey has by far the most",
-     "True, but only for dark meat",
-     "True, but only with gravy"
+     "Tyrosine",
+     "Leucine",
+     "Glutamine"
     ],
-    "e": "Blame the big meal, the wine and the relatives instead."
+    "e": "It does contain it, but no more than many other meats. Blame the big meal, the wine and the relatives instead."
    }
   ]
  },
@@ -7354,14 +7354,14 @@
   "theme": "Nurses, and a medical Christmas",
   "questions": [
    {
-    "q": "Clara Barton, born on Christmas Day in 1821, founded which organisation in 1881?",
-    "a": "The American Red Cross",
+    "q": "Clara Barton was born on Christmas Day in 1821. After the American Civil War, she ran an office in Washington to find?",
+    "a": "Missing soldiers",
     "w": [
-     "The US Army Nurse Corps",
-     "The American Nurses Association",
-     "Johns Hopkins School of Nursing"
+     "Orphaned children",
+     "Nurses for hospitals",
+     "Stolen medical supplies"
     ],
-    "e": "The ‘Angel of the Battlefield’ had also run a missing soldiers’ office. She kept on working until she was 83."
+    "e": "It received more than 63,000 inquiries and helped trace over 20,000 men. She went on to found the American Red Cross in 1881."
    },
    {
     "q": "The Red Cross itself grew out of Henry Dunant’s horror at the aftermath of which 1859 battle?",
@@ -7374,24 +7374,24 @@
     "e": "His book led to the Geneva Convention. He then shared the first Nobel Peace Prize in 1901."
    },
    {
-    "q": "Christmas disease, or haemophilia B, is a lack of which clotting factor?",
-    "a": "Factor IX",
+    "q": "In England in the winter of 2024–25, emergency department attendances fell by 25% on Christmas Day. Which group didn’t fall?",
+    "a": "Ambulance arrivals",
     "w": [
-     "Factor VIII",
-     "Factor XI",
-     "Factor V"
+     "Walk-in patients",
+     "Non-urgent cases",
+     "Standard-need cases"
     ],
-    "e": "Named after the patient, Stephen Christmas. The paper, led by Rosemary Biggs, ran in the BMJ’s Christmas issue in 1952. Someone had a sense of timing."
+    "e": "Walk-ins dropped by 38% and non-urgent cases by 45%. The study, out this month in the Emergency Medicine Journal, covered 8.7 million adult visits."
    },
    {
-    "q": "Myotonic dystrophy classically gives what kind of eye finding?",
-    "a": "‘Christmas tree’ cataract",
+    "q": "A ‘Christmas tree’ cataract, twinkling with coloured crystals, is a classic clue to which condition?",
+    "a": "Myotonic dystrophy",
     "w": [
-     "‘Tinsel’ retina",
-     "‘Holly’ iris",
-     "‘Star’ pupil"
+     "Wilson disease",
+     "Galactosaemia",
+     "Marfan syndrome"
     ],
-    "e": "Tiny multicoloured crystals that twinkle on the slit lamp. A memorable name for a useful clue."
+    "e": "Wilson disease gets a ‘sunflower’ cataract and galactosaemia an ‘oil droplet’. Whoever names cataracts is having a lovely time."
    },
    {
     "q": "Which festive plant has a fearsome reputation, but in reality usually causes only mild stomach upset?",
@@ -7555,8 +7555,8 @@
     "q": "Radium-223 is used today to treat?",
     "a": "Bone metastases from prostate cancer",
     "w": [
-     "Thyroid overactivity",
-     "Skin cancers",
+     "Liver metastases from bowel cancer",
+     "Overactive thyroid nodules",
      "Childhood leukaemia"
     ],
     "e": "Its bone-seeking trick is finally put to good use. A century on, radium turned out to be useful after all."
@@ -7570,34 +7570,34 @@
   "theme": "Outbreak",
   "questions": [
    {
-    "q": "Today is International Day of Epidemic Preparedness. The basic reproduction number (R0) for measles is usually quoted as?",
-    "a": "12 to 18",
+    "q": "Today is International Day of Epidemic Preparedness. The WHO Pandemic Agreement of 2025 was only the second made under Article 19 of the WHO Constitution. What was the first?",
+    "a": "Tobacco control convention",
     "w": [
-     "1 to 2",
-     "3 to 5",
-     "50 to 100"
+     "International Health Regulations",
+     "Declaration of Alma-Ata",
+     "Biological Weapons Convention"
     ],
-    "e": "One of the most contagious infections known. Hence the high vaccination target."
+    "e": "The Framework Convention on Tobacco Control, adopted in 2003. The International Health Regulations are older, but they were made under a different article."
    },
    {
-    "q": "If a disease has an R0 of 5, the herd immunity threshold is about?",
-    "a": "80%",
+    "q": "An infection’s ‘serial interval’ is the time between?",
+    "a": "Symptoms starting in one case and in the person they infect",
     "w": [
-     "20%",
-     "50%",
-     "95%"
+     "Being infected and becoming able to infect other people",
+     "Being infected and noticing the first symptoms",
+     "The first symptoms and the end of the infectious period"
     ],
-    "e": "That’s 1 − 1/R0. Maths that kept measles out of many a country."
+    "e": "Infection to first symptoms is the incubation period, and infection to becoming infectious is the latent period. If the serial interval is shorter than the incubation period, people are spreading it before they feel ill."
    },
    {
-    "q": "Quarantine began in the Adriatic port of Ragusa (Dubrovnik) in 1377, at first using an isolation period of?",
-    "a": "30 days",
+    "q": "Onesimus, an enslaved West African man, described smallpox inoculation to which Boston minister, who then championed it in the 1721 epidemic?",
+    "a": "Cotton Mather",
     "w": [
-     "7 days",
-     "14 days",
-     "60 days"
+     "Zabdiel Boylston",
+     "Jonathan Edwards",
+     "John Winthrop"
     ],
-    "e": "Venice stretched it to 40, or ‘quaranta giorni’, which is where we got the word."
+    "e": "Onesimus had been inoculated himself as a child. Boylston was the doctor who tried it, and those he inoculated died far less often than people who caught smallpox naturally."
    },
    {
     "q": "In 1975, Rahima Banu, a young girl in Bangladesh, became known for what?",

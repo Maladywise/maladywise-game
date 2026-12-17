@@ -2571,14 +2571,14 @@
     "r": 5,
     "c": 4,
     "len": 3,
-    "clue": "Number of lungs"
+    "clue": "People each case infects when an outbreak doubles every round"
    },
    {
     "n": 18,
     "r": 6,
     "c": 0,
     "len": 3,
-    "clue": "Pet that may need a vet"
+    "clue": "Pet whose vaccination prevents most human rabies"
    },
    {
     "n": 19,
@@ -2594,7 +2594,7 @@
     "r": 0,
     "c": 0,
     "len": 3,
-    "clue": "Possessed"
+    "clue": "Caught and got over, as in \u2018she\u2019s ___ measles\u2019"
    },
    {
     "n": 2,
@@ -2608,7 +2608,7 @@
     "r": 0,
     "c": 2,
     "len": 7,
-    "clue": "Awaiting results"
+    "clue": "Like a swab still at the lab"
    },
    {
     "n": 4,

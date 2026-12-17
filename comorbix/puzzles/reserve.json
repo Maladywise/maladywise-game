@@ -497,5 +497,54 @@
     "info": "Each hides AIR: hAIRline fracture, dAIRy, stAIRs, despAIR."
    }
   ]
+ },
+ {
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Christmas Eve emergency regulars",
+    "level": 1,
+    "words": [
+     "BUTTON BATTERY",
+     "BAUBLE",
+     "FAIRY LIGHTS",
+     "BRAZIL NUT"
+    ],
+    "info": "Button batteries can burn through the oesophagus in 2 hours. Call 13 11 26 (Poisons) straight away."
+   },
+   {
+    "label": "Units of energy",
+    "level": 2,
+    "words": [
+     "JOULE",
+     "CALORIE",
+     "THERM",
+     "BTU"
+    ],
+    "info": "1 food Calorie (kcal) = 4.184 kJ. Therm and BTU are heating units."
+   },
+   {
+    "label": "Energy-bearing parts of the diet",
+    "level": 3,
+    "words": [
+     "FAT",
+     "CARBOHYDRATE",
+     "PROTEIN",
+     "ALCOHOL"
+    ],
+    "info": "Per gram: fat 37 kJ, alcohol 29 kJ, protein and carbohydrate 17 kJ."
+   },
+   {
+    "label": "Hidden ERG",
+    "level": 4,
+    "words": [
+     "ALLERGY",
+     "ERGOMETER",
+     "SYNERGY",
+     "ERGOT"
+    ],
+    "info": "Each hides ERG: allERGy, ERGometer, synERGy, ERGot."
+   }
+  ]
  }
 ]

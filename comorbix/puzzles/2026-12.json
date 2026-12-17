@@ -1124,6 +1124,57 @@
  {
   "date": "2026-12-22",
   "number": 67,
+  "difficulty": "Easy",
+  "groups": [
+   {
+    "label": "Read off a hospital monitor",
+    "level": 1,
+    "words": [
+     "HEART RATE",
+     "BLOOD PRESSURE",
+     "OXYGEN SATS",
+     "TEMPERATURE"
+    ],
+    "info": "The numbers on the screen. Sats are read through a fingertip."
+   },
+   {
+    "label": "Muscles with a number in the name",
+    "level": 2,
+    "words": [
+     "BICEPS",
+     "TRICEPS",
+     "QUADRICEPS",
+     "DIGASTRIC"
+    ],
+    "info": "Two, three and four heads. DIGASTRIC means two bellies, and it helps open your jaw."
+   },
+   {
+    "label": "Kinds of bias in research",
+    "level": 3,
+    "words": [
+     "RECALL",
+     "SELECTION",
+     "PUBLICATION",
+     "OBSERVER"
+    ],
+    "info": "Publication bias: studies that find nothing tend to stay in a drawer."
+   },
+   {
+    "label": "Hide a calculator button",
+    "level": 4,
+    "words": [
+     "TETANUS",
+     "GLUCOSE",
+     "SINUS",
+     "ALLOGRAFT"
+    ],
+    "info": "teTANus, gluCOSe, SINus, alLOGraft. Ramanujan, born on this day in 1887, needed no calculator."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "number": 68,
   "difficulty": "Medium",
   "groups": [
    {
@@ -1164,62 +1215,11 @@
     "level": 4,
     "words": [
      "BEAN",
-     "STONE",
+     "PUNCH",
      "DISH",
      "PIE"
     ],
-    "info": "KIDNEY BEAN, KIDNEY STONE, KIDNEY DISH, steak and KIDNEY PIE."
-   }
-  ]
- },
- {
-  "date": "2026-12-23",
-  "number": 68,
-  "difficulty": "Medium",
-  "groups": [
-   {
-    "label": "Christmas Eve emergency regulars",
-    "level": 1,
-    "words": [
-     "BUTTON BATTERY",
-     "BAUBLE",
-     "FAIRY LIGHTS",
-     "BRAZIL NUT"
-    ],
-    "info": "Button batteries can burn through the oesophagus in 2 hours. Call 13 11 26 (Poisons) straight away."
-   },
-   {
-    "label": "Units of energy",
-    "level": 2,
-    "words": [
-     "JOULE",
-     "CALORIE",
-     "THERM",
-     "BTU"
-    ],
-    "info": "1 food Calorie (kcal) = 4.184 kJ. Therm and BTU are heating units."
-   },
-   {
-    "label": "Energy-bearing parts of the diet",
-    "level": 3,
-    "words": [
-     "FAT",
-     "CARBOHYDRATE",
-     "PROTEIN",
-     "ALCOHOL"
-    ],
-    "info": "Per gram: fat 37 kJ, alcohol 29 kJ, protein and carbohydrate 17 kJ."
-   },
-   {
-    "label": "Hidden ERG",
-    "level": 4,
-    "words": [
-     "ALLERGY",
-     "ERGOMETER",
-     "SYNERGY",
-     "ERGOT"
-    ],
-    "info": "Each hides ERG: allERGy, ERGometer, synERGy, ERGot."
+    "info": "KIDNEY BEAN, KIDNEY PUNCH (banned in boxing), KIDNEY DISH, steak and KIDNEY PIE."
    }
   ]
  },
@@ -1319,15 +1319,15 @@
     "info": "Clara Barton (US Red Cross), Florence Nightingale, Mary Seacole, Edith Cavell."
    },
    {
-    "label": "Clotting factor nicknames",
+    "label": "Christmas pudding spices",
     "level": 3,
     "words": [
-     "CHRISTMAS",
-     "HAGEMAN",
-     "STUART-PROWER",
-     "ROSENTHAL"
+     "NUTMEG",
+     "CLOVE",
+     "CINNAMON",
+     "GINGER"
     ],
-    "info": "Factor IX Christmas (first patient Stephen Christmas), XII Hageman, X Stuart-Prower, XI Rosenthal."
+    "info": "Clove’s eugenol is used in dentistry, ginger has trials in nausea, and a lot of nutmeg is toxic."
    },
    {
     "label": "Christmas tree ___",
@@ -1348,15 +1348,15 @@
   "difficulty": "Hard",
   "groups": [
    {
-    "label": "A famous scientific family",
+    "label": "Bugs that love leftovers",
     "level": 1,
     "words": [
-     "MARIE",
-     "PIERRE",
-     "IRENE",
-     "EVE"
+     "LISTERIA",
+     "SALMONELLA",
+     "BACILLUS CEREUS",
+     "PERFRINGENS"
     ],
-    "info": "The Curies: Marie and Pierre, daughter Irène (Nobel too), daughter Eve (writer)."
+    "info": "Get leftovers into the fridge within 2 hours. Bacillus cereus is the reheated rice one."
    },
    {
     "label": "Unstable elements",
