@@ -23,8 +23,8 @@
     ' <div class="entry" id="mph-entry"></div>' +
     ' <form class="pk-form" id="mph-pkform" hidden><input id="mph-pkin" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="19" aria-label="Type a word with your phone keyboard, Enter to submit"></form>' +
     ' <div class="hive" id="mph-hive"></div>' +
-    ' <div class="ctrls"><button class="btn" type="button" id="mph-del" aria-label="Delete last letter">Delete</button><button class="btn" type="button" id="mph-shuf" aria-label="Shuffle letters">&#8635;</button><button class="btn solid" type="button" id="mph-enter" aria-label="Submit word">Enter</button></div>' +
-    ' <div class="pk"><button class="pk-tog" type="button" id="mph-pktog" aria-pressed="false" aria-label="Use phone keyboard">\u2328\ufe0f Phone keyboard</button></div>' +
+    ' <div class="ctrls" id="mph-ctrls"><button class="btn" type="button" id="mph-del" aria-label="Delete last letter">Delete</button><button class="btn" type="button" id="mph-shuf" aria-label="Shuffle letters">&#8635;</button><button class="btn solid" type="button" id="mph-enter" aria-label="Submit word">Enter</button></div>' +
+    ' <div class="pk" id="mph-pkrow"><button class="pk-tog" type="button" id="mph-pktog" aria-pressed="false" aria-label="Use phone keyboard">\u2328\ufe0f Phone keyboard</button></div>' +
     ' <div class="mw-tools" id="mph-tools"><button class="btn sm" type="button" id="mph-hint">\ud83d\udca1 Hint</button><button class="btn sm" type="button" id="mph-done2" hidden>\u2713 Done for today</button><button class="mw-giveup" type="button" id="mph-give">Give up and show answers</button></div>' +
     '<details class="legend"><summary id="mph-legs">' + (NORMIE ? "Long words earn bonuses." : "<b>Medical words</b> score double. Long words earn bonuses.") + ' <u>Scoring</u></summary><ul><li>4 letters: 1 point</li><li>5+ letters: 1 point per letter</li><li>8 letters: +8 bonus</li><li>9 letters: +10 bonus</li><li>10 letters: +12 bonus</li><li>11+ letters: +15 bonus</li><li>Pangram (all seven letters): +7 bonus</li>' + (NORMIE ? '<li id="mph-legt" hidden>Theme word: whole score doubled</li>' : "<li>Medical word: whole score doubled</li>") + '</ul></details>' +
     ' <div class="result" id="mph-result" hidden></div>' +
@@ -135,6 +135,9 @@
     $("hints").hidden = !H.length || st.gaveUp;
     $("hints").innerHTML = H.map(function (w) { return "<p>\ud83d\udca1 A " + w.length + "-letter " + (P.pangrams.indexOf(w) >= 0 ? "pangram" : P.medical.indexOf(w) >= 0 ? (NORMIE ? "theme word" : "medical word") : "word") + " starting <b>" + w.slice(0, 2).toUpperCase() + "\u2026</b></p>"; }).join("");
     $("tools").hidden = !!st.gaveUp;
+    // 17 Dec 2026 (owner): after Give up the hive and its controls do nothing, and they pushed the
+    // result and the Next button a full screen below the answers. Put the game away when it's over.
+    if (st.gaveUp) ["entry", "hive", "ctrls", "pkrow", "pkform"].forEach(function (id) { var e = $(id); if (e) e.hidden = true; });
     $("hint").disabled = !nextHint() || H.length >= 3;
     // 4 Dec 2026: "Done for today" sits next to Hint (it was hidden under the keyboard), so players can bank the day and move on
     var d2 = $("done2"); d2.hidden = !(isLive() && !st.done && st.found.length);
@@ -142,7 +145,9 @@
   }
   function renderResult(nMed) {
     var r = $("result");
-    if (!st.found.length) { r.hidden = true; return; }
+    // 17 Dec 2026 (owner): giving up with no words found left the result panel hidden, so the shared
+    // Next bar had nothing to anchor to and the game ended with no result and no Next button at all.
+    if (!st.found.length && !st.done) { r.hidden = true; return; }
     var rk = st.found.length === P.words.length ? TOP : RANKS[rankIdx(st.score)][0];
     var share = NAME + " #" + P.number + (isLive() ? "" : " (archive)") + " \u00b7 " + P.difficulty + " " + ICON[P.difficulty]  + "\nRank: " + rk + ((st.hints || []).length ? " \u00b7 \ud83d\udca1" + st.hints.length : "") + " \u00b7 " + st.found.length + " word" + (st.found.length === 1 ? "" : "s") + (NORMIE ? (P.theme ? " \u00b7 " + nMed + " \u2b50 theme" : "") : " \u00b7 " + nMed + " medical") + "\nmaladywise.com";
     r.hidden = false;
