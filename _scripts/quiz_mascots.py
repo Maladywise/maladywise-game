@@ -529,6 +529,36 @@ def pages():
         done += 1
     print("quiz_mascots: %d quiz page(s) given a mascot, %d already had one" % (done, skipped))
 
+    # keep the cards on /quizzes/ showing the same mascot as the page they open
+    f = os.path.join(ROOT, "quizzes", "index.html")
+    html = open(f, encoding="utf-8").read()
+    n = [0]
+
+    def sync(m):
+        slug = m.group(1).strip("/")
+        if slug.startswith("anatomy-quiz/"):          # the anatomy sub-quizzes
+            who = slug.split("/", 1)[1]
+            if who not in QUIZZES:
+                return m.group(0)
+        else:
+            who = "anatomy" if slug == "anatomy-quiz" else QUIZ_PAGES.get(slug)
+        if not who:
+            return m.group(0)
+        if who.startswith("site:"):
+            src, alt = "/assets/mascots/%s.svg" % who[5:], SITE_ALT.get(who[5:], "")
+        else:
+            src, alt = "/assets/mascots/quiz/%s.svg" % who, QUIZZES[who][1]
+        if m.group(2) == src:
+            return m.group(0)
+        n[0] += 1
+        return ('<a class="dh-c" href="%s"><img src="%s" width="48" height="48" alt="%s" loading="lazy">'
+                % (m.group(1), src, alt))
+
+    html = re.sub(r'<a class="dh-c" href="(/[a-z0-9-]+/(?:[a-z0-9-]+/)?)"><img src="(/assets/mascots/[a-z0-9/-]+\.svg)"[^>]*>',
+                  sync, html)
+    open(f, "w", encoding="utf-8").write(html)
+    print("quiz_mascots: %d card(s) on /quizzes/ brought into line" % n[0])
+
 
 def main():
     draw_all("--force" in sys.argv)
