@@ -974,19 +974,8 @@
   "difficulty": "Einstein",
   "groups": [
    {
-    "label": "Retrospective diagnoses for Tiny Tim",
-    "level": 1,
-    "words": [
-     "RICKETS",
-     "TUBERCULOSIS",
-     "CEREBRAL PALSY",
-     "RENAL TUBULAR ACIDOSIS"
-    ],
-    "info": "Dickens never named it. Rickets and TB are the old favourites; renal tubular acidosis was proposed in 1992."
-   },
-   {
     "label": "Victorian occupational diseases",
-    "level": 2,
+    "level": 1,
     "words": [
      "PHOSSY JAW",
      "POTTER'S ROT",
@@ -997,7 +986,7 @@
    },
    {
     "label": "Victorian public-health reformers",
-    "level": 3,
+    "level": 2,
     "words": [
      "CHADWICK",
      "FARR",
@@ -1005,6 +994,17 @@
      "DUNCAN"
     ],
     "info": "Edwin Chadwick (sanitation), William Farr (statistics), John Simon (medical officer), William Duncan (first UK medical officer of health)."
+   },
+   {
+    "label": "Hormones made by fat tissue (adipokines)",
+    "level": 3,
+    "words": [
+     "ADIPONECTIN",
+     "RESISTIN",
+     "CHEMERIN",
+     "OMENTIN"
+    ],
+    "info": "Fat is an endocrine organ. Adiponectin falls as body fat rises. Resistin was named for causing insulin resistance in mice."
    },
    {
     "label": "Hide Tiny Tim backwards",

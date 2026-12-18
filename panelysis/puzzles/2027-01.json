@@ -979,32 +979,46 @@
   "date": "2027-01-09",
   "number": 76,
   "difficulty": "Hard",
-  "patient": "Rosa, 57, female",
-  "story": "Headaches, palpitations and drenching sweats in episodes lasting 20 minutes, a few times a week. Her blood pressure swings from normal to 210/120.",
+  "patient": "Emma, 38, female",
+  "story": "Her second kidney stone this year, plus muscle weakness that's made climbing stairs hard. Also gritty eyes and a mouth so dry that she carries water everywhere. No diarrhoea, no vomiting, no laxatives.",
   "panels": [
    {
-    "name": "Chemistry",
+    "name": "Electrolytes",
     "rows": [
      [
-      "Glucose",
-      "8.4",
-      "mmol/L",
-      "3.0–7.8",
-      "H"
-     ],
-     [
-      "Potassium",
-      "3.8",
-      "mmol/L",
-      "3.5–5.2",
-      ""
-     ],
-     [
       "Sodium",
-      "140",
+      "139",
       "mmol/L",
       "135–145",
       ""
+     ],
+     [
+      "Potassium",
+      "2.8",
+      "mmol/L",
+      "3.5–5.2",
+      "L"
+     ],
+     [
+      "Chloride",
+      "115",
+      "mmol/L",
+      "95–110",
+      "H"
+     ],
+     [
+      "Bicarbonate",
+      "15",
+      "mmol/L",
+      "22–32",
+      "L"
+     ],
+     [
+      "pH (venous)",
+      "7.27",
+      "",
+      "7.32–7.42",
+      "L"
      ],
      [
       "Creatinine",
@@ -1014,85 +1028,82 @@
       ""
      ],
      [
-      "Calcium (corrected)",
-      "2.38",
+      "Phosphate",
+      "0.92",
       "mmol/L",
-      "2.15–2.60",
+      "0.75–1.50",
       ""
      ]
     ]
    },
    {
-    "name": "Hormones",
+    "name": "Urine and antibodies",
     "rows": [
      [
-      "Plasma free metanephrines",
-      "4.2",
-      "nmol/L",
-      "<0.5",
-      "H"
-     ],
-     [
-      "Plasma free normetanephrines",
-      "9.8",
-      "nmol/L",
-      "<0.9",
-      "H"
-     ],
-     [
-      "Aldosterone:renin ratio",
-      "Normal",
+      "Urine pH",
+      "6.9",
       "",
-      "Normal",
+      "<5.5 when acidotic",
+      "!"
+     ],
+     [
+      "Urine citrate",
+      "0.6",
+      "mmol/day",
+      "1.7–5.3",
+      "L"
+     ],
+     [
+      "Urine glucose",
+      "Negative",
+      "",
+      "Negative",
       ""
      ],
      [
-      "TSH",
-      "1.8",
-      "mIU/L",
-      "0.4–4.0",
-      ""
-     ],
-     [
-      "Overnight dexamethasone cortisol",
-      "32",
-      "nmol/L",
-      "<50",
-      ""
+      "Anti-Ro (SS-A) antibody",
+      "Positive",
+      "",
+      "Negative",
+      "!"
      ]
     ]
    }
   ],
-  "answer": "Phaeochromocytoma",
+  "answer": "Distal renal tubular acidosis",
   "wrong": [
+   "Proximal renal tubular acidosis",
+   "Type 4 renal tubular acidosis",
+   "Bowel losses from hidden diarrhoea",
    "Primary hyperaldosteronism",
-   "Cushing's syndrome",
-   "Thyrotoxicosis",
-   "Labile essential hypertension",
-   "Carcinoid syndrome"
+   "Gitelman syndrome"
   ],
   "hints": [
    [
-    "Episodes of headache, sweating and palpitations with swinging blood pressure is the classic trio.",
+    "Work out the anion gap, then look at the urine. An acidotic body should be making very acidic urine.",
     [
-     "Plasma free metanephrines"
+     "Sodium",
+     "Chloride",
+     "Bicarbonate",
+     "Urine pH"
     ]
    ],
    [
-    "The other endocrine causes of high blood pressure have all been checked and are normal.",
+    "Stones, a low potassium and low citrate fit one tubular defect. Dry eyes and that antibody hint at why.",
     [
-     "Aldosterone:renin ratio",
-     "TSH",
-     "Overnight dexamethasone cortisol"
+     "Urine citrate",
+     "Potassium",
+     "Anti-Ro (SS-A) antibody"
     ]
    ]
   ],
   "key": [
-   "Plasma free metanephrines",
-   "Plasma free normetanephrines"
+   "Urine pH",
+   "Bicarbonate",
+   "Potassium"
   ],
-  "why": "Plasma free metanephrines many times the upper limit confirm excess catecholamines. The next step is imaging to find the tumour, usually in an adrenal gland. The mildly high glucose fits: adrenaline opposes insulin.",
-  "pearl": "Block alpha receptors before beta. Giving a beta blocker first leaves alpha stimulation unopposed and can send the blood pressure through the roof."
+  "why": "A normal anion gap (9), low potassium and a blood pH that's acidic, yet urine pH stays near 7. The final part of the nephron can't pump out acid. Low urine citrate and alkaline urine then make for kidney stones. Dry eyes, dry mouth and anti-Ro suggest Sjögren's syndrome as the cause, and it's a well-known association. Proximal RTA can still acidify urine once bicarbonate falls, and usually has phosphate or glucose leak. Type 4 has high potassium.",
+  "pearl": "In 1992, US doctor Donald Lewis argued in a paediatric journal that Tiny Tim's weakness and short stature in A Christmas Carol fit distal renal tubular acidosis. He noted that textbooks of Dickens's day recommended alkaline solutions, which could have helped quickly. A neat, unprovable diagnosis of a boy who never existed."
  },
  {
   "date": "2027-01-10",

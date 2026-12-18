@@ -6703,27 +6703,27 @@
   "date": "2026-12-19",
   "number": 63,
   "difficulty": "Hard",
-  "theme": "Bah, humbug: Victorian medicine",
+  "theme": "Humbug and hormones: Dickens and the news",
   "questions": [
    {
-    "q": "‘A Christmas Carol’ was published on this date in 1843. In 1992, a paediatric nephrologist proposed Tiny Tim’s illness was?",
-    "a": "Distal renal tubular acidosis",
+    "q": "On 17 December 2026 the US FDA approved the first weekly obesity jab that pairs semaglutide with an analogue of which hormone?",
+    "a": "Amylin",
     "w": [
-     "Duchenne muscular dystrophy",
-     "Cystic fibrosis",
-     "Coeliac disease"
+     "GIP",
+     "Glucagon",
+     "Peptide YY"
     ],
-    "e": "Donald Lewis also suggested rickets, and that treatment affordable to Scrooge’s money would have helped. No word on the goose."
+    "e": "Cagrilintide is the amylin analogue. In REDEFINE 1, adults without diabetes lost about 20% of body weight over 68 weeks, against about 3% on placebo. GIP is tirzepatide’s partner."
    },
    {
-    "q": "Chilblains, a misery of cold, damp Victorian homes, happen when?",
-    "a": "Small blood vessels overreact to cold",
+    "q": "Pramlintide, the first amylin-based medicine (FDA, 2005), borrows parts of rat amylin because the human hormone tends to?",
+    "a": "Clump into amyloid fibrils",
     "w": [
-     "Vitamin C runs too low",
-     "A fungus invades the toes",
-     "Uric acid crystals form"
+     "Break down in daylight",
+     "Stick to glass vials",
+     "Trigger antibodies fast"
     ],
-    "e": "Itchy, purple-red swellings (pernio) on toes and fingers, often after cold skin warms up too fast. Cold-health alerts in northern England this month say the damp chill isn’t only Dickensian."
+    "e": "Human amylin is very sticky; rat amylin barely forms amyloid. Amylin deposits are a feature of the islets in type 2 diabetes."
    },
    {
     "q": "Scrooge first blames Marley’s ghost on?",
@@ -6746,14 +6746,14 @@
     "e": "Now called obesity hypoventilation syndrome. Burwell’s 1956 paper had a literary flourish that stuck."
    },
    {
-    "q": "Women working in Victorian match factories could develop ‘phossy jaw’, from exposure to?",
-    "a": "White phosphorus",
+    "q": "On 11 December 2026 Europe’s medicines committee backed an mRNA seasonal flu vaccine. Which age group is it for?",
+    "a": "Adults aged 50 and over",
     "w": [
-     "Lead paint",
-     "Arsenic",
-     "Sulfur dioxide"
+     "Adults aged 65 and over",
+     "Everyone aged 12 and over",
+     "Children from 6 months"
     ],
-    "e": "It killed bone in the jaw. London’s matchgirls went on strike at Bryant and May in 1888."
+    "e": "In a phase 3 trial of 40,805 adults, it cut flu cases by about 27% compared with a standard-dose vaccine. The European Commission still has to sign it off."
    },
    {
     "q": "Percivall Pott in 1775 made one of the first links between a job and a cancer. Which workers were affected?",
@@ -6766,24 +6766,14 @@
     "e": "Soot and scrotal cancer, in men who had climbed chimneys as boys. Grim, even for the time."
    },
    {
-    "q": "Who wrote the 1842 ‘Report on the Sanitary Condition of the Labouring Population of Great Britain’?",
-    "a": "Edwin Chadwick",
+    "q": "A Melbourne-led study this month suggests high-dose niacin may help children with NAXD deficiency. The faulty enzyme normally repairs damaged?",
+    "a": "NADH and NADPH",
     "w": [
-     "John Snow",
-     "Florence Nightingale",
-     "William Farr"
+     "Coenzyme Q10",
+     "Coenzyme A",
+     "Glutathione"
     ],
-    "e": "Clean water, drains and a very long-running battle with London’s smell."
-   },
-   {
-    "q": "Godfrey’s Cordial, a Victorian soothing syrup often given to babies, contained?",
-    "a": "Opium",
-    "w": [
-     "Vinegar",
-     "Quinine",
-     "Arsenic"
-    ],
-    "e": "Sold to working mothers who had no other childcare. It kept babies very quiet indeed, and sometimes far worse."
+    "e": "These energy carriers get damaged by heat, so crises often follow fevers. Four children given niacin came through feverish illnesses (J Inherit Metab Dis, 2026)."
    },
    {
     "q": "Bright green ‘Scheele’s Green’ wallpaper, fashionable in Victorian homes, contained?",
@@ -6794,6 +6784,16 @@
      "Mercury"
     ],
     "e": "The damp could make it give off toxic fumes. William Morris made a fortune from the stuff and dismissed the fuss."
+   },
+   {
+    "q": "MIT researchers restored the SHANK3 gene in marmosets with a gene therapy (Nature, Dec 2026). Losing SHANK3 on chromosome 22 causes?",
+    "a": "Phelan-McDermid syndrome",
+    "w": [
+     "DiGeorge syndrome",
+     "Angelman syndrome",
+     "Smith-Magenis syndrome"
+    ],
+    "e": "Usually a 22q13.3 deletion; SHANK3 helps build synapses. Treated animals’ behaviour and brain connectivity moved closer to typical, though the hardest thinking tasks did not change."
    },
    {
     "q": "In 1858, Charles Dickens gave a famous fundraising speech that saved which London hospital?",

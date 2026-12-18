@@ -2703,6 +2703,38 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-17T08:46Z (7:46pm Sydney). Sensitive: deaths in the Kenya outbreak not mentioned in the puzzle; disease news linked to freight, food and travel, never to migrants. Skipped: named people, Logan Hospital, Kent meningitis (MenB used 16 Dec), PJ.2.1 Perijove (14 Dec), Galleri and IV infusions (17 Dec), 'vaccine monitoring' (political)."
+  },
+  {
+   "date": "2026-12-19",
+   "main_theme": "First amylin + GLP-1 obesity combination (US Health trend 'glemway' / 'fda new weight loss medication' 2,000+: FDA approved semaglutide with cagrilintide, 17 Dec 2026; REDEFINE 1 about 20% vs 3% weight loss at 68 weeks). A Christmas Carol and Oatmeal Muffin Day are priority 4, so the monthly build's Victorian content stays as the nod (Dxtective scrofula, Wordemic VARUS, Morphemia, Anatomegaly rickets, Gridectomy, Opacitis, Glimpsis, Linkase, 5 Triviosis Qs, 2 Zebritis prompts, 3 Comorbix groups).",
+   "source": "trend",
+   "terms_used": [
+    "semaglutide + cagrilintide (US Health 'glemway'; FDA 17 Dec 2026): Triviosis Q1 amylin replaces Tiny Tim distal RTA (same as the scheduled 9am MCQ and gave away Panelysis)",
+    "pramlintide and amyloid-prone human amylin: Triviosis Q2 replaces chilblains (unverified 'cold-health alerts' line)",
+    "mRNA seasonal flu vaccine for 50+ (US 'moderna stock' 20,000+; CHMP positive opinion 11 Dec 2026, rVE 26.6%): Triviosis Q5 replaces phossy jaw (duplicated Comorbix)",
+    "NAXD deficiency and high-dose niacin (MCRI, J Inherit Metab Dis 2026): Triviosis Q7 replaces Chadwick (gave away a Comorbix group)",
+    "SHANK3 gene therapy in marmosets / Phelan-McDermid syndrome (MIT, Nature Dec 2026): Triviosis Q9 replaces Godfrey's Cordial",
+    "weight-management medicines: Zebritis 'FDA-approved for long-term weight management' (dexfenfluramine unicorn) replaces 'type of RTA' (gave away Panelysis)",
+    "adipokines: Comorbix group (ADIPONECTIN RESISTIN CHEMERIN OMENTIN) replaces 'Retrospective diagnoses for Tiny Tim' (listed the Dxtective and Panelysis answers)",
+    "amylin and satiation: Wordemic Long SATIATION replaces NEUTROPHIL",
+    "Panelysis: distal RTA (given away by the scheduled 9am MCQ) swapped with 9 Jan 2027 phaeochromocytoma (both Hard Saturdays)",
+    "9am MCQ: already scheduled (Tiny Tim, distal RTA), left as is"
+   ],
+   "niche_terms": [
+    "cagrilintide / amylin analogues",
+    "pramlintide",
+    "NAXD deficiency",
+    "Phelan-McDermid syndrome / SHANK3",
+    "adipokines"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic-long",
+    "panelysis"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-18T08:46Z (7:46pm Sydney). Skipped: anthrax/hippo meat (18 Dec), Galleri (17 Dec), Kent meningitis (16 Dec), PJ.2.1 Perijove (14 Dec), blood donation (18 Dec), named people, Elizabeth Holmes. Christmas flu warning (GB) left for another day; flu already in the Weekly Dose."
   }
  ],
  "suggested_days": [
