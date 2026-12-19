@@ -2735,6 +2735,27 @@
     "panelysis"
    ],
    "note": "trends-google.json fetched fresh 2026-12-18T08:46Z (7:46pm Sydney). Skipped: anthrax/hippo meat (18 Dec), Galleri (17 Dec), Kent meningitis (16 Dec), PJ.2.1 Perijove (14 Dec), blood donation (18 Dec), named people, Elizabeth Holmes. Christmas flu warning (GB) left for another day; flu already in the Weekly Dose."
+  },
+  {
+   "date": "2026-12-20",
+   "main_theme": "International Human Solidarity Day (priority 3, gentle): global health equity. The monthly build already themed the day (Dxtective podoconiosis, Panelysis wet beriberi, Linkase SOCIAL SECURITY, Comorbix, 3 Zebritis prompts, 10 Triviosis Qs), so this run wove in trends and removed a giveaway. National Sangria Day is priority 5 (no nod added).",
+   "source": "world day",
+   "terms_used": [
+    "Australia heatwave before Christmas (AU all-categories trend; heatwave warnings issued 12 Dec 2026): Triviosis Q6 heatwaves are the deadliest natural hazard in Australia (Coates et al. 2022 via PreventionWeb) replaces the UKHSA cold-health alert question (could not verify 'issued again this month')",
+    "Wisconsin measles Amish outbreak (US Health 500+; Wisconsin DHS 15 Dec 2026: 2,625 cases, 99% unvaccinated; ABC News/GMA 16 Dec): Triviosis Q9 house calls and trusted messengers replaces Te Whare Tapa Whā (gave away the Comorbix 'Walls of the whare' group)",
+    "Uniphyllin 200 mg recall (GB Health 500+; MHRA Class 2 recall EL(26)A/54, 14 Dec 2026, faster-than-expected theophylline release): Gridectomy 1A FIT clue 'a risk in theophylline toxicity'",
+    "heat illness: Gridectomy 7A ICY clue 'cooling bath for heatstroke'",
+    "9am MCQ: already scheduled (universal donor, O negative), left as is"
+   ],
+   "niche_terms": [
+    "Uniphyllin / theophylline prolonged-release recall",
+    "Amish measles outreach via trusted messengers"
+   ],
+   "games": [
+    "triviosis",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-19T08:45Z (7:45pm Sydney) via workflow dispatch. Skipped: Nipah in Telangana (used 11 Dec), PJ.2.1 (14 Dec), glemway (19 Dec), Ladera Ranch cancer cluster (sensitive, unverified), Japan earthquakes (sensitive), Christmas flu warning (flu used this week), named people and politics."
   }
  ],
  "suggested_days": [
