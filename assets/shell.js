@@ -1748,7 +1748,6 @@
         '<span class="mt-r"><span class="mw-live" hidden></span></span></div>' +
         // 18 Dec 2026 (owner): the tagline only lived in the footer and the search snippet, so nobody
         // who landed on the home page ever read it. It sits above the headline now.
-        '<p class="mt-kick">Curiosity is <i>contagious.</i></p>' +
         '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : '<a class="mt-cats" href="/basil-clover/" aria-label="Basil + Clover arcade game"><img src="/assets/mascots/basil.svg?v=2" alt="" width="54" height="70"><img src="/assets/mascots/clover.svg?v=1" alt="" width="52" height="68"></a>') + "</div>" +
         "</section>"; // the day's quip line and the Einstein badge count moved off the home page (24 Nov 2026; badges live on My stats)
     }
