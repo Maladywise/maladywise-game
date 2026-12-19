@@ -2299,6 +2299,12 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         var rpn = box.querySelector('[id$="-result"]:not([hidden])');
         var shr = rpn && rpn.querySelector(".mw-sharerow");
         if (shr && tb && tb.parentNode && !shr.hasAttribute("data-mwmoved")) {
+          // 19 Dec 2026 (owner): "More <game>" starts the next puzzle without reloading the page, and
+          // the row we moved out of the result panel survived that, so finishing a second puzzle left
+          // two share rows on screen and two elements sharing one id. Clear the old one first.
+          Array.prototype.forEach.call(document.querySelectorAll(".mw-sharerow[data-mwmoved]"), function (gone) {
+            if (gone !== shr) gone.remove();
+          });
           shr.setAttribute("data-mwmoved", "1");
           tb.parentNode.insertBefore(shr, tb.nextSibling);
         }
