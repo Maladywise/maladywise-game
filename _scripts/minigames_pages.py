@@ -31,7 +31,7 @@ HEAD = """<!doctype html>
 <body>
 <main class="wrap mg-page">
 %(body)s
-  <footer class="site"><p class="ft-base"><span class="ft-note">%(foot)s</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>
+  <footer class="site"><p class="ft-base"><span class="ft-note">%(foot)s</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>
 </main>
 <script defer src="/assets/boot.js?v=1" data-mw="page"></script>
 <script defer src="/assets/mg.js?v=3"></script>

@@ -119,7 +119,7 @@ def tail(url, faq, related, label_of):
             ), ("<section class=\"related\"><h2>Related</h2><ul>%s</ul></section>\n<p class=\"print-url\">maladywise.com%s</p>\n"
                 "<footer class=\"site\">\n<p class=\"ft-base\"><span class=\"ft-note\">General education, not personal medical advice.</span> "
                 "<span class=\"ft-links\"><a href=\"/about/\">About</a> <a href=\"/disclaimer/\">Disclaimer</a> <a href=\"/privacy/\">Privacy</a> "
-                "<a href=\"/contact/\">Contact</a></span></p></footer>\n</main>\n<script defer src=\"/assets/boot.js?v=1\" data-mw=\"page\"></script>\n</body>\n</html>\n") % (rel, url)
+                "<a href=\"/contact/\">Contact</a> <a href=\"/puzzle-friends/\">Puzzle friends</a></span></p></footer>\n</main>\n<script defer src=\"/assets/boot.js?v=1\" data-mw=\"page\"></script>\n</body>\n</html>\n") % (rel, url)
 
 
 def label_of(u):

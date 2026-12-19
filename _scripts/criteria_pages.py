@@ -46,7 +46,7 @@ def page(path, title, desc, main, crumb):
     h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + E(title), h)
     h = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, h)
     foot = ('<footer class="site">\n<p class="ft-base"><span class="ft-note">General education, not personal medical advice.</span> '
-            '<span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>\n')
+            '<span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>\n')
     out = (h + '<main class="wrap doc">\n' + crumb + main + "\n" + CSS +
            '\n<p class="meta">Updated %s. These are restatements in our own words of criteria published openly by the bodies named on each page, with a link to the original. They are a memory aid, not a substitute for the source.</p>\n' % TODAY + foot +
            '</main>\n<script defer src="/assets/boot.js?v=1" data-mw="page"></script>\n</body>\n</html>\n')

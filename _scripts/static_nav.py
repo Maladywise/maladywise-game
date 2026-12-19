@@ -48,7 +48,7 @@ SECTIONS = [
     ("Health days", "/days/", False),
 ]
 # The compact footer line: these links, in this order (the logo already links home).
-FOOT_LINKS = [("About", "/about/"), ("Disclaimer", "/disclaimer/"), ("Privacy", "/privacy/"), ("Contact", "/contact/")]
+FOOT_LINKS = [("About", "/about/"), ("Disclaimer", "/disclaimer/"), ("Privacy", "/privacy/"), ("Contact", "/contact/"), ("Puzzle friends", "/puzzle-friends/")]
 FOOT_NOTE = "General education, not personal medical advice."
 FOOT_RE = re.compile(r'<footer class="site">(.*?)</footer>', re.S)
 INFOOT_RE = re.compile(r'(<footer class="site">)\n?' + re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.S)
@@ -212,7 +212,7 @@ def block(u):
 
 
 def foot_fix(src):
-    """Every <footer class="site"> as one compact line: note, then About · Disclaimer · Privacy · Contact."""
+    """Every <footer class="site"> as one compact line: note, then About · Disclaimer · Privacy · Contact · Puzzle friends."""
     def fix(m):
         inner = INFOOT_RE.sub(r"\1", m.group(0))[len('<footer class="site">'):-len("</footer>")]
         if 'class="ft-base"' in inner:

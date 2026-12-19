@@ -173,7 +173,7 @@ def page(path, title, desc, main):
     h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + E(title), h)
     h = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, h)
     foot = ('<footer class="site">\n<p class="ft-base"><span class="ft-note">General education, not personal medical advice.</span> '
-            '<span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>\n')
+            '<span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>\n')
     # 13 Dec 2026 (owner): these diagrams are original drawings, so they are given away under CC BY 4.0.
     # Saying so on the page is how a reuser finds out they are allowed to, and how the attribution
     # comes back to the site. Standalone files live in assets/signs-cc/ (see _scripts/signs_export.py).
