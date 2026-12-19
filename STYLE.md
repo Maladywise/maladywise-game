@@ -89,6 +89,16 @@ This is a writing rule, not an accessibility bolt-on, and it makes the content b
 ## Zebritis: five prompts a day (owner's rule, 14 Dec 2026)
 
 - Every day has **five** prompts, not three. This starts 1 January 2027; days before that stay as built.
+- Monthly theme arcs live in the puzzles, not in the home-page pearl. The pearl system
+  (assets/pearls.js, the pearl() function, the toxdec badge) has been dead code since the
+  one-minute pearl was removed on 23 Nov 2026: pearls.js is loaded by nothing. Owner left it
+  in place on 20 Dec 2026, but do not build a theme on it.
+- Tropical January 2027: the five Fridays (1, 8, 15, 22, 29 Jan) carry the theme. Each one has
+  a tropical fifth Zebritis prompt and a tropical Wordemic Long word, building to World
+  Neglected Tropical Diseases Day on 30 Jan and World Leprosy Day on 31 Jan, which the monthly
+  build had already themed. Displaced Wordemic Long words are kept in
+  wordemic-long/puzzles/reserve.json rather than thrown away.
+
 - There is no Super Zebritis any more. Wednesday is an ordinary day.
 - Zebritis is five prompts a day from 1 January 2027. December still runs three a day,
   except the Wednesdays already written with five (23 and 30 Dec), which are left alone

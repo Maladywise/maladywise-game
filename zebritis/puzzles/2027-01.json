@@ -379,95 +379,53 @@
     ]
    },
    {
-    "q": "Name a country the equator runs through",
-    "note": "The equator crosses 13 countries: seven in Africa, three in South America and three island nations.",
+    "q": "Name a species of Plasmodium that causes malaria in people (WHO)",
+    "note": "WHO malaria fact sheet: five Plasmodium species infect people, two of which, P. falciparum and P. vivax, pose the greatest threat.",
     "a": [
      [
-      "Brazil",
+      "Plasmodium falciparum",
       1,
-      [],
-      "Brazil"
-     ],
-     [
-      "Kenya",
-      1,
-      [],
-      "Kenya"
-     ],
-     [
-      "Indonesia",
-      1,
-      [],
-      "Indonesia"
-     ],
-     [
-      "Ecuador",
-      1,
-      [],
-      "Ecuador"
-     ],
-     [
-      "Colombia",
-      3,
-      [],
-      "Colombia"
-     ],
-     [
-      "Uganda",
-      3,
-      [],
-      "Uganda"
-     ],
-     [
-      "Somalia",
-      3,
-      [],
-      "Somalia"
-     ],
-     [
-      "Democratic Republic of the Congo",
-      6,
       [
-       "drc",
-       "dr congo",
-       "congo kinshasa"
+       "Falciparum",
+       "P. falciparum"
       ],
-      "Democratic Republic of the Congo"
+      "Plasmodium falciparum"
      ],
      [
-      "Gabon",
-      6,
-      [],
-      "Gabon"
-     ],
-     [
-      "Maldives",
-      6,
-      [],
-      "Maldives"
-     ],
-     [
-      "Kiribati",
-      10,
-      [],
-      "Kiribati"
-     ],
-     [
-      "Republic of the Congo",
-      10,
+      "Plasmodium vivax",
+      3,
       [
-       "congo brazzaville"
+       "Vivax",
+       "P. vivax"
       ],
-      "Republic of the Congo"
+      "Plasmodium vivax"
      ],
      [
-      "Sao Tome and Principe",
+      "Plasmodium malariae",
+      9,
+      [
+       "Malariae",
+       "P. malariae"
+      ],
+      "Plasmodium malariae"
+     ],
+     [
+      "Plasmodium ovale",
+      13,
+      [
+       "Ovale",
+       "P. ovale"
+      ],
+      "Plasmodium ovale"
+     ],
+     [
+      "Plasmodium knowlesi",
       20,
       [
-       "sao tome",
-       "sao tome & principe"
+       "Knowlesi",
+       "P. knowlesi"
       ],
-      "São Tomé and Príncipe"
+      "Plasmodium knowlesi"
      ]
     ]
    }
@@ -4855,74 +4813,51 @@
     ]
    },
    {
-    "q": "Name a mineral on the Mohs scale of hardness",
-    "note": "Ten reference minerals from 1 (talc, scratched by a fingernail) to 10 (diamond, which scratches everything else).",
+    "q": "Name a disease spread by the Aedes aegypti mosquito (WHO)",
+    "note": "WHO lists dengue, chikungunya, Zika, yellow fever and urban transmission of Mayaro among the arboviruses carried by Aedes aegypti.",
     "a": [
      [
-      "Diamond",
+      "Dengue",
       1,
-      [],
-      "Diamond"
-     ],
-     [
-      "Talc",
-      1,
-      [],
-      "Talc"
-     ],
-     [
-      "Quartz",
-      3,
-      [],
-      "Quartz"
-     ],
-     [
-      "Gypsum",
-      6,
-      [],
-      "Gypsum"
-     ],
-     [
-      "Calcite",
-      6,
-      [],
-      "Calcite"
-     ],
-     [
-      "Fluorite",
-      6,
-      [],
-      "Fluorite"
-     ],
-     [
-      "Topaz",
-      6,
-      [],
-      "Topaz"
-     ],
-     [
-      "Corundum",
-      10,
       [
-       "ruby",
-       "sapphire"
+       "Dengue fever",
+       "Breakbone fever"
       ],
-      "Corundum"
+      "Dengue fever"
      ],
      [
-      "Apatite",
-      10,
-      [],
-      "Apatite"
+      "Zika",
+      5,
+      [
+       "Zika virus",
+       "Zika fever"
+      ],
+      "Zika fever"
      ],
      [
-      "Orthoclase",
+      "Chikungunya",
+      8,
+      [
+       "Chik"
+      ],
+      "Chikungunya"
+     ],
+     [
+      "Yellow fever",
+      12,
+      [
+       "Yellow Jack"
+      ],
+      "Yellow fever"
+     ],
+     [
+      "Mayaro",
       20,
       [
-       "orthoclase feldspar",
-       "feldspar"
+       "Mayaro virus",
+       "Mayaro fever"
       ],
-      "Orthoclase"
+      "Mayaro virus disease"
      ]
     ]
    }
@@ -8872,58 +8807,65 @@
     ]
    },
    {
-    "q": "Name one of the New7Wonders of the World",
-    "note": "The seven chosen by global public vote in 2007, with the Great Pyramid of Giza given honorary status outside the vote.",
+    "q": "Name a tropical disease that has a licensed human vaccine",
+    "note": "Licensed human vaccines exist for yellow fever, typhoid, cholera, Japanese encephalitis, rabies, dengue and malaria (RTS,S and R21).",
     "a": [
      [
-      "Great Wall of China",
-      1,
+      "Yellow fever",
+      2,
       [
-       "great wall"
+       "Yellow Jack"
       ],
-      "Great Wall of China"
+      "Yellow fever"
      ],
      [
-      "Taj Mahal",
-      1,
-      [],
-      "Taj Mahal"
-     ],
-     [
-      "Machu Picchu",
-      3,
-      [],
-      "Machu Picchu"
-     ],
-     [
-      "Colosseum",
+      "Typhoid",
       3,
       [
-       "roman colosseum"
+       "Typhoid fever",
+       "Enteric fever"
       ],
-      "Colosseum"
+      "Typhoid fever"
      ],
      [
-      "Christ the Redeemer",
+      "Rabies",
+      4,
+      [
+       "Hydrophobia"
+      ],
+      "Rabies"
+     ],
+     [
+      "Cholera",
       6,
-      [
-       "christ the redeemer statue"
-      ],
-      "Christ the Redeemer"
-     ],
-     [
-      "Petra",
-      10,
       [],
-      "Petra"
+      "Cholera"
      ],
      [
-      "Chichen Itza",
-      20,
+      "Japanese encephalitis",
+      11,
       [
-       "chichén itzá"
+       "JE",
+       "Japanese B encephalitis"
       ],
-      "Chichen Itza"
+      "Japanese encephalitis"
+     ],
+     [
+      "Malaria",
+      14,
+      [
+       "RTS,S",
+       "R21"
+      ],
+      "Malaria vaccine"
+     ],
+     [
+      "Dengue",
+      18,
+      [
+       "Dengue fever"
+      ],
+      "Dengue vaccine"
      ]
     ]
    }
@@ -13152,64 +13094,61 @@
     ]
    },
    {
-    "q": "Name a member of BRICS",
-    "note": "The group began as Brazil, Russia, India and China, added South Africa in 2010, and expanded again from 2024.",
+    "q": "Name a mosquito-borne virus found in Australia",
+    "note": "Arboviruses transmitted by mosquitoes in Australia include Ross River, Barmah Forest, Murray Valley encephalitis, Kunjin (West Nile), Japanese encephalitis and locally acquired dengue in far north Queensland.",
     "a": [
      [
-      "Brazil",
+      "Ross River virus",
       1,
-      [],
-      "BRICS"
+      [
+       "Ross River",
+       "Ross River fever",
+       "RRV"
+      ],
+      "Ross River fever"
      ],
      [
-      "Russia",
-      1,
-      [],
-      "BRICS"
+      "Dengue",
+      4,
+      [
+       "Dengue fever"
+      ],
+      "Dengue fever"
      ],
      [
-      "India",
-      1,
-      [],
-      "BRICS"
+      "Barmah Forest virus",
+      7,
+      [
+       "Barmah Forest",
+       "BFV"
+      ],
+      "Barmah Forest virus"
      ],
      [
-      "China",
-      1,
-      [],
-      "BRICS"
-     ],
-     [
-      "South Africa",
-      3,
-      [],
-      "BRICS"
-     ],
-     [
-      "Egypt",
-      6,
-      [],
-      "BRICS"
-     ],
-     [
-      "Iran",
-      6,
-      [],
-      "BRICS"
-     ],
-     [
-      "Ethiopia",
+      "Japanese encephalitis",
       10,
-      [],
-      "BRICS"
+      [
+       "JE"
+      ],
+      "Japanese encephalitis"
      ],
      [
-      "United Arab Emirates",
+      "Murray Valley encephalitis",
+      14,
+      [
+       "MVE",
+       "Murray Valley"
+      ],
+      "Murray Valley encephalitis virus"
+     ],
+     [
+      "Kunjin virus",
       20,
       [
-       "uae"
+       "Kunjin",
+       "West Nile virus Kunjin"
       ],
-      "BRICS"
+      "West Nile virus"
      ]
     ]
    }
@@ -17196,85 +17135,93 @@
     ]
    },
    {
-    "q": "Name a disease caused by lack of a vitamin",
-    "note": "Each classic deficiency disease traces back to one missing vitamin, and most were worked out by watching sailors, prisoners or mill workers get sick on a narrow diet.",
+    "q": "Name a creature that spreads a neglected tropical disease (WHO)",
+    "note": "WHO's neglected tropical diseases are carried by mosquitoes, freshwater snails, sandflies, blackflies, triatomine (kissing) bugs, tsetse flies, ticks, fleas and copepods.",
     "a": [
      [
-      "Scurvy",
+      "Mosquito",
       1,
       [
-       "vitamin c deficiency"
+       "Mosquitoes",
+       "Anopheles",
+       "Aedes",
+       "Culex"
       ],
-      "Scurvy"
+      "Mosquito"
      ],
      [
-      "Rickets",
-      1,
+      "Tick",
+      4,
       [
-       "vitamin d deficiency"
+       "Ticks"
       ],
-      "Rickets"
+      "Tick"
      ],
      [
-      "Beriberi",
-      3,
-      [
-       "thiamine deficiency",
-       "vitamin b1 deficiency"
-      ],
-      "Beriberi"
-     ],
-     [
-      "Pellagra",
-      3,
-      [
-       "niacin deficiency",
-       "vitamin b3 deficiency"
-      ],
-      "Pellagra"
-     ],
-     [
-      "Osteomalacia",
-      6,
-      [],
-      "Osteomalacia"
-     ],
-     [
-      "Pernicious anaemia",
+      "Flea",
       6,
       [
-       "b12 deficiency",
-       "megaloblastic anaemia",
-       "pernicious anemia"
+       "Fleas"
       ],
-      "Pernicious anemia"
+      "Flea"
      ],
      [
-      "Wernicke's encephalopathy",
-      10,
+      "Freshwater snail",
+      9,
       [
-       "wernicke korsakoff",
-       "wernickes encephalopathy"
+       "Snail",
+       "Water snail",
+       "Snails"
       ],
-      "Wernicke encephalopathy"
+      "Freshwater snail"
      ],
      [
-      "Night blindness",
-      10,
+      "Sandfly",
+      12,
       [
-       "xerophthalmia",
-       "vitamin a deficiency"
+       "Sandflies",
+       "Phlebotomine sandfly"
       ],
-      "Vitamin A deficiency"
+      "Sandfly"
      ],
      [
-      "Neural tube defects",
+      "Tsetse fly",
+      15,
+      [
+       "Tsetse",
+       "Tsetse flies"
+      ],
+      "Tsetse fly"
+     ],
+     [
+      "Blackfly",
+      18,
+      [
+       "Black fly",
+       "Blackflies",
+       "Simulium"
+      ],
+      "Black fly"
+     ],
+     [
+      "Triatomine bug",
+      19,
+      [
+       "Kissing bug",
+       "Assassin bug",
+       "Triatomine"
+      ],
+      "Triatominae"
+     ],
+     [
+      "Copepod",
       20,
       [
-       "spina bifida",
-       "folate deficiency"
+       "Copepods",
+       "Water flea",
+       "Cyclops"
       ],
-      "Folate deficiency"
+      "Copepod"
      ]
     ]
    }
