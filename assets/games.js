@@ -236,7 +236,7 @@ window.MW_GAMES = [
     quip: "Think horses, and you\u2019ll score like one.",
     helpQuip: "Lung cancer causes clubbing. So does thyroid acropachy. Guess which scores more.",
     help: [
-      "Five prompts a day, like \u2018Name a cause of finger clubbing\u2019.",
+      "Five prompts a day from 1 January (three a day until then), like \u2018Name a cause of finger clubbing\u2019.",
       "Type any correct answer. Every answer scores 1 to 20 by how rare it is: horses (\ud83d\udc34) 1\u20134, ponies (\ud83d\udc0e) 5\u20138, donkeys (\ud83e\udecf) 9\u201313, zebras (\ud83e\udd93) 14\u201317 and unicorns (\ud83e\udd84) 18\u201320. The single rarest answer always scores 20.",
       "Three tries per prompt. Answers not on our list don\u2019t count against you, they just use a try.",
       "Spelling is forgiven within reason. New prompts every day at midnight, Sydney time."

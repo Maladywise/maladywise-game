@@ -89,7 +89,11 @@ This is a writing rule, not an accessibility bolt-on, and it makes the content b
 ## Zebritis: five prompts a day (owner's rule, 14 Dec 2026)
 
 - Every day has **five** prompts, not three. This starts 1 January 2027; days before that stay as built.
-- There is no Super Zebritis any more. Wednesday is an ordinary five-prompt day.
+- There is no Super Zebritis any more. Wednesday is an ordinary day.
+- Zebritis is five prompts a day from 1 January 2027. December still runs three a day,
+  except the Wednesdays already written with five (23 and 30 Dec), which are left alone
+  rather than throwing away written prompts. ON 1 JANUARY: drop the "(three a day until
+  then)" clause from the Zebritis help line in games.js.
 - Each prompt keeps the usual shape: a closed, complete answer list, every answer scored 1, 3, 6, 10 or 20 by rarity, and **exactly one answer at 20** (the unicorn).
 - Lists of four or five answers are too thin for a five-prompt day to feel varied. Aim for eight or more, and keep a mix of list lengths across the five.
 - Spread the five across different areas, so a day is not five anatomy lists in a row.
