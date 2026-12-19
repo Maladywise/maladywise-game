@@ -4,21 +4,26 @@ Where Malady Wise has been submitted, and what came of it. Not published: this f
 for the weekly marketing review. Never put the owner's name in here.
 
 Standing rules for every submission:
-- Submit ONE game, never the hub. Dxtective first; Wordemic and Anatomegaly as follow-ups.
-  (Open question, 20 Dec 2026: this rule was written for puzzle directories. Library guides
-  and student-society resource pages normally want ONE link to a page that lists many things,
-  so /quizzes/ or /medical-games/ is probably the right link there. Owner to decide.)
+- Puzzle and daily-game directories: submit ONE game, never the hub. Dxtective first;
+  Wordemic and Anatomegaly as follow-ups. (Resolved 20 Dec 2026; see the URL policy below for
+  library guides and resource lists, which take a hub instead.)
 - Always say we are the maker when asked. Never claim to be a fan.
 - Match the category to the game, not to what sounds clever.
 - Free tiers only. Never pay for a listing, a review or a boost without the owner saying so.
 - Answer honestly, including about AI: the case text is AI-drafted and GP-checked, the
   artwork is hand-drawn, clinical photos are real and credited.
 - Contact email: maladywise@gmail.com. Creator name: "Malady Wise". Never the owner's name.
-- Reciprocal links and badges: UNDECIDED. Three directories now hinge on this
-  (DLE.Directory's homepage badge, All the Dles's mandatory reciprocal link, Krillionverse's
-  footer badge). One stated policy would unblock all three.
-
-## Submitted
+- Reciprocal links and badges: DECIDED (owner, 20 Dec 2026). Badges and reciprocal links go on
+  /puzzle-friends/, never the home page and never the site-wide footer. relaydle's badge is up.
+  A directory that insists on the home page or the footer specifically does not get it: offer
+  the puzzle-friends link, and if they refuse, skip that directory rather than changing the
+  site. Known cases: DLE.Directory wants it on the home page or the game page, and Krillionverse
+  wants it in the footer. Both to be asked whether /puzzle-friends/ counts.
+- Which URL to submit (owner left this to Claude, 20 Dec 2026): puzzle and daily-game
+  directories get ONE game, as before, because that is what they list. Library guides, student
+  society pages, FOAMed link pages and newsletters get a page that lists many things, normally
+  /medical-games/, or /quizzes/ where the audience is revision rather than play. A single game
+  reads as an advert on a resource list; a hub reads as a resource.
 
 | Site | Game | Submitted | Status (checked 20 Dec 2026) |
 |---|---|---|---|

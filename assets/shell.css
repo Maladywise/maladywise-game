@@ -2012,3 +2012,4 @@ html.medp-on .medp .medp-cols ul.skip.evl>li::before{display:none!important} /* 
 .mw-allg.mw-allg-shut>h2#archived{display:none} /* no heading for a folded-away list */
 .mw-gchips+.azbar{margin-top:10px}
 .mw-archived a,.mg-foot a{color:var(--brand)}
+.fr-badges{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:10px 0 0}.fr-badges img{max-width:100%;height:auto}
