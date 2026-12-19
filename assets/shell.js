@@ -1531,7 +1531,7 @@
       { t: "Practice quizzes", href: "/quizzes/", d: "Anatomy, ECG, X-ray, words" },
       { t: "All games", href: "/medical-games/", d: "Every game, plus past puzzles" },
       { t: "Arcade", href: "/medical-games/", d: "Basil + Clover, Stackulus, Mergeon" },
-      { t: "Puzzle friends", href: "/puzzle-friends/", d: "Good daily games by other people" }
+      { t: "Puzzle friends", href: "/puzzle-friends/", d: "Daily games we like" }
     ] },
     { t: "For patients", medical: true, items: [
       { t: "Patients’ hub", href: "/patients/", d: "Pain, fatigue, ADHD and more" },
