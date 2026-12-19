@@ -1055,7 +1055,12 @@
       if (!b.parentNode.classList.contains("mw-sharerow")) { var row = document.createElement("div"); row.className = "mw-sharerow"; b.parentNode.insertBefore(row, b); row.appendChild(b); }
       var pfx = b.id.slice(0, -5), pre = document.getElementById(pfx + "-share") || document.getElementById(pfx + "-sharetext");
       if (pre && window.HTMLCanvasElement && window.Blob) {
-        var pb = document.createElement("button"); pb.type = "button"; pb.className = b.className.replace(/\bsolid\b/, "") + " mw-pic"; var canPic = false; try { canPic = !!(navigator.canShare && navigator.canShare({ files: [new File([""], "a.png", { type: "image/png" })] })); } catch (e) {} pb.textContent = canPic ? "Share picture" : "Save picture";
+        var canPic = false; try { canPic = !!(navigator.canShare && navigator.canShare({ files: [new File([""], "a.png", { type: "image/png" })] })); } catch (e) {}
+        // 20 Dec 2026 (owner): four buttons was too many on a phone. Where the device can share a
+        // file, the main Share button sends the picture with the text, so there is no second button.
+        b.setAttribute("data-mwcanpic", canPic ? "1" : "0");
+        if (!canPic) {
+        var pb = document.createElement("button"); pb.type = "button"; pb.className = b.className.replace(/\bsolid\b/, "") + " mw-pic"; pb.textContent = "Save picture";
         pb.onclick = function () { picShare(pre, pb); try { localStorage.setItem("mw-picnudge", "done"); } catch (e) {} var nn = document.querySelector(".mw-picnudge"); if (nn) nn.remove(); };
         b.parentNode.appendChild(pb);
         // one gentle nudge, on the player's 3rd finished game (and again on the 10th if they still haven't tried it)
@@ -1069,6 +1074,7 @@
         } catch (e) {} };
         // count a finished game only when its share buttons are actually on screen (some games build the result panel early, hidden)
         if (window.IntersectionObserver) { var io = new IntersectionObserver(function (en) { if (en.some(function (x) { return x.isIntersecting; })) { io.disconnect(); nudge(); } }); io.observe(pb); }
+        }
       }
       if (pre) { // one-tap "Post on X": opens X with the result text ready (works without the native share sheet)
         var xb = document.createElement("a"); xb.className = b.className.replace(/\bsolid\b/, "") + " mw-xpost"; xb.target = "_blank"; xb.rel = "noopener"; xb.textContent = "Post on \ud835\udd4f";
@@ -1082,7 +1088,10 @@
       try { chalButton(b.parentNode); chalBanner(); } catch (e) {}
       if (!pre || !navigator.share) { if (/^Copy/.test(b.textContent)) b.textContent = "Share result"; return; }
       var sb = document.createElement("button"); sb.type = "button"; sb.className = b.className + " mw-share"; sb.textContent = "Share"; b.hidden = true;
-      sb.onclick = function () { navigator.share({ text: pre.textContent.replace(/\s*(?:https?:\/\/)?(?:www\.)?maladywise\.com(\/\S*)?\s*$/, ""), url: shareURL() }).catch(function () {}); };
+      sb.onclick = function () {
+        if (b.getAttribute("data-mwcanpic") === "1") { picShare(pre, sb); return; }
+        navigator.share({ text: pre.textContent.replace(/\s*(?:https?:\/\/)?(?:www\.)?maladywise\.com(\/\S*)?\s*$/, ""), url: shareURL() }).catch(function () {});
+      };
       b.parentNode.insertBefore(sb, b.nextSibling);
     });
   }
@@ -1105,13 +1114,21 @@
       function fit(t, f, max) { var s = f; x.font = s; while (x.measureText(t).width > max && /\d+px/.test(s)) { s = s.replace(/(\d+)px/, function (m, n) { return (n - 2) + "px"; }); x.font = s; } }
       // lay out title, theme pill, emoji rows and text lines as one block, centred in the card
       var items = [{ k: "t", t: d.title, f: "700 88px Lora,Georgia,serif", h: 100 }];
+      // 20 Dec 2026 (owner): a one-line result left the middle of the card empty. The game's own
+      // one-liner fills it and tells a stranger what the game actually is.
+      var gk = window.MW_curGame && (window.MW_curGame.kind || window.MW_curGame.line);
+      if (gk) items.push({ k: "s", t: gk, f: "500 36px Poppins,system-ui,sans-serif", h: 58 });
       if (d.pill) items.push({ k: "p", t: d.pill, f: "600 34px Poppins,system-ui,sans-serif", h: 90 });
       var ems = (d.big ? [d.big] : []).concat(d.ems || []), body = (d.lines || []).slice(0, 4);
       var es = ems.length <= 2 ? 120 : ems.length <= 4 ? 96 : Math.max(48, Math.floor(560 / ems.length) - 8);
       if (ems.length) items.push({ k: "gap", h: 30 });
       ems.forEach(function (ln) { items.push({ k: "e", t: ln, f: es + "px " + EM, h: es + 18 }); });
       if (body.length) items.push({ k: "gap", h: 26 });
+      // A card showing only red squares sells failure. Give a losing result a line that invites
+      // the reader in instead (20 Dec 2026, owner).
+      var lost = /stumped|no luck|beaten|unsolved|better luck|out of (?:clues|guesses|lives)/i.test(body.join(" "));
       body.forEach(function (ln, i) { items.push({ k: "b", t: ln, f: i ? "500 36px Poppins,system-ui,sans-serif" : "700 50px Poppins,system-ui,sans-serif", h: i ? 56 : 70 }); });
+      if (lost) items.push({ k: "s", t: "A new one every day at midnight.", f: "500 34px Poppins,system-ui,sans-serif", h: 62 });
       var tot = items.reduce(function (a, it) { return a + it.h; }, 0), top = 172, bot = H - 280;
       var y = top + Math.max(30, (bot - top - tot) / 2);
       items.forEach(function (it) {
@@ -1119,6 +1136,7 @@
         y += it.h; var base = y - (it.k === "p" ? 26 : it.k === "e" ? 14 : 18);
         fit(it.t, it.f, W - 240);
         if (it.k === "p") { var pw = x.measureText(it.t).width + 60; x.fillStyle = acc; x.globalAlpha = .14; rr(W / 2 - pw / 2, base - 44, pw, 62, 31); x.fill(); x.globalAlpha = 1; x.fillStyle = acc; }
+        else if (it.k === "s") x.fillStyle = mut;
         else x.fillStyle = ink;
         x.fillText(it.t, W / 2, base);
       });
