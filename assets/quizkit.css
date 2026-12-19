@@ -89,9 +89,11 @@ svg.ecg .hl-tag.t2{fill:var(--hl2)}
 .qk-cards span{display:block;font-size:14px;color:var(--muted);line-height:1.45;margin-top:2px}
 .qk-cards small{display:block;margin-top:6px;font-size:12.5px;font-weight:600;color:var(--ink)}
 /* 18 Dec 2026 (owner): every quiz has its own mascot, beside its h1 and on its card. */
-.qk-cards a{display:grid;grid-template-columns:52px 1fr;column-gap:12px;align-items:start}
+/* 20 Dec 2026 (owner): only cards that actually carry a mascot get the 52px gutter.
+   Puzzle friends uses these cards with no mascot, and every card was indented by an empty column. */
+.qk-cards a:has(>.qk-cm){display:grid;grid-template-columns:52px 1fr;column-gap:12px;align-items:start}
 .qk-cards a>.qk-cm{grid-column:1;grid-row:1/span 3;align-self:center;width:52px;height:52px}
-.qk-cards a>:not(.qk-cm){grid-column:2}
+.qk-cards a:has(>.qk-cm)>:not(.qk-cm){grid-column:2}
 .mw-qm-hero{flex:0 0 auto}
 
 .qk-cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:18px 0}
