@@ -1574,7 +1574,7 @@
     if (!BETA) return;
     var path = location.pathname;
     // new games still in testing; each drops its Beta tag on its launch day (local date)
-    var LAUNCH = { nomulous: "", toxiquest: "2026-12-01", stackulus: "", sudokrine: "", fridaemia: "2026-12-01", lunicorn: "2026-12-01", triagic: "2026-12-01" }; // 4 Dec 2026: archived, no launch dates
+    var LAUNCH = { nomulous: "", toxiquest: "2026-12-01", stackulus: "", sudokrine: "", fridaemia: "2026-12-01", lunicorn: "", triagic: "2026-12-01" }; // 4 Dec 2026: archived, no launch dates
     var gm = path.match(/^\/(nomulous|triagic|lunicorn|fridaemia|toxiquest|stackulus|sudokrine)\//), dn = new Date();
     var today = dn.getFullYear() + "-" + ("0" + (dn.getMonth() + 1)).slice(-2) + "-" + ("0" + dn.getDate()).slice(-2);
     var betaGame = !!gm && !(LAUNCH[gm[1]] && today >= LAUNCH[gm[1]]);
