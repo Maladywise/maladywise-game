@@ -2756,6 +2756,28 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-19T08:45Z (7:45pm Sydney) via workflow dispatch. Skipped: Nipah in Telangana (used 11 Dec), PJ.2.1 (14 Dec), glemway (19 Dec), Ladera Ranch cancer cluster (sensitive, unverified), Japan earthquakes (sensitive), Christmas flu warning (flu used this week), named people and politics."
+  },
+  {
+   "date": "2026-12-21",
+   "main_theme": "World Meditation Day (priority 3): mindfulness, stress and breathing. The monthly build already themed the day (Dxtective vasovagal syncope, Wordemic LUNGS, Panelysis Cushing's, Linkase DEEP BREATH, Comorbix, 2 Zebritis prompts, Gridectomy, Anatomegaly, Triviosis). World Basketball Day (priority 5) stays a nod via Anatomegaly ACL/ankle and Triviosis Q5. This run wove in trends and replaced weak Triviosis items.",
+   "source": "world day",
+   "terms_used": [
+    "myalgic encephalomyelitis new research findings (AU Health 1,000+; AIHW Australian Burden of Disease Study 2026, released 10 Dec, ME/CFS included for first time since 2003, 16th non-fatal burden in women, 20th in men, Medical Republic 10 Dec 2026): Triviosis Q6 post-exertional malaise replaces the phobia/exposure therapy question (throwaway 'Avoiding the trigger' distractor)",
+    "Bhutan certified malaria-free by WHO, 16 Dec 2026 (TravelHealthPro; ~40,000 cases in 1994, none local since Nov 2021): Triviosis Q8 '3 years in a row' replaces the Tetris effect (joke distractors broke the no-free-answers rule)",
+    "enterovirus D68 (US Health 500+; CDC EV-D68 page): Triviosis Q9 acute flaccid myelitis replaces hypnic jerk (sleep already covered by Comorbix)",
+    "secret weight loss medication use (AU Health 10,000+; SBS 20 Dec 2026, survey of 2,082 users, 72% hid it): Gridectomy 5D MEAL clue 'often smaller on GLP-1 weight-loss medicines'",
+    "9am MCQ: already scheduled (UV index, southern solstice), left as is"
+   ],
+   "niche_terms": [
+    "Bhutan malaria-free certification",
+    "enterovirus D68 / acute flaccid myelitis",
+    "ME/CFS in the Burden of Disease Study"
+   ],
+   "games": [
+    "triviosis",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-20T08:45Z (7:45pm Sydney) via workflow dispatch. Skipped: 'morphine' (no current story found; oral opioid shortage pages are 2024–25), PJ.2.1/perijove covid (14 Dec), Uniphyllin recall (20 Dec), Wisconsin measles (20 Dec), Ladera Ranch cancer cluster (sensitive, unverified), dentist wrong-tooth story (individual case), Bundibugyo Ebola and Nipah (sensitive, used recently), CCHF Senegal (no natural fit), named people and politics."
   }
  ],
  "suggested_days": [
