@@ -3024,5 +3024,34 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     window.addEventListener("afterprint", function () { Array.prototype.forEach.call(document.querySelectorAll("details[data-print-open]"), function (d) { d.removeAttribute("open"); d.removeAttribute("data-print-open"); }); });
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fold); else fold();
   })();
+  // 21 Dec 2026 (owner): type "zebra" anywhere and Ziggy marches across the bottom of the screen.
+  // No caption, no sound, nothing to dismiss: she walks on, walks off, and that is the whole joke.
+  // Works from the keyboard and from any text input (game answer boxes included).
+  (function () {
+    var buf = "", busy = 0;
+    function march() {
+      if (busy || document.querySelector(".mw-zig")) return;
+      busy = 1;
+      var d = document.createElement("div");
+      d.className = "mw-zig";
+      d.setAttribute("aria-hidden", "true");
+      d.innerHTML = '<img src="/assets/mascots/zebritis.svg" width="96" height="96" alt="">';
+      document.body.appendChild(d);
+      setTimeout(function () { d.remove(); busy = 0; }, 7000);
+    }
+    function feed(ch) {
+      buf = (buf + ch).slice(-8).toLowerCase();
+      if (buf.indexOf("zebra") >= 0) { buf = ""; march(); }
+    }
+    document.addEventListener("keydown", function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key && e.key.length === 1) feed(e.key);
+    }, true);
+    document.addEventListener("input", function (e) {
+      var v = e.target && typeof e.target.value === "string" ? e.target.value : "";
+      if (v && v.toLowerCase().slice(-8).indexOf("zebra") >= 0) march();
+    }, true);
+  })();
+
   window.MW = { hub: hub, game: game, modal: modal, page: page, feedback: feedback };
 })();
