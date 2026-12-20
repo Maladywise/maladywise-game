@@ -483,3 +483,8 @@ From playing the fatty liver quiz: several questions could be answered without k
 - Heat badges are gone (5 Dec 2026). The flame tag and hotRank() were removed; the game of the day replaced them. Tiles below the day's run are still ordered by how popular each game has been over the past week or month.
 
 - **Lunicorn** is a normal daily game as of 8 Dec 2026 (owner), but only on the day of a full moon where the player is: `moon: true` in games.js, gated by `MW_FULLMOON` (the PyEphem list lives in games.js as `MW_FMLIST` and is shared with lunicorn.js). On any other day it is hidden everywhere, not greyed out like a weekly game. Next full moons: 24 Dec 2026, 22 Jan, 21 Feb, 22 Mar 2027.
+
+## Toxiquest difficulty (20 Dec 2026)
+- A day's difficulty in `toxiquest/puzzles/<month>.json` MUST match what the home page shows: `DIFF = [Genius, Easy, Easy, Medium, Medium, Hard, Hard]` by weekday (Sunday first) in `assets/shell.js`, unless the date is in the game's `MW_EINSTEIN` list in `assets/games.js`, when it is `Einstein`.
+- So an Einstein case needs BOTH: the date added to `MW_EINSTEIN.toxiquest` and `"difficulty": "Einstein"` in the month file. Einstein days are about one in 50.
+- Characters keep their species. The `file` line is `Case file NNN · <Name>, <species and trait>`, copied from that character's earlier cases — never a new animal for a name already in the bank.
