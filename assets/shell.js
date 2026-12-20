@@ -1143,6 +1143,20 @@
         else x.fillStyle = ink;
         x.fillText(it.t, W / 2, base);
       });
+      // 20 Dec 2026 (owner): today's solve rate, printed in the empty band to the left of the
+      // mascot. Only when the result block has finished high enough to leave room, so a tall
+      // card is never overlapped, and only for the game actually on screen.
+      var crp = window.MW_crowd, crg = window.MW_curGame;
+      if (crp && crg && crp.g === crg.id && typeof crp.pct === "number" && y < 900) {
+        var rx = 110, ry = 985, rw = 430;
+        x.textAlign = "left";
+        x.fillStyle = ink; x.font = "700 44px Poppins,system-ui,sans-serif"; x.fillText(crp.pct + "%", rx, ry);
+        var pw2 = x.measureText(crp.pct + "%").width;
+        x.fillStyle = mut; x.font = "500 30px Poppins,system-ui,sans-serif"; x.fillText("solved it today", rx + pw2 + 14, ry);
+        x.fillStyle = acc; x.globalAlpha = .18; rr(rx, ry + 22, rw, 12, 6); x.fill(); x.globalAlpha = 1;
+        x.fillStyle = acc; rr(rx, ry + 22, Math.max(12, Math.round(rw * crp.pct / 100)), 12, 6); x.fill();
+        x.textAlign = "center";
+      }
       var path = (d.url || shareURL()).replace(/^https?:\/\//, "").replace(/\?.*$/, "").replace(/\/$/, ""), cta = "Play free: " + path;
       fit(cta, "600 36px Poppins,system-ui,sans-serif", 640); var cw = Math.min(W - 200, x.measureText(cta).width + 90);
       x.fillStyle = acc; rr(W / 2 - cw / 2, H - 300, cw, 80, 40); x.fill(); x.fillStyle = "#FFFFFF"; x.fillText(cta, W / 2, H - 247);
