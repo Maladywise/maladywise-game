@@ -44,6 +44,24 @@ reasonably be live yet. No rejections, no removals, and none of the 11 directori
 dead or paid-only. Every one still takes free submissions. Next week is the first review
 where a status change should be expected.
 
+## Round 2, submitted 20 Dec 2026
+
+| Site | Game | Status |
+|---|---|---|
+| Playlin (playlin.io) | Zebritis + Dxtective + Anatomegaly | In review. Their form asks for multiple games and reviews them as a set, which is faster. Queue slow through Dec for their 2026 Awards |
+| Listdle (listdle.com) | Dxtective | In review, ~1 week. Category Mystery |
+| Best Daily Games (bestdaily.games) | Dxtective | In review. Logic & deduction. Reference af9ac52b-dead-425a-89aa-dcee7c053d6d |
+| DLEDB (dledb.com) | Dxtective | In review, free tier. Science & Nature. Reference b78e1d13-5bea-4573-a0b7-d4c74041b67c |
+
+Blocked, both need the owner to sign in:
+- DLE Games (dlegames.org) — form filled and kept, then demands Google sign-in to send.
+- Alldle (alldle.net) — the suggestion form is two fields and needs no account, but ticking
+  "I made this game" switches it to "Continue as its creator" and demands an account. We do not
+  submit our own game without declaring it, so this one waits. Low value anyway: 3,747 games,
+  largely scraped.
+
+Not done: All the Dles (allthedles.com) — email submission, draft to be approved by the owner.
+
 ## New prospects this week (found 20 Dec 2026, nothing submitted)
 
 Puzzle and daily-game directories, best first:
