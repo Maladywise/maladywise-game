@@ -212,6 +212,6 @@ RA = C("rheumatoid-arthritis", "Rheumatoid Arthritis", "\U0001F91A",
     ],
     [("Is rheumatoid arthritis the same as osteoarthritis?", "No. Osteoarthritis is mechanical wear in a joint; rheumatoid arthritis is an autoimmune disease affecting the whole body, and the treatments are entirely different."),
      ("Does diet cure it?", "No diet cures rheumatoid arthritis. Stopping smoking genuinely helps: it raises the risk of getting it and makes treatment work less well."),
-     ADV], _cta("/psoriatic-arthritis/", "psoriatic arthritis", PNL))
+     ADV], _cta("/rheumatoid-arthritis/", "rheumatoid arthritis", PNL))
 
 CONDS8 = [HF, SEPSIS, PNEU, DEM, EPI, RA]

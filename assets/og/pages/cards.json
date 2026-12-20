@@ -4696,6 +4696,13 @@
 "label": "Condition",
 "title": "Rheumatic mitral stenosis"
 },
+"rheumatoid-arthritis": {
+"url": "/rheumatoid-arthritis/",
+"key": "90e782bd3ff2",
+"v": "cd9b1b31",
+"label": "Condition",
+"title": "Rheumatoid arthritis"
+},
 "rheumatoid-arthritis-quiz": {
 "url": "/rheumatoid-arthritis-quiz/",
 "key": "bd0ea9e5c2ec",
