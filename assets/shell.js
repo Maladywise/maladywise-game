@@ -1130,7 +1130,10 @@
       body.forEach(function (ln, i) { items.push({ k: "b", t: ln, f: i ? "500 36px Poppins,system-ui,sans-serif" : "700 50px Poppins,system-ui,sans-serif", h: i ? 56 : 70 }); });
       if (lost) items.push({ k: "s", t: "A new one every day at midnight.", f: "500 34px Poppins,system-ui,sans-serif", h: 62 });
       var tot = items.reduce(function (a, it) { return a + it.h; }, 0), top = 172, bot = H - 330;
-      var y = top + Math.max(30, (bot - top - tot) / 2);
+      // 20 Dec 2026 (owner): a short result centred in this space left a lot of white above the
+      // title, because the mascot already fills the lower right. Cap the top offset so the block
+      // sits high and the mascot does the work underneath. Tall blocks are unaffected.
+      var y = top + Math.min(90, Math.max(30, (bot - top - tot) / 2));
       items.forEach(function (it) {
         if (it.k === "gap") { y += it.h; return; }
         y += it.h; var base = y - (it.k === "p" ? 26 : it.k === "e" ? 14 : 18);
