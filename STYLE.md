@@ -504,3 +504,15 @@ The audience is health-adjacent: GPs, nurses, health scientists, med students. Q
   teaching (shifting dullness, SOCRATES, Courvoisier, the 512 Hz fork), not the history of medical
   schools.
 - The test: would a nurse on a break enjoy answering it, and learn something they could use?
+
+## Triviosis: the week you just played (21 Dec 2026, owner)
+One quiz a week recaps the past week's puzzles: two Dxtective cases, two Toxiquest poisonings, and
+one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbix. Built by
+`python3 _scripts/trv_weekin.py <date> --write`.
+- The window is the seven days BEFORE the quiz date, so nothing is spoiled for someone who has not
+  played today yet, and the puzzles are picked at random across the week rather than all from Monday.
+- Every question carries its own vignette, so someone who missed the week can still answer it.
+- It needs the other games scheduled that far ahead. Most run only to 31 Jan 2027: extend them
+  before scheduling recaps past that.
+- Placed only where the displaced theme is NOT tied to a date. World days own most slots; 18 Jan and
+  29 Jan were free, and the themes that moved (Word roots, Diagnostic puzzles) went to 2 and 3 Feb.

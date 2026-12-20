@@ -9951,107 +9951,107 @@
   "date": "2027-01-18",
   "number": 93,
   "difficulty": "Easy",
-  "theme": "Word roots: medical words",
+  "theme": "The week you just played",
   "questions": [
    {
-    "q": "Peter Roget, born on this date, wrote the first thesaurus and was also a?",
-    "a": "Doctor",
+    "q": "Tuesday’s Dxtective: 71-year-old woman with burning pain around the right side of her chest for 3 days. What was it?",
+    "a": "Shingles (herpes zoster)",
     "w": [
-     "Sailor",
-     "Priest",
-     "Farmer"
+     "Spaceflight-associated neuro-ocular syndrome (SANS)",
+     "Carotid artery dissection",
+     "Acute appendicitis"
     ],
-    "e": "He started his word lists to cope with depression."
+    "e": "Pain often comes 2–3 days before the rash. Start antivirals within 72 hours of rash onset. A blister on the tip of the nose (Hutchinson's sign) means the eye may be involved: refer urgently."
    },
    {
-    "q": "‘-itis’ at the end of a word means?",
-    "a": "Inflammation",
+    "q": "Friday’s Dxtective: 48-year-old woman with vague, on-and-off tummy pain and bloating. What was it?",
+    "a": "Strongyloidiasis",
     "w": [
-     "Removal",
-     "Pain",
-     "Tumour"
+     "Button battery ingestion",
+     "Norovirus gastroenteritis",
+     "Murray Valley encephalitis"
     ],
-    "e": "Tonsillitis: inflamed tonsils."
+    "e": "The worm can reinfect the same person for decades, long after they've left an endemic area. Steroids can trigger a fatal overwhelming infection, which is why post-arrival screening for refugees and migrants matters.…"
    },
    {
-    "q": "‘-ectomy’ means?",
-    "a": "Cutting something out",
+    "q": "Tuesday’s Toxiquest: Pippa cooked a big Jamaican breakfast on holiday, vomited all morning, seemed to settle, then couldn’t be woken from her afternoon nap. Which was it?",
+    "a": "Unripe ackee",
     "w": [
-     "Looking inside",
-     "A scar",
-     "A blockage"
+     "Rum punch",
+     "Bammy",
+     "Saltfish"
     ],
-    "e": "Appendicectomy: removing the appendix."
+    "e": "Eat ackee only when the pod has turned red and opened by itself on the tree. Never force it open, and never eat the seeds or the pink membrane. Throw out any fruit that is unripe, overripe or bruised."
    },
    {
-    "q": "‘Cardio’ refers to the?",
-    "a": "Heart",
+    "q": "Thursday’s Toxiquest: Lottie foraged for ‘wild garlic’ on a January camping trip and was vomiting by dinner. Which was it?",
+    "a": "Lily of the valley",
     "w": [
-     "Lungs",
-     "Brain",
-     "Skin"
+     "Autumn crocus",
+     "Wild garlic",
+     "Monkshood"
     ],
-    "e": "From Greek kardia."
+    "e": "If you forage, be certain of every leaf. Smell is the test for wild garlic, and ‘probably’ isn’t good enough."
    },
    {
-    "q": "‘Derma’ refers to the?",
-    "a": "Skin",
+    "q": "This week’s Arrhythmix: A 49-year-old for a routine check. A previous ECG last year looked different. What was the rhythm?",
+    "a": "Limb lead reversal (LA/LL)",
     "w": [
-     "Blood",
-     "Teeth",
-     "Stomach"
+     "Old inferior myocardial infarction",
+     "Left anterior fascicular block",
+     "Limb lead reversal (LA/RA)"
     ],
-    "e": "Dermatologists are skin doctors."
+    "e": "LA/LL reversal is the hardest limb-lead swap to spot. Compare with an old ECG and repeat with correct placement before diagnosing anything."
    },
    {
-    "q": "‘Hepato’ refers to the?",
-    "a": "Liver",
+    "q": "Monday’s Panelysis: Kylie, 41, female — A week of fever, nausea and aching, then dark urine and yellow eyes. Two of her colleagues in Melbourne are unwell too, after… What did the bloods show?",
+    "a": "Acute hepatitis A",
     "w": [
-     "Heart",
-     "Kidney",
-     "Hip"
+     "Acute hepatitis B",
+     "Glandular fever hepatitis",
+     "Autoimmune hepatitis"
     ],
-    "e": "Hepatitis: liver inflammation."
+    "e": "Hepatitis A never becomes chronic and most adults recover fully, though it is more severe with age and existing liver disease. Vaccination within two weeks of exposure can protect close contacts."
    },
    {
-    "q": "‘Nephro’ and ‘renal’ both refer to the?",
-    "a": "Kidneys",
+    "q": "Sunday’s Opacitis: A 59-year-old woman on long-term immunosuppression has a lung nodule on a routine chest film. What was the diagnosis?",
+    "a": "Aspergilloma",
     "w": [
-     "Nerves",
-     "Nose",
-     "Neck"
+     "Granulomatosis with polyangiitis",
+     "Tuberculoma",
+     "Cavitating lung cancer"
     ],
-    "e": "Greek and Latin, respectively."
+    "e": "An aspergilloma is a ball of fungus growing in a lung cavity, classically an old TB cavity. Many cause no symptoms, but they can bleed, and coughing up blood is the main danger. Cavitating nodules always need cancer…"
    },
    {
-    "q": "‘Brady-’ means?",
-    "a": "Slow",
+    "q": "Sunday’s Glimpsis: A 38-year-old woman in Manila with weight loss, a racing heart and staring eyes, now with firm, painless swelling over both shins. What was the diagnosis?",
+    "a": "Pretibial myxoedema",
     "w": [
-     "Fast",
-     "Big",
-     "Broken"
+     "Chronic lymphoedema",
+     "Erythema nodosum",
+     "Lipodermatosclerosis"
     ],
-    "e": "Bradycardia: slow heart rate."
+    "e": "Thyroid dermopathy affects a small minority of people with Graves' disease, nearly always those who also have eye disease. Glycosaminoglycans build up in the skin, making it thick, non-pitting and sometimes…"
    },
    {
-    "q": "‘Haem-’ or ‘hem-’ refers to?",
-    "a": "Blood",
+    "q": "Thursday’s Anatomegaly asked: Which joint joins the two pubic bones at the front?",
+    "a": "Pubic symphysis",
     "w": [
-     "Head",
-     "Half",
-     "Heat"
+     "Acetabulum",
+     "Greater trochanter",
+     "Ilium"
     ],
-    "e": "Haemorrhage: bleeding."
+    "e": "It softens and widens slightly in pregnancy, which can cause pelvic girdle pain."
    },
    {
-    "q": "‘-scope’ means an instrument for?",
-    "a": "Looking",
+    "q": "Friday’s Comorbix: which group did PORTAL VEIN belong to?",
+    "a": "___ thrombosis",
     "w": [
-     "Cutting",
-     "Listening only",
-     "Measuring weight"
+     "Items in the Wells score",
+     "Reversal agents for blood thinners",
+     "Causes of one swollen leg"
     ],
-    "e": "Endoscope, microscope, stethoscope."
+    "e": "Clots form anywhere blood slows, the vessel wall is injured, or the blood is sticky: Virchow's triad, from 1856."
    }
   ]
  },
@@ -11147,107 +11147,107 @@
   "date": "2027-01-29",
   "number": 104,
   "difficulty": "Hard",
-  "theme": "Diagnostic puzzles",
+  "theme": "The week you just played",
   "questions": [
    {
-    "q": "National Puzzle Day. A woman with fatigue, cold intolerance, weight gain and constipation most likely has?",
-    "a": "Hypothyroidism",
+    "q": "Sunday’s Dxtective: Baby girl born at 27 weeks, now 5 days old in the NICU. What was it?",
+    "a": "Patent ductus arteriosus",
     "w": [
-     "Hyperthyroidism",
-     "Diabetes",
-     "Anaemia only"
+     "Secondary syphilis",
+     "Hereditary haemochromatosis",
+     "Impetigo (school sores)"
     ],
-    "e": "TSH is high."
+    "e": "The ductus arteriosus usually closes within days of birth. In very premature babies it often stays open, so extra blood floods the lungs and runs off from the body: bounding pulses and a wide pulse pressure are the…"
    },
    {
-    "q": "Fever, neck stiffness and a non-blanching rash in a teenager means?",
-    "a": "Meningococcal disease until proven otherwise",
+    "q": "Monday’s Dxtective: 17-year-old girl, exhausted for two weeks during exam time. What was it?",
+    "a": "Glandular fever (infectious mononucleosis)",
     "w": [
-     "Measles, which also causes fever and rash",
-     "An allergic reaction to a new medicine",
-     "Severe sunburn with fever and chills"
+     "Trench fever (Bartonella quintana)",
+     "Erythema ab igne",
+     "Melioidosis"
     ],
-    "e": "Give antibiotics immediately."
+    "e": "Avoid contact sport for at least 3 to 4 weeks because the swollen spleen can rupture. The amoxicillin rash isn’t a true penicillin allergy. Tiredness can linger for months."
    },
    {
-    "q": "Sudden worst-ever headache, ‘like a thunderclap’, suggests?",
-    "a": "Subarachnoid haemorrhage",
+    "q": "Friday’s Toxiquest: Riff was recovering well after surgery until he went blue, despite a normal oxygen reading on the blood gas. Which was it?",
+    "a": "Benzocaine or prilocaine spray",
     "w": [
-     "Migraine",
-     "Tension headache",
-     "Sinusitis"
+     "Nitrous oxide",
+     "Pneumothorax",
+     "Blood clot in the lung"
     ],
-    "e": "Needs urgent CT."
+    "e": "Topical anaesthetic sprays are not risk-free. Use the smallest effective amount, especially in babies and the elderly."
    },
    {
-    "q": "A young man with back stiffness worse in the morning, better with exercise, has?",
-    "a": "Ankylosing spondylitis (axial spondyloarthritis)",
+    "q": "Sunday’s Toxiquest: Bea, volunteering at a village clinic in Maharashtra, India, arrived on the back of a motorbike at dawn, soaked in sweat and gasping. Which was it?",
+    "a": "Red scorpion",
     "w": [
-     "Disc prolapse",
-     "Muscle strain",
-     "Kidney stones"
+     "Yellow oleander",
+     "Giant centipede",
+     "Widow spider"
     ],
-    "e": "Inflammatory back pain pattern."
+    "e": "In scorpion country, shake out shoes, bedding and clothes, use a torch at night, and wear closed footwear. Any child who is stung needs a hospital, fast."
    },
    {
-    "q": "Red, painful big toe joint overnight after a big night out suggests?",
-    "a": "Gout",
+    "q": "This week’s Arrhythmix: A 64-year-old man is having a large anterior heart attack. His QT was normal on admission. Monitor: What was the rhythm?",
+    "a": "Polymorphic VT (normal QT, ischaemic)",
     "w": [
-     "Bunion",
-     "Fracture",
-     "Cellulitis only"
+     "Ventricular flutter",
+     "Atrial fibrillation with rapid ventricular response",
+     "Bidirectional ventricular tachycardia"
     ],
-    "e": "Uric acid crystals."
+    "e": "Polymorphic VT with a long QT is torsades (give magnesium, stop QT-prolonging drugs, raise the heart rate). With a normal QT, think ischaemia: urgent reperfusion. If pulseless, either one is treated as VF."
    },
    {
-    "q": "Pain starting near the belly button then moving to the right lower abdomen suggests?",
-    "a": "Appendicitis",
+    "q": "Sunday’s Panelysis: Soren, 72, male — Routine bloods before a hernia repair show a very high potassium, but he feels fine and his ECG is normal. The lab has already… What did the bloods show?",
+    "a": "Pseudohyperkalaemia (high platelets)",
     "w": [
-     "Gallstones",
-     "Kidney stones",
-     "Ulcer"
+     "Hyperkalaemia from adrenal insufficiency",
+     "EDTA contamination of the sample",
+     "Acute kidney injury"
     ],
-    "e": "The classic migration."
+    "e": "Treating this with insulin and dextrose can cause a real hypoglycaemia for a potassium that was never high. Always check the ECG and consider a plasma sample."
    },
    {
-    "q": "A smoker with clubbing, weight loss and coughing blood needs checking for?",
-    "a": "Lung cancer",
+    "q": "Saturday’s Opacitis: A 72-year-old woman has a hard lump in the pad of her thumb. What was the diagnosis?",
+    "a": "Calcinosis cutis",
     "w": [
-     "Asthma",
-     "Hay fever",
-     "Reflux"
+     "Gouty tophus",
+     "Subungual exostosis",
+     "Retained foreign body"
     ],
-    "e": "Chest imaging is needed."
+    "e": "Calcium deposits in the skin are a hallmark of limited cutaneous systemic sclerosis (the C in CREST: calcinosis, Raynaud's, oesophageal dysmotility, sclerodactyly, telangiectasia). Systemic sclerosis is several times…"
    },
    {
-    "q": "Excessive thirst, weeing a lot and weight loss in a child suggests?",
-    "a": "Type 1 diabetes",
+    "q": "Monday’s Glimpsis: A 72-year-old retired farmer in rural Victoria with a brown, rough spot on his back that looks as if it could be picked off. What was the diagnosis?",
+    "a": "Seborrhoeic keratosis",
     "w": [
-     "Urine infection",
-     "Growth spurt",
-     "Hay fever"
+     "Solar lentigo",
+     "Actinic keratosis",
+     "Superficial spreading melanoma"
     ],
-    "e": "Check a finger-prick sugar the same day."
+    "e": "These harmless growths become very common with age and look 'stuck on', often with tiny pale horn cysts on the surface. A sudden eruption of many can rarely be a sign of internal cancer (the Leser–Trélat sign). Any…"
    },
    {
-    "q": "Painless jaundice with weight loss in an older adult raises concern for?",
-    "a": "Pancreatic cancer",
+    "q": "Saturday’s Anatomegaly asked: Which deep back muscle, in short bundles over a few vertebrae, often shrinks after low back pain?",
+    "a": "Multifidus",
     "w": [
-     "Hepatitis A",
-     "Gilbert’s syndrome",
-     "Gallstones only"
+     "Quadratus lumborum",
+     "Erector spinae",
+     "Semispinalis"
     ],
-    "e": "Courvoisier’s sign: a palpable gallbladder."
+    "e": "Scans often show it smaller and fattier in people with long-term back pain."
    },
    {
-    "q": "Tearing chest pain going to the back, with unequal arm blood pressures, suggests?",
-    "a": "Aortic dissection",
+    "q": "Friday’s Comorbix: which group did COMPARTMENT SYNDROME belong to?",
+    "a": "Problems with a plaster cast",
     "w": [
-     "Heart attack",
-     "Pneumonia",
-     "Reflux"
+     "Bones that heal badly",
+     "Types of fracture",
+     "___ fracture"
     ],
-    "e": "An emergency."
+    "e": "Pain out of proportion, worse on stretching the fingers or toes, means split the cast now."
    }
   ]
  },
@@ -11572,6 +11572,222 @@
      "20"
     ],
     "e": "Five signs, up to 2 points each. An anaesthetist’s neat bit of arithmetic that has saved many babies."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "number": 108,
+  "difficulty": "Easy",
+  "theme": "Word roots: medical words",
+  "questions": [
+   {
+    "q": "Peter Roget, born on this date, wrote the first thesaurus and was also a?",
+    "a": "Doctor",
+    "w": [
+     "Sailor",
+     "Priest",
+     "Farmer"
+    ],
+    "e": "He started his word lists to cope with depression."
+   },
+   {
+    "q": "‘-itis’ at the end of a word means?",
+    "a": "Inflammation",
+    "w": [
+     "Removal",
+     "Pain",
+     "Tumour"
+    ],
+    "e": "Tonsillitis: inflamed tonsils."
+   },
+   {
+    "q": "‘-ectomy’ means?",
+    "a": "Cutting something out",
+    "w": [
+     "Looking inside",
+     "A scar",
+     "A blockage"
+    ],
+    "e": "Appendicectomy: removing the appendix."
+   },
+   {
+    "q": "‘Cardio’ refers to the?",
+    "a": "Heart",
+    "w": [
+     "Lungs",
+     "Brain",
+     "Skin"
+    ],
+    "e": "From Greek kardia."
+   },
+   {
+    "q": "‘Derma’ refers to the?",
+    "a": "Skin",
+    "w": [
+     "Blood",
+     "Teeth",
+     "Stomach"
+    ],
+    "e": "Dermatologists are skin doctors."
+   },
+   {
+    "q": "‘Hepato’ refers to the?",
+    "a": "Liver",
+    "w": [
+     "Heart",
+     "Kidney",
+     "Hip"
+    ],
+    "e": "Hepatitis: liver inflammation."
+   },
+   {
+    "q": "‘Nephro’ and ‘renal’ both refer to the?",
+    "a": "Kidneys",
+    "w": [
+     "Nerves",
+     "Nose",
+     "Neck"
+    ],
+    "e": "Greek and Latin, respectively."
+   },
+   {
+    "q": "‘Brady-’ means?",
+    "a": "Slow",
+    "w": [
+     "Fast",
+     "Big",
+     "Broken"
+    ],
+    "e": "Bradycardia: slow heart rate."
+   },
+   {
+    "q": "‘Haem-’ or ‘hem-’ refers to?",
+    "a": "Blood",
+    "w": [
+     "Head",
+     "Half",
+     "Heat"
+    ],
+    "e": "Haemorrhage: bleeding."
+   },
+   {
+    "q": "‘-scope’ means an instrument for?",
+    "a": "Looking",
+    "w": [
+     "Cutting",
+     "Listening only",
+     "Measuring weight"
+    ],
+    "e": "Endoscope, microscope, stethoscope."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "number": 109,
+  "difficulty": "Hard",
+  "theme": "Diagnostic puzzles",
+  "questions": [
+   {
+    "q": "National Puzzle Day. A woman with fatigue, cold intolerance, weight gain and constipation most likely has?",
+    "a": "Hypothyroidism",
+    "w": [
+     "Hyperthyroidism",
+     "Diabetes",
+     "Anaemia only"
+    ],
+    "e": "TSH is high."
+   },
+   {
+    "q": "Fever, neck stiffness and a non-blanching rash in a teenager means?",
+    "a": "Meningococcal disease until proven otherwise",
+    "w": [
+     "Measles, which also causes fever and rash",
+     "An allergic reaction to a new medicine",
+     "Severe sunburn with fever and chills"
+    ],
+    "e": "Give antibiotics immediately."
+   },
+   {
+    "q": "Sudden worst-ever headache, ‘like a thunderclap’, suggests?",
+    "a": "Subarachnoid haemorrhage",
+    "w": [
+     "Migraine",
+     "Tension headache",
+     "Sinusitis"
+    ],
+    "e": "Needs urgent CT."
+   },
+   {
+    "q": "A young man with back stiffness worse in the morning, better with exercise, has?",
+    "a": "Ankylosing spondylitis (axial spondyloarthritis)",
+    "w": [
+     "Disc prolapse",
+     "Muscle strain",
+     "Kidney stones"
+    ],
+    "e": "Inflammatory back pain pattern."
+   },
+   {
+    "q": "Red, painful big toe joint overnight after a big night out suggests?",
+    "a": "Gout",
+    "w": [
+     "Bunion",
+     "Fracture",
+     "Cellulitis only"
+    ],
+    "e": "Uric acid crystals."
+   },
+   {
+    "q": "Pain starting near the belly button then moving to the right lower abdomen suggests?",
+    "a": "Appendicitis",
+    "w": [
+     "Gallstones",
+     "Kidney stones",
+     "Ulcer"
+    ],
+    "e": "The classic migration."
+   },
+   {
+    "q": "A smoker with clubbing, weight loss and coughing blood needs checking for?",
+    "a": "Lung cancer",
+    "w": [
+     "Asthma",
+     "Hay fever",
+     "Reflux"
+    ],
+    "e": "Chest imaging is needed."
+   },
+   {
+    "q": "Excessive thirst, weeing a lot and weight loss in a child suggests?",
+    "a": "Type 1 diabetes",
+    "w": [
+     "Urine infection",
+     "Growth spurt",
+     "Hay fever"
+    ],
+    "e": "Check a finger-prick sugar the same day."
+   },
+   {
+    "q": "Painless jaundice with weight loss in an older adult raises concern for?",
+    "a": "Pancreatic cancer",
+    "w": [
+     "Hepatitis A",
+     "Gilbert’s syndrome",
+     "Gallstones only"
+    ],
+    "e": "Courvoisier’s sign: a palpable gallbladder."
+   },
+   {
+    "q": "Tearing chest pain going to the back, with unequal arm blood pressures, suggests?",
+    "a": "Aortic dissection",
+    "w": [
+     "Heart attack",
+     "Pneumonia",
+     "Reflux"
+    ],
+    "e": "An emergency."
    }
   ]
  }
