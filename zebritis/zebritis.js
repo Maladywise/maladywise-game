@@ -1,4 +1,4 @@
-/* Zebritis: name a correct answer; the rarer it is, the more it scores. Three prompts a day (Sydney time).
+/* Zebritis: name a correct answer; the rarer it is, the more it scores. Five prompts a day from 1 Jan 2027, three before (Sydney time).
    Puzzles in puzzles/YYYY-MM.json: [{date, number, difficulty, prompts:[{q, a:[[name, tier, [synonyms]]...]}]}]
    Tiers in the data: 1 horse, 3 pony, 6 donkey, 10 zebra, 20 unicorn (one per prompt).
    Scoring is scaled 1-20 by rarity within each prompt (scaleP): the data unicorn scores 20; every other answer scores 1-19

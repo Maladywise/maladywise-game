@@ -677,60 +677,86 @@
     ]
    },
    {
-    "q": "Name a branch of the external carotid artery",
-    "note": "The eight classic branches of the external carotid artery (standard anatomy texts).",
+    "q": "Name an item scored in the Glasgow-Blatchford score for upper gastrointestinal bleeding",
+    "note": "Blatchford et al., Lancet 2000: picks out who can safely go home after an upper GI bleed (score 0 or 1).",
     "a": [
      [
-      "Superior thyroid artery",
-      3,
-      [],
-      "Superior thyroid artery"
-     ],
-     [
-      "Ascending pharyngeal artery",
-      20,
-      [],
-      "Ascending pharyngeal artery"
-     ],
-     [
-      "Lingual artery",
-      3,
-      [],
-      "Lingual artery"
-     ],
-     [
-      "Facial artery",
+      "Blood urea",
       1,
-      [],
-      "Facial artery"
+      [
+       "urea",
+       "BUN",
+       "blood urea nitrogen"
+      ],
+      "Blood urea nitrogen"
      ],
      [
-      "Occipital artery",
+      "Haemoglobin",
+      1,
+      [
+       "hemoglobin",
+       "Hb",
+       "Hgb"
+      ],
+      "Hemoglobin"
+     ],
+     [
+      "Systolic blood pressure",
+      1,
+      [
+       "blood pressure",
+       "BP",
+       "SBP",
+       "systolic BP"
+      ],
+      "Blood pressure"
+     ],
+     [
+      "Pulse rate of 100 or more",
       3,
-      [],
-      "Occipital artery"
+      [
+       "pulse",
+       "heart rate",
+       "tachycardia"
+      ],
+      "Tachycardia"
      ],
      [
-      "Posterior auricular artery",
+      "Melaena",
+      3,
+      [
+       "melena",
+       "black stools",
+       "tarry stool"
+      ],
+      "Melena"
+     ],
+     [
+      "Syncope",
       6,
-      [],
-      "Posterior auricular artery"
+      [
+       "fainting",
+       "faint",
+       "collapse"
+      ],
+      "Syncope (medicine)"
      ],
      [
-      "Maxillary artery",
-      1,
+      "Liver disease",
+      10,
       [
-       "internal maxillary artery"
+       "hepatic disease",
+       "cirrhosis"
       ],
-      "Maxillary artery"
+      "Liver disease"
      ],
      [
-      "Superficial temporal artery",
-      1,
+      "Heart failure",
+      20,
       [
-       "temporal artery"
+       "cardiac failure"
       ],
-      "Superficial temporal artery"
+      "Heart failure"
      ]
     ]
    },
@@ -971,86 +997,60 @@
    }
   ],
   "spare": {
-   "q": "Name an item scored in the Glasgow-Blatchford score for upper gastrointestinal bleeding",
-   "note": "Blatchford et al., Lancet 2000: picks out who can safely go home after an upper GI bleed (score 0 or 1).",
+   "q": "Name a branch of the external carotid artery",
+   "note": "The eight classic branches of the external carotid artery (standard anatomy texts).",
    "a": [
     [
-     "Blood urea",
-     1,
-     [
-      "urea",
-      "BUN",
-      "blood urea nitrogen"
-     ],
-     "Blood urea nitrogen"
-    ],
-    [
-     "Haemoglobin",
-     1,
-     [
-      "hemoglobin",
-      "Hb",
-      "Hgb"
-     ],
-     "Hemoglobin"
-    ],
-    [
-     "Systolic blood pressure",
-     1,
-     [
-      "blood pressure",
-      "BP",
-      "SBP",
-      "systolic BP"
-     ],
-     "Blood pressure"
-    ],
-    [
-     "Pulse rate of 100 or more",
+     "Superior thyroid artery",
      3,
-     [
-      "pulse",
-      "heart rate",
-      "tachycardia"
-     ],
-     "Tachycardia"
+     [],
+     "Superior thyroid artery"
     ],
     [
-     "Melaena",
-     3,
-     [
-      "melena",
-      "black stools",
-      "tarry stool"
-     ],
-     "Melena"
-    ],
-    [
-     "Syncope",
-     6,
-     [
-      "fainting",
-      "faint",
-      "collapse"
-     ],
-     "Syncope (medicine)"
-    ],
-    [
-     "Liver disease",
-     10,
-     [
-      "hepatic disease",
-      "cirrhosis"
-     ],
-     "Liver disease"
-    ],
-    [
-     "Heart failure",
+     "Ascending pharyngeal artery",
      20,
+     [],
+     "Ascending pharyngeal artery"
+    ],
+    [
+     "Lingual artery",
+     3,
+     [],
+     "Lingual artery"
+    ],
+    [
+     "Facial artery",
+     1,
+     [],
+     "Facial artery"
+    ],
+    [
+     "Occipital artery",
+     3,
+     [],
+     "Occipital artery"
+    ],
+    [
+     "Posterior auricular artery",
+     6,
+     [],
+     "Posterior auricular artery"
+    ],
+    [
+     "Maxillary artery",
+     1,
      [
-      "cardiac failure"
+      "internal maxillary artery"
      ],
-     "Heart failure"
+     "Maxillary artery"
+    ],
+    [
+     "Superficial temporal artery",
+     1,
+     [
+      "temporal artery"
+     ],
+     "Superficial temporal artery"
     ]
    ]
   }
