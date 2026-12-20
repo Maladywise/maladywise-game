@@ -1343,6 +1343,13 @@
 "label": "Condition",
 "title": "Deep vein thrombosis"
 },
+"dementia": {
+"url": "/dementia/",
+"key": "6f80cc9da90e",
+"v": "39e57320",
+"label": "Condition",
+"title": "Dementia"
+},
 "dementia-prevention": {
 "url": "/dementia-prevention/",
 "key": "a7cd679fcb96",
@@ -1545,6 +1552,13 @@
 "v": "831650ae",
 "label": "Condition",
 "title": "Epiglottitis"
+},
+"epilepsy": {
+"url": "/epilepsy/",
+"key": "3608a59643b4",
+"v": "b44325a3",
+"label": "Condition",
+"title": "Epilepsy"
 },
 "epilepsy-quiz": {
 "url": "/epilepsy-quiz/",

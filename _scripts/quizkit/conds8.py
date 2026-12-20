@@ -146,7 +146,7 @@ DEM = C("dementia", "Dementia", "\U0001F9E0",
     ],
     [("Does a bad memory mean dementia is coming?", "No. Stress, poor sleep, depression, thyroid problems, alcohol and many medicines all affect memory, and all are treatable. A one-off worry is worth a GP visit rather than a diagnosis."),
      ("Is dementia inherited?", "Mostly not. A small number of families carry single-gene causes, usually with early onset. For most people family history raises the risk modestly."),
-     ADV], _cta("/dementia-prevention/", "dementia prevention", DX))
+     ADV], _cta("/dementia/", "dementia", DX))
 
 EPI = C("epilepsy", "Epilepsy", "\u26A1",
     "Free epilepsy quiz: seizure types, first aid, triggers, EEG and MRI, medicines, driving rules and status epilepticus. Twelve questions.",
@@ -179,7 +179,7 @@ EPI = C("epilepsy", "Epilepsy", "\u26A1",
     ],
     [("Can you swallow your tongue during a seizure?", "No. It is anatomically impossible, and putting anything in someone\u2019s mouth risks broken teeth and bitten fingers."),
      ("Can epilepsy go away?", "Many childhood epilepsies resolve, and many adults become seizure-free on treatment. Stopping medicine is a decision to make with a specialist, not alone."),
-     ADV], _cta("/temporal-lobe-epilepsy/", "temporal lobe epilepsy", DX))
+     ADV], _cta("/epilepsy/", "epilepsy", DX))
 
 RA = C("rheumatoid-arthritis", "Rheumatoid Arthritis", "\U0001F91A",
     "Free rheumatoid arthritis quiz: early symptoms, which joints, rheumatoid factor and anti-CCP, methotrexate, biologics and treat-to-target.",
