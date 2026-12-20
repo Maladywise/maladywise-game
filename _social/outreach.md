@@ -27,7 +27,7 @@ Standing rules for every submission:
 
 | Site | Game | Submitted | Status (checked 20 Dec 2026) |
 |---|---|---|---|
-| DleCentral (dlecentral.com) | Dxtective | 2026-12-20 | NOT FINDABLE. Log said LIVE; swept /games and searched the domain, no listing. Site healthy (252 games). Re-check |
+| DleCentral (dlecentral.com) | Dxtective | 2026-12-20 | NOT LISTED after two re-checks. Site now lists 268 games and has added other medical ones since we submitted; /games sweep and site search both find nothing. Their paid tiers are $9 homepage, $19 pinned. Treat as a dud; do not pay. Leave the link on /puzzle-friends/ and check again in February |
 | Dles (dles.gg) | Dxtective | 2026-12-20 | Queued, ~13 months. Not visible, as expected |
 | Nestdle (nestdle.com) | Dxtective | 2026-12-20 | In review, ~2 days. Full A–Z swept, not yet listed |
 | relaydle (relaydle.com) | Dxtective | 2026-12-20 | In review. Not yet listed. Reciprocal link given on /puzzle-friends/ |
@@ -60,7 +60,7 @@ Blocked, both need the owner to sign in:
   submit our own game without declaring it, so this one waits. Low value anyway: 3,747 games,
   largely scraped.
 
-Not done: All the Dles (allthedles.com) — email submission, draft to be approved by the owner.
+All the Dles (allthedles.com) — reciprocal link added to /puzzle-friends/ on 20 Dec 2026 ("Where to find us"), which is what they require. Email drafted for the owner to approve and send from maladywise@gmail.com to contact@allthedles.com. Not sent.
 
 ## New prospects this week (found 20 Dec 2026, nothing submitted)
 
