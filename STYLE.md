@@ -89,6 +89,16 @@ This is a writing rule, not an accessibility bolt-on, and it makes the content b
 ## Zebritis: five prompts a day (owner's rule, 14 Dec 2026)
 
 - Every day has **five** prompts, not three. This starts 1 January 2027; days before that stay as built.
+- Toxiquest keeps running after Toxicology December. It is an ordinary daily game now, not a
+  one-month event, so nothing on the site should call it a December thing.
+- TOXIQUEST BANK: toxiquest/puzzles/YYYY-MM.json only points at case ids in toxiquest/bank.json,
+  so the bank is the real runway. As at 20 Dec 2026 the bank holds 70 cases and 61 are used
+  (December and January), leaving 9 — not enough for February. Before writing any Toxiquest
+  month, count the unused cases; if there are fewer than 40, write new ones into the bank FIRST,
+  following the format of the existing entries and the scene list, and never reuse a case id in
+  the same 180 days. A month that repeats an earlier case is a bug: 31 Dec 2026 was originally
+  set to case file 001, which had already run on 1 December.
+
 - Monthly theme arcs live in the puzzles, not in the home-page pearl. The pearl system
   (assets/pearls.js, the pearl() function, the toxdec badge) has been dead code since the
   one-minute pearl was removed on 23 Nov 2026: pearls.js is loaded by nothing. Owner left it

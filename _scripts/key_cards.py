@@ -535,7 +535,7 @@ CARDS = [
     game("fridaemia", "Fridaemia", "Fridays only", "Eight results land at 5pm Friday. ED now, call today, or Monday?", ["mascots/layla.svg"], g_fridaemia(), "fridaemia", foot="Free · open every Friday"),
     game("lunicorn", "Lunicorn", "Full moon only", "Ziggy only comes out under a full moon.", ["mascots/zebritis.svg"], g_lunicorn(), "lunicorn", foot="Free · a secret game"),
     game("triagic", "Triagic", "Fast triage", "The waiting room is filling. Triage fast, catch the sneaky ones.", ["mascots/triagic.svg"], g_triagic(), "triagic", foot="Free · open 4pm to midnight"),
-    game("toxiquest", "Toxiquest", "Toxicology December", "One poisoning mystery a day. Name the culprit, learn the antidote.", ["mascots/allergy.svg"], g_toxiquest(), "toxiquest", foot="Free · a new case every day in December"),
+    game("toxiquest", "Toxiquest", "A poisoning a day", "One poisoning mystery a day. Name the culprit, learn the antidote.", ["mascots/allergy.svg"], g_toxiquest(), "toxiquest", foot="Free · a new case every day"),
     game("dxg", "Dx Gauntlet", "Weekly challenge", "Ten cases in a row. One slip and it's over.", ["mascots/sherlock.svg"], g_dx(), "dxtective-gauntlet",
          foot="Free · a new gauntlet every week"),
     hub("printables", "/printables/", "Free printable health forms", "Printables",
