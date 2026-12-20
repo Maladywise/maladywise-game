@@ -161,6 +161,7 @@ def page(path, title, desc, og, body, lds, ecg=False):
 <body>
 <main class="wrap doc">
 {body}
+<div id="mw-keepplaying"></div>
 <footer class="site"><p class="ft-base"><span class="ft-note">General education, not personal medical advice.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>
 </main>
 {ecgjs}<script src="/assets/quizkit.js?v={qkv}"></script>

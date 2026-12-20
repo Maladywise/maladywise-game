@@ -2246,17 +2246,26 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
 
 
   // ---------- in-game extras: "keep playing" strip + last 7 days open ----------
-  function extras(g, box, today) {
-    var arch = box.querySelector("details.archive");
-    if (!arch) return;
-    var bl = breakList(g.id, 5), others = bl.list;
-    var left = bl.left, gs0 = readStats(g);
-    if (!BREAK_LAB[g.id] && !(gs0 && gs0.done)) left++; // count this game too until it's done, like the home page
+  // The "Keep playing" strip, shared by in-game extras and the quiz pages (21 Dec 2026). "base" is the
+  // path prefix back to the site root: "../" inside a game folder, "/" from a quiz page.
+  function keepStrip(exId, base, done) {
+    var bl = breakList(exId, 99), others = bl.list;
+    var left = bl.left, gs0 = readStats({ id: exId });
+    if (!BREAK_LAB[exId] && !(gs0 && gs0.done)) left++; // count this game too until it's done, like the home page
     var strip = el('<section class="mwx"><div class="mwx-head"><b>Keep playing</b><span>' + (left ? left + " left today" : "All done today. Show-off.") + '</span></div><div class="mwx-list">' +
       others.map(function (o) {
         var done = o.st && o.st.done;
-        return '<a class="mwx-row' + (done ? " done" : "") + (o.m ? " medonly" : "") + '" href="../' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + o.g.icon + '</span><span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
+        return '<a class="mwx-row' + (done ? " done" : "") + (o.m ? " medonly" : "") + '" href="' + base + '' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + o.g.icon + '</span><span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
       }).join("") + '</div><a class="mwx-all" href="../">All puzzles</a></section>');
+    return strip;
+  }
+
+  function extras(g, box, today) {
+    var arch = box.querySelector("details.archive");
+    if (!arch) return;
+    // 21 Dec 2026 (owner): show every puzzle left today, not the first five. The list is already
+    // sorted with unfinished games first, so a long day simply gets a longer strip.
+    var strip = keepStrip(g.id, "../");
     arch.parentNode.insertBefore(strip, arch);
     if (!document.getElementById("newsletter")) { var nl = el(NL_HTML); nl.classList.add("nl-game"); arch.parentNode.insertBefore(nl, arch.nextSibling); }
     // show the last 7 days straight away, older ones behind a button
@@ -3051,6 +3060,17 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var v = e.target && typeof e.target.value === "string" ? e.target.value : "";
       if (v && v.toLowerCase().slice(-8).indexOf("zebra") >= 0) march();
     }, true);
+  })();
+
+  // 21 Dec 2026 (owner): quiz pages get the same "Keep playing" strip under the questions, so a
+  // quiz finishes somewhere rather than at a full stop. The quiz builder leaves an empty mount.
+  (function () {
+    function mount() {
+      var m = document.getElementById("mw-keepplaying");
+      if (!m || m.firstChild) return;
+      try { m.appendChild(keepStrip("", "/")); } catch (e) {}
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
   })();
 
   window.MW = { hub: hub, game: game, modal: modal, page: page, feedback: feedback };
