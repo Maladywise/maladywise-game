@@ -17085,6 +17085,1654 @@
    },
    "art_from": "layla",
    "mood": "fever"
+  },
+  "cipher6": {
+   "id": "cipher6",
+   "who": "Cipher",
+   "scene": "The Pharmacy",
+   "file": "Case file 197 · Cipher, crossword cat, keen on fish",
+   "note": "Cipher’s two syringes were prepared together, and only one of them should have been in the room.",
+   "clues": [
+    [
+     "Symptoms",
+     "Severe back pain within hours of the procedure, then leg weakness, then loss of bladder control."
+    ],
+    [
+     "Day 3",
+     "Ascending paralysis, then cranial nerve signs and a falling level of consciousness."
+    ],
+    [
+     "Imaging",
+     "MRI shows widespread inflammation of the cauda equina and spinal cord."
+    ],
+    [
+     "Clue",
+     "A chemotherapy agent that is safe intravenously and catastrophic when given into the spinal fluid."
+    ],
+    [
+     "Scene",
+     "A cytotoxic and an intrathecal agent were prepared on the same tray at the same time."
+    ],
+    [
+     "History",
+     "Vincristine administered by the intrathecal route in error."
+    ]
+   ],
+   "solver": "the oncology and neurosurgical team",
+   "team": "&#129504; Oncology and neurosurgery’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Vincristine",
+     "src": "Given by the wrong route",
+     "toxin": "Never intrathecal"
+    },
+    {
+     "n": 2,
+     "name": "Potassium concentrate",
+     "src": "An ampoule mistaken for saline",
+     "toxin": "Hyperkalaemia"
+    },
+    {
+     "n": 3,
+     "name": "Insulin",
+     "src": "Ten times the dose, read off the pen",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 4,
+     "name": "Heparin",
+     "src": "A strength mix-up",
+     "toxin": "Bleeding"
+    },
+    {
+     "n": 5,
+     "name": "Nitrous oxide",
+     "src": "A line crossed at the wall",
+     "toxin": "Hypoxic gas"
+    },
+    {
+     "n": 6,
+     "name": "Chlorhexidine",
+     "src": "A concentrate not diluted",
+     "toxin": "Caustic"
+    },
+    {
+     "n": 7,
+     "name": "Adrenaline",
+     "src": "A 1:1000 ampoule given IV",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 1,
+   "answer": "Vincristine",
+   "toxin": "Never intrathecal",
+   "win": "Intrathecal vincristine administration. It is almost always fatal, with ascending paralysis over days to weeks. This is the error behind the global rule that vincristine is dispensed only in a minibag, never a syringe, and never at the same time or place as an intrathecal drug.<br><br><b>Pearl:</b> Every vincristine syringe carries the label ‘for intravenous use only — fatal if given by other routes’ because of exactly this.",
+   "plan": "<b>Immediately:</b> stop, do not remove the needle, and drain cerebrospinal fluid; irrigate the subarachnoid space with lactated Ringer’s via ventricular drainage, on neurosurgical advice.<br><b>Then:</b> reported treatments include intrathecal and systemic folinic acid, glutamic acid and pyridoxine. Outcomes remain very poor.<br><b>And:</b> open disclosure to the family, support for the staff involved, and a formal systems review — this is a system failure, not a person failure.",
+   "recov": "Despite irrigation and every reported measure, she deteriorated and died on day 19. The unit changed its dispensing and timing rules the same week.",
+   "tip": "Ask, every time, what route a drug is for. The rules around vincristine exist because people have died exactly this way, more than a hundred times.",
+   "why": {
+    "2": "Potassium concentrate causes immediate cardiac arrest, not an ascending paralysis.",
+    "3": "Insulin causes hypoglycaemia within the hour.",
+    "4": "Heparin causes bleeding.",
+    "5": "A crossed gas line causes immediate hypoxia.",
+    "6": "Chlorhexidine concentrate burns where it touches.",
+    "7": "Adrenaline given IV causes a hypertensive crisis within minutes.",
+    "8": "Magnesium causes flaccid weakness that reverses with calcium."
+   },
+   "art_from": "cipher",
+   "mood": "sleepy"
+  },
+  "octavia6": {
+   "id": "octavia6",
+   "who": "Octavia",
+   "scene": "The Pharmacy",
+   "file": "Case file 198 · Octavia, octopus, eight hands, no patience",
+   "note": "Octavia asked for a flush, and the ampoule that came looked just like saline.",
+   "clues": [
+    [
+     "Symptoms",
+     "Burning along the arm, then a cry, then collapse mid-sentence."
+    ],
+    [
+     "Monitor",
+     "Peaked T waves within a minute, then a widening QRS, then a sine wave, then arrest."
+    ],
+    [
+     "Bloods",
+     "Potassium 9.1 on the blood gas taken during the arrest."
+    ],
+    [
+     "Clue",
+     "An arrest within a minute of an intravenous push, with a textbook potassium progression on the monitor."
+    ],
+    [
+     "Scene",
+     "A concentrated electrolyte ampoule stored beside sodium chloride on the same shelf."
+    ],
+    [
+     "History",
+     "Potassium chloride concentrate given as an undiluted push."
+    ]
+   ],
+   "solver": "the ICU team",
+   "team": "&#128137; ICU’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Vincristine",
+     "src": "Given by the wrong route",
+     "toxin": "Never intrathecal"
+    },
+    {
+     "n": 2,
+     "name": "Potassium concentrate",
+     "src": "An ampoule mistaken for saline",
+     "toxin": "Hyperkalaemia"
+    },
+    {
+     "n": 3,
+     "name": "Insulin",
+     "src": "Ten times the dose, read off the pen",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 4,
+     "name": "Heparin",
+     "src": "A strength mix-up",
+     "toxin": "Bleeding"
+    },
+    {
+     "n": 5,
+     "name": "Nitrous oxide",
+     "src": "A line crossed at the wall",
+     "toxin": "Hypoxic gas"
+    },
+    {
+     "n": 6,
+     "name": "Chlorhexidine",
+     "src": "A concentrate not diluted",
+     "toxin": "Caustic"
+    },
+    {
+     "n": 7,
+     "name": "Adrenaline",
+     "src": "A 1:1000 ampoule given IV",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 2,
+   "answer": "Potassium concentrate",
+   "toxin": "Hyperkalaemia",
+   "win": "Undiluted potassium chloride given intravenously. It is the reason concentrated potassium ampoules were removed from general ward stock worldwide, and why the ones that remain are stored separately and labelled in red.<br><br><b>Pearl:</b> The ECG tells the story in order: peaked T waves, a widening QRS, loss of P waves, a sine wave, then arrest. Once it is a sine wave, you have minutes.",
+   "plan": "<b>Immediately:</b> IV calcium (chloride or gluconate) to stabilise the myocardium, repeated as needed — it does not lower the potassium but buys time.<br><b>Then:</b> insulin with glucose, salbutamol nebulisers, and sodium bicarbonate if acidotic, to shift potassium into cells.<br><b>Then remove it:</b> urgent haemodialysis.<br><b>If arrested:</b> prolonged resuscitation is justified, with calcium and shifting agents given during CPR.<br><b>And:</b> incident reporting and a review of where concentrated ampoules are stored.",
+   "recov": "Calcium during CPR, return of circulation at nine minutes, dialysed immediately. Neurologically intact at discharge, which was luck as much as anything.",
+   "tip": "Concentrated potassium is never pushed. If an ampoule needs diluting before use, it should not be on the same shelf as the one that does not.",
+   "why": {
+    "1": "Vincristine by the wrong route causes paralysis over days.",
+    "3": "Insulin causes hypoglycaemia, not peaked T waves.",
+    "4": "Heparin causes bleeding.",
+    "5": "A crossed gas line causes hypoxia and desaturation first.",
+    "6": "Chlorhexidine burns locally.",
+    "7": "Close! Adrenaline given IV also causes sudden collapse, but with a crisis blood pressure and tachyarrhythmia, not a potassium of 9.1.",
+    "8": "Magnesium causes weakness and reverses with calcium."
+   },
+   "art_from": "octavia",
+   "mood": "pain"
+  },
+  "zola6": {
+   "id": "zola6",
+   "who": "Zola",
+   "scene": "The Pharmacy",
+   "file": "Case file 199 · Zola, anglerfish, carries her own reading light",
+   "note": "Zola’s chart said 10 units. The syringe held 100.",
+   "clues": [
+    [
+     "Symptoms",
+     "An hour after the evening dose: sweating, confusion, then a seizure."
+    ],
+    [
+     "Bedside",
+     "Blood glucose 1.1."
+    ],
+    [
+     "Course",
+     "Responds to glucose, then falls again at two hours, and again at six."
+    ],
+    [
+     "Bloods",
+     "Insulin high with a SUPPRESSED C-peptide: the insulin came from outside."
+    ],
+    [
+     "Clue",
+     "Recurrent hypoglycaemia that keeps coming back for many hours: a long-acting preparation."
+    ],
+    [
+     "History",
+     "A ten-fold dosing error: an insulin syringe used to draw up a dose written in units."
+    ]
+   ],
+   "solver": "the ICU and endocrine team",
+   "team": "&#129516; ICU and endocrinology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Vincristine",
+     "src": "Given by the wrong route",
+     "toxin": "Never intrathecal"
+    },
+    {
+     "n": 2,
+     "name": "Potassium concentrate",
+     "src": "An ampoule mistaken for saline",
+     "toxin": "Hyperkalaemia"
+    },
+    {
+     "n": 3,
+     "name": "Insulin",
+     "src": "Ten times the dose, read off the pen",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 4,
+     "name": "Heparin",
+     "src": "A strength mix-up",
+     "toxin": "Bleeding"
+    },
+    {
+     "n": 5,
+     "name": "Nitrous oxide",
+     "src": "A line crossed at the wall",
+     "toxin": "Hypoxic gas"
+    },
+    {
+     "n": 6,
+     "name": "Chlorhexidine",
+     "src": "A concentrate not diluted",
+     "toxin": "Caustic"
+    },
+    {
+     "n": 7,
+     "name": "Adrenaline",
+     "src": "A 1:1000 ampoule given IV",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 3,
+   "answer": "Insulin",
+   "toxin": "Hypoglycaemia",
+   "win": "Insulin overdose. The distinguishing test is C-peptide: made in equal amounts with the body’s own insulin, so a high insulin with a LOW C-peptide means it was administered rather than secreted.<br><br><b>Pearl:</b> With a long-acting insulin, the hypoglycaemia outlasts every bolus of glucose you give. Treat for the duration of the insulin, not until the first normal reading.",
+   "plan": "<b>First:</b> IV glucose bolus, then a continuous glucose infusion, with hourly glucose monitoring.<br><b>Then:</b> feed the patient if they can eat; octreotide has a role in sulfonylurea poisoning, not insulin.<br><b>Watch:</b> potassium, which falls as glucose and insulin drive it into cells.<br><b>Duration:</b> monitor for at least 24 hours with long-acting insulin, and longer if a depot was injected.<br><b>And:</b> incident review — ‘units’ written as ‘U’ has been misread as a zero for decades.",
+   "recov": "Glucose infusion for 26 hours with hourly checks. No lasting harm. The unit stopped abbreviating units on charts.",
+   "tip": "Never write ‘U’ for units. Insulin errors are among the commonest serious medication errors in hospital, and almost all are preventable.",
+   "why": {
+    "1": "Vincristine by the wrong route causes paralysis.",
+    "2": "Potassium concentrate causes immediate arrest.",
+    "4": "Heparin causes bleeding.",
+    "5": "A crossed gas line causes hypoxia.",
+    "6": "Chlorhexidine burns locally.",
+    "7": "Adrenaline causes a hypertensive crisis.",
+    "8": "Magnesium causes weakness, with a normal glucose."
+   },
+   "art_from": "zola",
+   "mood": "confused"
+  },
+  "saga6": {
+   "id": "saga6",
+   "who": "Saga",
+   "scene": "The Pharmacy",
+   "file": "Case file 200 · Saga, otter, overcommitted gardener",
+   "note": "Saga’s theatre list was running late, and the wall outlet had been serviced that morning.",
+   "clues": [
+    [
+     "Symptoms",
+     "Minutes after induction: saturations fall despite what the machine reports as a high inspired oxygen."
+    ],
+    [
+     "Exam",
+     "Cyanosed. Heart rate slowing. Blood in the surgical field is dark."
+    ],
+    [
+     "Machine",
+     "The oxygen analyser on the inspiratory limb reads 21% while the flowmeter says 60%."
+    ],
+    [
+     "Clue",
+     "The gas being delivered is not what the machine says it is: the pipeline was crossed during servicing."
+    ],
+    [
+     "Immediate test",
+     "Disconnect from the pipeline and ventilate from a cylinder."
+    ],
+    [
+     "History",
+     "Medical gas lines reconnected incorrectly after maintenance."
+    ]
+   ],
+   "solver": "the anaesthetic team",
+   "team": "&#128137; Anaesthetics’ plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Vincristine",
+     "src": "Given by the wrong route",
+     "toxin": "Never intrathecal"
+    },
+    {
+     "n": 2,
+     "name": "Potassium concentrate",
+     "src": "An ampoule mistaken for saline",
+     "toxin": "Hyperkalaemia"
+    },
+    {
+     "n": 3,
+     "name": "Insulin",
+     "src": "Ten times the dose, read off the pen",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 4,
+     "name": "Heparin",
+     "src": "A strength mix-up",
+     "toxin": "Bleeding"
+    },
+    {
+     "n": 5,
+     "name": "Nitrous oxide",
+     "src": "A line crossed at the wall",
+     "toxin": "Hypoxic gas"
+    },
+    {
+     "n": 6,
+     "name": "Chlorhexidine",
+     "src": "A concentrate not diluted",
+     "toxin": "Caustic"
+    },
+    {
+     "n": 7,
+     "name": "Adrenaline",
+     "src": "A 1:1000 ampoule given IV",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 5,
+   "answer": "Nitrous oxide",
+   "toxin": "Hypoxic gas",
+   "win": "A crossed medical gas pipeline. It is a rare but recurring disaster, and the reason every anaesthetic machine has an independent oxygen analyser on the inspiratory limb: it measures what is actually being delivered, not what was requested.<br><br><b>Pearl:</b> If the oxygen analyser and the flowmeter disagree, believe the analyser. Then disconnect from the wall and use a cylinder.",
+   "plan": "<b>Immediately:</b> disconnect from the pipeline, ventilate with 100% oxygen from a cylinder, and call for help.<br><b>Then:</b> hand ventilate with a self-inflating bag if any doubt remains about the machine, support the circulation, and treat the consequences of hypoxia.<br><b>Afterwards:</b> quarantine the machine and the outlet, notify engineering and the regulator, and check every theatre and every outlet serviced in the same visit.<br><b>And:</b> open disclosure, and a systems review of post-maintenance gas testing.",
+   "recov": "Saturations recovered within two minutes of switching to a cylinder. The theatre suite was closed and every outlet retested; two others were crossed.",
+   "tip": "After any work on medical gases, the lines are tested before patients return. The analyser exists because flowmeters cannot tell you what is in the pipe.",
+   "why": {
+    "1": "Vincristine by the wrong route causes paralysis over days.",
+    "2": "Potassium concentrate causes arrest with peaked T waves.",
+    "3": "Insulin causes hypoglycaemia.",
+    "4": "Heparin causes bleeding.",
+    "6": "Chlorhexidine burns where it touches.",
+    "7": "Adrenaline causes a hypertensive crisis.",
+    "8": "Magnesium causes weakness with normal saturations."
+   },
+   "art_from": "saga",
+   "mood": "sleepy"
+  },
+  "hazel7": {
+   "id": "hazel7",
+   "who": "Hazel",
+   "scene": "Home Remedies",
+   "file": "Case file 201 · Hazel, squirrel, ironically allergic to nuts",
+   "note": "Hazel drank the tonic daily for four years, and slowly turned the colour of a storm cloud.",
+   "clues": [
+    [
+     "Symptoms",
+     "No symptoms at all. She came in about something else entirely."
+    ],
+    [
+     "Exam",
+     "Skin a striking slate-grey-blue, worst on the face and hands, with blue-grey gums and nail beds."
+    ],
+    [
+     "Obs",
+     "Saturations normal. Blood gas normal. Methaemoglobin normal."
+    ],
+    [
+     "Course",
+     "The colour does not fade, before or after stopping."
+    ],
+    [
+     "Clue",
+     "A permanent discolouration with completely normal blood, from a metal deposited in the skin."
+    ],
+    [
+     "History",
+     "A homemade colloidal tonic taken daily for four years for ‘immunity’."
+    ]
+   ],
+   "solver": "the dermatology and toxicology team",
+   "team": "&#129517; Dermatology and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Colloidal silver",
+     "src": "A daily wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 2,
+     "name": "Niacin",
+     "src": "Taken to pass a drug test",
+     "toxin": "Flushing and liver injury"
+    },
+    {
+     "n": 3,
+     "name": "Iodine",
+     "src": "Painted on, generously, daily",
+     "toxin": "Thyroid overload"
+    },
+    {
+     "n": 4,
+     "name": "Vitamin A",
+     "src": "Liver and supplements together",
+     "toxin": "Hypervitaminosis A"
+    },
+    {
+     "n": 5,
+     "name": "Epsom salts",
+     "src": "Drunk as a cleanse",
+     "toxin": "Magnesium"
+    },
+    {
+     "n": 6,
+     "name": "Activated charcoal",
+     "src": "Taken daily for wellness",
+     "toxin": "Binds medicines"
+    },
+    {
+     "n": 7,
+     "name": "Apple cider vinegar",
+     "src": "Neat, by the glass",
+     "toxin": "Tooth and gullet injury"
+    },
+    {
+     "n": 8,
+     "name": "Oil pulling",
+     "src": "Coconut oil, swished daily",
+     "toxin": "Essentially harmless"
+    }
+   ],
+   "ans": 1,
+   "answer": "Colloidal silver",
+   "toxin": "Argyria",
+   "win": "Argyria. Silver is deposited in the skin and is reduced by sunlight to metallic particles, producing a permanent slate-grey colour. It is cosmetic rather than dangerous, and it does not reverse.<br><br><b>Pearl:</b> Blue-grey skin with normal saturations and normal methaemoglobin is argyria. Blue skin with a saturation gap is methaemoglobinaemia, which is urgent. The blood tells them apart.",
+   "plan": "<b>Treatment:</b> none effective. Stopping prevents further deposition but does not reverse what is there; laser has been tried with mixed results.<br><b>Then:</b> check for other effects of chronic silver: rarely, kidney and neurological problems.<br><b>Also:</b> ask what else is in the cupboard. People taking homemade tonics are often taking several.<br><b>And:</b> be kind about it. The cosmetic change is permanent and people are often distressed when they learn that.",
+   "recov": "No further change after stopping. The colour remains, four years on. She has become quietly evangelical about not taking it.",
+   "tip": "Colloidal silver treats nothing that modern medicine does not treat better, and the colour change is permanent. The TGA has acted against sellers repeatedly.",
+   "why": {
+    "2": "Niacin causes flushing within half an hour, and it fades.",
+    "3": "Iodine causes thyroid problems, not grey skin.",
+    "4": "Vitamin A causes headache, dry skin and peeling.",
+    "5": "Epsom salts cause weakness and low blood pressure.",
+    "6": "Activated charcoal blocks absorption of medicines.",
+    "7": "Apple cider vinegar erodes teeth.",
+    "8": "Oil pulling does nothing much either way."
+   },
+   "art_from": "hazel",
+   "mood": "sleepy"
+  },
+  "lumo7": {
+   "id": "lumo7",
+   "who": "Lumo",
+   "scene": "Home Remedies",
+   "file": "Case file 202 · Lumo, see-through jellyfish, honest about everything except her pain",
+   "note": "Lumo read that it would clean out her system before a test, and took the lot.",
+   "clues": [
+    [
+     "Symptoms",
+     "Within an hour: intense flushing, burning skin, itching, then vomiting and dizziness."
+    ],
+    [
+     "Exam",
+     "Brick-red flush over the face, neck and chest. Warm, dry mouth. BP 92/48."
+    ],
+    [
+     "Bloods",
+     "Glucose 3.2. ALT 420 by day 2. INR 1.4. Uric acid raised."
+    ],
+    [
+     "Clue",
+     "A vitamin at gram doses: prostaglandin-mediated flushing first, hepatitis second."
+    ],
+    [
+     "Dose",
+     "Several grams in a day, of a sustained-release preparation."
+    ],
+    [
+     "History",
+     "High-dose nicotinic acid taken in the belief it would mask a drug test."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Colloidal silver",
+     "src": "A daily wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 2,
+     "name": "Niacin",
+     "src": "Taken to pass a drug test",
+     "toxin": "Flushing and liver injury"
+    },
+    {
+     "n": 3,
+     "name": "Iodine",
+     "src": "Painted on, generously, daily",
+     "toxin": "Thyroid overload"
+    },
+    {
+     "n": 4,
+     "name": "Vitamin A",
+     "src": "Liver and supplements together",
+     "toxin": "Hypervitaminosis A"
+    },
+    {
+     "n": 5,
+     "name": "Epsom salts",
+     "src": "Drunk as a cleanse",
+     "toxin": "Magnesium"
+    },
+    {
+     "n": 6,
+     "name": "Activated charcoal",
+     "src": "Taken daily for wellness",
+     "toxin": "Binds medicines"
+    },
+    {
+     "n": 7,
+     "name": "Apple cider vinegar",
+     "src": "Neat, by the glass",
+     "toxin": "Tooth and gullet injury"
+    },
+    {
+     "n": 8,
+     "name": "Oil pulling",
+     "src": "Coconut oil, swished daily",
+     "toxin": "Essentially harmless"
+    }
+   ],
+   "ans": 2,
+   "answer": "Niacin",
+   "toxin": "Flushing and liver injury",
+   "win": "Niacin toxicity. At gram doses nicotinic acid causes prostaglandin-mediated flushing, and sustained-release preparations in particular cause hepatitis. The belief that it beats a drug test is a myth that keeps putting people in hospital.<br><br><b>Pearl:</b> Flushing from niacin is blocked by aspirin, because it is prostaglandin-mediated. That is a neat clue and also how patients on prescribed niacin manage it.",
+   "plan": "<b>First:</b> stop it, and supportive care; the flushing settles within hours.<br><b>Then:</b> IV fluids, glucose for hypoglycaemia, and serial liver function and INR — the hepatitis can be severe with sustained-release forms.<br><b>Also:</b> check paracetamol and other co-ingestants, and be alert for metabolic acidosis and coagulopathy.<br><b>And:</b> address the reason — someone taking grams of a vitamin to pass a test usually has a problem worth talking about.",
+   "recov": "Flushing gone in six hours. ALT peaked at 780 on day 3 and normalised by week four. She was referred for drug and alcohol support.",
+   "tip": "Niacin does not mask a drug test. It does cause hepatitis, and people have needed liver transplants trying.",
+   "why": {
+    "1": "Colloidal silver turns the skin permanently grey over years.",
+    "3": "Iodine causes thyroid problems.",
+    "4": "Vitamin A causes headache and peeling skin over weeks.",
+    "5": "Epsom salts cause weakness and low blood pressure.",
+    "6": "Activated charcoal blocks medicines.",
+    "7": "Apple cider vinegar erodes teeth.",
+    "8": "Oil pulling does nothing much."
+   },
+   "art_from": "lumo",
+   "mood": "fever"
+  },
+  "ines6": {
+   "id": "ines6",
+   "who": "Inês",
+   "scene": "Home Remedies",
+   "file": "Case file 203 · Inês, manatee, calm, unhurried, adventurous cook",
+   "note": "Inês drank two bottles of the cleanse because one did not seem to be working.",
+   "clues": [
+    [
+     "Symptoms",
+     "Diarrhoea for hours, then weakness, drowsiness, flushing and a feeling of warmth."
+    ],
+    [
+     "Exam",
+     "Deep tendon reflexes absent. Breathing shallow. BP 84/46."
+    ],
+    [
+     "Bloods",
+     "Magnesium 5.8 (very high). Creatinine raised. Calcium low-normal."
+    ],
+    [
+     "ECG",
+     "Bradycardia with a prolonged PR interval and a widening QRS."
+    ],
+    [
+     "Clue",
+     "Absent reflexes with a high magnesium: the classic bedside sign, and it tracks the level."
+    ],
+    [
+     "History",
+     "Two bottles of magnesium sulfate solution taken as a cleanse, with pre-existing chronic kidney disease."
+    ]
+   ],
+   "solver": "the ICU and renal team",
+   "team": "&#128137; ICU and renal’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Colloidal silver",
+     "src": "A daily wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 2,
+     "name": "Niacin",
+     "src": "Taken to pass a drug test",
+     "toxin": "Flushing and liver injury"
+    },
+    {
+     "n": 3,
+     "name": "Iodine",
+     "src": "Painted on, generously, daily",
+     "toxin": "Thyroid overload"
+    },
+    {
+     "n": 4,
+     "name": "Vitamin A",
+     "src": "Liver and supplements together",
+     "toxin": "Hypervitaminosis A"
+    },
+    {
+     "n": 5,
+     "name": "Epsom salts",
+     "src": "Drunk as a cleanse",
+     "toxin": "Magnesium"
+    },
+    {
+     "n": 6,
+     "name": "Activated charcoal",
+     "src": "Taken daily for wellness",
+     "toxin": "Binds medicines"
+    },
+    {
+     "n": 7,
+     "name": "Apple cider vinegar",
+     "src": "Neat, by the glass",
+     "toxin": "Tooth and gullet injury"
+    },
+    {
+     "n": 8,
+     "name": "Oil pulling",
+     "src": "Coconut oil, swished daily",
+     "toxin": "Essentially harmless"
+    }
+   ],
+   "ans": 5,
+   "answer": "Epsom salts",
+   "toxin": "Magnesium",
+   "win": "Hypermagnesaemia from magnesium sulfate. Oral magnesium is harmless in people with normal kidneys and dangerous in people without them, and ‘cleanse’ regimens deliver enormous doses.<br><br><b>Pearl:</b> Reflexes are the bedside magnesium meter. They disappear well before respiratory depression and cardiac arrest, which is why they are checked during magnesium infusions in obstetrics.",
+   "plan": "<b>First:</b> stop all magnesium, and give IV calcium gluconate, which directly antagonises its effects at the neuromuscular junction and the heart.<br><b>Then:</b> IV fluids to promote excretion, with a loop diuretic if volume-replete.<br><b>If severe, or if the kidneys do not work:</b> haemodialysis, which is definitive.<br><b>Support:</b> airway and ventilation if breathing is depressed, and cardiac monitoring throughout.",
+   "recov": "Calcium, fluids and one dialysis session. Reflexes back by the next morning, home on day 3 with her kidney function unchanged.",
+   "tip": "Magnesium cleanses are dangerous if your kidneys are not perfect, and many people do not know theirs are not. Check before you cleanse anything.",
+   "why": {
+    "1": "Colloidal silver turns the skin grey.",
+    "2": "Niacin causes flushing and hepatitis.",
+    "3": "Iodine causes thyroid problems.",
+    "4": "Vitamin A causes headache and peeling.",
+    "6": "Activated charcoal blocks medicines.",
+    "7": "Apple cider vinegar erodes teeth.",
+    "8": "Oil pulling does nothing much."
+   },
+   "art_from": "ines",
+   "mood": "sleepy"
+  },
+  "mira6": {
+   "id": "mira6",
+   "who": "Mira",
+   "scene": "The Pharmacy",
+   "file": "Case file 204 · Mira, chameleon, blends in, spots everything",
+   "note": "Mira was wheezing, and the ampoule said adrenaline, so it went straight in.",
+   "clues": [
+    [
+     "Symptoms",
+     "Within a minute of the injection: crushing chest pain, a pounding headache and terror."
+    ],
+    [
+     "Obs",
+     "BP 230/130. Pulse 170. Pale, sweating, tremulous."
+    ],
+    [
+     "ECG",
+     "Sinus tachycardia with widespread ST depression. Troponin later raised."
+    ],
+    [
+     "Clue",
+     "A concentration intended for the muscle, given into a vein: a hundred-fold error in effect."
+    ],
+    [
+     "Scene",
+     "The ampoule was 1:1000, meant for intramuscular use; the IV strength is 1:10,000, and it is diluted and titrated."
+    ],
+    [
+     "History",
+     "1 mg of 1:1000 adrenaline given as an intravenous bolus for asthma."
+    ]
+   ],
+   "solver": "the ED and cardiology team",
+   "team": "&#128147; ED and cardiology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Vincristine",
+     "src": "Given by the wrong route",
+     "toxin": "Never intrathecal"
+    },
+    {
+     "n": 2,
+     "name": "Potassium concentrate",
+     "src": "An ampoule mistaken for saline",
+     "toxin": "Hyperkalaemia"
+    },
+    {
+     "n": 3,
+     "name": "Insulin",
+     "src": "Ten times the dose, read off the pen",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 4,
+     "name": "Heparin",
+     "src": "A strength mix-up",
+     "toxin": "Bleeding"
+    },
+    {
+     "n": 5,
+     "name": "Nitrous oxide",
+     "src": "A line crossed at the wall",
+     "toxin": "Hypoxic gas"
+    },
+    {
+     "n": 6,
+     "name": "Chlorhexidine",
+     "src": "A concentrate not diluted",
+     "toxin": "Caustic"
+    },
+    {
+     "n": 7,
+     "name": "Adrenaline",
+     "src": "A 1:1000 ampoule given IV",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 7,
+   "answer": "Adrenaline",
+   "toxin": "Sympathomimetic",
+   "win": "An adrenaline route and concentration error. 1:1000 is the intramuscular anaphylaxis strength. Intravenous adrenaline is 1:10,000 or more dilute, given in micrograms and titrated. Giving the IM ampoule IV is a recognised and recurring error.<br><br><b>Pearl:</b> IM adrenaline into the outer thigh works for anaphylaxis and is far safer than any IV route. Reaching for the IV is what causes this.",
+   "plan": "<b>Supportive and fast:</b> stop any infusion, sit the patient up, give oxygen, and treat the hypertension with a short-acting agent — glyceryl trinitrate or phentolamine — because adrenaline’s half-life is only a few minutes.<br><b>Then:</b> benzodiazepines for distress, aspirin and cardiology review for the ischaemia, serial ECGs and troponin.<br><b>Avoid:</b> a pure beta blocker while alpha effects persist.<br><b>And:</b> report it, and review how the two strengths are stored.",
+   "recov": "Pressure settled within fifteen minutes on GTN. Troponin peaked modestly; coronaries were clean on angiography. Home on day 2.",
+   "tip": "For anaphylaxis, adrenaline goes into the thigh muscle. The intravenous route is for people who are trained, monitored and diluting it.",
+   "why": {
+    "1": "Vincristine by the wrong route causes paralysis over days.",
+    "2": "Potassium concentrate causes arrest with peaked T waves.",
+    "3": "Insulin causes hypoglycaemia.",
+    "4": "Heparin causes bleeding.",
+    "5": "A crossed gas line causes hypoxia.",
+    "6": "Chlorhexidine burns where it touches.",
+    "8": "Magnesium causes weakness and low blood pressure, not a crisis."
+   },
+   "art_from": "mira",
+   "mood": "sweaty"
+  },
+  "iris6": {
+   "id": "iris6",
+   "who": "Iris",
+   "scene": "Home Remedies",
+   "file": "Case file 205 · Iris, owl, night-shift endocrinologist",
+   "note": "Iris painted it on every day for months, because the stain looked like it was doing something.",
+   "clues": [
+    [
+     "Symptoms",
+     "Three months of weight loss, heat intolerance, palpitations and a tremor."
+    ],
+    [
+     "Exam",
+     "Pulse 118 in atrial fibrillation. Fine tremor. No eye signs, no goitre tenderness."
+    ],
+    [
+     "Bloods",
+     "TSH undetectable, free T4 high. Thyroid antibodies negative."
+    ],
+    [
+     "Scan",
+     "Radionuclide uptake very LOW, despite thyrotoxicosis."
+    ],
+    [
+     "Clue",
+     "Thyrotoxicosis with low uptake, driven by a flood of iodine rather than by autoimmunity."
+    ],
+    [
+     "History",
+     "Povidone-iodine painted generously on the skin daily for months, plus a kelp supplement."
+    ]
+   ],
+   "solver": "the endocrine team",
+   "team": "&#129516; Endocrinology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Colloidal silver",
+     "src": "A daily wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 2,
+     "name": "Niacin",
+     "src": "Taken to pass a drug test",
+     "toxin": "Flushing and liver injury"
+    },
+    {
+     "n": 3,
+     "name": "Iodine",
+     "src": "Painted on, generously, daily",
+     "toxin": "Thyroid overload"
+    },
+    {
+     "n": 4,
+     "name": "Vitamin A",
+     "src": "Liver and supplements together",
+     "toxin": "Hypervitaminosis A"
+    },
+    {
+     "n": 5,
+     "name": "Epsom salts",
+     "src": "Drunk as a cleanse",
+     "toxin": "Magnesium"
+    },
+    {
+     "n": 6,
+     "name": "Activated charcoal",
+     "src": "Taken daily for wellness",
+     "toxin": "Binds medicines"
+    },
+    {
+     "n": 7,
+     "name": "Apple cider vinegar",
+     "src": "Neat, by the glass",
+     "toxin": "Tooth and gullet injury"
+    },
+    {
+     "n": 8,
+     "name": "Oil pulling",
+     "src": "Coconut oil, swished daily",
+     "toxin": "Essentially harmless"
+    }
+   ],
+   "ans": 3,
+   "answer": "Iodine",
+   "toxin": "Thyroid overload",
+   "win": "Iodine-induced thyrotoxicosis, the Jod-Basedow phenomenon. A large iodine load can tip a susceptible thyroid, particularly one with nodules, into overactivity. Low uptake separates it from Graves’ disease.<br><br><b>Pearl:</b> Iodine does the opposite in some people (the Wolff-Chaikoff effect, causing hypothyroidism), which is why both directions are checked after contrast scans, amiodarone, or heavy topical iodine.",
+   "plan": "<b>First:</b> stop every iodine source: topical antiseptic, kelp, supplements, and consider contrast exposure.<br><b>Symptoms:</b> a beta blocker for pulse, tremor and anxiety.<br><b>Thyroid:</b> antithyroid drugs if it persists; it is often self-limiting over weeks to months once the load stops.<br><b>Also:</b> treat the atrial fibrillation on its merits and reassess rhythm once euthyroid.<br><b>Then:</b> repeat thyroid function every few weeks; some swing hypothyroid afterwards.",
+   "recov": "Iodine stopped, propranolol for six weeks. Back in sinus rhythm within a month, thyroid function normal at four months.",
+   "tip": "Iodine is a drug, not a disinfectant with no systemic effects. Daily painting plus kelp supplements is a large dose.",
+   "why": {
+    "1": "Colloidal silver turns the skin grey.",
+    "2": "Niacin causes flushing and hepatitis.",
+    "4": "Vitamin A causes headache, dry skin and peeling.",
+    "5": "Epsom salts cause weakness and absent reflexes.",
+    "6": "Activated charcoal blocks medicines.",
+    "7": "Apple cider vinegar erodes teeth.",
+    "8": "Oil pulling does nothing much."
+   },
+   "art_from": "iris",
+   "mood": "sweaty"
+  },
+  "pippa6": {
+   "id": "pippa6",
+   "who": "Pippa",
+   "scene": "Home Remedies",
+   "file": "Case file 206 · Pippa, elephant, never forgets a dinner",
+   "note": "Pippa ate the liver for the iron, and took the supplement for the skin, and did both for months.",
+   "clues": [
+    [
+     "Symptoms",
+     "Months of headache, blurred vision, aching bones and dry, peeling skin. Hair thinning."
+    ],
+    [
+     "Exam",
+     "Papilloedema on fundoscopy. Dry cracked lips. Bony tenderness over the shins."
+    ],
+    [
+     "Imaging",
+     "MRI normal; lumbar puncture shows a raised opening pressure with normal constituents."
+    ],
+    [
+     "Bloods",
+     "Calcium mildly raised. Liver enzymes mildly raised. Retinol level high."
+    ],
+    [
+     "Clue",
+     "Raised intracranial pressure with normal imaging, plus peeling skin and bone pain."
+    ],
+    [
+     "History",
+     "Daily high-dose vitamin A supplements, plus liver several times a week, for about six months."
+    ]
+   ],
+   "solver": "the neurology and ophthalmology team",
+   "team": "&#129504; Neurology and ophthalmology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Colloidal silver",
+     "src": "A daily wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 2,
+     "name": "Niacin",
+     "src": "Taken to pass a drug test",
+     "toxin": "Flushing and liver injury"
+    },
+    {
+     "n": 3,
+     "name": "Iodine",
+     "src": "Painted on, generously, daily",
+     "toxin": "Thyroid overload"
+    },
+    {
+     "n": 4,
+     "name": "Vitamin A",
+     "src": "Liver and supplements together",
+     "toxin": "Hypervitaminosis A"
+    },
+    {
+     "n": 5,
+     "name": "Epsom salts",
+     "src": "Drunk as a cleanse",
+     "toxin": "Magnesium"
+    },
+    {
+     "n": 6,
+     "name": "Activated charcoal",
+     "src": "Taken daily for wellness",
+     "toxin": "Binds medicines"
+    },
+    {
+     "n": 7,
+     "name": "Apple cider vinegar",
+     "src": "Neat, by the glass",
+     "toxin": "Tooth and gullet injury"
+    },
+    {
+     "n": 8,
+     "name": "Oil pulling",
+     "src": "Coconut oil, swished daily",
+     "toxin": "Essentially harmless"
+    }
+   ],
+   "ans": 4,
+   "answer": "Vitamin A",
+   "toxin": "Hypervitaminosis A",
+   "win": "Chronic hypervitaminosis A. Retinol is fat-soluble and accumulates, causing idiopathic intracranial hypertension, dry peeling skin, hair loss, bone pain and liver injury.<br><br><b>Pearl:</b> Papilloedema with normal imaging and a high opening pressure is idiopathic intracranial hypertension, and vitamin A, retinoids and tetracyclines are on the short list of causes worth asking about.",
+   "plan": "<b>First:</b> stop all vitamin A sources, including liver, cod liver oil and supplements.<br><b>Pressure:</b> acetazolamide, and urgent ophthalmology review — untreated raised pressure threatens vision.<br><b>Also:</b> monitor liver function and calcium; both usually settle.<br><b>Expect:</b> slow improvement over weeks to months, because stores are large.<br><b>And:</b> in pregnancy, high-dose vitamin A is teratogenic — worth stating plainly to anyone of childbearing age.",
+   "recov": "Supplements and liver stopped, acetazolamide for three months. Papilloedema resolved with no visual loss. Skin normal by month four.",
+   "tip": "Fat-soluble vitamins accumulate. A varied diet provides enough vitamin A, and polar bear liver is not the only liver that can overdo it.",
+   "why": {
+    "1": "Colloidal silver turns the skin grey.",
+    "2": "Niacin causes flushing and hepatitis.",
+    "3": "Iodine causes thyrotoxicosis.",
+    "5": "Epsom salts cause weakness and absent reflexes.",
+    "6": "Activated charcoal blocks medicines.",
+    "7": "Apple cider vinegar erodes teeth.",
+    "8": "Oil pulling does nothing much."
+   },
+   "art_from": "pippa",
+   "mood": "pain"
+  },
+  "jett7": {
+   "id": "jett7",
+   "who": "Jett",
+   "scene": "The Vet Clinic",
+   "file": "Case file 207 · Jett, jellyfish-chasing kelpie, allergic to bees",
+   "note": "Jett worked out the dose from his body weight, off a tube meant for a horse.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six hours after the paste: vomiting, blurred vision, unsteadiness, then confusion and drowsiness."
+    ],
+    [
+     "Exam",
+     "Ataxic, dysarthric, drowsy. Pupils dilated and slow. BP 92/50."
+    ],
+    [
+     "Course",
+     "Deteriorates over 24 hours to a GCS of 9, then improves slowly over four days."
+    ],
+    [
+     "Bloods",
+     "Unremarkable apart from mild transaminitis. Imaging of the head normal."
+    ],
+    [
+     "Clue",
+     "A drug that is safe at human doses because it barely crosses into the brain — until the dose overwhelms the transporter."
+    ],
+    [
+     "History",
+     "A full tube of equine antiparasitic paste, dosed by guesswork from online advice."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Ivermectin",
+     "src": "A horse paste, by the tube",
+     "toxin": "Avermectin"
+    },
+    {
+     "n": 2,
+     "name": "Xylazine",
+     "src": "Cut into a street supply",
+     "toxin": "Alpha-2 agonist"
+    },
+    {
+     "n": 3,
+     "name": "Pentobarbital",
+     "src": "An animal euthanasia solution",
+     "toxin": "Barbiturate"
+    },
+    {
+     "n": 4,
+     "name": "Permethrin",
+     "src": "A dog wash used on a cat, then a child",
+     "toxin": "Pyrethroid"
+    },
+    {
+     "n": 5,
+     "name": "Carprofen",
+     "src": "A dog anti-inflammatory",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 6,
+     "name": "Ketamine",
+     "src": "A veterinary vial",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 7,
+     "name": "Tilmicosin",
+     "src": "A cattle antibiotic",
+     "toxin": "Cardiotoxic"
+    },
+    {
+     "n": 8,
+     "name": "Medetomidine",
+     "src": "A veterinary sedative",
+     "toxin": "Alpha-2 agonist"
+    }
+   ],
+   "ans": 1,
+   "answer": "Ivermectin",
+   "toxin": "Avermectin",
+   "win": "Ivermectin overdose. It is normally kept out of the brain by the P-glycoprotein transporter at the blood-brain barrier; a massive dose, or drugs that inhibit that transporter, let it in, causing an encephalopathy.<br><br><b>Pearl:</b> The veterinary paste is concentrated for animals weighing half a tonne. Most human poisonings come from working the dose out from a horse tube.",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> supportive. Airway protection, fluids for hypotension, antiemetics, and observation until the encephalopathy clears — which takes days, because the half-life is long.<br><b>Also:</b> charcoal if early; avoid other P-glycoprotein inhibitors.<br><b>And:</b> check what else was taken alongside it, which is often the greater problem.",
+   "recov": "Four days on the ward, no intubation needed. Back to normal by day 6 with no lasting effects.",
+   "tip": "Veterinary preparations are dosed for animals many times your size and are not made to human purity standards. The dose is not a maths problem.",
+   "why": {
+    "2": "Xylazine causes deep sedation with slow breathing and skin ulcers.",
+    "3": "Pentobarbital causes deep coma with a flat EEG.",
+    "4": "Permethrin causes skin irritation and, in overdose, seizures.",
+    "5": "Carprofen causes gut bleeding and kidney injury.",
+    "6": "Ketamine causes dissociation within minutes, not an encephalopathy over hours.",
+    "7": "Tilmicosin causes cardiac collapse within minutes of injection.",
+    "8": "Medetomidine causes sedation and bradycardia."
+   },
+   "art_from": "jett",
+   "mood": "confused"
+  },
+  "ruby8": {
+   "id": "ruby8",
+   "who": "Ruby",
+   "scene": "The Vet Clinic",
+   "file": "Case file 208 · Ruby, blood-drop vampire, night owl by nature",
+   "note": "Ruby’s usual supply had something extra in it, and naloxone only half worked.",
+   "clues": [
+    [
+     "Symptoms",
+     "Found unresponsive. Breathing six times a minute, pupils small."
+    ],
+    [
+     "Naloxone",
+     "Breathing improves, but she stays deeply sedated and bradycardic for hours."
+    ],
+    [
+     "Obs",
+     "Pulse 38, BP 86/44, temperature 35.4."
+    ],
+    [
+     "Exam",
+     "Deep, punched-out ulcers on both forearms, away from any injection site, with blackened edges."
+    ],
+    [
+     "Clue",
+     "A veterinary sedative cut into the supply: naloxone fixes the opioid part and nothing else."
+    ],
+    [
+     "History",
+     "A street opioid supply contaminated with a veterinary alpha-2 agonist."
+    ]
+   ],
+   "solver": "the ED and addiction medicine team",
+   "team": "&#128657; ED and addiction medicine’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Ivermectin",
+     "src": "A horse paste, by the tube",
+     "toxin": "Avermectin"
+    },
+    {
+     "n": 2,
+     "name": "Xylazine",
+     "src": "Cut into a street supply",
+     "toxin": "Alpha-2 agonist"
+    },
+    {
+     "n": 3,
+     "name": "Pentobarbital",
+     "src": "An animal euthanasia solution",
+     "toxin": "Barbiturate"
+    },
+    {
+     "n": 4,
+     "name": "Permethrin",
+     "src": "A dog wash used on a cat, then a child",
+     "toxin": "Pyrethroid"
+    },
+    {
+     "n": 5,
+     "name": "Carprofen",
+     "src": "A dog anti-inflammatory",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 6,
+     "name": "Ketamine",
+     "src": "A veterinary vial",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 7,
+     "name": "Tilmicosin",
+     "src": "A cattle antibiotic",
+     "toxin": "Cardiotoxic"
+    },
+    {
+     "n": 8,
+     "name": "Medetomidine",
+     "src": "A veterinary sedative",
+     "toxin": "Alpha-2 agonist"
+    }
+   ],
+   "ans": 2,
+   "answer": "Xylazine",
+   "toxin": "Alpha-2 agonist",
+   "win": "Xylazine-adulterated opioid. Xylazine is a veterinary sedative with no opioid receptor activity, so naloxone does not reverse it; it prolongs sedation, drops the heart rate and pressure, and causes the characteristic necrotic ulcers at sites remote from injection.<br><br><b>Pearl:</b> Give the naloxone anyway. It treats the opioid component, and the respiratory depression is what kills. Persistent sedation afterwards is the clue to the adulterant.",
+   "plan": "<b>Naloxone:</b> for breathing, titrated as usual — do not withhold it because xylazine is suspected.<br><b>Then:</b> supportive care. Airway, oxygen, warming, fluids and atropine for symptomatic bradycardia. Sedation can last many hours.<br><b>Wounds:</b> these ulcers need proper wound care and often surgical review; they heal slowly and are frequently misread as injection-site infections.<br><b>And:</b> withdrawal is severe and not opioid withdrawal — get addiction medicine involved early.",
+   "recov": "Naloxone, warming and 14 hours of observation. Wounds took four months and a skin graft. She started opioid substitution treatment in hospital.",
+   "tip": "If naloxone restores breathing but the person stays flat out, something else is in the supply. Stay with them and get an ambulance.",
+   "why": {
+    "1": "Ivermectin causes an encephalopathy over hours to days.",
+    "3": "Pentobarbital causes profound coma, not a partial naloxone response.",
+    "4": "Permethrin causes skin irritation and seizures.",
+    "5": "Carprofen causes gut bleeding.",
+    "6": "Ketamine causes dissociation and a RISE in blood pressure.",
+    "7": "Tilmicosin causes cardiac collapse.",
+    "8": "Close! Medetomidine is the other veterinary alpha-2 agonist now appearing in street supplies, and behaves similarly, but the ulcers are xylazine’s signature."
+   },
+   "art_from": "ruby",
+   "mood": "sleepy"
+  },
+  "silk6": {
+   "id": "silk6",
+   "who": "Silk",
+   "scene": "The Vet Clinic",
+   "file": "Case file 209 · Silk, spider, surgeon, protective of all eight hands",
+   "note": "Silk washed the dog, then the cat, then the baby, all with the same bottle.",
+   "clues": [
+    [
+     "Symptoms",
+     "The cat became tremulous and fitted. Hours later the toddler, washed with the same product, became agitated and twitchy."
+    ],
+    [
+     "Exam",
+     "Toddler: tremor, hyperexcitability, drooling, and tingling of the face where the product touched. One brief seizure."
+    ],
+    [
+     "Obs",
+     "Temperature normal. Pupils normal. No small pupils, no wet chest."
+    ],
+    [
+     "Clue",
+     "A pyrethroid: paraesthesia where it touched, tremor and seizures, WITHOUT the drenched, pinpoint picture of an organophosphate."
+    ],
+    [
+     "Cat",
+     "Cats lack the enzyme to handle concentrated permethrin, which is why the dog wash poisoned the cat first."
+    ],
+    [
+     "History",
+     "A concentrated canine permethrin wash used on a cat and then, diluted by guesswork, on a child."
+    ]
+   ],
+   "solver": "the paediatric team",
+   "team": "&#129656; Paediatrics’ plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Ivermectin",
+     "src": "A horse paste, by the tube",
+     "toxin": "Avermectin"
+    },
+    {
+     "n": 2,
+     "name": "Xylazine",
+     "src": "Cut into a street supply",
+     "toxin": "Alpha-2 agonist"
+    },
+    {
+     "n": 3,
+     "name": "Pentobarbital",
+     "src": "An animal euthanasia solution",
+     "toxin": "Barbiturate"
+    },
+    {
+     "n": 4,
+     "name": "Permethrin",
+     "src": "A dog wash used on a cat, then a child",
+     "toxin": "Pyrethroid"
+    },
+    {
+     "n": 5,
+     "name": "Carprofen",
+     "src": "A dog anti-inflammatory",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 6,
+     "name": "Ketamine",
+     "src": "A veterinary vial",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 7,
+     "name": "Tilmicosin",
+     "src": "A cattle antibiotic",
+     "toxin": "Cardiotoxic"
+    },
+    {
+     "n": 8,
+     "name": "Medetomidine",
+     "src": "A veterinary sedative",
+     "toxin": "Alpha-2 agonist"
+    }
+   ],
+   "ans": 4,
+   "answer": "Permethrin",
+   "toxin": "Pyrethroid",
+   "win": "Pyrethroid poisoning. Permethrin is safe as a scabies cream at 5% and dangerous as a concentrated animal wash. The hallmark is paraesthesia at the contact site, with tremor and, in significant exposure, seizures.<br><br><b>Pearl:</b> Pyrethroids are confused with organophosphates constantly. Both come from the shed, but organophosphates make everything WET with pinpoint pupils; pyrethroids do not.",
+   "plan": "<b>First:</b> wash the skin thoroughly with soap and water, and remove contaminated clothing.<br><b>Then:</b> benzodiazepines for tremor and seizures, which is the mainstay.<br><b>Paraesthesia:</b> vitamin E oil applied topically genuinely helps the facial tingling.<br><b>Avoid:</b> atropine and pralidoxime — they are for organophosphates and do nothing here.<br><b>And:</b> the cat needs a vet urgently; feline permethrin toxicity is often fatal.",
+   "recov": "Washed, two doses of midazolam, observed overnight and home well. The cat survived after a night at the emergency vet.",
+   "tip": "Never use a dog flea product on a cat, and never use an animal product on a person. The concentrations are not comparable.",
+   "why": {
+    "1": "Ivermectin causes an encephalopathy.",
+    "2": "Xylazine causes deep sedation and ulcers.",
+    "3": "Pentobarbital causes coma.",
+    "5": "Carprofen causes gut bleeding and kidney injury.",
+    "6": "Ketamine causes dissociation.",
+    "7": "Tilmicosin causes cardiac collapse.",
+    "8": "Medetomidine causes sedation and bradycardia."
+   },
+   "art_from": "silk",
+   "mood": "agitated"
+  },
+  "echo6": {
+   "id": "echo6",
+   "who": "Echo",
+   "scene": "The Vet Clinic",
+   "file": "Case file 210 · Echo, parrot and berry enthusiast",
+   "note": "Echo gave the dog its tablets and took one of her own from the same bench by mistake.",
+   "clues": [
+    [
+     "Symptoms",
+     "Two days of black tarry stools, then dizziness on standing and passing very little urine."
+    ],
+    [
+     "Exam",
+     "Pale, pulse 112, BP 96/58 lying and 74/40 standing. Epigastric tenderness."
+    ],
+    [
+     "Bloods",
+     "Haemoglobin 71, down from 134. Creatinine tripled. Urea disproportionately high."
+    ],
+    [
+     "Endoscopy",
+     "Multiple gastric ulcers, one with a visible vessel."
+    ],
+    [
+     "Clue",
+     "An anti-inflammatory with a far longer half-life in humans than the species it was made for."
+    ],
+    [
+     "History",
+     "A canine NSAID taken by mistake instead of her own tablets, for three days."
+    ]
+   ],
+   "solver": "the gastroenterology and renal team",
+   "team": "&#129701; Gastroenterology and renal’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Ivermectin",
+     "src": "A horse paste, by the tube",
+     "toxin": "Avermectin"
+    },
+    {
+     "n": 2,
+     "name": "Xylazine",
+     "src": "Cut into a street supply",
+     "toxin": "Alpha-2 agonist"
+    },
+    {
+     "n": 3,
+     "name": "Pentobarbital",
+     "src": "An animal euthanasia solution",
+     "toxin": "Barbiturate"
+    },
+    {
+     "n": 4,
+     "name": "Permethrin",
+     "src": "A dog wash used on a cat, then a child",
+     "toxin": "Pyrethroid"
+    },
+    {
+     "n": 5,
+     "name": "Carprofen",
+     "src": "A dog anti-inflammatory",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 6,
+     "name": "Ketamine",
+     "src": "A veterinary vial",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 7,
+     "name": "Tilmicosin",
+     "src": "A cattle antibiotic",
+     "toxin": "Cardiotoxic"
+    },
+    {
+     "n": 8,
+     "name": "Medetomidine",
+     "src": "A veterinary sedative",
+     "toxin": "Alpha-2 agonist"
+    }
+   ],
+   "ans": 5,
+   "answer": "Carprofen",
+   "toxin": "NSAID",
+   "win": "Veterinary NSAID poisoning. Carprofen is well tolerated by dogs and cleared far more slowly by humans, so a few tablets produce a prolonged, intense NSAID effect: gastric ulceration and acute kidney injury.<br><br><b>Pearl:</b> This runs both ways. Paracetamol is lethal to cats, ibuprofen to dogs, and veterinary NSAIDs harm people. Medicines are species-specific.",
+   "plan": "<b>First:</b> stop it, resuscitate with fluids and transfuse for symptomatic anaemia.<br><b>Gut:</b> high-dose proton pump inhibitor and urgent endoscopy for a bleeding ulcer.<br><b>Kidneys:</b> fluids, stop all other nephrotoxins, monitor creatinine and urine output; dialysis if needed.<br><b>Also:</b> check for a perforation if there is peritonism, and review every other NSAID in the house, human or animal.",
+   "recov": "Two units of blood, endoscopic clipping, and a PPI. Creatinine back to baseline in a fortnight. The dog’s tablets now live in a different room.",
+   "tip": "Keep animal medicines in a separate place from human ones, and never on the same bench. Swapped tablets are a weekly story in poisons centres.",
+   "why": {
+    "1": "Ivermectin causes an encephalopathy.",
+    "2": "Xylazine causes sedation and ulcers of the skin, not the stomach.",
+    "3": "Pentobarbital causes coma.",
+    "4": "Permethrin causes tremor and seizures.",
+    "6": "Ketamine causes dissociation.",
+    "7": "Tilmicosin causes cardiac collapse within minutes.",
+    "8": "Medetomidine causes sedation."
+   },
+   "art_from": "echo",
+   "mood": "pain"
+  },
+  "tess6": {
+   "id": "tess6",
+   "who": "Tess",
+   "scene": "The Vet Clinic",
+   "file": "Case file 211 · Tess, tortoise, 104, sharper than you",
+   "note": "Tess jabbed her own thumb with the cattle syringe, and knew immediately what it meant.",
+   "clues": [
+    [
+     "Symptoms",
+     "Within ten minutes of the needlestick: chest tightness, breathlessness, a racing heart and a feeling of doom."
+    ],
+    [
+     "Obs",
+     "Pulse 160, BP 78/40 and falling. Saturation 94%."
+    ],
+    [
+     "ECG",
+     "Sinus tachycardia, then ventricular ectopy, then runs of VT."
+    ],
+    [
+     "Clue",
+     "An antibiotic whose veterinary label carries a specific human warning: it depletes cardiac calcium and kills by cardiovascular collapse."
+    ],
+    [
+     "Crucial",
+     "Adrenaline and beta agonists are CONTRAINDICATED; they worsen it."
+    ],
+    [
+     "History",
+     "An accidental self-injection with a cattle macrolide while loading a syringe."
+    ]
+   ],
+   "solver": "the ED and ICU team",
+   "team": "&#128657; ED and ICU’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Ivermectin",
+     "src": "A horse paste, by the tube",
+     "toxin": "Avermectin"
+    },
+    {
+     "n": 2,
+     "name": "Xylazine",
+     "src": "Cut into a street supply",
+     "toxin": "Alpha-2 agonist"
+    },
+    {
+     "n": 3,
+     "name": "Pentobarbital",
+     "src": "An animal euthanasia solution",
+     "toxin": "Barbiturate"
+    },
+    {
+     "n": 4,
+     "name": "Permethrin",
+     "src": "A dog wash used on a cat, then a child",
+     "toxin": "Pyrethroid"
+    },
+    {
+     "n": 5,
+     "name": "Carprofen",
+     "src": "A dog anti-inflammatory",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 6,
+     "name": "Ketamine",
+     "src": "A veterinary vial",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 7,
+     "name": "Tilmicosin",
+     "src": "A cattle antibiotic",
+     "toxin": "Cardiotoxic"
+    },
+    {
+     "n": 8,
+     "name": "Medetomidine",
+     "src": "A veterinary sedative",
+     "toxin": "Alpha-2 agonist"
+    }
+   ],
+   "ans": 7,
+   "answer": "Tilmicosin",
+   "toxin": "Cardiotoxic",
+   "win": "Tilmicosin self-injection. It is a macrolide for cattle and sheep that causes dose-dependent cardiac toxicity in humans by reducing intracellular calcium, and accidental self-injection has killed farmers and vets.<br><br><b>Pearl:</b> The label on the bottle names the antidote. Calcium is the treatment; adrenaline and beta agonists make it worse, which is the opposite of nearly every other collapse you will manage.",
+   "plan": "<b>Immediately:</b> IV calcium chloride or gluconate, repeated — the specific recommended treatment.<br><b>Also:</b> IV fluids, continuous cardiac monitoring, and beta blockade has been suggested in some protocols.<br><b>Avoid:</b> adrenaline and other beta agonists.<br><b>Then:</b> prolonged monitoring, at least 24 hours, because collapse can be delayed; bring the bottle, because the label carries the treatment advice.",
+   "recov": "Calcium, fluids and 36 hours of monitoring. The arrhythmia settled by hour 8. The thumb was fine; the fright lasted longer.",
+   "tip": "If you work with veterinary injectables, read the human-exposure warning before you need it. Some, like this one, kill in a way that ordinary resuscitation makes worse.",
+   "why": {
+    "1": "Ivermectin causes an encephalopathy over hours.",
+    "2": "Xylazine causes sedation and ulcers.",
+    "3": "Pentobarbital causes coma.",
+    "4": "Permethrin causes tremor and seizures.",
+    "5": "Carprofen causes gut bleeding.",
+    "6": "Ketamine causes dissociation and raises the blood pressure.",
+    "8": "Medetomidine causes sedation and bradycardia."
+   },
+   "art_from": "tess",
+   "mood": "sweaty"
+  },
+  "kiri5": {
+   "id": "kiri5",
+   "who": "Kiri",
+   "scene": "The Vet Clinic",
+   "file": "Case file 212 · Kiri, shark, terrible toothache",
+   "note": "Kiri took the vial from the clinic fridge because it was the only thing that helped her sleep.",
+   "clues": [
+    [
+     "Symptoms",
+     "Weeks of nightly use. Now: severe lower abdominal pain, passing urine twenty times a day, and blood in it."
+    ],
+    [
+     "Exam",
+     "Suprapubic tenderness. No fever. Urine dipstick positive for blood, cultures sterile repeatedly."
+    ],
+    [
+     "Imaging",
+     "CT shows a small, thick-walled bladder with hydronephrosis on both sides."
+    ],
+    [
+     "Cystoscopy",
+     "Severe inflammation with ulceration of the bladder lining."
+    ],
+    [
+     "Clue",
+     "A dissociative anaesthetic whose metabolites injure the bladder lining with repeated use."
+    ],
+    [
+     "History",
+     "Nightly veterinary ketamine for several months."
+    ]
+   ],
+   "solver": "the urology and addiction medicine team",
+   "team": "&#129727; Urology and addiction medicine’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Ivermectin",
+     "src": "A horse paste, by the tube",
+     "toxin": "Avermectin"
+    },
+    {
+     "n": 2,
+     "name": "Xylazine",
+     "src": "Cut into a street supply",
+     "toxin": "Alpha-2 agonist"
+    },
+    {
+     "n": 3,
+     "name": "Pentobarbital",
+     "src": "An animal euthanasia solution",
+     "toxin": "Barbiturate"
+    },
+    {
+     "n": 4,
+     "name": "Permethrin",
+     "src": "A dog wash used on a cat, then a child",
+     "toxin": "Pyrethroid"
+    },
+    {
+     "n": 5,
+     "name": "Carprofen",
+     "src": "A dog anti-inflammatory",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 6,
+     "name": "Ketamine",
+     "src": "A veterinary vial",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 7,
+     "name": "Tilmicosin",
+     "src": "A cattle antibiotic",
+     "toxin": "Cardiotoxic"
+    },
+    {
+     "n": 8,
+     "name": "Medetomidine",
+     "src": "A veterinary sedative",
+     "toxin": "Alpha-2 agonist"
+    }
+   ],
+   "ans": 6,
+   "answer": "Ketamine",
+   "toxin": "Dissociative",
+   "win": "Ketamine-induced uropathy. Repeated use causes a destructive cystitis with a shrunken, thick-walled bladder, hydronephrosis and, if use continues, kidney failure. It is increasingly common and frequently misdiagnosed as recurrent urinary infection.<br><br><b>Pearl:</b> Sterile urine cultures with severe urinary symptoms in a young person is the pattern. Ask about ketamine directly; the diagnosis is usually made late, after months of antibiotics.",
+   "plan": "<b>First and decisive:</b> stop the ketamine. Early cessation can reverse much of the damage; continued use leads to a bladder that must be removed.<br><b>Symptoms:</b> analgesia, anticholinergics or intravesical treatments under urology.<br><b>Kidneys:</b> relieve obstruction if hydronephrosis threatens function.<br><b>Also:</b> liver and biliary imaging — ketamine also causes bile duct dilatation — and addiction medicine support, since stopping is the treatment.",
+   "recov": "Stopped with support. Frequency improved over three months and the hydronephrosis resolved; her bladder capacity remains below normal.",
+   "tip": "Ketamine bladder damage is permanent if use continues, and it starts earlier than most people expect. Sterile urine with severe symptoms is the warning.",
+   "why": {
+    "1": "Ivermectin causes an encephalopathy.",
+    "2": "Xylazine causes sedation and skin ulcers.",
+    "3": "Pentobarbital causes coma.",
+    "4": "Permethrin causes tremor and seizures.",
+    "5": "Carprofen causes gut bleeding and kidney injury.",
+    "7": "Tilmicosin causes cardiac collapse.",
+    "8": "Medetomidine causes sedation and bradycardia."
+   },
+   "art_from": "kiri",
+   "mood": "confused"
   }
  }
 }

@@ -489,4 +489,4 @@ From playing the fatty liver quiz: several questions could be answered without k
 - So an Einstein case needs BOTH: the date added to `MW_EINSTEIN.toxiquest` and `"difficulty": "Einstein"` in the month file. Einstein days are about one in 50.
 - Characters keep their species. The `file` line is `Case file NNN · <Name>, <species and trait>`, copied from that character's earlier cases — never a new animal for a name already in the bank.
 - Case file numbers must be unique across the bank. Nine January and March cases shared numbers with each other until 20 Dec 2026; the March set was renumbered 121-129.
-- Case file numbers: the next free number is 182. Check the whole bank before numbering a batch; two batches have collided on this already.
+- Case file numbers: the next free number is 213. Check the whole bank before numbering a batch; two batches have collided on this already.
