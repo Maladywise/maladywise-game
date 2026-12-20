@@ -2013,3 +2013,4 @@ html.medp-on .medp .medp-cols ul.skip.evl>li::before{display:none!important} /* 
 .mw-gchips+.azbar{margin-top:10px}
 .mw-archived a,.mg-foot a{color:var(--brand)}
 .fr-badges{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:10px 0 0}.fr-badges img{max-width:100%;height:auto}
+.mt-arc{display:flex;gap:7px;flex-wrap:wrap;align-items:baseline;margin:10px 0 0;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--soft);text-decoration:none;color:var(--fg);font-size:15px;line-height:1.35}.mt-arc:hover{border-color:var(--brand)}.mt-arc b{font-weight:700;white-space:nowrap}.mt-arc span{color:var(--muted)}@media (max-width:420px){.mt-arc{font-size:14px;padding:7px 10px}}

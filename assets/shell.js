@@ -1559,7 +1559,6 @@
       { t: "Conditions", href: "/conditions/", d: "Plain-English fact sheets" },
       { t: "Medicines", href: "/medicines/", d: "What it does, what to watch" },
       { t: "Exercises", href: "/exercises/", d: "Printable rehab plans" },
-      { t: "Neurodiversity", href: "/neurodiversity/", d: "ADHD, autism and more, strengths first" },
       { t: "Printables", href: "/printables/", d: "Checklists and questionnaires" },
       { t: "Specialists", href: "/specialists/", d: "Newcastle + Hunter Region", au: true }
     ] },
@@ -1770,11 +1769,24 @@
         // 18 Dec 2026 (owner): the tagline only lived in the footer and the search snippet, so nobody
         // who landed on the home page ever read it. It sits above the headline now.
         '<div class="mt-head"><h1>' + line + "</h1>" + (NORMIE ? normImg("mt-norm", 52) : '<a class="mt-cats" href="/basil-clover/" aria-label="Basil + Clover arcade game"><img src="/assets/mascots/basil.svg?v=2" alt="" width="54" height="70"><img src="/assets/mascots/clover.svg?v=1" alt="" width="52" height="68"></a>') + "</div>" +
+        monthArc() +
         "</section>"; // the day's quip line and the Einstein badge count moved off the home page (24 Nov 2026; badges live on My stats)
     }
     // 13 Dec 2026 (owner): the small named icon row is gone and the hero button is now the first tile in the
     // puzzle grid, the same square as every game. One section, one heading, nothing repeated.
     // One tap into the whole run (4 Dec 2026): first unfinished game in play order; Next on each game walks the rest.
+    // Monthly theme arcs. Toxicology December and Tropical January already run through the
+    // puzzles themselves; this is the line that tells players the month has a shape.
+    // 20 Dec 2026 (owner): added after we found the arc was invisible on the site.
+    var MONTH_ARC = {
+      11: { t: "\ud83e\uddea Toxicology December", d: "A poisoning a day, all month.", href: "/toxiquest/" },
+      0: { t: "\ud83c\udf34 Tropical January", d: "Marine stings, jungle fevers and the diseases of the hot world.", href: "/toxiquest/" }
+    };
+    function monthArc() {
+      if (NORMIE) return "";
+      var a = MONTH_ARC[new Date().getMonth()]; if (!a) return "";
+      return '<a class="mt-arc" href="' + a.href + '"><b>' + a.t + '</b> <span>' + a.d + '</span></a>';
+    }
     function playLeft() { var all = runGames(); return all.filter(function (g) { var r = readStats(g); return !(r && r.done); }); }
     function playTile() { // tile 1 of the grid: start the run, or carry on where you left off
       var all = runGames(), left = playLeft();
