@@ -15540,6 +15540,1551 @@
    },
    "art_from": "pebble",
    "mood": "sleepy"
+  },
+  "tess5": {
+   "id": "tess5",
+   "who": "Tess",
+   "scene": "The Chemist",
+   "file": "Case file 182 · Tess, tortoise, 104, sharper than you",
+   "note": "Tess took the day tablets and the night tablets, and then some more day tablets.",
+   "clues": [
+    [
+     "Symptoms",
+     "Pounding headache, chest tightness, palpitations and a feeling of panic, two hours after the last dose."
+    ],
+    [
+     "Obs",
+     "BP 212/118. Pulse 58 and regular. Alert, anxious, pale."
+    ],
+    [
+     "Exam",
+     "Tremor. Pupils large. No rash, no fever."
+    ],
+    [
+     "Clue",
+     "A very high blood pressure with a SLOW pulse: the heart rate is reflexly dropping against the squeezed vessels."
+    ],
+    [
+     "ECG",
+     "Sinus bradycardia, no ischaemic change. Troponin normal."
+    ],
+    [
+     "History",
+     "Three different cold-and-flu products over eight hours, each containing the same decongestant."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Pseudoephedrine",
+     "src": "A cold-and-flu pack, doubled up",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 2,
+     "name": "Loperamide",
+     "src": "Taken by the handful",
+     "toxin": "Opioid at the heart"
+    },
+    {
+     "n": 3,
+     "name": "Dextromethorphan",
+     "src": "A whole bottle of cough syrup",
+     "toxin": "NMDA antagonist"
+    },
+    {
+     "n": 4,
+     "name": "Diphenhydramine",
+     "src": "An old sleep aid",
+     "toxin": "Anticholinergic"
+    },
+    {
+     "n": 5,
+     "name": "Senna",
+     "src": "Daily, for years",
+     "toxin": "Laxative misuse"
+    },
+    {
+     "n": 6,
+     "name": "Paracetamol",
+     "src": "In two different products at once",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 7,
+     "name": "Ibuprofen",
+     "src": "Taken with the blood pressure tablets",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 8,
+     "name": "Zinc nasal spray",
+     "src": "Used at the first sniffle",
+     "toxin": "Anosmia"
+    }
+   ],
+   "ans": 1,
+   "answer": "Pseudoephedrine",
+   "toxin": "Sympathomimetic",
+   "win": "Pseudoephedrine toxicity. Alpha stimulation squeezes blood vessels, pushing the pressure up, and the baroreflex drops the heart rate in response. Hypertension with a relative bradycardia is the fingerprint.<br><br><b>Pearl:</b> The danger is at the extremes of the vessel: intracerebral haemorrhage, posterior reversible encephalopathy, and in rare cases ischaemic colitis.",
+   "plan": "<b>First:</b> benzodiazepines. They lower pressure, pulse and agitation together and are the first-line treatment.<br><b>If still hypertensive:</b> phentolamine or a glyceryl trinitrate infusion. Avoid a pure beta blocker, which leaves alpha stimulation unopposed and can worsen the pressure.<br><b>Also:</b> check for stacked paracetamol in combination products, which is the quiet second poisoning.<br><b>Monitor:</b> blood pressure and neurological state; image the head for severe headache or any focal sign.",
+   "recov": "Diazepam and a few hours of monitoring brought the pressure to 148/88. Discharged with a list of which of her products contained what.",
+   "tip": "Combination cold products hide the same ingredients under different names. Read the active ingredients, not the brand, before doubling up.",
+   "why": {
+    "2": "Loperamide causes a wide QRS and arrhythmia, not a crisis blood pressure.",
+    "3": "Dextromethorphan causes dissociation and agitation.",
+    "4": "Diphenhydramine makes you dry, hot and delirious, with a FAST pulse.",
+    "5": "Senna causes diarrhoea and a low potassium.",
+    "6": "Paracetamol causes nothing for a day — but check it anyway, because it is in the same packets.",
+    "7": "Ibuprofen raises pressure modestly over weeks, not to 212 in an evening.",
+    "8": "Zinc spray affects smell."
+   },
+   "art_from": "tess",
+   "mood": "agitated"
+  },
+  "riff6": {
+   "id": "riff6",
+   "who": "Riff",
+   "scene": "The Chemist",
+   "file": "Case file 183 · Riff, a heart with headphones, keeps perfect time, usually",
+   "note": "Riff found a way to make the cheap tablets do something they were never meant to do.",
+   "clues": [
+    [
+     "Symptoms",
+     "Found collapsed. Before that: weeks of taking handfuls of an anti-diarrhoeal to manage opioid withdrawal."
+    ],
+    [
+     "ECG",
+     "QRS 168 ms and a QTc of 620. Runs of torsades de pointes."
+    ],
+    [
+     "Obs",
+     "Pulse 42, BP 84/50. Breathing shallow, pupils small."
+    ],
+    [
+     "Bloods",
+     "Potassium 3.8, magnesium 0.6. Nothing to explain the ECG."
+    ],
+    [
+     "Clue",
+     "An opioid that normally stays in the gut, taken in enough quantity to block cardiac sodium and potassium channels."
+    ],
+    [
+     "History",
+     "Up to 100 tablets a day of a pharmacy anti-diarrhoeal."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Pseudoephedrine",
+     "src": "A cold-and-flu pack, doubled up",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 2,
+     "name": "Loperamide",
+     "src": "Taken by the handful",
+     "toxin": "Opioid at the heart"
+    },
+    {
+     "n": 3,
+     "name": "Dextromethorphan",
+     "src": "A whole bottle of cough syrup",
+     "toxin": "NMDA antagonist"
+    },
+    {
+     "n": 4,
+     "name": "Diphenhydramine",
+     "src": "An old sleep aid",
+     "toxin": "Anticholinergic"
+    },
+    {
+     "n": 5,
+     "name": "Senna",
+     "src": "Daily, for years",
+     "toxin": "Laxative misuse"
+    },
+    {
+     "n": 6,
+     "name": "Paracetamol",
+     "src": "In two different products at once",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 7,
+     "name": "Ibuprofen",
+     "src": "Taken with the blood pressure tablets",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 8,
+     "name": "Zinc nasal spray",
+     "src": "Used at the first sniffle",
+     "toxin": "Anosmia"
+    }
+   ],
+   "ans": 2,
+   "answer": "Loperamide",
+   "toxin": "Opioid at the heart",
+   "win": "Loperamide cardiotoxicity. At normal doses it barely leaves the gut. In massive doses it saturates the efflux pumps, crosses into the brain for an opioid effect, and blocks cardiac sodium and potassium channels, causing a wide QRS and a long QT together.<br><br><b>Pearl:</b> Naloxone reverses the opioid effect but does NOT fix the cardiac channel blockade. Treating the sedation does not treat the heart.",
+   "plan": "<b>Wide QRS:</b> sodium bicarbonate boluses, as for any sodium channel blockade.<br><b>Torsades:</b> IV magnesium, correct potassium, and consider overdrive pacing or isoprenaline.<br><b>Avoid:</b> QT-prolonging antiarrhythmics.<br><b>Naloxone:</b> for respiratory depression only, recognising it will not narrow the QRS.<br><b>Then:</b> prolonged monitoring — the half-life is long, and arrhythmia has recurred days later — plus addiction medicine review.",
+   "recov": "Bicarbonate, magnesium and four days of monitoring. QRS normal by day 3. Started on opioid substitution treatment before discharge.",
+   "tip": "Loperamide is safe at the dose on the packet and genuinely dangerous far above it. If you are using it to manage withdrawal, there is a safer, supervised way.",
+   "why": {
+    "1": "Pseudoephedrine causes a high pressure with a slow pulse, not a wide QRS.",
+    "3": "Dextromethorphan causes dissociation, not torsades.",
+    "4": "Diphenhydramine also widens the QRS but leaves the patient hot, dry and delirious with large pupils.",
+    "5": "Senna causes diarrhoea and a low potassium.",
+    "6": "Paracetamol takes a day and spares the ECG.",
+    "7": "Ibuprofen does not do this.",
+    "8": "Zinc spray affects smell."
+   },
+   "art_from": "riff",
+   "mood": "sleepy"
+  },
+  "dex6": {
+   "id": "dex6",
+   "who": "Dex",
+   "scene": "The Chemist",
+   "file": "Case file 184 · Dex, fox detective, rock pool explorer",
+   "note": "Dex drank the bottle for the cough. The cough was not really the point.",
+   "clues": [
+    [
+     "Symptoms",
+     "An hour after a full bottle: giddy, then floating and detached, then agitated and seeing patterns."
+    ],
+    [
+     "Exam",
+     "Ataxic, slurred, eyes jerking side to side. Pupils large. Skin flushed but sweaty."
+    ],
+    [
+     "Obs",
+     "Pulse 132, BP 158/92, temperature 38.6. Clonus at both ankles."
+    ],
+    [
+     "Bloods",
+     "CK 1,800 and rising. Normal glucose and sodium."
+    ],
+    [
+     "Clue",
+     "Dissociation PLUS clonus, fever and a fast heart: an NMDA antagonist that is also a serotonin agent."
+    ],
+    [
+     "History",
+     "A full bottle of cough syrup, on top of his usual antidepressant."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Pseudoephedrine",
+     "src": "A cold-and-flu pack, doubled up",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 2,
+     "name": "Loperamide",
+     "src": "Taken by the handful",
+     "toxin": "Opioid at the heart"
+    },
+    {
+     "n": 3,
+     "name": "Dextromethorphan",
+     "src": "A whole bottle of cough syrup",
+     "toxin": "NMDA antagonist"
+    },
+    {
+     "n": 4,
+     "name": "Diphenhydramine",
+     "src": "An old sleep aid",
+     "toxin": "Anticholinergic"
+    },
+    {
+     "n": 5,
+     "name": "Senna",
+     "src": "Daily, for years",
+     "toxin": "Laxative misuse"
+    },
+    {
+     "n": 6,
+     "name": "Paracetamol",
+     "src": "In two different products at once",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 7,
+     "name": "Ibuprofen",
+     "src": "Taken with the blood pressure tablets",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 8,
+     "name": "Zinc nasal spray",
+     "src": "Used at the first sniffle",
+     "toxin": "Anosmia"
+    }
+   ],
+   "ans": 3,
+   "answer": "Dextromethorphan",
+   "toxin": "NMDA antagonist",
+   "win": "Dextromethorphan toxicity with serotonin toxicity. In overdose it causes a ketamine-like dissociation, and because it inhibits serotonin reuptake it can tip someone on an SSRI or SNRI into serotonin toxicity.<br><br><b>Pearl:</b> Clonus is the sign that separates serotonin toxicity from anticholinergic delirium and from a simple stimulant. Look at the ankles.",
+   "plan": "<b>First:</b> benzodiazepines, generously, for agitation, pressure and rigidity.<br><b>Cooling:</b> active cooling for hyperthermia, which is what kills in serotonin toxicity. Paracetamol does not help here.<br><b>Severe cases:</b> paralysis and intubation to stop muscle heat production; cyproheptadine has been used.<br><b>Also:</b> fluids for rhabdomyolysis, and check paracetamol: many syrups are combination products.<br><b>Review:</b> the antidepressant interaction, and everything else serotonergic on the list.",
+   "recov": "Benzodiazepines and cooling; temperature normal in four hours, CK peaked at 6,000. Home day 3 with a serotonin interaction list.",
+   "tip": "Cough syrup plus an antidepressant is a genuine interaction, even at normal doses. Check with a pharmacist before buying one.",
+   "why": {
+    "1": "Pseudoephedrine causes a crisis blood pressure with a slow pulse.",
+    "2": "Loperamide causes a wide QRS and torsades with small pupils.",
+    "4": "Close! Diphenhydramine also causes delirium and a fast heart, but the skin is BONE DRY and there is no clonus.",
+    "5": "Senna causes diarrhoea and a low potassium.",
+    "6": "Paracetamol takes a day.",
+    "7": "Ibuprofen does not cause this.",
+    "8": "Zinc spray affects smell."
+   },
+   "art_from": "dex",
+   "mood": "confused"
+  },
+  "pebble6": {
+   "id": "pebble6",
+   "who": "Pebble",
+   "scene": "The Chemist",
+   "file": "Case file 185 · Pebble, penguin (very lost), deep-dive enthusiast",
+   "note": "Pebble took a handful of the old sleep tablets at the back of the cupboard.",
+   "clues": [
+    [
+     "Symptoms",
+     "Two hours in: agitated, picking at the sheets, talking to people who are not there."
+    ],
+    [
+     "Exam",
+     "Skin hot, red and bone dry. Pupils widely dilated. Bladder palpable to the umbilicus."
+    ],
+    [
+     "Obs",
+     "Pulse 148, temperature 38.9, BP 140/85. No clonus, no rigidity."
+    ],
+    [
+     "ECG",
+     "QRS 124 ms with a tall terminal R wave in aVR."
+    ],
+    [
+     "Clue",
+     "Mad as a hatter, hot as a hare, dry as a bone, red as a beet, blind as a bat — and a widening QRS."
+    ],
+    [
+     "History",
+     "A handful of an old over-the-counter sleep aid containing a sedating antihistamine."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Pseudoephedrine",
+     "src": "A cold-and-flu pack, doubled up",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 2,
+     "name": "Loperamide",
+     "src": "Taken by the handful",
+     "toxin": "Opioid at the heart"
+    },
+    {
+     "n": 3,
+     "name": "Dextromethorphan",
+     "src": "A whole bottle of cough syrup",
+     "toxin": "NMDA antagonist"
+    },
+    {
+     "n": 4,
+     "name": "Diphenhydramine",
+     "src": "An old sleep aid",
+     "toxin": "Anticholinergic"
+    },
+    {
+     "n": 5,
+     "name": "Senna",
+     "src": "Daily, for years",
+     "toxin": "Laxative misuse"
+    },
+    {
+     "n": 6,
+     "name": "Paracetamol",
+     "src": "In two different products at once",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 7,
+     "name": "Ibuprofen",
+     "src": "Taken with the blood pressure tablets",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 8,
+     "name": "Zinc nasal spray",
+     "src": "Used at the first sniffle",
+     "toxin": "Anosmia"
+    }
+   ],
+   "ans": 4,
+   "answer": "Diphenhydramine",
+   "toxin": "Anticholinergic",
+   "win": "Diphenhydramine overdose. It is a classic anticholinergic delirium, and in larger doses it also blocks cardiac sodium channels, which is what turns a nasty night into a dangerous one.<br><br><b>Pearl:</b> Dry skin is the discriminator. Sympathomimetic and serotonergic patients are drenched in sweat; the anticholinergic patient is hot and completely dry.",
+   "plan": "<b>Sedation:</b> benzodiazepines for agitation, generously.<br><b>Wide QRS:</b> sodium bicarbonate boluses, repeated to narrow the QRS.<br><b>Cooling</b> and fluids; catheterise the retained bladder.<br><b>Physostigmine</b> can reverse a pure anticholinergic delirium and is used by experienced clinicians, but is avoided when the QRS is wide, because of the risk of asystole.<br><b>Also:</b> check paracetamol, and monitor until the delirium and the ECG are back to normal — it can take 24 hours.",
+   "recov": "Bicarbonate narrowed the QRS by hour 3; delirium settled overnight on diazepam. Home day 2 with the cupboard cleared out.",
+   "tip": "Old sleep tablets are not harmless because they are sold without a prescription. Clear out expired medicines; they are the ones people take in a bad moment.",
+   "why": {
+    "1": "Pseudoephedrine causes a crisis pressure with a slow pulse and sweating.",
+    "2": "Loperamide causes a wide QRS with SMALL pupils and sedation.",
+    "3": "Dextromethorphan causes dissociation with clonus and sweating.",
+    "5": "Senna causes diarrhoea and a low potassium.",
+    "6": "Paracetamol takes a day.",
+    "7": "Ibuprofen does not do this.",
+    "8": "Zinc spray affects smell."
+   },
+   "art_from": "pebble",
+   "mood": "fever"
+  },
+  "lottie7": {
+   "id": "lottie7",
+   "who": "Lottie",
+   "scene": "The Chemist",
+   "file": "Case file 186 · Lottie, axolotl, labels everything except medicines",
+   "note": "Lottie had taken them every night since she could remember, and could not stop.",
+   "clues": [
+    [
+     "Symptoms",
+     "Months of weakness, cramps and constipation that is worse the more she takes."
+    ],
+    [
+     "Exam",
+     "Weak, slightly confused. Abdomen distended. Reflexes reduced."
+    ],
+    [
+     "Bloods",
+     "Potassium 2.3. Bicarbonate 34. Sodium 133. Magnesium low. Creatinine mildly raised."
+    ],
+    [
+     "Imaging",
+     "Abdominal film shows a dilated, featureless colon."
+    ],
+    [
+     "Clue",
+     "A metabolic alkalosis with a very low potassium and chronic diarrhoea, in someone who is constipated BECAUSE of the treatment."
+    ],
+    [
+     "History",
+     "Stimulant laxatives nightly for over a decade, with the dose creeping up."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Pseudoephedrine",
+     "src": "A cold-and-flu pack, doubled up",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 2,
+     "name": "Loperamide",
+     "src": "Taken by the handful",
+     "toxin": "Opioid at the heart"
+    },
+    {
+     "n": 3,
+     "name": "Dextromethorphan",
+     "src": "A whole bottle of cough syrup",
+     "toxin": "NMDA antagonist"
+    },
+    {
+     "n": 4,
+     "name": "Diphenhydramine",
+     "src": "An old sleep aid",
+     "toxin": "Anticholinergic"
+    },
+    {
+     "n": 5,
+     "name": "Senna",
+     "src": "Daily, for years",
+     "toxin": "Laxative misuse"
+    },
+    {
+     "n": 6,
+     "name": "Paracetamol",
+     "src": "In two different products at once",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 7,
+     "name": "Ibuprofen",
+     "src": "Taken with the blood pressure tablets",
+     "toxin": "NSAID"
+    },
+    {
+     "n": 8,
+     "name": "Zinc nasal spray",
+     "src": "Used at the first sniffle",
+     "toxin": "Anosmia"
+    }
+   ],
+   "ans": 5,
+   "answer": "Senna",
+   "toxin": "Laxative misuse",
+   "win": "Chronic stimulant laxative misuse. The colon becomes less responsive over time, so the dose rises, and the losses produce hypokalaemia, which itself slows the bowel: the loop closes.<br><br><b>Pearl:</b> Unexplained hypokalaemia with alkalosis has a short list: vomiting, diuretics, laxatives, liquorice and rarer tubular disorders. Laxative misuse is the one people do not volunteer.",
+   "plan": "<b>Correct:</b> potassium and magnesium together (potassium will not correct while magnesium is low), with cardiac monitoring.<br><b>Then:</b> stop the stimulant laxative and switch to an osmotic agent such as macrogol, with a slow withdrawal plan and realistic expectations — bowel habit takes weeks to settle.<br><b>Also:</b> dietician input, and ask about eating-related reasons for use, gently and directly.<br><b>Watch:</b> renal function; chronic volume depletion damages the kidneys.",
+   "recov": "Potassium and magnesium replaced over three days, switched to macrogol, and bowels settling by week six. Kidney function returned to baseline.",
+   "tip": "Stimulant laxatives are for short bursts, not nightly for years. If you cannot go without them, that is a reason to see your GP rather than to take more.",
+   "why": {
+    "1": "Pseudoephedrine causes a crisis blood pressure.",
+    "2": "Loperamide causes a wide QRS — and constipation, not diarrhoea.",
+    "3": "Dextromethorphan causes dissociation.",
+    "4": "Diphenhydramine causes a hot dry delirium.",
+    "6": "Paracetamol does not drop the potassium.",
+    "7": "Ibuprofen harms the kidneys and the stomach, not the potassium like this.",
+    "8": "Zinc spray affects smell."
+   },
+   "art_from": "lottie",
+   "mood": "sleepy"
+  },
+  "jett6": {
+   "id": "jett6",
+   "who": "Jett",
+   "scene": "The Gym",
+   "file": "Case file 187 · Jett, jellyfish-chasing kelpie, allergic to bees",
+   "note": "Jett bought the yellow capsules to cut weight before a comp, and took two instead of one.",
+   "clues": [
+    [
+     "Symptoms",
+     "Four hours in: drenching sweat, a pounding heart and a thirst he could not satisfy. Then agitation."
+    ],
+    [
+     "Exam",
+     "Temperature 41.8 and climbing. Skin soaked. Yellow staining of the hands and the whites of the eyes."
+    ],
+    [
+     "Bloods",
+     "pH 7.08. Lactate 13. CK rising fast. Potassium 6.2."
+    ],
+    [
+     "Clue",
+     "Extreme hyperthermia with a normal white count and no infection: the mitochondria are uncoupled, so all the energy becomes heat."
+    ],
+    [
+     "Crucial",
+     "Paracetamol, ice packs and dantrolene do not touch it, because the heat is generated in every cell."
+    ],
+    [
+     "History",
+     "A yellow powder sold online as a fat burner, taken at double the suggested amount."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "DNP",
+     "src": "A yellow powder bought online",
+     "toxin": "2,4-dinitrophenol"
+    },
+    {
+     "n": 2,
+     "name": "Anabolic steroids",
+     "src": "A cycle from a mate",
+     "toxin": "Androgens"
+    },
+    {
+     "n": 3,
+     "name": "Clenbuterol",
+     "src": "A cutting agent",
+     "toxin": "Beta-2 agonist"
+    },
+    {
+     "n": 4,
+     "name": "SARMs",
+     "src": "Capsules sold as research chemicals",
+     "toxin": "Liver injury"
+    },
+    {
+     "n": 5,
+     "name": "Ephedrine",
+     "src": "A pre-workout from overseas",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 6,
+     "name": "Creatine",
+     "src": "Five grams a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 7,
+     "name": "Protein powder",
+     "src": "Three shakes a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 8,
+     "name": "Caffeine",
+     "src": "Pre-workout, double scooped",
+     "toxin": "Caffeine"
+    }
+   ],
+   "ans": 1,
+   "answer": "DNP",
+   "toxin": "2,4-dinitrophenol",
+   "win": "2,4-dinitrophenol poisoning. It uncouples oxidative phosphorylation: energy that should make ATP is released as heat instead. There is no antidote, and deaths have occurred from a single excess dose.<br><br><b>Pearl:</b> It is sold as a fat burner, and it does burn fat, by cooking the patient. The yellow staining of skin, nails and sclera is the clue that names it.",
+   "plan": "<b>No antidote.</b> Dantrolene does not work: the heat is not from muscle contraction.<br><b>Cooling is everything:</b> aggressive external and internal cooling, cold IV fluids, and early intubation with paralysis to remove muscle work.<br><b>Also:</b> large-volume fluids for rhabdomyolysis, treat hyperkalaemia and acidosis, and expect multi-organ failure.<br><b>Then:</b> report the supplier. These are bought online and sold as weight-loss aids.",
+   "recov": "Cooled, paralysed and ventilated. Temperature under 38 by hour 6, dialysis for five days. He survived, which most people at 41.8 do not.",
+   "tip": "DNP kills fit young people every year. Nothing legitimate is sold as a yellow powder that makes you hot, and there is no safe dose.",
+   "why": {
+    "2": "Anabolic steroids cause acne, mood change and liver or heart problems over months.",
+    "3": "Clenbuterol causes tremor, a fast heart and a low potassium, without a temperature of 41.8.",
+    "4": "SARMs cause jaundice and liver injury over weeks.",
+    "5": "Ephedrine causes agitation and high blood pressure.",
+    "6": "Creatine is harmless at normal doses.",
+    "7": "Protein powder is harmless.",
+    "8": "Caffeine causes tremor and a low potassium, not uncontrollable hyperthermia."
+   },
+   "art_from": "jett",
+   "mood": "fever"
+  },
+  "silk5": {
+   "id": "silk5",
+   "who": "Silk",
+   "scene": "The Gym",
+   "file": "Case file 188 · Silk, spider, surgeon, protective of all eight hands",
+   "note": "Silk’s cycle finished a month ago. Her eyes went yellow a fortnight later.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six weeks of acne on the back, irritability, and now nausea and yellow eyes."
+    ],
+    [
+     "Exam",
+     "Jaundiced. Liver tender. Blood pressure 158/96. Testicular or menstrual changes reported."
+    ],
+    [
+     "Bloods",
+     "ALT 280, ALP 180, bilirubin 90 with a cholestatic pattern. Hepatitis serology negative. HDL very low."
+    ],
+    [
+     "Imaging",
+     "Ultrasound shows an enlarged liver with small cystic blood-filled spaces."
+    ],
+    [
+     "Clue",
+     "Cholestatic jaundice plus a crashed HDL plus mood and body change, after a cycle of oral androgens."
+    ],
+    [
+     "History",
+     "An eight-week oral anabolic steroid cycle bought informally."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "DNP",
+     "src": "A yellow powder bought online",
+     "toxin": "2,4-dinitrophenol"
+    },
+    {
+     "n": 2,
+     "name": "Anabolic steroids",
+     "src": "A cycle from a mate",
+     "toxin": "Androgens"
+    },
+    {
+     "n": 3,
+     "name": "Clenbuterol",
+     "src": "A cutting agent",
+     "toxin": "Beta-2 agonist"
+    },
+    {
+     "n": 4,
+     "name": "SARMs",
+     "src": "Capsules sold as research chemicals",
+     "toxin": "Liver injury"
+    },
+    {
+     "n": 5,
+     "name": "Ephedrine",
+     "src": "A pre-workout from overseas",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 6,
+     "name": "Creatine",
+     "src": "Five grams a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 7,
+     "name": "Protein powder",
+     "src": "Three shakes a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 8,
+     "name": "Caffeine",
+     "src": "Pre-workout, double scooped",
+     "toxin": "Caffeine"
+    }
+   ],
+   "ans": 2,
+   "answer": "Anabolic steroids",
+   "toxin": "Androgens",
+   "win": "Anabolic androgenic steroid toxicity. Oral 17-alpha-alkylated androgens cause cholestatic liver injury and, rarely, peliosis hepatis: blood-filled cystic spaces that can rupture. They also crash HDL cholesterol, raise blood pressure and thicken the heart muscle.<br><br><b>Pearl:</b> A young weightlifter with cholestatic jaundice and a very low HDL is an androgen until proven otherwise. The HDL is often the first number that looks wrong.",
+   "plan": "<b>First:</b> stop the androgens, and screen for what else was in the vial or capsule.<br><b>Then:</b> supportive care; most cholestasis resolves over weeks to months. Ursodeoxycholic acid is sometimes used.<br><b>Check:</b> blood pressure, lipids, an echocardiogram if the pressure or symptoms suggest it, and hormonal recovery — suppression can last months.<br><b>Also:</b> blood-borne virus screening if injecting, and honest harm-reduction advice rather than a lecture.",
+   "recov": "Jaundice settled over ten weeks without intervention. HDL recovered by month four. He was warned about peliosis and agreed to stop.",
+   "tip": "Oral androgens are the hard ones on the liver. If you are going to use them anyway, get your liver, lipids and blood pressure checked, and say what you are taking.",
+   "why": {
+    "1": "DNP causes extreme hyperthermia within hours.",
+    "3": "Clenbuterol causes tremor and a low potassium.",
+    "4": "Close! SARMs cause the same cholestatic jaundice, but without the acne, blood pressure and hormonal changes, and her cycle was classic orals.",
+    "5": "Ephedrine causes agitation and high blood pressure, not jaundice.",
+    "6": "Creatine is harmless.",
+    "7": "Protein powder is harmless.",
+    "8": "Caffeine causes tremor and a low potassium."
+   },
+   "art_from": "silk",
+   "mood": "queasy"
+  },
+  "bea6": {
+   "id": "bea6",
+   "who": "Bea",
+   "scene": "The Gym",
+   "file": "Case file 189 · Bea, nurse bee and keen cook",
+   "note": "Bea took the cutting agent meant for horses and could not hold a cup.",
+   "clues": [
+    [
+     "Symptoms",
+     "An hour after a dose: a coarse tremor, palpitations, anxiety and cramping muscles."
+    ],
+    [
+     "Obs",
+     "Pulse 150 in sinus tachycardia. BP 138/58 with a wide pulse pressure. Temperature normal."
+    ],
+    [
+     "Bloods",
+     "Potassium 2.4. Glucose 11.8. Lactate 4.1. Mild metabolic acidosis."
+    ],
+    [
+     "ECG",
+     "Sinus tachycardia with U waves. No ischaemia."
+    ],
+    [
+     "Clue",
+     "Pure beta-2 stimulation: tremor, a fast heart, a wide pulse pressure, and potassium driven into the cells."
+    ],
+    [
+     "History",
+     "A veterinary bronchodilator used as a cutting agent, dosed by guesswork."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "DNP",
+     "src": "A yellow powder bought online",
+     "toxin": "2,4-dinitrophenol"
+    },
+    {
+     "n": 2,
+     "name": "Anabolic steroids",
+     "src": "A cycle from a mate",
+     "toxin": "Androgens"
+    },
+    {
+     "n": 3,
+     "name": "Clenbuterol",
+     "src": "A cutting agent",
+     "toxin": "Beta-2 agonist"
+    },
+    {
+     "n": 4,
+     "name": "SARMs",
+     "src": "Capsules sold as research chemicals",
+     "toxin": "Liver injury"
+    },
+    {
+     "n": 5,
+     "name": "Ephedrine",
+     "src": "A pre-workout from overseas",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 6,
+     "name": "Creatine",
+     "src": "Five grams a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 7,
+     "name": "Protein powder",
+     "src": "Three shakes a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 8,
+     "name": "Caffeine",
+     "src": "Pre-workout, double scooped",
+     "toxin": "Caffeine"
+    }
+   ],
+   "ans": 3,
+   "answer": "Clenbuterol",
+   "toxin": "Beta-2 agonist",
+   "win": "Clenbuterol toxicity. It is a long-acting beta-2 agonist licensed for horses in some countries, used illicitly for fat loss. The effects last far longer than salbutamol: tachycardia and tremor can persist for a day or more.<br><br><b>Pearl:</b> The low potassium is a shift into cells, not a deficit. Replace it cautiously and expect a rebound as the drug wears off.",
+   "plan": "<b>Potassium:</b> careful replacement with cardiac monitoring, anticipating rebound hyperkalaemia.<br><b>Symptoms:</b> benzodiazepines for agitation and tremor; a beta blocker such as esmolol or metoprolol can be used for significant tachycardia, under advice.<br><b>Also:</b> fluids, magnesium if low, and monitoring for at least 12 to 24 hours because of the long duration.<br><b>Then:</b> check what else was in the product: these are frequently contaminated or mislabelled.",
+   "recov": "Potassium replaced over eight hours, tremor settled by the next morning, potassium rebounded to 5.1. Home at 36 hours.",
+   "tip": "A veterinary drug dosed by guesswork is a dangerous combination. Clenbuterol is also a doping-control positive that lasts for weeks.",
+   "why": {
+    "1": "DNP causes extreme hyperthermia.",
+    "2": "Anabolic steroids cause jaundice and mood change over weeks.",
+    "4": "SARMs cause liver injury.",
+    "5": "Close! Ephedrine looks similar, but it raises blood pressure rather than widening the pulse pressure, and wears off far faster.",
+    "6": "Creatine is harmless.",
+    "7": "Protein powder is harmless.",
+    "8": "Caffeine does this too, but her history is a veterinary cutting agent, and the tachycardia lasted far longer than caffeine would."
+   },
+   "art_from": "bea",
+   "mood": "sweaty"
+  },
+  "ama6": {
+   "id": "ama6",
+   "who": "Ama",
+   "scene": "The Gym",
+   "file": "Case file 190 · Ama, crow, myth-buster, testing one myth too far",
+   "note": "Ama bought capsules labelled ‘not for human consumption’ and consumed them humanly.",
+   "clues": [
+    [
+     "Symptoms",
+     "Eight weeks of capsules, then three weeks of itching, dark urine and pale stools."
+    ],
+    [
+     "Exam",
+     "Deeply jaundiced. Scratch marks over the limbs. Liver mildly tender. No other stigmata."
+    ],
+    [
+     "Bloods",
+     "Bilirubin 310, ALP 240, ALT 190: a cholestatic picture. Hepatitis A, B, C and E negative. Autoantibodies negative."
+    ],
+    [
+     "Imaging",
+     "Ultrasound and MRCP show no obstruction. Biopsy shows bland cholestasis."
+    ],
+    [
+     "Clue",
+     "Severe bland cholestasis in a young healthy person on a ‘research chemical’, with everything else excluded."
+    ],
+    [
+     "History",
+     "Capsules sold online as selective androgen receptor modulators."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "DNP",
+     "src": "A yellow powder bought online",
+     "toxin": "2,4-dinitrophenol"
+    },
+    {
+     "n": 2,
+     "name": "Anabolic steroids",
+     "src": "A cycle from a mate",
+     "toxin": "Androgens"
+    },
+    {
+     "n": 3,
+     "name": "Clenbuterol",
+     "src": "A cutting agent",
+     "toxin": "Beta-2 agonist"
+    },
+    {
+     "n": 4,
+     "name": "SARMs",
+     "src": "Capsules sold as research chemicals",
+     "toxin": "Liver injury"
+    },
+    {
+     "n": 5,
+     "name": "Ephedrine",
+     "src": "A pre-workout from overseas",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 6,
+     "name": "Creatine",
+     "src": "Five grams a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 7,
+     "name": "Protein powder",
+     "src": "Three shakes a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 8,
+     "name": "Caffeine",
+     "src": "Pre-workout, double scooped",
+     "toxin": "Caffeine"
+    }
+   ],
+   "ans": 4,
+   "answer": "SARMs",
+   "toxin": "Liver injury",
+   "win": "SARM-induced liver injury. Marketed as a safer alternative to steroids and sold as research chemicals, they cause a cholestatic hepatitis that can be severe and prolonged. Products are also frequently mislabelled or contain other compounds entirely.<br><br><b>Pearl:</b> Bland cholestasis with a clean duct scan in a young person taking supplements is drug-induced until proven otherwise. Ask specifically; people do not count supplements as medicines.",
+   "plan": "<b>First:</b> stop the product and keep the packet: analysis often finds something other than the label.<br><b>Then:</b> supportive care. Cholestyramine or antihistamines for the itch, which is the worst symptom; nutrition and fat-soluble vitamins if it is prolonged.<br><b>Monitor:</b> bilirubin, INR and renal function. A rising INR or encephalopathy means referral to a liver unit.<br><b>Expect:</b> slow recovery, often two to four months.",
+   "recov": "Bilirubin peaked at 420 in week 5 and then fell. Liver tests normal at month four. The itch was what she remembered.",
+   "tip": "‘Not for human consumption’ is not a wink, it is the legal wording that lets an untested chemical be sold. Several SARMs have put healthy young people in liver clinics.",
+   "why": {
+    "1": "DNP causes extreme hyperthermia within hours.",
+    "2": "Anabolic steroids cause the same jaundice, with acne, blood pressure and hormonal changes.",
+    "3": "Clenbuterol causes tremor and a low potassium.",
+    "5": "Ephedrine causes agitation and high blood pressure.",
+    "6": "Creatine is harmless.",
+    "7": "Protein powder is harmless.",
+    "8": "Caffeine causes tremor and a low potassium."
+   },
+   "art_from": "ama",
+   "mood": "queasy"
+  },
+  "iris5": {
+   "id": "iris5",
+   "who": "Iris",
+   "scene": "The Gym",
+   "file": "Case file 191 · Iris, owl, night-shift endocrinologist",
+   "note": "Iris used the imported pre-workout before a night shift, and ended up a patient in her own department.",
+   "clues": [
+    [
+     "Symptoms",
+     "Forty minutes after the scoop: racing heart, chest tightness, anxiety and a thunderclap headache."
+    ],
+    [
+     "Obs",
+     "BP 198/112. Pulse 136. Agitated and sweating."
+    ],
+    [
+     "Exam",
+     "Neck stiffness and photophobia. Pupils large."
+    ],
+    [
+     "Imaging",
+     "CT shows a small subarachnoid haemorrhage."
+    ],
+    [
+     "Clue",
+     "A sympathomimetic banned from Australian supplements, still sold in imported pre-workouts."
+    ],
+    [
+     "History",
+     "A pre-workout bought overseas, listing an ephedra extract among the ingredients."
+    ]
+   ],
+   "solver": "the ED and neurosurgical team",
+   "team": "&#128657; ED and neurosurgery’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "DNP",
+     "src": "A yellow powder bought online",
+     "toxin": "2,4-dinitrophenol"
+    },
+    {
+     "n": 2,
+     "name": "Anabolic steroids",
+     "src": "A cycle from a mate",
+     "toxin": "Androgens"
+    },
+    {
+     "n": 3,
+     "name": "Clenbuterol",
+     "src": "A cutting agent",
+     "toxin": "Beta-2 agonist"
+    },
+    {
+     "n": 4,
+     "name": "SARMs",
+     "src": "Capsules sold as research chemicals",
+     "toxin": "Liver injury"
+    },
+    {
+     "n": 5,
+     "name": "Ephedrine",
+     "src": "A pre-workout from overseas",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 6,
+     "name": "Creatine",
+     "src": "Five grams a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 7,
+     "name": "Protein powder",
+     "src": "Three shakes a day",
+     "toxin": "Essentially harmless"
+    },
+    {
+     "n": 8,
+     "name": "Caffeine",
+     "src": "Pre-workout, double scooped",
+     "toxin": "Caffeine"
+    }
+   ],
+   "ans": 5,
+   "answer": "Ephedrine",
+   "toxin": "Sympathomimetic",
+   "win": "Ephedrine toxicity. Ephedra alkaloids were removed from supplements in Australia and the United States after deaths from stroke, haemorrhage and arrhythmia, but imported and online products still contain them, sometimes undeclared.<br><br><b>Pearl:</b> A thunderclap headache after a stimulant is imaging, not reassurance. Sympathomimetics cause both haemorrhagic and ischaemic stroke in young people with healthy arteries.",
+   "plan": "<b>First:</b> benzodiazepines for agitation, pressure and pulse together.<br><b>Blood pressure:</b> phentolamine or glyceryl trinitrate; avoid a pure beta blocker.<br><b>The bleed:</b> urgent neurosurgical referral, CT angiography for an aneurysm, blood pressure control to target, and nimodipine per protocol.<br><b>Then:</b> stop the product, report it to the TGA, and screen for other undeclared stimulants.",
+   "recov": "Managed in neurosurgery; no aneurysm found, bleed from the pressure spike alone. Home on day 9 with no deficit.",
+   "tip": "Imported pre-workouts are not held to Australian rules and are frequently mislabelled. A thunderclap headache after one is an emergency, not a hangover.",
+   "why": {
+    "1": "DNP causes extreme hyperthermia.",
+    "2": "Anabolic steroids act over weeks.",
+    "3": "Clenbuterol widens the pulse pressure and drops the potassium, without a crisis blood pressure.",
+    "4": "SARMs cause jaundice.",
+    "6": "Creatine is harmless.",
+    "7": "Protein powder is harmless.",
+    "8": "Close! Caffeine is in the same tub and causes tremor and tachycardia, but it does not usually push the pressure to 198/112 or cause a bleed."
+   },
+   "art_from": "iris",
+   "mood": "agitated"
+  },
+  "ruby7": {
+   "id": "ruby7",
+   "who": "Ruby",
+   "scene": "Night Market",
+   "file": "Case file 192 · Ruby, blood-drop vampire, night owl by nature",
+   "note": "Ruby took half of what looked like a familiar tablet, and stopped breathing in the queue.",
+   "clues": [
+    [
+     "Symptoms",
+     "Unresponsive within fifteen minutes. Pinpoint pupils, breathing four times a minute."
+    ],
+    [
+     "Scene",
+     "Two other people from the same market are brought in within the hour, both the same."
+    ],
+    [
+     "Course",
+     "Needs repeated naloxone: she wakes, then drops again twenty minutes later, three times."
+    ],
+    [
+     "Clue",
+     "An opioid far more potent than heroin or fentanyl: naloxone works, but it wears off long before the drug does."
+    ],
+    [
+     "Tests",
+     "Routine opioid screen NEGATIVE, which is typical: these compounds are not detected by standard assays."
+    ],
+    [
+     "History",
+     "A tablet bought at a night market, sold as a prescription benzodiazepine."
+    ]
+   ],
+   "solver": "the ED and addiction medicine team",
+   "team": "&#128657; ED and addiction medicine’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Nitazene",
+     "src": "A tablet sold as something else",
+     "toxin": "Ultra-potent opioid"
+    },
+    {
+     "n": 2,
+     "name": "Mercury cream",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 3,
+     "name": "Lead in turmeric",
+     "src": "Spice coloured with lead chromate",
+     "toxin": "Lead"
+    },
+    {
+     "n": 4,
+     "name": "Sibutramine",
+     "src": "A herbal slimming capsule",
+     "toxin": "Undeclared stimulant"
+    },
+    {
+     "n": 5,
+     "name": "Boric acid",
+     "src": "A traditional eye wash",
+     "toxin": "Borate"
+    },
+    {
+     "n": 6,
+     "name": "Methanol",
+     "src": "Counterfeit spirits",
+     "toxin": "Methanol"
+    },
+    {
+     "n": 7,
+     "name": "Colloidal silver",
+     "src": "A wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 8,
+     "name": "Kratom",
+     "src": "A herbal pick-me-up",
+     "toxin": "Opioid-like alkaloids"
+    }
+   ],
+   "ans": 1,
+   "answer": "Nitazene",
+   "toxin": "Ultra-potent opioid",
+   "win": "Nitazene poisoning. Nitazenes are synthetic opioids, some far more potent than fentanyl, increasingly found in counterfeit tablets sold as benzodiazepines or oxycodone. They do not show on standard drug screens.<br><br><b>Pearl:</b> Repeated or escalating naloxone requirements, and a negative opioid screen, should raise the question. Treat the patient, not the screen.",
+   "plan": "<b>Naloxone:</b> titrate to adequate breathing, not to full wakefulness, and expect to need repeated doses or an INFUSION, because the opioid outlasts it.<br><b>Then:</b> prolonged observation, at least 4 to 6 hours after the last dose and often much longer.<br><b>Also:</b> airway support, and a take-home naloxone kit plus training before discharge.<br><b>Public health:</b> notify, because clusters are how contaminated batches are found.",
+   "recov": "Naloxone infusion for fourteen hours, then observed overnight. Discharged with a naloxone kit and a warning passed to the local alert network.",
+   "tip": "Any tablet not from a pharmacy can contain a nitazene, including ones that look exactly like the real thing. Never use alone, and carry naloxone.",
+   "why": {
+    "2": "Mercury cream causes kidney and skin problems over months.",
+    "3": "Lead causes colic and anaemia over weeks.",
+    "4": "Sibutramine raises the blood pressure and pulse.",
+    "5": "Boric acid causes vomiting, diarrhoea and a boiled-lobster rash.",
+    "6": "Methanol causes vision loss and acidosis after a delay, not immediate apnoea reversed by naloxone.",
+    "7": "Colloidal silver turns the skin grey over years.",
+    "8": "Close! Kratom is opioid-like and does respond to naloxone, but it rarely causes this depth of respiratory depression or needs an infusion."
+   },
+   "art_from": "ruby",
+   "mood": "sleepy"
+  },
+  "mei7": {
+   "id": "mei7",
+   "who": "Mei",
+   "scene": "Night Market",
+   "file": "Case file 193 · Mei, lab mouse, cheese purist",
+   "note": "Mei used the cream twice a day for a year because it worked.",
+   "clues": [
+    [
+     "Symptoms",
+     "Months of tiredness, tremor, irritability and poor sleep, then ankle swelling and frothy urine."
+    ],
+    [
+     "Exam",
+     "Fine tremor. Gums inflamed. Face lighter than the neck. Pitting oedema to the knees."
+    ],
+    [
+     "Bloods",
+     "Albumin 18. Creatinine mildly raised. Urine protein 7 g a day."
+    ],
+    [
+     "Biopsy",
+     "Membranous nephropathy, with no primary cause found."
+    ],
+    [
+     "Clue",
+     "Nephrotic syndrome PLUS tremor and gum disease, in someone using an unregulated cosmetic."
+    ],
+    [
+     "History",
+     "An imported skin-lightening cream bought at a market, applied twice daily for a year."
+    ]
+   ],
+   "solver": "the renal and toxicology team",
+   "team": "&#129727; Renal and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Nitazene",
+     "src": "A tablet sold as something else",
+     "toxin": "Ultra-potent opioid"
+    },
+    {
+     "n": 2,
+     "name": "Mercury cream",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 3,
+     "name": "Lead in turmeric",
+     "src": "Spice coloured with lead chromate",
+     "toxin": "Lead"
+    },
+    {
+     "n": 4,
+     "name": "Sibutramine",
+     "src": "A herbal slimming capsule",
+     "toxin": "Undeclared stimulant"
+    },
+    {
+     "n": 5,
+     "name": "Boric acid",
+     "src": "A traditional eye wash",
+     "toxin": "Borate"
+    },
+    {
+     "n": 6,
+     "name": "Methanol",
+     "src": "Counterfeit spirits",
+     "toxin": "Methanol"
+    },
+    {
+     "n": 7,
+     "name": "Colloidal silver",
+     "src": "A wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 8,
+     "name": "Kratom",
+     "src": "A herbal pick-me-up",
+     "toxin": "Opioid-like alkaloids"
+    }
+   ],
+   "ans": 2,
+   "answer": "Mercury cream",
+   "toxin": "Inorganic mercury",
+   "win": "Inorganic mercury poisoning from a skin-lightening cream. Mercury salts are added as a bleaching agent, absorb through the skin, and target the kidney, causing membranous nephropathy, alongside tremor, gingivitis and neuropsychiatric change.<br><br><b>Pearl:</b> Membranous nephropathy with no obvious cause deserves the question: what do you put on your skin? These creams are sold widely and are banned in most countries, including Australia.",
+   "plan": "<b>First:</b> stop the cream and test blood and 24-hour urine mercury. Test the household: creams are shared, and children are exposed by contact.<br><b>Chelation:</b> succimer (DMSA) or D-penicillamine for significant poisoning, on poisons centre advice.<br><b>Kidney:</b> the nephropathy usually improves once exposure stops; manage proteinuria and oedema meanwhile.<br><b>Report:</b> to the TGA, so the product can be withdrawn.",
+   "recov": "Cream stopped, one chelation course. Protein loss down to 0.8 g a day by month six, tremor improved over a year.",
+   "tip": "Imported skin-lightening creams frequently contain mercury, often undeclared. If it works fast, that is the warning rather than the selling point.",
+   "why": {
+    "1": "A nitazene causes immediate respiratory depression.",
+    "3": "Lead causes colic, anaemia and stippled red cells, not nephrotic syndrome.",
+    "4": "Sibutramine raises blood pressure and pulse.",
+    "5": "Boric acid causes vomiting and a red rash.",
+    "6": "Methanol causes vision loss and acidosis.",
+    "7": "Colloidal silver turns the skin slate grey.",
+    "8": "Kratom is opioid-like."
+   },
+   "art_from": "mei",
+   "mood": "sleepy"
+  },
+  "quill7": {
+   "id": "quill7",
+   "who": "Quill",
+   "scene": "Night Market",
+   "file": "Case file 194 · Quill, lyrebird, can mimic anything, including a herbal tea recipe",
+   "note": "Quill’s whole family cooked with the same bright yellow spice, and the whole family went pale.",
+   "clues": [
+    [
+     "Symptoms",
+     "Months of abdominal cramps, constipation and tiredness, in three members of one household. The youngest is also irritable and behind at school."
+    ],
+    [
+     "Exam",
+     "Pale. Mild wrist weakness in the adult. Abdomen soft, diffusely tender."
+    ],
+    [
+     "Bloods",
+     "Microcytic anaemia with basophilic stippling. Iron studies normal. Blood lead markedly raised in all three."
+    ],
+    [
+     "Source hunt",
+     "No old paint, no shooting range, no renovation. The link is the kitchen."
+    ],
+    [
+     "Clue",
+     "A chromate pigment added to spice to brighten the colour, used daily for months."
+    ],
+    [
+     "History",
+     "Turmeric bought loose at a market, adulterated with lead chromate for colour."
+    ]
+   ],
+   "solver": "the public health and toxicology team",
+   "team": "&#129514; Public health and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Nitazene",
+     "src": "A tablet sold as something else",
+     "toxin": "Ultra-potent opioid"
+    },
+    {
+     "n": 2,
+     "name": "Mercury cream",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 3,
+     "name": "Lead in turmeric",
+     "src": "Spice coloured with lead chromate",
+     "toxin": "Lead"
+    },
+    {
+     "n": 4,
+     "name": "Sibutramine",
+     "src": "A herbal slimming capsule",
+     "toxin": "Undeclared stimulant"
+    },
+    {
+     "n": 5,
+     "name": "Boric acid",
+     "src": "A traditional eye wash",
+     "toxin": "Borate"
+    },
+    {
+     "n": 6,
+     "name": "Methanol",
+     "src": "Counterfeit spirits",
+     "toxin": "Methanol"
+    },
+    {
+     "n": 7,
+     "name": "Colloidal silver",
+     "src": "A wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 8,
+     "name": "Kratom",
+     "src": "A herbal pick-me-up",
+     "toxin": "Opioid-like alkaloids"
+    }
+   ],
+   "ans": 3,
+   "answer": "Lead in turmeric",
+   "toxin": "Lead",
+   "win": "Lead poisoning from adulterated spice. Lead chromate is added to turmeric to intensify the yellow; it has caused clusters in several countries and is a recognised cause of unexplained lead poisoning in families.<br><br><b>Pearl:</b> When a whole household is affected and there is no paint or industrial source, look at food, cookware, cosmetics and traditional remedies. Spice, glazed pottery and some Ayurvedic preparations are the usual suspects.",
+   "plan": "<b>First:</b> stop using the product, keep it for testing, and test everyone in the household, children first.<br><b>Chelation:</b> succimer (DMSA) for high levels or symptoms; children have lower thresholds for action than adults.<br><b>Also:</b> iron, calcium and vitamin C sufficiency reduce lead absorption; treat the anaemia.<br><b>Then:</b> notify public health — an adulterated batch affects far more households than the one in front of you.",
+   "recov": "The spice tested high. Levels fell over four months after it was binned; the child’s schoolwork improved by the following year.",
+   "tip": "Buy spices from a regulated retailer, not loose from an unlabelled sack. Lead in turmeric has caused poisoning clusters on three continents.",
+   "why": {
+    "1": "A nitazene causes immediate respiratory depression.",
+    "2": "Mercury cream causes nephrotic syndrome and tremor.",
+    "4": "Sibutramine raises blood pressure.",
+    "5": "Boric acid causes vomiting and a red rash.",
+    "6": "Methanol causes vision loss.",
+    "7": "Colloidal silver turns the skin grey.",
+    "8": "Kratom is opioid-like."
+   },
+   "art_from": "quill",
+   "mood": "queasy"
+  },
+  "tembi6": {
+   "id": "tembi6",
+   "who": "Tembi",
+   "scene": "Night Market",
+   "file": "Case file 195 · Tembi, giraffe, long neck, longer list of medicines",
+   "note": "Tembi’s herbal slimming capsules had nothing herbal about them.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six weeks of capsules: palpitations, poor sleep, a dry mouth and now chest pain."
+    ],
+    [
+     "Obs",
+     "BP 186/104, up from her usual 125/78. Pulse 112."
+    ],
+    [
+     "Exam",
+     "Anxious, tremulous. No thyroid signs. TSH normal."
+    ],
+    [
+     "Course",
+     "Blood pressure returns to normal within three weeks of stopping the capsules."
+    ],
+    [
+     "Clue",
+     "A withdrawn appetite suppressant, undeclared, in a product labelled as purely herbal."
+    ],
+    [
+     "History",
+     "‘Herbal’ slimming capsules bought online, later found to contain a withdrawn pharmaceutical."
+    ]
+   ],
+   "solver": "the ED and cardiology team",
+   "team": "&#128147; ED and cardiology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Nitazene",
+     "src": "A tablet sold as something else",
+     "toxin": "Ultra-potent opioid"
+    },
+    {
+     "n": 2,
+     "name": "Mercury cream",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 3,
+     "name": "Lead in turmeric",
+     "src": "Spice coloured with lead chromate",
+     "toxin": "Lead"
+    },
+    {
+     "n": 4,
+     "name": "Sibutramine",
+     "src": "A herbal slimming capsule",
+     "toxin": "Undeclared stimulant"
+    },
+    {
+     "n": 5,
+     "name": "Boric acid",
+     "src": "A traditional eye wash",
+     "toxin": "Borate"
+    },
+    {
+     "n": 6,
+     "name": "Methanol",
+     "src": "Counterfeit spirits",
+     "toxin": "Methanol"
+    },
+    {
+     "n": 7,
+     "name": "Colloidal silver",
+     "src": "A wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 8,
+     "name": "Kratom",
+     "src": "A herbal pick-me-up",
+     "toxin": "Opioid-like alkaloids"
+    }
+   ],
+   "ans": 4,
+   "answer": "Sibutramine",
+   "toxin": "Undeclared stimulant",
+   "win": "Sibutramine in an undeclared product. It was withdrawn worldwide in 2010 after a trial showed more heart attacks and strokes, and it remains one of the commonest undeclared adulterants in slimming products.<br><br><b>Pearl:</b> New hypertension or palpitations in someone taking a supplement means asking what is actually in it. The TGA publishes recall notices for exactly these products.",
+   "plan": "<b>First:</b> stop the product and keep it; report to the TGA.<br><b>Then:</b> blood pressure management while it clears, usually over weeks; a beta blocker is reasonable here, unlike in cocaine toxicity.<br><b>Check:</b> ECG, electrolytes, thyroid function and, given the chest pain, troponin.<br><b>Also:</b> ask what else she takes — serotonergic adulterants interact with antidepressants.",
+   "recov": "Capsules stopped, pressure back to 128/80 by week three, chest pain never recurred. The product was later recalled.",
+   "tip": "If a herbal slimming product actually works, something pharmaceutical is usually in it. Check the TGA recall list before buying online.",
+   "why": {
+    "1": "A nitazene causes respiratory depression.",
+    "2": "Mercury cream causes nephrotic syndrome.",
+    "3": "Lead causes anaemia and colic.",
+    "5": "Boric acid causes vomiting and a red rash.",
+    "6": "Methanol causes vision loss.",
+    "7": "Colloidal silver turns the skin grey.",
+    "8": "Kratom is opioid-like and sedating, not hypertensive like this."
+   },
+   "art_from": "tembi",
+   "mood": "agitated"
+  },
+  "layla6": {
+   "id": "layla6",
+   "who": "Layla",
+   "scene": "Night Market",
+   "file": "Case file 196 · Layla, sloth, takes the scenic route",
+   "note": "Layla used the traditional eye wash on her baby, several times a day, for a week.",
+   "clues": [
+    [
+     "Symptoms",
+     "An infant: vomiting and diarrhoea for days, then a striking bright red rash over the whole body."
+    ],
+    [
+     "Exam",
+     "Skin red and starting to peel, worst in the folds. Irritable, then drowsy. Fontanelle sunken."
+    ],
+    [
+     "Bloods",
+     "Metabolic acidosis, raised creatinine, sodium 150."
+    ],
+    [
+     "Course",
+     "The rash desquamates over days, giving the classic appearance."
+    ],
+    [
+     "Clue",
+     "A boiled-lobster rash with gut symptoms and kidney injury in a baby, from a traditional remedy."
+    ],
+    [
+     "History",
+     "A borate-containing eye wash and powder used repeatedly on broken skin and mucous membranes."
+    ]
+   ],
+   "solver": "the paediatric and renal team",
+   "team": "&#129656; Paediatrics and renal’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Nitazene",
+     "src": "A tablet sold as something else",
+     "toxin": "Ultra-potent opioid"
+    },
+    {
+     "n": 2,
+     "name": "Mercury cream",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 3,
+     "name": "Lead in turmeric",
+     "src": "Spice coloured with lead chromate",
+     "toxin": "Lead"
+    },
+    {
+     "n": 4,
+     "name": "Sibutramine",
+     "src": "A herbal slimming capsule",
+     "toxin": "Undeclared stimulant"
+    },
+    {
+     "n": 5,
+     "name": "Boric acid",
+     "src": "A traditional eye wash",
+     "toxin": "Borate"
+    },
+    {
+     "n": 6,
+     "name": "Methanol",
+     "src": "Counterfeit spirits",
+     "toxin": "Methanol"
+    },
+    {
+     "n": 7,
+     "name": "Colloidal silver",
+     "src": "A wellness tonic",
+     "toxin": "Argyria"
+    },
+    {
+     "n": 8,
+     "name": "Kratom",
+     "src": "A herbal pick-me-up",
+     "toxin": "Opioid-like alkaloids"
+    }
+   ],
+   "ans": 5,
+   "answer": "Boric acid",
+   "toxin": "Borate",
+   "win": "Boric acid poisoning. Absorbed through broken skin and mucous membranes, it causes vomiting, diarrhoea, the characteristic boiled-lobster erythroderma with later peeling, and renal failure. Infants are far more susceptible.<br><br><b>Pearl:</b> The blue-green vomit and diarrhoea described in classic reports is from colouring in some products; the red peeling rash is the real signature.",
+   "plan": "<b>First:</b> stop and remove the product; wash the skin.<br><b>Then:</b> fluid resuscitation and electrolyte correction; this is mostly supportive.<br><b>Severe cases:</b> haemodialysis is effective, since boric acid is small, water-soluble and poorly protein-bound — used for severe poisoning or renal failure.<br><b>Avoid:</b> charcoal, which does not bind it.<br><b>Then:</b> ask what else is in the family’s remedy cupboard: borates appear in eye washes, nappy powders and ant baits.",
+   "recov": "Rehydrated, dialysed once for the acidosis and kidney injury. Skin healed over three weeks, kidney function normal at review.",
+   "tip": "Traditional does not mean gentle. Borate eye washes and powders are absorbed through broken skin, and babies take the full dose.",
+   "why": {
+    "1": "A nitazene causes respiratory depression.",
+    "2": "Mercury cream causes nephrotic syndrome over months.",
+    "3": "Lead causes anaemia and colic.",
+    "4": "Sibutramine raises blood pressure.",
+    "6": "Methanol causes vision loss and acidosis.",
+    "7": "Colloidal silver turns the skin slate grey, permanently and slowly.",
+    "8": "Kratom is opioid-like."
+   },
+   "art_from": "layla",
+   "mood": "fever"
   }
  }
 }
