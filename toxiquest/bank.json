@@ -12450,6 +12450,3096 @@
    },
    "art_from": "ama",
    "mood": "agitated"
+  },
+  "kiri4": {
+   "id": "kiri4",
+   "who": "Kiri",
+   "scene": "The Far Paddock",
+   "file": "Case file 152 · Kiri, shark, terrible toothache",
+   "note": "Kiri spilled the concentrate down his leg and kept working.",
+   "clues": [
+    [
+     "Symptoms",
+     "Streaming eyes and nose, drooling, vomiting and loose motions, then wheeze and a tight chest."
+    ],
+    [
+     "Exam",
+     "Pupils pinpoint. Soaking wet with sweat. Muscle twitching at the shoulders. Bubbling crackles throughout both lungs."
+    ],
+    [
+     "Smell",
+     "A strong solvent and garlic smell from her clothing."
+    ],
+    [
+     "Bloods",
+     "Red cell cholinesterase markedly reduced. Normal glucose, mild acidosis."
+    ],
+    [
+     "Pattern",
+     "Wet everywhere at once — tears, saliva, sweat, bronchial secretions — with small pupils and twitching."
+    ],
+    [
+     "History",
+     "Undiluted sheep dip concentrate spilled on the skin, and she kept the overalls on for the rest of the morning."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Organophosphate",
+     "src": "Sheep dip concentrate",
+     "toxin": "Cholinesterase inhibition"
+    },
+    {
+     "n": 2,
+     "name": "Paraquat",
+     "src": "Decanted into a drink bottle",
+     "toxin": "Oxidative lung injury"
+    },
+    {
+     "n": 3,
+     "name": "Anhydrous ammonia",
+     "src": "A leaking fertiliser tank",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 4,
+     "name": "Nitrogen dioxide",
+     "src": "A freshly filled silo",
+     "toxin": "Silo filler’s disease"
+    },
+    {
+     "n": 5,
+     "name": "Hydrogen sulfide",
+     "src": "An effluent pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 6,
+     "name": "Strychnine",
+     "src": "An old bait tin",
+     "toxin": "Glycine antagonist"
+    },
+    {
+     "n": 7,
+     "name": "1080",
+     "src": "Sodium fluoroacetate bait",
+     "toxin": "Citrate cycle block"
+    },
+    {
+     "n": 8,
+     "name": "Carbon dioxide",
+     "src": "A grain silo",
+     "toxin": "Simple asphyxiant"
+    }
+   ],
+   "ans": 1,
+   "answer": "Organophosphate",
+   "toxin": "Cholinesterase inhibition",
+   "win": "Organophosphate poisoning. Blocking acetylcholinesterase leaves acetylcholine everywhere: muscarinic effects (the wet ones), nicotinic effects (twitching, weakness) and central effects (confusion, seizures, coma).<br><br><b>Pearl:</b> The killer is bronchial secretion, not the pupils. Atropine is titrated to a dry chest and a workable blood pressure, not to pupil size, and the doses needed are far larger than anything else in medicine.",
+   "plan": "<b>First:</b> staff in gloves and aprons; strip and bag the clothing and wash the skin. Rescuers have been poisoned by the patient.<br><b>Atropine:</b> boluses doubled every few minutes until the chest is dry and the heart rate and pressure are adequate, then an infusion. Grams, not milligrams, may be needed.<br><b>Pralidoxime:</b> reactivates the enzyme before it ‘ages’; give early, on poisons centre advice.<br><b>Also:</b> benzodiazepines for seizures, early intubation, and watch for the intermediate syndrome of weakness at 24 to 96 hours.",
+   "recov": "Decontaminated, 48 mg of atropine over the first six hours, ventilated for four days. Developed neck weakness on day 3 as predicted. Home in a fortnight.",
+   "tip": "Concentrate on skin is absorbed for as long as it sits there. Wash it off and change out of the clothes, even if you feel fine.",
+   "why": {
+    "2": "Paraquat burns the mouth and destroys the lungs over days; it does not cause pinpoint pupils and drooling.",
+    "3": "Ammonia burns the airway on contact.",
+    "4": "Nitrogen dioxide causes delayed lung oedema hours later, with a dry start.",
+    "5": "Hydrogen sulfide drops people in seconds.",
+    "6": "Strychnine causes violent spasms with a clear mind and no secretions.",
+    "7": "1080 causes vomiting, seizures and arrhythmia, without the wet picture.",
+    "8": "Carbon dioxide asphyxiates without secretions or small pupils."
+   },
+   "art_from": "kiri",
+   "mood": "sweaty"
+  },
+  "mira4": {
+   "id": "mira4",
+   "who": "Mira",
+   "scene": "The Far Paddock",
+   "file": "Case file 153 · Mira, chameleon, blends in, spots everything",
+   "note": "Mira took one mouthful from the wrong bottle and spat it straight out. It was already too late.",
+   "clues": [
+    [
+     "Symptoms",
+     "Immediate burning in the mouth, then over two days an ulcerated mouth and tongue, and difficulty swallowing."
+    ],
+    [
+     "Day 4",
+     "Breathless at rest, cough, falling saturations despite oxygen."
+    ],
+    [
+     "Bloods",
+     "Creatinine climbing from day 2. Liver enzymes mildly raised."
+    ],
+    [
+     "Imaging",
+     "Chest X-ray initially clear, then progressive diffuse shadowing through the first week."
+    ],
+    [
+     "Clue",
+     "Oxygen makes it worse, not better: the toxin kills lung cells by generating free radicals, and oxygen fuels that."
+    ],
+    [
+     "History",
+     "A blue-green liquid decanted into a soft drink bottle in the shed."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Organophosphate",
+     "src": "Sheep dip concentrate",
+     "toxin": "Cholinesterase inhibition"
+    },
+    {
+     "n": 2,
+     "name": "Paraquat",
+     "src": "Decanted into a drink bottle",
+     "toxin": "Oxidative lung injury"
+    },
+    {
+     "n": 3,
+     "name": "Anhydrous ammonia",
+     "src": "A leaking fertiliser tank",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 4,
+     "name": "Nitrogen dioxide",
+     "src": "A freshly filled silo",
+     "toxin": "Silo filler’s disease"
+    },
+    {
+     "n": 5,
+     "name": "Hydrogen sulfide",
+     "src": "An effluent pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 6,
+     "name": "Strychnine",
+     "src": "An old bait tin",
+     "toxin": "Glycine antagonist"
+    },
+    {
+     "n": 7,
+     "name": "1080",
+     "src": "Sodium fluoroacetate bait",
+     "toxin": "Citrate cycle block"
+    },
+    {
+     "n": 8,
+     "name": "Carbon dioxide",
+     "src": "A grain silo",
+     "toxin": "Simple asphyxiant"
+    }
+   ],
+   "ans": 2,
+   "answer": "Paraquat",
+   "toxin": "Oxidative lung injury",
+   "win": "Paraquat poisoning. It concentrates in the lung and drives free radical injury, producing progressive fibrosis over days to weeks. Even small ingestions can be fatal, and there is no antidote.<br><br><b>Pearl:</b> Oxygen is withheld unless saturations are dangerously low, because supplemental oxygen accelerates the lung injury. It is one of the very few poisonings where that is true.",
+   "plan": "<b>Decontamination:</b> activated charcoal or Fuller’s earth if very early.<br><b>Oxygen:</b> withheld or minimised, aiming for the lowest saturation that is tolerable — the opposite of usual practice.<br><b>Also:</b> fluids and renal support; immunosuppression with cyclophosphamide and steroids has been tried with limited evidence.<br><b>Honesty:</b> a significant ingestion is usually fatal, and early frank conversation with the family is part of the care.",
+   "recov": "Supportive care with deliberately low oxygen. Lung function deteriorated through week two. She survived, unusually, with permanent exercise limitation.",
+   "tip": "Never decant a chemical into a drink bottle. It is the single commonest way agricultural poisons are swallowed.",
+   "why": {
+    "1": "Organophosphate makes everything wet and the pupils pinpoint.",
+    "3": "Ammonia burns immediately and then improves, rather than worsening for a week.",
+    "4": "Nitrogen dioxide causes lung oedema at 4 to 24 hours, not progressive fibrosis with kidney injury.",
+    "5": "Hydrogen sulfide causes immediate collapse.",
+    "6": "Strychnine causes spasms within the hour.",
+    "7": "1080 causes vomiting, seizures and arrhythmia within hours.",
+    "8": "Carbon dioxide asphyxiates at the scene."
+   },
+   "art_from": "mira",
+   "mood": "pain"
+  },
+  "echo5": {
+   "id": "echo5",
+   "who": "Echo",
+   "scene": "The Far Paddock",
+   "file": "Case file 154 · Echo, parrot and berry enthusiast",
+   "note": "Echo felt fine when they pulled him out of the silo. Six hours later he was drowning on dry land.",
+   "clues": [
+    [
+     "Symptoms",
+     "A cough and mild eye irritation while working, then feeling well again. Six hours later: severe breathlessness and a frothy cough."
+    ],
+    [
+     "Exam",
+     "Crackles throughout. Saturation 84% on room air. No fever at first, then a fever on day 2."
+    ],
+    [
+     "Imaging",
+     "Chest X-ray clear at presentation; at 8 hours, widespread fluffy shadowing."
+    ],
+    [
+     "Course",
+     "Improves over a week, then relapses with fever and breathlessness at three weeks."
+    ],
+    [
+     "Clue",
+     "A symptom-free window of hours, then pulmonary oedema, then a late relapse: the signature of a poorly soluble irritant gas."
+    ],
+    [
+     "History",
+     "She climbed into a silo filled with fresh green corn four days earlier. There was a faint brownish haze above the grain."
+    ]
+   ],
+   "solver": "the ICU and respiratory team",
+   "team": "&#129729; ICU and respiratory’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Organophosphate",
+     "src": "Sheep dip concentrate",
+     "toxin": "Cholinesterase inhibition"
+    },
+    {
+     "n": 2,
+     "name": "Paraquat",
+     "src": "Decanted into a drink bottle",
+     "toxin": "Oxidative lung injury"
+    },
+    {
+     "n": 3,
+     "name": "Anhydrous ammonia",
+     "src": "A leaking fertiliser tank",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 4,
+     "name": "Nitrogen dioxide",
+     "src": "A freshly filled silo",
+     "toxin": "Silo filler’s disease"
+    },
+    {
+     "n": 5,
+     "name": "Hydrogen sulfide",
+     "src": "An effluent pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 6,
+     "name": "Strychnine",
+     "src": "An old bait tin",
+     "toxin": "Glycine antagonist"
+    },
+    {
+     "n": 7,
+     "name": "1080",
+     "src": "Sodium fluoroacetate bait",
+     "toxin": "Citrate cycle block"
+    },
+    {
+     "n": 8,
+     "name": "Carbon dioxide",
+     "src": "A grain silo",
+     "toxin": "Simple asphyxiant"
+    }
+   ],
+   "ans": 4,
+   "answer": "Nitrogen dioxide",
+   "toxin": "Silo filler’s disease",
+   "win": "Silo filler’s disease. Fermenting silage releases nitrogen dioxide, a poorly soluble gas that passes the upper airway with little warning and injures the alveoli hours later. The late relapse is bronchiolitis obliterans.<br><br><b>Pearl:</b> Soluble gases (ammonia, chlorine) hurt immediately and loudly. Poorly soluble gases (nitrogen dioxide, phosgene) give you a quiet few hours, which is why people are sent home.",
+   "plan": "<b>Observe:</b> anyone exposed needs 24 to 48 hours of observation even if well, because the X-ray and the symptoms lag.<br><b>Treatment:</b> oxygen, non-invasive or invasive ventilation for the oedema, and corticosteroids, which are used both acutely and to prevent the late bronchiolitis obliterans.<br><b>Follow-up:</b> review at 2 to 6 weeks specifically for the relapse, with lung function testing.<br><b>Prevention:</b> stay out of a silo for two weeks after filling, and ventilate before entry.",
+   "recov": "Ventilated for five days, home on steroids, then readmitted at three weeks as predicted. Lung function back to near normal at six months.",
+   "tip": "The danger is highest in the first days after filling. A brownish haze above the grain means get out and stay out.",
+   "why": {
+    "1": "Organophosphate makes everything wet, with pinpoint pupils.",
+    "2": "Paraquat burns the mouth and worsens relentlessly, with kidney injury.",
+    "3": "Close! Ammonia also injures the lung, but it is highly soluble: it burns the eyes, nose and throat immediately rather than after six quiet hours.",
+    "5": "Hydrogen sulfide causes immediate collapse.",
+    "6": "Strychnine causes spasms.",
+    "7": "1080 causes seizures and arrhythmia within hours.",
+    "8": "Carbon dioxide asphyxiates at the scene, with no delayed oedema."
+   },
+   "art_from": "echo",
+   "mood": "sweaty"
+  },
+  "sunny4": {
+   "id": "sunny4",
+   "who": "Sunny",
+   "scene": "The Far Paddock",
+   "file": "Case file 155 · Sunny, sun bear, sweet tooth, fond of a nap",
+   "note": "Sunny found an unlabelled tin in the old shed and thought it was bicarbonate.",
+   "clues": [
+    [
+     "Symptoms",
+     "Twenty minutes after swallowing: a stiff jaw, then violent whole-body spasms triggered by noise and touch."
+    ],
+    [
+     "Exam",
+     "Back arched, limbs rigid, face fixed in a grimace. Fully conscious and terrified throughout every spasm."
+    ],
+    [
+     "Obs",
+     "Temperature 39.8 from muscle activity. Pulse 150. Saturation falling during spasms."
+    ],
+    [
+     "Bloods",
+     "CK 18,000 and climbing. pH 6.94. Potassium 6.1."
+    ],
+    [
+     "Clue",
+     "Generalised spasms with a completely clear mind, set off by stimulation: this is spinal, not cerebral."
+    ],
+    [
+     "History",
+     "An old rodent bait tin from a farm shed, with a faded label."
+    ]
+   ],
+   "solver": "the ICU team",
+   "team": "&#128137; ICU’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Organophosphate",
+     "src": "Sheep dip concentrate",
+     "toxin": "Cholinesterase inhibition"
+    },
+    {
+     "n": 2,
+     "name": "Paraquat",
+     "src": "Decanted into a drink bottle",
+     "toxin": "Oxidative lung injury"
+    },
+    {
+     "n": 3,
+     "name": "Anhydrous ammonia",
+     "src": "A leaking fertiliser tank",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 4,
+     "name": "Nitrogen dioxide",
+     "src": "A freshly filled silo",
+     "toxin": "Silo filler’s disease"
+    },
+    {
+     "n": 5,
+     "name": "Hydrogen sulfide",
+     "src": "An effluent pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 6,
+     "name": "Strychnine",
+     "src": "An old bait tin",
+     "toxin": "Glycine antagonist"
+    },
+    {
+     "n": 7,
+     "name": "1080",
+     "src": "Sodium fluoroacetate bait",
+     "toxin": "Citrate cycle block"
+    },
+    {
+     "n": 8,
+     "name": "Carbon dioxide",
+     "src": "A grain silo",
+     "toxin": "Simple asphyxiant"
+    }
+   ],
+   "ans": 6,
+   "answer": "Strychnine",
+   "toxin": "Glycine antagonist",
+   "win": "Strychnine poisoning. It blocks glycine, the main inhibitory transmitter in the spinal cord, so every sensory input produces a maximal motor response while consciousness is untouched. Tetanus looks similar but builds over days, not minutes.<br><br><b>Pearl:</b> The patient is awake for all of it. Sedation is a kindness as well as a treatment.",
+   "plan": "<b>First:</b> a dark, quiet room, minimal handling. Light and noise trigger spasms.<br><b>Then:</b> generous benzodiazepines, and early intubation with a non-depolarising neuromuscular blocker for severe spasms: paralysis is what stops the muscle destroying the kidneys.<br><b>Also:</b> aggressive fluids for rhabdomyolysis, active cooling, correction of the acidosis and potassium.<br><b>Avoid:</b> suxamethonium with a potassium of 6.1.<br><b>Outcome:</b> it clears within 24 to 48 hours, so survival means supporting through it.",
+   "recov": "Intubated and paralysed for 20 hours in a darkened room. CK peaked at 54,000; kidneys held with fluids. Extubated day 2, home day 7.",
+   "tip": "Unlabelled tins in old sheds are not for tasting. Strychnine baits predate modern rules and still sit on properties.",
+   "why": {
+    "1": "Organophosphate makes everything wet, with pinpoint pupils.",
+    "2": "Paraquat burns the mouth and attacks the lungs over days.",
+    "3": "Ammonia burns on contact.",
+    "4": "Nitrogen dioxide causes delayed lung oedema.",
+    "5": "Hydrogen sulfide causes immediate collapse, not sustained spasms.",
+    "7": "Close! 1080 also causes seizures, but they are true seizures with loss of consciousness, and the heart is the main target.",
+    "8": "Carbon dioxide asphyxiates."
+   },
+   "art_from": "sunny",
+   "mood": "agitated"
+  },
+  "ziggy4": {
+   "id": "ziggy4",
+   "who": "Ziggy",
+   "scene": "The Far Paddock",
+   "file": "Case file 156 · Ziggy, zebra (secretly a unicorn), barefoot wader",
+   "note": "Ziggy picked up a dog bait on the track and the dog got none of it.",
+   "clues": [
+    [
+     "Symptoms",
+     "Nothing for two hours, then vomiting, agitation, and a seizure. Between seizures, confused and breathing hard."
+    ],
+    [
+     "Exam",
+     "Post-ictal. Heart racing and irregular. No focal signs. Temperature normal."
+    ],
+    [
+     "ECG",
+     "Ventricular ectopy progressing to runs of ventricular tachycardia."
+    ],
+    [
+     "Bloods",
+     "Calcium 1.6 (low). Potassium 2.9. pH 7.05 with a high lactate. Glucose 12."
+    ],
+    [
+     "Clue",
+     "Seizures plus ventricular arrhythmia plus a LOW calcium, hours after exposure, in dog-baiting country."
+    ],
+    [
+     "History",
+     "A dried meat bait found on a track where wild dog control had been signposted."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Organophosphate",
+     "src": "Sheep dip concentrate",
+     "toxin": "Cholinesterase inhibition"
+    },
+    {
+     "n": 2,
+     "name": "Paraquat",
+     "src": "Decanted into a drink bottle",
+     "toxin": "Oxidative lung injury"
+    },
+    {
+     "n": 3,
+     "name": "Anhydrous ammonia",
+     "src": "A leaking fertiliser tank",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 4,
+     "name": "Nitrogen dioxide",
+     "src": "A freshly filled silo",
+     "toxin": "Silo filler’s disease"
+    },
+    {
+     "n": 5,
+     "name": "Hydrogen sulfide",
+     "src": "An effluent pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 6,
+     "name": "Strychnine",
+     "src": "An old bait tin",
+     "toxin": "Glycine antagonist"
+    },
+    {
+     "n": 7,
+     "name": "1080",
+     "src": "Sodium fluoroacetate bait",
+     "toxin": "Citrate cycle block"
+    },
+    {
+     "n": 8,
+     "name": "Carbon dioxide",
+     "src": "A grain silo",
+     "toxin": "Simple asphyxiant"
+    }
+   ],
+   "ans": 7,
+   "answer": "1080",
+   "toxin": "Citrate cycle block",
+   "win": "Sodium fluoroacetate (1080) poisoning. It is converted to fluorocitrate, which blocks aconitase and stops the citric acid cycle, so cells cannot make energy. Citrate accumulates and binds calcium, which is why the calcium falls and the heart becomes irritable.<br><br><b>Pearl:</b> The delay of 30 minutes to several hours is characteristic, and it is why a well-looking patient after a known exposure is still admitted.",
+   "plan": "<b>Antidote:</b> none proven. Case reports describe ethanol and glycerol monoacetate; discuss with the poisons centre.<br><b>Treatment:</b> this is organ support. Benzodiazepines for seizures, IV calcium for the hypocalcaemia and the arrhythmia, magnesium and potassium correction, and continuous cardiac monitoring.<br><b>Also:</b> charcoal if early, generous fluids, and bicarbonate for severe acidosis. Deterioration can be abrupt, so observe for at least 24 hours.",
+   "recov": "Three days in ICU with repeated calcium and magnesium. Arrhythmia settled by hour 30. No lasting damage, which is not the usual outcome.",
+   "tip": "1080 baiting areas are signposted for a reason. Keep dogs leashed and children away, and treat any swallowed bait as an emergency even if nothing happens for hours.",
+   "why": {
+    "1": "Organophosphate makes everything wet, with pinpoint pupils.",
+    "2": "Paraquat destroys the lungs over days.",
+    "3": "Ammonia burns on contact.",
+    "4": "Nitrogen dioxide causes delayed lung oedema, not arrhythmia.",
+    "5": "Hydrogen sulfide drops people in seconds.",
+    "6": "Strychnine causes spasms with a CLEAR mind; he lost consciousness and has a low calcium.",
+    "8": "Carbon dioxide asphyxiates at the scene."
+   },
+   "art_from": "ziggy",
+   "mood": "confused"
+  },
+  "tess4": {
+   "id": "tess4",
+   "who": "Tess",
+   "scene": "Ward Round",
+   "file": "Case file 157 · Tess, tortoise, 104, sharper than you",
+   "note": "Tess felt sick and slow, and everything looked faintly yellow.",
+   "clues": [
+    [
+     "Symptoms",
+     "A week of nausea, no appetite and weariness. Then confusion, and colours looking washed with yellow."
+    ],
+    [
+     "Exam",
+     "Pulse 44 and irregular. Alert but muddled. No focal signs."
+    ],
+    [
+     "ECG",
+     "Slow atrial fibrillation with a down-sloping ST segment: the reverse tick."
+    ],
+    [
+     "Bloods",
+     "Potassium 5.9. Creatinine doubled from her baseline. Level well above range."
+    ],
+    [
+     "Clue",
+     "Visual colour change, a slow irregular pulse, a high potassium and failing kidneys on a long-standing medicine."
+    ],
+    [
+     "History",
+     "The same dose for nine years. Her kidneys declined over the last month and nobody rechecked the level."
+    ]
+   ],
+   "solver": "the cardiology and toxicology team",
+   "team": "&#128147; Cardiology and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Digoxin",
+     "src": "A dose unchanged as the kidneys failed",
+     "toxin": "Cardiac glycoside"
+    },
+    {
+     "n": 2,
+     "name": "Phenytoin",
+     "src": "A loading dose given fast",
+     "toxin": "Sodium channel blockade"
+    },
+    {
+     "n": 3,
+     "name": "Clozapine",
+     "src": "Restarted at the old dose",
+     "toxin": "Agranulocytosis and more"
+    },
+    {
+     "n": 4,
+     "name": "Theophylline",
+     "src": "An interacting antibiotic",
+     "toxin": "Methylxanthine"
+    },
+    {
+     "n": 5,
+     "name": "Colchicine",
+     "src": "Taken as the old label said",
+     "toxin": "Mitotic arrest"
+    },
+    {
+     "n": 6,
+     "name": "Insulin",
+     "src": "Given with the meal missed",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 7,
+     "name": "Amiodarone",
+     "src": "Two years of it",
+     "toxin": "Iodine load"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 1,
+   "answer": "Digoxin",
+   "toxin": "Cardiac glycoside",
+   "win": "Chronic digoxin toxicity. The dose never changed; the patient did. Falling renal function, dehydration or a new interacting drug tips a stable dose into toxicity, often over weeks.<br><br><b>Pearl:</b> In ACUTE poisoning the potassium rises and predicts death. In CHRONIC toxicity the potassium is often normal or low, and the picture is vaguer: nausea, confusion and a slow pulse in an older person.",
+   "plan": "<b>Antidote:</b> digoxin-specific antibody fragments (Fab) for life-threatening arrhythmia, a potassium above 5.5 in acute poisoning, or significant chronic toxicity. They work within an hour.<br><b>Potassium:</b> treat a high potassium, but AVOID calcium in digoxin toxicity if it can be avoided: the ‘stone heart’ concern is debated, so get advice.<br><b>Also:</b> atropine or pacing for symptomatic bradycardia, correct magnesium, stop the digoxin, and recheck renal function.<br><b>Note:</b> levels become uninterpretable after Fab is given.",
+   "recov": "Two vials of Fab. Pulse back to 70 within the hour, confusion cleared overnight. Discharged on a lower dose with a plan to recheck when her kidneys change.",
+   "tip": "Any medicine cleared by the kidneys needs rechecking when the kidneys change: a dehydrating illness, a new diuretic, or a hot week.",
+   "why": {
+    "2": "Phenytoin causes unsteadiness and nystagmus, not a yellow tinge and bradycardia.",
+    "3": "Clozapine causes fever, drooling and a dangerous drop in white cells.",
+    "4": "Theophylline causes vomiting, tremor and a fast heart, with a low potassium.",
+    "5": "Colchicine causes profuse diarrhoea then bone marrow failure.",
+    "6": "Insulin causes hypoglycaemia; her sugar is normal.",
+    "7": "Amiodarone causes thyroid, lung and liver problems over months.",
+    "8": "Magnesium causes weakness and absent reflexes."
+   },
+   "art_from": "tess",
+   "mood": "queasy"
+  },
+  "riff5": {
+   "id": "riff5",
+   "who": "Riff",
+   "scene": "Ward Round",
+   "file": "Case file 158 · Riff, a heart with headphones, keeps perfect time, usually",
+   "note": "Riff got his loading dose in twenty minutes, and the monitor did not like it.",
+   "clues": [
+    [
+     "Symptoms",
+     "Partway through the infusion: flushing, then light-headedness, then unresponsive."
+    ],
+    [
+     "Obs",
+     "BP 68/32. Pulse 38. The infusion is still running."
+    ],
+    [
+     "ECG",
+     "Widening QRS with bradycardia."
+    ],
+    [
+     "Exam",
+     "The infusion site is painful, swollen and blue-tinged below the cannula."
+    ],
+    [
+     "Clue",
+     "Hypotension and bradycardia tied to the RATE of the infusion, plus a discoloured limb below the drip."
+    ],
+    [
+     "History",
+     "A loading dose for seizures, run in at well above 50 mg a minute through a small hand cannula."
+    ]
+   ],
+   "solver": "the ED and neurology team",
+   "team": "&#128657; ED and neurology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Digoxin",
+     "src": "A dose unchanged as the kidneys failed",
+     "toxin": "Cardiac glycoside"
+    },
+    {
+     "n": 2,
+     "name": "Phenytoin",
+     "src": "A loading dose given fast",
+     "toxin": "Sodium channel blockade"
+    },
+    {
+     "n": 3,
+     "name": "Clozapine",
+     "src": "Restarted at the old dose",
+     "toxin": "Agranulocytosis and more"
+    },
+    {
+     "n": 4,
+     "name": "Theophylline",
+     "src": "An interacting antibiotic",
+     "toxin": "Methylxanthine"
+    },
+    {
+     "n": 5,
+     "name": "Colchicine",
+     "src": "Taken as the old label said",
+     "toxin": "Mitotic arrest"
+    },
+    {
+     "n": 6,
+     "name": "Insulin",
+     "src": "Given with the meal missed",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 7,
+     "name": "Amiodarone",
+     "src": "Two years of it",
+     "toxin": "Iodine load"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 2,
+   "answer": "Phenytoin",
+   "toxin": "Sodium channel blockade",
+   "win": "Phenytoin infusion toxicity. The propylene glycol diluent, and the rate, cause hypotension, bradycardia and arrhythmia; the high pH causes the painful blue limb of purple glove syndrome.<br><br><b>Pearl:</b> Phenytoin goes in at no more than 50 mg a minute (and slower in older people), with cardiac monitoring. Fosphenytoin can be given faster and hurts less.",
+   "plan": "<b>First:</b> STOP the infusion. Most of it resolves on stopping.<br><b>Then:</b> fluids and, if needed, vasopressors; atropine for bradycardia; and sodium bicarbonate for a widening QRS, as for any sodium channel blockade.<br><b>The limb:</b> elevate and observe; purple glove syndrome occasionally progresses to ischaemia and needs surgical review.<br><b>Then:</b> restart at a proper rate through a large vein, or switch to fosphenytoin or another agent.",
+   "recov": "Infusion stopped, pressure back within fifteen minutes. The hand stayed swollen and sore for a fortnight and recovered fully.",
+   "tip": "Fast is not better. The loading rate for phenytoin exists precisely because the drug stops hearts when it is rushed.",
+   "why": {
+    "1": "Digoxin causes a slow pulse over days, with yellow vision.",
+    "3": "Clozapine causes fever and a low white count.",
+    "4": "Theophylline causes a fast heart, not a slow one.",
+    "5": "Colchicine causes diarrhoea then marrow failure.",
+    "6": "Insulin causes hypoglycaemia.",
+    "7": "Amiodarone acts over months.",
+    "8": "Close! Magnesium also drops the pressure during an infusion, but it causes flaccid weakness with ABSENT reflexes, and no blue limb."
+   },
+   "art_from": "riff",
+   "mood": "sleepy"
+  },
+  "lumo6": {
+   "id": "lumo6",
+   "who": "Lumo",
+   "scene": "Ward Round",
+   "file": "Case file 159 · Lumo, see-through jellyfish, honest about everything except her pain",
+   "note": "Lumo came back to her tablets after a fortnight away, at the dose she left on.",
+   "clues": [
+    [
+     "Symptoms",
+     "Three days after restarting: fever, drooling, a racing heart and a feeling of impending doom."
+    ],
+    [
+     "Exam",
+     "Temperature 38.9. Pulse 128. Drooling heavily. Mild rigidity."
+    ],
+    [
+     "Bloods",
+     "Neutrophils 0.4 (very low). CRP 90. Troponin raised. ECG shows widespread ST changes."
+    ],
+    [
+     "Clue",
+     "Fever with a very low neutrophil count AND a raised troponin, days after restarting a medicine at the old dose."
+    ],
+    [
+     "Course",
+     "The fortnight off meant tolerance was lost, and the restart ignored it."
+    ],
+    [
+     "History",
+     "She was away, missed her supply for two weeks, then restarted where she left off."
+    ]
+   ],
+   "solver": "the psychiatry and medical team",
+   "team": "&#129504; Psychiatry and medicine’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Digoxin",
+     "src": "A dose unchanged as the kidneys failed",
+     "toxin": "Cardiac glycoside"
+    },
+    {
+     "n": 2,
+     "name": "Phenytoin",
+     "src": "A loading dose given fast",
+     "toxin": "Sodium channel blockade"
+    },
+    {
+     "n": 3,
+     "name": "Clozapine",
+     "src": "Restarted at the old dose",
+     "toxin": "Agranulocytosis and more"
+    },
+    {
+     "n": 4,
+     "name": "Theophylline",
+     "src": "An interacting antibiotic",
+     "toxin": "Methylxanthine"
+    },
+    {
+     "n": 5,
+     "name": "Colchicine",
+     "src": "Taken as the old label said",
+     "toxin": "Mitotic arrest"
+    },
+    {
+     "n": 6,
+     "name": "Insulin",
+     "src": "Given with the meal missed",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 7,
+     "name": "Amiodarone",
+     "src": "Two years of it",
+     "toxin": "Iodine load"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 3,
+   "answer": "Clozapine",
+   "toxin": "Agranulocytosis and more",
+   "win": "Clozapine toxicity after a break in treatment. Tolerance is lost after about 48 hours off, so restarting at the previous dose risks sedation, seizures, myocarditis and collapse. Here it brought both agranulocytosis and myocarditis.<br><br><b>Pearl:</b> Clozapine myocarditis peaks in weeks 2 to 4 of treatment or of a restart. Fever, tachycardia and a raised troponin in that window is myocarditis until proven otherwise.",
+   "plan": "<b>Stop</b> the clozapine and admit.<br><b>Agranulocytosis:</b> reverse barrier nursing, cultures, broad-spectrum antibiotics for any fever, and haematology advice about G-CSF. Never rechallenge after true agranulocytosis.<br><b>Myocarditis:</b> echocardiogram, troponin and CRP trends, cardiology review.<br><b>Then:</b> re-titrate from the start if it is ever restarted, and remind everyone that a two-day gap means starting again.",
+   "recov": "Nine days in hospital, G-CSF for the count, and the clozapine stopped for good. Her heart function returned to normal by three months.",
+   "tip": "Never restart clozapine at the old dose after more than a couple of days off. Missed doses over a holiday are the classic setup.",
+   "why": {
+    "1": "Digoxin causes a slow pulse and yellow vision.",
+    "2": "Phenytoin causes unsteadiness and nystagmus.",
+    "4": "Theophylline causes vomiting and tremor with a normal white count.",
+    "5": "Colchicine causes diarrhoea first, then the marrow fails days later.",
+    "6": "Insulin causes hypoglycaemia.",
+    "7": "Amiodarone acts over months.",
+    "8": "Magnesium causes weakness, not fever."
+   },
+   "art_from": "lumo",
+   "mood": "fever"
+  },
+  "cipher5": {
+   "id": "cipher5",
+   "who": "Cipher",
+   "scene": "Ward Round",
+   "file": "Case file 160 · Cipher, crossword cat, keen on fish",
+   "note": "Cipher’s chest was better. Everything else was not.",
+   "clues": [
+    [
+     "Symptoms",
+     "Two days after a new antibiotic: repeated vomiting, shaking, palpitations and anxiety."
+    ],
+    [
+     "Exam",
+     "Tremulous, flushed, agitated. No rigidity, no clonus."
+    ],
+    [
+     "Obs",
+     "Pulse 148 in atrial fibrillation. BP 102/48 with a wide pulse pressure. Temperature normal."
+    ],
+    [
+     "Bloods",
+     "Potassium 2.6. Glucose 13. Lactate 4.8. Mild metabolic acidosis."
+    ],
+    [
+     "Clue",
+     "Vomiting, tremor, a fast arrhythmia and a LOW potassium, starting after an enzyme-inhibiting antibiotic was added."
+    ],
+    [
+     "History",
+     "Long-standing tablets for his chest, plus clarithromycin started for a chest infection two days ago."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Digoxin",
+     "src": "A dose unchanged as the kidneys failed",
+     "toxin": "Cardiac glycoside"
+    },
+    {
+     "n": 2,
+     "name": "Phenytoin",
+     "src": "A loading dose given fast",
+     "toxin": "Sodium channel blockade"
+    },
+    {
+     "n": 3,
+     "name": "Clozapine",
+     "src": "Restarted at the old dose",
+     "toxin": "Agranulocytosis and more"
+    },
+    {
+     "n": 4,
+     "name": "Theophylline",
+     "src": "An interacting antibiotic",
+     "toxin": "Methylxanthine"
+    },
+    {
+     "n": 5,
+     "name": "Colchicine",
+     "src": "Taken as the old label said",
+     "toxin": "Mitotic arrest"
+    },
+    {
+     "n": 6,
+     "name": "Insulin",
+     "src": "Given with the meal missed",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 7,
+     "name": "Amiodarone",
+     "src": "Two years of it",
+     "toxin": "Iodine load"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 4,
+   "answer": "Theophylline",
+   "toxin": "Methylxanthine",
+   "win": "Theophylline toxicity from a drug interaction. Macrolides, ciprofloxacin and several antifungals inhibit its metabolism, so a stable dose becomes a toxic one within days.<br><br><b>Pearl:</b> Theophylline drives potassium into cells. The potassium of 2.6 is a shift, not a deficit, and it rebounds high if you replace it as though the body were truly depleted.",
+   "plan": "<b>Stop</b> the theophylline and the interacting drug.<br><b>Potassium:</b> replace carefully with cardiac monitoring, expecting a rebound.<br><b>Rhythm and tremor:</b> a short-acting beta blocker such as esmolol, on toxicology advice, treats the tachyarrhythmia, the wide pulse pressure and the tremor together.<br><b>Also:</b> ondansetron for vomiting, repeated-dose charcoal if tolerated, and haemodialysis for seizures, refractory arrhythmia or a very high level, particularly in chronic toxicity.",
+   "recov": "Esmolol and careful potassium replacement; back in sinus rhythm by hour 6, potassium rebounded to 5.0 overnight as expected. Theophylline stopped for good.",
+   "tip": "Ask what else you are taking before any new antibiotic. Clarithromycin interacts with a long list, and theophylline has almost no margin.",
+   "why": {
+    "1": "Digoxin slows the heart.",
+    "2": "Phenytoin causes unsteadiness and nystagmus.",
+    "3": "Clozapine causes fever and a low white count.",
+    "5": "Colchicine causes profuse diarrhoea then marrow failure.",
+    "6": "Insulin causes hypoglycaemia; his sugar is 13.",
+    "7": "Amiodarone acts over months.",
+    "8": "Magnesium causes weakness and absent reflexes."
+   },
+   "art_from": "cipher",
+   "mood": "agitated"
+  },
+  "ines5": {
+   "id": "ines5",
+   "who": "Inês",
+   "scene": "Ward Round",
+   "file": "Case file 161 · Inês, manatee, calm, unhurried, adventurous cook",
+   "note": "Inês followed the old label on the bottle. The label was from another era.",
+   "clues": [
+    [
+     "Symptoms",
+     "Hour 6: vomiting and torrential watery diarrhoea. Day 2: she feels better, which is the dangerous part."
+    ],
+    [
+     "Day 3",
+     "Breathless, bruising, confused. Hair coming out in handfuls by day 10."
+    ],
+    [
+     "Bloods",
+     "Day 1 white cells high; by day 3 neutrophils 0.2, platelets 14, lactate 7, creatinine rising."
+    ],
+    [
+     "Clue",
+     "Severe gut symptoms, a deceptive quiet day, then multi-organ failure with bone marrow collapse and later hair loss."
+    ],
+    [
+     "Tests",
+     "No level is available in time to help: this is a clinical diagnosis."
+    ],
+    [
+     "History",
+     "An old bottle whose label said to keep taking it hourly until the pain or the diarrhoea stopped."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Digoxin",
+     "src": "A dose unchanged as the kidneys failed",
+     "toxin": "Cardiac glycoside"
+    },
+    {
+     "n": 2,
+     "name": "Phenytoin",
+     "src": "A loading dose given fast",
+     "toxin": "Sodium channel blockade"
+    },
+    {
+     "n": 3,
+     "name": "Clozapine",
+     "src": "Restarted at the old dose",
+     "toxin": "Agranulocytosis and more"
+    },
+    {
+     "n": 4,
+     "name": "Theophylline",
+     "src": "An interacting antibiotic",
+     "toxin": "Methylxanthine"
+    },
+    {
+     "n": 5,
+     "name": "Colchicine",
+     "src": "Taken as the old label said",
+     "toxin": "Mitotic arrest"
+    },
+    {
+     "n": 6,
+     "name": "Insulin",
+     "src": "Given with the meal missed",
+     "toxin": "Hypoglycaemia"
+    },
+    {
+     "n": 7,
+     "name": "Amiodarone",
+     "src": "Two years of it",
+     "toxin": "Iodine load"
+    },
+    {
+     "n": 8,
+     "name": "Magnesium",
+     "src": "An infusion run on",
+     "toxin": "Neuromuscular blockade"
+    }
+   ],
+   "ans": 5,
+   "answer": "Colchicine",
+   "toxin": "Mitotic arrest",
+   "win": "Colchicine poisoning. It stops cell division, so the fastest-dividing tissues fail first: gut, then bone marrow, then hair. Older labels really did advise dosing to toxicity; modern dosing is far lower and capped.<br><br><b>Pearl:</b> The three phases are gut (0 to 24 hours), multi-organ failure (24 to 72 hours) and recovery with hair loss (over weeks). Someone who looks better on day 2 may be about to crash.",
+   "plan": "<b>Antidote:</b> none available in most countries.<br><b>Treatment:</b> early charcoal, then full organ support: fluids and vasopressors, ventilation, renal replacement for kidney failure.<br><b>Marrow:</b> G-CSF and transfusion support; reverse barrier nursing and prompt antibiotics for fever.<br><b>Crucially:</b> dialysis does NOT remove it (large volume of distribution), and anyone with a significant ingestion is admitted even while they look well.",
+   "recov": "Eleven days in ICU, G-CSF and transfusions. Marrow recovered by day 14. Her hair fell out in week 3 and grew back over the following year.",
+   "tip": "Throw out old medicines and old labels. Colchicine dosing changed for a reason: the old advice could be lethal.",
+   "why": {
+    "1": "Digoxin slows the heart over days.",
+    "2": "Phenytoin causes unsteadiness and nystagmus.",
+    "3": "Clozapine causes fever and a low white count within weeks of a restart, without the diarrhoea.",
+    "4": "Theophylline causes tremor and a low potassium.",
+    "6": "Insulin causes hypoglycaemia.",
+    "7": "Amiodarone acts over months.",
+    "8": "Magnesium causes weakness and absent reflexes."
+   },
+   "art_from": "ines",
+   "mood": "pain"
+  },
+  "octavia5": {
+   "id": "octavia5",
+   "who": "Octavia",
+   "scene": "The Laundry",
+   "file": "Case file 162 · Octavia, octopus, eight hands, no patience",
+   "note": "Octavia wore the stored baby clothes straight from the drawer, and her baby went grey.",
+   "clues": [
+    [
+     "Symptoms",
+     "A newborn, feeding poorly and sleepy, with a dusky grey colour by day 3 of wearing the clothes."
+    ],
+    [
+     "Exam",
+     "Jaundiced and pale. Saturations read 88% but the blood looks chocolate brown in the tube."
+    ],
+    [
+     "Bloods",
+     "Haemoglobin falling fast. Bilirubin rising. Film shows bite cells and Heinz bodies. Methaemoglobin raised."
+    ],
+    [
+     "Clue",
+     "Haemolysis AND methaemoglobinaemia together in a newborn, after contact with stored clothing."
+    ],
+    [
+     "Family",
+     "An uncle who cannot eat broad beans."
+    ],
+    [
+     "History",
+     "Baby clothes stored for months in a drawer packed with mothballs, worn without washing."
+    ]
+   ],
+   "solver": "the paediatric and haematology team",
+   "team": "&#129656; Paediatrics and haematology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Mothballs",
+     "src": "Naphthalene in a drawer",
+     "toxin": "Oxidative haemolysis"
+    },
+    {
+     "n": 2,
+     "name": "Drain cleaner",
+     "src": "Sodium hydroxide crystals",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 3,
+     "name": "Chloramine gas",
+     "src": "Bleach mixed with ammonia",
+     "toxin": "Irritant gas"
+    },
+    {
+     "n": 4,
+     "name": "Oil of wintergreen",
+     "src": "A rub for sore muscles",
+     "toxin": "Methyl salicylate"
+    },
+    {
+     "n": 5,
+     "name": "Lamp oil",
+     "src": "Decanted into a cup",
+     "toxin": "Hydrocarbon aspiration"
+    },
+    {
+     "n": 6,
+     "name": "Bleach",
+     "src": "Swallowed from the bottle",
+     "toxin": "Hypochlorite"
+    },
+    {
+     "n": 7,
+     "name": "Dishwasher powder",
+     "src": "A scoop left in the door",
+     "toxin": "Alkali"
+    },
+    {
+     "n": 8,
+     "name": "Nappy bucket tablets",
+     "src": "Chlorine release tablets",
+     "toxin": "Irritant"
+    }
+   ],
+   "ans": 1,
+   "answer": "Mothballs",
+   "toxin": "Oxidative haemolysis",
+   "win": "Naphthalene poisoning. Mothball vapour absorbs into fabric and then through skin, causing oxidative damage: haemolysis, and methaemoglobinaemia. Babies and people with G6PD deficiency are far more vulnerable.<br><br><b>Pearl:</b> A low saturation reading that does not improve with oxygen, with chocolate-brown blood, is methaemoglobinaemia until proven otherwise.",
+   "plan": "<b>First:</b> remove the clothing and wash the skin; stop the exposure.<br><b>Methaemoglobinaemia:</b> methylene blue for significant levels — but it can trigger further haemolysis in G6PD deficiency, so check and get haematology advice; ascorbic acid and exchange transfusion are alternatives.<br><b>Haemolysis:</b> transfusion as needed, fluids, and phototherapy or exchange transfusion for the bilirubin, which in a newborn risks kernicterus.<br><b>Then:</b> test for G6PD deficiency and counsel the family.",
+   "recov": "Exchange transfusion on day 1, G6PD deficiency confirmed. Home at ten days, developing normally at review.",
+   "tip": "Mothballs and newborns do not mix. Always wash stored clothes before use, and keep naphthalene out of the house where there is a baby or known G6PD deficiency.",
+   "why": {
+    "2": "Drain cleaner burns the mouth and gullet on contact.",
+    "3": "Chloramine gas causes coughing and wheeze within minutes.",
+    "4": "Oil of wintergreen causes a salicylate picture: fast breathing, ringing ears, acidosis.",
+    "5": "Lamp oil causes a chemical pneumonitis after coughing.",
+    "6": "Bleach causes mouth and throat irritation, rarely serious.",
+    "7": "Dishwasher powder burns the mouth.",
+    "8": "Chlorine tablets irritate; they do not cause haemolysis through clothing."
+   },
+   "art_from": "octavia",
+   "mood": "sleepy"
+  },
+  "zola5": {
+   "id": "zola5",
+   "who": "Zola",
+   "scene": "The Laundry",
+   "file": "Case file 163 · Zola, anglerfish, carries her own reading light",
+   "note": "Zola swallowed a mouthful from a cup on the bench and it burned all the way down.",
+   "clues": [
+    [
+     "Symptoms",
+     "Immediate burning in the mouth and throat, drooling, refusing to swallow, and pain behind the breastbone."
+    ],
+    [
+     "Exam",
+     "White patches and ulceration on the lips, tongue and palate. Voice hoarse. No stridor yet."
+    ],
+    [
+     "Obs",
+     "Pulse 110. Breathing comfortable for now."
+    ],
+    [
+     "Imaging",
+     "Chest X-ray clear. Endoscopy at 12 hours shows circumferential ulceration of the lower oesophagus."
+    ],
+    [
+     "Clue",
+     "A strongly alkaline agent: deep, penetrating liquefactive burns that keep going after contact."
+    ],
+    [
+     "History",
+     "Drain-clearing crystals dissolved in a cup and left on the bench overnight."
+    ]
+   ],
+   "solver": "the ED and surgical team",
+   "team": "&#128657; ED and surgery’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Mothballs",
+     "src": "Naphthalene in a drawer",
+     "toxin": "Oxidative haemolysis"
+    },
+    {
+     "n": 2,
+     "name": "Drain cleaner",
+     "src": "Sodium hydroxide crystals",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 3,
+     "name": "Chloramine gas",
+     "src": "Bleach mixed with ammonia",
+     "toxin": "Irritant gas"
+    },
+    {
+     "n": 4,
+     "name": "Oil of wintergreen",
+     "src": "A rub for sore muscles",
+     "toxin": "Methyl salicylate"
+    },
+    {
+     "n": 5,
+     "name": "Lamp oil",
+     "src": "Decanted into a cup",
+     "toxin": "Hydrocarbon aspiration"
+    },
+    {
+     "n": 6,
+     "name": "Bleach",
+     "src": "Swallowed from the bottle",
+     "toxin": "Hypochlorite"
+    },
+    {
+     "n": 7,
+     "name": "Dishwasher powder",
+     "src": "A scoop left in the door",
+     "toxin": "Alkali"
+    },
+    {
+     "n": 8,
+     "name": "Nappy bucket tablets",
+     "src": "Chlorine release tablets",
+     "toxin": "Irritant"
+    }
+   ],
+   "ans": 2,
+   "answer": "Drain cleaner",
+   "toxin": "Alkali burn",
+   "win": "Caustic alkali ingestion. Alkalis cause liquefactive necrosis, which burns deeper and keeps going; acids cause coagulative burns that tend to be shallower but hurt the stomach more.<br><br><b>Pearl:</b> No induced vomiting, no neutralising, no charcoal. Bringing it back up burns everything twice, and neutralising generates heat.",
+   "plan": "<b>Airway first:</b> swelling can be rapid. Early assessment, and intubate over a scope if there is any stridor or voice change.<br><b>Then:</b> nil by mouth, IV fluids, analgesia, and a proton pump inhibitor.<br><b>Endoscopy</b> within 12 to 24 hours grades the injury and guides feeding and follow-up.<br><b>Watch for:</b> perforation early, and strictures over weeks to months, which often need dilatation. Long-term, the risk of oesophageal cancer is raised.",
+   "recov": "Nil by mouth for four days, fed through a tube, then slow reintroduction. Two dilatations for a stricture at six weeks. Eating normally at six months.",
+   "tip": "Never decant a cleaning chemical into a cup, a glass or a drink bottle. It is the commonest way a caustic is swallowed by accident.",
+   "why": {
+    "1": "Mothballs cause haemolysis, not a mouth burn.",
+    "3": "Chloramine gas is inhaled; it does not ulcerate the oesophagus.",
+    "4": "Oil of wintergreen causes a salicylate picture.",
+    "5": "Lamp oil causes pneumonitis, with far less mouth injury.",
+    "6": "Close! Bleach is also swallowed from the laundry, but household strength causes irritation rather than deep circumferential ulceration.",
+    "7": "Dishwasher powder burns the mouth but is a weaker alkali than drain crystals.",
+    "8": "Chlorine tablets irritate the mouth."
+   },
+   "art_from": "zola",
+   "mood": "pain"
+  },
+  "yara5": {
+   "id": "yara5",
+   "who": "Yara",
+   "scene": "The Laundry",
+   "file": "Case file 164 · Yara, Arctic tern, flies 70,000 km a year, not used to this",
+   "note": "Yara mixed two cleaners to get the shower really clean.",
+   "clues": [
+    [
+     "Symptoms",
+     "Immediate coughing, burning eyes and throat, then wheeze and chest tightness within ten minutes."
+    ],
+    [
+     "Exam",
+     "Red streaming eyes. Widespread wheeze. Saturation 93% on air."
+    ],
+    [
+     "Scene",
+     "A small bathroom with the door shut, bleach in one hand and an ammonia-based cleaner in the other."
+    ],
+    [
+     "Course",
+     "Improves with oxygen and bronchodilators over a few hours; a dry cough and wheeze persist for weeks."
+    ],
+    [
+     "Clue",
+     "A highly soluble irritant gas: it hurts the eyes, nose and throat IMMEDIATELY, rather than after a quiet interval."
+    ],
+    [
+     "History",
+     "Bleach mixed with an ammonia cleaner in an unventilated bathroom."
+    ]
+   ],
+   "solver": "the ED and respiratory team",
+   "team": "&#129729; ED and respiratory’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Mothballs",
+     "src": "Naphthalene in a drawer",
+     "toxin": "Oxidative haemolysis"
+    },
+    {
+     "n": 2,
+     "name": "Drain cleaner",
+     "src": "Sodium hydroxide crystals",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 3,
+     "name": "Chloramine gas",
+     "src": "Bleach mixed with ammonia",
+     "toxin": "Irritant gas"
+    },
+    {
+     "n": 4,
+     "name": "Oil of wintergreen",
+     "src": "A rub for sore muscles",
+     "toxin": "Methyl salicylate"
+    },
+    {
+     "n": 5,
+     "name": "Lamp oil",
+     "src": "Decanted into a cup",
+     "toxin": "Hydrocarbon aspiration"
+    },
+    {
+     "n": 6,
+     "name": "Bleach",
+     "src": "Swallowed from the bottle",
+     "toxin": "Hypochlorite"
+    },
+    {
+     "n": 7,
+     "name": "Dishwasher powder",
+     "src": "A scoop left in the door",
+     "toxin": "Alkali"
+    },
+    {
+     "n": 8,
+     "name": "Nappy bucket tablets",
+     "src": "Chlorine release tablets",
+     "toxin": "Irritant"
+    }
+   ],
+   "ans": 3,
+   "answer": "Chloramine gas",
+   "toxin": "Irritant gas",
+   "win": "Chloramine gas exposure. Bleach plus ammonia produces chloramine; bleach plus acid produces chlorine. Both are soluble, so symptoms start at once rather than hours later.<br><br><b>Pearl:</b> Some people develop reactive airways dysfunction syndrome: asthma-like symptoms that persist for months after a single irritant exposure, in someone who never had asthma.",
+   "plan": "<b>First:</b> fresh air, remove contaminated clothing, irrigate the eyes.<br><b>Then:</b> humidified oxygen and bronchodilators for wheeze; corticosteroids for significant bronchospasm.<br><b>Observe:</b> several hours; a mildly symptomatic person with a normal examination and saturations can usually go home, with advice to return if breathing worsens.<br><b>Follow-up:</b> review persistent cough or wheeze at 4 to 6 weeks and consider lung function testing.",
+   "recov": "Four hours in the department on nebulisers and oxygen. A dry cough for seven weeks, then normal. No lasting lung damage.",
+   "tip": "Never mix cleaning products, and never clean a small bathroom with the door and window shut. The warning on the bottle is not decorative.",
+   "why": {
+    "1": "Mothballs cause haemolysis over days.",
+    "2": "Drain cleaner burns the mouth and gullet.",
+    "4": "Oil of wintergreen causes a salicylate picture.",
+    "5": "Lamp oil causes pneumonitis after swallowing and coughing.",
+    "6": "Bleach alone irritates far less and does not produce a gas on its own.",
+    "7": "Dishwasher powder burns the mouth.",
+    "8": "Chlorine tablets release gas slowly; this was immediate and intense."
+   },
+   "art_from": "yara",
+   "mood": "sweaty"
+  },
+  "hazel6": {
+   "id": "hazel6",
+   "who": "Hazel",
+   "scene": "The Laundry",
+   "file": "Case file 165 · Hazel, squirrel, ironically allergic to nuts",
+   "note": "Hazel rubbed it on her aching shoulders, generously, under a hot wrap.",
+   "clues": [
+    [
+     "Symptoms",
+     "Ringing in the ears, nausea and dizziness by evening, then fast deep breathing and confusion."
+    ],
+    [
+     "Exam",
+     "Hyperventilating. Sweating. Temperature 38.1. Smells strongly of mint."
+    ],
+    [
+     "Bloods",
+     "pH 7.47 with a low CO2 AND a low bicarbonate: a mixed respiratory alkalosis and metabolic acidosis. Salicylate level high."
+    ],
+    [
+     "Clue",
+     "Ringing ears, fast breathing and a mixed acid-base picture: salicylate, with no tablets taken."
+    ],
+    [
+     "Maths",
+     "One teaspoon of the oil holds about the salicylate of twenty aspirin tablets."
+    ],
+    [
+     "History",
+     "A muscle rub applied thickly three times a day, under a heat pack, for a week."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Mothballs",
+     "src": "Naphthalene in a drawer",
+     "toxin": "Oxidative haemolysis"
+    },
+    {
+     "n": 2,
+     "name": "Drain cleaner",
+     "src": "Sodium hydroxide crystals",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 3,
+     "name": "Chloramine gas",
+     "src": "Bleach mixed with ammonia",
+     "toxin": "Irritant gas"
+    },
+    {
+     "n": 4,
+     "name": "Oil of wintergreen",
+     "src": "A rub for sore muscles",
+     "toxin": "Methyl salicylate"
+    },
+    {
+     "n": 5,
+     "name": "Lamp oil",
+     "src": "Decanted into a cup",
+     "toxin": "Hydrocarbon aspiration"
+    },
+    {
+     "n": 6,
+     "name": "Bleach",
+     "src": "Swallowed from the bottle",
+     "toxin": "Hypochlorite"
+    },
+    {
+     "n": 7,
+     "name": "Dishwasher powder",
+     "src": "A scoop left in the door",
+     "toxin": "Alkali"
+    },
+    {
+     "n": 8,
+     "name": "Nappy bucket tablets",
+     "src": "Chlorine release tablets",
+     "toxin": "Irritant"
+    }
+   ],
+   "ans": 4,
+   "answer": "Oil of wintergreen",
+   "toxin": "Methyl salicylate",
+   "win": "Salicylate toxicity from methyl salicylate. It is absorbed well through skin, and heat, broken skin and thick application all increase it. The classic mixed acid-base picture is the tell.<br><br><b>Pearl:</b> A rising respiratory rate in salicylate poisoning is a danger sign, not a reassuring one. When the patient tires and the CO2 rises, salicylate crosses into the brain and the picture turns very bad very quickly.",
+   "plan": "<b>First:</b> wash the skin thoroughly and stop the product.<br><b>Then:</b> IV fluids, correct potassium, and urinary alkalinisation with sodium bicarbonate to trap salicylate in the urine.<br><b>Dialysis</b> for a very high level, altered mental state, acidosis that will not correct, or kidney failure.<br><b>If intubation is unavoidable:</b> match the pre-existing high minute ventilation, because letting the CO2 rise can be fatal.<br><b>Also:</b> watch glucose; brain glucose can be low when blood glucose looks normal.",
+   "recov": "Fluids and bicarbonate, with dialysis on day 1 for a level that kept climbing. Ears stopped ringing by day 3, home day 5.",
+   "tip": "Herbal and topical does not mean harmless. Wintergreen oil is one of the most concentrated salicylates sold, and children have died from a teaspoon.",
+   "why": {
+    "1": "Mothballs cause haemolysis.",
+    "2": "Drain cleaner burns on contact.",
+    "3": "Chloramine gas causes immediate coughing and wheeze.",
+    "5": "Lamp oil causes pneumonitis.",
+    "6": "Bleach irritates the mouth.",
+    "7": "Dishwasher powder burns the mouth.",
+    "8": "Chlorine tablets irritate the airway."
+   },
+   "art_from": "hazel",
+   "mood": "sweaty"
+  },
+  "jett5": {
+   "id": "jett5",
+   "who": "Jett",
+   "scene": "The Laundry",
+   "file": "Case file 166 · Jett, jellyfish-chasing kelpie, allergic to bees",
+   "note": "Jett took a swig from the cup by the lamp, coughed hard, and seemed fine.",
+   "clues": [
+    [
+     "Symptoms",
+     "A mouthful, immediate coughing and gagging, then apparently well for an hour."
+    ],
+    [
+     "Hour 4",
+     "Fever, fast breathing, grunting and a cough. Saturation 90%."
+    ],
+    [
+     "Imaging",
+     "Chest X-ray shows patchy shadowing in both lower zones, worse on the right."
+    ],
+    [
+     "Clue",
+     "Trouble comes from what reaches the LUNGS, not from what reaches the stomach: a low-viscosity hydrocarbon."
+    ],
+    [
+     "Mistake to avoid",
+     "Making him vomit, or giving charcoal, would send more of it into the lungs."
+    ],
+    [
+     "History",
+     "Lamp oil decanted into a cup and left beside the lantern."
+    ]
+   ],
+   "solver": "the paediatric team",
+   "team": "&#129656; Paediatrics’ plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Mothballs",
+     "src": "Naphthalene in a drawer",
+     "toxin": "Oxidative haemolysis"
+    },
+    {
+     "n": 2,
+     "name": "Drain cleaner",
+     "src": "Sodium hydroxide crystals",
+     "toxin": "Alkali burn"
+    },
+    {
+     "n": 3,
+     "name": "Chloramine gas",
+     "src": "Bleach mixed with ammonia",
+     "toxin": "Irritant gas"
+    },
+    {
+     "n": 4,
+     "name": "Oil of wintergreen",
+     "src": "A rub for sore muscles",
+     "toxin": "Methyl salicylate"
+    },
+    {
+     "n": 5,
+     "name": "Lamp oil",
+     "src": "Decanted into a cup",
+     "toxin": "Hydrocarbon aspiration"
+    },
+    {
+     "n": 6,
+     "name": "Bleach",
+     "src": "Swallowed from the bottle",
+     "toxin": "Hypochlorite"
+    },
+    {
+     "n": 7,
+     "name": "Dishwasher powder",
+     "src": "A scoop left in the door",
+     "toxin": "Alkali"
+    },
+    {
+     "n": 8,
+     "name": "Nappy bucket tablets",
+     "src": "Chlorine release tablets",
+     "toxin": "Irritant"
+    }
+   ],
+   "ans": 5,
+   "answer": "Lamp oil",
+   "toxin": "Hydrocarbon aspiration",
+   "win": "Hydrocarbon aspiration pneumonitis. Lamp oil, kerosene, petrol and lighter fluid are poorly absorbed from the gut but devastating in the lung, because low viscosity and low surface tension let them spread across the alveoli.<br><br><b>Pearl:</b> A child who coughs or gags at the moment of swallowing has probably aspirated. One who does not, usually has not, and can often be observed and sent home.",
+   "plan": "<b>Do NOT:</b> induce vomiting, lavage, or give charcoal.<br><b>Do:</b> oxygen, observation for at least 6 hours, and a chest X-ray if symptomatic (an early film can be normal, so the symptoms matter more).<br><b>Support:</b> ventilation if needed; severe cases have been managed with surfactant and ECMO.<br><b>Antibiotics and steroids:</b> not routine. This is a chemical injury; antibiotics are added only if infection develops.",
+   "recov": "Oxygen and observation for three days. Films clear at two weeks, back to normal exercise by a month.",
+   "tip": "Lamp oils are often coloured and scented, which is exactly why children drink them. Store them like a poison, never in a cup or a bottle.",
+   "why": {
+    "1": "Mothballs cause haemolysis over days.",
+    "2": "Drain cleaner burns the mouth and gullet immediately.",
+    "3": "Chloramine gas is inhaled from mixing cleaners.",
+    "4": "Oil of wintergreen causes ringing ears and a mixed acid-base picture.",
+    "6": "Bleach irritates the mouth; it does not cause this pneumonitis.",
+    "7": "Dishwasher powder burns the mouth.",
+    "8": "Chlorine tablets irritate the airway."
+   },
+   "art_from": "jett",
+   "mood": "fever"
+  },
+  "pippa5": {
+   "id": "pippa5",
+   "who": "Pippa",
+   "scene": "Market Day",
+   "file": "Case file 167 · Pippa, elephant, never forgets a dinner",
+   "note": "Pippa’s slow-cooker chilli was the healthiest thing she had made all week.",
+   "clues": [
+    [
+     "Symptoms",
+     "Violent vomiting two hours after dinner, then cramping and diarrhoea. All four at the table are affected."
+    ],
+    [
+     "Exam",
+     "Dehydrated, tender abdomen, no fever and no blood in the motions."
+    ],
+    [
+     "Course",
+     "Completely well again within 12 hours, with no antibiotics."
+    ],
+    [
+     "Timing",
+     "Too fast for salmonella or campylobacter, and nobody has a fever."
+    ],
+    [
+     "Clue",
+     "A toxin already present in the food, not an infection growing in the gut."
+    ],
+    [
+     "History",
+     "Dried red kidney beans soaked overnight, then cooked all day in a slow cooker that never reached the boil."
+    ]
+   ],
+   "solver": "the ED team",
+   "team": "&#128657; ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Red kidney beans",
+     "src": "Soaked but barely cooked",
+     "toxin": "Phytohaemagglutinin"
+    },
+    {
+     "n": 2,
+     "name": "Green potatoes",
+     "src": "Sprouted and left in the light",
+     "toxin": "Solanine"
+    },
+    {
+     "n": 3,
+     "name": "Apricot kernels",
+     "src": "Sold as a health food",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 4,
+     "name": "Honey",
+     "src": "A spoonful for a fretful baby",
+     "toxin": "Clostridium botulinum spores"
+    },
+    {
+     "n": 5,
+     "name": "Raw elderberries",
+     "src": "Juiced for a tonic",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 6,
+     "name": "Raw milk",
+     "src": "Straight from the farm",
+     "toxin": "Infection, not a toxin"
+    },
+    {
+     "n": 7,
+     "name": "Nutmeg",
+     "src": "Grated whole into a drink",
+     "toxin": "Myristicin"
+    },
+    {
+     "n": 8,
+     "name": "Rhubarb leaves",
+     "src": "Stewed with the stalks",
+     "toxin": "Oxalic acid"
+    }
+   ],
+   "ans": 1,
+   "answer": "Red kidney beans",
+   "toxin": "Phytohaemagglutinin",
+   "win": "Red kidney bean poisoning. Raw and undercooked beans contain phytohaemagglutinin, a lectin that irritates the gut lining. As few as four or five raw beans can do it.<br><br><b>Pearl:</b> A slow cooker is the classic cause, because it may never reach 100 °C. Beans must be boiled hard for at least 10 minutes; slow cooking alone can RAISE toxicity.",
+   "plan": "<b>Treatment:</b> supportive. Oral or IV rehydration, antiemetics, and nothing else is needed.<br><b>Antibiotics:</b> no role: this is a toxin, not an infection.<br><b>Expect:</b> full recovery within 24 hours. Investigate only if there is fever, blood, or symptoms lasting beyond that, which point elsewhere.<br><b>Prevention:</b> soak, discard the water, boil hard for 10 minutes, then simmer. Tinned beans are already safe.",
+   "recov": "Two litres of fluid and a dose of ondansetron each. All four were well by morning.",
+   "tip": "Dried kidney beans need a hard boil, not a gentle one. Tinned beans have already had it done for them.",
+   "why": {
+    "2": "Green potatoes cause gut upset with headache and drowsiness, hours later.",
+    "3": "Apricot kernels cause collapse and severe acidosis.",
+    "4": "Honey affects babies, over days, as weakness.",
+    "5": "Raw elderberries cause nausea, but this was a bean dish.",
+    "6": "Raw milk infections take 1 to 3 days and bring fever.",
+    "7": "Nutmeg causes a delayed delirium.",
+    "8": "Rhubarb leaves drop the calcium."
+   },
+   "art_from": "pippa",
+   "mood": "queasy"
+  },
+  "layla5": {
+   "id": "layla5",
+   "who": "Layla",
+   "scene": "Market Day",
+   "file": "Case file 168 · Layla, sloth, takes the scenic route",
+   "note": "Layla used the bargain bin potatoes, green skin and all.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six hours after dinner: vomiting, abdominal pain, then headache and drowsiness."
+    ],
+    [
+     "Exam",
+     "Drowsy but rousable. Mild tremor. Pupils normal. Abdomen tender."
+    ],
+    [
+     "Taste",
+     "She noticed the mash was unusually bitter and ate it anyway."
+    ],
+    [
+     "Bloods",
+     "Mild dehydration, otherwise unremarkable. Glucose normal."
+    ],
+    [
+     "Clue",
+     "Gut symptoms AND neurological symptoms together, from a bitter vegetable stored in the light."
+    ],
+    [
+     "History",
+     "Potatoes bought cheap, green under the skin, with sprouting eyes, peeled thinly and mashed."
+    ]
+   ],
+   "solver": "the ED team",
+   "team": "&#128657; ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Red kidney beans",
+     "src": "Soaked but barely cooked",
+     "toxin": "Phytohaemagglutinin"
+    },
+    {
+     "n": 2,
+     "name": "Green potatoes",
+     "src": "Sprouted and left in the light",
+     "toxin": "Solanine"
+    },
+    {
+     "n": 3,
+     "name": "Apricot kernels",
+     "src": "Sold as a health food",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 4,
+     "name": "Honey",
+     "src": "A spoonful for a fretful baby",
+     "toxin": "Clostridium botulinum spores"
+    },
+    {
+     "n": 5,
+     "name": "Raw elderberries",
+     "src": "Juiced for a tonic",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 6,
+     "name": "Raw milk",
+     "src": "Straight from the farm",
+     "toxin": "Infection, not a toxin"
+    },
+    {
+     "n": 7,
+     "name": "Nutmeg",
+     "src": "Grated whole into a drink",
+     "toxin": "Myristicin"
+    },
+    {
+     "n": 8,
+     "name": "Rhubarb leaves",
+     "src": "Stewed with the stalks",
+     "toxin": "Oxalic acid"
+    }
+   ],
+   "ans": 2,
+   "answer": "Green potatoes",
+   "toxin": "Solanine",
+   "win": "Solanine poisoning. Light turns potatoes green with chlorophyll, which is harmless, but it marks higher levels of solanine, which is not. The toxin concentrates in the skin, the green parts and the sprouts.<br><br><b>Pearl:</b> Bitterness is the warning. Solanine is heat-stable, so cooking does not fix it; peeling deeply and discarding green parts and sprouts does.",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> supportive. Fluids, antiemetics, and observation until the drowsiness clears, usually within 24 hours.<br><b>Watch for:</b> dehydration, and in severe cases confusion, hallucinations and slow breathing.<br><b>Prevention:</b> store potatoes in the dark and cool, bin any that are soft, deeply green or heavily sprouted, and never eat a potato dish that tastes bitter.",
+   "recov": "Overnight on fluids. Clear-headed by morning, home before lunch, with a new bread bin for the potatoes.",
+   "tip": "Store potatoes in the dark, not on a sunny bench. If a potato dish tastes bitter, stop eating it.",
+   "why": {
+    "1": "Kidney beans cause violent vomiting within hours, without drowsiness.",
+    "3": "Apricot kernels cause collapse and acidosis.",
+    "4": "Honey affects babies as weakness over days.",
+    "5": "Raw elderberries cause nausea and vomiting without the neurological picture.",
+    "6": "Raw milk infections bring fever a day or more later.",
+    "7": "Close! Nutmeg also causes a delayed delirium, but with a bone-dry mouth and large pupils, and no bitter vegetable.",
+    "8": "Rhubarb leaves drop the calcium and cause twitching."
+   },
+   "art_from": "layla",
+   "mood": "confused"
+  },
+  "dex5": {
+   "id": "dex5",
+   "who": "Dex",
+   "scene": "Market Day",
+   "file": "Case file 169 · Dex, fox detective, rock pool explorer",
+   "note": "Dex read that the kernels were a natural cancer cure, and took a generous handful.",
+   "clues": [
+    [
+     "Symptoms",
+     "Twenty minutes after a handful: headache, anxiety, then vomiting and collapse."
+    ],
+    [
+     "Exam",
+     "Gasping, confused. Skin flushed and warm. Saturation reads 99% on the oximeter."
+    ],
+    [
+     "Bloods",
+     "Lactate 14. pH 6.98. The venous blood looks arterial: bright red."
+    ],
+    [
+     "Clue",
+     "A profound lactic acidosis with normal oxygen saturations: the cells cannot USE oxygen."
+    ],
+    [
+     "Smell",
+     "A faint smell of almonds, which only some people can detect."
+    ],
+    [
+     "History",
+     "Apricot kernels bought as a health food, eaten raw by the handful."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Red kidney beans",
+     "src": "Soaked but barely cooked",
+     "toxin": "Phytohaemagglutinin"
+    },
+    {
+     "n": 2,
+     "name": "Green potatoes",
+     "src": "Sprouted and left in the light",
+     "toxin": "Solanine"
+    },
+    {
+     "n": 3,
+     "name": "Apricot kernels",
+     "src": "Sold as a health food",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 4,
+     "name": "Honey",
+     "src": "A spoonful for a fretful baby",
+     "toxin": "Clostridium botulinum spores"
+    },
+    {
+     "n": 5,
+     "name": "Raw elderberries",
+     "src": "Juiced for a tonic",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 6,
+     "name": "Raw milk",
+     "src": "Straight from the farm",
+     "toxin": "Infection, not a toxin"
+    },
+    {
+     "n": 7,
+     "name": "Nutmeg",
+     "src": "Grated whole into a drink",
+     "toxin": "Myristicin"
+    },
+    {
+     "n": 8,
+     "name": "Rhubarb leaves",
+     "src": "Stewed with the stalks",
+     "toxin": "Oxalic acid"
+    }
+   ],
+   "ans": 3,
+   "answer": "Apricot kernels",
+   "toxin": "Cyanogenic glycoside",
+   "win": "Cyanide poisoning from amygdalin in apricot kernels. Gut bacteria release cyanide from the glycoside, so symptoms are delayed compared with inhaled cyanide, and a handful of kernels is enough.<br><br><b>Pearl:</b> Bright red venous blood with a sky-high lactate and normal saturations is cyanide. Only about half of people can smell the almonds, so never rely on that.",
+   "plan": "<b>Antidote:</b> hydroxocobalamin 5 g IV over 15 minutes, repeated if needed. It binds cyanide and is safe to give empirically.<br><b>Alternative:</b> sodium thiosulfate, with or without nitrites (nitrites are avoided after smoke inhalation).<br><b>Also:</b> 100% oxygen, bicarbonate for severe acidosis, benzodiazepines for seizures, and charcoal if very early.<br><b>Note:</b> hydroxocobalamin turns skin and urine red and interferes with some laboratory assays.",
+   "recov": "Hydroxocobalamin in the resuscitation room; lactate halved within the hour. Awake by evening, home in two days, red urine for three.",
+   "tip": "‘Natural’ is not a safety rating. Apricot kernels, bitter almonds and cassava all release cyanide, and the dose that harms is small.",
+   "why": {
+    "1": "Kidney beans cause vomiting without acidosis.",
+    "2": "Green potatoes cause gut upset and drowsiness.",
+    "4": "Honey affects babies as weakness over days.",
+    "5": "Close! Raw elderberries contain the same kind of glycoside, but in far smaller amounts: nausea, not collapse.",
+    "6": "Raw milk infections take days.",
+    "7": "Nutmeg causes a delayed delirium.",
+    "8": "Rhubarb leaves drop the calcium."
+   },
+   "art_from": "dex",
+   "mood": "sweaty"
+  },
+  "quill6": {
+   "id": "quill6",
+   "who": "Quill",
+   "scene": "Market Day",
+   "file": "Case file 170 · Quill, lyrebird, can mimic anything, including a herbal tea recipe",
+   "note": "Quill’s baby stopped feeding well, and then stopped moving much at all.",
+   "clues": [
+    [
+     "Symptoms",
+     "A 4-month-old: constipation for a week, then a weak cry, poor feeding and a floppy head."
+    ],
+    [
+     "Exam",
+     "Drooping eyelids, sluggish pupils, weak suck, reduced tone. Descending weakness. Afebrile and alert-looking eyes."
+    ],
+    [
+     "Course",
+     "Weakness progresses over 48 hours to shallow breathing."
+    ],
+    [
+     "Clue",
+     "Constipation FIRST, then a descending paralysis in an infant, with no fever."
+    ],
+    [
+     "Tests",
+     "Stool sent for toxin and organism; treatment cannot wait for the result."
+    ],
+    [
+     "History",
+     "A spoonful of honey on the dummy for a fretful baby, every evening for a fortnight."
+    ]
+   ],
+   "solver": "the paediatric ICU team",
+   "team": "&#129656; Paediatric ICU’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Red kidney beans",
+     "src": "Soaked but barely cooked",
+     "toxin": "Phytohaemagglutinin"
+    },
+    {
+     "n": 2,
+     "name": "Green potatoes",
+     "src": "Sprouted and left in the light",
+     "toxin": "Solanine"
+    },
+    {
+     "n": 3,
+     "name": "Apricot kernels",
+     "src": "Sold as a health food",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 4,
+     "name": "Honey",
+     "src": "A spoonful for a fretful baby",
+     "toxin": "Clostridium botulinum spores"
+    },
+    {
+     "n": 5,
+     "name": "Raw elderberries",
+     "src": "Juiced for a tonic",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 6,
+     "name": "Raw milk",
+     "src": "Straight from the farm",
+     "toxin": "Infection, not a toxin"
+    },
+    {
+     "n": 7,
+     "name": "Nutmeg",
+     "src": "Grated whole into a drink",
+     "toxin": "Myristicin"
+    },
+    {
+     "n": 8,
+     "name": "Rhubarb leaves",
+     "src": "Stewed with the stalks",
+     "toxin": "Oxalic acid"
+    }
+   ],
+   "ans": 4,
+   "answer": "Honey",
+   "toxin": "Clostridium botulinum spores",
+   "win": "Infant botulism. Spores in honey germinate in an immature gut and produce toxin in situ: it is a colonising infection, not food poisoning from pre-formed toxin. Constipation is the classic first sign.<br><br><b>Pearl:</b> No honey before 12 months, including on dummies, in drinks or in home-made remedies. An infant gut cannot yet out-compete the spores.",
+   "plan": "<b>Antitoxin:</b> human-derived botulism immune globulin (BabyBIG) for infant botulism, given as early as possible: waiting for the stool result costs days in hospital.<br><b>Support:</b> airway and ventilation as the weakness peaks, nasogastric feeding, careful handling.<br><b>Avoid:</b> aminoglycoside antibiotics, which worsen neuromuscular blockade.<br><b>Expect:</b> slow recovery over weeks, with full recovery the usual outcome.",
+   "recov": "Antitoxin on day 2, ventilated for nine days. Feeding normally at four weeks, developing normally at follow-up.",
+   "tip": "Never give honey to a baby under one year, in any form. In older children and adults it is perfectly safe.",
+   "why": {
+    "1": "Kidney beans cause vomiting within hours.",
+    "2": "Green potatoes cause drowsiness and gut upset.",
+    "3": "Apricot kernels cause collapse and acidosis.",
+    "5": "Raw elderberries cause nausea.",
+    "6": "Raw milk infections cause fever and diarrhoea, not descending paralysis.",
+    "7": "Nutmeg causes delirium, not floppiness.",
+    "8": "Rhubarb leaves drop the calcium."
+   },
+   "art_from": "quill",
+   "mood": "sleepy"
+  },
+  "ruby6": {
+   "id": "ruby6",
+   "who": "Ruby",
+   "scene": "Market Day",
+   "file": "Case file 171 · Ruby, blood-drop vampire, night owl by nature",
+   "note": "Ruby juiced the whole lot, stalks and all, and bottled it for the week.",
+   "clues": [
+    [
+     "Symptoms",
+     "Within an hour of a glass: nausea, repeated vomiting, cramps and loose motions. Dizzy and weak."
+    ],
+    [
+     "Exam",
+     "Dehydrated. Abdomen soft. Neurologically normal. No fever."
+    ],
+    [
+     "Bloods",
+     "Mild dehydration. Lactate 2.4. No significant acidosis."
+    ],
+    [
+     "Scene",
+     "Eight people at the market stall tried the same juice; five of them are unwell."
+    ],
+    [
+     "Clue",
+     "A cyanogenic glycoside, but at a dose that irritates rather than poisons: gut symptoms without acidosis."
+    ],
+    [
+     "History",
+     "Raw elderberries juiced with their stalks and leaves, never cooked."
+    ]
+   ],
+   "solver": "the ED and public health team",
+   "team": "&#128657; ED and public health’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Red kidney beans",
+     "src": "Soaked but barely cooked",
+     "toxin": "Phytohaemagglutinin"
+    },
+    {
+     "n": 2,
+     "name": "Green potatoes",
+     "src": "Sprouted and left in the light",
+     "toxin": "Solanine"
+    },
+    {
+     "n": 3,
+     "name": "Apricot kernels",
+     "src": "Sold as a health food",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 4,
+     "name": "Honey",
+     "src": "A spoonful for a fretful baby",
+     "toxin": "Clostridium botulinum spores"
+    },
+    {
+     "n": 5,
+     "name": "Raw elderberries",
+     "src": "Juiced for a tonic",
+     "toxin": "Cyanogenic glycoside"
+    },
+    {
+     "n": 6,
+     "name": "Raw milk",
+     "src": "Straight from the farm",
+     "toxin": "Infection, not a toxin"
+    },
+    {
+     "n": 7,
+     "name": "Nutmeg",
+     "src": "Grated whole into a drink",
+     "toxin": "Myristicin"
+    },
+    {
+     "n": 8,
+     "name": "Rhubarb leaves",
+     "src": "Stewed with the stalks",
+     "toxin": "Oxalic acid"
+    }
+   ],
+   "ans": 5,
+   "answer": "Raw elderberries",
+   "toxin": "Cyanogenic glycoside",
+   "win": "Raw elderberry poisoning. The raw berries, and especially the leaves, stems and unripe fruit, contain sambunigrin, a cyanogenic glycoside. Cooked elderberry products are fine; raw juice is not.<br><br><b>Pearl:</b> This is not cyanide poisoning. The dose is small, so the picture is gut irritation with a normal lactate. If someone has a lactate of 14, look for another cause.",
+   "plan": "<b>Treatment:</b> supportive. Fluids, antiemetics, observation.<br><b>Check:</b> a venous gas and lactate to be sure this is irritation rather than true cyanide toxicity.<br><b>Then:</b> report it — an affected group from one stall is a public health matter, and the stall needs to know to cook the berries and strain out stems and leaves.<br><b>Expect:</b> recovery within 24 hours.",
+   "recov": "Fluids and antiemetics for all five; everyone home the same day. The stall now cooks and strains its juice.",
+   "tip": "Elderberry has to be cooked, and the stems and leaves discarded. Raw elderberry juice has caused more than one mass poisoning.",
+   "why": {
+    "1": "Kidney beans cause violent vomiting, but this was a juice.",
+    "2": "Green potatoes cause drowsiness as well as gut upset.",
+    "3": "Apricot kernels cause a severe acidosis; her lactate is 2.4.",
+    "4": "Honey affects babies.",
+    "6": "Raw milk infections start a day or more later with fever.",
+    "7": "Nutmeg causes a delayed delirium.",
+    "8": "Rhubarb leaves drop the calcium."
+   },
+   "art_from": "ruby",
+   "mood": "queasy"
+  },
+  "ama5": {
+   "id": "ama5",
+   "who": "Ama",
+   "scene": "The Glasshouse",
+   "file": "Case file 172 · Ama, crow, myth-buster, testing one myth too far",
+   "note": "Ama bit through the bead to re-thread it, and swallowed what came loose.",
+   "clues": [
+    [
+     "Symptoms",
+     "Eight hours later: vomiting, then profuse bloody diarrhoea and severe cramps."
+    ],
+    [
+     "Day 2",
+     "Shocked despite fluids. Liver enzymes climbing, creatinine rising, confusion."
+    ],
+    [
+     "Bloods",
+     "White cells 24. Lactate 6. ALT 900. INR 2.1."
+    ],
+    [
+     "Clue",
+     "A ribosome-inactivating protein: a long delay, then haemorrhagic gastroenteritis and multi-organ failure."
+    ],
+    [
+     "Crucial",
+     "The seed is only dangerous if the hard coat is BROKEN. Swallowed whole, it usually passes through."
+    ],
+    [
+     "History",
+     "A craft necklace restrung at home; she bit a bead to free the thread."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Castor beans",
+     "src": "A necklace restrung",
+     "toxin": "Ricin"
+    },
+    {
+     "n": 2,
+     "name": "Oleander",
+     "src": "A skewer cut from the hedge",
+     "toxin": "Cardiac glycosides"
+    },
+    {
+     "n": 3,
+     "name": "Giant hogweed",
+     "src": "Cleared with a brushcutter",
+     "toxin": "Furanocoumarins"
+    },
+    {
+     "n": 4,
+     "name": "Cycad seeds",
+     "src": "Ground into flour",
+     "toxin": "Cycasin and BMAA"
+    },
+    {
+     "n": 5,
+     "name": "Dieffenbachia",
+     "src": "A leaf chewed by a toddler",
+     "toxin": "Calcium oxalate raphides"
+    },
+    {
+     "n": 6,
+     "name": "Jequirity bean",
+     "src": "A bracelet bead",
+     "toxin": "Abrin"
+    },
+    {
+     "n": 7,
+     "name": "Angel’s trumpet",
+     "src": "Flowers brewed as tea",
+     "toxin": "Tropane alkaloids"
+    },
+    {
+     "n": 8,
+     "name": "Foxglove",
+     "src": "Leaves mistaken for comfrey",
+     "toxin": "Digitalis"
+    }
+   ],
+   "ans": 1,
+   "answer": "Castor beans",
+   "toxin": "Ricin",
+   "win": "Ricin poisoning from a chewed castor bean. Ricin blocks protein synthesis, so cells die wherever it reaches: gut first, then liver and kidney. A single well-chewed bean can be fatal.<br><br><b>Pearl:</b> Intact beans pass through unharmed. Every serious case involves chewing, grinding or injection.",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> aggressive fluid resuscitation — the losses are enormous — plus electrolyte correction, vasopressors, and renal and liver support.<br><b>Decontamination:</b> charcoal if early; whole-bowel irrigation if multiple seeds were swallowed.<br><b>Also:</b> monitor liver and renal function and clotting for several days, and tell the poisons centre: deliberate exposures are a police matter.",
+   "recov": "Six days in ICU on fluids and dialysis. Liver enzymes peaked on day 3 and fell. Home on day 12.",
+   "tip": "Castor bean jewellery and craft seeds are sold widely and are genuinely dangerous if chewed. Keep them away from children entirely.",
+   "why": {
+    "2": "Oleander slows the heart and raises potassium.",
+    "3": "Giant hogweed burns skin in sunlight.",
+    "4": "Cycad seeds cause vomiting and liver injury, without bloody diarrhoea and this profile.",
+    "5": "Dieffenbachia burns the mouth immediately.",
+    "6": "Close! Jequirity bean (abrin) does exactly this and is the twin of ricin, but her beads were castor seeds, which is what the family brought in.",
+    "7": "Angel’s trumpet causes a dry, hallucinating delirium.",
+    "8": "Foxglove slows the heart."
+   },
+   "art_from": "ama",
+   "mood": "pain"
+  },
+  "iris4": {
+   "id": "iris4",
+   "who": "Iris",
+   "scene": "The Glasshouse",
+   "file": "Case file 173 · Iris, owl, night-shift endocrinologist",
+   "note": "Iris cut skewers from the hedge, because they were straight and free.",
+   "clues": [
+    [
+     "Symptoms",
+     "Three hours after the barbecue: nausea, vomiting, blurred vision and a slow, pounding heartbeat."
+    ],
+    [
+     "Obs",
+     "Pulse 38. BP 92/50. Alert but unwell."
+    ],
+    [
+     "ECG",
+     "Complete heart block with ventricular escape."
+    ],
+    [
+     "Bloods",
+     "Potassium 6.4. Creatinine normal. Digoxin assay weakly positive despite her taking no digoxin."
+    ],
+    [
+     "Clue",
+     "A cardiac glycoside from a plant: it cross-reacts with the digoxin assay and behaves like digoxin poisoning."
+    ],
+    [
+     "History",
+     "Meat skewered on green sticks cut from an oleander hedge and grilled."
+    ]
+   ],
+   "solver": "the cardiology and toxicology team",
+   "team": "&#128147; Cardiology and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Castor beans",
+     "src": "A necklace restrung",
+     "toxin": "Ricin"
+    },
+    {
+     "n": 2,
+     "name": "Oleander",
+     "src": "A skewer cut from the hedge",
+     "toxin": "Cardiac glycosides"
+    },
+    {
+     "n": 3,
+     "name": "Giant hogweed",
+     "src": "Cleared with a brushcutter",
+     "toxin": "Furanocoumarins"
+    },
+    {
+     "n": 4,
+     "name": "Cycad seeds",
+     "src": "Ground into flour",
+     "toxin": "Cycasin and BMAA"
+    },
+    {
+     "n": 5,
+     "name": "Dieffenbachia",
+     "src": "A leaf chewed by a toddler",
+     "toxin": "Calcium oxalate raphides"
+    },
+    {
+     "n": 6,
+     "name": "Jequirity bean",
+     "src": "A bracelet bead",
+     "toxin": "Abrin"
+    },
+    {
+     "n": 7,
+     "name": "Angel’s trumpet",
+     "src": "Flowers brewed as tea",
+     "toxin": "Tropane alkaloids"
+    },
+    {
+     "n": 8,
+     "name": "Foxglove",
+     "src": "Leaves mistaken for comfrey",
+     "toxin": "Digitalis"
+    }
+   ],
+   "ans": 2,
+   "answer": "Oleander",
+   "toxin": "Cardiac glycosides",
+   "win": "Oleander poisoning. Every part of the plant holds cardiac glycosides, and they survive cooking: skewers, smoke from burning cuttings and even water from a vase have all caused poisoning.<br><br><b>Pearl:</b> The digoxin level is qualitatively useful (it confirms a glycoside) but the NUMBER means nothing, so antidote dosing is empirical rather than level-based.",
+   "plan": "<b>Antidote:</b> digoxin-specific Fab fragments; they bind oleandrin too. Dosing is empirical, often several vials, guided by the poisons centre.<br><b>Potassium:</b> treat a high potassium, avoiding calcium where possible, as in digoxin toxicity.<br><b>Also:</b> atropine and pacing for bradycardia, charcoal if early (and repeated doses are often used), and continuous monitoring for at least 24 hours.",
+   "recov": "Five vials of Fab. Heart block resolved within two hours, potassium normalised, home on day 3.",
+   "tip": "Never skewer, smoke or burn oleander, and keep cuttings away from the fire. It is one of the most poisonous garden plants in Australia.",
+   "why": {
+    "1": "Castor beans cause bloody diarrhoea and organ failure after a long delay.",
+    "3": "Giant hogweed burns skin in sunlight.",
+    "4": "Cycad seeds cause vomiting and liver injury.",
+    "5": "Dieffenbachia burns the mouth.",
+    "6": "Jequirity bean causes haemorrhagic gastroenteritis.",
+    "7": "Angel’s trumpet speeds the heart and dries the mouth.",
+    "8": "Close! Foxglove is the other garden glycoside and behaves identically, but she cut skewers from an oleander hedge."
+   },
+   "art_from": "iris",
+   "mood": "queasy"
+  },
+  "silk4": {
+   "id": "silk4",
+   "who": "Silk",
+   "scene": "The Glasshouse",
+   "file": "Case file 174 · Silk, spider, surgeon, protective of all eight hands",
+   "note": "Silk cleared the creek bank in shorts, in bright sun, and thought nothing of it.",
+   "clues": [
+    [
+     "Symptoms",
+     "Nothing on the day. At 24 hours: burning, redness and streaky blistering on both forearms and shins."
+    ],
+    [
+     "Exam",
+     "Linear and splash-shaped blisters in the pattern of plant contact. No fever, no systemic upset."
+    ],
+    [
+     "Course",
+     "Blisters settle over a fortnight, leaving dark brown marks that persist for months."
+    ],
+    [
+     "Clue",
+     "Sap plus sunlight: the rash follows where the plant touched, and only on sun-exposed skin."
+    ],
+    [
+     "Key question",
+     "Was it sunny? Covered skin that touched the same plant is unaffected."
+    ],
+    [
+     "History",
+     "Brushcutting a tall umbrella-flowered weed on a creek bank, bare-legged, on a clear day."
+    ]
+   ],
+   "solver": "the ED and dermatology team",
+   "team": "&#128657; ED and dermatology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Castor beans",
+     "src": "A necklace restrung",
+     "toxin": "Ricin"
+    },
+    {
+     "n": 2,
+     "name": "Oleander",
+     "src": "A skewer cut from the hedge",
+     "toxin": "Cardiac glycosides"
+    },
+    {
+     "n": 3,
+     "name": "Giant hogweed",
+     "src": "Cleared with a brushcutter",
+     "toxin": "Furanocoumarins"
+    },
+    {
+     "n": 4,
+     "name": "Cycad seeds",
+     "src": "Ground into flour",
+     "toxin": "Cycasin and BMAA"
+    },
+    {
+     "n": 5,
+     "name": "Dieffenbachia",
+     "src": "A leaf chewed by a toddler",
+     "toxin": "Calcium oxalate raphides"
+    },
+    {
+     "n": 6,
+     "name": "Jequirity bean",
+     "src": "A bracelet bead",
+     "toxin": "Abrin"
+    },
+    {
+     "n": 7,
+     "name": "Angel’s trumpet",
+     "src": "Flowers brewed as tea",
+     "toxin": "Tropane alkaloids"
+    },
+    {
+     "n": 8,
+     "name": "Foxglove",
+     "src": "Leaves mistaken for comfrey",
+     "toxin": "Digitalis"
+    }
+   ],
+   "ans": 3,
+   "answer": "Giant hogweed",
+   "toxin": "Furanocoumarins",
+   "win": "Phytophotodermatitis. Furanocoumarins in the sap bind skin DNA and are activated by ultraviolet light, so the burn needs both sap and sun. Giant hogweed is the famous one; limes, celery, figs and parsnip do the same thing.<br><br><b>Pearl:</b> The bizarre shapes are the clue: streaks, handprints and drip marks. A ‘margarita burn’ on a holiday-maker’s hands is the same reaction from lime juice.",
+   "plan": "<b>First:</b> wash the skin with soap and water as soon as contact is suspected, and keep it out of the sun for 48 hours.<br><b>Then:</b> cool compresses, potent topical corticosteroids, and blister care as for a burn; oral analgesia.<br><b>Eyes:</b> sap in the eye needs urgent ophthalmology: it can cause lasting damage.<br><b>Warn:</b> the brown discolouration can last months, and the skin stays sun-sensitive for weeks.",
+   "recov": "Dressings and topical steroids for ten days. Brown streaks faded over five months. No scarring.",
+   "tip": "Cover up and wash straight away after clearing weeds, and keep the sap off your skin in sunshine. The burn does not start until the next day.",
+   "why": {
+    "1": "Castor beans cause bloody diarrhoea and organ failure.",
+    "2": "Oleander slows the heart.",
+    "4": "Cycad seeds cause vomiting and liver injury.",
+    "5": "Dieffenbachia burns the mouth, not the limbs.",
+    "6": "Jequirity bean causes haemorrhagic gastroenteritis.",
+    "7": "Angel’s trumpet causes delirium.",
+    "8": "Foxglove slows the heart."
+   },
+   "art_from": "silk",
+   "mood": "pain"
+  },
+  "tembi5": {
+   "id": "tembi5",
+   "who": "Tembi",
+   "scene": "The Glasshouse",
+   "file": "Case file 175 · Tembi, giraffe, long neck, longer list of medicines",
+   "note": "Tembi chewed the leaf on a dare and could not speak for an hour.",
+   "clues": [
+    [
+     "Symptoms",
+     "Instant, intense burning of the lips, tongue and throat. Drooling, unable to speak clearly."
+    ],
+    [
+     "Exam",
+     "Tongue and palate red and swollen. Voice muffled. No stridor. Breathing comfortable."
+    ],
+    [
+     "Timing",
+     "The pain began with the FIRST bite, before anything could possibly be absorbed."
+    ],
+    [
+     "Clue",
+     "Needle-shaped calcium oxalate crystals fired mechanically into the tissue, not a systemic toxin."
+    ],
+    [
+     "Risk",
+     "The danger is swelling of the airway, not poisoning."
+    ],
+    [
+     "History",
+     "A houseplant leaf chewed for a dare: a large variegated indoor plant known as dumb cane."
+    ]
+   ],
+   "solver": "the ED team",
+   "team": "&#128657; ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Castor beans",
+     "src": "A necklace restrung",
+     "toxin": "Ricin"
+    },
+    {
+     "n": 2,
+     "name": "Oleander",
+     "src": "A skewer cut from the hedge",
+     "toxin": "Cardiac glycosides"
+    },
+    {
+     "n": 3,
+     "name": "Giant hogweed",
+     "src": "Cleared with a brushcutter",
+     "toxin": "Furanocoumarins"
+    },
+    {
+     "n": 4,
+     "name": "Cycad seeds",
+     "src": "Ground into flour",
+     "toxin": "Cycasin and BMAA"
+    },
+    {
+     "n": 5,
+     "name": "Dieffenbachia",
+     "src": "A leaf chewed by a toddler",
+     "toxin": "Calcium oxalate raphides"
+    },
+    {
+     "n": 6,
+     "name": "Jequirity bean",
+     "src": "A bracelet bead",
+     "toxin": "Abrin"
+    },
+    {
+     "n": 7,
+     "name": "Angel’s trumpet",
+     "src": "Flowers brewed as tea",
+     "toxin": "Tropane alkaloids"
+    },
+    {
+     "n": 8,
+     "name": "Foxglove",
+     "src": "Leaves mistaken for comfrey",
+     "toxin": "Digitalis"
+    }
+   ],
+   "ans": 5,
+   "answer": "Dieffenbachia",
+   "toxin": "Calcium oxalate raphides",
+   "win": "Dieffenbachia (dumb cane) exposure. The plant fires microscopic oxalate needles into the mucosa, which is why the pain is instantaneous. Systemic poisoning essentially does not happen; the common name comes from the loss of speech.<br><br><b>Pearl:</b> Immediate pain means a mechanical irritant. A toxin that has to be absorbed cannot hurt on the first bite.",
+   "plan": "<b>Treatment:</b> rinse the mouth, cold milk or ice to soothe, and simple analgesia.<br><b>Airway:</b> observe for a few hours; significant swelling is rare but is the only real risk, and antihistamines or steroids are used if it occurs.<br><b>Eyes:</b> sap in the eye causes intense pain and corneal injury: irrigate and refer.<br><b>Reassure:</b> most cases need nothing more, and symptoms settle within hours to a day.",
+   "recov": "Ice chips, paracetamol and four hours of watching. Speaking normally by evening, mouth tender for two days.",
+   "tip": "Dumb cane is one of the commonest indoor plants and one of the commonest plant calls about toddlers. Keep it off the floor and out of reach.",
+   "why": {
+    "1": "Castor beans cause delayed bloody diarrhoea.",
+    "2": "Oleander slows the heart.",
+    "3": "Giant hogweed burns the skin a day later.",
+    "4": "Cycad seeds cause vomiting and liver injury.",
+    "6": "Jequirity bean causes haemorrhagic gastroenteritis.",
+    "7": "Angel’s trumpet causes delirium and a dry mouth, not instant burning.",
+    "8": "Foxglove slows the heart."
+   },
+   "art_from": "tembi",
+   "mood": "pain"
+  },
+  "lottie6": {
+   "id": "lottie6",
+   "who": "Lottie",
+   "scene": "The Glasshouse",
+   "file": "Case file 176 · Lottie, axolotl, labels everything except medicines",
+   "note": "Lottie ground the seeds into flour the way the old recipe said, but skipped a step.",
+   "clues": [
+    [
+     "Symptoms",
+     "Four hours after eating: vomiting and abdominal pain, then over the following days, jaundice."
+    ],
+    [
+     "Bloods",
+     "ALT 1,400 on day 2. INR 1.8. Bilirubin rising. Hepatitis serology negative."
+    ],
+    [
+     "Course",
+     "Liver recovers slowly over three weeks with supportive care."
+    ],
+    [
+     "Clue",
+     "A seed flour that is safe ONLY after long soaking and repeated washing, which removes the water-soluble toxin."
+    ],
+    [
+     "Background",
+     "Long-term exposure in some populations has been linked to a motor neurone-like illness."
+    ],
+    [
+     "History",
+     "Cycad (sago palm) seeds ground into flour after a single short rinse."
+    ]
+   ],
+   "solver": "the liver team",
+   "team": "&#129701; Hepatology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Castor beans",
+     "src": "A necklace restrung",
+     "toxin": "Ricin"
+    },
+    {
+     "n": 2,
+     "name": "Oleander",
+     "src": "A skewer cut from the hedge",
+     "toxin": "Cardiac glycosides"
+    },
+    {
+     "n": 3,
+     "name": "Giant hogweed",
+     "src": "Cleared with a brushcutter",
+     "toxin": "Furanocoumarins"
+    },
+    {
+     "n": 4,
+     "name": "Cycad seeds",
+     "src": "Ground into flour",
+     "toxin": "Cycasin and BMAA"
+    },
+    {
+     "n": 5,
+     "name": "Dieffenbachia",
+     "src": "A leaf chewed by a toddler",
+     "toxin": "Calcium oxalate raphides"
+    },
+    {
+     "n": 6,
+     "name": "Jequirity bean",
+     "src": "A bracelet bead",
+     "toxin": "Abrin"
+    },
+    {
+     "n": 7,
+     "name": "Angel’s trumpet",
+     "src": "Flowers brewed as tea",
+     "toxin": "Tropane alkaloids"
+    },
+    {
+     "n": 8,
+     "name": "Foxglove",
+     "src": "Leaves mistaken for comfrey",
+     "toxin": "Digitalis"
+    }
+   ],
+   "ans": 4,
+   "answer": "Cycad seeds",
+   "toxin": "Cycasin and BMAA",
+   "win": "Cycad seed poisoning. Cycasin is a potent liver toxin, and traditional preparation — days of soaking, repeated changes of water, fermentation — exists precisely to remove it. Skipping that is what causes poisoning.<br><br><b>Pearl:</b> Cycad seeds are also the commonest fatal plant poisoning of dogs in Australia, because the seeds fall in gardens and dogs chew them.",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> supportive. Fluids, antiemetics, and serial liver function and clotting.<br><b>Watch for:</b> acute liver failure — encephalopathy, a rising INR, hypoglycaemia — and refer to a liver unit if those appear.<br><b>Also:</b> charcoal if early, and avoid further hepatotoxins including alcohol and paracetamol beyond normal doses.",
+   "recov": "Three weeks of monitoring, no transplant needed. Liver tests normal at eight weeks.",
+   "tip": "Traditional preparation methods are not decoration: they are detoxification. If a food needs days of soaking, it needs days of soaking.",
+   "why": {
+    "1": "Castor beans cause bloody diarrhoea and multi-organ failure.",
+    "2": "Oleander slows the heart.",
+    "3": "Giant hogweed burns skin in sunlight.",
+    "5": "Dieffenbachia burns the mouth instantly.",
+    "6": "Jequirity bean causes haemorrhagic gastroenteritis.",
+    "7": "Angel’s trumpet causes delirium.",
+    "8": "Foxglove slows the heart."
+   },
+   "art_from": "lottie",
+   "mood": "queasy"
+  },
+  "saga5": {
+   "id": "saga5",
+   "who": "Saga",
+   "scene": "Old Stock",
+   "file": "Case file 177 · Saga, otter, overcommitted gardener",
+   "note": "Saga used the dusty old tin from the orchard shed, because a weed is a weed.",
+   "clues": [
+    [
+     "Symptoms",
+     "Hours after exposure: vomiting and rice-water diarrhoea, with a metallic taste and a garlic smell on the breath."
+    ],
+    [
+     "Weeks later",
+     "Burning pins and needles in the feet climbing upwards, and weakness."
+    ],
+    [
+     "Exam",
+     "Peripheral neuropathy in a stocking distribution. White transverse lines across the nails."
+    ],
+    [
+     "Bloods",
+     "Anaemia with basophilic stippling. Liver enzymes mildly raised. 24-hour urine heavy metals abnormal."
+    ],
+    [
+     "Clue",
+     "Gut storm first, painful ascending neuropathy weeks later, plus Mees’ lines on the nails."
+    ],
+    [
+     "History",
+     "An unlabelled orchard spray from the 1960s, mixed and applied without gloves or a mask."
+    ]
+   ],
+   "solver": "the toxicology team",
+   "team": "&#129514; Toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Arsenic",
+     "src": "An old orchard spray",
+     "toxin": "Arsenic"
+    },
+    {
+     "n": 2,
+     "name": "Thallium",
+     "src": "A tin of ant poison",
+     "toxin": "Thallium"
+    },
+    {
+     "n": 3,
+     "name": "Cadmium fume",
+     "src": "Brazing plated steel",
+     "toxin": "Cadmium"
+    },
+    {
+     "n": 4,
+     "name": "Phosphine",
+     "src": "A fumigated grain shipment",
+     "toxin": "Phosphine gas"
+    },
+    {
+     "n": 5,
+     "name": "Vitamin D",
+     "src": "A mis-made supplement",
+     "toxin": "Hypercalcaemia"
+    },
+    {
+     "n": 6,
+     "name": "Lead",
+     "src": "Old paint dust",
+     "toxin": "Lead"
+    },
+    {
+     "n": 7,
+     "name": "Mercury salts",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 8,
+     "name": "Selenium",
+     "src": "A supplement batch gone wrong",
+     "toxin": "Selenium"
+    }
+   ],
+   "ans": 1,
+   "answer": "Arsenic",
+   "toxin": "Arsenic",
+   "win": "Arsenic poisoning. Old orchard and timber products contain arsenic in quantity. Acute poisoning is a gut catastrophe; the painful sensory neuropathy and Mees’ lines arrive weeks later.<br><br><b>Pearl:</b> Seafood raises total urinary arsenic through harmless organic arsenic. Ask about seafood, and speciate the urine, before calling a result positive.",
+   "plan": "<b>Chelation:</b> for symptomatic acute poisoning: dimercaprol (BAL), or succimer (DMSA) orally once the gut works, on poisons centre advice.<br><b>Support:</b> large-volume fluid resuscitation, electrolyte correction, and cardiac monitoring — arsenic prolongs the QT and causes torsades.<br><b>Also:</b> 24-hour urine arsenic with speciation, remove the source, and check anyone else exposed.<br><b>Note:</b> chelation does little for established neuropathy, which recovers slowly over months.",
+   "recov": "Chelated for ten days. The diarrhoea settled within 48 hours; the neuropathy took nine months to improve and never fully resolved.",
+   "tip": "Old sheds hold chemicals that are illegal now. Take unlabelled tins to a chemical collection; never mix and use them.",
+   "why": {
+    "2": "Thallium causes a painful neuropathy too, but with dramatic hair loss at two to three weeks.",
+    "3": "Cadmium fume causes a pneumonitis the same day.",
+    "4": "Phosphine causes vomiting and shock with a garlic smell, but acutely, not a neuropathy over weeks.",
+    "5": "Vitamin D causes thirst, constipation and confusion from a high calcium.",
+    "6": "Lead causes colic and anaemia without rice-water diarrhoea.",
+    "7": "Mercury salts attack the kidneys.",
+    "8": "Selenium causes hair loss and a garlic odour, but not this gut storm."
+   },
+   "art_from": "saga",
+   "mood": "queasy"
+  },
+  "locum6": {
+   "id": "locum6",
+   "who": "Locum",
+   "scene": "Old Stock",
+   "file": "Case file 178 · Locum, bat, night-shift veteran",
+   "note": "Locum put the old ant powder down in the kitchen, and three weeks later his hair was on the pillow.",
+   "clues": [
+    [
+     "Symptoms",
+     "Week 1: vomiting and constipation, then burning painful feet, so painful he could not bear a sheet on them."
+    ],
+    [
+     "Week 3",
+     "Hair comes out in handfuls, including eyebrows, leaving the inner third intact."
+    ],
+    [
+     "Exam",
+     "Severe painful sensory neuropathy. Tachycardia. Dark pigmentation at the hair roots under the microscope."
+    ],
+    [
+     "Bloods",
+     "Potassium low. Urine heavy metal screen abnormal."
+    ],
+    [
+     "Clue",
+     "Painful neuropathy FIRST, then dramatic hair loss at two to three weeks: a near-unique sequence."
+    ],
+    [
+     "History",
+     "An unlabelled tin of ant poison from the back of a shed, decades old, scattered near food preparation."
+    ]
+   ],
+   "solver": "the toxicology and neurology team",
+   "team": "&#129514; Toxicology and neurology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Arsenic",
+     "src": "An old orchard spray",
+     "toxin": "Arsenic"
+    },
+    {
+     "n": 2,
+     "name": "Thallium",
+     "src": "A tin of ant poison",
+     "toxin": "Thallium"
+    },
+    {
+     "n": 3,
+     "name": "Cadmium fume",
+     "src": "Brazing plated steel",
+     "toxin": "Cadmium"
+    },
+    {
+     "n": 4,
+     "name": "Phosphine",
+     "src": "A fumigated grain shipment",
+     "toxin": "Phosphine gas"
+    },
+    {
+     "n": 5,
+     "name": "Vitamin D",
+     "src": "A mis-made supplement",
+     "toxin": "Hypercalcaemia"
+    },
+    {
+     "n": 6,
+     "name": "Lead",
+     "src": "Old paint dust",
+     "toxin": "Lead"
+    },
+    {
+     "n": 7,
+     "name": "Mercury salts",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 8,
+     "name": "Selenium",
+     "src": "A supplement batch gone wrong",
+     "toxin": "Selenium"
+    }
+   ],
+   "ans": 2,
+   "answer": "Thallium",
+   "toxin": "Thallium",
+   "win": "Thallium poisoning. Once a common rodent and ant poison, now banned nearly everywhere; the classic triad is gastroenteritis, painful peripheral neuropathy and alopecia.<br><br><b>Pearl:</b> The time course is the diagnosis. Hair loss at 2 to 3 weeks after a painful neuropathy is thallium until proven otherwise, and the diagnosis is usually made weeks late.",
+   "plan": "<b>Antidote:</b> Prussian blue (ferric hexacyanoferrate) orally; it traps thallium in the gut and interrupts its recycling.<br><b>Also:</b> activated charcoal, potassium repletion with care (potassium can mobilise thallium and transiently worsen symptoms), and haemodialysis early in severe cases.<br><b>Support:</b> analgesia for the neuropathy, often needing neuropathic agents, and physiotherapy.<br><b>And:</b> notify the poisons centre and police, since deliberate thallium poisoning has a long history.",
+   "recov": "Prussian blue for three weeks. The pain eased by month two; his hair regrew by month six. Mild numbness remains.",
+   "tip": "Take old pesticide tins to a chemical collection. Several of the worst poisons in medical history are sitting in Australian sheds.",
+   "why": {
+    "1": "Arsenic causes rice-water diarrhoea and Mees’ lines, without this hair loss.",
+    "3": "Cadmium fume causes a pneumonitis within hours.",
+    "4": "Phosphine causes acute vomiting and shock.",
+    "5": "Vitamin D causes thirst and confusion from a high calcium.",
+    "6": "Lead causes colic and stippled red cells.",
+    "7": "Mercury salts attack the kidneys.",
+    "8": "Close! Selenium also causes hair loss and a garlic smell, but not a severe painful neuropathy first."
+   },
+   "art_from": "locum",
+   "mood": "pain"
+  },
+  "mei6": {
+   "id": "mei6",
+   "who": "Mei",
+   "scene": "Old Stock",
+   "file": "Case file 179 · Mei, lab mouse, cheese purist",
+   "note": "Mei brazed the plated bracket in a corner of the workshop, and by midnight could not breathe.",
+   "clues": [
+    [
+     "Symptoms",
+     "Mild throat irritation and cough while working, then feeling well. Eight hours later: severe breathlessness and fever."
+    ],
+    [
+     "Exam",
+     "Crackles throughout, saturation 83% on air, using accessory muscles."
+    ],
+    [
+     "Imaging",
+     "Chest X-ray clear at first; at 12 hours, widespread pulmonary oedema."
+    ],
+    [
+     "Course",
+     "Worsens over 48 hours; needs intubation on day 2."
+    ],
+    [
+     "Clue",
+     "Looks like metal fume fever but does not settle: it gets worse, with hypoxia and oedema."
+    ],
+    [
+     "History",
+     "Brazing cadmium-plated steel in an unventilated workshop, no respirator."
+    ]
+   ],
+   "solver": "the ICU team",
+   "team": "&#128137; ICU’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Arsenic",
+     "src": "An old orchard spray",
+     "toxin": "Arsenic"
+    },
+    {
+     "n": 2,
+     "name": "Thallium",
+     "src": "A tin of ant poison",
+     "toxin": "Thallium"
+    },
+    {
+     "n": 3,
+     "name": "Cadmium fume",
+     "src": "Brazing plated steel",
+     "toxin": "Cadmium"
+    },
+    {
+     "n": 4,
+     "name": "Phosphine",
+     "src": "A fumigated grain shipment",
+     "toxin": "Phosphine gas"
+    },
+    {
+     "n": 5,
+     "name": "Vitamin D",
+     "src": "A mis-made supplement",
+     "toxin": "Hypercalcaemia"
+    },
+    {
+     "n": 6,
+     "name": "Lead",
+     "src": "Old paint dust",
+     "toxin": "Lead"
+    },
+    {
+     "n": 7,
+     "name": "Mercury salts",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 8,
+     "name": "Selenium",
+     "src": "A supplement batch gone wrong",
+     "toxin": "Selenium"
+    }
+   ],
+   "ans": 3,
+   "answer": "Cadmium fume",
+   "toxin": "Cadmium",
+   "win": "Acute cadmium fume pneumonitis. It opens like metal fume fever, which is harmless and settles in a day, and then diverges: chemical pneumonitis, pulmonary oedema and sometimes death.<br><br><b>Pearl:</b> Any welder or brazer whose ‘metal fume fever’ is getting WORSE at 8 to 24 hours needs assessing for cadmium. Zinc fume fever improves; cadmium does not.",
+   "plan": "<b>Treatment:</b> supportive and aggressive. Oxygen, non-invasive or invasive ventilation, careful fluid balance.<br><b>Chelation:</b> NOT used acutely: it can worsen kidney injury by redistributing cadmium. Discuss with the poisons centre.<br><b>Steroids:</b> often given, with limited evidence.<br><b>Follow-up:</b> lung function and renal monitoring; chronic exposure causes emphysema, kidney tubular damage and bone disease.",
+   "recov": "Ventilated for six days. Lung function at 20% below predicted at three months, slowly improving. She now brazes with extraction and a respirator.",
+   "tip": "Cadmium plating is still on old hardware. Never braze, weld or grind plated metal without extraction, and never in a corner with the door shut.",
+   "why": {
+    "1": "Arsenic causes a gut storm then a neuropathy.",
+    "2": "Thallium causes neuropathy then hair loss.",
+    "4": "Phosphine comes from fumigated grain, with vomiting and shock.",
+    "5": "Vitamin D causes a high calcium.",
+    "6": "Lead causes colic and anaemia.",
+    "7": "Mercury salts attack the kidneys.",
+    "8": "Selenium causes hair loss and a garlic smell."
+   },
+   "art_from": "mei",
+   "mood": "sweaty"
+  },
+  "mira5": {
+   "id": "mira5",
+   "who": "Mira",
+   "scene": "Old Stock",
+   "file": "Case file 180 · Mira, chameleon, blends in, spots everything",
+   "note": "Mira opened the container to check the grain, and the smell of garlic hit her.",
+   "clues": [
+    [
+     "Symptoms",
+     "Within an hour of entering: headache, vomiting, chest tightness and crushing abdominal pain."
+    ],
+    [
+     "Exam",
+     "Shocked: BP 72/40, mottled, agitated. A garlic or decaying-fish smell on the breath."
+    ],
+    [
+     "Bloods",
+     "Severe metabolic acidosis, lactate 12, magnesium low. ECG shows ST changes and frequent ectopy."
+    ],
+    [
+     "Course",
+     "Profound shock resistant to fluids, with liver and kidney injury from day 2."
+    ],
+    [
+     "Clue",
+     "A fumigant gas released when its tablets meet moisture: shock and acidosis out of all proportion to the exposure."
+    ],
+    [
+     "History",
+     "A sealed shipping container of grain fumigated with aluminium phosphide tablets, opened and entered early."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Arsenic",
+     "src": "An old orchard spray",
+     "toxin": "Arsenic"
+    },
+    {
+     "n": 2,
+     "name": "Thallium",
+     "src": "A tin of ant poison",
+     "toxin": "Thallium"
+    },
+    {
+     "n": 3,
+     "name": "Cadmium fume",
+     "src": "Brazing plated steel",
+     "toxin": "Cadmium"
+    },
+    {
+     "n": 4,
+     "name": "Phosphine",
+     "src": "A fumigated grain shipment",
+     "toxin": "Phosphine gas"
+    },
+    {
+     "n": 5,
+     "name": "Vitamin D",
+     "src": "A mis-made supplement",
+     "toxin": "Hypercalcaemia"
+    },
+    {
+     "n": 6,
+     "name": "Lead",
+     "src": "Old paint dust",
+     "toxin": "Lead"
+    },
+    {
+     "n": 7,
+     "name": "Mercury salts",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 8,
+     "name": "Selenium",
+     "src": "A supplement batch gone wrong",
+     "toxin": "Selenium"
+    }
+   ],
+   "ans": 4,
+   "answer": "Phosphine",
+   "toxin": "Phosphine gas",
+   "win": "Phosphine poisoning. Aluminium and zinc phosphide tablets release phosphine on contact with moisture; it poisons mitochondria, and refractory shock is the usual cause of death. There is no antidote, and mortality is high.<br><br><b>Pearl:</b> Rescuers and hospital staff can be exposed from the patient’s vomit and breath. Ventilate the area, use protective equipment, and avoid mouth-to-mouth.",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> this is cardiovascular support. Fluids cautiously, early vasopressors, magnesium replacement, and bicarbonate for severe acidosis.<br><b>Reported options:</b> intravenous lipid emulsion and ECMO have been used in refractory shock.<br><b>Also:</b> no gastric lavage with water for ingested tablets (water releases more gas); decontaminate in a ventilated area; monitor liver and kidney function for days.",
+   "recov": "Four days of vasopressors and magnesium, dialysis for a week. She survived, which is not the usual outcome, and was off work for three months.",
+   "tip": "A fumigated container must be aired and gas-tested before anyone goes in. The garlic smell means get out, not take a closer look.",
+   "why": {
+    "1": "Arsenic causes rice-water diarrhoea then a neuropathy.",
+    "2": "Thallium causes neuropathy then hair loss.",
+    "3": "Cadmium fume causes delayed lung oedema, not shock within the hour.",
+    "5": "Vitamin D causes a high calcium over weeks.",
+    "6": "Lead causes colic over weeks.",
+    "7": "Mercury salts attack the kidneys.",
+    "8": "Selenium causes hair loss and a garlic smell, but not refractory shock."
+   },
+   "art_from": "mira",
+   "mood": "pain"
+  },
+  "pebble5": {
+   "id": "pebble5",
+   "who": "Pebble",
+   "scene": "Old Stock",
+   "file": "Case file 181 · Pebble, penguin (very lost), deep-dive enthusiast",
+   "note": "Pebble took the drops as directed. The bottle was the problem.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six weeks of thirst, passing lots of urine, constipation, and then confusion and vomiting."
+    ],
+    [
+     "Exam",
+     "Dry, drowsy, weak. No focal signs."
+    ],
+    [
+     "Bloods",
+     "Calcium 3.6 (very high). Creatinine doubled. PTH suppressed. 25-hydroxyvitamin D enormously raised."
+    ],
+    [
+     "Imaging",
+     "Ultrasound shows nephrocalcinosis."
+    ],
+    [
+     "Clue",
+     "A high calcium with a SUPPRESSED parathyroid hormone and a huge vitamin D level: the vitamin is driving it."
+    ],
+    [
+     "History",
+     "A mail-order supplement whose drops turned out to hold far more than the label claimed."
+    ]
+   ],
+   "solver": "the endocrine and renal team",
+   "team": "&#129516; Endocrinology and renal’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Arsenic",
+     "src": "An old orchard spray",
+     "toxin": "Arsenic"
+    },
+    {
+     "n": 2,
+     "name": "Thallium",
+     "src": "A tin of ant poison",
+     "toxin": "Thallium"
+    },
+    {
+     "n": 3,
+     "name": "Cadmium fume",
+     "src": "Brazing plated steel",
+     "toxin": "Cadmium"
+    },
+    {
+     "n": 4,
+     "name": "Phosphine",
+     "src": "A fumigated grain shipment",
+     "toxin": "Phosphine gas"
+    },
+    {
+     "n": 5,
+     "name": "Vitamin D",
+     "src": "A mis-made supplement",
+     "toxin": "Hypercalcaemia"
+    },
+    {
+     "n": 6,
+     "name": "Lead",
+     "src": "Old paint dust",
+     "toxin": "Lead"
+    },
+    {
+     "n": 7,
+     "name": "Mercury salts",
+     "src": "A skin-lightening cream",
+     "toxin": "Inorganic mercury"
+    },
+    {
+     "n": 8,
+     "name": "Selenium",
+     "src": "A supplement batch gone wrong",
+     "toxin": "Selenium"
+    }
+   ],
+   "ans": 5,
+   "answer": "Vitamin D",
+   "toxin": "Hypercalcaemia",
+   "win": "Vitamin D toxicity. It is fat-soluble, so it accumulates for months, and mislabelled or mis-compounded supplements are a recognised cause. Sunshine never causes it; supplements do.<br><br><b>Pearl:</b> A high calcium with a suppressed PTH points away from hyperparathyroidism and towards vitamin D, malignancy or granulomatous disease. The vitamin D level settles which.",
+   "plan": "<b>First:</b> stop the supplement, and all calcium.<br><b>Then:</b> generous IV normal saline to restore volume and promote calcium excretion. Loop diuretics only once volume-replete, if at all.<br><b>Drugs:</b> corticosteroids reduce vitamin D-driven absorption; bisphosphonates or denosumab for severe or persistent hypercalcaemia, on specialist advice.<br><b>Expect:</b> a long tail. The calcium can stay high for weeks to months because the vitamin is stored in fat.",
+   "recov": "Ten days in hospital, saline, prednisolone and one dose of a bisphosphonate. Calcium normal at six weeks, kidney function back to near baseline by three months.",
+   "tip": "Buy supplements from a regulated source, and do not take high-dose vitamin D without a reason and a blood test. More is not better: it is stored.",
+   "why": {
+    "1": "Arsenic causes a gut storm then a neuropathy.",
+    "2": "Thallium causes neuropathy then hair loss.",
+    "3": "Cadmium fume causes a pneumonitis.",
+    "4": "Phosphine causes acute shock.",
+    "6": "Lead causes colic and anaemia with stippled red cells.",
+    "7": "Mercury salts attack the kidneys without a high calcium.",
+    "8": "Selenium causes hair loss, brittle nails and a garlic smell."
+   },
+   "art_from": "pebble",
+   "mood": "sleepy"
   }
  }
 }
