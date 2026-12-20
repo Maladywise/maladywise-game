@@ -1,12 +1,43 @@
 # Condition quizzes (21 Nov 2026): search-led "[condition] quiz" pages. 5 common, 5 rare. 12 questions each, easy to hard.
 # Built by build.py with the simple text quizzes. First option correct (shuffled on build). Education first: every answer teaches something useful.
 from anat import Q
+import json
+import os
+import re
+
+_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def _facts():
+    """Fact sheet URLs, from MW_FACTS in assets/site.js. Used to link a quiz to its own sheet."""
+    try:
+        s = open(os.path.join(_ROOT, "assets", "site.js"), encoding="utf-8").read()
+        m = re.search(r"window\.MW_FACTS\s*=\s*(\{.*?\});?\s*$", s, re.S | re.M)
+        return {u for u, v in json.loads(m.group(1)).items() if v.get("k") == "fact"} if m else set()
+    except Exception:
+        return set()
+
+
+FACTS = _facts()
+
+GENERIC_CTA = ('<p class="qk-cta"><b>Want more?</b> Try today\u2019s <a href="/dxtective/">Dxtective</a> '
+               'case or browse our <a href="/conditions/">condition fact sheets</a>.</p>')
+
+
+def default_cta(slug, name):
+    """21 Dec 2026 (owner): when a quiz has a fact sheet of its own, send readers there rather than to
+    the hub. 21 quizzes were pointing at /conditions/ while their own sheet sat one slug away."""
+    u = "/%s/" % slug
+    if u in FACTS:
+        return ('<p class="qk-cta"><b>Want more?</b> Read the <a href="%s">%s page</a>, then try '
+                'today\u2019s <a href="/dxtective/">Dxtective</a> case.</p>' % (u, name.lower()))
+    return GENERIC_CTA
 
 
 def C(slug, name, emoji, desc, lede, qs, faqs, cta=""):
     return dict(path="/%s-quiz/" % slug, qid=slug, emoji=emoji, og="tools", cond=True,
                 h1="%s Quiz" % name, title="%s Quiz: Test What You Know" % name, desc=desc, lede=lede,
-                cta=cta or '<p class="qk-cta"><b>Want more?</b> Try today’s <a href="/dxtective/">Dxtective</a> case or browse our <a href="/conditions/">condition fact sheets</a>.</p>',
+                cta=cta or default_cta(slug, name),
                 qs=qs, faqs=faqs)
 
 
