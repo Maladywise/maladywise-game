@@ -1129,7 +1129,7 @@
       var lost = /stumped|no luck|beaten|unsolved|better luck|out of (?:clues|guesses|lives)/i.test(body.join(" "));
       body.forEach(function (ln, i) { items.push({ k: "b", t: ln, f: i ? "500 36px Poppins,system-ui,sans-serif" : "700 50px Poppins,system-ui,sans-serif", h: i ? 56 : 70 }); });
       if (lost) items.push({ k: "s", t: "A new one every day at midnight.", f: "500 34px Poppins,system-ui,sans-serif", h: 62 });
-      var tot = items.reduce(function (a, it) { return a + it.h; }, 0), top = 172, bot = H - 280;
+      var tot = items.reduce(function (a, it) { return a + it.h; }, 0), top = 172, bot = H - 330;
       var y = top + Math.max(30, (bot - top - tot) / 2);
       items.forEach(function (it) {
         if (it.k === "gap") { y += it.h; return; }
@@ -1142,11 +1142,11 @@
       });
       var path = (d.url || shareURL()).replace(/^https?:\/\//, "").replace(/\?.*$/, "").replace(/\/$/, ""), cta = "Play free: " + path;
       fit(cta, "600 36px Poppins,system-ui,sans-serif", 640); var cw = Math.min(W - 200, x.measureText(cta).width + 90);
-      x.fillStyle = acc; rr(W / 2 - cw / 2, H - 252, cw, 80, 40); x.fill(); x.fillStyle = "#FFFFFF"; x.fillText(cta, W / 2, H - 199);
+      x.fillStyle = acc; rr(W / 2 - cw / 2, H - 300, cw, 80, 40); x.fill(); x.fillStyle = "#FFFFFF"; x.fillText(cta, W / 2, H - 247);
       x.fillStyle = mut; x.font = "500 26px Poppins,system-ui,sans-serif"; x.fillText("Free daily medical puzzles", W / 2, H - 60);
       var gm = window.MW_curGame, mid = gm && gm.id, mi = new Image(), done1 = false;
       function finish() { if (done1) return; done1 = true; c.toBlob(after, "image/png"); }
-      if (mid) { mi.onload = function () { try { x.drawImage(mi, W - 300, H - 470, 210, 210); } catch (e) {} finish(); }; mi.onerror = finish; mi.src = (NORMIE && gm.normieMascot ? "/assets/mascots/normie/" : "/assets/mascots/") + mid + ".svg"; setTimeout(finish, 2500); } else finish();
+      if (mid) { mi.onload = function () { try { x.drawImage(mi, W - 300, H - 525, 210, 210); } catch (e) {} finish(); }; mi.onerror = finish; mi.src = (NORMIE && gm.normieMascot ? "/assets/mascots/normie/" : "/assets/mascots/") + mid + ".svg"; setTimeout(finish, 2500); } else finish();
       function after(blob) {
         btn.textContent = old; btn.disabled = false; if (!blob) return;
         var g = window.MW_curGame, name = ((g && g.id) || "malady-wise") + "-result.png", file = null;
