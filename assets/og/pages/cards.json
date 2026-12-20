@@ -76,6 +76,13 @@
 "label": "Condition",
 "title": "Addison’s Disease"
 },
+"addisons-disease-quiz": {
+"url": "/addisons-disease-quiz/",
+"key": "60b2f667970f",
+"v": "ca08f855",
+"label": "Practice quiz",
+"title": "Addison’s Disease"
+},
 "adhd": {
 "url": "/adhd/",
 "key": "ab4f6dfda138",
@@ -96,6 +103,13 @@
 "v": "e9e6a217",
 "label": "Condition",
 "title": "ADHD in Children"
+},
+"adhd-quiz": {
+"url": "/adhd-quiz/",
+"key": "574dc209bdb4",
+"v": "1b31877d",
+"label": "Practice quiz",
+"title": "ADHD"
 },
 "adpkd": {
 "url": "/adpkd/",
@@ -159,6 +173,13 @@
 "v": "ee714918",
 "label": "Condition",
 "title": "Aluminium"
+},
+"anaemia-quiz": {
+"url": "/anaemia-quiz/",
+"key": "ca9932ede2a6",
+"v": "5c1a91de",
+"label": "Practice quiz",
+"title": "Anaemia"
 },
 "anal-fissure": {
 "url": "/anal-fissure/",
@@ -237,11 +258,25 @@
 "label": "Condition",
 "title": "Asthma"
 },
+"asthma-quiz": {
+"url": "/asthma-quiz/",
+"key": "ea3e3ecf5b06",
+"v": "ca69e911",
+"label": "Practice quiz",
+"title": "Asthma"
+},
 "atrial-fibrillation": {
 "url": "/atrial-fibrillation/",
 "key": "4db54d4c6e29",
 "v": "f5ef1519",
 "label": "Condition",
+"title": "Atrial Fibrillation"
+},
+"atrial-fibrillation-quiz": {
+"url": "/atrial-fibrillation-quiz/",
+"key": "16bcf345bd0f",
+"v": "443afe9a",
+"label": "Practice quiz",
 "title": "Atrial Fibrillation"
 },
 "atypical-presentations": {
@@ -250,6 +285,13 @@
 "v": "bf162997",
 "label": "Condition",
 "title": "Not textbook"
+},
+"atypical-presentations-quiz": {
+"url": "/atypical-presentations-quiz/",
+"key": "2b8e9ea2befc",
+"v": "089b0918",
+"label": "Practice quiz",
+"title": "Atypical Presentations"
 },
 "autism": {
 "url": "/autism/",
@@ -783,6 +825,13 @@
 "label": "Condition",
 "title": "Coeliac Disease"
 },
+"coeliac-disease-quiz": {
+"url": "/coeliac-disease-quiz/",
+"key": "6bbc21bb802e",
+"v": "92e4c5a3",
+"label": "Practice quiz",
+"title": "Coeliac Disease"
+},
 "cold-sores": {
 "url": "/cold-sores/",
 "key": "34f4975b3570",
@@ -839,6 +888,13 @@
 "label": "Condition",
 "title": "Concussion"
 },
+"concussion-quiz": {
+"url": "/concussion-quiz/",
+"key": "2c9631078217",
+"v": "896e24bc",
+"label": "Practice quiz",
+"title": "Concussion"
+},
 "congenital-ptosis": {
 "url": "/congenital-ptosis/",
 "key": "74c2e2205700",
@@ -879,6 +935,13 @@
 "key": "7edda219e9c9",
 "v": "f3c31135",
 "label": "Condition",
+"title": "COPD"
+},
+"copd-quiz": {
+"url": "/copd-quiz/",
+"key": "7177b219886d",
+"v": "cc597887",
+"label": "Practice quiz",
 "title": "COPD"
 },
 "copper": {
@@ -1049,6 +1112,13 @@
 "label": "Condition",
 "title": "Complex regional pain syndrome (CRPS)"
 },
+"ct-quiz": {
+"url": "/ct-quiz/",
+"key": "ffc985ff44d4",
+"v": "2868be60",
+"label": "Practice quiz",
+"title": "CT Scan"
+},
 "cte": {
 "url": "/cte/",
 "key": "1bd44eea16ca",
@@ -1069,6 +1139,13 @@
 "v": "a3cccc7f",
 "label": "Condition",
 "title": "Cushing's syndrome"
+},
+"cushings-syndrome-quiz": {
+"url": "/cushings-syndrome-quiz/",
+"key": "7f1e0cb4c236",
+"v": "848d7b62",
+"label": "Practice quiz",
+"title": "Cushing’s Syndrome"
 },
 "cyclical-vomiting-syndrome": {
 "url": "/cyclical-vomiting-syndrome/",
@@ -1273,6 +1350,13 @@
 "label": "Condition",
 "title": "Lowering Your Dementia Risk"
 },
+"dementia-quiz": {
+"url": "/dementia-quiz/",
+"key": "ee439f3c69bf",
+"v": "d6a567f7",
+"label": "Practice quiz",
+"title": "Dementia"
+},
 "dengue-fever": {
 "url": "/dengue-fever/",
 "key": "830e2497684d",
@@ -1328,6 +1412,13 @@
 "v": "045f4cef",
 "label": "For doctors",
 "title": "For doctors"
+},
+"dosage-calculation-quiz": {
+"url": "/dosage-calculation-quiz/",
+"key": "80255188a9fb",
+"v": "ddc07695",
+"label": "Practice quiz",
+"title": "Dosage Calculation"
 },
 "drowning": {
 "url": "/drowning/",
@@ -1392,12 +1483,26 @@
 "label": "Condition",
 "title": "Eczema"
 },
+"eczema-quiz": {
+"url": "/eczema-quiz/",
+"key": "15b522ceaef2",
+"v": "48c14400",
+"label": "Practice quiz",
+"title": "Eczema"
+},
 "ehlers-danlos-syndrome": {
 "url": "/ehlers-danlos-syndrome/",
 "key": "b4bcbb9c97fd",
 "v": "54ef5cea",
 "label": "Condition",
 "title": "Ehlers-Danlos Syndromes and Hypermobility"
+},
+"ehlers-danlos-syndrome-quiz": {
+"url": "/ehlers-danlos-syndrome-quiz/",
+"key": "3f12df388da4",
+"v": "df9efa2d",
+"label": "Practice quiz",
+"title": "Ehlers-Danlos Syndrome"
 },
 "encephalitis-lethargica": {
 "url": "/encephalitis-lethargica/",
@@ -1411,6 +1516,13 @@
 "key": "5ee09d8c12e9",
 "v": "f4e465d2",
 "label": "Condition",
+"title": "Endometriosis"
+},
+"endometriosis-quiz": {
+"url": "/endometriosis-quiz/",
+"key": "f02092d31498",
+"v": "35c1101d",
+"label": "Practice quiz",
 "title": "Endometriosis"
 },
 "enlarged-prostate": {
@@ -1433,6 +1545,13 @@
 "v": "831650ae",
 "label": "Condition",
 "title": "Epiglottitis"
+},
+"epilepsy-quiz": {
+"url": "/epilepsy-quiz/",
+"key": "8ce54ae92583",
+"v": "625f4b79",
+"label": "Practice quiz",
+"title": "Epilepsy"
 },
 "erectile-dysfunction": {
 "url": "/erectile-dysfunction/",
@@ -1602,6 +1721,13 @@
 "label": "Condition",
 "title": "Fatty Liver (MASLD)"
 },
+"fatty-liver-quiz": {
+"url": "/fatty-liver-quiz/",
+"key": "441188307fd7",
+"v": "559a5e62",
+"label": "Practice quiz",
+"title": "Fatty Liver"
+},
 "febrile-seizures": {
 "url": "/febrile-seizures/",
 "key": "4426720f03bd",
@@ -1636,6 +1762,13 @@
 "v": "61e33d30",
 "label": "Condition",
 "title": "Fibromyalgia"
+},
+"first-aid-quiz": {
+"url": "/first-aid-quiz/",
+"key": "5830fd7f4123",
+"v": "2a5b29b9",
+"label": "Practice quiz",
+"title": "CPR and First Aid"
 },
 "flu-and-covid": {
 "url": "/flu-and-covid/",
@@ -1819,6 +1952,13 @@
 "label": "Condition",
 "title": "Gout"
 },
+"gout-quiz": {
+"url": "/gout-quiz/",
+"key": "92f5390f5a4f",
+"v": "a40d5ae2",
+"label": "Practice quiz",
+"title": "Gout"
+},
 "granulomatosis-with-polyangiitis": {
 "url": "/granulomatosis-with-polyangiitis/",
 "key": "419f8ba0cc03",
@@ -1840,6 +1980,13 @@
 "label": "Condition",
 "title": "Guillain-Barre syndrome"
 },
+"guillain-barre-syndrome-quiz": {
+"url": "/guillain-barre-syndrome-quiz/",
+"key": "2ef3fcd4cf28",
+"v": "ff30a984",
+"label": "Practice quiz",
+"title": "Guillain–Barré Syndrome"
+},
 "guinea-worm": {
 "url": "/guinea-worm/",
 "key": "6f4f2bec2d79",
@@ -1859,6 +2006,13 @@
 "key": "bb9059def1e3",
 "v": "b4b99b52",
 "label": "Condition",
+"title": "Haemochromatosis"
+},
+"haemochromatosis-quiz": {
+"url": "/haemochromatosis-quiz/",
+"key": "90c790d582b6",
+"v": "5609df47",
+"label": "Practice quiz",
 "title": "Haemochromatosis"
 },
 "haemolytic-uraemic-syndrome": {
@@ -1924,11 +2078,25 @@
 "label": "Condition",
 "title": "Head Lice"
 },
+"heart-attack-quiz": {
+"url": "/heart-attack-quiz/",
+"key": "d3e680a9a1ab",
+"v": "64cd4fd0",
+"label": "Practice quiz",
+"title": "Heart Attack"
+},
 "heart-failure": {
 "url": "/heart-failure/",
 "key": "dea5b97ca361",
 "v": "2110086e",
 "label": "Condition",
+"title": "Heart Failure"
+},
+"heart-failure-quiz": {
+"url": "/heart-failure-quiz/",
+"key": "c0c341d933b0",
+"v": "db6c19d4",
+"label": "Practice quiz",
 "title": "Heart Failure"
 },
 "heatstroke": {
@@ -1994,6 +2162,41 @@
 "label": "Condition",
 "title": "Hidradenitis Suppurativa (HS)"
 },
+"high-alt-quiz": {
+"url": "/high-alt-quiz/",
+"key": "4dddc1fd2fea",
+"v": "f2a8b81f",
+"label": "Practice quiz",
+"title": "High ALT"
+},
+"high-blood-pressure-quiz": {
+"url": "/high-blood-pressure-quiz/",
+"key": "c833b9c94499",
+"v": "6957cb71",
+"label": "Practice quiz",
+"title": "High Blood Pressure"
+},
+"high-cholesterol-quiz": {
+"url": "/high-cholesterol-quiz/",
+"key": "64bdb813fffa",
+"v": "d7a0e6e8",
+"label": "Practice quiz",
+"title": "High Cholesterol"
+},
+"high-potassium-quiz": {
+"url": "/high-potassium-quiz/",
+"key": "ff7fb452b9bd",
+"v": "a5716504",
+"label": "Practice quiz",
+"title": "High Potassium"
+},
+"high-tsh-quiz": {
+"url": "/high-tsh-quiz/",
+"key": "f0ed17f02a5e",
+"v": "64ffa860",
+"label": "Practice quiz",
+"title": "High TSH"
+},
 "hip-dysplasia": {
 "url": "/hip-dysplasia/",
 "key": "ffb25e6b7988",
@@ -2050,6 +2253,20 @@
 "label": "Condition",
 "title": "Holiday heart syndrome"
 },
+"huntingtons-disease-quiz": {
+"url": "/huntingtons-disease-quiz/",
+"key": "48927aec8d44",
+"v": "10fbe613",
+"label": "Practice quiz",
+"title": "Huntington’s Disease"
+},
+"hyperthyroidism-quiz": {
+"url": "/hyperthyroidism-quiz/",
+"key": "2557d4ee0b04",
+"v": "f44d474b",
+"label": "Practice quiz",
+"title": "Hyperthyroidism"
+},
 "hypertrophic-cardiomyopathy": {
 "url": "/hypertrophic-cardiomyopathy/",
 "key": "cb7db4f67541",
@@ -2057,12 +2274,26 @@
 "label": "Condition",
 "title": "Hypertrophic cardiomyopathy"
 },
+"hypothyroidism-quiz": {
+"url": "/hypothyroidism-quiz/",
+"key": "d9f028ce8dad",
+"v": "3b7b46f2",
+"label": "Practice quiz",
+"title": "Hypothyroidism"
+},
 "ibs": {
 "url": "/ibs/",
 "key": "7649818922ec",
 "v": "09618294",
 "label": "Condition",
 "title": "Irritable Bowel Syndrome"
+},
+"ibs-quiz": {
+"url": "/ibs-quiz/",
+"key": "f6c45cd992d3",
+"v": "3dff5936",
+"label": "Practice quiz",
+"title": "IBS"
 },
 "impetigo": {
 "url": "/impetigo/",
@@ -2077,6 +2308,13 @@
 "v": "203b81fb",
 "label": "Condition",
 "title": "Types of incontinence"
+},
+"infectious-diseases-quiz": {
+"url": "/infectious-diseases-quiz/",
+"key": "a9e0f8ca52a9",
+"v": "24070a1d",
+"label": "Practice quiz",
+"title": "Infectious Diseases"
 },
 "infective-endocarditis": {
 "url": "/infective-endocarditis/",
@@ -2148,6 +2386,13 @@
 "label": "Condition",
 "title": "Juvenile myoclonic epilepsy"
 },
+"kawasaki-disease-quiz": {
+"url": "/kawasaki-disease-quiz/",
+"key": "8e8ecafe0eae",
+"v": "6fd4247a",
+"label": "Practice quiz",
+"title": "Kawasaki Disease"
+},
 "keratoconus": {
 "url": "/keratoconus/",
 "key": "7af9ed66a2cd",
@@ -2169,11 +2414,25 @@
 "label": "Condition",
 "title": "Kidney Cancer"
 },
+"kidney-function-quiz": {
+"url": "/kidney-function-quiz/",
+"key": "c5342cc516b4",
+"v": "8e76fa7f",
+"label": "Practice quiz",
+"title": "Kidney Function (eGFR)"
+},
 "kidney-stones": {
 "url": "/kidney-stones/",
 "key": "e73a36395d5b",
 "v": "a5c9a39a",
 "label": "Condition",
+"title": "Kidney Stones"
+},
+"kidney-stones-quiz": {
+"url": "/kidney-stones-quiz/",
+"key": "dc6710a55dcb",
+"v": "ca150839",
+"label": "Practice quiz",
 "title": "Kidney Stones"
 },
 "kikuchi-fujimoto-disease": {
@@ -2274,6 +2533,20 @@
 "label": "Condition",
 "title": "Long QT syndrome"
 },
+"low-b12-quiz": {
+"url": "/low-b12-quiz/",
+"key": "6740da4949d4",
+"v": "ca24f53b",
+"label": "Practice quiz",
+"title": "Low B12"
+},
+"low-ferritin-quiz": {
+"url": "/low-ferritin-quiz/",
+"key": "f25d95433f62",
+"v": "558496a6",
+"label": "Practice quiz",
+"title": "Low Ferritin"
+},
 "low-libido-men": {
 "url": "/low-libido-men/",
 "key": "743ff64f8c5a",
@@ -2316,6 +2589,13 @@
 "label": "Condition",
 "title": "Lupus (SLE)"
 },
+"lupus-quiz": {
+"url": "/lupus-quiz/",
+"key": "ed8a6e681604",
+"v": "48aed826",
+"label": "Practice quiz",
+"title": "Lupus"
+},
 "lymphoma": {
 "url": "/lymphoma/",
 "key": "c2a1aebfd2ba",
@@ -2357,6 +2637,13 @@
 "v": "f637925f",
 "label": "Condition",
 "title": "Manganese Toxicity"
+},
+"marfan-syndrome-quiz": {
+"url": "/marfan-syndrome-quiz/",
+"key": "6cf4c0f98add",
+"v": "d26b65b9",
+"label": "Practice quiz",
+"title": "Marfan Syndrome"
 },
 "marine-stings": {
 "url": "/marine-stings/",
@@ -2434,6 +2721,13 @@
 "v": "425b526c",
 "label": "Condition",
 "title": "Measles"
+},
+"medical-abbreviations-quiz": {
+"url": "/medical-abbreviations-quiz/",
+"key": "ed7c63e58711",
+"v": "8ddc7789",
+"label": "Practice quiz",
+"title": "Medical Abbreviations"
 },
 "medicinal-cannabis-and-driving": {
 "url": "/medicinal-cannabis-and-driving/",
@@ -3387,6 +3681,13 @@
 "label": "Condition",
 "title": "Menopause and Perimenopause"
 },
+"menopause-quiz": {
+"url": "/menopause-quiz/",
+"key": "ae683bd90c55",
+"v": "ea6ed9d6",
+"label": "Practice quiz",
+"title": "Menopause"
+},
 "mental-health-check": {
 "url": "/mental-health-check/",
 "key": "6d6bb5ebf84f",
@@ -3436,6 +3737,13 @@
 "label": "Condition",
 "title": "Migraine"
 },
+"migraine-quiz": {
+"url": "/migraine-quiz/",
+"key": "bc726d87d54e",
+"v": "cac69ea4",
+"label": "Practice quiz",
+"title": "Migraine"
+},
 "moles": {
 "url": "/moles/",
 "key": "186673033120",
@@ -3471,6 +3779,20 @@
 "label": "Condition",
 "title": "Mouth Ulcers"
 },
+"mri-quiz": {
+"url": "/mri-quiz/",
+"key": "bb33e38571d3",
+"v": "c1407dfc",
+"label": "Practice quiz",
+"title": "MRI"
+},
+"multiple-sclerosis-quiz": {
+"url": "/multiple-sclerosis-quiz/",
+"key": "2438aa0678ad",
+"v": "f4a9918f",
+"label": "Practice quiz",
+"title": "Multiple Sclerosis"
+},
 "mumps": {
 "url": "/mumps/",
 "key": "2f026803edaf",
@@ -3490,6 +3812,13 @@
 "key": "8fceb290b0c7",
 "v": "370cf50c",
 "label": "Condition",
+"title": "Myasthenia Gravis"
+},
+"myasthenia-gravis-quiz": {
+"url": "/myasthenia-gravis-quiz/",
+"key": "e46f0f9a6c10",
+"v": "e207300f",
+"label": "Practice quiz",
 "title": "Myasthenia Gravis"
 },
 "nail-psoriasis": {
@@ -3576,12 +3905,26 @@
 "label": "Condition",
 "title": "Normal pressure hydrocephalus"
 },
+"nuclear-medicine-quiz": {
+"url": "/nuclear-medicine-quiz/",
+"key": "473eabbb5ecc",
+"v": "0f15546e",
+"label": "Practice quiz",
+"title": "Nuclear Medicine"
+},
 "off-label-medicines": {
 "url": "/off-label-medicines/",
 "key": "e4c532fe5fc0",
 "v": "43b4cfae",
 "label": "Condition",
 "title": "Off-label medicines"
+},
+"off-label-medicines-quiz": {
+"url": "/off-label-medicines-quiz/",
+"key": "cdf8c49a30ee",
+"v": "f1aab2b6",
+"label": "Practice quiz",
+"title": "Off-Label Medicines"
 },
 "oral-thrush-babies": {
 "url": "/oral-thrush-babies/",
@@ -3597,6 +3940,13 @@
 "label": "Condition",
 "title": "Osteoarthritis"
 },
+"osteoarthritis-quiz": {
+"url": "/osteoarthritis-quiz/",
+"key": "4b0a0ecc49c4",
+"v": "bc532849",
+"label": "Practice quiz",
+"title": "Osteoarthritis"
+},
 "osteoporosis": {
 "url": "/osteoporosis/",
 "key": "f4058b8450f7",
@@ -3610,6 +3960,13 @@
 "v": "82cfcb31",
 "label": "Exercise handout",
 "title": "Osteoporosis Exercises"
+},
+"osteoporosis-quiz": {
+"url": "/osteoporosis-quiz/",
+"key": "85a44bc6851d",
+"v": "0b193c68",
+"label": "Practice quiz",
+"title": "Osteoporosis"
 },
 "otitis-externa": {
 "url": "/otitis-externa/",
@@ -3709,6 +4066,13 @@
 "label": "Condition",
 "title": "PCOS (now called PMOS)"
 },
+"pcos-quiz": {
+"url": "/pcos-quiz/",
+"key": "ef116420687f",
+"v": "75663a41",
+"label": "Practice quiz",
+"title": "PCOS"
+},
 "pelvic-congestion-syndrome": {
 "url": "/pelvic-congestion-syndrome/",
 "key": "f5ae03624326",
@@ -3722,6 +4086,13 @@
 "v": "c400230f",
 "label": "Condition",
 "title": "Peptides"
+},
+"perimenopause-quiz": {
+"url": "/perimenopause-quiz/",
+"key": "5b1fbe7eb433",
+"v": "9489720f",
+"label": "Practice quiz",
+"title": "Perimenopause"
 },
 "period-pain": {
 "url": "/period-pain/",
@@ -3758,12 +4129,26 @@
 "label": "Condition",
 "title": "Pharmacogenomic Testing"
 },
+"pharmacology-quiz": {
+"url": "/pharmacology-quiz/",
+"key": "7189a55012a3",
+"v": "b3f36656",
+"label": "Practice quiz",
+"title": "Pharmacology"
+},
 "phossy-jaw": {
 "url": "/phossy-jaw/",
 "key": "7d0ca0ebf8cc",
 "v": "68219cac",
 "label": "Condition",
 "title": "Phossy jaw"
+},
+"physiology-quiz": {
+"url": "/physiology-quiz/",
+"key": "9e2678618c8c",
+"v": "1953db16",
+"label": "Practice quiz",
+"title": "Physiology"
 },
 "physiology-quiz-bone": {
 "url": "/physiology-quiz/bone/",
@@ -3905,6 +4290,13 @@
 "label": "Condition",
 "title": "Pneumonia"
 },
+"pneumonia-quiz": {
+"url": "/pneumonia-quiz/",
+"key": "ba8b689fb5e9",
+"v": "867db07c",
+"label": "Practice quiz",
+"title": "Pneumonia"
+},
 "podoconiosis": {
 "url": "/podoconiosis/",
 "key": "aa2998ecd33a",
@@ -3945,6 +4337,13 @@
 "key": "a0ebaa54617b",
 "v": "8d5d62b6",
 "label": "Condition",
+"title": "POTS"
+},
+"pots-quiz": {
+"url": "/pots-quiz/",
+"key": "bb85349b124a",
+"v": "5969fd8c",
+"label": "Practice quiz",
 "title": "POTS"
 },
 "pre-eclampsia": {
@@ -4192,6 +4591,13 @@
 "label": "Condition",
 "title": "Psoriasis"
 },
+"psoriasis-quiz": {
+"url": "/psoriasis-quiz/",
+"key": "cda0a061b066",
+"v": "ceef7136",
+"label": "Practice quiz",
+"title": "Psoriasis"
+},
 "psoriatic-arthritis": {
 "url": "/psoriatic-arthritis/",
 "key": "b2d3abe3a98b",
@@ -4289,6 +4695,13 @@
 "v": "c6520f5c",
 "label": "Condition",
 "title": "Rheumatic mitral stenosis"
+},
+"rheumatoid-arthritis-quiz": {
+"url": "/rheumatoid-arthritis-quiz/",
+"key": "bd0ea9e5c2ec",
+"v": "bba4745d",
+"label": "Practice quiz",
+"title": "Rheumatoid Arthritis"
 },
 "riboflavin": {
 "url": "/riboflavin/",
@@ -4395,6 +4808,13 @@
 "label": "Condition",
 "title": "Sarcoidosis"
 },
+"sarcoidosis-quiz": {
+"url": "/sarcoidosis-quiz/",
+"key": "8fdaaa27d7bb",
+"v": "6a741cf2",
+"label": "Practice quiz",
+"title": "Sarcoidosis"
+},
 "scabies": {
 "url": "/scabies/",
 "key": "11d8ac5ef175",
@@ -4472,6 +4892,13 @@
 "label": "Condition",
 "title": "Sepsis"
 },
+"sepsis-quiz": {
+"url": "/sepsis-quiz/",
+"key": "f7e902c384a4",
+"v": "a66c2b34",
+"label": "Practice quiz",
+"title": "Sepsis"
+},
 "septic-arthritis": {
 "url": "/septic-arthritis/",
 "key": "c01865da3699",
@@ -4498,6 +4925,13 @@
 "key": "833ea3e961b0",
 "v": "182e71a0",
 "label": "Condition",
+"title": "Shingles"
+},
+"shingles-quiz": {
+"url": "/shingles-quiz/",
+"key": "1fb4b1aa5d9c",
+"v": "1de038d3",
+"label": "Practice quiz",
 "title": "Shingles"
 },
 "shop": {
@@ -4625,6 +5059,13 @@
 "v": "f314fcae",
 "label": "Condition",
 "title": "Obstructive Sleep Apnoea"
+},
+"sleep-apnoea-quiz": {
+"url": "/sleep-apnoea-quiz/",
+"key": "20b820d04b20",
+"v": "b2e97266",
+"label": "Practice quiz",
+"title": "Sleep Apnoea"
 },
 "smith-magenis-syndrome": {
 "url": "/smith-magenis-syndrome/",
@@ -5214,6 +5655,13 @@
 "label": "Condition",
 "title": "Stress incontinence"
 },
+"stroke-quiz": {
+"url": "/stroke-quiz/",
+"key": "68dd54db586a",
+"v": "30ee539f",
+"label": "Practice quiz",
+"title": "Stroke"
+},
 "strongyloidiasis": {
 "url": "/strongyloidiasis/",
 "key": "230092c092b8",
@@ -5501,11 +5949,25 @@
 "label": "Condition",
 "title": "Twin-to-twin transfusion syndrome"
 },
+"type-1-diabetes-quiz": {
+"url": "/type-1-diabetes-quiz/",
+"key": "8f3c055ac171",
+"v": "c7016e32",
+"label": "Practice quiz",
+"title": "Type 1 Diabetes"
+},
 "type-2-diabetes": {
 "url": "/type-2-diabetes/",
 "key": "e51d1c013805",
 "v": "e5b88525",
 "label": "Condition",
+"title": "Type 2 Diabetes"
+},
+"type-2-diabetes-quiz": {
+"url": "/type-2-diabetes-quiz/",
+"key": "ff943a42c128",
+"v": "8889e674",
+"label": "Practice quiz",
 "title": "Type 2 Diabetes"
 },
 "typhoid": {
@@ -5521,6 +5983,13 @@
 "v": "5f698dc1",
 "label": "Condition",
 "title": "Ulcerative Colitis"
+},
+"ultrasound-quiz": {
+"url": "/ultrasound-quiz/",
+"key": "e880ce38f2eb",
+"v": "d6c10b14",
+"label": "Practice quiz",
+"title": "Ultrasound"
 },
 "umbilical-problems": {
 "url": "/umbilical-problems/",
@@ -5543,6 +6012,13 @@
 "label": "Condition",
 "title": "Urinary Tract Infection"
 },
+"uti-quiz": {
+"url": "/uti-quiz/",
+"key": "138dc82fb21b",
+"v": "da16c321",
+"label": "Practice quiz",
+"title": "UTI"
+},
 "varicocele": {
 "url": "/varicocele/",
 "key": "a6fd0b130c3f",
@@ -5563,6 +6039,13 @@
 "v": "ce3a1df9",
 "label": "Condition",
 "title": "Vasovagal syncope"
+},
+"vertigo-quiz": {
+"url": "/vertigo-quiz/",
+"key": "26bc1d4def27",
+"v": "f35cd397",
+"label": "Practice quiz",
+"title": "Vertigo"
 },
 "viral-myocarditis": {
 "url": "/viral-myocarditis/",
@@ -5598,6 +6081,13 @@
 "v": "8197b321",
 "label": "Condition",
 "title": "Vitamin D Deficiency"
+},
+"vitamin-d-quiz": {
+"url": "/vitamin-d-quiz/",
+"key": "cd27d2a08fd9",
+"v": "199da72f",
+"label": "Practice quiz",
+"title": "Vitamin D"
 },
 "vitamin-e": {
 "url": "/vitamin-e/",
@@ -5654,6 +6144,13 @@
 "v": "1d002f1a",
 "label": "Condition",
 "title": "Whooping Cough (Pertussis)"
+},
+"wilson-disease-quiz": {
+"url": "/wilson-disease-quiz/",
+"key": "d96e68396878",
+"v": "1cd33a38",
+"label": "Practice quiz",
+"title": "Wilson Disease"
 },
 "x-rays-and-radiation": {
 "url": "/x-rays-and-radiation/",

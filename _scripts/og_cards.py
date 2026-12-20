@@ -138,6 +138,26 @@ def dd_hub_spec(pages):
             {"collage": [a for _, _, a in dds[:6]], "count": len(dds)})
 
 
+# Which mascot fronts a quiz card: the one whose game covers the same ground, else the quiz mascot.
+QUIZ_MASCOTS = [
+    (r"x-ray|xray|imaging|radiolog|chest-film|ct-|mri", "opacitis"),
+    (r"ecg|ekg|arrhythm|heart-block|atrial", "arrhythmix"),
+    (r"blood-test|full-blood|liver-function|thyroid-function|electrolyte|iron-stud|panel", "panelysis"),
+    (r"abbreviation|terminolog|prefix|suffix|word-root|spelling", "morphemia"),
+    (r"anatom|physiolog|muscle|bone|nerve|skeleton|joint", "labelosis"),
+    (r"rash|skin|derm|photo|spot-diagnos", "glimpsis"),
+    (r"poison|toxic|overdose|venom|snake|antidote", "toxiquest"),
+    (r"rare|genetic|syndrome|inherit", "zebritis"),
+]
+
+
+def quiz_mascot(u):
+    for pat, m in QUIZ_MASCOTS:
+        if re.search(pat, u):
+            return m
+    return "triviosis"
+
+
 def spec_for(u, p, pages=None):
     """(label, title, subtitle, icon[, deep dive data]) for page u, or None if it doesn't get a card."""
     if u == "/deep-dives/" and pages is not None:
@@ -163,6 +183,18 @@ def spec_for(u, p, pages=None):
             if m: return ("Malady Wise mascots", html.unescape(m.group(2)), html.unescape(m.group(3)), m.group(1))
         except OSError:
             pass
+    # 21 Dec 2026 (owner): quizkit quizzes used to fall through to the generic Tools card. Each one
+    # now gets its own: the subject, how many questions, and the quiz mascot.
+    if u.endswith("-quiz/") and u.count("/") == 3 - 1:
+        try:
+            h = open(os.path.join(ROOT, u.strip("/"), "index.html"), encoding="utf-8").read()
+        except OSError:
+            h = ""
+        n = h.count('class="qk-q"')
+        if n:
+            title = re.sub(r"\s+Quiz$", "", p["label"], flags=re.I)
+            return ("Practice quiz", title,
+                    "%d questions, every answer explained" % n, "mascots/%s.svg" % quiz_mascot(u))
     if p["sec"] not in SECTIONS or u in static_nav.HUBS:
         return None
     label, icon = SECTIONS[p["sec"]]
