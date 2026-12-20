@@ -9086,14 +9086,14 @@
   "theme": "Global health",
   "questions": [
    {
-    "q": "The UN General Assembly first met on this date in 1946. The WHO’s constitution came into force in?",
-    "a": "1948",
+    "q": "Which single vaccine is estimated to prevent the most deaths worldwide each year?",
+    "a": "Measles",
     "w": [
-     "1946",
-     "1952",
-     "1960"
+     "Tetanus",
+     "Hepatitis B",
+     "Yellow fever"
     ],
-    "e": "7 April 1948, now World Health Day."
+    "e": "Measles is brutally contagious and still kills over 100,000 children a year, nearly all unvaccinated. The vaccine has been the biggest single life-saver of the childhood schedule."
    },
    {
     "q": "Which disease is the only human disease eradicated so far?",
@@ -9136,34 +9136,34 @@
     "e": "Over a million deaths a year."
    },
    {
-    "q": "The ‘Alma-Ata Declaration’ of 1978 championed?",
-    "a": "Primary health care",
+    "q": "A child is bitten by a stray dog in a rabies-endemic country. After washing the wound thoroughly, what else is needed?",
+    "a": "Rabies vaccine, plus immunoglobulin for deep bites",
     "w": [
-     "Hospital building",
-     "Space medicine",
-     "Private insurance"
+     "Antibiotics alone",
+     "Tetanus booster only",
+     "Nothing, if the dog looks well"
     ],
-    "e": "Health for all through community-based care."
+    "e": "Once symptoms appear, rabies is essentially always fatal. Before that, washing plus vaccination is almost completely effective — which is why it is never ‘wait and see’."
    },
    {
-    "q": "Which country has the highest life expectancy at birth, in most recent estimates?",
-    "a": "Japan, Monaco or Hong Kong (they trade the top spot)",
+    "q": "Which malaria parasite causes nearly all malaria deaths?",
+    "a": "Plasmodium falciparum",
     "w": [
-     "United States",
-     "Nigeria",
-     "Russia"
+     "Plasmodium vivax",
+     "Plasmodium ovale",
+     "Plasmodium malariae"
     ],
-    "e": "Australia sits in the top ten."
+    "e": "Falciparum sticks infected red cells to blood vessel walls, which is why it causes cerebral malaria. Vivax makes you miserable and relapses; falciparum is the one that kills."
    },
    {
-    "q": "‘Universal health coverage’ means?",
-    "a": "Everyone gets needed care without financial hardship",
+    "q": "Severe acute malnutrition in children is now treated at home, where possible, with what?",
+    "a": "Ready-to-use therapeutic food, a peanut paste",
     "w": [
-     "Free private hospitals",
-     "Insurance for travellers",
-     "Mandatory vaccines"
+     "Intravenous nutrition",
+     "Fortified milk in hospital",
+     "High-dose vitamins alone"
     ],
-    "e": "One of the UN Sustainable Development Goals."
+    "e": "It needs no water, no fridge and no cooking, so families can treat a child at home. It moved malnutrition care out of hospitals and saved an enormous number of lives."
    },
    {
     "q": "Oral rehydration solution is a mix of water, salt and?",
@@ -10626,14 +10626,14 @@
     "e": "Its charter didn't exclude women, so she passed its exam. It promptly changed the rules."
    },
    {
-    "q": "Problem-based learning in medical school was pioneered in 1969 at?",
-    "a": "McMaster University",
+    "q": "Which bedside sign, drilled into every student, is dullness to percussion that moves when the patient rolls onto their side?",
+    "a": "Shifting dullness",
     "w": [
-     "Harvard University",
-     "Maastricht University",
-     "University of Newcastle"
+     "Murphy’s sign",
+     "Rovsing’s sign",
+     "Tinel’s sign"
     ],
-    "e": "Maastricht (1974) and Newcastle, Australia (1978) were early adopters."
+    "e": "It suggests free fluid in the abdomen. The fluid moves, the gas-filled bowel floats, and the dull note shifts with it."
    },
    {
     "q": "The OSCE, the circuit-of-stations clinical exam, was first described in 1975 by Ronald Harden at?",
@@ -10646,24 +10646,24 @@
     "e": "Published in the BMJ. Students worldwide have been nervously watching the bell ever since."
    },
    {
-    "q": "In Miller's pyramid of clinical competence (1990), the top level is?",
-    "a": "Does",
+    "q": "Generations of students have learned SOCRATES. What is it for?",
+    "a": "Taking a pain history",
     "w": [
-     "Shows how",
-     "Knows how",
-     "Teaches"
+     "Examining a lump",
+     "Assessing consciousness",
+     "Reading a chest X-ray"
     ],
-    "e": "Knows, knows how, shows how, does: from book learning to real practice."
+    "e": "Site, Onset, Character, Radiation, Associations, Timing, Exacerbating and relieving factors, Severity. Clunky, and still the fastest route to a diagnosis."
    },
    {
-    "q": "In the revised Bloom's taxonomy (2001), the highest level of thinking is?",
-    "a": "Create",
+    "q": "Students are taught that a painless jaundice with a palpable gallbladder is unlikely to be caused by gallstones. What is that rule called?",
+    "a": "Courvoisier’s law",
     "w": [
-     "Evaluate",
-     "Analyse",
-     "Apply"
+     "Charcot’s triad",
+     "Murphy’s law",
+     "Virchow’s triad"
     ],
-    "e": "Remember, understand, apply, analyse, evaluate, create. The original 1956 version topped out at evaluation."
+    "e": "A gallbladder scarred by stones usually cannot stretch. A soft, distended one points instead to something blocking the duct from outside — often a pancreatic cancer."
    },
    {
     "q": "The surgical residency system, with its 'see one, do one, teach one' reputation, is most linked to which Johns Hopkins surgeon?",
@@ -10696,14 +10696,14 @@
     "e": "He trained in Chicago and became New Zealand's first Māori health officer. Peter Buck (Te Rangi Hīroa) graduated from Otago in 1904."
    },
    {
-    "q": "Avicenna's Canon of Medicine stayed a set textbook in some European universities until roughly?",
-    "a": "The 17th century",
+    "q": "The 512 Hz tuning fork, handed out in first year, is used for which pair of bedside tests?",
+    "a": "Rinne and Weber",
     "w": [
-     "The 12th century",
-     "The 14th century",
-     "The 20th century"
+     "Romberg and Trendelenburg",
+     "Phalen and Tinel",
+     "Allen and Adson"
     ],
-    "e": "Written around 1025, it was still taught at Montpellier and Leuven into the 1600s."
+    "e": "512 Hz is the compromise: low enough to be heard well, high enough not to be felt as a buzz. The same fork is also used to test vibration sense."
    }
   ]
  },
@@ -10822,14 +10822,14 @@
   "theme": "Clean air: International Day of Clean Energy",
   "questions": [
    {
-    "q": "According to WHO, about what share of the world's people breathe air above its guideline limits?",
-    "a": "99%",
+    "q": "Thunderstorm asthma, which killed ten people in Melbourne in 2016, happens when storm conditions burst what into breathable fragments?",
+    "a": "Grass pollen grains",
     "w": [
-     "50%",
-     "75%",
-     "25%"
+     "Mould spores from soil",
+     "Diesel soot",
+     "Sea salt crystals"
     ],
-    "e": "WHO's 2022 data: almost everyone on Earth breathes air that exceeds at least one guideline level."
+    "e": "Whole pollen grains lodge in the nose. Rupture them and the fragments are small enough to reach the lower airways, in enormous numbers, all at once."
    },
    {
     "q": "Household air pollution mostly comes from cooking and heating with?",
@@ -10842,14 +10842,14 @@
     "e": "About 2 billion people still cook on open fires or simple stoves burning polluting fuels, WHO says."
    },
    {
-    "q": "WHO estimates outdoor and household air pollution together cause about how many deaths a year?",
-    "a": "About 7 million",
+    "q": "What is the first treatment for carbon monoxide poisoning?",
+    "a": "High-flow 100% oxygen",
     "w": [
-     "About 70,000",
-     "About 700,000",
-     "About 70 million"
+     "Intravenous fluids",
+     "Activated charcoal",
+     "A bronchodilator"
     ],
-    "e": "Mostly from heart disease, stroke, COPD, lung cancer and pneumonia."
+    "e": "Oxygen competes carbon monoxide off haemoglobin, cutting its half-life from hours to about an hour. Hyperbaric oxygen is reserved for coma, seizures, pregnancy or very high levels."
    },
    {
     "q": "PM2.5 is airborne particles smaller than 2.5?",
@@ -11258,14 +11258,14 @@
   "theme": "Neglected tropical diseases",
   "questions": [
    {
-    "q": "World NTD Day. About how many people are affected by neglected tropical diseases?",
-    "a": "Over 1 billion",
+    "q": "Chagas disease is spread by the triatomine ‘kissing bug’. How does the parasite actually get in?",
+    "a": "In the bug’s faeces, rubbed into the bite or the eye",
     "w": [
-     "About 1 million",
-     "About 10 million",
-     "About 100 million"
+     "In its saliva as it bites",
+     "Through contaminated water",
+     "By breathing in dried dust"
     ],
-    "e": "Mostly the world’s poorest communities."
+    "e": "The bug bites, then defecates beside the wound; scratching does the rest. Swelling of one eyelid after this is called Romaña’s sign."
    },
    {
     "q": "River blindness (onchocerciasis) is spread by?",
@@ -11338,14 +11338,14 @@
     "e": "There is still no treatment but winding the worm out on a stick. It is being beaten by filtering drinking water: 3.5 million cases in 1986, 10 in 2025."
    },
    {
-    "q": "Snakebite envenoming was added as an NTD because it kills about?",
-    "a": "100,000 people a year",
+    "q": "After a snakebite in rural Africa or Asia, which first aid genuinely helps?",
+    "a": "Immobilise the limb, keep still, and get to hospital",
     "w": [
-     "100 people a year",
-     "1,000 people a year",
-     "10 million a year"
+     "Cut and suck the wound",
+     "Apply a tight arterial tourniquet",
+     "Pack the limb in ice"
     ],
-    "e": "Antivenom access is the big problem."
+    "e": "Cutting, sucking, tourniquets and ice all cause harm and waste time. Keeping the limb still and getting to antivenom is the whole of it."
    },
    {
     "q": "Which NTD causes ‘dog-bite’ deaths almost entirely preventable by vaccinating dogs?",

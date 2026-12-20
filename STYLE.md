@@ -490,3 +490,17 @@ From playing the fatty liver quiz: several questions could be answered without k
 - Characters keep their species. The `file` line is `Case file NNN · <Name>, <species and trait>`, copied from that character's earlier cases — never a new animal for a name already in the bank.
 - Case file numbers must be unique across the bank. Nine January and March cases shared numbers with each other until 20 Dec 2026; the March set was renumbered 121-129.
 - Case file numbers: the next free number is 213. Check the whole bank before numbering a batch; two batches have collided on this already.
+
+## Triviosis question style (21 Dec 2026, owner)
+The audience is health-adjacent: GPs, nurses, health scientists, med students. Questions must be
+**topical to the day's theme but mostly clinical, or genuinely fun.**
+- Aim for roughly 7 of 10 clinical or practically useful, and no more than 2-3 history or trivia,
+  and those must be the entertaining kind (Bacon and the frozen chicken, Laennec and the rolled
+  paper), never institutional.
+- **Do not write:** which year a body was founded, which declaration or commission said what, what
+  percentage of the world does X, how many people a condition affects, which country tops a league
+  table, named taxonomies and frameworks (Bloom, Miller), or the publication date of a report.
+- A world day sets the THEME, not the question. "International Day of Education" becomes bedside
+  teaching (shifting dullness, SOCRATES, Courvoisier, the 512 Hz fork), not the history of medical
+  schools.
+- The test: would a nurse on a break enjoy answering it, and learn something they could use?
