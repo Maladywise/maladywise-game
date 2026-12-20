@@ -84,6 +84,12 @@
     lose: ["The animals win today. Rematch tomorrow.", "Under the pass mark. The explanations are a free nature doco.", "Not today. Tomorrow’s critters are already lining up.", "Rough one. Nature is weird. That’s the point."]
   };
   var NCHEER = ["Gills out. Very impressed.", "Eight arms couldn’t have done it better.", "Wildlife ranger energy.", "Nature documentary narrator voice: magnificent.", "I’d regrow a leg just to see that again.", "Zoo-level knowledge.", "Owl-ready a genius.", "Feet up, facts down.", "Day off, and you’re still this sharp?", "Weird animal facts: mastered."];
+  function scrollToMsg() {
+    var m = $("msg"); if (!m || !window.scrollTo) return;
+    var y = m.getBoundingClientRect().top + (window.pageYOffset || 0) - 72;   // clear of the site header
+    try { window.scrollTo({ top: y, behavior: "smooth" }); } catch (e) { window.scrollTo(0, y); }
+  }
+
   function say(t) { var m = $("msg"); m.textContent = t; m.classList.remove("pop"); void m.offsetWidth; if (t) m.classList.add("pop"); }
 
   // ---------- helpers ----------
@@ -136,7 +142,10 @@
       return '<button type="button" class="opt' + cls + '" data-o="' + esc(o) + '"' + (answered ? " disabled" : "") + ">" + esc(o) + "</button>";
     }).join("");
     var w = $("why"); w.hidden = !answered;
-    if (answered) w.innerHTML = "<b>" + (mine === R.answer ? "Correct: " : "It’s the ") + esc(R.answer) + ".</b> " + esc(R.why);
+    if (answered) {
+      var lead = mine === R.answer ? "Correct: " : (/^(the|a|an)\s/i.test(R.answer) ? "It’s " : "It’s the ");
+      w.innerHTML = "<b>" + lead + esc(R.answer) + ".</b> " + esc(R.why);
+    }
     var nx = $("next"); nx.hidden = !answered || (st.done && i === N - 1);
     nx.textContent = i < N - 1 ? "Next round" : "See your score";
     renderPips();
@@ -191,7 +200,10 @@
     st.picks.push(o);
     if (st.picks.length >= N) { finish(); paint(); return; }
     put(KEY, st); say(o === R.answer ? pick(SASS.right) : pick(SASS.wrong)); paint();
-    var w = $("why"); if (w.scrollIntoView) w.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    // 21 Dec 2026 (owner): after an answer, bring the verdict line to the top of the screen, so the
+    // sass, the explanation and Next are all in view on a phone. "nearest" often moved nothing and
+    // left the explanation below the fold.
+    scrollToMsg();
   });
   $("next").addEventListener("click", function () {
     if (view < N - 1) { view++; say(""); paint(); $("pips").scrollIntoView({ behavior: "smooth", block: "start" }); }
