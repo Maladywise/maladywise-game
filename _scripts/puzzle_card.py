@@ -37,7 +37,7 @@ def card_html(p):
             ".box{background:#fff;color:#2B2340;border-radius:20px;padding:26px 26px;font-size:25px;line-height:1.45}.sub{margin-top:18px;font-size:16px;color:#E9DFFF}.box b{color:#4A3480;font-weight:600}"
             ".ft{position:absolute;left:36px;right:36px;bottom:30px;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:18px}"
             ".ft span{background:#FFE066;color:#2B2340;border-radius:999px;padding:8px 16px}img.m{position:absolute;right:24px;top:22px;width:100px;height:100px}"
-            "</style></head><body><div id='c'>%s<div class='k'>%s</div><h1>%s</h1><div class='box'>%s</div><div class='sub'>Reply with your guess. Answer at 11:15am Sydney time.</div>"
+            "</style></head><body><div id='c'>%s<div class='k'>%s</div><h1>%s</h1><div class='box'>%s</div><div class='sub'>Reply with your guess. The answer is in the thread below.</div>"
             "<div class='ft'><span>%s</span><div>maladywise.com</div></div></div></body></html>") % (
         day_card.font_css(), W, H, img, html.escape(p.get("kicker", "Daily puzzle")), html.escape(p.get("title", "")),
         safe_body(p.get("body", "")), html.escape(pill))
