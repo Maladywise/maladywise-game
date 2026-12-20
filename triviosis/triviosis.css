@@ -83,3 +83,7 @@ html[data-theme="dark"] #trv .next{background:#7E68C8}
 }
 #trv .explain a.more,.more-q a{font-weight:600;white-space:nowrap}
 .more-q{text-align:center;margin:12px 0 0}
+
+/* Back and Skip under the options, before an answer is picked (21 Dec 2026). */
+#trv .navrow.skiprow{grid-template-columns:auto auto;justify-content:space-between;margin-top:14px}
+#trv .navrow.skiprow .nav{min-height:44px}

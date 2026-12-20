@@ -2,7 +2,7 @@
    Quizzes in quizzes.json: [{date: "YYYY-MM-DD", number, difficulty, theme, questions:[{q, a, w:[3 wrong], e}]}] */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "12", PASS = 6;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "13", PASS = 6;
   var root = document.getElementById("trv");
   // Normie mode: everyday quizzes from normie.json, stats under "n-" keys.
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", FILE = NORMIE ? "normie.json" : "quizzes.json";
@@ -108,8 +108,16 @@
         if (chosen !== null) { if (o === x.a) cls += " right"; else if (o === chosen) cls += " wrong"; else cls += " dim"; }
         return '<button type="button" class="' + cls + '" data-o="' + esc(o) + '"' + (chosen !== null ? " disabled" : "") + ">" + esc(o) + "</button>";
       }).join("") + "</div>" +
-      (chosen !== null ? '<div class="explain"><b>' + esc(msg || (chosen === x.a ? "Correct." : "Not quite.")) + "</b> " + esc(x.e) + (x.more && /^https:/.test(x.more.url) ? ' <a class="more" href="' + esc(x.more.url) + '" target="_blank" rel="noopener">' + esc(x.more.label || "Read more") + " \u2197</a>" : "") + '</div><div class="navrow">' + (i > 0 ? '<button type="button" class="nav" id="trv-prev">\u2190 Back</button>' : "<span></span>") + '<button type="button" class="next" id="trv-go"><span>' + (i + 1 < total ? "Next question" : "See your score") + '</span><i class="cd" id="trv-cd"></i></button></div>' : (i > 0 ? '<div class="navrow"><button type="button" class="nav" id="trv-prev">\u2190 Back</button><span></span></div>' : ""));
+      (chosen !== null ? '<div class="explain"><b>' + esc(msg || (chosen === x.a ? "Correct." : "Not quite.")) + "</b> " + esc(x.e) + (x.more && /^https:/.test(x.more.url) ? ' <a class="more" href="' + esc(x.more.url) + '" target="_blank" rel="noopener">' + esc(x.more.label || "Read more") + " \u2197</a>" : "") + '</div><div class="navrow">' + (i > 0 ? '<button type="button" class="nav" id="trv-prev">\u2190 Back</button>' : "<span></span>") + '<button type="button" class="next" id="trv-go"><span>' + (i + 1 < total ? "Next question" : "See your score") + '</span><i class="cd" id="trv-cd"></i></button></div>' : '<div class="navrow skiprow">' + (i > 0 ? '<button type="button" class="nav" id="trv-prev">\u2190 Back</button>' : "<span></span>") +
+        '<button type="button" class="nav" id="trv-skip">Skip \u2192</button></div>');
     if ($("prev")) $("prev").onclick = function () { stopAuto(); view = i - 1; render(); };
+    // 21 Dec 2026 (owner): a way forward without guessing. A skip is stored as an empty answer, so it
+    // scores as wrong and still shows the explanation: you move on, but you learn the answer.
+    if ($("skip")) $("skip").onclick = function () {
+      if (st.done || st.pending) return;
+      stopAuto(); bank(); st.ans.push(""); st.pending = true; put(KEY, st);
+      render("Skipped.");
+    };
     if ($("go")) {
       $("go").onclick = goNext;
       try { var gb = $("go").getBoundingClientRect(); if (gb.bottom > innerHeight - 8) window.scrollBy({ top: gb.bottom - innerHeight + 24, behavior: "smooth" }); } catch (e) {}
