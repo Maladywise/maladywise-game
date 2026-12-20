@@ -4319,7 +4319,7 @@
    "who": "Pippa",
    "art_from": "pippa",
    "scene": "Dinner Party",
-   "file": "Case file 042 · Pippa, elephant, never forgets a dinner",
+   "file": "Case file 127 · Pippa, elephant, never forgets a dinner",
    "note": "Pippa went to a January barbecue and woke in the night unable to tell hot from cold.",
    "clues": [
     [
@@ -4422,7 +4422,7 @@
    "who": "Mei",
    "art_from": "mei",
    "scene": "Dinner Party",
-   "file": "Case file 043 · Mei, lab mouse, cheese purist",
+   "file": "Case file 121 · Mei, lab mouse, cheese purist",
    "note": "Mei ate a seafood lunch at a January street market and was flushed and itchy by the time she stood up.",
    "clues": [
     [
@@ -4628,7 +4628,7 @@
    "who": "Yara",
    "art_from": "yara",
    "scene": "Dry Heat",
-   "file": "Case file 045 · Yara, Arctic tern, flies 70,000 km a year, not used to this",
+   "file": "Case file 126 · Yara, Arctic tern, flies 70,000 km a year, not used to this",
    "note": "Yara ran a January fun run and collapsed near the finish line, confused and burning hot.",
    "clues": [
     [
@@ -5143,7 +5143,7 @@
    "who": "Zola",
    "art_from": "zola",
    "scene": "Dinner Party",
-   "file": "Case file 050 · Zola, anglerfish, calm in a crisis, poor at estimating water",
+   "file": "Case file 124 · Zola, anglerfish, calm in a crisis, poor at estimating water",
    "note": "Zola ate wild mushrooms picked after January rain, felt fine all evening, then got very sick in the night.",
    "clues": [
     [
@@ -5555,7 +5555,7 @@
    "who": "Bea",
    "art_from": "bea",
    "scene": "The Shed",
-   "file": "Case file 054 · Bea, nurse bee and keen cook",
+   "file": "Case file 128 · Bea, nurse bee and keen cook",
    "note": "Bea was spraying the orchard on a still January morning and was found drenched in sweat and drooling.",
    "clues": [
     [
@@ -5761,7 +5761,7 @@
    "who": "Layla",
    "art_from": "layla",
    "scene": "Off Track",
-   "file": "Case file 056 · Layla, sloth, takes the scenic route",
+   "file": "Case file 122 · Layla, sloth, takes the scenic route",
    "note": "Layla came home from a bush camp with a strange weakness that got worse each morning.",
    "clues": [
     [
@@ -5864,7 +5864,7 @@
    "who": "Lumo",
    "art_from": "lumo",
    "scene": "Midnight Ward",
-   "file": "Case file 057 · Lumo, see-through jellyfish, honest about everything except her pain",
+   "file": "Case file 125 · Lumo, see-through jellyfish, honest about everything except her pain",
    "note": "Lumo was started on three new medicines in a week and became hot, jittery and stiff by Friday.",
    "clues": [
     [
@@ -5967,7 +5967,7 @@
    "who": "Echo",
    "art_from": "echo",
    "scene": "Whiteout",
-   "file": "Case file 058 · Echo, parrot and berry enthusiast",
+   "file": "Case file 123 · Echo, parrot and berry enthusiast",
    "note": "Echo warmed up a mountain hut with a glowing charcoal brazier and woke the next morning unable to think straight.",
    "clues": [
     [
@@ -6070,7 +6070,7 @@
    "who": "Ziggy",
    "art_from": "ziggy",
    "scene": "Dry Heat",
-   "file": "Case file 059 · Ziggy, zebra (secretly a unicorn), barefoot wader",
+   "file": "Case file 129 · Ziggy, zebra (secretly a unicorn), barefoot wader",
    "note": "Ziggy was helping at a music festival in 38°C heat and collapsed, having drunk ‘heaps of water’ all day.",
    "clues": [
     [
@@ -10596,6 +10596,1860 @@
    },
    "art_from": "lumo",
    "mood": "fever"
+  },
+  "mei5": {
+   "id": "mei5",
+   "who": "Mei",
+   "scene": "The Nursery",
+   "file": "Case file 103 · Mei, lab mouse, cheese purist",
+   "note": "Mei was perfectly well for six hours, which is the part that nearly killed her.",
+   "clues": [
+    [
+     "Symptoms",
+     "Vomiting and dark, almost black diarrhoea within an hour. Then six hours of looking completely well."
+    ],
+    [
+     "Hour 12",
+     "Drowsy, breathing fast, cold hands. Vomiting blood."
+    ],
+    [
+     "Bloods",
+     "pH 7.11 with a raised anion gap. Glucose 12. White cells 22. Liver enzymes starting to climb."
+    ],
+    [
+     "X-ray",
+     "A scatter of dense round opacities in the stomach, visible because they are radio-opaque."
+    ],
+    [
+     "Pattern",
+     "Gut injury, then a deceptive quiet phase, then shock and liver failure. Four classic stages."
+    ],
+    [
+     "History",
+     "She found an open bottle of her grandmother’s pregnancy vitamins under the chair."
+    ]
+   ],
+   "solver": "the toxicology team",
+   "team": "&#129514; Toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Iron tablets",
+     "src": "Grandma’s pregnancy vitamins",
+     "toxin": "Elemental iron"
+    },
+    {
+     "n": 2,
+     "name": "Button battery",
+     "src": "A singing birthday card",
+     "toxin": "Caustic injury"
+    },
+    {
+     "n": 3,
+     "name": "Eucalyptus oil",
+     "src": "The vaporiser bottle",
+     "toxin": "1,8-cineole"
+    },
+    {
+     "n": 4,
+     "name": "Hand sanitiser",
+     "src": "The pump bottle by the door",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 5,
+     "name": "Paracetamol elixir",
+     "src": "The pink medicine",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 6,
+     "name": "Fridge magnets",
+     "src": "Two small round magnets",
+     "toxin": "Pressure necrosis"
+    },
+    {
+     "n": 7,
+     "name": "Nappy cream",
+     "src": "Zinc and castor oil",
+     "toxin": "Mostly harmless"
+    },
+    {
+     "n": 8,
+     "name": "Silica gel",
+     "src": "The sachet in a shoebox",
+     "toxin": "Inert desiccant"
+    }
+   ],
+   "ans": 1,
+   "answer": "Iron tablets",
+   "toxin": "Elemental iron",
+   "win": "Iron poisoning. The quiet second stage is the trap: children are sent home looking well and come back in shock twelve hours later. Iron is one of the few tablets that shows on a plain X-ray.<br><br><b>Pearl:</b> What matters is elemental iron, not tablet weight. Ferrous sulfate is about 20% elemental, fumarate 33%, gluconate 12%, so the same number of tablets can mean very different doses.",
+   "plan": "<b>Antidote:</b> desferrioxamine by IV infusion for severe poisoning: shock, acidosis, altered consciousness, or a very high iron level.<br><b>Decontamination:</b> charcoal does NOT bind iron. Whole-bowel irrigation with polyethylene glycol is used when the X-ray shows tablets still in the gut.<br><b>Also:</b> aggressive fluid resuscitation, correct the acidosis, and serial iron levels and liver function. Watch for gastric outlet scarring weeks later.",
+   "recov": "Whole-bowel irrigation overnight and 18 hours of desferrioxamine. Liver enzymes peaked on day 3 and came down. Home on day 6.",
+   "tip": "Iron tablets look like sweets and are one of the few things in a handbag that can kill a small child. They belong in a locked cupboard, not a bedside drawer.",
+   "why": {
+    "2": "A button battery lodges and burns locally; it does not cause black diarrhoea and acidosis.",
+    "3": "Eucalyptus oil causes drowsiness and seizures within the hour, with no radio-opaque tablets.",
+    "4": "Hand sanitiser causes drunkenness and low glucose, not black diarrhoea.",
+    "5": "Paracetamol takes a day or more and does not show on X-ray.",
+    "6": "Swallowed magnets cause bowel obstruction or perforation over days.",
+    "7": "Nappy cream is essentially harmless.",
+    "8": "Silica gel is inert; the sachet is the usual non-event of childhood."
+   },
+   "art_from": "mei",
+   "mood": "queasy"
+  },
+  "pebble4": {
+   "id": "pebble4",
+   "who": "Pebble",
+   "scene": "The Nursery",
+   "file": "Case file 104 · Pebble, penguin (very lost), deep-dive enthusiast",
+   "note": "Pebble swallowed something from a birthday card and the clock started running.",
+   "clues": [
+    [
+     "Symptoms",
+     "Drooling, refusing food, and a hand held to the throat. Two hours since she was found with the card."
+    ],
+    [
+     "Exam",
+     "No stridor, no drooling of blood yet. Chest clear. She points to the notch at the base of her neck."
+    ],
+    [
+     "X-ray",
+     "A coin-shaped radio-opaque object at the level of the upper oesophagus, with a double rim and a step at the edge on the lateral film."
+    ],
+    [
+     "Timing",
+     "The burn begins within two hours of lodging and can reach the wall of the oesophagus by four."
+    ],
+    [
+     "Clue",
+     "The halo and step on X-ray separate it from a coin, which is a plain uniform disc."
+    ],
+    [
+     "History",
+     "The musical birthday card has been pulled apart and its battery is missing."
+    ]
+   ],
+   "solver": "the ED and surgical team",
+   "team": "&#128657; ED and surgery’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Iron tablets",
+     "src": "Grandma’s pregnancy vitamins",
+     "toxin": "Elemental iron"
+    },
+    {
+     "n": 2,
+     "name": "Button battery",
+     "src": "A singing birthday card",
+     "toxin": "Caustic injury"
+    },
+    {
+     "n": 3,
+     "name": "Eucalyptus oil",
+     "src": "The vaporiser bottle",
+     "toxin": "1,8-cineole"
+    },
+    {
+     "n": 4,
+     "name": "Hand sanitiser",
+     "src": "The pump bottle by the door",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 5,
+     "name": "Paracetamol elixir",
+     "src": "The pink medicine",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 6,
+     "name": "Fridge magnets",
+     "src": "Two small round magnets",
+     "toxin": "Pressure necrosis"
+    },
+    {
+     "n": 7,
+     "name": "Nappy cream",
+     "src": "Zinc and castor oil",
+     "toxin": "Mostly harmless"
+    },
+    {
+     "n": 8,
+     "name": "Silica gel",
+     "src": "The sachet in a shoebox",
+     "toxin": "Inert desiccant"
+    }
+   ],
+   "ans": 2,
+   "answer": "Button battery",
+   "toxin": "Caustic injury",
+   "win": "Button battery in the oesophagus. It is not poisoning in the usual sense: current from the battery splits water at the wall, generating hydroxide ions, and the alkaline burn starts within two hours. It can erode into the aorta.<br><br><b>Pearl:</b> On X-ray a button battery has a double rim (halo sign) on the front view and a step at the edge on the side view. A coin has neither. This distinction decides whether it is an emergency or an observation.",
+   "plan": "<b>This is a surgical emergency, not a wait-and-see.</b> Immediate endoscopic removal by ENT or surgery: within two hours of swallowing where possible.<br><b>Before theatre:</b> if over 12 months old and more than 12 hours since eating, honey 10 mL every 10 minutes (up to six doses) slows the burn while waiting. Nothing else by mouth.<br><b>After:</b> the injury can worsen for weeks: watch for bleeding, stricture and fistula, and arrange follow-up imaging.<br><b>Never:</b> induce vomiting or wait for symptoms.",
+   "recov": "Removed endoscopically at three hours. A ring of burn at the site, no perforation. A stricture at six weeks, dilated once, then fine.",
+   "tip": "Any child who may have swallowed a button battery goes to an emergency department straight away, even if they seem completely well. Tape the battery compartments of toys and cards shut.",
+   "why": {
+    "1": "Iron tablets cause vomiting and black diarrhoea, and look like a scatter of tablets, not one disc.",
+    "3": "Eucalyptus oil causes drowsiness and seizures, with nothing on X-ray.",
+    "4": "Hand sanitiser causes drunkenness and low glucose.",
+    "5": "Paracetamol elixir causes nothing at all for a day.",
+    "6": "Close! Magnets are also radio-opaque, but two magnets trap bowel between them over days; they do not have a halo and step.",
+    "7": "Nappy cream is harmless.",
+    "8": "Silica gel is inert."
+   },
+   "art_from": "pebble",
+   "mood": "pain"
+  },
+  "ziggy3": {
+   "id": "ziggy3",
+   "who": "Ziggy",
+   "scene": "The Nursery",
+   "file": "Case file 105 · Ziggy, zebra (secretly a unicorn), barefoot wader",
+   "note": "Ziggy took one mouthful from the vaporiser bottle and was unconscious in twenty minutes.",
+   "clues": [
+    [
+     "Symptoms",
+     "A single swallow, then burning mouth, vomiting, and deep drowsiness within twenty minutes. One brief seizure."
+    ],
+    [
+     "Exam",
+     "GCS 9. Smells strongly aromatic. Pupils mid-size and reactive. Breathing shallow."
+    ],
+    [
+     "Chest",
+     "Crackles at both bases by hour 4, with a cough and falling saturations."
+    ],
+    [
+     "Bloods",
+     "Glucose normal. No acidosis. Paracetamol and salicylate negative."
+    ],
+    [
+     "Clue",
+     "Rapid central nervous system depression after a small volume, plus an aspiration pneumonitis, in a child who smells of the chest rub."
+    ],
+    [
+     "History",
+     "The vaporiser bottle in the nursery was open and half empty."
+    ]
+   ],
+   "solver": "the ICU team",
+   "team": "&#128137; ICU’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Iron tablets",
+     "src": "Grandma’s pregnancy vitamins",
+     "toxin": "Elemental iron"
+    },
+    {
+     "n": 2,
+     "name": "Button battery",
+     "src": "A singing birthday card",
+     "toxin": "Caustic injury"
+    },
+    {
+     "n": 3,
+     "name": "Eucalyptus oil",
+     "src": "The vaporiser bottle",
+     "toxin": "1,8-cineole"
+    },
+    {
+     "n": 4,
+     "name": "Hand sanitiser",
+     "src": "The pump bottle by the door",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 5,
+     "name": "Paracetamol elixir",
+     "src": "The pink medicine",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 6,
+     "name": "Fridge magnets",
+     "src": "Two small round magnets",
+     "toxin": "Pressure necrosis"
+    },
+    {
+     "n": 7,
+     "name": "Nappy cream",
+     "src": "Zinc and castor oil",
+     "toxin": "Mostly harmless"
+    },
+    {
+     "n": 8,
+     "name": "Silica gel",
+     "src": "The sachet in a shoebox",
+     "toxin": "Inert desiccant"
+    }
+   ],
+   "ans": 3,
+   "answer": "Eucalyptus oil",
+   "toxin": "1,8-cineole",
+   "win": "Eucalyptus oil poisoning. A few millilitres can cause coma and seizures in a small child, and because it is a low-viscosity oil, vomiting carries a real risk of aspiration pneumonitis.<br><br><b>Pearl:</b> Essential oils are the under-rated nursery poison. Eucalyptus, tea tree, camphor, wintergreen and clove oil are all dangerous in small volumes, and nothing on the label says so.",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> airway first. Intubate for a falling GCS, because the risk of aspiration is high; benzodiazepines for seizures; oxygen and supportive care for the pneumonitis.<br><b>Do not:</b> induce vomiting or give charcoal: both increase the risk of aspiration with a hydrocarbon-like oil.<br><b>Expect:</b> recovery over 24 to 48 hours. Antibiotics only if infection develops on top of the chemical pneumonitis.",
+   "recov": "Intubated for 30 hours with a chemical pneumonitis, extubated on day 2, home on day 4 with normal films at a fortnight.",
+   "tip": "Essential oils belong in a locked cupboard, not a bedside vaporiser. Wintergreen oil is the worst of them: a teaspoon holds the salicylate of about 20 aspirin.",
+   "why": {
+    "1": "Iron causes vomiting and black diarrhoea and shows on X-ray.",
+    "2": "A button battery causes a local burn, not coma.",
+    "4": "Hand sanitiser causes drunkenness and hypoglycaemia; her glucose is normal and the smell is aromatic.",
+    "5": "Paracetamol causes nothing for a day.",
+    "6": "Magnets cause obstruction over days.",
+    "7": "Nappy cream is harmless.",
+    "8": "Silica gel is inert."
+   },
+   "art_from": "ziggy",
+   "mood": "sleepy"
+  },
+  "mira3": {
+   "id": "mira3",
+   "who": "Mira",
+   "scene": "The Nursery",
+   "file": "Case file 106 · Mira, chameleon, blends in, spots everything",
+   "note": "Mira was found giggling by the sanitiser pump, then stopped giggling.",
+   "clues": [
+    [
+     "Symptoms",
+     "Unsteady and giggly at first, then vomiting, then drowsy and hard to rouse."
+    ],
+    [
+     "Exam",
+     "GCS 11. Flushed. Smells of alcohol. Pupils normal. No focal signs."
+    ],
+    [
+     "Bloods",
+     "Glucose 2.1 (low). Mild metabolic acidosis with a raised lactate. Ketones present."
+    ],
+    [
+     "Course",
+     "She improves within fifteen minutes of the first treatment, then drifts down again an hour later."
+    ],
+    [
+     "Clue",
+     "A drunk child with a low blood sugar: small children have little glycogen and alcohol blocks them making more."
+    ],
+    [
+     "History",
+     "The sanitiser pump by the nursery door is nearly empty, and the carpet is wet."
+    ]
+   ],
+   "solver": "the ED team",
+   "team": "&#128657; ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Iron tablets",
+     "src": "Grandma’s pregnancy vitamins",
+     "toxin": "Elemental iron"
+    },
+    {
+     "n": 2,
+     "name": "Button battery",
+     "src": "A singing birthday card",
+     "toxin": "Caustic injury"
+    },
+    {
+     "n": 3,
+     "name": "Eucalyptus oil",
+     "src": "The vaporiser bottle",
+     "toxin": "1,8-cineole"
+    },
+    {
+     "n": 4,
+     "name": "Hand sanitiser",
+     "src": "The pump bottle by the door",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 5,
+     "name": "Paracetamol elixir",
+     "src": "The pink medicine",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 6,
+     "name": "Fridge magnets",
+     "src": "Two small round magnets",
+     "toxin": "Pressure necrosis"
+    },
+    {
+     "n": 7,
+     "name": "Nappy cream",
+     "src": "Zinc and castor oil",
+     "toxin": "Mostly harmless"
+    },
+    {
+     "n": 8,
+     "name": "Silica gel",
+     "src": "The sachet in a shoebox",
+     "toxin": "Inert desiccant"
+    }
+   ],
+   "ans": 4,
+   "answer": "Hand sanitiser",
+   "toxin": "Ethanol",
+   "win": "Ethanol poisoning from hand sanitiser. Most sanitisers are 60 to 80% alcohol, stronger than spirits, and a few mouthfuls is a serious dose for a toddler. Hypoglycaemia, not the drunkenness, is what harms them.<br><br><b>Pearl:</b> Check the blood sugar of every intoxicated child, and check it again. Alcohol blocks gluconeogenesis, and a child’s glycogen stores run out in hours, so the sugar falls again after the first correction.",
+   "plan": "<b>Antidote:</b> none for ethanol itself.<br><b>Treatment:</b> IV glucose for hypoglycaemia (a bolus, then a glucose-containing infusion), and repeat glucose checks hourly: one correction is not enough.<br><b>Also:</b> protect the airway, keep warm, and correct the acidosis with fluids. Charcoal does not bind alcohol.<br><b>Consider:</b> if the acidosis or the osmolar gap is out of proportion, think about methanol or ethylene glycol instead.",
+   "recov": "Two glucose boluses and twelve hours of dextrose. Awake and asking for toast by morning.",
+   "tip": "Hand sanitiser is stronger than vodka and smells like sweets. Keep the pump out of reach, and never store a refill bottle in the kitchen.",
+   "why": {
+    "1": "Iron causes black diarrhoea and shows on X-ray.",
+    "2": "A button battery causes a local burn.",
+    "3": "Close! Eucalyptus oil also causes drowsiness, but the smell is aromatic and the glucose is normal.",
+    "5": "Paracetamol causes nothing for a day.",
+    "6": "Magnets cause obstruction over days.",
+    "7": "Nappy cream is harmless.",
+    "8": "Silica gel is inert."
+   },
+   "art_from": "mira",
+   "mood": "confused"
+  },
+  "hazel5": {
+   "id": "hazel5",
+   "who": "Hazel",
+   "scene": "The Nursery",
+   "file": "Case file 107 · Hazel, squirrel, ironically allergic to nuts",
+   "note": "Hazel felt completely fine for two days. That was the problem.",
+   "clues": [
+    [
+     "Symptoms",
+     "Nothing at all for 24 hours. Then nausea, vomiting and pain under the right ribs on day 2."
+    ],
+    [
+     "Exam",
+     "Tender over the liver. Mildly jaundiced by day 3. No fever."
+    ],
+    [
+     "Bloods",
+     "ALT 4,800. INR 2.6. Bilirubin rising. Creatinine normal. Lactate 3.1."
+    ],
+    [
+     "Timing",
+     "Nothing to find for the first day, then transaminases climbing steeply from 24 to 72 hours."
+    ],
+    [
+     "Clue",
+     "Her mother gave the pink medicine for teething three times a day, and the grandmother gave it too."
+    ],
+    [
+     "History",
+     "Four days of double-dosed paracetamol elixir, not one big swallow."
+    ]
+   ],
+   "solver": "the toxicology and liver team",
+   "team": "&#129514; Toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Iron tablets",
+     "src": "Grandma’s pregnancy vitamins",
+     "toxin": "Elemental iron"
+    },
+    {
+     "n": 2,
+     "name": "Button battery",
+     "src": "A singing birthday card",
+     "toxin": "Caustic injury"
+    },
+    {
+     "n": 3,
+     "name": "Eucalyptus oil",
+     "src": "The vaporiser bottle",
+     "toxin": "1,8-cineole"
+    },
+    {
+     "n": 4,
+     "name": "Hand sanitiser",
+     "src": "The pump bottle by the door",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 5,
+     "name": "Paracetamol elixir",
+     "src": "The pink medicine",
+     "toxin": "Paracetamol"
+    },
+    {
+     "n": 6,
+     "name": "Fridge magnets",
+     "src": "Two small round magnets",
+     "toxin": "Pressure necrosis"
+    },
+    {
+     "n": 7,
+     "name": "Nappy cream",
+     "src": "Zinc and castor oil",
+     "toxin": "Mostly harmless"
+    },
+    {
+     "n": 8,
+     "name": "Silica gel",
+     "src": "The sachet in a shoebox",
+     "toxin": "Inert desiccant"
+    }
+   ],
+   "ans": 5,
+   "answer": "Paracetamol elixir",
+   "toxin": "Paracetamol",
+   "win": "Staggered paracetamol overdose. Two carers each giving the full dose is one of the commonest paediatric paracetamol injuries, and because it is not a single moment, the nomogram does not apply.<br><br><b>Pearl:</b> The treatment line (the Rumack-Matthew nomogram) only works for a single ingestion at a known time. For a staggered overdose you treat on history and bloods, not on the level.",
+   "plan": "<b>Antidote:</b> acetylcysteine, started immediately and continued until the liver tests and INR are improving. There is no time at which it is too late to start.<br><b>Bloods:</b> paracetamol level, ALT, INR, creatinine, venous gas and lactate at presentation and repeated.<br><b>Watch for:</b> encephalopathy, acidosis, a rising INR and a rising creatinine: the King’s College criteria for referral to a liver transplant unit.<br><b>Also:</b> treat nausea so the infusion can continue.",
+   "recov": "Acetylcysteine for three days. ALT peaked at 6,900 on day 3 and fell; INR back to normal by day 5. No transplant needed. Home day 7.",
+   "tip": "Write down the time of every dose when more than one adult is caring for a sick child. Double-dosing is far commoner than a child finding a bottle.",
+   "why": {
+    "1": "Iron causes vomiting and black diarrhoea within hours, with tablets on X-ray.",
+    "2": "A button battery causes a local burn.",
+    "3": "Eucalyptus oil causes coma within the hour.",
+    "4": "Hand sanitiser causes drunkenness and a low sugar on the day.",
+    "6": "Magnets cause obstruction.",
+    "7": "Nappy cream is harmless.",
+    "8": "Silica gel is inert."
+   },
+   "art_from": "hazel",
+   "mood": "queasy"
+  },
+  "saga4": {
+   "id": "saga4",
+   "who": "Saga",
+   "scene": "Trade Secrets",
+   "file": "Case file 108 · Saga, otter, overcommitted gardener",
+   "note": "Saga sanded back the whole hallway of a 1920s cottage, with the windows shut.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six weeks of cramping abdominal pain, constipation, headache and a strange metallic taste. Irritable and slow at work."
+    ],
+    [
+     "Exam",
+     "Pale. Mild wrist weakness on extension. No fever. Abdomen soft and diffusely tender."
+    ],
+    [
+     "Bloods",
+     "Haemoglobin 96, microcytic. Blood film shows basophilic stippling of the red cells. Iron studies normal."
+    ],
+    [
+     "Clue",
+     "Microcytic anaemia with stippling and normal iron studies, plus abdominal colic and wrist drop."
+    ],
+    [
+     "History",
+     "Dry-sanding painted woodwork in a house built in 1924, no respirator, windows closed."
+    ],
+    [
+     "Evidence",
+     "Blood lead level came back markedly raised."
+    ]
+   ],
+   "solver": "the occupational and toxicology team",
+   "team": "&#129514; Toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Lead",
+     "src": "Sanding old paint",
+     "toxin": "Lead"
+    },
+    {
+     "n": 2,
+     "name": "Mercury vapour",
+     "src": "A heated spill",
+     "toxin": "Elemental mercury"
+    },
+    {
+     "n": 3,
+     "name": "Zinc fume",
+     "src": "Welding galvanised steel",
+     "toxin": "Metal fume fever"
+    },
+    {
+     "n": 4,
+     "name": "Hydrogen sulfide",
+     "src": "A sewer pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 5,
+     "name": "Carbon monoxide",
+     "src": "A generator indoors",
+     "toxin": "Carboxyhaemoglobin"
+    },
+    {
+     "n": 6,
+     "name": "Toluene",
+     "src": "Solvent in a closed room",
+     "toxin": "Aromatic hydrocarbon"
+    },
+    {
+     "n": 7,
+     "name": "Silica dust",
+     "src": "Cutting engineered stone",
+     "toxin": "Crystalline silica"
+    },
+    {
+     "n": 8,
+     "name": "Chlorine gas",
+     "src": "Mixing cleaning products",
+     "toxin": "Chlorine"
+    }
+   ],
+   "ans": 1,
+   "answer": "Lead",
+   "toxin": "Lead",
+   "win": "Lead poisoning from sanding old paint. Australian houses painted before 1970 can have very high-lead paint, and dry-sanding makes a fine dust that is inhaled and swallowed. The classic triad is colic, anaemia with basophilic stippling, and a motor neuropathy.<br><br><b>Pearl:</b> Microcytic anaemia with normal iron studies should make you ask what someone does and what they have been renovating.",
+   "plan": "<b>First and most important:</b> stop the exposure, and check everyone else in the house, especially children.<br><b>Chelation:</b> for high levels or symptoms, usually oral succimer (DMSA), or calcium disodium EDTA with dimercaprol for encephalopathy, guided by a poisons centre.<br><b>Also:</b> notify as an occupational disease, check renal function, and recheck levels after treatment: lead comes back out of bone for months.<br><b>Prevention:</b> wet methods, a P2 respirator and containment, not a sander and an open window.",
+   "recov": "Exposure stopped, one course of oral chelation, levels down over four months. The neuropathy recovered slowly. His children were tested and were clear.",
+   "tip": "Assume paint in any house built before 1970 contains lead. Never dry-sand or heat-gun it: wet-sand, contain the dust, and wear a proper respirator.",
+   "why": {
+    "2": "Mercury vapour causes tremor and a pneumonitis, not stippled red cells.",
+    "3": "Zinc fume causes a 24-hour flu, not a six-week anaemia.",
+    "4": "Hydrogen sulfide knocks people down in seconds.",
+    "5": "Carbon monoxide causes headache and confusion, with a normal film.",
+    "6": "Toluene causes euphoria and a low potassium with an acidosis.",
+    "7": "Silica dust causes breathlessness and lung fibrosis over years.",
+    "8": "Chlorine gas burns the airway within minutes."
+   },
+   "art_from": "saga",
+   "mood": "queasy"
+  },
+  "locum4": {
+   "id": "locum4",
+   "who": "Locum",
+   "scene": "Trade Secrets",
+   "file": "Case file 109 · Locum, bat, night-shift veteran",
+   "note": "Locum heated a spilled thermometer off the workshop floor with a heat gun.",
+   "clues": [
+    [
+     "Symptoms",
+     "That evening: fever, chills, cough and breathlessness. Over the following week: a fine tremor and sore, bleeding gums."
+    ],
+    [
+     "Exam",
+     "Temperature 38.4 early on. Tremor of the outstretched hands. Gingivitis. Later, a red peeling rash on palms and soles."
+    ],
+    [
+     "Chest",
+     "Diffuse interstitial shadowing on the first film, improving over a week."
+    ],
+    [
+     "Bloods",
+     "Raised inflammatory markers, mild renal impairment, protein in the urine."
+    ],
+    [
+     "Clue",
+     "Pneumonitis the same evening, then tremor, gum disease and a peeling rash: an inhaled metal vapour, not a swallowed metal."
+    ],
+    [
+     "History",
+     "He heated a mercury spill in a closed workshop to make it easier to collect."
+    ]
+   ],
+   "solver": "the toxicology team",
+   "team": "&#129514; Toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Lead",
+     "src": "Sanding old paint",
+     "toxin": "Lead"
+    },
+    {
+     "n": 2,
+     "name": "Mercury vapour",
+     "src": "A heated spill",
+     "toxin": "Elemental mercury"
+    },
+    {
+     "n": 3,
+     "name": "Zinc fume",
+     "src": "Welding galvanised steel",
+     "toxin": "Metal fume fever"
+    },
+    {
+     "n": 4,
+     "name": "Hydrogen sulfide",
+     "src": "A sewer pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 5,
+     "name": "Carbon monoxide",
+     "src": "A generator indoors",
+     "toxin": "Carboxyhaemoglobin"
+    },
+    {
+     "n": 6,
+     "name": "Toluene",
+     "src": "Solvent in a closed room",
+     "toxin": "Aromatic hydrocarbon"
+    },
+    {
+     "n": 7,
+     "name": "Silica dust",
+     "src": "Cutting engineered stone",
+     "toxin": "Crystalline silica"
+    },
+    {
+     "n": 8,
+     "name": "Chlorine gas",
+     "src": "Mixing cleaning products",
+     "toxin": "Chlorine"
+    }
+   ],
+   "ans": 2,
+   "answer": "Mercury vapour",
+   "toxin": "Elemental mercury",
+   "win": "Elemental mercury vapour poisoning. Swallowed liquid mercury passes through almost untouched; heated mercury becomes a vapour that is absorbed straight across the lung, causing a chemical pneumonitis and then classic mercurialism.<br><br><b>Pearl:</b> Mercury has three faces. Elemental vapour hits the lung and brain; inorganic salts hit the kidney and gut; organic methylmercury (fish) hits the nervous system. The route decides the illness.",
+   "plan": "<b>First:</b> remove from exposure and ventilate the area. Never vacuum or heat a mercury spill: use a proper spill kit.<br><b>Treatment:</b> supportive care and oxygen for the pneumonitis.<br><b>Chelation:</b> succimer (DMSA) or D-penicillamine for significant poisoning, on poisons centre advice. Chelation does not reverse established neurological damage.<br><b>Also:</b> blood and 24-hour urine mercury, renal function, and occupational notification.",
+   "recov": "Five days on the ward for the pneumonitis, then a chelation course. The tremor took four months to settle and never quite went.",
+   "tip": "A broken thermometer is cleaned up cold, with cardboard and a sealed container: never with a vacuum, a broom or heat.",
+   "why": {
+    "1": "Lead causes colic and stippled red cells over weeks, without pneumonitis.",
+    "3": "Close! Zinc fume fever also starts the same evening, but it clears in 24 to 48 hours and leaves no tremor or gum disease.",
+    "4": "Hydrogen sulfide causes immediate collapse.",
+    "5": "Carbon monoxide causes headache and confusion with a clear chest.",
+    "6": "Toluene causes euphoria, low potassium and acidosis.",
+    "7": "Silica dust acts over years.",
+    "8": "Chlorine burns the airway immediately."
+   },
+   "art_from": "locum",
+   "mood": "sweaty"
+  },
+  "cipher4": {
+   "id": "cipher4",
+   "who": "Cipher",
+   "scene": "Trade Secrets",
+   "file": "Case file 110 · Cipher, crossword cat, keen on fish",
+   "note": "Cipher welded a galvanised gate and felt like he had the flu by dinner.",
+   "clues": [
+    [
+     "Symptoms",
+     "Four hours after welding: a sweet metallic taste, then fever, shakes, aching muscles, headache and a dry cough."
+    ],
+    [
+     "Exam",
+     "Temperature 38.2. Chest clear on auscultation. No rash. Looks like influenza."
+    ],
+    [
+     "Course",
+     "Completely better 30 hours later with no treatment at all, and the same thing happened last month after the same job."
+    ],
+    [
+     "Clue",
+     "He is fine on Monday after a weekend off, and ill again by Monday evening: symptoms return after a break from exposure."
+    ],
+    [
+     "Bloods",
+     "Raised white cells, otherwise unremarkable. Chest X-ray normal."
+    ],
+    [
+     "History",
+     "Welding galvanised (zinc-coated) steel in a shed with no extraction."
+    ]
+   ],
+   "solver": "the occupational health team",
+   "team": "&#129514; Occupational health’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Lead",
+     "src": "Sanding old paint",
+     "toxin": "Lead"
+    },
+    {
+     "n": 2,
+     "name": "Mercury vapour",
+     "src": "A heated spill",
+     "toxin": "Elemental mercury"
+    },
+    {
+     "n": 3,
+     "name": "Zinc fume",
+     "src": "Welding galvanised steel",
+     "toxin": "Metal fume fever"
+    },
+    {
+     "n": 4,
+     "name": "Hydrogen sulfide",
+     "src": "A sewer pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 5,
+     "name": "Carbon monoxide",
+     "src": "A generator indoors",
+     "toxin": "Carboxyhaemoglobin"
+    },
+    {
+     "n": 6,
+     "name": "Toluene",
+     "src": "Solvent in a closed room",
+     "toxin": "Aromatic hydrocarbon"
+    },
+    {
+     "n": 7,
+     "name": "Silica dust",
+     "src": "Cutting engineered stone",
+     "toxin": "Crystalline silica"
+    },
+    {
+     "n": 8,
+     "name": "Chlorine gas",
+     "src": "Mixing cleaning products",
+     "toxin": "Chlorine"
+    }
+   ],
+   "ans": 3,
+   "answer": "Zinc fume",
+   "toxin": "Metal fume fever",
+   "win": "Metal fume fever from welding galvanised steel. Inhaled zinc oxide fume triggers a short, self-limiting inflammatory illness: fever, aches and cough that clear within a day or two with nothing done.<br><br><b>Pearl:</b> Monday fever. Tolerance builds across a working week and is lost over the weekend, so the worst day is the first day back. That history is nearly diagnostic.",
+   "plan": "<b>Treatment:</b> none needed beyond rest, fluids and paracetamol. It settles in 24 to 48 hours.<br><b>Important:</b> exclude the dangerous mimics first. Welding also produces cadmium fume (which can cause a fatal pneumonitis), and in confined spaces, carbon monoxide and phosgene from degreasers. A worsening course or hypoxia is not metal fume fever.<br><b>Then:</b> local exhaust ventilation and a proper respirator, and report it. Repeated episodes are a sign the controls have failed.",
+   "recov": "Better by the next evening. Extraction fitted in the shed, and no further episodes in six months.",
+   "tip": "Welding galvanised steel without extraction is the classic cause. If the fever gets worse rather than better, it is not metal fume fever: get seen.",
+   "why": {
+    "1": "Lead causes colic and anaemia over weeks.",
+    "2": "Mercury vapour causes a pneumonitis that leaves tremor and gum disease behind.",
+    "4": "Hydrogen sulfide causes immediate collapse.",
+    "5": "Carbon monoxide causes headache and confusion, not fever and aches.",
+    "6": "Toluene causes euphoria and a low potassium.",
+    "7": "Silica dust causes breathlessness over years.",
+    "8": "Chlorine burns the airway within minutes."
+   },
+   "art_from": "cipher",
+   "mood": "fever"
+  },
+  "iris3": {
+   "id": "iris3",
+   "who": "Iris",
+   "scene": "Trade Secrets",
+   "file": "Case file 111 · Iris, owl, night-shift endocrinologist",
+   "note": "Iris climbed down to help her workmate and dropped where she stood.",
+   "clues": [
+    [
+     "Symptoms",
+     "Collapsed within seconds of entering the pit. Brief seizure. No warning symptoms at all."
+    ],
+    [
+     "Exam",
+     "GCS 6 on arrival, improving in the open air. Smells faintly of rotten eggs; her copper necklace has tarnished black."
+    ],
+    [
+     "Bloods",
+     "Lactate 11. pH 7.09. Saturations normal on the oximeter. Carboxyhaemoglobin 1%."
+    ],
+    [
+     "Clue",
+     "Immediate knockdown with no time to escape, plus a rotten-egg smell that people stop noticing at high concentrations."
+    ],
+    [
+     "Scene",
+     "Two workers down in the same pit: the second collapsed trying to rescue the first."
+    ],
+    [
+     "History",
+     "An unventilated sewer pit on a worksite, entered without gas monitoring."
+    ]
+   ],
+   "solver": "the ED and hyperbaric team",
+   "team": "&#128657; ED and hyperbaric’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Lead",
+     "src": "Sanding old paint",
+     "toxin": "Lead"
+    },
+    {
+     "n": 2,
+     "name": "Mercury vapour",
+     "src": "A heated spill",
+     "toxin": "Elemental mercury"
+    },
+    {
+     "n": 3,
+     "name": "Zinc fume",
+     "src": "Welding galvanised steel",
+     "toxin": "Metal fume fever"
+    },
+    {
+     "n": 4,
+     "name": "Hydrogen sulfide",
+     "src": "A sewer pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 5,
+     "name": "Carbon monoxide",
+     "src": "A generator indoors",
+     "toxin": "Carboxyhaemoglobin"
+    },
+    {
+     "n": 6,
+     "name": "Toluene",
+     "src": "Solvent in a closed room",
+     "toxin": "Aromatic hydrocarbon"
+    },
+    {
+     "n": 7,
+     "name": "Silica dust",
+     "src": "Cutting engineered stone",
+     "toxin": "Crystalline silica"
+    },
+    {
+     "n": 8,
+     "name": "Chlorine gas",
+     "src": "Mixing cleaning products",
+     "toxin": "Chlorine"
+    }
+   ],
+   "ans": 4,
+   "answer": "Hydrogen sulfide",
+   "toxin": "Sulfide",
+   "win": "Hydrogen sulfide poisoning. Like cyanide, it blocks cytochrome oxidase, so cells cannot use oxygen: lactate climbs while the blood stays saturated. Above about 100 ppm it paralyses the sense of smell, so the warning disappears exactly when the danger peaks.<br><br><b>Pearl:</b> Confined-space deaths come in pairs. The second victim is nearly always the rescuer. Nobody goes in without monitoring, ventilation and breathing apparatus.",
+   "plan": "<b>First:</b> rescuer safety and removal to fresh air, by people with breathing apparatus.<br><b>Then:</b> 100% oxygen, airway support, and treat seizures and acidosis.<br><b>Antidote:</b> sodium nitrite may be used to form methaemoglobin, which binds sulfide, in severe poisoning on poisons centre advice. Hydroxocobalamin is also used. Evidence is limited and oxygen plus supportive care is the backbone.<br><b>Consider:</b> hyperbaric oxygen for coma or persistent deficits.",
+   "recov": "Awake within the hour on high-flow oxygen, acidosis cleared by 6 hours. Her workmate, who was in the pit longer, needed hyperbaric oxygen and had memory problems for months.",
+   "tip": "A confined space is a permit job: gas monitor, ventilation, harness and a watcher outside. Never climb in after someone.",
+   "why": {
+    "1": "Lead acts over weeks.",
+    "2": "Mercury vapour causes a pneumonitis over hours to days.",
+    "3": "Zinc fume causes a 24-hour flu.",
+    "5": "Close! Carbon monoxide also poisons cells, but it does not drop people in seconds and her carboxyhaemoglobin is 1%.",
+    "6": "Toluene causes euphoria over minutes, not instant collapse.",
+    "7": "Silica dust acts over years.",
+    "8": "Chlorine gas burns and causes coughing and wheeze, not silent instant collapse."
+   },
+   "art_from": "iris",
+   "mood": "confused"
+  },
+  "yara4": {
+   "id": "yara4",
+   "who": "Yara",
+   "scene": "Trade Secrets",
+   "file": "Case file 112 · Yara, Arctic tern, flies 70,000 km a year, not used to this",
+   "note": "Yara sprayed a whole shipping container’s worth of adhesive with the doors shut.",
+   "clues": [
+    [
+     "Symptoms",
+     "Light-headed and euphoric while working, then headache, nausea and muscle weakness so bad she could not lift her arms."
+    ],
+    [
+     "Exam",
+     "Weak in all four limbs, reflexes reduced. Confused. Smells of solvent. No rash."
+    ],
+    [
+     "Bloods",
+     "Potassium 2.1 (very low). Chloride high, bicarbonate low, normal anion gap acidosis. Urine pH 6.5 despite the acidosis."
+    ],
+    [
+     "ECG",
+     "Flattened T waves and prominent U waves from the potassium."
+    ],
+    [
+     "Clue",
+     "A normal anion gap acidosis with severe hypokalaemia and inappropriately alkaline urine: a distal renal tubular acidosis."
+    ],
+    [
+     "History",
+     "Spray adhesive used for hours in a closed container with no respirator."
+    ]
+   ],
+   "solver": "the toxicology and renal team",
+   "team": "&#129514; Toxicology and renal’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Lead",
+     "src": "Sanding old paint",
+     "toxin": "Lead"
+    },
+    {
+     "n": 2,
+     "name": "Mercury vapour",
+     "src": "A heated spill",
+     "toxin": "Elemental mercury"
+    },
+    {
+     "n": 3,
+     "name": "Zinc fume",
+     "src": "Welding galvanised steel",
+     "toxin": "Metal fume fever"
+    },
+    {
+     "n": 4,
+     "name": "Hydrogen sulfide",
+     "src": "A sewer pit",
+     "toxin": "Sulfide"
+    },
+    {
+     "n": 5,
+     "name": "Carbon monoxide",
+     "src": "A generator indoors",
+     "toxin": "Carboxyhaemoglobin"
+    },
+    {
+     "n": 6,
+     "name": "Toluene",
+     "src": "Solvent in a closed room",
+     "toxin": "Aromatic hydrocarbon"
+    },
+    {
+     "n": 7,
+     "name": "Silica dust",
+     "src": "Cutting engineered stone",
+     "toxin": "Crystalline silica"
+    },
+    {
+     "n": 8,
+     "name": "Chlorine gas",
+     "src": "Mixing cleaning products",
+     "toxin": "Chlorine"
+    }
+   ],
+   "ans": 6,
+   "answer": "Toluene",
+   "toxin": "Aromatic hydrocarbon",
+   "win": "Toluene toxicity. Chronic or heavy inhalation causes a distal renal tubular acidosis with profound potassium loss, and the muscle weakness that follows is the usual reason people present.<br><br><b>Pearl:</b> A normal anion gap acidosis plus a potassium of 2 in someone who works with solvents or sniffs glue is toluene until proven otherwise. The classic exam phrase is hypokalaemic distal RTA.",
+   "plan": "<b>First:</b> remove from exposure and give oxygen.<br><b>Potassium:</b> careful IV replacement with cardiac monitoring: the deficit is usually large, and weakness can affect the respiratory muscles.<br><b>Also:</b> correct magnesium (low magnesium stops potassium correcting), bicarbonate for severe acidosis, and monitor renal function.<br><b>Then:</b> occupational notification, ventilation and respirator fit-testing. Repeated episodes risk permanent cerebellar and cognitive damage.",
+   "recov": "Three days of potassium replacement; strength back by day 4. Renal function normal at a month. The container work now happens with extraction.",
+   "tip": "Spray adhesives, glues and thinners in a closed space are an inhalational dose, not a smell. Ventilation and an organic-vapour respirator, every time.",
+   "why": {
+    "1": "Lead causes colic and stippled red cells.",
+    "2": "Mercury vapour causes a pneumonitis and tremor.",
+    "3": "Zinc fume causes a short flu.",
+    "4": "Hydrogen sulfide drops people instantly.",
+    "5": "Carbon monoxide causes headache and confusion with a normal potassium.",
+    "7": "Silica dust acts over years.",
+    "8": "Chlorine burns the airway."
+   },
+   "art_from": "yara",
+   "mood": "agitated"
+  },
+  "ruby5": {
+   "id": "ruby5",
+   "who": "Ruby",
+   "scene": "Night Out",
+   "file": "Case file 113 · Ruby, blood-drop vampire, night owl by nature",
+   "note": "Ruby went from dancing to unrousable in ten minutes, and was arguing with the nurses two hours later.",
+   "clues": [
+    [
+     "Symptoms",
+     "Sudden deep unconsciousness about twenty minutes after a drink, with no warning drowsiness."
+    ],
+    [
+     "Exam",
+     "GCS 5. Breathing slow but adequate. Pupils normal. Occasional myoclonic jerks."
+    ],
+    [
+     "Obs",
+     "Pulse 48. BP 100/60. Temperature 35.8. Saturation 95% on air."
+    ],
+    [
+     "Course",
+     "Abruptly wide awake and agitated at two hours, with no memory of any of it."
+    ],
+    [
+     "Clue",
+     "Deep coma with a normal-sized pupil and a slow pulse, then sudden complete waking: not opioid, not alcohol."
+    ],
+    [
+     "Tests",
+     "Alcohol level low. Opioid screen negative. Naloxone made no difference."
+    ]
+   ],
+   "solver": "the ED team",
+   "team": "&#128657; ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "GHB",
+     "src": "A clear drink topped up",
+     "toxin": "Gamma-hydroxybutyrate"
+    },
+    {
+     "n": 2,
+     "name": "Cocaine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 3,
+     "name": "Nitrous oxide",
+     "src": "Cream chargers",
+     "toxin": "Vitamin B12 inactivation"
+    },
+    {
+     "n": 4,
+     "name": "Caffeine tablets",
+     "src": "Pre-workout and tablets",
+     "toxin": "Caffeine"
+    },
+    {
+     "n": 5,
+     "name": "MDMA",
+     "src": "A pill and litres of water",
+     "toxin": "Low sodium"
+    },
+    {
+     "n": 6,
+     "name": "Alcohol",
+     "src": "A heavy night",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 7,
+     "name": "Ketamine",
+     "src": "Powder at a party",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 8,
+     "name": "Methamphetamine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    }
+   ],
+   "ans": 1,
+   "answer": "GHB",
+   "toxin": "Gamma-hydroxybutyrate",
+   "win": "GHB poisoning. The pattern is unmistakable once you have seen it: sudden deep coma, bradycardia, and then abrupt full waking a couple of hours later, often agitated and with no memory. Naloxone does nothing.<br><br><b>Pearl:</b> The gap between a recreational dose and a coma dose is very small, and alcohol narrows it further. There is no reliable rapid test; the diagnosis is clinical.",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> airway and breathing. Most people can be managed with positioning, oxygen and close observation; intubate if the airway is not protected or breathing fails.<br><b>Also:</b> check glucose, look for head injury and co-ingestants, and keep warm.<br><b>Important:</b> the sudden waking means sedation for agitation should be cautious, and most people need none. Watch for withdrawal in regular users: it resembles alcohol withdrawal and can be severe.",
+   "recov": "Four hours of observation, no intubation needed, awake and furious at hour two. She was given a clear explanation of how close that dose was.",
+   "tip": "A drink that is topped up out of sight is the commonest way this happens. If a friend is suddenly unrousable, put them on their side and call an ambulance.",
+   "why": {
+    "2": "Cocaine causes agitation, high blood pressure and chest pain, not coma.",
+    "3": "Nitrous oxide causes numbness and unsteadiness over weeks.",
+    "4": "Caffeine causes vomiting, tremor and a low potassium.",
+    "5": "MDMA with excess water causes confusion and seizures from a low sodium, not sudden-onset coma with recovery in two hours.",
+    "6": "Close! Alcohol also causes coma, but it comes on gradually and does not switch off in two hours. Her level was low.",
+    "7": "Ketamine causes dissociation and a rising blood pressure, and people are usually rousable.",
+    "8": "Methamphetamine causes agitation and hyperthermia."
+   },
+   "art_from": "ruby",
+   "mood": "sleepy"
+  },
+  "riff4": {
+   "id": "riff4",
+   "who": "Riff",
+   "scene": "Night Out",
+   "file": "Case file 114 · Riff, a heart with headphones, keeps perfect time, usually",
+   "note": "Riff is 28, fit, and had the chest pain of a man of 70.",
+   "clues": [
+    [
+     "Symptoms",
+     "Crushing central chest pain at 3 am, with sweating and a feeling of impending doom."
+    ],
+    [
+     "Exam",
+     "Agitated, sweating, pupils large. BP 182/104. Pulse 128."
+    ],
+    [
+     "ECG",
+     "ST elevation in the anterior leads."
+    ],
+    [
+     "Bloods",
+     "Troponin raised. CK raised. Glucose 8.9. No acidosis."
+    ],
+    [
+     "Clue",
+     "A young man with no risk factors, large pupils, a very high blood pressure and a true infarct pattern."
+    ],
+    [
+     "History",
+     "A long night out. He admits to powder, and the pain started about an hour after the last of it."
+    ]
+   ],
+   "solver": "the cardiology and ED team",
+   "team": "&#128147; Cardiology and ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "GHB",
+     "src": "A clear drink topped up",
+     "toxin": "Gamma-hydroxybutyrate"
+    },
+    {
+     "n": 2,
+     "name": "Cocaine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 3,
+     "name": "Nitrous oxide",
+     "src": "Cream chargers",
+     "toxin": "Vitamin B12 inactivation"
+    },
+    {
+     "n": 4,
+     "name": "Caffeine tablets",
+     "src": "Pre-workout and tablets",
+     "toxin": "Caffeine"
+    },
+    {
+     "n": 5,
+     "name": "MDMA",
+     "src": "A pill and litres of water",
+     "toxin": "Low sodium"
+    },
+    {
+     "n": 6,
+     "name": "Alcohol",
+     "src": "A heavy night",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 7,
+     "name": "Ketamine",
+     "src": "Powder at a party",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 8,
+     "name": "Methamphetamine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    }
+   ],
+   "ans": 2,
+   "answer": "Cocaine",
+   "toxin": "Sympathomimetic",
+   "win": "Cocaine-associated myocardial infarction. Cocaine causes coronary vasospasm, raises myocardial oxygen demand, and makes platelets stickier, so a young person with clean arteries can have a genuine infarct. The risk is highest in the first hour.<br><br><b>Pearl:</b> Beta blockers are traditionally avoided here, the concern being unopposed alpha stimulation. The evidence is debated, but benzodiazepines remain the first move: they lower pulse, pressure and agitation together.",
+   "plan": "<b>First:</b> benzodiazepines, generously. They treat the agitation, the tachycardia and the hypertension at once.<br><b>Then:</b> aspirin, glyceryl trinitrate, and phentolamine for persistent hypertension or spasm.<br><b>Reperfusion:</b> primary angioplasty for genuine ST elevation that does not resolve, as for any infarct.<br><b>Also:</b> cool actively if hyperthermic, check the potassium, and watch for rhabdomyolysis and arrhythmia.<br><b>Avoid:</b> starting with a beta blocker.",
+   "recov": "Benzodiazepines, GTN and aspirin settled the pain and most of the ST elevation within 40 minutes. Angiography showed no fixed disease. Home on day 2.",
+   "tip": "Chest pain after cocaine is a real infarct until proven otherwise, at any age. Go to hospital and say what you took: it changes the treatment.",
+   "why": {
+    "1": "GHB causes sudden coma, not chest pain with a crisis blood pressure.",
+    "3": "Nitrous oxide causes numbness and unsteadiness over weeks.",
+    "4": "Caffeine causes vomiting, tremor and a low potassium, rarely ST elevation.",
+    "5": "MDMA with water causes low sodium and seizures.",
+    "6": "Alcohol does not cause ST elevation in a 28-year-old.",
+    "7": "Ketamine raises blood pressure but does not cause coronary spasm and infarction.",
+    "8": "Close! Methamphetamine does the same thing, but his history is powder on the night and the picture is the classic early cocaine one."
+   },
+   "art_from": "riff",
+   "mood": "sweaty"
+  },
+  "dex4": {
+   "id": "dex4",
+   "who": "Dex",
+   "scene": "Night Out",
+   "file": "Case file 115 · Dex, fox detective, rock pool explorer",
+   "note": "Dex noticed his feet were going numb, and the floor felt further away than it used to.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six weeks of pins and needles in both feet, spreading up the legs, then clumsy hands. Falls in the dark."
+    ],
+    [
+     "Exam",
+     "Loss of vibration and joint position sense to the knees. Brisk knee reflexes with absent ankle jerks. Romberg positive."
+    ],
+    [
+     "Bloods",
+     "Haemoglobin 128, MCV 102. Active B12 low-normal. Methylmalonic acid and homocysteine both raised."
+    ],
+    [
+     "MRI",
+     "High signal in the dorsal columns of the cervical cord: the inverted V sign."
+    ],
+    [
+     "Clue",
+     "Brisk knees with absent ankles, loss of position sense, and dorsal column signal: subacute combined degeneration of the cord."
+    ],
+    [
+     "History",
+     "Heavy use of nitrous oxide chargers, several boxes a week, for three months."
+    ]
+   ],
+   "solver": "the neurology team",
+   "team": "&#129504; Neurology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "GHB",
+     "src": "A clear drink topped up",
+     "toxin": "Gamma-hydroxybutyrate"
+    },
+    {
+     "n": 2,
+     "name": "Cocaine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 3,
+     "name": "Nitrous oxide",
+     "src": "Cream chargers",
+     "toxin": "Vitamin B12 inactivation"
+    },
+    {
+     "n": 4,
+     "name": "Caffeine tablets",
+     "src": "Pre-workout and tablets",
+     "toxin": "Caffeine"
+    },
+    {
+     "n": 5,
+     "name": "MDMA",
+     "src": "A pill and litres of water",
+     "toxin": "Low sodium"
+    },
+    {
+     "n": 6,
+     "name": "Alcohol",
+     "src": "A heavy night",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 7,
+     "name": "Ketamine",
+     "src": "Powder at a party",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 8,
+     "name": "Methamphetamine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    }
+   ],
+   "ans": 3,
+   "answer": "Nitrous oxide",
+   "toxin": "Vitamin B12 inactivation",
+   "win": "Nitrous oxide myeloneuropathy. Nitrous oxide oxidises the cobalt atom in vitamin B12, inactivating it, so the body cannot use B12 even when the level looks normal. The result is subacute combined degeneration of the cord in young, otherwise well people.<br><br><b>Pearl:</b> A normal B12 level does not exclude it. Methylmalonic acid and homocysteine are the tests that matter, because they show whether B12 is actually working.",
+   "plan": "<b>First:</b> stop the nitrous oxide. Recovery depends on it.<br><b>Treatment:</b> intramuscular hydroxocobalamin, loaded frequently and then continued, often with oral methionine and folate on neurology advice.<br><b>Also:</b> check copper (a mimic), screen for anaemia, and arrange physiotherapy: recovery takes months and may be incomplete.<br><b>Warn:</b> continued use after diagnosis causes permanent cord damage and wheelchair dependence.",
+   "recov": "Stopped completely, loaded with hydroxocobalamin, and six months of physiotherapy. Walking unaided by month 4, with some lasting numbness in the toes.",
+   "tip": "Nitrous oxide is sold as harmless and is not. Heavy use burns out your B12 and damages the spinal cord, sometimes permanently.",
+   "why": {
+    "1": "GHB causes sudden coma and sudden waking.",
+    "2": "Cocaine causes chest pain and crisis hypertension.",
+    "4": "Caffeine causes tremor and a low potassium on the day.",
+    "5": "MDMA with water causes low sodium and seizures.",
+    "6": "Close! Alcohol also causes a peripheral neuropathy, but not brisk knee reflexes, dorsal column loss and that MRI.",
+    "7": "Ketamine causes bladder damage and dissociation, not cord signs.",
+    "8": "Methamphetamine causes agitation and hyperthermia."
+   },
+   "art_from": "dex",
+   "mood": "confused"
+  },
+  "lumo5": {
+   "id": "lumo5",
+   "who": "Lumo",
+   "scene": "Night Out",
+   "file": "Case file 116 · Lumo, see-through jellyfish, honest about everything except her pain",
+   "note": "Lumo took the pre-workout, then the tablets, then wondered why the room was vibrating.",
+   "clues": [
+    [
+     "Symptoms",
+     "Vomiting repeatedly, shaking, racing heart and a feeling of dread. Could not sit still."
+    ],
+    [
+     "Exam",
+     "Tremulous, flushed, anxious. No clonus, no rigidity, pupils normal."
+    ],
+    [
+     "Obs",
+     "Pulse 162, irregular. BP 96/48 with a wide pulse pressure. Temperature 37.2."
+    ],
+    [
+     "Bloods",
+     "Potassium 2.4. Glucose 11.6. Lactate 5.2. Mild metabolic acidosis."
+    ],
+    [
+     "ECG",
+     "Fast atrial fibrillation with U waves."
+    ],
+    [
+     "History",
+     "Three scoops of pre-workout and a handful of 200 mg tablets before a night out, somewhere near four grams in total."
+    ]
+   ],
+   "solver": "the ED and toxicology team",
+   "team": "&#128657; ED and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "GHB",
+     "src": "A clear drink topped up",
+     "toxin": "Gamma-hydroxybutyrate"
+    },
+    {
+     "n": 2,
+     "name": "Cocaine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    },
+    {
+     "n": 3,
+     "name": "Nitrous oxide",
+     "src": "Cream chargers",
+     "toxin": "Vitamin B12 inactivation"
+    },
+    {
+     "n": 4,
+     "name": "Caffeine tablets",
+     "src": "Pre-workout and tablets",
+     "toxin": "Caffeine"
+    },
+    {
+     "n": 5,
+     "name": "MDMA",
+     "src": "A pill and litres of water",
+     "toxin": "Low sodium"
+    },
+    {
+     "n": 6,
+     "name": "Alcohol",
+     "src": "A heavy night",
+     "toxin": "Ethanol"
+    },
+    {
+     "n": 7,
+     "name": "Ketamine",
+     "src": "Powder at a party",
+     "toxin": "Dissociative"
+    },
+    {
+     "n": 8,
+     "name": "Methamphetamine",
+     "src": "Powder at a party",
+     "toxin": "Sympathomimetic"
+    }
+   ],
+   "ans": 4,
+   "answer": "Caffeine tablets",
+   "toxin": "Caffeine",
+   "win": "Caffeine toxicity. Large doses drive potassium into cells, so the potassium falls hard and arrhythmias follow; vomiting, tremor, a wide pulse pressure and a low potassium with a high glucose and lactate is the picture.<br><br><b>Pearl:</b> Caffeine is a drug sold by the kilogram. Around 10 grams is potentially fatal in an adult, and pure powder has killed people who mismeasured a dose by a teaspoon.",
+   "plan": "<b>Potassium:</b> replace carefully with cardiac monitoring. It is mostly a shift, not a true deficit, so it rebounds as the caffeine clears: over-replacement causes a high potassium afterwards.<br><b>Rhythm:</b> benzodiazepines for agitation; a short-acting beta blocker such as esmolol is the specific treatment for the tachyarrhythmia and the wide pulse pressure, on toxicology advice.<br><b>Also:</b> charcoal if early, ondansetron for vomiting, and haemodialysis for massive ingestion with refractory instability.",
+   "recov": "Potassium replaced over six hours, esmolol for the atrial fibrillation, back in sinus rhythm by hour 5. Potassium rebounded to 5.1 the next morning, as expected.",
+   "tip": "Pre-workout plus caffeine tablets plus energy drinks is how people reach grams without realising. Add up the milligrams, and never use pure powder.",
+   "why": {
+    "1": "GHB causes sudden coma.",
+    "2": "Cocaine causes crushing chest pain and crisis hypertension.",
+    "3": "Nitrous oxide causes numbness over weeks.",
+    "5": "MDMA with excess water causes confusion and seizures with a LOW sodium; her sodium is normal and her potassium is the problem.",
+    "6": "Alcohol does not cause a potassium of 2.4 with atrial fibrillation.",
+    "7": "Ketamine causes dissociation.",
+    "8": "Close! Methamphetamine looks similar, but it runs hot and hypertensive; she has a wide pulse pressure, a normal temperature and a profoundly low potassium."
+   },
+   "art_from": "lumo",
+   "mood": "agitated"
+  },
+  "quill5": {
+   "id": "quill5",
+   "who": "Quill",
+   "scene": "The Tea House",
+   "file": "Case file 117 · Quill, lyrebird, can mimic anything, including a herbal tea recipe",
+   "note": "Quill’s tongue went numb, and then so did the rest of him.",
+   "clues": [
+    [
+     "Symptoms",
+     "Numbness and tingling of the lips and tongue within thirty minutes, spreading to the face and limbs, then vomiting."
+    ],
+    [
+     "Exam",
+     "Alert. Cold, clammy, profoundly weak. Numbness in a glove and stocking pattern."
+    ],
+    [
+     "ECG",
+     "Runs of bidirectional ventricular tachycardia: beats alternating in axis, a very distinctive trace."
+    ],
+    [
+     "Obs",
+     "BP 78/40. Pulse irregular at 150. Temperature 35.9."
+    ],
+    [
+     "Clue",
+     "Early perioral numbness plus a bidirectional ventricular tachycardia: a sodium channel opener, not a glycoside."
+    ],
+    [
+     "History",
+     "A herbalist’s tonic made from a root he gathered himself, with blue hooded flowers."
+    ]
+   ],
+   "solver": "the ICU and toxicology team",
+   "team": "&#128137; ICU and toxicology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Aconite",
+     "src": "Monkshood root in a tonic",
+     "toxin": "Aconitine"
+    },
+    {
+     "n": 2,
+     "name": "Comfrey tea",
+     "src": "Leaves brewed daily",
+     "toxin": "Pyrrolizidine alkaloids"
+    },
+    {
+     "n": 3,
+     "name": "Liquorice root",
+     "src": "Chewed and brewed daily",
+     "toxin": "Glycyrrhizin"
+    },
+    {
+     "n": 4,
+     "name": "Japanese star anise",
+     "src": "Mistaken for Chinese star anise",
+     "toxin": "Anisatin"
+    },
+    {
+     "n": 5,
+     "name": "Kava",
+     "src": "Traditional preparation",
+     "toxin": "Kavalactones"
+    },
+    {
+     "n": 6,
+     "name": "St John’s wort",
+     "src": "An over-the-counter supplement",
+     "toxin": "Enzyme induction"
+    },
+    {
+     "n": 7,
+     "name": "Green tea extract",
+     "src": "A concentrated capsule",
+     "toxin": "Catechins"
+    },
+    {
+     "n": 8,
+     "name": "Chamomile",
+     "src": "An ordinary cup of tea",
+     "toxin": "Nothing much"
+    }
+   ],
+   "ans": 1,
+   "answer": "Aconite",
+   "toxin": "Aconitine",
+   "win": "Aconite poisoning. Monkshood holds aconitine, which holds sodium channels open: numbness first, then malignant ventricular arrhythmias. Bidirectional ventricular tachycardia is seen in only a handful of conditions, aconite and digoxin toxicity chief among them.<br><br><b>Pearl:</b> Aconite is still used in some traditional medicines, where processing is meant to reduce the toxin. A home-gathered root has had no processing at all.",
+   "plan": "<b>Antidote:</b> none.<br><b>Rhythm:</b> amiodarone or magnesium are the usual first choices for the ventricular arrhythmia; lidocaine and flecainide are avoided (they are sodium channel blockers but behave unpredictably here). Get toxicology on the phone early.<br><b>Also:</b> charcoal if very early, fluids and vasopressors for shock, atropine for bradycardia, and full cardiac monitoring in ICU.<br><b>If refractory:</b> extracorporeal support (ECMO) has been used successfully, because the toxin clears within 24 to 48 hours if the heart can be carried through.",
+   "recov": "Magnesium, amiodarone and 36 hours in ICU. The arrhythmia settled by hour 20. The numbness took five days to clear.",
+   "tip": "Never make a tonic from a root you gathered yourself. Monkshood is a common garden plant and the whole plant is poisonous, roots most of all.",
+   "why": {
+    "2": "Comfrey damages the liver over months.",
+    "3": "Liquorice causes a low potassium and high blood pressure over weeks.",
+    "4": "Japanese star anise causes seizures, not numbness and bidirectional VT.",
+    "5": "Kava causes liver injury over weeks.",
+    "6": "St John’s wort causes drug interactions, not arrhythmia.",
+    "7": "Green tea extract causes liver injury.",
+    "8": "Chamomile does nothing."
+   },
+   "art_from": "quill",
+   "mood": "pain"
+  },
+  "ines4": {
+   "id": "ines4",
+   "who": "Inês",
+   "scene": "The Tea House",
+   "file": "Case file 118 · Inês, manatee, calm, unhurried, adventurous cook",
+   "note": "Inês drank the tea every morning for eight months because it was good for her.",
+   "clues": [
+    [
+     "Symptoms",
+     "Four months of swelling of the abdomen, tiredness and a dull ache under the right ribs. No fever, no jaundice at first."
+    ],
+    [
+     "Exam",
+     "Ascites. Tender enlarged liver. No spleen tip. No stigmata of chronic liver disease."
+    ],
+    [
+     "Bloods",
+     "ALT 180, ALP mildly up, bilirubin 42. Albumin low. INR 1.5. Hepatitis serology all negative. Autoantibodies negative."
+    ],
+    [
+     "Imaging",
+     "Ultrasound shows an enlarged liver with patent hepatic veins and reversed portal flow. Biopsy shows occlusion of the small central veins."
+    ],
+    [
+     "Clue",
+     "Sinusoidal obstruction syndrome: the small veins are blocked while the big hepatic veins are open, which separates it from Budd-Chiari."
+    ],
+    [
+     "History",
+     "A daily tea brewed from the leaves of a plant in her garden, taken for joint pain for eight months."
+    ]
+   ],
+   "solver": "the liver team",
+   "team": "&#129701; Hepatology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Aconite",
+     "src": "Monkshood root in a tonic",
+     "toxin": "Aconitine"
+    },
+    {
+     "n": 2,
+     "name": "Comfrey tea",
+     "src": "Leaves brewed daily",
+     "toxin": "Pyrrolizidine alkaloids"
+    },
+    {
+     "n": 3,
+     "name": "Liquorice root",
+     "src": "Chewed and brewed daily",
+     "toxin": "Glycyrrhizin"
+    },
+    {
+     "n": 4,
+     "name": "Japanese star anise",
+     "src": "Mistaken for Chinese star anise",
+     "toxin": "Anisatin"
+    },
+    {
+     "n": 5,
+     "name": "Kava",
+     "src": "Traditional preparation",
+     "toxin": "Kavalactones"
+    },
+    {
+     "n": 6,
+     "name": "St John’s wort",
+     "src": "An over-the-counter supplement",
+     "toxin": "Enzyme induction"
+    },
+    {
+     "n": 7,
+     "name": "Green tea extract",
+     "src": "A concentrated capsule",
+     "toxin": "Catechins"
+    },
+    {
+     "n": 8,
+     "name": "Chamomile",
+     "src": "An ordinary cup of tea",
+     "toxin": "Nothing much"
+    }
+   ],
+   "ans": 2,
+   "answer": "Comfrey tea",
+   "toxin": "Pyrrolizidine alkaloids",
+   "win": "Hepatic sinusoidal obstruction syndrome from pyrrolizidine alkaloids. Comfrey, borage, and some bush teas contain alkaloids that destroy the lining of the small hepatic veins. It is a classic cause of a non-cirrhotic portal hypertension that looks like Budd-Chiari but is not.<br><br><b>Pearl:</b> Patent large hepatic veins with occluded central venules is the distinction. Ask about herbal teas in every unexplained liver injury: patients rarely volunteer them, because they do not count a tea as a medicine.",
+   "plan": "<b>First:</b> stop the tea, permanently.<br><b>Treatment:</b> supportive. Salt restriction and diuretics for the ascites, nutrition, and monitoring of synthetic function.<br><b>Also:</b> defibrotide is used for severe sinusoidal obstruction after stem cell transplant; its role here is uncertain. Anticoagulation is not standard and may harm.<br><b>Outcome:</b> some recover fully once exposure stops; severe cases progress to liver failure and transplant assessment.",
+   "recov": "Ascites controlled on spironolactone and a low-salt diet; liver tests slowly improving at nine months, still under follow-up.",
+   "tip": "Comfrey is sold as a healing herb and is banned for internal use in several countries. Herbal does not mean it leaves your liver alone.",
+   "why": {
+    "1": "Aconite causes numbness and arrhythmia within the hour.",
+    "3": "Liquorice causes a low potassium and high blood pressure, with a normal liver.",
+    "4": "Japanese star anise causes seizures.",
+    "5": "Close! Kava also causes liver injury, but it is a hepatitis pattern, not occlusion of the central veins with ascites.",
+    "6": "St John’s wort causes drug interactions.",
+    "7": "Green tea extract causes an acute hepatitis, not sinusoidal obstruction over months.",
+    "8": "Chamomile does nothing."
+   },
+   "art_from": "ines",
+   "mood": "queasy"
+  },
+  "tembi4": {
+   "id": "tembi4",
+   "who": "Tembi",
+   "scene": "The Tea House",
+   "file": "Case file 119 · Tembi, giraffe, long neck, longer list of medicines",
+   "note": "Tembi gave up smoking and took up liquorice. Her blood pressure noticed.",
+   "clues": [
+    [
+     "Symptoms",
+     "Six weeks of muscle weakness and cramps, headaches, and more tablets needed for her blood pressure."
+    ],
+    [
+     "Exam",
+     "Proximal weakness: struggling to rise from a chair. BP 176/98. No oedema, no Cushingoid features."
+    ],
+    [
+     "Bloods",
+     "Potassium 2.6. Bicarbonate 34 (metabolic alkalosis). Sodium 144. Magnesium normal."
+    ],
+    [
+     "Hormones",
+     "Renin suppressed AND aldosterone suppressed: both low."
+    ],
+    [
+     "Clue",
+     "Hypokalaemia, alkalosis and hypertension with BOTH renin and aldosterone low: something is mimicking aldosterone, not making it."
+    ],
+    [
+     "History",
+     "About 100 g of black liquorice a day since she stopped smoking, plus liquorice root tea."
+    ]
+   ],
+   "solver": "the endocrine team",
+   "team": "&#129516; Endocrinology’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Aconite",
+     "src": "Monkshood root in a tonic",
+     "toxin": "Aconitine"
+    },
+    {
+     "n": 2,
+     "name": "Comfrey tea",
+     "src": "Leaves brewed daily",
+     "toxin": "Pyrrolizidine alkaloids"
+    },
+    {
+     "n": 3,
+     "name": "Liquorice root",
+     "src": "Chewed and brewed daily",
+     "toxin": "Glycyrrhizin"
+    },
+    {
+     "n": 4,
+     "name": "Japanese star anise",
+     "src": "Mistaken for Chinese star anise",
+     "toxin": "Anisatin"
+    },
+    {
+     "n": 5,
+     "name": "Kava",
+     "src": "Traditional preparation",
+     "toxin": "Kavalactones"
+    },
+    {
+     "n": 6,
+     "name": "St John’s wort",
+     "src": "An over-the-counter supplement",
+     "toxin": "Enzyme induction"
+    },
+    {
+     "n": 7,
+     "name": "Green tea extract",
+     "src": "A concentrated capsule",
+     "toxin": "Catechins"
+    },
+    {
+     "n": 8,
+     "name": "Chamomile",
+     "src": "An ordinary cup of tea",
+     "toxin": "Nothing much"
+    }
+   ],
+   "ans": 3,
+   "answer": "Liquorice root",
+   "toxin": "Glycyrrhizin",
+   "win": "Apparent mineralocorticoid excess from glycyrrhizin. Liquorice blocks the enzyme (11-beta-hydroxysteroid dehydrogenase type 2) that normally stops cortisol acting on the mineralocorticoid receptor in the kidney, so the body’s own cortisol behaves like aldosterone.<br><br><b>Pearl:</b> Low potassium plus high blood pressure sorts quickly on two hormones. Aldosterone high with renin low is Conn’s. Both low means a mimic: liquorice, chewing tobacco, carbenoxolone, or inherited AME.",
+   "plan": "<b>First:</b> stop all liquorice, including teas, lollies and some chewing tobaccos.<br><b>Potassium:</b> replace orally, with magnesium if low.<br><b>Blood pressure:</b> spironolactone or amiloride work directly at the receptor and are the logical choice while it resolves.<br><b>Expect:</b> slow recovery. The enzyme block takes weeks to months to wear off, so keep checking potassium and pressure rather than assuming it is fixed.",
+   "recov": "Liquorice stopped, potassium normal in three weeks, blood pressure back to her usual two tablets by month 3.",
+   "tip": "A regular liquorice habit can raise blood pressure and drop potassium enough to cause weakness and arrhythmia. It is a drug, not a sweet.",
+   "why": {
+    "1": "Aconite causes numbness and arrhythmia within the hour.",
+    "2": "Comfrey damages the liver, with normal electrolytes.",
+    "4": "Japanese star anise causes seizures.",
+    "5": "Kava causes liver injury.",
+    "6": "St John’s wort causes drug interactions, not a metabolic alkalosis.",
+    "7": "Green tea extract causes liver injury.",
+    "8": "Chamomile does nothing."
+   },
+   "art_from": "tembi",
+   "mood": "sleepy"
+  },
+  "ama4": {
+   "id": "ama4",
+   "who": "Ama",
+   "scene": "The Tea House",
+   "file": "Case file 120 · Ama, crow, myth-buster, testing one myth too far",
+   "note": "Ama brewed the baby a colic tea from the spice jar, and tested it on herself first.",
+   "clues": [
+    [
+     "Symptoms",
+     "Vomiting and jitteriness within an hour, then a generalised seizure at 90 minutes."
+    ],
+    [
+     "Exam",
+     "Post-ictal, then a second seizure in the department. Tremulous between fits. No fever."
+    ],
+    [
+     "Bloods",
+     "Glucose normal. Sodium normal. Calcium and magnesium normal. Lactate 7 from the fitting."
+    ],
+    [
+     "Course",
+     "Seizures stop with benzodiazepines and do not return after six hours."
+    ],
+    [
+     "Clue",
+     "Seizures in a well person with completely normal electrolytes and glucose, shortly after a spice tea."
+    ],
+    [
+     "History",
+     "Star anise bought loose from a market stall, brewed strong, for infant colic."
+    ]
+   ],
+   "solver": "the ED team",
+   "team": "&#128657; ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Aconite",
+     "src": "Monkshood root in a tonic",
+     "toxin": "Aconitine"
+    },
+    {
+     "n": 2,
+     "name": "Comfrey tea",
+     "src": "Leaves brewed daily",
+     "toxin": "Pyrrolizidine alkaloids"
+    },
+    {
+     "n": 3,
+     "name": "Liquorice root",
+     "src": "Chewed and brewed daily",
+     "toxin": "Glycyrrhizin"
+    },
+    {
+     "n": 4,
+     "name": "Japanese star anise",
+     "src": "Mistaken for Chinese star anise",
+     "toxin": "Anisatin"
+    },
+    {
+     "n": 5,
+     "name": "Kava",
+     "src": "Traditional preparation",
+     "toxin": "Kavalactones"
+    },
+    {
+     "n": 6,
+     "name": "St John’s wort",
+     "src": "An over-the-counter supplement",
+     "toxin": "Enzyme induction"
+    },
+    {
+     "n": 7,
+     "name": "Green tea extract",
+     "src": "A concentrated capsule",
+     "toxin": "Catechins"
+    },
+    {
+     "n": 8,
+     "name": "Chamomile",
+     "src": "An ordinary cup of tea",
+     "toxin": "Nothing much"
+    }
+   ],
+   "ans": 4,
+   "answer": "Japanese star anise",
+   "toxin": "Anisatin",
+   "win": "Japanese star anise poisoning. Chinese star anise is a culinary spice; Japanese star anise is a neurotoxic lookalike containing anisatin, a GABA antagonist, and loose bulk spice is sometimes contaminated with it. Infants given star anise tea for colic have had seizures from this.<br><br><b>Pearl:</b> Seizures with entirely normal glucose and electrolytes in a previously well person should prompt the question: what did you take, eat or drink in the last few hours?",
+   "plan": "<b>Antidote:</b> none.<br><b>Treatment:</b> benzodiazepines for seizures, then levetiracetam or phenobarbital if they continue. Protect the airway.<br><b>Also:</b> check glucose, sodium, calcium and magnesium in every first seizure; observe for 6 to 12 hours, since it is short-lived.<br><b>Then:</b> report the product. Never give star anise tea to an infant: there is no safe way to tell the two species apart by eye once broken up.",
+   "recov": "Two seizures, both stopped with midazolam, nothing further after six hours of observation. The baby never got the tea.",
+   "tip": "Star anise tea is given to babies for colic in many families and should not be. The toxic species looks nearly identical and is not always labelled.",
+   "why": {
+    "1": "Aconite causes numbness and bidirectional VT.",
+    "2": "Comfrey damages the liver over months.",
+    "3": "Liquorice causes a low potassium and high blood pressure.",
+    "5": "Kava causes liver injury over weeks.",
+    "6": "St John’s wort causes drug interactions. It can contribute to serotonin toxicity, but she has no clonus, rigidity or fever.",
+    "7": "Green tea extract causes liver injury.",
+    "8": "Chamomile does nothing."
+   },
+   "art_from": "ama",
+   "mood": "agitated"
   }
  }
 }

@@ -488,3 +488,4 @@ From playing the fatty liver quiz: several questions could be answered without k
 - A day's difficulty in `toxiquest/puzzles/<month>.json` MUST match what the home page shows: `DIFF = [Genius, Easy, Easy, Medium, Medium, Hard, Hard]` by weekday (Sunday first) in `assets/shell.js`, unless the date is in the game's `MW_EINSTEIN` list in `assets/games.js`, when it is `Einstein`.
 - So an Einstein case needs BOTH: the date added to `MW_EINSTEIN.toxiquest` and `"difficulty": "Einstein"` in the month file. Einstein days are about one in 50.
 - Characters keep their species. The `file` line is `Case file NNN · <Name>, <species and trait>`, copied from that character's earlier cases — never a new animal for a name already in the bank.
+- Case file numbers must be unique across the bank. Nine January and March cases shared numbers with each other until 20 Dec 2026; the March set was renumbered 121-129.
