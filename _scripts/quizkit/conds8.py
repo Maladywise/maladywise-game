@@ -78,7 +78,7 @@ SEPSIS = C("sepsis", "Sepsis", "\U0001F9EB",
     ],
     [("Is sepsis contagious?", "No. The infection that triggered it might be, but sepsis itself is the body\u2019s response and cannot be caught."),
      ("Do people recover fully?", "Many do, but tiredness, weakness and poor concentration can last months. That cluster has a name: post-sepsis syndrome."),
-     ADV], _cta("/pneumonia/", "pneumonia", PNL))
+     ADV], _cta("/sepsis/", "sepsis", PNL))
 
 PNEU = C("pneumonia", "Pneumonia", "\U0001FAC1",
     "Free pneumonia quiz: symptoms, CURB-65, chest X-ray, which bugs cause it, antibiotics, vaccines and recovery. Twelve questions, Australian guidelines.",
