@@ -1,0 +1,2238 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 92,
+  "difficulty": "Easy",
+  "theme": "Cold hands: Raynaud’s Awareness Month",
+  "rounds": [
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Scaphoid",
+    "wrong": [
+     "Lunate",
+     "Trapezium",
+     "Capitate",
+     "Triquetrum",
+     "Hamate"
+    ],
+    "why": "The scaphoid takes most of the force of a fall on an outstretched hand. Its blood supply enters from the far end, so a fracture near the waist can starve the near half and cause it to die.",
+    "art": "hand",
+    "hl": [
+     "scaphoid"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which artery is tested by Allen’s test alongside the radial?",
+    "answer": "Ulnar artery",
+    "wrong": [
+     "Brachial artery",
+     "Anterior interosseous artery",
+     "Deep palmar branch of the radial",
+     "Posterior interosseous artery",
+     "Princeps pollicis"
+    ],
+    "why": "The two arteries join in the palm through the superficial and deep arches. Allen’s test checks the hand will survive if the radial is used for a line or a graft."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "In Raynaud’s, which structures in the finger clamp down?",
+    "answer": "Small arteries and arterioles in the skin",
+    "wrong": [
+     "Veins in the finger pulp",
+     "Lymphatic vessels",
+     "Capillaries only",
+     "The digital nerves",
+     "Arteriovenous fistulas in the nail bed"
+    ],
+    "why": "The classic three colours follow the sequence: white from spasm, blue from stagnant deoxygenated blood, then red as flow returns."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve gives sensation to the pad of the little finger?",
+    "answer": "Ulnar nerve",
+    "wrong": [
+     "Median nerve",
+     "Radial nerve",
+     "Musculocutaneous nerve",
+     "Posterior interosseous nerve",
+     "Lateral cutaneous nerve of forearm"
+    ],
+    "why": "The ulnar covers the little finger and half the ring finger. The median takes the thumb, index, middle and the other half of the ring."
+   },
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "First metacarpal",
+    "wrong": [
+     "Trapezium",
+     "Proximal phalanx of the thumb",
+     "Scaphoid",
+     "Second metacarpal",
+     "Trapezoid"
+    ],
+    "why": "Its joint with the trapezium is a saddle joint, which is why the human thumb swings across the palm. It is also the commonest hand joint to wear out.",
+    "art": "hand",
+    "hl": [
+     "mc1"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "number": 93,
+  "difficulty": "Easy",
+  "theme": "Groundhog Day: structures that repeat",
+  "rounds": [
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted vertebra.",
+    "answer": "C1 (atlas)",
+    "wrong": [
+     "C2 (axis)",
+     "C7",
+     "T1",
+     "The occipital condyle",
+     "The first rib"
+    ],
+    "why": "The atlas has no body and no spinous process: it is a ring that carries the skull, named for the Titan who held up the sky.",
+    "art": "spine",
+    "hl": [
+     "c1"
+    ]
+   },
+   {
+    "kind": "Bone trivia",
+    "q": "How many pairs of ribs does a typical person have?",
+    "answer": "Twelve",
+    "wrong": [
+     "Ten",
+     "Eleven",
+     "Thirteen",
+     "Fourteen",
+     "Twenty-four"
+    ],
+    "why": "Twelve pairs: seven true, three false and two floating. A cervical rib, an extra one at C7, is present in under 1% of people and can squash the structures leaving the neck."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which repeating units make up the kidney’s filtering tissue?",
+    "answer": "Nephrons",
+    "wrong": [
+     "Alveoli",
+     "Acini",
+     "Lobules of Kiernan",
+     "Islets",
+     "Crypts"
+    ],
+    "why": "About a million per kidney, and the number you are born with is the number you keep. They cannot be replaced, which is why each lost nephron matters."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which repeating structures in the small bowel multiply its surface area?",
+    "answer": "Villi and microvilli",
+    "wrong": [
+     "Haustra",
+     "Taeniae coli",
+     "Plicae circulares only",
+     "Peyer’s patches",
+     "Crypts of Lieberkühn only"
+    ],
+    "why": "Folds, villi and microvilli together give the small bowel a surface area often compared to a tennis court. Coeliac disease flattens the villi, and absorption falls with them."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve repeats its path down every intercostal space?",
+    "answer": "Intercostal nerve",
+    "wrong": [
+     "Phrenic nerve",
+     "Vagus nerve",
+     "Long thoracic nerve",
+     "Thoracodorsal nerve",
+     "Sympathetic chain only"
+    ],
+    "why": "Each runs in the groove under its rib with an artery and a vein, which is why a chest drain goes in just ABOVE the lower rib."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "number": 94,
+  "difficulty": "Medium",
+  "theme": "Elizabeth Blackwell: first woman doctor",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Uterus",
+    "wrong": [
+     "Bladder",
+     "Rectum",
+     "Ovary",
+     "Sigmoid colon",
+     "Caecum"
+    ],
+    "why": "Elizabeth Blackwell qualified in 1849 after being admitted to Geneva Medical College as a joke by the student body, who voted her in thinking it a prank.",
+    "art": "abdoaxial",
+    "hl": [
+     "canal"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which ligament holds the ovarian blood vessels?",
+    "answer": "The suspensory ligament of the ovary",
+    "wrong": [
+     "The round ligament",
+     "The broad ligament",
+     "The ovarian ligament",
+     "The uterosacral ligament",
+     "The cardinal ligament"
+    ],
+    "why": "Also called the infundibulopelvic ligament. The ureter runs close beneath it, which is why it is the structure surgeons watch during pelvic surgery."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which structure crosses under the uterine artery, giving the phrase ‘water under the bridge’?",
+    "answer": "The ureter",
+    "wrong": [
+     "The uterine vein",
+     "The round ligament",
+     "The obturator nerve",
+     "The internal iliac artery",
+     "The fallopian tube"
+    ],
+    "why": "A memory hook taught to every gynaecology trainee, because the ureter is the thing most easily injured in a hysterectomy."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve supplies the perineum and is blocked for childbirth?",
+    "answer": "Pudendal nerve",
+    "wrong": [
+     "Obturator nerve",
+     "Femoral nerve",
+     "Genitofemoral nerve",
+     "Ilioinguinal nerve",
+     "Sciatic nerve"
+    ],
+    "why": "It comes from S2, S3 and S4: ‘S2, 3, 4 keeps the pelvis off the floor’. The block is done by feeling for the ischial spine."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where does fertilisation normally happen?",
+    "answer": "The ampulla of the fallopian tube",
+    "wrong": [
+     "The uterus",
+     "The cervix",
+     "The ovary",
+     "The fimbriae",
+     "The endometrial cavity"
+    ],
+    "why": "The egg travels only a few centimetres. A tubal pregnancy that implants there is the commonest site of an ectopic."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "number": 95,
+  "difficulty": "Medium",
+  "theme": "World Cancer Day: where things spread",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted organ.",
+    "answer": "Liver",
+    "wrong": [
+     "Spleen",
+     "Stomach",
+     "Pancreas",
+     "Gallbladder",
+     "Right kidney"
+    ],
+    "why": "Blood from the gut drains through the portal vein to the liver first, which is why bowel cancer spreads there before anywhere else.",
+    "art": "gut",
+    "hl": [
+     "liver"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which node, above the left collarbone, can signal an abdominal cancer?",
+    "answer": "Virchow’s node",
+    "wrong": [
+     "Sister Mary Joseph’s nodule",
+     "The sentinel node",
+     "The Delphian node",
+     "Cloquet’s node",
+     "The Rotter nodes"
+    ],
+    "why": "The thoracic duct empties near there, so tumour cells arriving from the abdomen lodge in it. A hard, fixed left supraclavicular node is never ignored."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where do most lung cancers spread first?",
+    "answer": "The nearby hilar and mediastinal lymph nodes",
+    "wrong": [
+     "The liver",
+     "The adrenal glands",
+     "The brain",
+     "The bones",
+     "The opposite lung"
+    ],
+    "why": "Staging is about the nodes as much as the tumour. Brain, bone, liver and adrenal come later, and the adrenal is a surprisingly common site."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which lymph nodes does breast tissue drain to first?",
+    "answer": "The axillary nodes",
+    "wrong": [
+     "The internal mammary nodes only",
+     "The supraclavicular nodes",
+     "The cervical nodes",
+     "The parasternal nodes only",
+     "The inguinal nodes"
+    ],
+    "why": "Which is why the armpit is examined and a sentinel node is sampled. The internal mammary chain takes a minority, mostly from the inner half."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted organ.",
+    "answer": "Pancreas",
+    "wrong": [
+     "Stomach",
+     "Duodenum",
+     "Spleen",
+     "Left kidney",
+     "Transverse colon"
+    ],
+    "why": "It sits behind the stomach, draped over the spine, which is why its pain bores through to the back and why its tumours are found late.",
+    "art": "gut",
+    "hl": [
+     "pancreas"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "number": 96,
+  "difficulty": "Hard",
+  "theme": "Wear Red Day: the heart",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted chamber.",
+    "answer": "Left ventricle",
+    "wrong": [
+     "Right ventricle",
+     "Left atrium",
+     "Right atrium",
+     "Aorta",
+     "Pulmonary trunk"
+    ],
+    "why": "Its wall is about three times thicker than the right ventricle, because it pumps to the whole body rather than just the lungs.",
+    "art": "heart",
+    "hl": [
+     "lv"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which valve sits between the left atrium and the left ventricle?",
+    "answer": "Mitral valve",
+    "wrong": [
+     "Tricuspid valve",
+     "Aortic valve",
+     "Pulmonary valve",
+     "Eustachian valve",
+     "Thebesian valve"
+    ],
+    "why": "Named because its two cusps reminded Vesalius of a bishop’s mitre. It is the only heart valve with two cusps rather than three."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which coronary artery is the ‘widow-maker’ when blocked proximally?",
+    "answer": "Left anterior descending",
+    "wrong": [
+     "Right coronary artery",
+     "Circumflex artery",
+     "Posterior descending artery",
+     "Left main stem",
+     "Obtuse marginal"
+    ],
+    "why": "It supplies the front wall and most of the septum. A proximal blockage takes out a large territory at once."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where does the heart’s natural pacemaker sit?",
+    "answer": "In the wall of the right atrium, near the superior vena cava",
+    "wrong": [
+     "In the interventricular septum",
+     "At the apex of the left ventricle",
+     "In the left atrium near the pulmonary veins",
+     "In the aortic root",
+     "In the coronary sinus"
+    ],
+    "why": "The sinoatrial node. The pulmonary veins in the LEFT atrium are where atrial fibrillation usually starts, which is why they are the target of an ablation."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted vessel.",
+    "answer": "Aorta",
+    "wrong": [
+     "Pulmonary trunk",
+     "Superior vena cava",
+     "Inferior vena cava",
+     "Pulmonary veins",
+     "Coronary sinus"
+    ],
+    "why": "The only artery you can feel in several places at once: carotid, radial, femoral and dorsalis pedis are all branches of the same output.",
+    "art": "heart",
+    "hl": [
+     "aorta"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "number": 97,
+  "difficulty": "Hard",
+  "theme": "Knees: Waitangi Day stand",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted ligament.",
+    "answer": "Anterior cruciate ligament",
+    "wrong": [
+     "Posterior cruciate ligament",
+     "Medial collateral ligament",
+     "Lateral collateral ligament",
+     "Patellar tendon",
+     "Medial meniscus"
+    ],
+    "why": "It stops the tibia sliding forward. Most tears happen without contact: a twist on a planted foot, often with a pop the person remembers exactly.",
+    "art": "knee",
+    "hl": [
+     "acl"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which meniscus is more often torn, and why?",
+    "answer": "The medial, because it is attached to the medial collateral ligament",
+    "wrong": [
+     "The lateral, because it is thinner",
+     "The medial, because it is thinner",
+     "The lateral, because it is more mobile",
+     "Both equally",
+     "The medial, because it has a better blood supply"
+    ],
+    "why": "Being tethered means it cannot get out of the way. The outer third has a blood supply and can heal; the inner two thirds usually cannot."
+   },
+   {
+    "kind": "Bone trivia",
+    "q": "What is the largest sesamoid bone in the body?",
+    "answer": "The patella",
+    "wrong": [
+     "The pisiform",
+     "The fabella",
+     "The hallux sesamoid",
+     "The lunate",
+     "The calcaneus"
+    ],
+    "why": "A sesamoid sits inside a tendon. The patella lengthens the quadriceps’ lever arm, making the knee far more efficient at straightening."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve wraps around the neck of the fibula and is easily damaged there?",
+    "answer": "Common fibular (peroneal) nerve",
+    "wrong": [
+     "Tibial nerve",
+     "Saphenous nerve",
+     "Sural nerve",
+     "Femoral nerve",
+     "Obturator nerve"
+    ],
+    "why": "A tight plaster or a long squat can press on it, causing foot drop. It is the commonest nerve injury in the lower limb."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which muscle group stabilises the knee and wastes fastest after injury?",
+    "answer": "The quadriceps",
+    "wrong": [
+     "The hamstrings",
+     "The calf muscles",
+     "The adductors",
+     "The gluteals",
+     "The tibialis anterior"
+    ],
+    "why": "Visible wasting of vastus medialis appears within days. Rebuilding it is most of knee rehabilitation."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "number": 98,
+  "difficulty": "Genius",
+  "theme": "Congenital Heart Defect Week",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Interventricular septum",
+    "wrong": [
+     "Interatrial septum",
+     "Mitral valve",
+     "Tricuspid valve",
+     "Aortic root",
+     "Moderator band"
+    ],
+    "why": "A hole here is the commonest congenital heart defect. Small ones are loud and often close on their own; large ones are quiet and dangerous.",
+    "art": "heart",
+    "hl": [
+     "ivs"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which vessel connects the pulmonary artery to the aorta before birth?",
+    "answer": "The ductus arteriosus",
+    "wrong": [
+     "The ductus venosus",
+     "The foramen ovale",
+     "The umbilical vein",
+     "The coronary sinus",
+     "The ligamentum teres"
+    ],
+    "why": "It lets blood bypass the lungs in the womb and should close in the first days. Prostaglandin keeps it open when a baby’s circulation depends on it."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which four features make up tetralogy of Fallot?",
+    "answer": "VSD, pulmonary stenosis, overriding aorta and right ventricular hypertrophy",
+    "wrong": [
+     "ASD, VSD, PDA and coarctation",
+     "VSD, mitral stenosis, aortic stenosis and hypertrophy",
+     "ASD, pulmonary stenosis, overriding aorta and hypertrophy",
+     "VSD, tricuspid atresia, PDA and hypertrophy",
+     "Transposition, VSD, PDA and stenosis"
+    ],
+    "why": "All four follow from one embryological error: the outflow septum sitting too far forward. The classic sign is squatting, which raises systemic resistance and pushes blood back through the lungs."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What does the foramen ovale become after birth?",
+    "answer": "The fossa ovalis",
+    "wrong": [
+     "The ligamentum arteriosum",
+     "The ligamentum teres",
+     "The ligamentum venosum",
+     "The crista terminalis",
+     "The moderator band"
+    ],
+    "why": "A dimple in the interatrial septum. In about a quarter of adults it never seals fully, and a patent foramen ovale can let a clot cross to the brain."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted vessels.",
+    "answer": "Pulmonary veins",
+    "wrong": [
+     "Pulmonary trunk",
+     "Superior vena cava",
+     "Inferior vena cava",
+     "Aorta",
+     "Coronary sinus"
+    ],
+    "why": "The only veins carrying oxygen-rich blood. Four of them normally enter the left atrium, and they are where atrial fibrillation usually begins.",
+    "art": "heart",
+    "hl": [
+     "pulmonaryveins"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "number": 99,
+  "difficulty": "Easy",
+  "theme": "International Epilepsy Day: the brain",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted lobe.",
+    "answer": "Temporal lobe",
+    "wrong": [
+     "Frontal lobe",
+     "Parietal lobe",
+     "Occipital lobe",
+     "Cerebellum",
+     "Brainstem"
+    ],
+    "why": "The commonest site for focal epilepsy in adults. Seizures starting here give a rising feeling in the stomach, déjà vu or a strange smell.",
+    "art": "brain",
+    "hl": [
+     "temporal"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which structure, deep in the temporal lobe, is central to memory and to temporal lobe epilepsy?",
+    "answer": "The hippocampus",
+    "wrong": [
+     "The thalamus",
+     "The putamen",
+     "The caudate",
+     "The amygdala only",
+     "The pineal gland"
+    ],
+    "why": "Scarring of it, called hippocampal sclerosis, is the commonest finding in surgically treated epilepsy, and removing it can cure the seizures."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which lobe contains the primary visual cortex?",
+    "answer": "Occipital",
+    "wrong": [
+     "Parietal",
+     "Temporal",
+     "Frontal",
+     "Insula",
+     "Cerebellum"
+    ],
+    "why": "Seizures starting here cause coloured shapes and flashes, unlike the formed visual hallucinations of temporal lobe onset."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted strip.",
+    "answer": "Primary motor cortex",
+    "wrong": [
+     "Primary sensory cortex",
+     "Broca’s area",
+     "Wernicke’s area",
+     "Premotor cortex",
+     "Supplementary motor area"
+    ],
+    "why": "A seizure marching along it produces a Jacksonian march: twitching that spreads from the thumb up the arm, following the homunculus.",
+    "art": "brain",
+    "hl": [
+     "motor"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which cranial nerve carries smell, and can be involved in an epileptic aura?",
+    "answer": "Olfactory nerve (CN I)",
+    "wrong": [
+     "Optic nerve (CN II)",
+     "Trigeminal nerve (CN V)",
+     "Facial nerve (CN VII)",
+     "Vestibulocochlear nerve (CN VIII)",
+     "Vagus nerve (CN X)"
+    ],
+    "why": "The only cranial nerve that reaches the cortex without passing through the thalamus, which is part of why smell is so tightly tied to memory."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "number": 100,
+  "difficulty": "Easy",
+  "theme": "Thumbs and screens",
+  "rounds": [
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Trapezium",
+    "wrong": [
+     "Trapezoid",
+     "Scaphoid",
+     "Capitate",
+     "Lunate",
+     "Hamate"
+    ],
+    "why": "It carries the thumb’s saddle joint. Arthritis here is one of the commonest causes of a painful grip in people over 50.",
+    "art": "hand",
+    "hl": [
+     "trapezium"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which tendons are inflamed in de Quervain’s tenosynovitis?",
+    "answer": "Abductor pollicis longus and extensor pollicis brevis",
+    "wrong": [
+     "Flexor pollicis longus and brevis",
+     "Extensor carpi radialis longus and brevis",
+     "Flexor digitorum superficialis and profundus",
+     "Extensor digitorum and indicis",
+     "Adductor pollicis and opponens"
+    ],
+    "why": "They share a tunnel at the wrist. Finkelstein’s test, tucking the thumb into a fist and bending the wrist, reproduces the pain exactly."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve is squeezed in carpal tunnel syndrome?",
+    "answer": "Median nerve",
+    "wrong": [
+     "Ulnar nerve",
+     "Radial nerve",
+     "Anterior interosseous nerve",
+     "Posterior interosseous nerve",
+     "Musculocutaneous nerve"
+    ],
+    "why": "It passes under the flexor retinaculum with nine tendons. Symptoms wake people at night and are shaken off, which is a far better clue than any test."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which muscle lets the thumb touch the little finger?",
+    "answer": "Opponens pollicis",
+    "wrong": [
+     "Adductor pollicis",
+     "Flexor pollicis longus",
+     "Abductor pollicis longus",
+     "First dorsal interosseous",
+     "Extensor pollicis brevis"
+    ],
+    "why": "Opposition is the movement that makes a human hand human. It is lost early in a severe carpal tunnel, with wasting of the thenar bulge."
+   },
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Hamate",
+    "wrong": [
+     "Capitate",
+     "Pisiform",
+     "Triquetrum",
+     "Lunate",
+     "Trapezoid"
+    ],
+    "why": "Its hook forms one wall of the carpal tunnel and is broken by a mis-hit golf shot or a bat handle. The ulnar nerve runs right beside it.",
+    "art": "hand",
+    "hl": [
+     "hamate"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "number": 101,
+  "difficulty": "Medium",
+  "theme": "World Pulses Day: the gut",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted organ.",
+    "answer": "Stomach",
+    "wrong": [
+     "Duodenum",
+     "Spleen",
+     "Pancreas",
+     "Transverse colon",
+     "Liver"
+    ],
+    "why": "It holds about 1.5 litres comfortably and can stretch to four. The rugae, its inner folds, flatten out as it fills.",
+    "art": "gut",
+    "hl": [
+     "stomach"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where is most of the fibre in pulses fermented?",
+    "answer": "The colon, by gut bacteria",
+    "wrong": [
+     "The stomach",
+     "The duodenum",
+     "The jejunum",
+     "The ileum",
+     "The rectum"
+    ],
+    "why": "The gas is the by-product, and the short-chain fatty acids produced are the main fuel for the cells lining the colon."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which part of the small bowel absorbs vitamin B12?",
+    "answer": "The terminal ileum",
+    "wrong": [
+     "The duodenum",
+     "The jejunum",
+     "The proximal ileum",
+     "The caecum",
+     "The stomach"
+    ],
+    "why": "Bound to intrinsic factor from the stomach. Crohn’s disease or surgery here causes B12 deficiency years later, once stores run down."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Appendix",
+    "wrong": [
+     "Caecum",
+     "Terminal ileum",
+     "Sigmoid colon",
+     "Gallbladder",
+     "Rectum"
+    ],
+    "why": "Its position varies enormously: retrocaecal in most people, which is why appendicitis can present with almost no tenderness in the usual spot.",
+    "art": "gut",
+    "hl": [
+     "appendix"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve drives the gut’s ‘rest and digest’ activity?",
+    "answer": "Vagus nerve",
+    "wrong": [
+     "Splanchnic nerves",
+     "Phrenic nerve",
+     "Pudendal nerve",
+     "Pelvic splanchnic nerves only",
+     "Intercostal nerves"
+    ],
+    "why": "It supplies the gut as far as the mid-transverse colon; the pelvic splanchnics take over from there. Its name means ‘wandering’."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "number": 102,
+  "difficulty": "Medium",
+  "theme": "Women and Girls in Science: the eye",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Cornea",
+    "wrong": [
+     "Lens",
+     "Iris",
+     "Retina",
+     "Sclera",
+     "Ciliary body"
+    ],
+    "why": "It does about two thirds of the eye’s focusing, has no blood vessels at all, and is the most densely innervated tissue in the body.",
+    "art": "eye",
+    "hl": [
+     "cornea"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which cells in the retina work in dim light?",
+    "answer": "Rods",
+    "wrong": [
+     "Cones",
+     "Bipolar cells",
+     "Ganglion cells",
+     "Amacrine cells",
+     "Pigment epithelium"
+    ],
+    "why": "About 120 million rods, and no colour from any of them. The fovea has none, which is why a faint star disappears when you look straight at it."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Lens",
+    "wrong": [
+     "Cornea",
+     "Vitreous",
+     "Iris",
+     "Ciliary body",
+     "Retina"
+    ],
+    "why": "It keeps growing throughout life and stiffens, which is why reading glasses arrive in the forties. Cataract is this structure going cloudy.",
+    "art": "eye",
+    "hl": [
+     "lens"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve carries vision to the brain, and is technically a brain tract?",
+    "answer": "Optic nerve (CN II)",
+    "wrong": [
+     "Oculomotor nerve (CN III)",
+     "Trochlear nerve (CN IV)",
+     "Abducens nerve (CN VI)",
+     "Ophthalmic branch of CN V",
+     "Facial nerve (CN VII)"
+    ],
+    "why": "It is myelinated by oligodendrocytes, like the brain, not Schwann cells. That is why it is affected in multiple sclerosis."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which eye muscle is supplied by the trochlear nerve?",
+    "answer": "Superior oblique",
+    "wrong": [
+     "Inferior oblique",
+     "Lateral rectus",
+     "Medial rectus",
+     "Superior rectus",
+     "Levator palpebrae"
+    ],
+    "why": "SO4, LR6, all the rest 3. The trochlear is the only cranial nerve to leave the back of the brainstem, and the longest intracranial course, so it is easily damaged in head injury."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "number": 103,
+  "difficulty": "Hard",
+  "theme": "Darwin Day: evolutionary leftovers",
+  "rounds": [
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Stapes",
+    "wrong": [
+     "Incus",
+     "Malleus",
+     "Cochlea",
+     "Tympanic membrane",
+     "Semicircular canal"
+    ],
+    "why": "The smallest bone in the body, and it began as part of a reptile’s jaw. The three ossicles are a direct evolutionary hand-me-down.",
+    "art": "ear",
+    "hl": [
+     "stapes"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which muscle makes goosebumps, a leftover from raising fur?",
+    "answer": "Arrector pili",
+    "wrong": [
+     "Platysma",
+     "Orbicularis oculi",
+     "Dartos",
+     "Corrugator supercilii",
+     "Risorius"
+    ],
+    "why": "Useless in humans beyond making the hair stand up. It is still wired to the sympathetic nervous system, which is why fright and cold both do it."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which structure is a vestigial remnant of the third eyelid?",
+    "answer": "The plica semilunaris",
+    "wrong": [
+     "The lacrimal caruncle",
+     "The tarsal plate",
+     "The conjunctival fornix",
+     "The limbus",
+     "Meibomian glands"
+    ],
+    "why": "The small fold at the inner corner of the eye. Cats and birds still have a working version that sweeps across the eye."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Why do humans get wisdom tooth trouble?",
+    "answer": "The jaw has shortened faster than the tooth count has fallen",
+    "wrong": [
+     "The teeth erupt in the wrong order",
+     "They are an extra set beyond the normal count",
+     "They have no roots",
+     "They are always infected at eruption",
+     "They grow continuously"
+    ],
+    "why": "Thirty-two teeth in a jaw built for a softer diet. Some people now never develop them at all, which is evolution still at work."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Semicircular canal",
+    "wrong": [
+     "Cochlea",
+     "Round window",
+     "Auricle",
+     "Eustachian tube",
+     "Tympanic membrane"
+    ],
+    "why": "Three loops at right angles, detecting rotation in every plane. Crystals falling into one of them is what causes BPPV, the commonest vertigo.",
+    "art": "ear",
+    "hl": [
+     "scc"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "number": 104,
+  "difficulty": "Hard",
+  "theme": "World Radio Day: speech and sound",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted area.",
+    "answer": "Broca’s area",
+    "wrong": [
+     "Wernicke’s area",
+     "Primary motor cortex",
+     "Primary auditory cortex",
+     "Angular gyrus",
+     "Supplementary motor area"
+    ],
+    "why": "Damage here leaves comprehension intact and speech effortful and telegraphic — and the person painfully aware of it.",
+    "art": "brain",
+    "hl": [
+     "broca"
+    ]
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted area.",
+    "answer": "Wernicke’s area",
+    "wrong": [
+     "Broca’s area",
+     "Primary visual cortex",
+     "Primary motor cortex",
+     "Insula",
+     "Hippocampus"
+    ],
+    "why": "Damage here produces fluent, well-formed speech that means nothing, and the person often does not realise. The two areas are linked by the arcuate fasciculus.",
+    "art": "brain",
+    "hl": [
+     "wernicke"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which structure turns sound waves into nerve signals?",
+    "answer": "The cochlea",
+    "wrong": [
+     "The tympanic membrane",
+     "The ossicles",
+     "The semicircular canals",
+     "The eustachian tube",
+     "The auditory cortex"
+    ],
+    "why": "Hair cells along the basilar membrane respond to different frequencies by position: high notes at the base, low notes at the tip. They do not regenerate."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve carries hearing and balance?",
+    "answer": "Vestibulocochlear nerve (CN VIII)",
+    "wrong": [
+     "Facial nerve (CN VII)",
+     "Trigeminal nerve (CN V)",
+     "Glossopharyngeal nerve (CN IX)",
+     "Vagus nerve (CN X)",
+     "Accessory nerve (CN XI)"
+    ],
+    "why": "It runs with the facial nerve through the internal auditory meatus, which is why a tumour of one often affects the other."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which muscle tenses the eardrum to protect against loud noise?",
+    "answer": "Tensor tympani",
+    "wrong": [
+     "Stapedius only",
+     "Levator veli palatini",
+     "Salpingopharyngeus",
+     "Orbicularis oculi",
+     "Buccinator"
+    ],
+    "why": "Tensor tympani and stapedius together make the acoustic reflex. It is too slow for a gunshot, which is why sudden noise damages hearing."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "number": 105,
+  "difficulty": "Genius",
+  "theme": "Valentine’s Day: the heart, properly",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted artery.",
+    "answer": "Left anterior descending",
+    "wrong": [
+     "Circumflex artery",
+     "Right coronary artery",
+     "Posterior descending artery",
+     "Obtuse marginal",
+     "Left main stem"
+    ],
+    "why": "It runs down the front groove between the ventricles. The real heart looks nothing like the symbol, which may derive from an extinct plant’s seed pod.",
+    "art": "coronary",
+    "hl": [
+     "lad"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which chamber does a broken heart affect in takotsubo cardiomyopathy?",
+    "answer": "The left ventricle, which balloons at the apex",
+    "wrong": [
+     "The right ventricle",
+     "The left atrium",
+     "The right atrium",
+     "The aortic root",
+     "The interventricular septum"
+    ],
+    "why": "Named after a Japanese octopus pot. It follows severe emotional or physical stress, mimics a heart attack exactly, and usually recovers in weeks."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "How many times does an average heart beat in a lifetime?",
+    "answer": "Around 2.5 to 3 billion",
+    "wrong": [
+     "Around 10 million",
+     "Around 100 million",
+     "Around 500 million",
+     "Around 50 billion",
+     "Around 500 billion"
+    ],
+    "why": "Across mammals, the smaller the animal the faster the rate and the shorter the life — and the lifetime total lands in a surprisingly narrow band."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve slows the heart when it is stimulated?",
+    "answer": "Vagus nerve",
+    "wrong": [
+     "Phrenic nerve",
+     "Sympathetic chain",
+     "Greater splanchnic nerve",
+     "Intercostal nerves",
+     "Recurrent laryngeal nerve"
+    ],
+    "why": "Pressing on the carotid sinus or bearing down stimulates it, which is why vagal manoeuvres are tried first in a fast regular tachycardia."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted artery.",
+    "answer": "Circumflex artery",
+    "wrong": [
+     "Left anterior descending",
+     "Right coronary artery",
+     "Posterior descending artery",
+     "Acute marginal",
+     "Left main stem"
+    ],
+    "why": "It curls round the left side to the back. Blockages here are the easiest to miss on an ECG, because the standard leads see that wall poorly.",
+    "art": "coronary",
+    "hl": [
+     "cx"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "number": 106,
+  "difficulty": "Easy",
+  "theme": "International Childhood Cancer Day",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Cerebellum",
+    "wrong": [
+     "Brainstem",
+     "Occipital lobe",
+     "Thalamus",
+     "Temporal lobe",
+     "Parietal lobe"
+    ],
+    "why": "The commonest site of brain tumours in children, unlike adults. Early signs are clumsiness, a wide gait and morning headache with vomiting.",
+    "art": "brain",
+    "hl": [
+     "cerebellum"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where does leukaemia come from?",
+    "answer": "The bone marrow",
+    "wrong": [
+     "The lymph nodes only",
+     "The thymus only",
+     "The spleen",
+     "The liver",
+     "The thoracic duct"
+    ],
+    "why": "In children the marrow is still active throughout the skeleton; in adults it retreats to the spine, pelvis, ribs and the ends of long bones."
+   },
+   {
+    "kind": "Bone trivia",
+    "q": "Which bones are sampled for a marrow biopsy in an adult?",
+    "answer": "The posterior iliac crest",
+    "wrong": [
+     "The sternum only",
+     "The femoral shaft",
+     "The humerus",
+     "The tibial shaft",
+     "The calcaneus"
+    ],
+    "why": "In small children the tibia can be used, and an intraosseous needle in an emergency goes into the tibia for the same reason: the marrow space is accessible."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which gland, large in children and shrinking after puberty, trains T cells?",
+    "answer": "The thymus",
+    "wrong": [
+     "The thyroid",
+     "The spleen",
+     "The pineal",
+     "The adrenal",
+     "The parathyroid"
+    ],
+    "why": "It sits behind the sternum and is so large on a child’s chest X-ray that it was once mistaken for disease, and children were irradiated for it."
+   },
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Femur",
+    "wrong": [
+     "Tibia",
+     "Fibula",
+     "Humerus",
+     "Pelvis",
+     "Patella"
+    ],
+    "why": "Osteosarcoma favours the fast-growing ends of long bones around the knee, which is why a persistent bone pain in a teenager is taken seriously.",
+    "art": "skeleton",
+    "hl": [
+     "femur"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "number": 107,
+  "difficulty": "Easy",
+  "theme": "Tutankhamun’s tomb: bones that last",
+  "rounds": [
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Cranium",
+    "wrong": [
+     "Mandible",
+     "Clavicle",
+     "Sternum",
+     "Sacrum",
+     "Pelvis"
+    ],
+    "why": "Eight bones fused at sutures that stay open in infancy. The soft spot, the anterior fontanelle, usually closes between 9 and 18 months.",
+    "art": "skeleton",
+    "hl": [
+     "cranium"
+    ]
+   },
+   {
+    "kind": "Bone trivia",
+    "q": "Which bone is the only one in the body that touches no other bone?",
+    "answer": "The hyoid",
+    "wrong": [
+     "The patella",
+     "The pisiform",
+     "The stapes",
+     "The coccyx",
+     "The sternum"
+    ],
+    "why": "Slung in the neck by muscles. A fracture of it in an adult strongly suggests strangulation, which is why forensic pathologists look for it."
+   },
+   {
+    "kind": "Bone trivia",
+    "q": "Which bone of the skull holds the pituitary gland?",
+    "answer": "The sphenoid",
+    "wrong": [
+     "The ethmoid",
+     "The frontal",
+     "The temporal",
+     "The occipital",
+     "The parietal"
+    ],
+    "why": "In the sella turcica, the Turkish saddle. Surgeons reach the pituitary through the nose and this bone, which is why the approach is called trans-sphenoidal."
+   },
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Mandible",
+    "wrong": [
+     "Maxilla",
+     "Cranium",
+     "Clavicle",
+     "Hyoid",
+     "Sternum"
+    ],
+    "why": "The only mobile bone of the skull, and the strongest. Its growth plate at the condyle makes a childhood fracture there a problem for facial growth.",
+    "art": "skeleton",
+    "hl": [
+     "mandible"
+    ]
+   },
+   {
+    "kind": "Bone trivia",
+    "q": "Which bone is most often broken in a fall onto the shoulder?",
+    "answer": "The clavicle",
+    "wrong": [
+     "The scapula",
+     "The humerus",
+     "The first rib",
+     "The sternum",
+     "The acromion"
+    ],
+    "why": "It is also the first bone to ossify and the last to finish, at about 25. Its shape is a flattened S, which is why it breaks at the middle third."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "number": 108,
+  "difficulty": "Medium",
+  "theme": "Laennec’s birthday: the chest",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Carina",
+    "wrong": [
+     "Trachea",
+     "Right main bronchus",
+     "Left main bronchus",
+     "Lingula",
+     "Diaphragm"
+    ],
+    "why": "Laennec rolled a sheet of paper into a tube in 1816 because he was embarrassed to put his ear to a young woman’s chest. The stethoscope followed.",
+    "art": "lungs",
+    "hl": [
+     "carina"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Why do inhaled objects more often end up in the right lung?",
+    "answer": "The right main bronchus is wider, shorter and more vertical",
+    "wrong": [
+     "The right lung is larger",
+     "The left bronchus is blocked by the heart",
+     "The right lung has more lobes",
+     "Airflow is faster on the left",
+     "The carina deflects objects left"
+    ],
+    "why": "A peanut, a tooth or a tablet takes the straighter road. The right lower lobe is the usual destination, and the usual site of aspiration pneumonia."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted lobe.",
+    "answer": "Right middle lobe",
+    "wrong": [
+     "Right upper lobe",
+     "Right lower lobe",
+     "Lingula",
+     "Left upper lobe",
+     "Left lower lobe"
+    ],
+    "why": "The only lobe unique to the right lung. Its narrow bronchus makes it prone to collapse, which has its own name: right middle lobe syndrome.",
+    "art": "lungs",
+    "hl": [
+     "rml"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve supplies the diaphragm, and from which roots?",
+    "answer": "Phrenic nerve, C3, C4 and C5",
+    "wrong": [
+     "Vagus nerve, from the brainstem",
+     "Intercostal nerves, T1 to T11",
+     "Long thoracic nerve, C5 to C7",
+     "Thoracodorsal nerve, C6 to C8",
+     "Sympathetic chain, T1 to T12"
+    ],
+    "why": "C3, 4, 5 keeps the diaphragm alive. A high cervical spinal injury stops breathing; a lower one does not."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Why does diaphragm irritation cause shoulder-tip pain?",
+    "answer": "The phrenic nerve and the shoulder skin share spinal roots",
+    "wrong": [
+     "The diaphragm touches the shoulder joint",
+     "Blood tracks up to the shoulder",
+     "The vagus refers pain there",
+     "The brachial plexus passes through the diaphragm",
+     "The lung apex reaches the shoulder"
+    ],
+    "why": "Referred pain from shared C3-C5 roots. Blood or air under the diaphragm — a ruptured spleen, an ectopic pregnancy — classically hurts the shoulder tip."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "number": 109,
+  "difficulty": "Medium",
+  "theme": "Volta’s birthday: nerves and current",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted nerve.",
+    "answer": "Radial nerve",
+    "wrong": [
+     "Median nerve",
+     "Ulnar nerve",
+     "Musculocutaneous nerve",
+     "Axillary nerve",
+     "Medial cutaneous nerve"
+    ],
+    "why": "It spirals round the back of the humerus in the radial groove. A fracture there, or a night asleep over a chair back, causes wrist drop.",
+    "art": "armaxial",
+    "hl": [
+     "radial"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Roughly how fast do the fastest nerve signals travel?",
+    "answer": "About 100 metres per second",
+    "wrong": [
+     "About 1 metre per second",
+     "About 10 metres per second",
+     "About 1,000 metres per second",
+     "About the speed of sound in air",
+     "About the speed of light"
+    ],
+    "why": "Large myelinated fibres manage around 100 m/s; unmyelinated pain fibres crawl at about 1. That gap is why you snatch your hand back before it hurts."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What jumps between the gaps in myelin to speed conduction?",
+    "answer": "The action potential, hopping node to node",
+    "wrong": [
+     "Calcium ions along the axon",
+     "The myelin itself",
+     "Glial cells",
+     "Neurotransmitter vesicles",
+     "Potassium down the dendrite"
+    ],
+    "why": "Saltatory conduction, from the Latin for leaping. The gaps are the nodes of Ranvier, and losing myelin in MS slows or blocks the hop."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve is tested by asking someone to make an OK sign?",
+    "answer": "Anterior interosseous branch of the median nerve",
+    "wrong": [
+     "Ulnar nerve",
+     "Radial nerve",
+     "Posterior interosseous nerve",
+     "Musculocutaneous nerve",
+     "Axillary nerve"
+    ],
+    "why": "It supplies flexor pollicis longus and the deep flexor to the index finger. If it fails, the circle collapses into a flat pinch."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted vein.",
+    "answer": "Cephalic vein",
+    "wrong": [
+     "Basilic vein",
+     "Median cubital vein",
+     "Brachial artery",
+     "Axillary vein",
+     "Subclavian vein"
+    ],
+    "why": "It runs up the thumb side and dives into the deltopectoral groove. Its reliability makes it the vein of choice for a long line.",
+    "art": "armaxial",
+    "hl": [
+     "cephalic"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "number": 110,
+  "difficulty": "Hard",
+  "theme": "Copernicus: circles in the body",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted artery.",
+    "answer": "Basilar artery",
+    "wrong": [
+     "Posterior cerebral artery",
+     "Anterior communicating artery",
+     "Posterior communicating artery",
+     "Superior cerebellar artery",
+     "Anterior inferior cerebellar artery"
+    ],
+    "why": "Formed by the two vertebral arteries joining. A clot here causes locked-in syndrome: aware, but able to move only the eyes.",
+    "art": "willis",
+    "hl": [
+     "basilar"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What is the point of the circle of Willis?",
+    "answer": "It lets blood reach the brain if one supplying artery is blocked",
+    "wrong": [
+     "It slows blood down before the brain",
+     "It filters clots",
+     "It regulates brain temperature",
+     "It produces cerebrospinal fluid",
+     "It drains venous blood"
+    ],
+    "why": "A complete circle is present in well under half of people, which is part of why strokes affect individuals so differently."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted artery.",
+    "answer": "Posterior communicating artery",
+    "wrong": [
+     "Anterior communicating artery",
+     "Basilar artery",
+     "Posterior cerebral artery",
+     "Middle cerebral artery",
+     "Superior cerebellar artery"
+    ],
+    "why": "A classic site for a berry aneurysm, and it sits beside the third cranial nerve. A painful third nerve palsy with a dilated pupil is that aneurysm until proven otherwise.",
+    "art": "willis",
+    "hl": [
+     "pcom"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which circular muscle controls the pupil?",
+    "answer": "Sphincter pupillae",
+    "wrong": [
+     "Dilator pupillae",
+     "Ciliary muscle",
+     "Orbicularis oculi",
+     "Superior tarsal muscle",
+     "Levator palpebrae"
+    ],
+    "why": "Supplied by parasympathetic fibres travelling on the third cranial nerve, on the outside of it, which is why pressure affects the pupil first."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which circular muscle guards the stomach’s exit?",
+    "answer": "The pylorus",
+    "wrong": [
+     "The lower oesophageal sphincter",
+     "The ileocaecal valve",
+     "The sphincter of Oddi",
+     "The internal anal sphincter",
+     "The sphincter urethrae"
+    ],
+    "why": "In babies it can thicken and block the exit, causing projectile vomiting at about four weeks and a palpable olive-shaped lump."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "number": 111,
+  "difficulty": "Hard",
+  "theme": "World Pangolin Day: skin and scales",
+  "rounds": [
+   {
+    "kind": "Which dermatome?",
+    "q": "Which dermatome is highlighted?",
+    "answer": "T10",
+    "wrong": [
+     "T4",
+     "L1",
+     "T6",
+     "L5",
+     "C7"
+    ],
+    "why": "T10 is the umbilicus, T4 the nipples, L1 the groin. Shingles follows one of these bands and stops dead at the midline.",
+    "art": "dermatomes",
+    "hl": [
+     "t10"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What are nails, hair and a pangolin’s scales all made of?",
+    "answer": "Keratin",
+    "wrong": [
+     "Collagen",
+     "Elastin",
+     "Chitin",
+     "Melanin",
+     "Fibrin"
+    ],
+    "why": "The same protein family, differently packed. Nails grow about 3 mm a month, toenails half that, which is why a nail change records an illness months later."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which layer of skin is replaced about every four weeks?",
+    "answer": "The epidermis",
+    "wrong": [
+     "The dermis",
+     "The subcutis",
+     "The basement membrane",
+     "The fascia",
+     "The panniculus"
+    ],
+    "why": "Cells born at the base migrate up and flatten into the dead outer layer. In psoriasis the journey takes days instead of weeks."
+   },
+   {
+    "kind": "Which dermatome?",
+    "q": "Which dermatome is highlighted?",
+    "answer": "L5",
+    "wrong": [
+     "S1",
+     "L4",
+     "L3",
+     "T12",
+     "S2"
+    ],
+    "why": "L5 covers the top of the foot and the big toe; S1 the sole and little toe. A disc pressing on L5 causes weak dorsiflexion and foot drop.",
+    "art": "dermatomes",
+    "hl": [
+     "l5"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve supplies sensation to the sole of the foot?",
+    "answer": "Tibial nerve, through its plantar branches",
+    "wrong": [
+     "Common fibular nerve",
+     "Sural nerve",
+     "Saphenous nerve",
+     "Femoral nerve",
+     "Obturator nerve"
+    ],
+    "why": "The saphenous covers the inner ankle, the sural the outer edge. Numbness of the sole alone points to the tibial nerve or its branches."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "number": 112,
+  "difficulty": "Genius",
+  "theme": "Mother Language Day: speech and swallowing",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Oesophagus",
+    "wrong": [
+     "Trachea",
+     "Stomach",
+     "Duodenum",
+     "Aorta",
+     "Pharynx"
+    ],
+    "why": "About 25 cm long, with three natural narrowings: at the start, where the aorta crosses, and at the diaphragm. Swallowed objects lodge at those points.",
+    "art": "gut",
+    "hl": [
+     "oesophagus"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve, if damaged in thyroid surgery, leaves the voice hoarse?",
+    "answer": "Recurrent laryngeal nerve",
+    "wrong": [
+     "Superior laryngeal nerve",
+     "Glossopharyngeal nerve",
+     "Hypoglossal nerve",
+     "Facial nerve",
+     "Accessory nerve"
+    ],
+    "why": "It loops under the aortic arch on the left and the subclavian on the right, so a left-sided hoarseness can be the first sign of a lung tumour."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which cranial nerve moves the tongue?",
+    "answer": "Hypoglossal nerve (CN XII)",
+    "wrong": [
+     "Facial nerve (CN VII)",
+     "Glossopharyngeal nerve (CN IX)",
+     "Vagus nerve (CN X)",
+     "Trigeminal nerve (CN V)",
+     "Accessory nerve (CN XI)"
+    ],
+    "why": "A damaged hypoglossal makes the tongue deviate TOWARDS the weak side when stuck out, because the healthy side pushes harder."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What closes off the airway when you swallow?",
+    "answer": "The epiglottis folds back and the larynx lifts",
+    "wrong": [
+     "The soft palate alone",
+     "The vocal cords alone",
+     "The tongue base alone",
+     "The cricopharyngeus",
+     "The uvula"
+    ],
+    "why": "Several things happen at once in under a second. Stroke disrupts the timing, which is why swallowing is screened before anyone with a stroke is given a drink."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which muscle do you use to blow out a candle and to keep food off your cheeks?",
+    "answer": "Buccinator",
+    "wrong": [
+     "Orbicularis oris",
+     "Masseter",
+     "Risorius",
+     "Zygomaticus major",
+     "Platysma"
+    ],
+    "why": "Its name means trumpeter. It is supplied by the facial nerve, which is why food collects in the cheek after a facial palsy."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "number": 113,
+  "difficulty": "Easy",
+  "theme": "World Encephalitis Day",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Thalamus",
+    "wrong": [
+     "Caudate",
+     "Putamen",
+     "Globus pallidus",
+     "Internal capsule",
+     "Insula"
+    ],
+    "why": "Almost every sensory signal changes trains here before reaching the cortex. Smell is the single exception.",
+    "art": "brainaxial",
+    "hl": [
+     "thalamus"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which part of the brain does herpes simplex encephalitis attack first?",
+    "answer": "The temporal lobes",
+    "wrong": [
+     "The occipital lobes",
+     "The cerebellum",
+     "The brainstem",
+     "The frontal poles only",
+     "The basal ganglia"
+    ],
+    "why": "Fever, confusion and a change in personality or memory, with temporal changes on MRI. Aciclovir is started on suspicion, not on confirmation."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What separates the brain’s blood from its tissue?",
+    "answer": "The blood-brain barrier, made by tight junctions between capillary cells",
+    "wrong": [
+     "The arachnoid mater",
+     "The pia mater",
+     "The choroid plexus alone",
+     "The ependyma",
+     "The dura mater"
+    ],
+    "why": "It keeps most drugs out as effectively as it keeps toxins out, which is why meningitis doses of antibiotics are so much higher."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where is cerebrospinal fluid made?",
+    "answer": "The choroid plexus, in the ventricles",
+    "wrong": [
+     "The arachnoid granulations",
+     "The subarachnoid space",
+     "The pia mater",
+     "The dura",
+     "The pituitary stalk"
+    ],
+    "why": "About 500 mL a day, with only 150 mL present at any time: it turns over three times daily. It is reabsorbed by the arachnoid granulations."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Internal capsule (posterior limb)",
+    "wrong": [
+     "Thalamus",
+     "Caudate",
+     "Putamen",
+     "Globus pallidus",
+     "Corpus callosum"
+    ],
+    "why": "A small bundle carrying almost all motor fibres to the body. A tiny stroke here causes a dense one-sided weakness with no effect on thinking.",
+    "art": "brainaxial",
+    "hl": [
+     "plic"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "number": 114,
+  "difficulty": "Easy",
+  "theme": "First mass polio vaccination, 1954",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Lumbar spine",
+    "wrong": [
+     "Thoracic spine",
+     "Sacrum",
+     "Coccyx",
+     "Cervical spine",
+     "Pelvis"
+    ],
+    "why": "A lumbar puncture goes in below L2 in adults, because the spinal cord itself ends there and only the nerve roots continue.",
+    "art": "spine",
+    "hl": [
+     "lumbar"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which cells does the polio virus destroy?",
+    "answer": "Motor neurones in the anterior horn of the spinal cord",
+    "wrong": [
+     "Sensory neurones in the dorsal root ganglion",
+     "Oligodendrocytes",
+     "Astrocytes",
+     "Schwann cells",
+     "Anterior pituitary cells"
+    ],
+    "why": "Pure motor damage: weakness and wasting with completely normal sensation. That combination is the signature of an anterior horn cell disease."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where does the spinal cord end in an adult?",
+    "answer": "About the level of L1-L2",
+    "wrong": [
+     "At the sacrum",
+     "At T12 exactly",
+     "At L5",
+     "At the coccyx",
+     "At C7"
+    ],
+    "why": "It stops growing before the spine does. Below it, the nerve roots trail down as the cauda equina — the horse’s tail."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which muscle does the deltoid injection site avoid damaging?",
+    "answer": "The axillary nerve",
+    "wrong": [
+     "The radial nerve",
+     "The musculocutaneous nerve",
+     "The median nerve",
+     "The suprascapular nerve",
+     "The long thoracic nerve"
+    ],
+    "why": "It wraps the surgical neck of the humerus below the injection site. Going too low risks it, and the result is weak abduction and numbness over the shoulder badge area."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which muscles fail first in a high spinal injury, threatening life?",
+    "answer": "The diaphragm and intercostals",
+    "wrong": [
+     "The quadriceps",
+     "The deltoids",
+     "The abdominal wall only",
+     "The sternocleidomastoid",
+     "The trapezius"
+    ],
+    "why": "The iron lung existed for exactly this. Polio patients who lost diaphragm function needed negative-pressure ventilation for months, or for life."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "number": 115,
+  "difficulty": "Medium",
+  "theme": "Behind the stomach: the pancreas",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted organ.",
+    "answer": "Pancreas",
+    "wrong": [
+     "Spleen",
+     "Left kidney",
+     "Stomach",
+     "Duodenum",
+     "Gallbladder"
+    ],
+    "why": "Steve Jobs had a neuroendocrine tumour of the pancreas, a far less aggressive type than the usual adenocarcinoma, which is why his course was measured in years.",
+    "art": "abdoaxial",
+    "hl": [
+     "pancreas"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which cells in the pancreas make insulin?",
+    "answer": "Beta cells in the islets of Langerhans",
+    "wrong": [
+     "Alpha cells",
+     "Delta cells",
+     "Acinar cells",
+     "Ductal cells",
+     "PP cells"
+    ],
+    "why": "The islets are about 1 to 2% of the pancreas by weight. Alpha cells next door make glucagon, which does the opposite."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where do the bile duct and pancreatic duct join the bowel?",
+    "answer": "At the ampulla of Vater, in the duodenum",
+    "wrong": [
+     "At the pylorus",
+     "At the duodenojejunal flexure",
+     "In the jejunum",
+     "At the ileocaecal valve",
+     "Directly into the stomach"
+    ],
+    "why": "Guarded by the sphincter of Oddi. A gallstone lodging there blocks both ducts, which is how gallstones cause pancreatitis."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted organ.",
+    "answer": "Spleen",
+    "wrong": [
+     "Left kidney",
+     "Pancreas",
+     "Stomach",
+     "Liver",
+     "Adrenal gland"
+    ],
+    "why": "It sits under ribs 9 to 11. It must roughly triple in size before it can be felt, which is why a palpable spleen is always abnormal.",
+    "art": "abdoaxial",
+    "hl": [
+     "spleen"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve plexus is targeted to relieve pancreatic cancer pain?",
+    "answer": "The coeliac plexus",
+    "wrong": [
+     "The lumbar plexus",
+     "The sacral plexus",
+     "The brachial plexus",
+     "The hypogastric plexus",
+     "The phrenic nerve"
+    ],
+    "why": "A coeliac plexus block can transform pain control. The plexus sits right behind the pancreas, around the coeliac trunk."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "number": 116,
+  "difficulty": "Medium",
+  "theme": "Tooth Fairy Day: mouth and jaw",
+  "rounds": [
+   {
+    "kind": "Anatomy trivia",
+    "q": "How many teeth does an adult usually have, including wisdom teeth?",
+    "answer": "32",
+    "wrong": [
+     "20",
+     "24",
+     "28",
+     "30",
+     "36"
+    ],
+    "why": "Twenty baby teeth, thirty-two adult ones. The first adult molar arrives at about six, often mistaken for a baby tooth and not looked after."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve is numbed for work on the lower teeth?",
+    "answer": "Inferior alveolar nerve, a branch of the mandibular division of CN V",
+    "wrong": [
+     "Maxillary nerve",
+     "Facial nerve",
+     "Glossopharyngeal nerve",
+     "Hypoglossal nerve",
+     "Lingual nerve only"
+    ],
+    "why": "The injection also often catches the lingual nerve, which is why half the tongue goes numb as well."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which gland is affected in mumps?",
+    "answer": "The parotid gland",
+    "wrong": [
+     "The submandibular gland",
+     "The sublingual gland",
+     "The thyroid gland",
+     "The thymus",
+     "The lacrimal gland"
+    ],
+    "why": "It wraps around the facial nerve, which is why parotid surgery risks facial weakness and why swelling lifts the earlobe."
+   },
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Mandible",
+    "wrong": [
+     "Maxilla",
+     "Hyoid",
+     "Cranium",
+     "Clavicle",
+     "Sternum"
+    ],
+    "why": "A dislocated jaw is relocated with thumbs on the lower molars, pushing down and back — and with the thumbs wrapped, because the muscles snap it shut.",
+    "art": "skeleton",
+    "hl": [
+     "mandible"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What makes tooth enamel unusual among body tissues?",
+    "answer": "It is the hardest tissue and cannot repair itself",
+    "wrong": [
+     "It regenerates faster than skin",
+     "It contains no minerals",
+     "It is made of collagen",
+     "It is replaced every seven years",
+     "It contains nerve endings"
+    ],
+    "why": "No cells remain inside it once formed, so a cavity is permanent. The dentine underneath can lay down a little new material, slowly."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "number": 117,
+  "difficulty": "Hard",
+  "theme": "Victor Hugo: the spine",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted region.",
+    "answer": "Thoracic spine (T1)",
+    "wrong": [
+     "Cervical spine",
+     "Lumbar spine",
+     "Sacrum",
+     "Coccyx",
+     "C7"
+    ],
+    "why": "Twelve thoracic vertebrae, each with a rib. The thoracic spine is the least mobile section, which is why fractures there are usually high-energy.",
+    "art": "spine",
+    "hl": [
+     "t1"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which curve of the spine develops when a baby learns to walk?",
+    "answer": "The lumbar lordosis",
+    "wrong": [
+     "The thoracic kyphosis",
+     "The cervical lordosis",
+     "The sacral kyphosis",
+     "The scoliotic curve",
+     "No new curve develops"
+    ],
+    "why": "Babies are born in one long C-shaped curve. Lifting the head creates the neck curve; walking creates the lower back one."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "What does the intervertebral disc consist of?",
+    "answer": "A tough outer ring around a soft centre",
+    "wrong": [
+     "Solid cartilage throughout",
+     "Bone with a marrow centre",
+     "Synovial fluid in a capsule",
+     "Fat within a fibrous sheath",
+     "Elastic ligament only"
+    ],
+    "why": "Annulus fibrosus around nucleus pulposus. A prolapse pushes the soft centre out backwards and sideways, which is where the nerve root happens to be."
+   },
+   {
+    "kind": "What’s this bone?",
+    "q": "Name the highlighted bone.",
+    "answer": "Sacrum",
+    "wrong": [
+     "Coccyx",
+     "Lumbar vertebra",
+     "Ilium",
+     "Ischium",
+     "Pubis"
+    ],
+    "why": "Five vertebrae fused into one. It transmits the whole weight of the upper body into the pelvis through the sacroiliac joints.",
+    "art": "skeleton",
+    "hl": [
+     "sacrum"
+    ]
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve roots make up the sciatic nerve?",
+    "answer": "L4 to S3",
+    "wrong": [
+     "L1 to L3",
+     "T12 to L2",
+     "S2 to S4",
+     "L2 to L4",
+     "C5 to T1"
+    ],
+    "why": "The thickest nerve in the body, about as wide as a thumb where it leaves the pelvis. It splits into tibial and common fibular above the knee."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "number": 118,
+  "difficulty": "Hard",
+  "theme": "World Anosmia Day: smell",
+  "rounds": [
+   {
+    "kind": "Which nerve?",
+    "q": "Which cranial nerve carries smell?",
+    "answer": "Olfactory nerve (CN I)",
+    "wrong": [
+     "Optic nerve (CN II)",
+     "Trigeminal nerve (CN V)",
+     "Facial nerve (CN VII)",
+     "Glossopharyngeal nerve (CN IX)",
+     "Vagus nerve (CN X)"
+    ],
+    "why": "Its fibres pass through a sieve-like plate of bone. A head injury can shear them against it, causing permanent loss of smell."
+   },
+   {
+    "kind": "Bone trivia",
+    "q": "Which bone do the olfactory nerve fibres pass through?",
+    "answer": "The cribriform plate of the ethmoid",
+    "wrong": [
+     "The sphenoid",
+     "The frontal",
+     "The vomer",
+     "The palatine",
+     "The temporal"
+    ],
+    "why": "A fracture there can leak cerebrospinal fluid from the nose, and the clear fluid tests positive for glucose, unlike mucus."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Why does food taste bland with a blocked nose?",
+    "answer": "Most of what we call taste is actually smell",
+    "wrong": [
+     "The tongue swells",
+     "Saliva production stops",
+     "Taste buds shut down with congestion",
+     "The trigeminal nerve is blocked",
+     "The palate is anaesthetised"
+    ],
+    "why": "The tongue detects five basics; the rest is aroma reaching the nose from behind the palate. Lose that, and strawberry and vanilla become identical."
+   },
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted lobe.",
+    "answer": "Frontal lobe",
+    "wrong": [
+     "Temporal lobe",
+     "Parietal lobe",
+     "Occipital lobe",
+     "Insula",
+     "Cerebellum"
+    ],
+    "why": "The olfactory tracts run along its underside. A meningioma growing there classically causes loss of smell plus a personality change, and both are missed for years.",
+    "art": "brain",
+    "hl": [
+     "frontal"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Loss of smell is an early feature of which condition?",
+    "answer": "Parkinson’s disease",
+    "wrong": [
+     "Motor neurone disease",
+     "Myasthenia gravis",
+     "Huntington’s disease",
+     "Essential tremor",
+     "Normal pressure hydrocephalus"
+    ],
+    "why": "It often precedes the tremor by years, along with acting out dreams and constipation. The combination is one of the earliest clues available."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-28",
+  "number": 119,
+  "difficulty": "Genius",
+  "theme": "Rare Disease Day",
+  "rounds": [
+   {
+    "kind": "Name the structure",
+    "q": "Name the highlighted structure.",
+    "answer": "Aorta",
+    "wrong": [
+     "Pulmonary trunk",
+     "Superior vena cava",
+     "Inferior vena cava",
+     "Left ventricle",
+     "Coronary sinus"
+    ],
+    "why": "In Marfan syndrome the aortic root stretches and can tear. It is why people with Marfan have regular echocardiograms, and why February is its awareness month.",
+    "art": "heart",
+    "hl": [
+     "aorta"
+    ]
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Which tissue is abnormal in Marfan syndrome?",
+    "answer": "Connective tissue, through faulty fibrillin",
+    "wrong": [
+     "Muscle, through faulty dystrophin",
+     "Nerve, through faulty myelin",
+     "Blood, through faulty haemoglobin",
+     "Bone, through faulty collagen only",
+     "Cartilage, through faulty aggrecan"
+    ],
+    "why": "Fibrillin forms the scaffolding for elastic fibres, which is why the aorta, the lens of the eye and the joints are all affected at once."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "Where does the lens dislocate in Marfan syndrome?",
+    "answer": "Upwards and outwards",
+    "wrong": [
+     "Downwards and inwards",
+     "Straight backwards",
+     "It does not dislocate",
+     "Into the anterior chamber only",
+     "Downwards and outwards"
+    ],
+    "why": "Up and out in Marfan, down and in in homocystinuria. A detail that has rescued many an exam candidate and the occasional patient."
+   },
+   {
+    "kind": "Anatomy trivia",
+    "q": "In Ehlers-Danlos syndrome, which structure is most at risk in the vascular type?",
+    "answer": "Arteries, which can rupture",
+    "wrong": [
+     "Joints only",
+     "Skin only",
+     "The cornea",
+     "The cochlea",
+     "The thyroid"
+    ],
+    "why": "Hypermobile EDS is common and troublesome; vascular EDS is rare and dangerous. Distinguishing them matters enormously."
+   },
+   {
+    "kind": "Which nerve?",
+    "q": "Which nerve is affected in hereditary neuropathy with liability to pressure palsies?",
+    "answer": "Any peripheral nerve at a compression point",
+    "wrong": [
+     "Only the median nerve",
+     "Only the ulnar nerve",
+     "Only cranial nerves",
+     "Only the sciatic nerve",
+     "Only the facial nerve"
+    ],
+    "why": "Crossing the legs or leaning on an elbow causes a palsy that others shrug off. Recurrent pressure palsies in a family is the clue."
+   }
+  ]
+ }
+]
