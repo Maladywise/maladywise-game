@@ -66,6 +66,7 @@ function sydHour() { return Number(new Intl.DateTimeFormat("en-AU", { timeZone: 
 function sydMinute() { return new Date().getUTCMinutes(); }
 function dayAgo(i) { return new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney" }).format(new Date(Date.now() - i * 864e5)); }
 let heatCache = { t: 0, v: null };
+let popCache = { t: 0, k: 0, v: null };
 async function heat() {
   if (Date.now() - heatCache.t < 5 * 60 * 1000 && heatCache.v) return heatCache.v;
   let v = null;
@@ -490,6 +491,26 @@ const server = http.createServer(async (req, res) => {
       const rows = Object.values(tot).filter((x) => x.n >= 20).sort((a, b) => a.w / a.n - b.w / b.n);
       const body = JSON.stringify({ days, rows, day: sydDay() });
       hardCache.t = Date.now(); hardCache.k = days; hardCache.v = body;
+      res.writeHead(200, { "Content-Type": "application/json" });
+      return res.end(body);
+    }
+    // 22 Dec 2026 (owner): games opened per game over the last N days, most played first.
+    // Drives the home page run order (assets/popular.json, refreshed nightly). Opens rather
+    // than finishes, so a long game is not punished for being long. Cached 10 min.
+    if (url.pathname === "/popular") {
+      const days = Math.max(1, Math.min(90, Number(url.searchParams.get("days")) || 28)), tot = {};
+      if (Date.now() - (popCache.t || 0) < 10 * 60 * 1000 && popCache.k === days) { res.writeHead(200, { "Content-Type": "application/json" }); return res.end(popCache.v); }
+      if (kv && kv.isReady) {
+        try {
+          for (let i = 0; i < days; i++) {
+            const o = await kv.hGetAll("opens:" + dayAgo(i)) || {};
+            for (const g in o) { if (/-n$/.test(g)) continue; tot[g] = (tot[g] || 0) + Number(o[g] || 0); }
+          }
+        } catch (e) {}
+      }
+      const rows = Object.keys(tot).map((g) => ({ g, n: tot[g] })).sort((a, b) => b.n - a.n || a.g.localeCompare(b.g));
+      const body = JSON.stringify({ days, rows, day: sydDay() });
+      popCache.t = Date.now(); popCache.k = days; popCache.v = body;
       res.writeHead(200, { "Content-Type": "application/json" });
       return res.end(body);
     }
