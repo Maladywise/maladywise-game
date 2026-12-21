@@ -1812,6 +1812,9 @@
     function monthArc() {
       if (NORMIE) return "";
       var a = MONTH_ARC[new Date().getMonth()]; if (!a) return "";
+      // 21 Dec 2026 (owner): on the full-moon day (player's local date) the banner points to Lunicorn instead.
+      if (window.MW_FULLMOON && MW_FULLMOON(new Date()))
+        return '<a class="mt-arc" href="/lunicorn/"><b>\ud83e\udd84 Lunicorn: full moon today</b> <span>Ziggy\u2019s rainbow game, today only. Back to ' + a.t.replace(/^\S+\s/, "") + ' tomorrow.</span></a>';
       return '<a class="mt-arc" href="' + a.href + '"><b>' + a.t + '</b> <span>' + a.d + '</span></a>';
     }
     function playLeft() { var all = runGames(); return all.filter(function (g) { var r = readStats(g); return !(r && r.done); }); }
