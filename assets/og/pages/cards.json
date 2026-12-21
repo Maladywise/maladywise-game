@@ -1189,13 +1189,6 @@
 "label": "Condition",
 "title": "Decompression sickness"
 },
-"deep-dives": {
-"url": "/deep-dives/",
-"key": "e5e657160edc",
-"v": "cf1f8741",
-"label": "Deep dives for clinicians",
-"title": "Evidence-dense topic reviews"
-},
 "deep-dives-adhd": {
 "url": "/deep-dives/adhd/",
 "key": "ff16e22f9b9b",
@@ -1909,13 +1902,6 @@
 "v": "c89cabca",
 "label": "Condition",
 "title": "Glandular Fever"
-},
-"glp-1": {
-"url": "/glp-1/",
-"key": "7dde442ee3c6",
-"v": "469d9a7e",
-"label": "Medicines guide",
-"title": "GLP-1 medicines"
 },
 "glp-1-compounded-counterfeit": {
 "url": "/glp-1/compounded-counterfeit/",
@@ -6018,13 +6004,6 @@
 "v": "fee0d030",
 "label": "Condition",
 "title": "Trigger Finger"
-},
-"tropical": {
-"url": "/tropical/",
-"key": "bc481674504c",
-"v": "b688af2c",
-"label": "Tropical medicine",
-"title": "Diseases of hot places"
 },
 "tropical-medicine-quiz": {
 "url": "/tropical-medicine-quiz/",

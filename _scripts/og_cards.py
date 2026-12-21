@@ -84,6 +84,7 @@ SPECIAL = {
     "/blood-tests/": ("Blood tests", "Blood test results explained", "What high and low results mean, in plain English", "mascots/panelysis.svg"),
     "/compare/": ("Compare", "Medicines and symptoms, side by side", "", "mascots/sensitosis.svg"),
     "/deep-dives/": ("Deep dives for clinicians", "Evidence-dense topic reviews", "", "days/zebra-rare.svg"),
+    "/crosswords/": ("Medical crosswords", "Mini, Sunday big and cryptic", "Every answer clinical. Free, daily.", "mascots/gridectomy.svg"),
     "/tropical/": ("Tropical medicine", "Diseases of hot places", "Malaria, dengue, melioidosis, Irukandji, ciguatera", "mascots/travel.svg"),
     "/patients/": ("Malady Wise", "For patients", "Pain, fatigue, ADHD, conditions and medicines", "mascots/patients.svg"),
     "/shop/": ("Malady Wise", "Stickers", "Basil, Clover and the game mascots", "mascots/basil.svg"),
