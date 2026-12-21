@@ -1111,7 +1111,7 @@
    "queued_at": "2026-12-21T14:33+11:00"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "slot": "pm",
    "note": "Lunicorn supermoon (blood set), owner-approved 22 Dec",
    "thread": [
@@ -1119,8 +1119,9 @@
     "Play before the moon sets → https://maladywise.com/lunicorn/"
    ],
    "moved_from": "2026-12-24",
-   "typefully_id": "12860229",
-   "queued_at": "2026-12-22T01:01+11:00"
+   "typefully_id": "12860120",
+   "queued_at": "2026-12-22T00:58+11:00",
+   "pin": true
   },
   {
    "date": "2026-12-25",
