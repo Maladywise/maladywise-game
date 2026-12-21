@@ -63,6 +63,8 @@ for i, p in enumerate(allp):
     for k in ("patient", "story", "why", "pearl"):
         if not p.get(k): err(p, "missing " + k)
     sex = "female" if "female" in p["patient"] else "male" if "male" in p["patient"] else None
+    ma = re.search(r",\s*(\d+)\s*,", p.get("patient", ""))
+    child = bool(ma) and int(ma.group(1)) < 16
     if not sex: err(p, "patient line should state sex")
     tests, vals = set(), {}
     for pan in p["panels"]:
@@ -75,7 +77,9 @@ for i, p in enumerate(allp):
                 if fl not in ("", "!"): err(p, "%s has no range but flag %r" % (t, fl))
             elif e == "?": err(p, "%s: cannot compare %r with range %r" % (t, v, r))
             elif e != fl: err(p, "%s = %s (range %s): flag %r, expected %r" % (t, v, r, fl, e))
-            if t in SEX_RANGES and sex and r != SEX_RANGES[t][0 if sex == "female" else 1]:
+            # 21 Dec 2026: the sex ranges are adult ones. A child's panel uses paediatric ranges, so
+            # skip the comparison when the patient line gives an age under 16.
+            if t in SEX_RANGES and sex and not child and r != SEX_RANGES[t][0 if sex == "female" else 1]:
                 err(p, "%s range %s doesn't match %s adult range %s" % (t, r, sex, SEX_RANGES[t][0 if sex == "female" else 1]))
     for h in p["hints"]:
         if len(h) != 2 or not h[0]: err(p, "bad hint")

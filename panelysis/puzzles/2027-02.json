@@ -1,0 +1,3354 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 99,
+  "difficulty": "Easy",
+  "patient": "Nadia, 34, female",
+  "story": "Six months of heavy periods, and now breathless climbing one flight of stairs. Her fingers go white then blue in the cold.",
+  "panels": [
+   {
+    "name": "Full blood count",
+    "rows": [
+     [
+      "Haemoglobin",
+      "92",
+      "g/L",
+      "115–165",
+      "L"
+     ],
+     [
+      "MCV",
+      "68",
+      "fL",
+      "80–99",
+      "L"
+     ],
+     [
+      "MCH",
+      "21",
+      "pg",
+      "27–33",
+      "L"
+     ],
+     [
+      "Platelets",
+      "462",
+      "×10⁹/L",
+      "150–400",
+      "H"
+     ],
+     [
+      "White cells",
+      "6.8",
+      "×10⁹/L",
+      "4.0–11.0",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Iron studies",
+    "rows": [
+     [
+      "Ferritin",
+      "6",
+      "µg/L",
+      "30–200",
+      "L"
+     ],
+     [
+      "Serum iron",
+      "4",
+      "µmol/L",
+      "10–30",
+      "L"
+     ],
+     [
+      "Transferrin",
+      "3.9",
+      "g/L",
+      "2.0–3.6",
+      "H"
+     ],
+     [
+      "Transferrin saturation",
+      "5",
+      "%",
+      "15–45",
+      "L"
+     ],
+     [
+      "CRP",
+      "2",
+      "mg/L",
+      "<5",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "Iron deficiency anaemia",
+  "wrong": [
+   "Anaemia of chronic disease",
+   "Thalassaemia trait",
+   "Sideroblastic anaemia",
+   "Vitamin B12 deficiency",
+   "Lead poisoning"
+  ],
+  "hints": [
+   [
+    "Small red cells, and the iron stores are nearly empty.",
+    [
+     "MCV",
+     "Ferritin"
+    ]
+   ],
+   [
+    "The platelets are up, which iron deficiency often does.",
+    [
+     "Platelets"
+    ]
+   ]
+  ],
+  "key": [
+   "Haemoglobin",
+   "MCV",
+   "Ferritin",
+   "Transferrin saturation"
+  ],
+  "why": "Microcytic anaemia with a ferritin of 6 and a saturation of 5%: iron deficiency, no other test needed. Heavy periods are the commonest cause in premenopausal women, but coeliac disease and bowel cancer still need thinking about.",
+  "pearl": "Ferritin is an acute phase reactant, so it rises with inflammation. A normal ferritin with a CRP of 80 does not exclude iron deficiency; the transferrin saturation helps.",
+  "theme": "Raynaud's Awareness Month"
+ },
+ {
+  "date": "2027-02-02",
+  "number": 100,
+  "difficulty": "Easy",
+  "patient": "Priya, 48, female",
+  "story": "Tired for a year, feels the cold, gaining weight, constipated, and her hair is thinning. Her mother has the same thing.",
+  "panels": [
+   {
+    "name": "Thyroid function",
+    "rows": [
+     [
+      "TSH",
+      "42.0",
+      "mIU/L",
+      "0.4–4.0",
+      "H"
+     ],
+     [
+      "Free T4",
+      "6.2",
+      "pmol/L",
+      "10–20",
+      "L"
+     ],
+     [
+      "Free T3",
+      "2.8",
+      "pmol/L",
+      "3.5–6.0",
+      "L"
+     ],
+     [
+      "Anti-TPO antibodies",
+      "680",
+      "IU/mL",
+      "<35",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Sodium",
+      "133",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "Creatine kinase",
+      "420",
+      "U/L",
+      "<150",
+      "H"
+     ],
+     [
+      "Cholesterol",
+      "7.8",
+      "mmol/L",
+      "<5.5",
+      "H"
+     ],
+     [
+      "Haemoglobin",
+      "108",
+      "g/L",
+      "115–165",
+      "L"
+     ],
+     [
+      "MCV",
+      "101",
+      "fL",
+      "80–99",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Hashimoto’s hypothyroidism",
+  "wrong": [
+   "Subclinical hypothyroidism",
+   "Secondary (pituitary) hypothyroidism",
+   "Sick euthyroid syndrome",
+   "Graves’ disease",
+   "Iodine deficiency"
+  ],
+  "hints": [
+   [
+    "TSH is driving hard and the hormone still is not there.",
+    [
+     "TSH",
+     "Free T4"
+    ]
+   ],
+   [
+    "An antibody says why.",
+    [
+     "Anti-TPO antibodies"
+    ]
+   ]
+  ],
+  "key": [
+   "TSH",
+   "Free T4",
+   "Anti-TPO antibodies"
+  ],
+  "why": "A high TSH with a low free T4 is overt primary hypothyroidism, and positive anti-TPO antibodies make it Hashimoto’s. The raised CK, cholesterol, macrocytosis and mild hyponatraemia are all classic knock-on effects.",
+  "pearl": "In pituitary failure the TSH is low or inappropriately normal while the T4 is low. A high TSH points at the thyroid itself.",
+  "theme": "Groundhog Day"
+ },
+ {
+  "date": "2027-02-03",
+  "number": 101,
+  "difficulty": "Medium",
+  "patient": "Rosa, 29, female",
+  "story": "Six months of tiredness, dizziness on standing and salt cravings. Today she vomited repeatedly and collapsed. Her skin looks tanned in February.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Sodium",
+      "124",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "Potassium",
+      "6.3",
+      "mmol/L",
+      "3.5–5.2",
+      "H"
+     ],
+     [
+      "Glucose",
+      "2.9",
+      "mmol/L",
+      "3.0–7.8",
+      "L"
+     ],
+     [
+      "Urea",
+      "11.2",
+      "mmol/L",
+      "3.0–8.0",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "108",
+      "µmol/L",
+      "45–90",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Hormones",
+    "rows": [
+     [
+      "Cortisol (9am)",
+      "48",
+      "nmol/L",
+      ">350",
+      "L"
+     ],
+     [
+      "ACTH",
+      "1,240",
+      "ng/L",
+      "10–50",
+      "H"
+     ],
+     [
+      "Aldosterone",
+      "Low",
+      "",
+      "Normal",
+      "!"
+     ],
+     [
+      "Renin",
+      "High",
+      "",
+      "Normal",
+      "!"
+     ],
+     [
+      "TSH",
+      "6.1",
+      "mIU/L",
+      "0.4–4.0",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Addisonian crisis",
+  "wrong": [
+   "Secondary adrenal insufficiency",
+   "SIADH",
+   "Acute kidney injury",
+   "Congenital adrenal hyperplasia",
+   "Diabetic ketoacidosis"
+  ],
+  "hints": [
+   [
+    "Low sodium with a HIGH potassium is an unusual pair.",
+    [
+     "Sodium",
+     "Potassium"
+    ]
+   ],
+   [
+    "The gland is being shouted at and still not answering.",
+    [
+     "Cortisol (9am)",
+     "ACTH"
+    ]
+   ]
+  ],
+  "key": [
+   "Sodium",
+   "Potassium",
+   "Cortisol (9am)",
+   "ACTH"
+  ],
+  "why": "Low sodium, high potassium, low glucose and an undetectable cortisol with a sky-high ACTH: primary adrenal failure. The pigmentation comes from ACTH itself, and the mildly raised TSH often settles once steroids start.",
+  "pearl": "Treat first, confirm later. Hydrocortisone and fluids go in before any test result, and dexamethasone can be used if a short synacthen test is planned that day.",
+  "theme": "Elizabeth Blackwell’s birthday"
+ },
+ {
+  "date": "2027-02-04",
+  "number": 102,
+  "difficulty": "Medium",
+  "patient": "Hugo, 61, male",
+  "story": "Three days after starting chemotherapy for a large lymphoma. Now passing little urine, with muscle cramps and a twitching face.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Potassium",
+      "6.8",
+      "mmol/L",
+      "3.5–5.2",
+      "H"
+     ],
+     [
+      "Phosphate",
+      "2.9",
+      "mmol/L",
+      "0.8–1.5",
+      "H"
+     ],
+     [
+      "Calcium (corrected)",
+      "1.72",
+      "mmol/L",
+      "2.10–2.60",
+      "L"
+     ],
+     [
+      "Urate",
+      "0.78",
+      "mmol/L",
+      "0.20–0.45",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "268",
+      "µmol/L",
+      "60–110",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Other",
+    "rows": [
+     [
+      "LDH",
+      "1,840",
+      "U/L",
+      "<250",
+      "H"
+     ],
+     [
+      "Urea",
+      "18.4",
+      "mmol/L",
+      "3.0–8.0",
+      "H"
+     ],
+     [
+      "Bicarbonate",
+      "17",
+      "mmol/L",
+      "22–28",
+      "L"
+     ],
+     [
+      "Magnesium",
+      "0.68",
+      "mmol/L",
+      "0.70–1.10",
+      "L"
+     ],
+     [
+      "White cells",
+      "3.1",
+      "×10⁹/L",
+      "4.0–11.0",
+      "L"
+     ]
+    ]
+   }
+  ],
+  "answer": "Tumour lysis syndrome",
+  "wrong": [
+   "Acute kidney injury from sepsis",
+   "Rhabdomyolysis",
+   "Hypoparathyroidism",
+   "Contrast nephropathy",
+   "Chronic kidney disease"
+  ],
+  "hints": [
+   [
+    "Everything inside a cell has ended up in the blood.",
+    [
+     "Potassium",
+     "Phosphate",
+     "Urate"
+    ]
+   ],
+   [
+    "And one thing has been pulled out of it.",
+    [
+     "Calcium (corrected)"
+    ]
+   ]
+  ],
+  "key": [
+   "Potassium",
+   "Phosphate",
+   "Calcium (corrected)",
+   "Urate"
+  ],
+  "why": "High potassium, phosphate and urate with a LOW calcium, days after chemotherapy for a bulky tumour: cells have burst and emptied their contents into the blood. The phosphate binds calcium, which is why calcium falls.",
+  "pearl": "Prevention beats treatment: fluids before chemotherapy, and allopurinol or rasburicase depending on risk. Rasburicase is avoided in G6PD deficiency.",
+  "theme": "World Cancer Day"
+ },
+ {
+  "date": "2027-02-05",
+  "number": 103,
+  "difficulty": "Hard",
+  "patient": "Dmitri, 58, male",
+  "story": "Two hours of heavy pressure across the chest with sweating and nausea, on the way home from the gym.",
+  "panels": [
+   {
+    "name": "Cardiac",
+    "rows": [
+     [
+      "Troponin I (0 h)",
+      "480",
+      "ng/L",
+      "<16",
+      "H"
+     ],
+     [
+      "Troponin I (3 h)",
+      "3,900",
+      "ng/L",
+      "<16",
+      "H"
+     ],
+     [
+      "Creatine kinase",
+      "610",
+      "U/L",
+      "<200",
+      "H"
+     ],
+     [
+      "NT-proBNP",
+      "640",
+      "pg/mL",
+      "<125",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Potassium",
+      "4.1",
+      "mmol/L",
+      "3.5–5.2",
+      ""
+     ],
+     [
+      "Creatinine",
+      "96",
+      "µmol/L",
+      "60–110",
+      ""
+     ],
+     [
+      "Glucose",
+      "9.8",
+      "mmol/L",
+      "3.0–7.8",
+      "H"
+     ],
+     [
+      "Haemoglobin",
+      "148",
+      "g/L",
+      "130–180",
+      ""
+     ],
+     [
+      "CRP",
+      "8",
+      "mg/L",
+      "<5",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Acute myocardial infarction",
+  "wrong": [
+   "Pulmonary embolism",
+   "Myocarditis",
+   "Takotsubo cardiomyopathy",
+   "Chronic kidney disease raising troponin",
+   "Pericarditis"
+  ],
+  "hints": [
+   [
+    "One number has gone up eightfold in three hours.",
+    [
+     "Troponin I (0 h)",
+     "Troponin I (3 h)"
+    ]
+   ],
+   [
+    "A rise and fall, rather than a steady level, is what matters.",
+    [
+     "Troponin I (3 h)"
+    ]
+   ]
+  ],
+  "key": [
+   "Troponin I (0 h)",
+   "Troponin I (3 h)"
+  ],
+  "why": "A troponin that RISES sharply on repeat testing, with typical chest pain, is an acute myocardial infarction. A single raised troponin is far less useful: kidney disease, heart failure, sepsis and arrhythmia all raise it chronically.",
+  "pearl": "The stress hyperglycaemia is real and predicts a worse outcome, but it does not mean diabetes. Check an HbA1c before labelling anyone.",
+  "theme": "National Wear Red Day"
+ },
+ {
+  "date": "2027-02-06",
+  "number": 104,
+  "difficulty": "Hard",
+  "patient": "Tane, 24, male",
+  "story": "Found on his bedroom floor after a long night out, having been there most of a day. His legs ache terribly and his urine is the colour of cola.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Creatine kinase",
+      "84,000",
+      "U/L",
+      "<200",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "240",
+      "µmol/L",
+      "60–110",
+      "H"
+     ],
+     [
+      "Potassium",
+      "6.1",
+      "mmol/L",
+      "3.5–5.2",
+      "H"
+     ],
+     [
+      "Phosphate",
+      "2.4",
+      "mmol/L",
+      "0.8–1.5",
+      "H"
+     ],
+     [
+      "Calcium (corrected)",
+      "1.84",
+      "mmol/L",
+      "2.10–2.60",
+      "L"
+     ]
+    ]
+   },
+   {
+    "name": "Urine and gas",
+    "rows": [
+     [
+      "Urine dipstick blood",
+      "+++",
+      "",
+      "Negative",
+      "!"
+     ],
+     [
+      "Urine red cells",
+      "2",
+      "/µL",
+      "<10",
+      ""
+     ],
+     [
+      "Myoglobin (urine)",
+      "Positive",
+      "",
+      "Negative",
+      "!"
+     ],
+     [
+      "Bicarbonate",
+      "16",
+      "mmol/L",
+      "22–28",
+      "L"
+     ],
+     [
+      "Urate",
+      "0.62",
+      "mmol/L",
+      "0.20–0.45",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Rhabdomyolysis",
+  "wrong": [
+   "Acute glomerulonephritis",
+   "Haemolysis",
+   "Tumour lysis syndrome",
+   "Acute interstitial nephritis",
+   "Renal tract stone"
+  ],
+  "hints": [
+   [
+    "One enzyme is four hundred times the top of normal.",
+    [
+     "Creatine kinase"
+    ]
+   ],
+   [
+    "The dipstick says blood, the microscope says no red cells.",
+    [
+     "Urine dipstick blood",
+     "Urine red cells"
+    ]
+   ]
+  ],
+  "key": [
+   "Creatine kinase",
+   "Urine dipstick blood",
+   "Urine red cells",
+   "Creatinine"
+  ],
+  "why": "A CK in the tens of thousands with a dipstick positive for blood but no red cells on microscopy: that is myoglobin, not blood. Long lies, crush injuries, seizures, stimulants and statins are the usual causes.",
+  "pearl": "Fluids, and plenty of them, are the whole treatment. Calcium is given only for cardiac effects of the high potassium, because it can worsen the calcium deposited in muscle later.",
+  "theme": "Waitangi Day"
+ },
+ {
+  "date": "2027-02-07",
+  "number": 105,
+  "difficulty": "Genius",
+  "patient": "Marguerite, 44, female",
+  "story": "Episodes of pounding headache, sweating and palpitations lasting twenty minutes, several times a week. Her blood pressure in clinic was 196/110.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Sodium",
+      "141",
+      "mmol/L",
+      "135–145",
+      ""
+     ],
+     [
+      "Potassium",
+      "3.9",
+      "mmol/L",
+      "3.5–5.2",
+      ""
+     ],
+     [
+      "Glucose",
+      "8.9",
+      "mmol/L",
+      "3.0–7.8",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "82",
+      "µmol/L",
+      "45–90",
+      ""
+     ],
+     [
+      "Calcium (corrected)",
+      "2.44",
+      "mmol/L",
+      "2.10–2.60",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Hormones",
+    "rows": [
+     [
+      "Plasma free metanephrine",
+      "4.8",
+      "nmol/L",
+      "<0.5",
+      "H"
+     ],
+     [
+      "Plasma free normetanephrine",
+      "9.6",
+      "nmol/L",
+      "<0.9",
+      "H"
+     ],
+     [
+      "Aldosterone:renin ratio",
+      "12",
+      "",
+      "<20",
+      ""
+     ],
+     [
+      "TSH",
+      "1.8",
+      "mIU/L",
+      "0.4–4.0",
+      ""
+     ],
+     [
+      "Cortisol (9am)",
+      "420",
+      "nmol/L",
+      ">350",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "Phaeochromocytoma",
+  "wrong": [
+   "Primary hyperaldosteronism",
+   "Thyrotoxicosis",
+   "Cushing’s syndrome",
+   "Panic disorder",
+   "Essential hypertension"
+  ],
+  "hints": [
+   [
+    "Two hormones are ten times too high.",
+    [
+     "Plasma free metanephrine",
+     "Plasma free normetanephrine"
+    ]
+   ],
+   [
+    "The potassium is normal, which rules out one of the other causes.",
+    [
+     "Potassium",
+     "Aldosterone:renin ratio"
+    ]
+   ]
+  ],
+  "key": [
+   "Plasma free metanephrine",
+   "Plasma free normetanephrine"
+  ],
+  "why": "Episodic headache, sweating and palpitations with severe hypertension, and metanephrines many times the upper limit: a catecholamine-secreting tumour. Glucose is high because adrenaline opposes insulin.",
+  "pearl": "Alpha blockade comes BEFORE beta blockade. Blocking beta first leaves alpha unopposed and can send the blood pressure through the roof.",
+  "theme": "Congenital Heart Defect Awareness Week"
+ },
+ {
+  "date": "2027-02-08",
+  "number": 106,
+  "difficulty": "Easy",
+  "patient": "Ingrid, 72, female",
+  "story": "Started a new seizure medicine six weeks ago. Now confused, unsteady and nauseated, with no other symptoms.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Sodium",
+      "118",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "Potassium",
+      "4.0",
+      "mmol/L",
+      "3.5–5.2",
+      ""
+     ],
+     [
+      "Urea",
+      "2.8",
+      "mmol/L",
+      "3.0–8.0",
+      "L"
+     ],
+     [
+      "Creatinine",
+      "62",
+      "µmol/L",
+      "45–90",
+      ""
+     ],
+     [
+      "Glucose",
+      "5.2",
+      "mmol/L",
+      "3.0–7.8",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Osmolality and urine",
+    "rows": [
+     [
+      "Serum osmolality",
+      "248",
+      "mOsm/kg",
+      "275–295",
+      "L"
+     ],
+     [
+      "Urine osmolality",
+      "512",
+      "mOsm/kg",
+      "Variable",
+      "!"
+     ],
+     [
+      "Urine sodium",
+      "68",
+      "mmol/L",
+      "Variable",
+      "!"
+     ],
+     [
+      "TSH",
+      "2.2",
+      "mIU/L",
+      "0.4–4.0",
+      ""
+     ],
+     [
+      "Cortisol (9am)",
+      "460",
+      "nmol/L",
+      ">350",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "SIADH from carbamazepine",
+  "wrong": [
+   "Hypovolaemic hyponatraemia",
+   "Psychogenic polydipsia",
+   "Addison’s disease",
+   "Hypothyroid hyponatraemia",
+   "Diuretic-induced hyponatraemia"
+  ],
+  "hints": [
+   [
+    "The blood is dilute, and the urine is not.",
+    [
+     "Serum osmolality",
+     "Urine osmolality"
+    ]
+   ],
+   [
+    "The kidney is still throwing sodium away despite a sodium of 118.",
+    [
+     "Urine sodium"
+    ]
+   ]
+  ],
+  "key": [
+   "Sodium",
+   "Serum osmolality",
+   "Urine osmolality",
+   "Urine sodium"
+  ],
+  "why": "Low serum osmolality with inappropriately concentrated urine and a high urine sodium, in someone clinically euvolaemic with normal thyroid and adrenal function: SIADH. Carbamazepine, oxcarbazepine, SSRIs and thiazides are the usual culprits.",
+  "pearl": "Correct it slowly: no more than 8 to 10 mmol/L in 24 hours. Going faster risks osmotic demyelination, which is permanent and devastating.",
+  "theme": "International Epilepsy Day"
+ },
+ {
+  "date": "2027-02-09",
+  "number": 107,
+  "difficulty": "Easy",
+  "patient": "Omar, 67, male",
+  "story": "Three months of tiredness, numb feet and a sore tongue. He has been on metformin for twelve years and eats little meat.",
+  "panels": [
+   {
+    "name": "Full blood count",
+    "rows": [
+     [
+      "Haemoglobin",
+      "98",
+      "g/L",
+      "130–180",
+      "L"
+     ],
+     [
+      "MCV",
+      "114",
+      "fL",
+      "80–99",
+      "H"
+     ],
+     [
+      "Platelets",
+      "132",
+      "×10⁹/L",
+      "150–400",
+      "L"
+     ],
+     [
+      "White cells",
+      "3.4",
+      "×10⁹/L",
+      "4.0–11.0",
+      "L"
+     ],
+     [
+      "Blood film",
+      "Hypersegmented neutrophils",
+      "",
+      "Normal",
+      "!"
+     ]
+    ]
+   },
+   {
+    "name": "Haematinics",
+    "rows": [
+     [
+      "Vitamin B12",
+      "84",
+      "pmol/L",
+      "150–700",
+      "L"
+     ],
+     [
+      "Folate",
+      "18",
+      "nmol/L",
+      ">10",
+      ""
+     ],
+     [
+      "Ferritin",
+      "180",
+      "µg/L",
+      "30–500",
+      ""
+     ],
+     [
+      "Methylmalonic acid",
+      "1.8",
+      "µmol/L",
+      "<0.4",
+      "H"
+     ],
+     [
+      "Intrinsic factor antibody",
+      "Positive",
+      "",
+      "Negative",
+      "!"
+     ]
+    ]
+   }
+  ],
+  "answer": "Pernicious anaemia",
+  "wrong": [
+   "Folate deficiency",
+   "Myelodysplastic syndrome",
+   "Alcohol-related macrocytosis",
+   "Hypothyroidism",
+   "Nitrous oxide misuse"
+  ],
+  "hints": [
+   [
+    "Big red cells, and one vitamin is on the floor.",
+    [
+     "MCV",
+     "Vitamin B12"
+    ]
+   ],
+   [
+    "An antibody names the mechanism.",
+    [
+     "Intrinsic factor antibody"
+    ]
+   ]
+  ],
+  "key": [
+   "MCV",
+   "Vitamin B12",
+   "Methylmalonic acid",
+   "Intrinsic factor antibody"
+  ],
+  "why": "Macrocytic anaemia with hypersegmented neutrophils, a low B12, a raised methylmalonic acid and a positive intrinsic factor antibody. Metformin and a low-meat diet add to it, but the antibody makes it pernicious anaemia.",
+  "pearl": "Give B12 before folate. Correcting folate alone in B12 deficiency can precipitate or worsen subacute combined degeneration of the cord.",
+  "theme": "Safer Internet Day"
+ },
+ {
+  "date": "2027-02-10",
+  "number": 108,
+  "difficulty": "Medium",
+  "patient": "Alice, 31, female",
+  "story": "Years of bloating and loose stools blamed on irritable bowel. Iron infusions twice, and her dentist has noticed enamel defects.",
+  "panels": [
+   {
+    "name": "Serology",
+    "rows": [
+     [
+      "Tissue transglutaminase IgA",
+      "148",
+      "U/mL",
+      "<15",
+      "H"
+     ],
+     [
+      "Total IgA",
+      "2.1",
+      "g/L",
+      "0.8–4.0",
+      ""
+     ],
+     [
+      "Endomysial antibody",
+      "Positive",
+      "",
+      "Negative",
+      "!"
+     ],
+     [
+      "HLA-DQ2",
+      "Positive",
+      "",
+      "—",
+      "!"
+     ]
+    ]
+   },
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Haemoglobin",
+      "104",
+      "g/L",
+      "115–165",
+      "L"
+     ],
+     [
+      "Ferritin",
+      "8",
+      "µg/L",
+      "30–200",
+      "L"
+     ],
+     [
+      "Folate",
+      "4.1",
+      "nmol/L",
+      ">10",
+      "L"
+     ],
+     [
+      "Calcium (corrected)",
+      "2.08",
+      "mmol/L",
+      "2.10–2.60",
+      "L"
+     ],
+     [
+      "Albumin",
+      "32",
+      "g/L",
+      "35–50",
+      "L"
+     ]
+    ]
+   }
+  ],
+  "answer": "Coeliac disease",
+  "wrong": [
+   "Non-coeliac gluten sensitivity",
+   "Irritable bowel syndrome",
+   "Small intestinal bacterial overgrowth",
+   "Crohn’s disease",
+   "Giardiasis"
+  ],
+  "hints": [
+   [
+    "One antibody is ten times the cutoff, and the IgA level makes it believable.",
+    [
+     "Tissue transglutaminase IgA",
+     "Total IgA"
+    ]
+   ],
+   [
+    "Several things that are absorbed high in the bowel are low.",
+    [
+     "Ferritin",
+     "Folate",
+     "Calcium (corrected)"
+    ]
+   ]
+  ],
+  "key": [
+   "Tissue transglutaminase IgA",
+   "Total IgA",
+   "Endomysial antibody"
+  ],
+  "why": "A strongly positive tTG IgA with normal total IgA, a positive endomysial antibody, and deficiencies of iron, folate and calcium: coeliac disease, pending confirmation by biopsy. The pattern of deficiencies maps onto the duodenum, where the damage is.",
+  "pearl": "Always check total IgA alongside tTG. In IgA deficiency, which is commoner in coeliac disease, the standard test is falsely negative.",
+  "theme": "World Pulses Day"
+ },
+ {
+  "date": "2027-02-11",
+  "number": 109,
+  "difficulty": "Medium",
+  "patient": "Beatrix, 63, female",
+  "story": "Found on a routine test: a high calcium. She has had two kidney stones, aching bones and low mood she had blamed on retirement.",
+  "panels": [
+   {
+    "name": "Bone chemistry",
+    "rows": [
+     [
+      "Calcium (corrected)",
+      "2.94",
+      "mmol/L",
+      "2.10–2.60",
+      "H"
+     ],
+     [
+      "Phosphate",
+      "0.62",
+      "mmol/L",
+      "0.8–1.5",
+      "L"
+     ],
+     [
+      "PTH",
+      "14.8",
+      "pmol/L",
+      "1.6–6.9",
+      "H"
+     ],
+     [
+      "Vitamin D",
+      "68",
+      "nmol/L",
+      ">50",
+      ""
+     ],
+     [
+      "ALP",
+      "142",
+      "U/L",
+      "30–110",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Other",
+    "rows": [
+     [
+      "Creatinine",
+      "98",
+      "µmol/L",
+      "45–90",
+      "H"
+     ],
+     [
+      "Urine calcium (24 h)",
+      "9.8",
+      "mmol/day",
+      "2.5–7.5",
+      "H"
+     ],
+     [
+      "Myeloma screen",
+      "Negative",
+      "",
+      "Negative",
+      ""
+     ],
+     [
+      "TSH",
+      "1.4",
+      "mIU/L",
+      "0.4–4.0",
+      ""
+     ],
+     [
+      "Albumin",
+      "40",
+      "g/L",
+      "35–50",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "Primary hyperparathyroidism",
+  "wrong": [
+   "Hypercalcaemia of malignancy",
+   "Familial hypocalciuric hypercalcaemia",
+   "Multiple myeloma",
+   "Vitamin D toxicity",
+   "Sarcoidosis"
+  ],
+  "hints": [
+   [
+    "Calcium high, phosphate low: one gland is doing both.",
+    [
+     "Calcium (corrected)",
+     "Phosphate"
+    ]
+   ],
+   [
+    "The hormone should have switched off, and has not.",
+    [
+     "PTH"
+    ]
+   ]
+  ],
+  "key": [
+   "Calcium (corrected)",
+   "Phosphate",
+   "PTH",
+   "Urine calcium (24 h)"
+  ],
+  "why": "A high calcium with a HIGH PTH is primary hyperparathyroidism until proven otherwise: a normal gland would shut down. The low phosphate and high urine calcium fit, and the high urine calcium separates it from familial hypocalciuric hypercalcaemia.",
+  "pearl": "Stones, bones, abdominal moans and psychic groans. The mood and concentration symptoms are real and often improve after surgery, which surprises people.",
+  "theme": "Women and Girls in Science"
+ },
+ {
+  "date": "2027-02-12",
+  "number": 110,
+  "difficulty": "Hard",
+  "patient": "Gerald, 52, male",
+  "story": "Tired for a year, aching hands, and his GP noticed he looked permanently tanned. His brother has diabetes and liver trouble.",
+  "panels": [
+   {
+    "name": "Iron studies",
+    "rows": [
+     [
+      "Ferritin",
+      "1,840",
+      "µg/L",
+      "30–500",
+      "H"
+     ],
+     [
+      "Transferrin saturation",
+      "86",
+      "%",
+      "15–45",
+      "H"
+     ],
+     [
+      "Serum iron",
+      "42",
+      "µmol/L",
+      "10–30",
+      "H"
+     ],
+     [
+      "Transferrin",
+      "1.6",
+      "g/L",
+      "2.0–3.6",
+      "L"
+     ],
+     [
+      "CRP",
+      "3",
+      "mg/L",
+      "<5",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Other",
+    "rows": [
+     [
+      "ALT",
+      "96",
+      "U/L",
+      "<40",
+      "H"
+     ],
+     [
+      "Glucose",
+      "11.8",
+      "mmol/L",
+      "3.0–7.8",
+      "H"
+     ],
+     [
+      "HbA1c",
+      "7.9",
+      "%",
+      "<6.0",
+      "H"
+     ],
+     [
+      "Testosterone",
+      "6.2",
+      "nmol/L",
+      "8–30",
+      "L"
+     ],
+     [
+      "Platelets",
+      "138",
+      "×10⁹/L",
+      "150–400",
+      "L"
+     ]
+    ]
+   }
+  ],
+  "answer": "Haemochromatosis",
+  "wrong": [
+   "Alcoholic liver disease",
+   "Non-alcoholic fatty liver disease",
+   "Secondary iron overload from transfusion",
+   "Acute hepatitis",
+   "Porphyria cutanea tarda"
+  ],
+  "hints": [
+   [
+    "The stores are overflowing, and so is the transport.",
+    [
+     "Ferritin",
+     "Transferrin saturation"
+    ]
+   ],
+   [
+    "Iron has landed in several organs at once.",
+    [
+     "ALT",
+     "HbA1c",
+     "Testosterone"
+    ]
+   ]
+  ],
+  "key": [
+   "Ferritin",
+   "Transferrin saturation",
+   "ALT",
+   "HbA1c"
+  ],
+  "why": "A ferritin of 1,840 with a transferrin saturation of 86%: iron overload, not inflammation. Diabetes, liver injury, joint pain, tanned skin and low testosterone are iron deposited in the pancreas, liver, joints, skin and pituitary.",
+  "pearl": "Transferrin saturation is the better screening test. Ferritin alone rises with alcohol, inflammation and fatty liver, and sends people down the wrong path.",
+  "theme": "Darwin Day"
+ },
+ {
+  "date": "2027-02-13",
+  "number": 111,
+  "difficulty": "Hard",
+  "patient": "Maureen, 71, female",
+  "story": "Three months of back pain, tiredness and recurrent chest infections. She has lost 5 kg.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Calcium (corrected)",
+      "2.92",
+      "mmol/L",
+      "2.10–2.60",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "198",
+      "µmol/L",
+      "45–90",
+      "H"
+     ],
+     [
+      "Total protein",
+      "96",
+      "g/L",
+      "60–80",
+      "H"
+     ],
+     [
+      "Albumin",
+      "28",
+      "g/L",
+      "35–50",
+      "L"
+     ],
+     [
+      "Globulins",
+      "68",
+      "g/L",
+      "20–35",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Haematology",
+    "rows": [
+     [
+      "Haemoglobin",
+      "84",
+      "g/L",
+      "115–165",
+      "L"
+     ],
+     [
+      "ESR",
+      "108",
+      "mm/h",
+      "<30",
+      "H"
+     ],
+     [
+      "Serum free light chains κ:λ",
+      "62",
+      "",
+      "0.26–1.65",
+      "H"
+     ],
+     [
+      "Serum paraprotein",
+      "38",
+      "g/L",
+      "Not detected",
+      "!"
+     ],
+     [
+      "Blood film",
+      "Rouleaux",
+      "",
+      "Normal",
+      "!"
+     ]
+    ]
+   }
+  ],
+  "answer": "Multiple myeloma",
+  "wrong": [
+   "Monoclonal gammopathy of undetermined significance",
+   "Bone metastases",
+   "Primary hyperparathyroidism",
+   "Waldenström macroglobulinaemia",
+   "Chronic kidney disease"
+  ],
+  "hints": [
+   [
+    "The total protein is high but the albumin is low. Something else is filling the gap.",
+    [
+     "Total protein",
+     "Albumin",
+     "Globulins"
+    ]
+   ],
+   [
+    "Four letters: CRAB.",
+    [
+     "Calcium (corrected)",
+     "Creatinine",
+     "Haemoglobin"
+    ]
+   ]
+  ],
+  "key": [
+   "Calcium (corrected)",
+   "Creatinine",
+   "Haemoglobin",
+   "Serum paraprotein"
+  ],
+  "why": "High calcium, renal impairment, anaemia and bone pain — CRAB — with a paraprotein of 38 g/L and a skewed light chain ratio. The albumin-globulin gap is the clue that is visible on an ordinary chemistry panel.",
+  "pearl": "A raised total protein with a low albumin should always prompt protein electrophoresis. Myeloma is frequently found on a test done for something else entirely.",
+  "theme": "World Radio Day"
+ },
+ {
+  "date": "2027-02-14",
+  "number": 112,
+  "difficulty": "Genius",
+  "patient": "Jean, 79, female",
+  "story": "Breathless walking to the letterbox, ankles swollen by evening, and waking at 3am needing to sit up. Her pulse is irregular.",
+  "panels": [
+   {
+    "name": "Cardiac",
+    "rows": [
+     [
+      "NT-proBNP",
+      "4,820",
+      "pg/mL",
+      "<300",
+      "H"
+     ],
+     [
+      "Troponin I",
+      "22",
+      "ng/L",
+      "<16",
+      "H"
+     ],
+     [
+      "Haemoglobin",
+      "112",
+      "g/L",
+      "115–165",
+      "L"
+     ],
+     [
+      "TSH",
+      "3.1",
+      "mIU/L",
+      "0.4–4.0",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Sodium",
+      "134",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "Potassium",
+      "4.4",
+      "mmol/L",
+      "3.5–5.2",
+      ""
+     ],
+     [
+      "Creatinine",
+      "124",
+      "µmol/L",
+      "45–90",
+      "H"
+     ],
+     [
+      "eGFR",
+      "41",
+      "mL/min",
+      ">60",
+      "L"
+     ],
+     [
+      "Albumin",
+      "36",
+      "g/L",
+      "35–50",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "Heart failure",
+  "wrong": [
+   "Pulmonary embolism",
+   "Chronic obstructive pulmonary disease",
+   "Anaemia alone",
+   "Chronic kidney disease alone",
+   "Pneumonia"
+  ],
+  "hints": [
+   [
+    "One number is sixteen times the cutoff, and it is made by stretched heart muscle.",
+    [
+     "NT-proBNP"
+    ]
+   ],
+   [
+    "The slightly raised troponin and creatinine are passengers, not the driver.",
+    [
+     "Troponin I",
+     "Creatinine"
+    ]
+   ]
+  ],
+  "key": [
+   "NT-proBNP",
+   "Sodium",
+   "Creatinine"
+  ],
+  "why": "An NT-proBNP of 4,820 with orthopnoea, oedema and atrial fibrillation: heart failure. A NORMAL level would make it very unlikely, which is the test’s real strength. Age and kidney disease raise it, obesity lowers it.",
+  "pearl": "Low sodium in heart failure is a marker of severity, not usually a reason to give salt. It reflects neurohormonal activation and predicts a worse outcome.",
+  "theme": "Valentine’s Day"
+ },
+ {
+  "date": "2027-02-15",
+  "number": 113,
+  "difficulty": "Easy",
+  "patient": "Tomas, 6, male (paediatric ranges)",
+  "story": "Three weeks of tiredness and leg pains, bruising on his shins, and a fever that keeps coming back.",
+  "panels": [
+   {
+    "name": "Full blood count",
+    "rows": [
+     [
+      "Haemoglobin",
+      "74",
+      "g/L",
+      "110–145",
+      "L"
+     ],
+     [
+      "Platelets",
+      "28",
+      "×10⁹/L",
+      "150–400",
+      "L"
+     ],
+     [
+      "White cells",
+      "42.6",
+      "×10⁹/L",
+      "5.0–15.0",
+      "H"
+     ],
+     [
+      "Neutrophils",
+      "0.6",
+      "×10⁹/L",
+      "1.5–8.0",
+      "L"
+     ],
+     [
+      "Blood film",
+      "Blasts 68%",
+      "",
+      "No blasts",
+      "!"
+     ]
+    ]
+   },
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "LDH",
+      "1,420",
+      "U/L",
+      "<250",
+      "H"
+     ],
+     [
+      "Urate",
+      "0.52",
+      "mmol/L",
+      "0.12–0.34",
+      "H"
+     ],
+     [
+      "Potassium",
+      "4.6",
+      "mmol/L",
+      "3.5–5.2",
+      ""
+     ],
+     [
+      "Creatinine",
+      "38",
+      "µmol/L",
+      "20–50",
+      ""
+     ],
+     [
+      "CRP",
+      "42",
+      "mg/L",
+      "<5",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Acute lymphoblastic leukaemia",
+  "wrong": [
+   "Aplastic anaemia",
+   "Immune thrombocytopenia",
+   "Infectious mononucleosis",
+   "Juvenile idiopathic arthritis",
+   "Parvovirus infection"
+  ],
+  "hints": [
+   [
+    "The white count is high but the useful white cells are almost gone.",
+    [
+     "White cells",
+     "Neutrophils"
+    ]
+   ],
+   [
+    "The film names it.",
+    [
+     "Blood film"
+    ]
+   ]
+  ],
+  "key": [
+   "Haemoglobin",
+   "Platelets",
+   "Neutrophils",
+   "Blood film"
+  ],
+  "why": "Anaemia, thrombocytopenia and neutropenia with a high white count made of blasts: the marrow has been taken over. Bone pain, bruising and recurrent fever in a child is the classic presentation, and ALL is the commonest childhood cancer.",
+  "pearl": "A high total white count with a LOW neutrophil count is a red flag. The number on the top line can look reassuring while the child has no working immune system at all.",
+  "theme": "International Childhood Cancer Day"
+ },
+ {
+  "date": "2027-02-16",
+  "number": 114,
+  "difficulty": "Easy",
+  "patient": "Bruno, 54, male",
+  "story": "Woke at 3am with an agonising, red, swollen big toe. He cannot bear the sheet touching it. He has had two similar attacks.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Urate",
+      "0.58",
+      "mmol/L",
+      "0.20–0.45",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "118",
+      "µmol/L",
+      "60–110",
+      "H"
+     ],
+     [
+      "eGFR",
+      "58",
+      "mL/min",
+      ">60",
+      "L"
+     ],
+     [
+      "Glucose",
+      "6.4",
+      "mmol/L",
+      "3.0–7.8",
+      ""
+     ],
+     [
+      "Triglycerides",
+      "3.4",
+      "mmol/L",
+      "<2.0",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Inflammation and joint",
+    "rows": [
+     [
+      "CRP",
+      "68",
+      "mg/L",
+      "<5",
+      "H"
+     ],
+     [
+      "White cells",
+      "13.2",
+      "×10⁹/L",
+      "4.0–11.0",
+      "H"
+     ],
+     [
+      "Joint fluid white cells",
+      "28,000",
+      "/µL",
+      "<200",
+      "H"
+     ],
+     [
+      "Joint fluid crystals",
+      "Needle-shaped, negatively birefringent",
+      "",
+      "None",
+      "!"
+     ],
+     [
+      "Joint fluid Gram stain",
+      "No organisms",
+      "",
+      "No organisms",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "Gout",
+  "wrong": [
+   "Septic arthritis",
+   "Pseudogout",
+   "Reactive arthritis",
+   "Cellulitis",
+   "Rheumatoid arthritis"
+  ],
+  "hints": [
+   [
+    "The crystals have a shape and a direction.",
+    [
+     "Joint fluid crystals"
+    ]
+   ],
+   [
+    "And nothing grew on the stain.",
+    [
+     "Joint fluid Gram stain"
+    ]
+   ]
+  ],
+  "key": [
+   "Urate",
+   "Joint fluid crystals",
+   "Joint fluid Gram stain"
+  ],
+  "why": "Needle-shaped, negatively birefringent crystals in a hot first toe joint: gout. Pseudogout crystals are rhomboid and positively birefringent. The urate level can be NORMAL during an attack, so a normal level never excludes it.",
+  "pearl": "Septic arthritis and gout can look identical and can coexist. If there is any doubt, the joint is aspirated and treated as infected until the cultures are back.",
+  "theme": "Tutankhamun’s tomb opened"
+ },
+ {
+  "date": "2027-02-17",
+  "number": 115,
+  "difficulty": "Medium",
+  "patient": "Gloria, 76, female",
+  "story": "Four days of fever, a productive cough and breathlessness. She is confused today, which is new.",
+  "panels": [
+   {
+    "name": "Inflammation",
+    "rows": [
+     [
+      "White cells",
+      "19.4",
+      "×10⁹/L",
+      "4.0–11.0",
+      "H"
+     ],
+     [
+      "Neutrophils",
+      "17.1",
+      "×10⁹/L",
+      "2.0–7.5",
+      "H"
+     ],
+     [
+      "CRP",
+      "286",
+      "mg/L",
+      "<5",
+      "H"
+     ],
+     [
+      "Procalcitonin",
+      "4.8",
+      "µg/L",
+      "<0.5",
+      "H"
+     ],
+     [
+      "Lactate",
+      "3.2",
+      "mmol/L",
+      "<2.0",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Chemistry and gas",
+    "rows": [
+     [
+      "Urea",
+      "9.8",
+      "mmol/L",
+      "3.0–8.0",
+      "H"
+     ],
+     [
+      "Sodium",
+      "129",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "pO2 (room air)",
+      "54",
+      "mmHg",
+      "75–100",
+      "L"
+     ],
+     [
+      "Creatinine",
+      "102",
+      "µmol/L",
+      "45–90",
+      "H"
+     ],
+     [
+      "Albumin",
+      "28",
+      "g/L",
+      "35–50",
+      "L"
+     ]
+    ]
+   }
+  ],
+  "answer": "Community-acquired pneumonia",
+  "wrong": [
+   "Pulmonary embolism",
+   "Heart failure",
+   "COVID-19 pneumonitis",
+   "Urinary sepsis",
+   "Exacerbation of COPD"
+  ],
+  "hints": [
+   [
+    "A bacterial pattern: neutrophils, CRP and one more specific marker.",
+    [
+     "Neutrophils",
+     "Procalcitonin"
+    ]
+   ],
+   [
+    "Two of the numbers used to score severity are in this panel.",
+    [
+     "Urea",
+     "pO2 (room air)"
+    ]
+   ]
+  ],
+  "key": [
+   "White cells",
+   "CRP",
+   "Urea",
+   "pO2 (room air)"
+  ],
+  "why": "Fever, cough and hypoxia with a neutrophil leucocytosis, a CRP of 286 and a raised procalcitonin: bacterial pneumonia. Confusion and a urea above 7 are two of the five CURB-65 criteria, and the low sodium raises the question of Legionella.",
+  "pearl": "Laennec invented the stethoscope in 1816 and died of tuberculosis at 45, diagnosed by his nephew using the instrument he had made.",
+  "theme": "René Laennec’s birthday"
+ },
+ {
+  "date": "2027-02-18",
+  "number": 116,
+  "difficulty": "Medium",
+  "patient": "Leon, 47, male",
+  "story": "Jaundiced and unwell for two weeks after a heavy drinking period. His abdomen is tender and swollen.",
+  "panels": [
+   {
+    "name": "Liver",
+    "rows": [
+     [
+      "ALT",
+      "88",
+      "U/L",
+      "<40",
+      "H"
+     ],
+     [
+      "AST",
+      "248",
+      "U/L",
+      "<40",
+      "H"
+     ],
+     [
+      "ALP",
+      "186",
+      "U/L",
+      "30–110",
+      "H"
+     ],
+     [
+      "GGT",
+      "640",
+      "U/L",
+      "<50",
+      "H"
+     ],
+     [
+      "Bilirubin",
+      "142",
+      "µmol/L",
+      "<20",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Synthetic and other",
+    "rows": [
+     [
+      "INR",
+      "1.9",
+      "",
+      "0.9–1.2",
+      "H"
+     ],
+     [
+      "Albumin",
+      "26",
+      "g/L",
+      "35–50",
+      "L"
+     ],
+     [
+      "Platelets",
+      "92",
+      "×10⁹/L",
+      "150–400",
+      "L"
+     ],
+     [
+      "MCV",
+      "104",
+      "fL",
+      "80–99",
+      "H"
+     ],
+     [
+      "Urea",
+      "2.1",
+      "mmol/L",
+      "3.0–8.0",
+      "L"
+     ]
+    ]
+   }
+  ],
+  "answer": "Alcoholic hepatitis",
+  "wrong": [
+   "Viral hepatitis",
+   "Paracetamol toxicity",
+   "Gallstone obstruction",
+   "Autoimmune hepatitis",
+   "Non-alcoholic steatohepatitis"
+  ],
+  "hints": [
+   [
+    "The ratio between two enzymes is the giveaway.",
+    [
+     "ALT",
+     "AST"
+    ]
+   ],
+   [
+    "Clotting and albumin say the liver is failing, not just inflamed.",
+    [
+     "INR",
+     "Albumin"
+    ]
+   ]
+  ],
+  "key": [
+   "AST",
+   "ALT",
+   "GGT",
+   "INR"
+  ],
+  "why": "An AST:ALT ratio above 2 with a very high GGT, macrocytosis and low platelets is the alcohol pattern. The prolonged INR and low albumin show loss of synthetic function, which is what separates hepatitis from a fatty liver.",
+  "pearl": "In almost every other liver injury the ALT exceeds the AST. Alcohol reverses it, because the enzyme needs a vitamin (pyridoxine) that drinkers are often short of.",
+  "theme": "Alessandro Volta’s birthday"
+ },
+ {
+  "date": "2027-02-19",
+  "number": 117,
+  "difficulty": "Hard",
+  "patient": "Sophie, 22, female",
+  "story": "Took a large number of tablets 20 hours ago after an argument. She feels nauseated and has pain under the right ribs.",
+  "panels": [
+   {
+    "name": "Toxicology",
+    "rows": [
+     [
+      "Paracetamol level",
+      "118",
+      "mg/L",
+      "<10",
+      "H"
+     ],
+     [
+      "Salicylate",
+      "Not detected",
+      "",
+      "Not detected",
+      ""
+     ],
+     [
+      "Ethanol",
+      "Not detected",
+      "",
+      "Not detected",
+      ""
+     ],
+     [
+      "Lactate",
+      "4.6",
+      "mmol/L",
+      "<2.0",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Liver and clotting",
+    "rows": [
+     [
+      "ALT",
+      "3,240",
+      "U/L",
+      "<30",
+      "H"
+     ],
+     [
+      "INR",
+      "2.8",
+      "",
+      "0.9–1.2",
+      "H"
+     ],
+     [
+      "Bilirubin",
+      "62",
+      "µmol/L",
+      "<20",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "148",
+      "µmol/L",
+      "45–90",
+      "H"
+     ],
+     [
+      "pH",
+      "7.28",
+      "",
+      "7.35–7.45",
+      "L"
+     ]
+    ]
+   }
+  ],
+  "answer": "Paracetamol overdose",
+  "wrong": [
+   "Acute viral hepatitis",
+   "Ischaemic hepatitis",
+   "Autoimmune hepatitis",
+   "Alcoholic hepatitis",
+   "Amanita mushroom poisoning"
+  ],
+  "hints": [
+   [
+    "One level names the drug, even a day later.",
+    [
+     "Paracetamol level"
+    ]
+   ],
+   [
+    "Transaminases in the thousands, and the clotting is going.",
+    [
+     "ALT",
+     "INR"
+    ]
+   ]
+  ],
+  "key": [
+   "Paracetamol level",
+   "ALT",
+   "INR",
+   "Creatinine"
+  ],
+  "why": "An ALT in the thousands with a rising INR and a detectable paracetamol level 20 hours after ingestion. The nomogram does not apply this late or to a staggered overdose; treatment is started on history and bloods.",
+  "pearl": "Acetylcysteine is never too late. The INR and creatinine, not the ALT, decide who needs a liver unit — those are the King’s College criteria.",
+  "theme": "Copernicus’s birthday"
+ },
+ {
+  "date": "2027-02-20",
+  "number": 118,
+  "difficulty": "Hard",
+  "patient": "Daniel, 38, male",
+  "story": "Tired for a year with weight loss, dizzy on standing, and craving salty food. He has vitiligo and type 1 diabetes.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Sodium",
+      "128",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "Potassium",
+      "5.6",
+      "mmol/L",
+      "3.5–5.2",
+      "H"
+     ],
+     [
+      "Glucose",
+      "3.4",
+      "mmol/L",
+      "3.0–7.8",
+      ""
+     ],
+     [
+      "Urea",
+      "8.6",
+      "mmol/L",
+      "3.0–8.0",
+      "H"
+     ],
+     [
+      "Calcium (corrected)",
+      "2.62",
+      "mmol/L",
+      "2.10–2.60",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Hormones",
+    "rows": [
+     [
+      "Cortisol (9am)",
+      "92",
+      "nmol/L",
+      ">350",
+      "L"
+     ],
+     [
+      "ACTH",
+      "486",
+      "ng/L",
+      "10–50",
+      "H"
+     ],
+     [
+      "Cortisol (30 min post-synacthen)",
+      "118",
+      "nmol/L",
+      ">420",
+      "L"
+     ],
+     [
+      "21-hydroxylase antibody",
+      "Positive",
+      "",
+      "Negative",
+      "!"
+     ],
+     [
+      "TSH",
+      "5.8",
+      "mIU/L",
+      "0.4–4.0",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Autoimmune Addison’s disease",
+  "wrong": [
+   "Secondary adrenal insufficiency",
+   "Chronic kidney disease",
+   "SIADH",
+   "Hypothyroidism alone",
+   "Anorexia nervosa"
+  ],
+  "hints": [
+   [
+    "The gland does not respond even when it is pushed.",
+    [
+     "Cortisol (30 min post-synacthen)"
+    ]
+   ],
+   [
+    "The antibody says this is autoimmune.",
+    [
+     "21-hydroxylase antibody"
+    ]
+   ]
+  ],
+  "key": [
+   "Cortisol (9am)",
+   "ACTH",
+   "Cortisol (30 min post-synacthen)",
+   "21-hydroxylase antibody"
+  ],
+  "why": "A failed synacthen test with a very high ACTH and positive 21-hydroxylase antibodies: autoimmune primary adrenal failure. It clusters with type 1 diabetes, vitiligo and thyroid disease as part of autoimmune polyglandular syndrome.",
+  "pearl": "In secondary adrenal failure the ACTH is low and the pigmentation and potassium are normal, because aldosterone is controlled by renin rather than ACTH.",
+  "theme": "World Day of Social Justice"
+ },
+ {
+  "date": "2027-02-21",
+  "number": 119,
+  "difficulty": "Genius",
+  "patient": "Anneke, 68, female",
+  "story": "Four days into hospital after weeks of eating almost nothing. She was started on full feeds two days ago and is now weak and confused.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Phosphate",
+      "0.28",
+      "mmol/L",
+      "0.8–1.5",
+      "L"
+     ],
+     [
+      "Potassium",
+      "2.6",
+      "mmol/L",
+      "3.5–5.2",
+      "L"
+     ],
+     [
+      "Magnesium",
+      "0.42",
+      "mmol/L",
+      "0.70–1.10",
+      "L"
+     ],
+     [
+      "Sodium",
+      "136",
+      "mmol/L",
+      "135–145",
+      ""
+     ],
+     [
+      "Glucose",
+      "6.2",
+      "mmol/L",
+      "3.0–7.8",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Other",
+    "rows": [
+     [
+      "Creatine kinase",
+      "680",
+      "U/L",
+      "<150",
+      "H"
+     ],
+     [
+      "Albumin",
+      "27",
+      "g/L",
+      "35–50",
+      "L"
+     ],
+     [
+      "Thiamine",
+      "Low",
+      "",
+      "Normal",
+      "!"
+     ],
+     [
+      "Haemoglobin",
+      "102",
+      "g/L",
+      "115–165",
+      "L"
+     ],
+     [
+      "INR",
+      "1.3",
+      "",
+      "0.9–1.2",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Refeeding syndrome",
+  "wrong": [
+   "Sepsis",
+   "Hypercalcaemia",
+   "Alcohol withdrawal",
+   "Diabetic ketoacidosis",
+   "Vitamin B12 deficiency"
+  ],
+  "hints": [
+   [
+    "Three electrolytes have crashed together, two days after feeding started.",
+    [
+     "Phosphate",
+     "Potassium",
+     "Magnesium"
+    ]
+   ],
+   [
+    "One vitamin is being used up fast.",
+    [
+     "Thiamine"
+    ]
+   ]
+  ],
+  "key": [
+   "Phosphate",
+   "Potassium",
+   "Magnesium",
+   "Thiamine"
+  ],
+  "why": "Phosphate, potassium and magnesium all collapse as insulin drives them into cells when carbohydrate returns. It causes arrhythmia, respiratory failure and death, and it is entirely predictable in anyone who has eaten little for a week or more.",
+  "pearl": "Thiamine goes in BEFORE the feed, and the feed starts low and slow with daily electrolytes. Prevention is the whole management.",
+  "theme": "International Mother Language Day"
+ },
+ {
+  "date": "2027-02-22",
+  "number": 120,
+  "difficulty": "Easy",
+  "patient": "Yusuf, 34, male",
+  "story": "Three days of fever and headache, now confused and saying strange things. He had a brief seizure in the department.",
+  "panels": [
+   {
+    "name": "Cerebrospinal fluid",
+    "rows": [
+     [
+      "CSF white cells",
+      "186",
+      "/µL",
+      "<5",
+      "H"
+     ],
+     [
+      "CSF lymphocytes",
+      "92",
+      "%",
+      "—",
+      "!"
+     ],
+     [
+      "CSF protein",
+      "0.98",
+      "g/L",
+      "0.15–0.45",
+      "H"
+     ],
+     [
+      "CSF glucose ratio",
+      "0.62",
+      "",
+      "> 0.6",
+      ""
+     ],
+     [
+      "CSF red cells",
+      "240",
+      "/µL",
+      "<5",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Blood",
+    "rows": [
+     [
+      "White cells",
+      "9.8",
+      "×10⁹/L",
+      "4.0–11.0",
+      ""
+     ],
+     [
+      "CRP",
+      "38",
+      "mg/L",
+      "<5",
+      "H"
+     ],
+     [
+      "Sodium",
+      "131",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "Blood cultures",
+      "No growth",
+      "",
+      "No growth",
+      ""
+     ],
+     [
+      "HSV PCR (CSF)",
+      "Positive",
+      "",
+      "Negative",
+      "!"
+     ]
+    ]
+   }
+  ],
+  "answer": "Herpes simplex encephalitis",
+  "wrong": [
+   "Bacterial meningitis",
+   "Tuberculous meningitis",
+   "Viral meningitis",
+   "Autoimmune encephalitis",
+   "Subarachnoid haemorrhage"
+  ],
+  "hints": [
+   [
+    "The cells are lymphocytes and the glucose is normal: not bacterial.",
+    [
+     "CSF lymphocytes",
+     "CSF glucose ratio"
+    ]
+   ],
+   [
+    "Red cells in the fluid, in a temporal lobe illness, are a classic clue.",
+    [
+     "CSF red cells"
+    ]
+   ]
+  ],
+  "key": [
+   "CSF white cells",
+   "CSF lymphocytes",
+   "CSF glucose ratio",
+   "HSV PCR (CSF)"
+  ],
+  "why": "A lymphocytic CSF with raised protein, normal glucose ratio and red cells, in someone with fever, confusion and seizures: herpes encephalitis, confirmed by PCR. Bacterial meningitis gives neutrophils and a low glucose ratio.",
+  "pearl": "Aciclovir is started on suspicion, before the PCR returns. Delay is the main determinant of outcome, and an early PCR can be falsely negative.",
+  "theme": "World Encephalitis Day"
+ },
+ {
+  "date": "2027-02-23",
+  "number": 121,
+  "difficulty": "Easy",
+  "patient": "Elsie, 84, female",
+  "story": "Four days of vomiting and diarrhoea, now drowsy and passing almost no urine.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Urea",
+      "24.6",
+      "mmol/L",
+      "3.0–8.0",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "212",
+      "µmol/L",
+      "45–90",
+      "H"
+     ],
+     [
+      "Urea:creatinine ratio",
+      "116",
+      "",
+      "<80",
+      "H"
+     ],
+     [
+      "Sodium",
+      "148",
+      "mmol/L",
+      "135–145",
+      "H"
+     ],
+     [
+      "Potassium",
+      "3.2",
+      "mmol/L",
+      "3.5–5.2",
+      "L"
+     ]
+    ]
+   },
+   {
+    "name": "Urine",
+    "rows": [
+     [
+      "Urine sodium",
+      "12",
+      "mmol/L",
+      "Variable",
+      "!"
+     ],
+     [
+      "Fractional excretion of sodium",
+      "0.4",
+      "%",
+      "—",
+      "!"
+     ],
+     [
+      "Urine osmolality",
+      "640",
+      "mOsm/kg",
+      "Variable",
+      "!"
+     ],
+     [
+      "Urine protein",
+      "Negative",
+      "",
+      "Negative",
+      ""
+     ],
+     [
+      "Urine casts",
+      "Hyaline",
+      "",
+      "None",
+      "!"
+     ]
+    ]
+   }
+  ],
+  "answer": "Pre-renal acute kidney injury",
+  "wrong": [
+   "Acute tubular necrosis",
+   "Acute interstitial nephritis",
+   "Obstructive uropathy",
+   "Glomerulonephritis",
+   "Chronic kidney disease"
+  ],
+  "hints": [
+   [
+    "The kidney is clinging to sodium and water.",
+    [
+     "Urine sodium",
+     "Urine osmolality"
+    ]
+   ],
+   [
+    "The ratio between two waste products is out of step.",
+    [
+     "Urea:creatinine ratio"
+    ]
+   ]
+  ],
+  "key": [
+   "Urea:creatinine ratio",
+   "Urine sodium",
+   "Fractional excretion of sodium",
+   "Urine osmolality"
+  ],
+  "why": "A high urea:creatinine ratio with a urine sodium under 20 and a fractional excretion under 1%: the kidney is working hard and simply has no blood reaching it. In acute tubular necrosis the tubules are damaged, so they waste sodium instead.",
+  "pearl": "Fluids fix pre-renal failure and do nothing for obstruction. A bladder scan takes a minute and is the cheapest thing in the entire work-up.",
+  "theme": "First mass polio vaccination, 1954"
+ },
+ {
+  "date": "2027-02-24",
+  "number": 122,
+  "difficulty": "Medium",
+  "patient": "Carlos, 45, male",
+  "story": "Severe pain through to the back since a heavy meal and a big night. He is vomiting and cannot get comfortable.",
+  "panels": [
+   {
+    "name": "Pancreas",
+    "rows": [
+     [
+      "Lipase",
+      "2,840",
+      "U/L",
+      "<60",
+      "H"
+     ],
+     [
+      "Amylase",
+      "980",
+      "U/L",
+      "<110",
+      "H"
+     ],
+     [
+      "Calcium (corrected)",
+      "1.92",
+      "mmol/L",
+      "2.10–2.60",
+      "L"
+     ],
+     [
+      "Triglycerides",
+      "18.4",
+      "mmol/L",
+      "<2.0",
+      "H"
+     ],
+     [
+      "Glucose",
+      "13.2",
+      "mmol/L",
+      "3.0–7.8",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Other",
+    "rows": [
+     [
+      "CRP",
+      "248",
+      "mg/L",
+      "<5",
+      "H"
+     ],
+     [
+      "White cells",
+      "18.6",
+      "×10⁹/L",
+      "4.0–11.0",
+      "H"
+     ],
+     [
+      "ALT",
+      "42",
+      "U/L",
+      "<40",
+      "H"
+     ],
+     [
+      "Urea",
+      "9.4",
+      "mmol/L",
+      "3.0–8.0",
+      "H"
+     ],
+     [
+      "LDH",
+      "412",
+      "U/L",
+      "<250",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Acute pancreatitis",
+  "wrong": [
+   "Perforated peptic ulcer",
+   "Gallstone obstruction without pancreatitis",
+   "Mesenteric ischaemia",
+   "Diabetic ketoacidosis",
+   "Ruptured aortic aneurysm"
+  ],
+  "hints": [
+   [
+    "One enzyme is nearly fifty times the top of normal.",
+    [
+     "Lipase"
+    ]
+   ],
+   [
+    "And a fat in the blood is high enough to be the cause.",
+    [
+     "Triglycerides"
+    ]
+   ]
+  ],
+  "key": [
+   "Lipase",
+   "Triglycerides",
+   "Calcium (corrected)",
+   "CRP"
+  ],
+  "why": "A lipase above three times the upper limit with typical pain makes the diagnosis without imaging. Triglycerides over 11 are a recognised cause, and the low calcium reflects fat necrosis mopping it up — a severity marker.",
+  "pearl": "Lipase stays up longer and is more specific than amylase. A normal amylase does not exclude pancreatitis, particularly in alcohol-related or hypertriglyceridaemic disease.",
+  "theme": "Steve Jobs’s birthday"
+ },
+ {
+  "date": "2027-02-25",
+  "number": 123,
+  "difficulty": "Medium",
+  "patient": "Patricia, 69, female",
+  "story": "Three weeks of thirst, constipation, confusion and bone pain. She has a 40 pack-year smoking history and has lost weight.",
+  "panels": [
+   {
+    "name": "Bone chemistry",
+    "rows": [
+     [
+      "Calcium (corrected)",
+      "3.42",
+      "mmol/L",
+      "2.10–2.60",
+      "H"
+     ],
+     [
+      "PTH",
+      "0.8",
+      "pmol/L",
+      "1.6–6.9",
+      "L"
+     ],
+     [
+      "PTH-related peptide",
+      "12.4",
+      "pmol/L",
+      "<1.8",
+      "H"
+     ],
+     [
+      "Phosphate",
+      "1.42",
+      "mmol/L",
+      "0.8–1.5",
+      ""
+     ],
+     [
+      "ALP",
+      "268",
+      "U/L",
+      "30–110",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Other",
+    "rows": [
+     [
+      "Albumin",
+      "30",
+      "g/L",
+      "35–50",
+      "L"
+     ],
+     [
+      "Creatinine",
+      "148",
+      "µmol/L",
+      "45–90",
+      "H"
+     ],
+     [
+      "Sodium",
+      "142",
+      "mmol/L",
+      "135–145",
+      ""
+     ],
+     [
+      "Myeloma screen",
+      "Negative",
+      "",
+      "Negative",
+      ""
+     ],
+     [
+      "Vitamin D",
+      "54",
+      "nmol/L",
+      ">50",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "Hypercalcaemia of malignancy",
+  "wrong": [
+   "Primary hyperparathyroidism",
+   "Multiple myeloma",
+   "Sarcoidosis",
+   "Vitamin D toxicity",
+   "Milk-alkali syndrome"
+  ],
+  "hints": [
+   [
+    "The calcium is very high and the parathyroid has correctly switched off.",
+    [
+     "Calcium (corrected)",
+     "PTH"
+    ]
+   ],
+   [
+    "Something else is impersonating the hormone.",
+    [
+     "PTH-related peptide"
+    ]
+   ]
+  ],
+  "key": [
+   "Calcium (corrected)",
+   "PTH",
+   "PTH-related peptide"
+  ],
+  "why": "A calcium of 3.42 with a SUPPRESSED PTH and a raised PTH-related peptide: a tumour is producing a hormone mimic, most often a squamous lung cancer. A high calcium with a high PTH would be hyperparathyroidism instead.",
+  "pearl": "Calcium above 3.0 with symptoms is an emergency: fluids first, then a bisphosphonate, which takes two to four days to work. Treat the cancer, or the calcium comes straight back.",
+  "theme": "National Tooth Fairy Day"
+ },
+ {
+  "date": "2027-02-26",
+  "number": 124,
+  "difficulty": "Hard",
+  "patient": "Nikolai, 36, male",
+  "story": "Three weeks of swollen legs and frothy urine, and his face is puffy in the mornings.",
+  "panels": [
+   {
+    "name": "Urine",
+    "rows": [
+     [
+      "Urine protein:creatinine ratio",
+      "840",
+      "mg/mmol",
+      "<30",
+      "H"
+     ],
+     [
+      "Urine protein (24 h)",
+      "9.2",
+      "g/day",
+      "<0.15",
+      "H"
+     ],
+     [
+      "Urine red cells",
+      "3",
+      "/µL",
+      "<10",
+      ""
+     ],
+     [
+      "Urine casts",
+      "Fatty casts",
+      "",
+      "None",
+      "!"
+     ],
+     [
+      "Urine sodium",
+      "8",
+      "mmol/L",
+      "Variable",
+      "!"
+     ]
+    ]
+   },
+   {
+    "name": "Blood",
+    "rows": [
+     [
+      "Albumin",
+      "18",
+      "g/L",
+      "35–50",
+      "L"
+     ],
+     [
+      "Cholesterol",
+      "11.4",
+      "mmol/L",
+      "<5.5",
+      "H"
+     ],
+     [
+      "Creatinine",
+      "96",
+      "µmol/L",
+      "60–110",
+      ""
+     ],
+     [
+      "Sodium",
+      "136",
+      "mmol/L",
+      "135–145",
+      ""
+     ],
+     [
+      "D-dimer",
+      "1.8",
+      "mg/L",
+      "<0.5",
+      "H"
+     ]
+    ]
+   }
+  ],
+  "answer": "Nephrotic syndrome",
+  "wrong": [
+   "Nephritic syndrome",
+   "Heart failure",
+   "Liver cirrhosis",
+   "Protein-losing enteropathy",
+   "Lymphoedema"
+  ],
+  "hints": [
+   [
+    "Protein is pouring out and the blood level has collapsed.",
+    [
+     "Urine protein (24 h)",
+     "Albumin"
+    ]
+   ],
+   [
+    "The liver compensates by making something else in bulk.",
+    [
+     "Cholesterol"
+    ]
+   ]
+  ],
+  "key": [
+   "Urine protein (24 h)",
+   "Albumin",
+   "Cholesterol"
+  ],
+  "why": "Proteinuria above 3.5 g a day, albumin of 18 and a high cholesterol: the nephrotic triad, with oedema. Few red cells and no red cell casts separate it from a nephritic picture, where the glomeruli bleed.",
+  "pearl": "Nephrotic syndrome is a clotting disorder too: losing antithrombin in the urine raises the risk of renal vein thrombosis and pulmonary embolism.",
+  "theme": "Victor Hugo’s birthday"
+ },
+ {
+  "date": "2027-02-27",
+  "number": 125,
+  "difficulty": "Hard",
+  "patient": "Tilly, 23, female",
+  "story": "Two years of tremor, clumsiness and mood swings put down to stress. Her liver tests were abnormal at a routine check.",
+  "panels": [
+   {
+    "name": "Liver and copper",
+    "rows": [
+     [
+      "ALT",
+      "168",
+      "U/L",
+      "<30",
+      "H"
+     ],
+     [
+      "Caeruloplasmin",
+      "0.08",
+      "g/L",
+      "0.20–0.60",
+      "L"
+     ],
+     [
+      "Serum copper",
+      "6.2",
+      "µmol/L",
+      "11–22",
+      "L"
+     ],
+     [
+      "Urine copper (24 h)",
+      "4.8",
+      "µmol/day",
+      "<0.6",
+      "H"
+     ],
+     [
+      "Bilirubin",
+      "38",
+      "µmol/L",
+      "<20",
+      "H"
+     ]
+    ]
+   },
+   {
+    "name": "Other",
+    "rows": [
+     [
+      "Haemoglobin",
+      "102",
+      "g/L",
+      "115–165",
+      "L"
+     ],
+     [
+      "Reticulocytes",
+      "High",
+      "",
+      "Normal",
+      "!"
+     ],
+     [
+      "Platelets",
+      "88",
+      "×10⁹/L",
+      "150–400",
+      "L"
+     ],
+     [
+      "INR",
+      "1.5",
+      "",
+      "0.9–1.2",
+      "H"
+     ],
+     [
+      "ALP:bilirubin ratio",
+      "Low",
+      "",
+      "—",
+      "!"
+     ]
+    ]
+   }
+  ],
+  "answer": "Wilson’s disease",
+  "wrong": [
+   "Autoimmune hepatitis",
+   "Alcoholic liver disease",
+   "Haemochromatosis",
+   "Primary biliary cholangitis",
+   "Viral hepatitis"
+  ],
+  "hints": [
+   [
+    "The carrier protein is low, and so is the blood level — but the urine is full of it.",
+    [
+     "Caeruloplasmin",
+     "Urine copper (24 h)"
+    ]
+   ],
+   [
+    "Liver plus brain plus haemolysis in a young person.",
+    [
+     "ALT",
+     "Reticulocytes"
+    ]
+   ]
+  ],
+  "key": [
+   "Caeruloplasmin",
+   "Urine copper (24 h)",
+   "ALT"
+  ],
+  "why": "A low caeruloplasmin with a high 24-hour urine copper in a young person with liver disease and neuropsychiatric symptoms: Wilson’s disease. The combination of haemolysis, a low ALP relative to bilirubin and liver failure is near-specific.",
+  "pearl": "Any young person with unexplained liver disease, a movement disorder or a psychiatric presentation deserves a caeruloplasmin. It is treatable, and missed Wilson’s is fatal.",
+  "theme": "World Anosmia Day"
+ },
+ {
+  "date": "2027-02-28",
+  "number": 126,
+  "difficulty": "Genius",
+  "patient": "Fiona, 28, female",
+  "story": "Four days of severe abdominal pain with vomiting and constipation. Nothing on imaging. She is anxious, weak, and her urine darkened on the windowsill.",
+  "panels": [
+   {
+    "name": "Chemistry",
+    "rows": [
+     [
+      "Sodium",
+      "119",
+      "mmol/L",
+      "135–145",
+      "L"
+     ],
+     [
+      "Potassium",
+      "3.4",
+      "mmol/L",
+      "3.5–5.2",
+      "L"
+     ],
+     [
+      "Magnesium",
+      "0.58",
+      "mmol/L",
+      "0.70–1.10",
+      "L"
+     ],
+     [
+      "Creatinine",
+      "62",
+      "µmol/L",
+      "45–90",
+      ""
+     ],
+     [
+      "White cells",
+      "8.4",
+      "×10⁹/L",
+      "4.0–11.0",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Urine",
+    "rows": [
+     [
+      "Urine porphobilinogen",
+      "84",
+      "µmol/L",
+      "<8",
+      "H"
+     ],
+     [
+      "Urine delta-aminolaevulinic acid",
+      "62",
+      "µmol/L",
+      "<35",
+      "H"
+     ],
+     [
+      "Urine colour on standing",
+      "Darkens",
+      "",
+      "No change",
+      "!"
+     ],
+     [
+      "Urine dipstick",
+      "Negative",
+      "",
+      "Negative",
+      ""
+     ],
+     [
+      "Serum lead",
+      "Normal",
+      "",
+      "Normal",
+      ""
+     ]
+    ]
+   }
+  ],
+  "answer": "Acute intermittent porphyria",
+  "wrong": [
+   "Lead poisoning",
+   "Guillain-Barré syndrome",
+   "SIADH",
+   "Bowel obstruction",
+   "Somatic symptom disorder"
+  ],
+  "hints": [
+   [
+    "Severe pain with a normal scan and a normal white count.",
+    [
+     "White cells"
+    ]
+   ],
+   [
+    "Two urine precursors are far too high.",
+    [
+     "Urine porphobilinogen",
+     "Urine delta-aminolaevulinic acid"
+    ]
+   ]
+  ],
+  "key": [
+   "Sodium",
+   "Urine porphobilinogen",
+   "Urine delta-aminolaevulinic acid"
+  ],
+  "why": "Severe unexplained abdominal pain with hyponatraemia, neuropsychiatric symptoms and a urine that darkens on standing, with a raised porphobilinogen. Attacks are triggered by many common drugs, alcohol, fasting and the menstrual cycle.",
+  "pearl": "People with porphyria have often been through repeated negative scans and been labelled as anxious. Send a urine porphobilinogen DURING the attack: between attacks it can be normal.",
+  "theme": "Rare Disease Day"
+ }
+]
