@@ -825,6 +825,13 @@
 "label": "Condition",
 "title": "Coeliac Disease"
 },
+"coeliac-disease": {
+"url": "/coeliac-disease/",
+"key": "5e5e16839767",
+"v": "51c1dd22",
+"label": "Condition",
+"title": "Coeliac disease"
+},
 "coeliac-disease-quiz": {
 "url": "/coeliac-disease-quiz/",
 "key": "6bbc21bb802e",
@@ -2092,6 +2099,13 @@
 "label": "Condition",
 "title": "Head Lice"
 },
+"heart-attack": {
+"url": "/heart-attack/",
+"key": "db558e3806d0",
+"v": "3b5d32d6",
+"label": "Condition",
+"title": "Heart attack"
+},
 "heart-attack-quiz": {
 "url": "/heart-attack-quiz/",
 "key": "d3e680a9a1ab",
@@ -2287,6 +2301,13 @@
 "v": "16116c85",
 "label": "Condition",
 "title": "Hypertrophic cardiomyopathy"
+},
+"hypothyroidism": {
+"url": "/hypothyroidism/",
+"key": "598597d27354",
+"v": "83e749be",
+"label": "Condition",
+"title": "Underactive thyroid"
 },
 "hypothyroidism-quiz": {
 "url": "/hypothyroidism-quiz/",
@@ -3799,6 +3820,13 @@
 "v": "c1407dfc",
 "label": "Practice quiz",
 "title": "MRI"
+},
+"multiple-sclerosis": {
+"url": "/multiple-sclerosis/",
+"key": "497f1f262040",
+"v": "05170a9d",
+"label": "Condition",
+"title": "Multiple sclerosis"
 },
 "multiple-sclerosis-quiz": {
 "url": "/multiple-sclerosis-quiz/",
@@ -5675,6 +5703,13 @@
 "v": "a9c6716f",
 "label": "Condition",
 "title": "Stress incontinence"
+},
+"stroke": {
+"url": "/stroke/",
+"key": "3d1cfd1374a4",
+"v": "8f35b5bc",
+"label": "Condition",
+"title": "Stroke"
 },
 "stroke-quiz": {
 "url": "/stroke-quiz/",
