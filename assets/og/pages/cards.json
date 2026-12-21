@@ -1191,8 +1191,8 @@
 },
 "deep-dives": {
 "url": "/deep-dives/",
-"key": "2c460ddbfeaf",
-"v": "3de2026b",
+"key": "e5e657160edc",
+"v": "cf1f8741",
 "label": "Deep dives for clinicians",
 "title": "Evidence-dense topic reviews"
 },
@@ -1349,6 +1349,13 @@
 "v": "f7492053",
 "label": "Deep dive for clinicians · #9",
 "title": "Type 2 diabetes"
+},
+"deep-dives-wilson-disease": {
+"url": "/deep-dives/wilson-disease/",
+"key": "bebd3b09e42b",
+"v": "8c00f7f6",
+"label": "Deep dive for clinicians · #23",
+"title": "Wilson's disease: deep dive"
 },
 "deep-vein-thrombosis": {
 "url": "/deep-vein-thrombosis/",

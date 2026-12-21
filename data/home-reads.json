@@ -1,13 +1,13 @@
 {
  "deep": {
-  "href": "/deep-dives/mast-cell-disorders/",
-  "title": "Mast cell disorders",
-  "text": "MCAS vs mastocytosis: KIT, tryptase rules and what the trials show."
+  "href": "/deep-dives/wilson-disease/",
+  "title": "Wilson's disease",
+  "text": "ATP7B, the Leipzig score, chelation vs zinc, and prime editing in patients."
  },
  "guide": {
-  "href": "/coeliac-disease/",
-  "title": "Coeliac disease",
-  "text": "Why you must not go gluten-free before testing, the symptoms that are not gut symptoms, how…"
+  "href": "/cholera/",
+  "title": "Cholera",
+  "text": "Cholera causes sudden, painless, watery diarrhoea that can empty the body of fluid in hours."
  },
  "zebra": {
   "href": "/rare-conditions/?q=Achromatopsia",
@@ -16,7 +16,7 @@
  },
  "research": {
   "href": "/research/",
-  "title": "Exercise may lower the chance of an MS relapse",
+  "title": "Tamiflu didn't save lives in intensive care for severe flu",
   "text": "Plus 3 more studies and the trials to watch."
  },
  "dose": {
