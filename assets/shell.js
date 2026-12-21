@@ -1813,8 +1813,21 @@
       if (NORMIE) return "";
       var a = MONTH_ARC[new Date().getMonth()]; if (!a) return "";
       // 21 Dec 2026 (owner): on the full-moon day (player's local date) the banner points to Lunicorn instead.
-      if (window.MW_FULLMOON && MW_FULLMOON(new Date()))
-        return '<a class="mt-arc" href="/lunicorn/"><b>\ud83e\udd84 Lunicorn: full moon today</b> <span>Ziggy\u2019s rainbow game, today only. Back to ' + a.t.replace(/^\S+\s/, "") + ' tomorrow.</span></a>';
+      if (window.MW_FULLMOON && MW_FULLMOON(new Date())) {
+        // 22 Dec 2026 (owner): match the game's own heading (same rules as lunicorn/lunicorn.js mode()).
+        var now = new Date(), ld = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+        var SUPER = ["2026-11-25", "2026-12-24", "2027-01-22", "2028-02-11", "2028-03-11", "2029-03-01", "2029-04-28", "2030-04-18", "2030-05-17", "2030-06-16"];
+        var near = function (L) { return L.some(function (e) { return Math.abs(Date.parse(e) - now.getTime()) < 1.5 * 864e5 && new Date(Date.parse(e)).toDateString() === now.toDateString(); }); };
+        var ECL = ["2028-12-31T16:52Z", "2029-06-26T03:22Z", "2029-12-20T22:42Z", "2032-04-25T15:13Z", "2032-10-18T19:02Z", "2033-04-14T19:13Z", "2033-10-08T10:55Z"];
+        var PART = ["2027-02-20T23:13Z", "2027-07-18T16:03Z", "2027-08-17T07:14Z", "2028-01-12T04:13Z", "2028-07-06T18:20Z"];
+        var blueMo = false; for (var dd = 1; dd < now.getDate() - 1; dd++) if (MW_FULLMOON(new Date(now.getFullYear(), now.getMonth(), dd, 12))) blueMo = true; // an earlier full moon this month
+        var lab = "\ud83e\udd84 Lunicorn: full moon today", si = SUPER.indexOf(ld);
+        if (near(ECL)) lab = "\ud83d\udd34 Blood Moon Lunicorn today";
+        else if (blueMo) lab = "\ud83d\udd35 Blue Moon Lunicorn today";
+        else if (near(PART)) lab = "\ud83c\udf12 Eclipse Lunicorn today";
+        else if (si >= 0) lab = "\ud83c\udf15 Supermoon Lunicorn: Ziggy goes " + (si % 2 ? "red" : "blue");
+        return '<a class="mt-arc" href="/lunicorn/"><b>' + lab + '</b> <span>Ziggy\u2019s full-moon game, today only. Back to ' + (MONTH_ARC[new Date(now.getTime() + 864e5).getMonth()] || a).t.replace(/^\S+\s/, "") + ' tomorrow.</span></a>';
+      }
       return '<a class="mt-arc" href="' + a.href + '"><b>' + a.t + '</b> <span>' + a.d + '</span></a>';
     }
     function playLeft() { var all = runGames(); return all.filter(function (g) { var r = readStats(g); return !(r && r.done); }); }
