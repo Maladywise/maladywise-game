@@ -372,18 +372,44 @@
   // after Dxtective and Wordemic. Sydney weekday, JS getDay (0 = Sun).
   // Sun Anatomegaly Full Body; Mon Arrhythmix; Tue Glimpsathon; Wed none (Super Zebritis retired, owner 16 Dec 2026); Thu Super Comorbix;
   // Fri none (Long Friday retired, owner 16 Dec 2026); Sat Long Linkase.
+  // 22 Dec 2026 (owner): the game of the day is now whatever is actually special today -- a Super
+  // Thursday, an Einstein day -- rather than a fixed weekday table. If two are special, the quieter
+  // one takes the slot, because that is where the slot does the most good. If nothing is special,
+  // the old weekday table still applies, and if that day is blank we rotate through the games that
+  // never otherwise get near the top, so every game gets its turn.
   var DAYGAME = ["labelosis", "arrhythmix", "glimpsis", "", "comorbix", "", "linkase"];
-  function dayGameId() { var t = sydToday(); return DAYGAME[new Date(dayNum(t) * 864e5).getUTCDay()] || ""; }
+  function specialToday(g, t) {
+    var sp = g.special;
+    if (sp && typeof sp.dow === "number" && sp.dow === new Date(dayNum(t) * 864e5).getUTCDay() && !(sp.from && t < sp.from)) return true;
+    var E = (window.MW_EINSTEIN || {})[g.id];
+    return !!(E && E.indexOf(t) >= 0);
+  }
+  function dayGameId() {
+    var t = sydToday(), G = window.MW_GAMES || [], C = ((window.MW_POPULAR || {}).counts) || {};
+    // Dxtective, Wordemic and Zebritis hold 1-3 already, so they can never be the game of the day:
+    // the run dedupes, and handing them the slot would simply collapse it to three games.
+    var TOP3 = { dx: 1, wordemic: 1, zebritis: 1 };
+    var sp = G.filter(function (g) { return !g.archived && !TOP3[g.id] && openToday(g) && specialToday(g, t); });
+    if (sp.length) {
+      sp.sort(function (a, b) { return (C[a.id] || 0) - (C[b.id] || 0) || a.id.localeCompare(b.id); });
+      return sp[0].id;
+    }
+    var fixed = DAYGAME[new Date(dayNum(t) * 864e5).getUTCDay()];
+    if (fixed) return fixed;
+    var tail = (window.MW_ORDER || []).slice(6); // the back half, which otherwise rarely gets reached
+    return tail.length ? tail[dayNum(t) % tail.length] : "";
+  }
   window.MW_dayGameId = dayGameId;
+  window.MW_specialToday = specialToday; // exposed for testing the game-of-the-day pick
   // Today's run (4 Dec 2026): one fixed order (MW_ORDER in games.js). Home shows the first 3; Next walks the rest.
   // 5 Dec 2026 (owner): Dxtective, Wordemic, then the game of the day; topped up from MW_ORDER if one isn't open.
   // The whole day's run, in play order: Dxtective, Wordemic, the game of the day, then the rest of MW_ORDER.
   var LAB_G = { sudokrine: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
-    // 14 Dec 2026 (owner): the game of the day sits 4th, after Dxtective, Wordemic and Wordemic Long,
-    // so the run plays in the same order the tiles are shown.
-    ["dx", "wordemic", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
+    // 22 Dec 2026 (owner): Dxtective, Wordemic, Zebritis, then the game of the day, then the rest of
+    // MW_ORDER (which is ranked by how commonly each game is played).
+    ["dx", "wordemic", "zebritis", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
       var g = by(id); if (g && openToday(g) && out.indexOf(g) < 0) out.push(g);
     });
     return out;

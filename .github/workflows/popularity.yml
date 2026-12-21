@@ -1,0 +1,36 @@
+name: Game popularity
+# Refreshes assets/popular.json and the MW_POPULAR block in assets/games.js, which decide the
+# home page run order below the fixed three. Daily is plenty: a 28-day window moves slowly.
+# The sandbox can't reach the presence service; GitHub can.
+on:
+  schedule:
+    - cron: "41 16 * * *"   # 3:41am AEDT
+    - cron: "41 19 * * *"   # 6:41am AEDT (backup; GitHub skips or delays scheduled runs)
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Window in days (default 28)"
+        required: false
+        default: "28"
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh popularity
+        env:
+          MW_POP_DAYS: ${{ github.event.inputs.days || '28' }}
+        run: python3 _scripts/popularity.py
+      - name: Commit
+        run: |
+          git config user.name "Maladywise"
+          git config user.email "maladywise@gmail.com"
+          git add assets/popular.json assets/games.js
+          git diff --cached --quiet && exit 0
+          git commit -m "Popularity: refresh the run order"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

@@ -375,7 +375,51 @@ window.MW_XGAMES = [
   // people actually finish now come early, the long ones sit in the middle, and the run ends on
   // Toxiquest, which 48% finish. Wordemic Long moved off third for the same reason: a long word
   // game straight after a word game, finished by 30%, right where momentum should be building.
-  window.MW_ORDER = ["dx", "wordemic", "glimpsis", "opacitis", "zebritis", "labelosis", "panelysis", "arrhythmix", "grandrounds", "comorbix", "triviosis", "linkase", "gridectomy", "wordemic-long", "morphemia", "toxiquest"];
+  // 22 Dec 2026 (owner): the run order is no longer hand-written. Dxtective, Wordemic and Zebritis
+  // are fixed 1-2-3; the game of the day takes 4th (shell.js picks it); the rest are ranked by how
+  // commonly they are played. MW_POPULAR below is refreshed nightly by _scripts/popularity.py from
+  // the presence service, so the order follows real use without anyone maintaining a list.
+  //
+  // Counts are normalised per active day, so a game that launched mid-window (Toxiquest, 1 Dec) is
+  // not punished for having existed for less of it. A game with no data yet is NOT sent to the back:
+  // it would never collect any. Those sit straight after the fixed three, newest first, until they
+  // have numbers of their own.
+  /* POPULAR:BEGIN - generated, do not edit by hand */
+  window.MW_POPULAR = { "window_days": 28, "metric": "finishes", "generated": "2026-12-22", "counts": { "dx": 1007, "wordemic": 645, "zebritis": 546, "glimpsis": 537, "opacitis": 521, "labelosis": 481, "panelysis": 398, "comorbix": 366, "arrhythmix": 363, "linkase": 344, "gridectomy": 244, "triviosis": 235, "toxiquest": 158, "morphemia": 110, "wordemic-long": 82 } };
+  /* POPULAR:END */
+  var FIXED = ["dx", "wordemic", "zebritis"];                      // always 1, 2, 3
+  var FALLBACK = ["dx", "wordemic", "zebritis", "glimpsis", "opacitis", "labelosis", "panelysis", "arrhythmix",
+                  "grandrounds", "comorbix", "linkase", "gridectomy", "triviosis", "wordemic-long", "morphemia", "toxiquest"];
+  window.MW_ORDER = (function () {
+    try {
+      var P = window.MW_POPULAR || {}, C = P.counts || {}, W = P.window_days || 28;
+      if (!Object.keys(C).length) return FALLBACK.slice();
+      var today = new Date().toISOString().slice(0, 10), ids = {}, rest = [], fresh = [];
+      MW_GAMES.forEach(function (g) { ids[g.id] = g; });
+      // rate = plays per day the game was actually open during the window
+      function rate(g) {
+        var n = C[g.id];
+        if (typeof n !== "number") return null;
+        var live = W;
+        if (g.from) {
+          var d = Math.round((Date.parse(today) - Date.parse(g.from)) / 864e5) + 1;
+          if (d > 0 && d < W) live = d;
+        }
+        return n / Math.max(1, live);
+      }
+      MW_GAMES.forEach(function (g) {
+        if (FIXED.indexOf(g.id) >= 0 || g.archived) return;
+        var r = rate(g);
+        if (r === null) fresh.push(g); else rest.push({ g: g, r: r });
+      });
+      rest.sort(function (a, b) { return b.r - a.r || a.g.id.localeCompare(b.g.id); });
+      fresh.sort(function (a, b) { return String(b.from || "").localeCompare(String(a.from || "")); });
+      var out = FIXED.concat(fresh.map(function (g) { return g.id; }), rest.map(function (x) { return x.g.id; }));
+      // keep any id the fallback knows about but MW_GAMES did not yield (variants such as wordemic-long)
+      FALLBACK.forEach(function (id) { if (out.indexOf(id) < 0) out.push(id); });
+      return out;
+    } catch (e) { return FALLBACK.slice(); }
+  })();
   // 5 Dec 2026: Mergeon and Basil + Clover sit in the one list with the rest, but always last, and they never take a heat badge.
   window.MW_PINNED = ["mergeon", "basil-clover"];
   window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["glimpsis", 3]], normie: MW_START.normie };

@@ -1,0 +1,23 @@
+{
+ "generated": "2026-12-22",
+ "window_days": 28,
+ "metric": "finishes",
+ "note": "Interim seed from /hardest (finishes). Switches to /popular (opens) once the presence service is deployed; _scripts/popularity.py prefers opens and falls back to this.",
+ "counts": {
+  "dx": 1007,
+  "wordemic": 645,
+  "zebritis": 546,
+  "glimpsis": 537,
+  "opacitis": 521,
+  "labelosis": 481,
+  "panelysis": 398,
+  "comorbix": 366,
+  "arrhythmix": 363,
+  "linkase": 344,
+  "gridectomy": 244,
+  "triviosis": 235,
+  "toxiquest": 158,
+  "morphemia": 110,
+  "wordemic-long": 82
+ }
+}

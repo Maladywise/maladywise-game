@@ -524,3 +524,13 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
 - Group `info` is capped at 160 characters; site_check.py enforces it.
 - Check a new month's group labels against the back catalogue before writing. A label may return, but not with most of the same words inside a couple of months.
 - A game with a `special` day can override the one-line rule under the title with `special.help1` in games.js, the same way `special.tagline` overrides the tagline.
+
+## Home page run order
+
+- Fixed: **Dxtective 1, Wordemic 2, Zebritis 3.** Never anything else, and none of the three can be the game of the day.
+- **4th is the game of the day**: whatever is genuinely special today (a Super Thursday, an Einstein day). Two specials -> the quieter one takes it. Nothing special -> the old weekday table, then a rotation through the back half.
+- **5th onward: ranked by how commonly each game is played**, from `MW_POPULAR` in games.js. Do not hand-edit that block or `assets/popular.json`; `_scripts/popularity.py` regenerates both nightly from the presence service.
+- The metric is games **opened** (`/popular`), not finished, so a long game is not punished for being long. While the service is on an older deploy the script falls back to finishes (`/hardest`) and records which in `metric`.
+- Counts are normalised **per active day**, so a game that launched mid-window is not penalised.
+- A game with **no data yet sits straight after the fixed three**, not at the back. At the back it would never collect any.
+- `FALLBACK` in games.js is used if the data is missing or malformed. Keep it roughly current.
