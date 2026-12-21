@@ -29,7 +29,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {".git", "node_modules", "_data", "__pycache__", "_scripts", "_social"}
 BOOT_V = "1"
-FONT_PRELOAD = '<link rel="preload" href="/assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>'
+# 22 Dec 2026 (owner): Lora is the heading font and was not preloaded, so headings swapped from
+# Georgia after load and nudged the page. Preloading both kills that shift.
+FONT_PRELOAD = ('<link rel="preload" href="/assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>'
+                '<link rel="preload" href="/assets/fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>')
 THEME = ('<script>try{var r=document.documentElement,t=localStorage.getItem("mw-theme");r.setAttribute("data-pre","");try{t=JSON.parse(t)}catch(e){}'
          'r.setAttribute("data-theme",t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light")}catch(e){}</script>')
 

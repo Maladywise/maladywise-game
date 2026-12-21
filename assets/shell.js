@@ -2646,7 +2646,12 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   }
   // Auto search box for list pages (medicines, deep dives, …) that don't have one yet.
   function listSearch() {
-    var main = document.querySelector("main.doc"); if (!main || document.getElementById("fs-q") || main.querySelector(".lsrch")) return;
+    var main = document.querySelector("main.doc"); if (!main || document.getElementById("fs-q")) return;
+    // 22 Dec 2026 (owner): the box now ships in the HTML, disabled (_scripts/list_search.py).
+    // Creating it here pushed the whole page down once the script ran: 0.158 of layout shift on
+    // /tropical/ alone. If it is already there we adopt it and nothing moves; if it is not (an old
+    // page, or one the build script has not reached) we fall back to building it as before.
+    var pre = main.querySelector("input.lsrch");
     // 21 Dec 2026 (owner): a hub split into sections (tropical, say) had its search box dropped under the
     // first heading and filtered that one list only. Now it sits above the first section and filters
     // every list on the page, hiding a heading when nothing under it matches.
@@ -2656,11 +2661,18 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     if (li.length < 6) return;
     var nm = { "/medicines/": "Search medicines", "/deep-dives/": "Search deep dives" }[location.pathname] || "Search this list";
     var norm = function (t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[‘’']/g, ""); };
-    var box = document.createElement("input"); box.type = "search"; box.className = "lsrch"; box.placeholder = nm; box.setAttribute("aria-label", nm); box.autocomplete = "off";
-    var no = document.createElement("p"); no.className = "meta"; no.hidden = true; no.textContent = "No match. Try another word.";
-    var anchor = ul, prev = ul.previousElementSibling;
-    while (prev && /^H[2-3]$/.test(prev.tagName)) { anchor = prev; prev = prev.previousElementSibling; }
-    anchor.parentNode.insertBefore(box, anchor); ul.parentNode.insertBefore(no, ul.nextSibling);
+    var box, no;
+    if (pre) {
+      box = pre; box.disabled = false;
+      no = main.querySelector("p[data-lsrch-no]");
+      if (!no) { no = document.createElement("p"); no.className = "meta"; no.hidden = true; no.textContent = "No match. Try another word."; ul.parentNode.insertBefore(no, ul.nextSibling); }
+    } else {
+      box = document.createElement("input"); box.type = "search"; box.className = "lsrch"; box.placeholder = nm; box.setAttribute("aria-label", nm); box.autocomplete = "off";
+      no = document.createElement("p"); no.className = "meta"; no.hidden = true; no.textContent = "No match. Try another word.";
+      var anchor = ul, prev = ul.previousElementSibling;
+      while (prev && /^H[2-3]$/.test(prev.tagName)) { anchor = prev; prev = prev.previousElementSibling; }
+      anchor.parentNode.insertBefore(box, anchor); ul.parentNode.insertBefore(no, ul.nextSibling);
+    }
     var idx = li.map(function (x) { return norm(x.textContent + " " + (x.getAttribute("data-q") || "")); });
     box.addEventListener("input", function () {
       var w = norm(box.value).split(/\s+/).filter(Boolean), n = 0;

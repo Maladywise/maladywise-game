@@ -534,3 +534,9 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
 - Counts are normalised **per active day**, so a game that launched mid-window is not penalised.
 - A game with **no data yet sits straight after the fixed three**, not at the back. At the back it would never collect any.
 - `FALLBACK` in games.js is used if the data is missing or malformed. Keep it roughly current.
+
+## Layout shift (CLS)
+
+- Never create an element in JS and insert it ABOVE existing content. It shoves the page down after load and PageSpeed counts it. Put the markup in the HTML at build time (disabled or empty) and have the script adopt it. `_scripts/list_search.py` and `listSearch()` in shell.js are the worked example.
+- Any new font weight used above the fold needs a `<link rel="preload">` in `headkit.py`. Lora was the heading font for months without one, and headings swapped from Georgia on every page.
+- Measure with CPU throttling, not just a slow network: the late-JS shifts only appear at 4x. A plain local load reports 0 and tells you nothing.
