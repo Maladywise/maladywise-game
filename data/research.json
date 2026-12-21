@@ -2,6 +2,48 @@
  "_about": "Research hub data. The weekly research task adds a new week at the TOP of weeks[] (3-5 studies) and keeps trials[] current. Build with: python3 _scripts/build_research.py worldwide.items lists studies or citizen-science projects anyone can join online from any country (verified on official pages).",
  "weeks": [
   {
+   "week": "15–21 December 2026",
+   "date": "2026-12-21",
+   "studies": [
+    {
+     "title": "Tamiflu didn't save lives in intensive care for severe flu",
+     "what": "REMAP-CAP, an international randomised trial published in The Lancet, included 442 critically ill adults with confirmed flu in 139 hospitals across 18 countries. People were given oseltamivir (Tamiflu) for 5 or 10 days, or no antiviral. By 90 days, about 20% of the oseltamivir group had died (62 of 317) compared with about 14% of the no-antiviral group (17 of 124). After adjusting, the estimate was about 5 extra deaths per 100 treated, with a range from almost no difference to nearly 10 more.",
+     "sowhat": "This is about people sick enough to need life support, not someone in bed at home with the flu. It doesn't prove Tamiflu causes harm, and it doesn't change advice for milder or early illness. If you've got flu and are at higher risk, still talk to your GP early. The best protection is still the flu jab.",
+     "evidence": "Moderate",
+     "evnote": "randomised, but open-label, with a small no-antiviral group that was less sick at the start; most people started treatment more than 2 days after symptoms began",
+     "source": "UMC Utrecht summary of the Lancet REMAP-CAP paper (16 Dec 2026)",
+     "url": "https://research.umcutrecht.nl/news/oseltamivir-does-not-improve-survival-in-critically-ill-influenza-patients/"
+    },
+    {
+     "title": "An ice block after surgery: nice, but it didn't speed things up",
+     "what": "The 'Icesthesia' trial in The BMJ's Christmas issue randomised whole days at a German hospital recovery unit: on some days, 3,220 patients aged 2 and up were offered an orange ice lolly after their anaesthetic, and on others they weren't. Time until the decision to discharge was almost identical (median 92 vs 90 minutes). Use of anti-sickness medicine was a little lower on ice lolly days (81% vs 85%), while pain, pain relief use and delirium were similar.",
+     "sowhat": "If you're offered an icy pole in recovery, enjoy it. It won't get you home faster, but it may make a few people need less anti-nausea medicine. Always follow your team's advice about when it's safe to eat and drink after surgery.",
+     "evidence": "Moderate",
+     "evnote": "large cluster-randomised trial, but at one hospital with one flavour; can't tell whether the cold or the comfort of a treat made the difference",
+     "source": "BMJ Group summary of the BMJ Christmas trial (15 Dec 2026)",
+     "url": "https://bmjgroup.com/ice-lollies-after-anaesthesia-not-linked-to-faster-recovery-time/"
+    },
+    {
+     "title": "Tree nut eaters had different gut bugs and less type 2 diabetes",
+     "what": "A study in the journal Gut looked at 7,738 healthy people from several large studies. Eight gut bacteria species were linked to eating tree nuts (such as almonds, cashews and walnuts) but not peanuts. Each step up in tree nut intake was linked to a 29–34% lower risk of type 2 diabetes in two of the groups, and one microbe tied to nut eating was linked to a 39% lower risk. Nut eaters also gained about 0.5–1 kg less weight.",
+     "sowhat": "A small handful of unsalted nuts is an easy, tasty swap for chips or biscuits, and it fits with plenty of other evidence. But this can't prove nuts or gut bugs prevent diabetes: people who eat nuts tend to have healthier habits overall. Skip this one if you have a nut allergy, obviously.",
+     "evidence": "Weak",
+     "evnote": "observational; can't show cause and effect; couldn't separate types of nut or salted vs roasted; gut chemistry measured at one time point",
+     "source": "BMJ Group summary of the Gut paper (16 Dec 2026)",
+     "url": "https://bmjgroup.com/regular-tree-nut-intake-linked-to-particular-gut-microbes-and-lower-type-2-diabetes-risk/"
+    },
+    {
+     "title": "Emergency departments go quiet on Christmas Day",
+     "what": "An Emergency Medicine Journal study of 8.7 million adult emergency department visits in England over winter 2024–25 found visits on Christmas Day were 25% lower than on non-holiday days, and about 40% lower than usual for that day of the week. The biggest drops were in non-urgent cases (45%) and walk-ins (38%), while ambulance arrivals didn't change. There was no short-term rise in deaths after Christmas.",
+     "sowhat": "Plenty of people hold off on the ED for Christmas lunch, and for minor problems that seems mostly fine. But don't let the festivities talk you out of real emergencies: chest pain, stroke signs, trouble breathing or a badly hurt child still mean calling 000. For less urgent things over the holidays, try your GP's after-hours service or healthdirect (1800 022 222).",
+     "evidence": "Weak",
+     "evnote": "observational, one holiday season in England only; can't tell if visits were avoided, delayed or handled elsewhere",
+     "source": "BMJ Group summary of the Emergency Medicine Journal paper (16 Dec 2026)",
+     "url": "https://bmjgroup.com/emergency-department-attendances-in-england-plunge-by-25-on-christmas-day/"
+    }
+   ]
+  },
+  {
    "week": "8–14 December 2026",
    "date": "2026-12-14",
    "studies": [
@@ -302,7 +344,7 @@
   }
  ],
  "recruiting": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "local": [
    {
     "name": "Minimising steroid tablets in asthma",
@@ -515,14 +557,6 @@
     "mode": "Online or by phone, anywhere in Australia."
    },
    {
-    "name": "Endometriosis and heart-metabolic health",
-    "what": "Survey on awareness of cardiometabolic conditions in endometriosis.",
-    "who": "Women 18–45 in Australia with endometriosis and type 2 diabetes or a similar condition.",
-    "org": "Epworth",
-    "url": "https://rc.epworth.org.au/redcap/surveys/?s=PLK48NN7PDWT7FDN",
-    "mode": "Online or by phone, anywhere in Australia."
-   },
-   {
     "name": "Parents of kids with chronic conditions",
     "what": "Survey on whether parents seek help for themselves.",
     "who": "Parents of children 4–18 with a diagnosed chronic condition.",
@@ -533,7 +567,7 @@
   ]
  },
  "worldwide": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "items": [
    {
     "name": "Autism Research Centre volunteer database",
