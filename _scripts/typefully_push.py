@@ -700,7 +700,9 @@ def main():
                         continue
                     print("Short render failed for %s (%s); slot is close, posting with the game picture instead." % (p["date"], e))
                     png = image_for(p, url)
-            elif p.get("card") or p.get("image") or "/deep-dives/" in (url or ""):  # text-first: a picture only for World Day cards or when asked ("image": true)
+            # 21 Dec 2026 (owner): "Allow pictures." Daily puzzle posts now carry their drawn card.
+            # A post with a "puzzle" block has artwork ready, so use it; "card"/"image" still work as before.
+            elif p.get("puzzle") or p.get("card") or p.get("image") or "/deep-dives/" in (url or ""):
                 png = image_for(p, url)
             else:
                 png = None
