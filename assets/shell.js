@@ -1792,9 +1792,22 @@
     // Monthly theme arcs. Toxicology December and Tropical January already run through the
     // puzzles themselves; this is the line that tells players the month has a shape.
     // 20 Dec 2026 (owner): added after we found the arc was invisible on the site.
+    // 21 Dec 2026 (owner): all twelve months now have an arc, each anchored to real world health days
+    // that month so the theme never looks arbitrary. Evergreen: the names stay and the content rotates
+    // every few years. The href is the best landing page the site actually has for that theme.
     var MONTH_ARC = {
-      11: { t: "\ud83e\uddea Toxicology December", d: "A poisoning a day, all month.", href: "/toxiquest/" },
-      0: { t: "\ud83c\udf34 Tropical January", d: "Marine stings, jungle fevers and the diseases of the hot world.", href: "/toxiquest/" }
+      0: { t: "\ud83c\udf34 Tropical January", d: "Marine stings, jungle fevers and the diseases of the hot world.", href: "/tropical/" },
+      1: { t: "\ud83e\udd93 Zebra February", d: "Rare diseases, odd presentations and the cases nobody forgets.", href: "/dxtective/" },
+      2: { t: "\ud83e\udde0 Head to Toe March", d: "Brain, ears, eyes: the senses and the organ behind them.", href: "/anatomegaly/" },
+      3: { t: "\ud83e\udd9f Outbreak April", d: "Vaccines, epidemics and the diseases we nearly beat.", href: "/conditions/" },
+      4: { t: "\ud83e\ude7a The People Who Treat You", d: "Midwives, nurses, GPs, paramedics, and what each actually does.", href: "/doctors/" },
+      5: { t: "\ud83c\udf7d\ufe0f Inside Out June", d: "Gut, food, blood and what goes in.", href: "/panelysis/" },
+      6: { t: "\ud83d\ude91 Emergency July", d: "The first ten minutes: drowning, trauma, poisoning, resuscitation.", href: "/dxtective/" },
+      7: { t: "\ud83e\uddb7 Bits We Ignore August", d: "Teeth, feet, skin and speech: the parts with no specialty glamour.", href: "/conditions/" },
+      8: { t: "\ud83d\udc8a Pharmacy September", d: "What the drug does, what it also does, and what it does with the others.", href: "/medicines/" },
+      9: { t: "\ud83d\ude34 Lights Out October", d: "Anaesthesia, sleep, pain and the end of life.", href: "/conditions/" },
+      10: { t: "\u26a1 Pictures and Particles", d: "Imaging, radiation and resistance: medicine\u2019s machines.", href: "/opacitis/" },
+      11: { t: "\ud83e\uddea Toxicology December", d: "A poisoning a day, all month.", href: "/toxiquest/" }
     };
     function monthArc() {
       if (NORMIE) return "";
@@ -2589,15 +2602,31 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   // Auto search box for list pages (medicines, deep dives, …) that don't have one yet.
   function listSearch() {
     var main = document.querySelector("main.doc"); if (!main || document.getElementById("fs-q") || main.querySelector(".lsrch")) return;
-    var ul = main.querySelector("ul.tx, ul.fslist"); if (!ul) return;
-    var li = [].slice.call(ul.children).filter(function (x) { return x.tagName === "LI"; }); if (li.length < 6) return;
+    // 21 Dec 2026 (owner): a hub split into sections (tropical, say) had its search box dropped under the
+    // first heading and filtered that one list only. Now it sits above the first section and filters
+    // every list on the page, hiding a heading when nothing under it matches.
+    var uls = [].slice.call(main.querySelectorAll("ul.tx, ul.fslist")); if (!uls.length) return;
+    var ul = uls[0], li = [];
+    uls.forEach(function (u) { [].slice.call(u.children).forEach(function (x) { if (x.tagName === "LI") li.push(x); }); });
+    if (li.length < 6) return;
     var nm = { "/medicines/": "Search medicines", "/deep-dives/": "Search deep dives" }[location.pathname] || "Search this list";
     var norm = function (t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[‘’']/g, ""); };
     var box = document.createElement("input"); box.type = "search"; box.className = "lsrch"; box.placeholder = nm; box.setAttribute("aria-label", nm); box.autocomplete = "off";
     var no = document.createElement("p"); no.className = "meta"; no.hidden = true; no.textContent = "No match. Try another word.";
-    ul.parentNode.insertBefore(box, ul); ul.parentNode.insertBefore(no, ul.nextSibling);
+    var anchor = ul, prev = ul.previousElementSibling;
+    while (prev && /^H[2-3]$/.test(prev.tagName)) { anchor = prev; prev = prev.previousElementSibling; }
+    anchor.parentNode.insertBefore(box, anchor); ul.parentNode.insertBefore(no, ul.nextSibling);
     var idx = li.map(function (x) { return norm(x.textContent + " " + (x.getAttribute("data-q") || "")); });
-    box.addEventListener("input", function () { var w = norm(box.value).split(/\s+/).filter(Boolean), n = 0; li.forEach(function (x, i) { var ok = w.every(function (t) { return idx[i].indexOf(t) >= 0; }); x.hidden = !ok; if (ok) n++; }); no.hidden = n > 0; });
+    box.addEventListener("input", function () {
+      var w = norm(box.value).split(/\s+/).filter(Boolean), n = 0;
+      li.forEach(function (x, i) { var ok = w.every(function (t) { return idx[i].indexOf(t) >= 0; }); x.hidden = !ok; if (ok) n++; });
+      uls.forEach(function (u) {
+        var any = [].slice.call(u.children).some(function (x) { return x.tagName === "LI" && !x.hidden; });
+        u.hidden = !any; var h = u.previousElementSibling;
+        if (h && /^H[2-3]$/.test(h.tagName)) h.hidden = !any;
+      });
+      no.hidden = n > 0;
+    });
   }
   // "Babies and children" filter chip on the Conditions list (Nov 2026). Uses the groups in MW_FACTS; /conditions/#kids opens it filtered.
   function kidsChip() {

@@ -755,6 +755,13 @@
 "label": "Condition",
 "title": "Chikungunya"
 },
+"cholera": {
+"url": "/cholera/",
+"key": "168807236cb2",
+"v": "75d749bf",
+"label": "Condition",
+"title": "Cholera"
+},
 "cholesterol": {
 "url": "/cholesterol/",
 "key": "585c914b0382",
@@ -4885,6 +4892,13 @@
 "label": "Condition",
 "title": "Scarlet Fever"
 },
+"schistosomiasis": {
+"url": "/schistosomiasis/",
+"key": "1376c136035b",
+"v": "ce27d518",
+"label": "Condition",
+"title": "Schistosomiasis"
+},
 "sciatica": {
 "url": "/sciatica/",
 "key": "f8e344261eb5",
@@ -5970,6 +5984,13 @@
 "label": "Condition",
 "title": "Travel Vaccines"
 },
+"travellers-diarrhoea": {
+"url": "/travellers-diarrhoea/",
+"key": "10353dacb4c6",
+"v": "5393bd0b",
+"label": "Condition",
+"title": "Traveller's diarrhoea"
+},
 "trench-fever": {
 "url": "/trench-fever/",
 "key": "5ca06111d8d9",
@@ -5990,6 +6011,20 @@
 "v": "fee0d030",
 "label": "Condition",
 "title": "Trigger Finger"
+},
+"tropical": {
+"url": "/tropical/",
+"key": "bc481674504c",
+"v": "b688af2c",
+"label": "Tropical medicine",
+"title": "Diseases of hot places"
+},
+"tropical-medicine-quiz": {
+"url": "/tropical-medicine-quiz/",
+"key": "1343c89547b7",
+"v": "948d5262",
+"label": "Practice quiz",
+"title": "Tropical Medicine"
 },
 "tuberculosis": {
 "url": "/tuberculosis/",
