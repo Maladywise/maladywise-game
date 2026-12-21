@@ -3,9 +3,16 @@ name: Queue X posts in Typefully
 # as image post + link-in-first-reply threads (day cards, page og images or game cards via _scripts/day_card.py),
 # plus auto World Day posts on empty dates. Weekly Short entries ("short" in the queue) are rendered to MP4
 # here (Playwright + ffmpeg, never committed) and uploaded as post 1's video.
-# PAUSED 27 Nov 2026 (owner: X posts are drafted for review only, nothing auto-posts). To resume, restore:
-#  schedule: cron "23 18 * * *" and "23 23 * * *"; push to main on paths ["_social/queue.json"]
+# Paused 27 Nov 2026, RESUMED 21 Dec 2026 at the owner's request. Daily puzzle and Toxiquest posts
+# are auto-scheduled by standing permission; anything else in the queue carries "planned": true and
+# still waits for the owner to confirm it in Typefully.
 on:
+  schedule:
+    - cron: "23 18 * * *"   # 05:23 Sydney
+    - cron: "23 23 * * *"   # 10:23 Sydney
+  push:
+    branches: [main]
+    paths: ["_social/queue.json"]
   workflow_dispatch:
     inputs:
       days:
