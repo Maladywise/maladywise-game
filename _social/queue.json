@@ -284,6 +284,17 @@
   },
   {
    "date": "2026-11-20",
+   "slot": "noon",
+   "note": "Trending TB quiz (Google Trends AU #1 health, made directly in Typefully 19 Nov)",
+   "typefully_id": 12037871,
+   "thread": [
+    "TB is trending in Australia today 🫁 ... What share of latent TB ever gets sick? A) 1–2% B) 5–10% C) 30–40% D) Over half",
+    "Answer: B, about 5–10%. ...",
+    "TB fact sheet → https://maladywise.com/tuberculosis/"
+   ]
+  },
+  {
+   "date": "2026-11-20",
    "note": "GLP-1 hub thread (image: the /glp-1/ page card via its og:image; no \"card\": true, which would attach the World AMR Awareness Week day card) (moved to 2026-11-20 pm: new X strategy)",
    "thread": [
     "GLP-1 medicines: the internet says miracle, the trials say something more useful. Semaglutide: 14.9% average weight loss vs 2.4% on placebo over 68 weeks. Tirzepatide: 15–21% vs 3.1% over 72 weeks. Real effects. Not magic. The fine print 🧵",
@@ -297,17 +308,6 @@
    "slot": "pm"
   },
   {
-   "date": "2026-11-20",
-   "slot": "noon",
-   "note": "Trending TB quiz (Google Trends AU #1 health, made directly in Typefully 19 Nov)",
-   "typefully_id": 12037871,
-   "thread": [
-    "TB is trending in Australia today 🫁 ... What share of latent TB ever gets sick? A) 1–2% B) 5–10% C) 30–40% D) Over half",
-    "Answer: B, about 5–10%. ...",
-    "TB fact sheet → https://maladywise.com/tuberculosis/"
-   ]
-  },
-  {
    "date": "2026-11-21",
    "slot": "am",
    "note": "Rovsing odd one out (made directly in Typefully, 15 Nov)",
@@ -317,16 +317,6 @@
     "Play Comorbix → https://maladywise.com/comorbix/"
    ],
    "queued_at": "2026-11-15"
-  },
-  {
-   "date": "2026-11-21",
-   "note": "Sat arcade (moved to 2026-11-21 pm: new X strategy)",
-   "thread": [
-    "New bonus game: Stackulus 🫀\n\nOrgans fall, you stack them. Clear rows, chain combos, and beat today's daily challenge on the world leaderboard.\n\nPlay it in Normie mode and the organs become sea creatures. 🐙\n\nhttps://maladywise.com/stackulus/"
-   ],
-   "typefully_id": "11844111",
-   "queued_at": "2026-11-11T10:28+11:00",
-   "slot": "pm"
   },
   {
    "date": "2026-11-21",
@@ -356,6 +346,16 @@
    "queued_at": "2026-11-20T13:55+11:00"
   },
   {
+   "date": "2026-11-21",
+   "note": "Sat arcade (moved to 2026-11-21 pm: new X strategy)",
+   "thread": [
+    "New bonus game: Stackulus 🫀\n\nOrgans fall, you stack them. Clear rows, chain combos, and beat today's daily challenge on the world leaderboard.\n\nPlay it in Normie mode and the organs become sea creatures. 🐙\n\nhttps://maladywise.com/stackulus/"
+   ],
+   "typefully_id": "11844111",
+   "queued_at": "2026-11-11T10:28+11:00",
+   "slot": "pm"
+  },
+  {
    "date": "2026-11-22",
    "slot": "am",
    "note": "Scaphoid puzzle (made directly in Typefully, 15 Nov)",
@@ -365,6 +365,19 @@
     "Play Anatomegaly → https://maladywise.com/anatomegaly/"
    ],
    "queued_at": "2026-11-15"
+  },
+  {
+   "date": "2026-11-22",
+   "slot": "late",
+   "note": "News: US loses measles elimination status (rewritten 20 Nov: clinician-first style; planned draft, owner confirms)",
+   "thread": [
+    "The US lost measles elimination status on 17 Nov (PAHO), after 26 years. 5,412 US cases so far in 2026.\n\nClinical: infectious 4 days before to 4 days after the rash. Airborne, lingers up to 2 hrs in a room.\n\nBorn 1966 or later without 2 documented MMRs? Vaccinate.",
+    "https://www.contagionlive.com/view/it-s-official-us-loses-measles-elimination-status"
+   ],
+   "planned": true,
+   "pin": true,
+   "typefully_id": "12041882",
+   "queued_at": "2026-11-20T00:43+11:00"
   },
   {
    "date": "2026-11-22",
@@ -394,19 +407,6 @@
    "slot": "pm"
   },
   {
-   "date": "2026-11-22",
-   "slot": "late",
-   "note": "News: US loses measles elimination status (rewritten 20 Nov: clinician-first style; planned draft, owner confirms)",
-   "thread": [
-    "The US lost measles elimination status on 17 Nov (PAHO), after 26 years. 5,412 US cases so far in 2026.\n\nClinical: infectious 4 days before to 4 days after the rash. Airborne, lingers up to 2 hrs in a room.\n\nBorn 1966 or later without 2 documented MMRs? Vaccinate.",
-    "https://www.contagionlive.com/view/it-s-official-us-loses-measles-elimination-status"
-   ],
-   "planned": true,
-   "pin": true,
-   "typefully_id": "12041882",
-   "queued_at": "2026-11-20T00:43+11:00"
-  },
-  {
    "date": "2026-11-23",
    "slot": "am",
    "pin": true,
@@ -427,24 +427,6 @@
    ],
    "typefully_id": "11925030",
    "queued_at": "2026-11-15T01:36+11:00"
-  },
-  {
-   "date": "2026-11-23",
-   "note": "Mon: deep dive #6 thread (mould) (moved to 6pm: new X strategy)",
-   "thread": [
-    "1/9 Damp homes and lungs: this part is settled. In a meta-analysis of 16 studies, a mouldy smell at home came with 73% higher odds of new asthma. New deep dive for clinicians on what mould does, and doesn't, do 🧵",
-    "2/9 Read the deep dive → https://maladywise.com/deep-dives/mould/",
-    "3/9 Scale: WHO estimates dampness affects 10–50% of indoor environments in Europe, North America, Australia, India and Japan. In Australian rental data, 27% of renters report mould.",
-    "4/9 Established effects: cough, wheeze, upper airway symptoms, respiratory infections and asthma flares (IOM 2004, WHO 2009). Plus specific diseases: hypersensitivity pneumonitis, ABPA, and invasive fungal disease in the immunocompromised.",
-    "5/9 Fixing the building works. In a Cochrane review of 12 studies, repairing mould-damaged homes cut adult wheeze (OR 0.64) and rhinitis (OR 0.57). Evidence in children is less clear.",
-    "6/9 Urine mycotoxin tests: no FDA-approved version exists, healthy people test positive too, and no level has been shown to predict disease (CDC). A positive result doesn't say where the exposure came from.",
-    "7/9 \"CIRS\": Australia's 2023 clinical pathway says it is \"not a recognised disease in Australia, with no scientifically validated or approved diagnostic criteria\". The symptoms are real. The label and its tests are unproven.",
-    "8/9 The cholestyramine study behind the Shoemaker protocol randomised 13 people for 2 weeks (2006). Not replicated independently. That's a hypothesis, not a standard of care.",
-    "9/9 For clinicians: exposure history, spirometry, allergy testing where it changes management, and a torch to find the water source. Skip the biotoxin panels. General education, not personal advice."
-   ],
-   "typefully_id": "11887807",
-   "queued_at": "2026-11-13T05:30+11:00",
-   "slot": "pm"
   },
   {
    "date": "2026-11-23",
@@ -473,6 +455,24 @@
    "queued_at": "2026-11-21T01:15+11:00"
   },
   {
+   "date": "2026-11-23",
+   "note": "Mon: deep dive #6 thread (mould) (moved to 6pm: new X strategy)",
+   "thread": [
+    "1/9 Damp homes and lungs: this part is settled. In a meta-analysis of 16 studies, a mouldy smell at home came with 73% higher odds of new asthma. New deep dive for clinicians on what mould does, and doesn't, do 🧵",
+    "2/9 Read the deep dive → https://maladywise.com/deep-dives/mould/",
+    "3/9 Scale: WHO estimates dampness affects 10–50% of indoor environments in Europe, North America, Australia, India and Japan. In Australian rental data, 27% of renters report mould.",
+    "4/9 Established effects: cough, wheeze, upper airway symptoms, respiratory infections and asthma flares (IOM 2004, WHO 2009). Plus specific diseases: hypersensitivity pneumonitis, ABPA, and invasive fungal disease in the immunocompromised.",
+    "5/9 Fixing the building works. In a Cochrane review of 12 studies, repairing mould-damaged homes cut adult wheeze (OR 0.64) and rhinitis (OR 0.57). Evidence in children is less clear.",
+    "6/9 Urine mycotoxin tests: no FDA-approved version exists, healthy people test positive too, and no level has been shown to predict disease (CDC). A positive result doesn't say where the exposure came from.",
+    "7/9 \"CIRS\": Australia's 2023 clinical pathway says it is \"not a recognised disease in Australia, with no scientifically validated or approved diagnostic criteria\". The symptoms are real. The label and its tests are unproven.",
+    "8/9 The cholestyramine study behind the Shoemaker protocol randomised 13 people for 2 weeks (2006). Not replicated independently. That's a hypothesis, not a standard of care.",
+    "9/9 For clinicians: exposure history, spirometry, allergy testing where it changes management, and a torch to find the water source. Skip the biotoxin panels. General education, not personal advice."
+   ],
+   "typefully_id": "11887807",
+   "queued_at": "2026-11-13T05:30+11:00",
+   "slot": "pm"
+  },
+  {
    "date": "2026-11-24",
    "slot": "am",
    "pin": true,
@@ -493,24 +493,6 @@
    ],
    "typefully_id": "11925032",
    "queued_at": "2026-11-15T01:36+11:00"
-  },
-  {
-   "date": "2026-11-24",
-   "note": "Tue: deep dive #10 thread (pelvic congestion syndrome) (moved to 6pm: new X strategy)",
-   "thread": [
-    "1/9 Pelvic congestion syndrome: varicose veins nobody looks for. A dragging pelvic ache that builds by evening, a \"normal\" pelvic scan, years of clinics. New deep dive for clinicians 🧵",
-    "2/9 Read the deep dive → https://maladywise.com/deep-dives/pelvic-congestion-syndrome/",
-    "3/9 New name: pelvic venous disorders. The 2021 SVP classification sorts them by Symptoms, Varices and Pathophysiology across 4 zones, from the left renal vein to the legs, and retires \"nutcracker\" and \"May–Thurner syndrome\".",
-    "4/9 The clinical clue: ovarian point tenderness plus post-coital ache was 94% sensitive and 77% specific for venous congestion in Beard's 1988 series. Many reviews misquote it as dyspareunia.",
-    "5/9 The catch: ovarian vein reflux was found in 44% of pain-free parous women vs 5% of nulliparous women (Hiromura 2004). Seeing the veins isn't proving the cause.",
-    "6/9 But it isn't all bystander: in a 164 vs 164 case-control study, pelvic vein reflux was 62% vs 19% and pelvic varices 27% vs 2% (Hansrani 2023, BJOG).",
-    "7/9 Embolisation: about 75% early relief across case series of 1,308 women. The first patient-blinded RCT (n=60) found VAS 15 vs 53 at 12 months with coils vs venography alone. Small, and stopped early.",
-    "8/9 History: in 1957 May and Thurner found an iliac vein \"spur\" in 22% of 430 cadavers. In 1993 a Glasgow team reported the first ovarian vein embolisation for pelvic pain: one patient.",
-    "9/9 Frontier: is it veins, or a sensitised nervous system? A sham-controlled trial, EMBOLIZE (n=40), is recruiting now, with results expected after mid-2027. #WomensHealth"
-   ],
-   "typefully_id": "11913423",
-   "queued_at": "2026-11-14T10:39+11:00",
-   "slot": "pm"
   },
   {
    "date": "2026-11-24",
@@ -539,6 +521,24 @@
    "queued_at": "2026-11-21T01:15+11:00"
   },
   {
+   "date": "2026-11-24",
+   "note": "Tue: deep dive #10 thread (pelvic congestion syndrome) (moved to 6pm: new X strategy)",
+   "thread": [
+    "1/9 Pelvic congestion syndrome: varicose veins nobody looks for. A dragging pelvic ache that builds by evening, a \"normal\" pelvic scan, years of clinics. New deep dive for clinicians 🧵",
+    "2/9 Read the deep dive → https://maladywise.com/deep-dives/pelvic-congestion-syndrome/",
+    "3/9 New name: pelvic venous disorders. The 2021 SVP classification sorts them by Symptoms, Varices and Pathophysiology across 4 zones, from the left renal vein to the legs, and retires \"nutcracker\" and \"May–Thurner syndrome\".",
+    "4/9 The clinical clue: ovarian point tenderness plus post-coital ache was 94% sensitive and 77% specific for venous congestion in Beard's 1988 series. Many reviews misquote it as dyspareunia.",
+    "5/9 The catch: ovarian vein reflux was found in 44% of pain-free parous women vs 5% of nulliparous women (Hiromura 2004). Seeing the veins isn't proving the cause.",
+    "6/9 But it isn't all bystander: in a 164 vs 164 case-control study, pelvic vein reflux was 62% vs 19% and pelvic varices 27% vs 2% (Hansrani 2023, BJOG).",
+    "7/9 Embolisation: about 75% early relief across case series of 1,308 women. The first patient-blinded RCT (n=60) found VAS 15 vs 53 at 12 months with coils vs venography alone. Small, and stopped early.",
+    "8/9 History: in 1957 May and Thurner found an iliac vein \"spur\" in 22% of 430 cadavers. In 1993 a Glasgow team reported the first ovarian vein embolisation for pelvic pain: one patient.",
+    "9/9 Frontier: is it veins, or a sensitised nervous system? A sham-controlled trial, EMBOLIZE (n=40), is recruiting now, with results expected after mid-2027. #WomensHealth"
+   ],
+   "typefully_id": "11913423",
+   "queued_at": "2026-11-14T10:39+11:00",
+   "slot": "pm"
+  },
+  {
    "date": "2026-11-25",
    "slot": "am",
    "pin": true,
@@ -558,24 +558,6 @@
     "More rare conditions, ranked by rarity → https://maladywise.com/rare-conditions/\nPlay Zebritis → https://maladywise.com/zebritis/"
    ],
    "typefully_id": "11925033",
-   "queued_at": "2026-11-15T01:36+11:00"
-  },
-  {
-   "date": "2026-11-25",
-   "note": "Wed: deep dive #7 thread (autism) (moved to 6pm: new X strategy)",
-   "thread": [
-    "1/9 1 in 31 US 8-year-olds were identified as autistic in 2022, up from 1 in 36 in 2020 (CDC). In UK records, adult diagnoses are rising fastest. New deep dive for clinicians: autism across the lifespan 🧵",
-    "2/9 Read the deep dive → https://maladywise.com/deep-dives/autism/",
-    "3/9 Genes: heritability about 80% across 2 million people in Denmark, Finland, Sweden, Israel and Western Australia (Bai 2019). Maternal effects: 0.4–1.6%.",
-    "4/9 Sex ratio: about 3:1 male to female in high-quality studies, not the oft-quoted 4:1. Girls who meet criteria are less likely to get a diagnosis (Loomes 2017).",
-    "5/9 Camouflaging: in 92 autistic adults, masking and compensation were driven by wanting to fit in, and cost exhaustion and threats to self-perception (Hull 2017). A smooth consultation doesn't rule autism out.",
-    "6/9 Vaccines: 657,461 Danish children, MMR hazard ratio 0.93 (Hviid 2019). The 1998 paper behind the scare had 12 children, was retracted in 2010, and the BMJ called it \"an elaborate fraud\".",
-    "7/9 Co-occurring conditions are common and often treatable: ADHD 28%, anxiety 20%, sleep-wake disorders 13%, depression 11% (Lai 2019 meta-analysis).",
-    "8/9 No medicine treats core autism. Intranasal oxytocin: no difference from placebo in 290 children (Sikich 2021). Risperidone helps severe irritability (69% vs 12% response), at a weight-gain cost.",
-    "9/9 Australia: 290,900 autistic people in 2022, and 18.2% unemployment among those of working age (ABS). The gap is in support, not potential. #Autism"
-   ],
-   "slot": "pm",
-   "typefully_id": "11925034",
    "queued_at": "2026-11-15T01:36+11:00"
   },
   {
@@ -603,6 +585,24 @@
    ],
    "typefully_id": "12155018",
    "queued_at": "2026-11-24T19:52+11:00"
+  },
+  {
+   "date": "2026-11-25",
+   "note": "Wed: deep dive #7 thread (autism) (moved to 6pm: new X strategy)",
+   "thread": [
+    "1/9 1 in 31 US 8-year-olds were identified as autistic in 2022, up from 1 in 36 in 2020 (CDC). In UK records, adult diagnoses are rising fastest. New deep dive for clinicians: autism across the lifespan 🧵",
+    "2/9 Read the deep dive → https://maladywise.com/deep-dives/autism/",
+    "3/9 Genes: heritability about 80% across 2 million people in Denmark, Finland, Sweden, Israel and Western Australia (Bai 2019). Maternal effects: 0.4–1.6%.",
+    "4/9 Sex ratio: about 3:1 male to female in high-quality studies, not the oft-quoted 4:1. Girls who meet criteria are less likely to get a diagnosis (Loomes 2017).",
+    "5/9 Camouflaging: in 92 autistic adults, masking and compensation were driven by wanting to fit in, and cost exhaustion and threats to self-perception (Hull 2017). A smooth consultation doesn't rule autism out.",
+    "6/9 Vaccines: 657,461 Danish children, MMR hazard ratio 0.93 (Hviid 2019). The 1998 paper behind the scare had 12 children, was retracted in 2010, and the BMJ called it \"an elaborate fraud\".",
+    "7/9 Co-occurring conditions are common and often treatable: ADHD 28%, anxiety 20%, sleep-wake disorders 13%, depression 11% (Lai 2019 meta-analysis).",
+    "8/9 No medicine treats core autism. Intranasal oxytocin: no difference from placebo in 290 children (Sikich 2021). Risperidone helps severe irritability (69% vs 12% response), at a weight-gain cost.",
+    "9/9 Australia: 290,900 autistic people in 2022, and 18.2% unemployment among those of working age (ABS). The gap is in support, not potential. #Autism"
+   ],
+   "slot": "pm",
+   "typefully_id": "11925034",
+   "queued_at": "2026-11-15T01:36+11:00"
   },
   {
    "date": "2026-11-26",
@@ -681,6 +681,19 @@
   },
   {
    "date": "2026-11-27",
+   "slot": "noon",
+   "pin": true,
+   "note": "Noon trend quiz: ibuprofen recall (US Health 'ibuprofen recall' 10,000+) → NSAID triple whammy",
+   "thread": [
+    "A US ibuprofen recall is trending. Kidney quiz:\n\nThe 'triple whammy' that can injure kidneys is an anti-inflammatory like ibuprofen, plus a diuretic, plus which?\n\nA) A statin\nB) An ACE inhibitor or sartan\nC) Paracetamol\nD) An antihistamine\n\nGuess, then check the answer below. 👇",
+    "Answer: B. Each of the three cuts blood flow through the kidney's filters in a different way. Together, especially when dehydrated (gastro, a heatwave), they can cause acute kidney injury. On blood pressure tablets? Check with a pharmacist or GP before anti-inflammatories.",
+    "Anti-inflammatories (NSAIDs) guide → https://maladywise.com/medicines/nsaids/"
+   ],
+   "typefully_id": "12207165",
+   "queued_at": "2026-11-26T19:54+11:00"
+  },
+  {
+   "date": "2026-11-27",
    "slot": "pm",
    "note": "Fri: deep dive #14 thread (antimicrobial resistance) (6pm deep-dive slot; next free pm slot)",
    "queued_at": "2026-11-24T05:33+11:00",
@@ -696,19 +709,6 @@
     "9/9 Frontier: AI-designed antibiotics. Generative models produced new compounds active against gonorrhoea and MRSA in mice (Cell 2025). None has reached human trials yet. #AMR"
    ],
    "typefully_id": "12141551"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "noon",
-   "pin": true,
-   "note": "Noon trend quiz: ibuprofen recall (US Health 'ibuprofen recall' 10,000+) → NSAID triple whammy",
-   "thread": [
-    "A US ibuprofen recall is trending. Kidney quiz:\n\nThe 'triple whammy' that can injure kidneys is an anti-inflammatory like ibuprofen, plus a diuretic, plus which?\n\nA) A statin\nB) An ACE inhibitor or sartan\nC) Paracetamol\nD) An antihistamine\n\nGuess, then check the answer below. 👇",
-    "Answer: B. Each of the three cuts blood flow through the kidney's filters in a different way. Together, especially when dehydrated (gastro, a heatwave), they can cause acute kidney injury. On blood pressure tablets? Check with a pharmacist or GP before anti-inflammatories.",
-    "Anti-inflammatories (NSAIDs) guide → https://maladywise.com/medicines/nsaids/"
-   ],
-   "typefully_id": "12207165",
-   "queued_at": "2026-11-26T19:54+11:00"
   },
   {
    "date": "2026-11-28",
@@ -734,6 +734,19 @@
   },
   {
    "date": "2026-11-28",
+   "slot": "late",
+   "note": "X is cool: shoulder-tip pain (rewritten 20 Nov: clinician-first style; planned draft, owner confirms)",
+   "thread": [
+    "Shoulder-tip pain from the abdomen: the diaphragm's nerve (phrenic, C3–C5) shares the C4 dermatome (highlighted), so the brain blames the shoulder.\n\nPearl: Kehr's sign. Left shoulder-tip pain after trauma = think splenic rupture. Childbearing age? Ruptured ectopic."
+   ],
+   "image": "assets/social/xcool/dermatomes.png",
+   "planned": true,
+   "pin": true,
+   "typefully_id": "12041897",
+   "queued_at": "2026-11-20T00:44+11:00"
+  },
+  {
+   "date": "2026-11-28",
    "note": "Sat: deep dive #8 thread (ADHD) (moved to 6pm: new X strategy)",
    "thread": [
     "1/9 ADHD doesn't end at 18. Worldwide, 2.58% of adults have persistent ADHD with childhood onset: about 140 million people (Song 2021). New deep dive for clinicians, adults in focus 🧵",
@@ -749,19 +762,6 @@
    "slot": "pm",
    "typefully_id": "11932218",
    "queued_at": "2026-11-15T10:25+11:00"
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "late",
-   "note": "X is cool: shoulder-tip pain (rewritten 20 Nov: clinician-first style; planned draft, owner confirms)",
-   "thread": [
-    "Shoulder-tip pain from the abdomen: the diaphragm's nerve (phrenic, C3–C5) shares the C4 dermatome (highlighted), so the brain blames the shoulder.\n\nPearl: Kehr's sign. Left shoulder-tip pain after trauma = think splenic rupture. Childbearing age? Ruptured ectopic."
-   ],
-   "image": "assets/social/xcool/dermatomes.png",
-   "planned": true,
-   "pin": true,
-   "typefully_id": "12041897",
-   "queued_at": "2026-11-20T00:44+11:00"
   },
   {
    "date": "2026-11-29",
@@ -787,16 +787,6 @@
   },
   {
    "date": "2026-11-29",
-   "slot": "pm",
-   "note": "Vaginal oestrogen and mortality thread (owner request; made directly in Typefully 19 Nov)",
-   "typefully_id": 12039710,
-   "thread": [
-    "1/6 Could a cheap vaginal cream help some older women live longer? ...",
-    "6/6 Vaginal oestrogen guide → https://maladywise.com/medicines/vaginal-oestrogen/"
-   ]
-  },
-  {
-   "date": "2026-11-29",
    "slot": "late",
    "note": "X is cool: pulmonary veins (rewritten 20 Nov: clinician-first style; planned draft, owner confirms)",
    "thread": [
@@ -807,6 +797,16 @@
    "pin": true,
    "typefully_id": "12041898",
    "queued_at": "2026-11-20T00:44+11:00"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "pm",
+   "note": "Vaginal oestrogen and mortality thread (owner request; made directly in Typefully 19 Nov)",
+   "typefully_id": 12039710,
+   "thread": [
+    "1/6 Could a cheap vaginal cream help some older women live longer? ...",
+    "6/6 Vaginal oestrogen guide → https://maladywise.com/medicines/vaginal-oestrogen/"
+   ]
   },
   {
    "date": "2026-11-30",
@@ -832,6 +832,19 @@
   },
   {
    "date": "2026-11-30",
+   "slot": "late",
+   "note": "X is cool: patent foramen ovale (rewritten 20 Nov: clinician-first style; planned draft, owner confirms)",
+   "thread": [
+    "About 1 in 4 adults has a patent foramen ovale (highlighted): the fetal flap between the atria that never sealed. Usually harmless.\n\nPearl: in selected adults under 60 with cryptogenic stroke, PFO closure cuts recurrence. Also a risk for diving decompression illness."
+   ],
+   "image": "assets/social/xcool/heart.png",
+   "planned": true,
+   "pin": true,
+   "typefully_id": "12041900",
+   "queued_at": "2026-11-20T00:44+11:00"
+  },
+  {
+   "date": "2026-11-30",
    "note": "Mon: deep dive #11 thread (ME/CFS) (6pm deep-dive slot; Wed 2 Dec pm held by POTS in Typefully)",
    "thread": [
     "1/9 ME/CFS: the illness where a good day is the risky one. Push a little, feel fine, then crash a day or two later for days or weeks. That delayed crash, post-exertional malaise, is the diagnosis. New deep dive for clinicians 🧵",
@@ -847,19 +860,6 @@
    "queued_at": "2026-11-20T00:44+11:00",
    "slot": "pm",
    "typefully_id": "12041901"
-  },
-  {
-   "date": "2026-11-30",
-   "slot": "late",
-   "note": "X is cool: patent foramen ovale (rewritten 20 Nov: clinician-first style; planned draft, owner confirms)",
-   "thread": [
-    "About 1 in 4 adults has a patent foramen ovale (highlighted): the fetal flap between the atria that never sealed. Usually harmless.\n\nPearl: in selected adults under 60 with cryptogenic stroke, PFO closure cuts recurrence. Also a risk for diving decompression illness."
-   ],
-   "image": "assets/social/xcool/heart.png",
-   "planned": true,
-   "pin": true,
-   "typefully_id": "12041900",
-   "queued_at": "2026-11-20T00:44+11:00"
   },
   {
    "date": "2026-12-01",
@@ -916,6 +916,20 @@
   },
   {
    "date": "2026-12-03",
+   "note": "Weekly Short (video): Zebritis #2, 19 Oct 2026",
+   "thread": [
+    "Name a type of white blood cell. Easy, right? The common answer scores 1 point. The rarest scores 20. Did you know the unicorn before the end of the video? #MedTwitter",
+    "Can you find the unicorn? → https://maladywise.com/zebritis/"
+   ],
+   "short": {
+    "series": "rarest",
+    "puzzle_date": "2026-10-19"
+   },
+   "typefully_id": "12203152",
+   "queued_at": "2026-11-26T15:11+11:00"
+  },
+  {
+   "date": "2026-12-03",
    "slot": "pm",
    "note": "Thu: deep dive #12 thread (hypermobility) (6pm deep-dive slot; Wed 2 Dec pm held by POTS)",
    "thread": [
@@ -931,20 +945,6 @@
    ],
    "queued_at": "2026-11-23T10:40+11:00",
    "typefully_id": "12118200"
-  },
-  {
-   "date": "2026-12-03",
-   "note": "Weekly Short (video): Zebritis #2, 19 Oct 2026",
-   "thread": [
-    "Name a type of white blood cell. Easy, right? The common answer scores 1 point. The rarest scores 20. Did you know the unicorn before the end of the video? #MedTwitter",
-    "Can you find the unicorn? → https://maladywise.com/zebritis/"
-   ],
-   "short": {
-    "series": "rarest",
-    "puzzle_date": "2026-10-19"
-   },
-   "typefully_id": "12203152",
-   "queued_at": "2026-11-26T15:11+11:00"
   },
   {
    "date": "2026-12-04",
@@ -1177,6 +1177,145 @@
    ],
    "typefully_id": "12842506",
    "queued_at": "2026-12-21T11:09+11:00"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "am",
+   "pin": true,
+   "note": "Daily puzzle: methanol in counterfeit spirits",
+   "puzzle": {
+    "kicker": "Toxicology December",
+    "title": "The drink that wasn't vodka",
+    "body": "A man drinks spirits from an unlabelled bottle at a party. Twelve hours later: blurred vision, <b>“like standing in a snowfield”</b>, and heavy breathing.<br><br>What is it, and what is the antidote?",
+    "mascot": "toxiquest"
+   },
+   "thread": [
+    "Monday poisoning 🧪\n\nSpirits from an unlabelled bottle at a party.\n\n12 hours later: blurred vision, “like standing in a snowfield”. Deep, heavy breathing.\n\nWhat is it, and what's the antidote? Guess, then check the answer below. 👇"
+   ],
+   "answer": [
+    "Answer: methanol poisoning. The delay is the giveaway — methanol itself is fairly harmless until the liver turns it into formic acid, which blinds the optic nerve and drives a severe acidosis.\n\nAntidote: ethanol or fomepizole, to keep the enzyme busy. Plus dialysis and folinic acid.",
+    "Play Toxiquest → https://maladywise.com/toxiquest/"
+   ],
+   "queued_at": "2026-12-21T12:55+11:00"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "am",
+   "pin": true,
+   "note": "Daily puzzle: holiday heart syndrome",
+   "puzzle": {
+    "kicker": "Spot the pattern",
+    "title": "Palpitations after the party",
+    "body": "34, fit, no heart history. Two days of palpitations after a long weekend of drinking.<br><br>ECG: <b>irregularly irregular, no P waves.</b> Bloods normal.<br><br>What is this called, and what does it usually do?",
+    "mascot": "arrhythmix"
+   },
+   "thread": [
+    "Tuesday ECG ❤️\n\n34. Fit. No heart history.\n\nPalpitations for two days after a big weekend.\n\nIrregularly irregular. No P waves.\n\nWhat's it called, and what happens next? Guess, then check the answer below. 👇"
+   ],
+   "answer": [
+    "Answer: holiday heart syndrome — atrial fibrillation triggered by a binge, first described in 1978 in people admitted after weekends and holidays.\n\nMost revert on their own within 24 hours. The point is not the AF: it's that this is a warning shot, and the recurrence rate is high if the drinking doesn't change.",
+    "Play Arrhythmix → https://maladywise.com/arrhythmix/"
+   ],
+   "queued_at": "2026-12-21T12:55+11:00"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "am",
+   "pin": true,
+   "note": "Daily puzzle: scaphoid fracture with a normal X-ray",
+   "puzzle": {
+    "kicker": "The X-ray lies",
+    "title": "Backyard cricket, sore wrist",
+    "body": "Fell on an outstretched hand diving for a catch. Wrist hurts in the hollow at the base of the thumb.<br><br><b>X-ray: normal.</b><br><br>What do you do, and why does it matter so much?",
+    "mascot": "opacitis"
+   },
+   "thread": [
+    "Wednesday puzzle 🩻\n\nDived for a catch, fell on an outstretched hand.\n\nPain in the hollow at the base of the thumb.\n\nX-ray NORMAL.\n\nWhat now — and why does it matter? Guess, then check the answer below. 👇"
+   ],
+   "answer": [
+    "Answer: treat it as a scaphoid fracture anyway. Up to 1 in 4 don't show on the first X-ray.\n\nTenderness in the anatomical snuffbox means splint and re-image, or go straight to MRI. The scaphoid's blood supply enters from the far end, so a missed fracture can starve the bone and end in arthritis at 30."
+   ],
+   "queued_at": "2026-12-21T12:55+11:00"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "am",
+   "pin": true,
+   "note": "Daily puzzle: alcoholic ketoacidosis",
+   "puzzle": {
+    "kicker": "For the clinicians",
+    "title": "Vomiting, acidotic, glucose 5.1",
+    "body": "Drinking heavily for days, eating nothing, now vomiting. Looks dreadful.<br><br><b>Glucose 5.1. Anion gap 24. Ketones positive.</b><br><br>Not diabetic. What is it, and what must you give first?",
+    "mascot": "panelysis"
+   },
+   "thread": [
+    "New Year's Eve, for the clinicians 🩺\n\nDays of heavy drinking, no food, now vomiting.\n\nGlucose 5.1. Anion gap 24. Ketones positive.\n\nNot diabetic.\n\nWhat is it — and what goes in first? Guess, then check the answer below. 👇"
+   ],
+   "answer": [
+    "Answer: alcoholic ketoacidosis. Starvation plus alcohol, with a near-normal glucose, which is exactly why it gets missed or mislabelled as DKA.\n\nThiamine BEFORE any glucose, or you can precipitate Wernicke's. Then saline and glucose; insulin is not the treatment here.",
+    "Happy New Year from Malady Wise 🎉"
+   ],
+   "queued_at": "2026-12-21T12:55+11:00"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "am",
+   "pin": true,
+   "note": "Tropical January opener: fever in a returned traveller",
+   "puzzle": {
+    "kicker": "🌴 Tropical January",
+    "title": "The question that comes first",
+    "body": "A new month, a new theme: the diseases of hot places.<br><br>Someone comes home from the tropics with a fever. Before anything else, <b>one diagnosis has to be excluded.</b><br><br>Which, and how long does the window stay open?",
+    "mascot": "travel"
+   },
+   "thread": [
+    "🌴 Tropical January starts today.\n\nAll month: jungle fevers, reef stings and the illnesses that come home in the luggage.\n\nTo open it — someone returns from the tropics with a fever. One diagnosis must be excluded first. Which, and for how long? 👇"
+   ],
+   "answer": [
+    "Answer: malaria, and the window is twelve months, not two weeks.\n\nThick and thin films, repeated at 12–24 hours and again if still suspected. Prophylaxis doesn't exclude it. People look well right up until they don't — falciparum can go from fine to critical inside a day.",
+    "Everything tropical, in one place → https://maladywise.com/tropical/"
+   ],
+   "queued_at": "2026-12-21T12:55+11:00"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "am",
+   "pin": true,
+   "note": "Daily puzzle: Irukandji syndrome",
+   "puzzle": {
+    "kicker": "🌴 Tropical January",
+    "title": "The sting you barely feel",
+    "body": "Swimming off a north Queensland beach. A minor sting, barely worth mentioning.<br><br><b>Half an hour later:</b> crushing back pain, vomiting, sweating, and a sense that something is terribly wrong.<br><br>What happened?",
+    "mascot": "toxiquest"
+   },
+   "thread": [
+    "Saturday sting 🪷\n\nNorth Queensland. A sting so minor she almost didn't mention it.\n\nThirty minutes later: crushing back pain, vomiting, drenching sweat, and a feeling of impending doom.\n\nWhat happened? Guess, then check the answer below. 👇"
+   ],
+   "answer": [
+    "Answer: Irukandji syndrome, from a jellyfish the size of a fingernail.\n\nThe delay is the signature. A massive catecholamine surge drives the pain, the sweating and sometimes dangerous hypertension or heart failure.\n\nVinegar, then hospital — opioids in serious doses, and watch the blood pressure.",
+    "Play Toxiquest → https://maladywise.com/toxiquest/"
+   ],
+   "queued_at": "2026-12-21T12:55+11:00"
+  },
+  {
+   "date": "2027-01-03",
+   "slot": "am",
+   "pin": true,
+   "note": "Daily puzzle: melioidosis in the wet season",
+   "puzzle": {
+    "kicker": "🌴 Tropical January",
+    "title": "The great imitator of the wet",
+    "body": "Darwin, February. Diabetic man, fever and cough for a week after heavy rain. Treated for pneumonia, not improving.<br><br><b>Blood cultures: a Gram-negative with bipolar staining.</b><br><br>What is it, and where did he get it?",
+    "mascot": "grandrounds"
+   },
+   "thread": [
+    "Sunday, for the clinicians 🩺\n\nDarwin. Wet season. Diabetic man, a week of fever and cough after heavy rain. Failing treatment for pneumonia.\n\nBlood cultures: Gram-negative, bipolar “safety pin” staining.\n\nWhat is it, and where from? Guess, then check the answer below. 👇"
+   ],
+   "answer": [
+    "Answer: melioidosis, from Burkholderia pseudomallei living in the soil and surface water. He got it from the mud, through skin or by inhaling it after the rain.\n\nDiabetes, kidney disease and heavy alcohol use are the risk factors. Ceftazidime or meropenem, then months of eradication therapy — it relapses otherwise.",
+    "More tropical medicine → https://maladywise.com/tropical/"
+   ],
+   "queued_at": "2026-12-21T12:55+11:00"
   }
  ]
 }
