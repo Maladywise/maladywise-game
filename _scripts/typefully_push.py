@@ -175,7 +175,12 @@ def scheduled_dates(sid):
         s = d.get("scheduled_date") or d.get("publish_at")
         if s:
             t = datetime.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(SYD)
-            out.add("%s|%s" % (t.date().isoformat(), "late" if t.hour >= 20 else "pm" if t.hour >= 16 else "noon" if t.hour >= 11 else "am"))
+            # 21 Dec 2026 (owner): the 9am MCQ posts are made outside this queue and used to bucket as
+            # "am", so every day looked taken and the 7:30am puzzle was held back every single run.
+            # 8am to 11am is its own bucket, which the queue never uses, so it can no longer clash.
+            slot = ("late" if t.hour >= 20 else "pm" if t.hour >= 16 else "noon" if t.hour >= 11
+                    else "nine" if (t.hour, t.minute) >= (8, 30) else "am")
+            out.add("%s|%s" % (t.date().isoformat(), slot))
     return out
 
 
