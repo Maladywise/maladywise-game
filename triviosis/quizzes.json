@@ -7027,17 +7027,37 @@
   "date": "2026-12-22",
   "number": 66,
   "difficulty": "Easy",
-  "theme": "Numbers and notebooks",
+  "theme": "Coronaviruses, camels and colds",
   "questions": [
    {
-    "q": "The BMJ’s 2026 Christmas issue showed that half of Santa’s ‘naughtiest’ children look nice a year later, even if nothing has changed. This is called?",
-    "a": "Regression to the mean",
+    "q": "China has just reported three MERS cases in Urumqi. In 2003 its cousin SARS reached people through which market animal?",
+    "a": "Masked palm civets",
     "w": [
-     "The placebo effect",
-     "Survivorship bias",
-     "The Hawthorne effect"
+     "Pangolins",
+     "Bamboo rats",
+     "Macaques"
     ],
-    "e": "In the simulation, 30 of the 61 naughtiest children moved off the list by chance alone. Extreme results tend to drift back towards average, which is why trials need a control group."
+    "e": "Civets in a Shenzhen market carried SARS-like virus (Guan et al, Science 2003); bats are the likely original source. MERS mostly comes from dromedary camels, but the Urumqi patients had no known camel contact (WHO, Dec 2026)."
+   },
+   {
+    "q": "SARS-CoV-2 enters cells through ACE2. Which receptor does MERS coronavirus use?",
+    "a": "DPP-4",
+    "w": [
+     "CD4",
+     "Aminopeptidase N",
+     "TMPRSS2"
+    ],
+    "e": "Dipeptidyl peptidase-4, also called CD26 (Raj et al, Nature 2013), the same enzyme that gliptin diabetes tablets block. Aminopeptidase N is the receptor for the cold virus 229E."
+   },
+   {
+    "q": "The MERS incubation period is up to about how long, which sets the length of contact monitoring?",
+    "a": "14 days",
+    "w": [
+     "5 days",
+     "21 days",
+     "42 days"
+    ],
+    "e": "WHO gives 2 to 14 days. In Urumqi, 367 contacts were traced and none of the 281 who had finished 14 days of monitoring tested positive."
    },
    {
     "q": "Ramanujan was born on this day in 1887. When G.H. Hardy visited him in hospital and mentioned a dull taxi number, he replied it was the smallest sum of two cubes in two ways. Which number?",
@@ -7050,6 +7070,36 @@
     "e": "Now called the taxicab number. Doctors have never found a way to answer a colleague like that on rounds."
    },
    {
+    "q": "South Korea's 2015 MERS outbreak began with one imported case and reached 186 cases. Where did the spread happen?",
+    "a": "In health care facilities",
+    "w": [
+     "On aeroplanes",
+     "In schools and childcare",
+     "In homes and families"
+    ],
+    "e": "WHO linked every case to health care settings, and 26 were health workers. Early triage, masks and isolating anyone with fever and recent Middle East travel are the lesson."
+   },
+   {
+    "q": "US news this month calls it a 'mystery virus': cold symptoms, negative flu and COVID swabs. Which virus causes the most colds?",
+    "a": "Rhinovirus",
+    "w": [
+     "Adenovirus",
+     "Human metapneumovirus",
+     "Respiratory syncytial virus"
+    ],
+    "e": "Rhinoviruses are the most frequent cause of colds (CDC), and there are many types. A negative flu and COVID test rules out two viruses, not all of them."
+   },
+   {
+    "q": "Human metapneumovirus belongs to the same virus family as which one?",
+    "a": "RSV",
+    "w": [
+     "Influenza",
+     "Enterovirus",
+     "Adenovirus"
+    ],
+    "e": "Both are pneumoviruses. hMPV was only identified in 2001, in the Netherlands, but blood tests suggested it had been infecting people for at least 50 years (van den Hoogen, Nature Medicine 2001)."
+   },
+   {
     "q": "The number needed to treat is 1 divided by?",
     "a": "The absolute risk reduction",
     "w": [
@@ -7060,74 +7110,24 @@
     "e": "If a drug drops risk from 5% to 3%, the absolute reduction is 2%, so you treat 50 people for one to benefit."
    },
    {
-    "q": "William Gosset published the t-test as ‘Student’ because which employer banned staff from publishing?",
-    "a": "Guinness",
+    "q": "Influenza A subtypes such as H3N2 are named after which two surface proteins?",
+    "a": "Haemagglutinin and neuraminidase",
     "w": [
-     "The Bank of England",
-     "Cadbury",
-     "The Royal Mail"
+     "Haemagglutinin and nucleoprotein",
+     "Hyaluronidase and neuraminidase",
+     "Hexon and nucleocapsid protein"
     ],
-    "e": "Statistics, brought to you by stout. Small samples of barley needed careful maths."
+    "e": "There are 18 H and 11 N subtypes (CDC). Oseltamivir blocks neuraminidase, so new virus particles can't leave the infected cell."
    },
    {
-    "q": "A Type II error is?",
-    "a": "A false negative",
+    "q": "Diranersen, the 'Alzheimer's jab' trending in the UK, is an antisense drug that lowers which protein?",
+    "a": "Tau",
     "w": [
-     "A false positive",
-     "A sampling error",
-     "A rounding error"
+     "Amyloid beta",
+     "Alpha-synuclein",
+     "Huntingtin"
     ],
-    "e": "It misses an effect that’s really there. Type I sees one that isn’t."
-   },
-   {
-    "q": "The conventional threshold for ‘statistical significance’ is a p-value below?",
-    "a": "0.05",
-    "w": [
-     "0.5",
-     "0.005",
-     "0.01"
-    ],
-    "e": "Ronald Fisher suggested it as a convenient choice in the 1920s, not as a law of nature."
-   },
-   {
-    "q": "A test’s sensitivity is the proportion of?",
-    "a": "People with the disease who test positive",
-    "w": [
-     "People without the disease who test negative",
-     "Positive results that are true",
-     "All tests that are correct"
-    ],
-    "e": "A highly sensitive test, if negative, helps rule the disease out. Your examiners will insist."
-   },
-   {
-    "q": "A drug cuts a risk from 2 in 1,000 to 1 in 1,000. That’s a relative reduction of 50%. The absolute reduction is?",
-    "a": "0.1%",
-    "w": [
-     "1%",
-     "5%",
-     "50%"
-    ],
-    "e": "Headlines prefer the first figure. Be suspicious of big numbers and small denominators."
-   },
-   {
-    "q": "In a normal distribution, about 95% of values fall within how many standard deviations of the mean?",
-    "a": "2",
-    "w": [
-     "1",
-     "3",
-     "10"
-    ],
-    "e": "About 68% are within one. A very tidy bell, but real patients rarely read the textbook."
-   },
-   {
-    "q": "In the 1950s, Oxford doctor Alice Stewart compared 1,000 pairs of children and linked childhood cancer to what during pregnancy?",
-    "a": "Abdominal X-rays",
-    "w": [
-     "Flu infections",
-     "Regular aspirin",
-     "Severe anaemia"
-    ],
-    "e": "Mothers of children who had died of cancer reported X-rays in pregnancy far more often. Many experts didn’t believe her. A US study of over 700,000 children backed her up in 1962."
+    "e": "It is injected into the spinal fluid. In the phase 2 CELIA trial, 60 mg twice a year slowed decline by 38% on an everyday-function scale over 2 years versus placebo. A phase 3 trial is still needed (UCL, Nov 2026)."
    }
   ]
  },

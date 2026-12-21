@@ -2778,6 +2778,36 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-20T08:45Z (7:45pm Sydney) via workflow dispatch. Skipped: 'morphine' (no current story found; oral opioid shortage pages are 2024–25), PJ.2.1/perijove covid (14 Dec), Uniphyllin recall (20 Dec), Wisconsin measles (20 Dec), Ladera Ranch cancer cluster (sensitive, unverified), dentist wrong-tooth story (individual case), Bundibugyo Ebola and Nipah (sensitive, used recently), CCHF Senegal (no natural fit), named people and politics."
+  },
+  {
+   "date": "2026-12-22",
+   "main_theme": "MERS coronavirus in Urumqi, China (US Health 'mers', 'síndrome respiratorio de oriente medio'; WHO statement 20 Dec 2026: three cases, one death, no camel contact or travel, source undetermined, 367 contacts traced), with US 'mystery virus' colds and influenza A. Ramanujan's birthday (priority 4) and Date Nut Bread Day (priority 5) stay as nods via the monthly build's Gridectomy, Linkase, Panelysis, Anatomegaly, Zebritis SI prefixes, Comorbix calculator group and two Triviosis questions.",
+   "source": "trend",
+   "terms_used": [
+    "MERS in Urumqi (WHO, 20 Dec 2026): Triviosis 'Coronaviruses, camels and colds' replaces 'Numbers and notebooks' (8 new questions: SARS and civets, DPP-4 receptor, 14-day incubation, 2015 Korea hospital spread; 1729 and NNT kept as the Ramanujan nod)",
+    "'mystery virus' (US Health; local US news 11-12 Dec 2026, seasonal viruses with negative flu/COVID swabs): Triviosis rhinovirus and hMPV questions",
+    "influenza A (US Health): Triviosis haemagglutinin and neuraminidase (CDC: 18 H, 11 N)",
+    "alzheimers jab (GB Health; diranersen, CELIA phase 2, UCL Nov 2026): Triviosis tau question",
+    "camels and MERS: Zebritis 'Name a living member of the camel family' (wild Bactrian camel unicorn) replaces the GRADE prompt",
+    "hospital spread of MERS: Comorbix 'Protective kit on an infection ward' (GOWN GLOVES GOGGLES RESPIRATOR) replaces 'Kinds of bias in research'",
+    "coronavirus spike protein: Wordemic SPIKE replaces COUNT",
+    "zoonotic spillover: Wordemic Long SPILLOVER replaces PSAMMOMA (moved to reserve.json)",
+    "9am MCQ: already scheduled (choking), left as is"
+   ],
+   "niche_terms": [
+    "MERS-CoV DPP-4 receptor",
+    "diranersen / tau antisense",
+    "human metapneumovirus",
+    "wild Bactrian camel"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic",
+    "wordemic-long"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-21T08:45Z (7:45pm Sydney) via workflow dispatch. Sensitive: the MERS death is mentioned only as fact in no puzzle; no blame on Xinjiang or camels' owners. Skipped: Regis aged care, Queen Elizabeth University Hospital, dentist wrong tooth (individual cases), EV-D68 and secret weight loss medication (used 21 Dec), COVID vaccine (no specific story), named people and politics."
   }
  ],
  "suggested_days": [
