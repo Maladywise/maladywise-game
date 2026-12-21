@@ -96,7 +96,7 @@ window.MW_GAMES = [
       "Its stats and streak are its own, separate from Wordemic.",
       "A new word arrives at midnight, Sydney time."
     ] },
-  { id: "comorbix", normieMascot: true, kind: "Word groups", name: "Comorbix", path: "comorbix/", live: true, special: { dow: 4, from: "2026-12-10", short: "\ud83d\udfea Super Thu", label: "\ud83d\udfea Super Comorbix \u00b7 5 groups of 5" }, store: { stats: "cmx-stats", day: "cmx-day-", labels: ["0", "1", "2", "3", "X"], distTitle: " (mistakes per win)" },
+  { id: "comorbix", normieMascot: true, kind: "Word groups", name: "Comorbix", path: "comorbix/", live: true, special: { dow: 4, from: "2026-12-10", short: "\ud83d\udfea Super Thu", label: "\ud83d\udfea Super Comorbix \u00b7 5 groups of 5", help1: "Find five groups of five terms that share something. Some words fit more than one group." }, store: { stats: "cmx-stats", day: "cmx-day-", labels: ["0", "1", "2", "3", "X"], distTitle: " (mistakes per win)" },
     normie: { kind: "Word groups", tagline: "Sixteen words. Four groups. Trust no one.", quip: "Like a group chat, but everyone agrees at the end.", helpQuip: "Red herrings are deliberate. Trust no one.", help: [
       "Find four groups of four words that share something. Normie mode: everyday words, no medicine.",
       "Tap four tiles and press Submit. Get a group right and it locks in.",

@@ -516,3 +516,11 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
   before scheduling recaps past that.
 - Placed only where the displaced theme is NOT tied to a date. World days own most slots; 18 Jan and
   29 Jan were free, and the themes that moved (Word roots, Diagnostic puzzles) went to 2 and 3 Feb.
+
+## Comorbix
+
+- Thursday is Super Comorbix: 5 groups of 5, difficulty Hard, and the puzzle record MUST carry `"super": true`. Without the flag the grid renders 5x5 but the game tells the player to make four groups of four and allows four mistakes instead of five.
+- Tuesday is bumped one step to Medium (in force since Dec 2026). Every other day follows the weekday map: Sun Genius, Mon Easy, Wed Medium, Fri/Sat Hard.
+- Group `info` is capped at 160 characters; site_check.py enforces it.
+- Check a new month's group labels against the back catalogue before writing. A label may return, but not with most of the same words inside a couple of months.
+- A game with a `special` day can override the one-line rule under the title with `special.help1` in games.js, the same way `special.tagline` overrides the tagline.

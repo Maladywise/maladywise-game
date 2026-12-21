@@ -1,0 +1,1498 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 108,
+  "difficulty": "Easy",
+  "groups": [
+   {
+    "label": "Signs you take with a stethoscope",
+    "words": [
+     "MURMUR",
+     "CRACKLES",
+     "WHEEZE",
+     "BRUIT"
+    ],
+    "info": "Four sounds, four meanings. A bruit is turbulent flow over an artery; crackles are small airways popping open.",
+    "level": 1
+   },
+   {
+    "label": "Zebras: rare conditions doctors are taught to remember",
+    "words": [
+     "PORPHYRIA",
+     "WILSON",
+     "FABRY",
+     "ADDISON"
+    ],
+    "info": "February is zebra month. All four are rare, all four are treatable, and all four are famously missed for years.",
+    "level": 2
+   },
+   {
+    "label": "Things that come in pairs in the body",
+    "words": [
+     "KIDNEYS",
+     "LUNGS",
+     "ADRENALS",
+     "OVARIES"
+    ],
+    "info": "You can live well with one kidney and one lung. One adrenal is also enough.",
+    "level": 3
+   },
+   {
+    "label": "___ blocker",
+    "words": [
+     "BETA",
+     "SUN",
+     "ROAD",
+     "SPAM"
+    ],
+    "info": "Beta blocker, sunblocker, roadblock and spam blocker. Beta blockers were a British invention and won a Nobel prize.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "number": 109,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Groundhog Day",
+    "words": [
+     "PUNXSUTAWNEY",
+     "SHADOW",
+     "SIX MORE WEEKS",
+     "BILL MURRAY"
+    ],
+    "info": "2 February. Phil sees his shadow, winter continues. The 1993 film made the phrase mean a day on repeat.",
+    "level": 1
+   },
+   {
+    "label": "Conditions that genuinely repeat themselves",
+    "words": [
+     "CLUSTER HEADACHE",
+     "GOUT",
+     "BIPOLAR",
+     "FAMILIAL FEVER"
+    ],
+    "info": "All episodic and all recurrent. Familial Mediterranean fever causes fever and pain attacks lasting a day or three.",
+    "level": 2
+   },
+   {
+    "label": "Rhythms the body keeps",
+    "words": [
+     "CIRCADIAN",
+     "MENSTRUAL",
+     "SINUS",
+     "PERISTALSIS"
+    ],
+    "info": "Daily, monthly, cardiac and gut. Peristalsis is the wave that moves food along.",
+    "level": 3
+   },
+   {
+    "label": "___ loop",
+    "words": [
+     "FEEDBACK",
+     "LOOP OF HENLE",
+     "CLOSED",
+     "OPEN"
+    ],
+    "info": "Feedback loop, the loop of Henle in the kidney, closed loop obstruction, open loop. A closed loop bowel obstruction is a surgical emergency.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "number": 110,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Causes of a raised calcium",
+    "words": [
+     "HYPERPARATHYROIDISM",
+     "MALIGNANCY",
+     "SARCOIDOSIS",
+     "LITHIUM"
+    ],
+    "info": "Stones, bones, abdominal groans and psychic moans. Two causes account for nine in ten: the parathyroids and cancer.",
+    "level": 1
+   },
+   {
+    "label": "Bones of the wrist and hand",
+    "words": [
+     "SCAPHOID",
+     "LUNATE",
+     "TRAPEZIUM",
+     "HAMATE"
+    ],
+    "info": "A missed scaphoid fracture can kill the bone, because its blood comes in from one end only.",
+    "level": 2
+   },
+   {
+    "label": "Famous Marys",
+    "words": [
+     "CURIE",
+     "SHELLEY",
+     "POPPINS",
+     "MAGDALENE"
+    ],
+    "info": "Marie Curie remains the only person with Nobel prizes in two different sciences.",
+    "level": 3
+   },
+   {
+    "label": "___ sign",
+    "words": [
+     "MURPHY",
+     "CULLEN",
+     "TINEL",
+     "VITAL"
+    ],
+    "info": "Murphy for the gallbladder, Cullen for bleeding around the navel, Tinel for a tapped nerve, and vital signs.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "number": 111,
+  "difficulty": "Hard",
+  "super": true,
+  "groups": [
+   {
+    "label": "Cancer screening programmes in Australia",
+    "words": [
+     "BOWEL",
+     "BREAST",
+     "CERVICAL",
+     "LUNG",
+     "PROSTATE CHECK"
+    ],
+    "info": "World Cancer Day. Bowel, breast and cervical are national programmes; lung screening began in 2025. Prostate is a conversation, not a programme.",
+    "level": 1
+   },
+   {
+    "label": "Markers used to follow a known cancer",
+    "words": [
+     "CA 19 9",
+     "CA 15 3",
+     "LDH",
+     "THYROGLOBULIN",
+     "CHROMOGRANIN A"
+    ],
+    "info": "None is a screening test. They are for watching a cancer already diagnosed, which is a different job entirely.",
+    "level": 2
+   },
+   {
+    "label": "Red flags that mean see someone now",
+    "words": [
+     "WEIGHT LOSS",
+     "NIGHT SWEATS",
+     "BLOOD IN STOOL",
+     "NEW LUMP",
+     "HOARSE SIX WEEKS"
+    ],
+    "info": "A hoarse voice lasting more than six weeks needs a look at the larynx, smoker or not.",
+    "level": 3
+   },
+   {
+    "label": "Cancers with a known infectious cause",
+    "words": [
+     "LIVER",
+     "STOMACH",
+     "NASOPHARYNGEAL",
+     "KAPOSI SARCOMA",
+     "OROPHARYNGEAL"
+    ],
+    "info": "HPV, hepatitis B and C, Helicobacter pylori, Epstein-Barr and HHV-8. Roughly one cancer in six worldwide.",
+    "level": 4
+   },
+   {
+    "label": "___ cell",
+    "words": [
+     "SICKLE",
+     "STEM",
+     "MAST",
+     "SQUAMOUS",
+     "SMALL"
+    ],
+    "info": "Sickle cell, stem cell, mast cell, squamous cell and small cell. Two of them name cancers.",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "number": 112,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Drugs whose names hide what they do",
+    "words": [
+     "WARFARIN",
+     "ASPIRIN",
+     "METFORMIN",
+     "DIGOXIN"
+    ],
+    "info": "Warfarin is named after the Wisconsin Alumni Research Foundation, aspirin after the meadowsweet plant Spiraea.",
+    "level": 1
+   },
+   {
+    "label": "Plants behind famous medicines",
+    "words": [
+     "WILLOW",
+     "FOXGLOVE",
+     "POPPY",
+     "YEW"
+    ],
+    "info": "Aspirin, digoxin, morphine and paclitaxel. Four of the most useful drugs in medicine started in a hedgerow.",
+    "level": 2
+   },
+   {
+    "label": "Conditions named after a place",
+    "words": [
+     "LYME",
+     "EBOLA",
+     "MARBURG",
+     "ROSS RIVER"
+    ],
+    "info": "A Connecticut town, a Congolese river, a German city, and a river in Queensland.",
+    "level": 3
+   },
+   {
+    "label": "___ disease",
+    "words": [
+     "CROHN",
+     "GRAVES",
+     "PAGET",
+     "MAD COW"
+    ],
+    "info": "Three eponyms and one that never got a doctor's name.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "number": 113,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Reasons a blood test gets repeated",
+    "words": [
+     "HAEMOLYSED",
+     "CLOTTED",
+     "WRONG TUBE",
+     "UNLABELLED"
+    ],
+    "info": "An unlabelled tube is never run, however hard the stick was. It is the one error with no safe workaround.",
+    "level": 1
+   },
+   {
+    "label": "Blood tube colours and what they hold",
+    "words": [
+     "PURPLE EDTA",
+     "GOLD SERUM",
+     "BLUE CITRATE",
+     "GREY FLUORIDE"
+    ],
+    "info": "Purple for the full blood count, gold for chemistry, blue for clotting, grey for glucose and alcohol.",
+    "level": 2
+   },
+   {
+    "label": "Olympic winter sports",
+    "words": [
+     "LUGE",
+     "SKELETON",
+     "CURLING",
+     "BIATHLON"
+    ],
+    "info": "Skeleton is head first, luge is feet first. Biathlon pairs cross-country skiing with rifle shooting.",
+    "level": 3
+   },
+   {
+    "label": "___ count",
+    "words": [
+     "BLOOD",
+     "PLATELET",
+     "CELL",
+     "COUNTDOWN"
+    ],
+    "info": "Blood count, platelet count, cell count and countdown. The odd one out reads backwards.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "number": 114,
+  "difficulty": "Genius",
+  "groups": [
+   {
+    "label": "Conditions that can present as psychosis",
+    "words": [
+     "THYROTOXICOSIS",
+     "CUSHING",
+     "B12 DEFICIENCY",
+     "ENCEPHALITIS"
+    ],
+    "info": "Autoimmune encephalitis in particular. A first psychosis with fever, seizures or odd movements needs a medical work-up.",
+    "level": 1
+   },
+   {
+    "label": "Autoantibodies and their targets",
+    "words": [
+     "ANTI CCP",
+     "ANTI TTG",
+     "ANTI GBM",
+     "ANTI NMDAR"
+    ],
+    "info": "Rheumatoid joints, coeliac bowel, kidney basement membrane, and the receptor behind that encephalitis.",
+    "level": 2
+   },
+   {
+    "label": "Things measured in units per litre",
+    "words": [
+     "ALT",
+     "LDH",
+     "CK",
+     "AMYLASE"
+    ],
+    "info": "All enzymes, all leaking from damaged cells. Which cells is the whole question.",
+    "level": 3
+   },
+   {
+    "label": "Hidden body parts",
+    "words": [
+     "SHINBONE",
+     "EARWIG",
+     "HIPPOCAMPUS",
+     "LIVERPOOL"
+    ],
+    "info": "Shin, ear, hip and liver. The hippocampus is named for a seahorse, which is a separate joke entirely.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "number": 115,
+  "difficulty": "Easy",
+  "groups": [
+   {
+    "label": "What a GP checks at a skin check",
+    "words": [
+     "ASYMMETRY",
+     "BORDER",
+     "COLOUR",
+     "DIAMETER"
+    ],
+    "info": "The ABCD of melanoma, plus E for evolving. A spot that changes beats a spot that looks odd.",
+    "level": 1
+   },
+   {
+    "label": "Sun protection that works",
+    "words": [
+     "SHADE",
+     "HAT",
+     "SUNSCREEN",
+     "SLEEVES"
+    ],
+    "info": "Slip, slop, slap, seek, slide. Shade and clothing do more than sunscreen alone.",
+    "level": 2
+   },
+   {
+    "label": "Australian beaches",
+    "words": [
+     "BONDI",
+     "CRONULLA",
+     "NOOSA",
+     "BELLS"
+    ],
+    "info": "Bells Beach in Victoria hosts the longest-running surfing competition in the world.",
+    "level": 3
+   },
+   {
+    "label": "___ mole",
+    "words": [
+     "ATYPICAL",
+     "MOLE GRIP",
+     "GUACAMOLE",
+     "CHIPMUNK"
+    ],
+    "info": "Hidden moles. Guacamole comes from the Nahuatl for avocado sauce.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "number": 116,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Causes of a chronic cough",
+    "words": [
+     "ASTHMA",
+     "REFLUX",
+     "POST NASAL DRIP",
+     "ACE INHIBITOR"
+    ],
+    "info": "Three of them are the classic triad. The fourth is a tablet, and stopping it is the test.",
+    "level": 1
+   },
+   {
+    "label": "Inhaler types",
+    "words": [
+     "METERED DOSE",
+     "DRY POWDER",
+     "SOFT MIST",
+     "NEBULISER"
+    ],
+    "info": "Technique matters more than device. Most people using a puffer without a spacer get a fraction of the dose.",
+    "level": 2
+   },
+   {
+    "label": "Mardi Gras and Shrove Tuesday",
+    "words": [
+     "PANCAKES",
+     "BEADS",
+     "KING CAKE",
+     "CARNIVAL"
+    ],
+    "info": "Shrove Tuesday falls on 9 February in 2027, the day before Ash Wednesday. Pancakes used up the fat and eggs before Lent.",
+    "level": 3
+   },
+   {
+    "label": "___ flip",
+    "words": [
+     "PANCAKE",
+     "FLIP FLOP",
+     "BACKFLIP",
+     "FLIPPER"
+    ],
+    "info": "Pancake flip, flip flop, backflip and flipper.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "number": 117,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Rare bleeding disorders",
+    "words": [
+     "VON WILLEBRAND",
+     "HAEMOPHILIA",
+     "FACTOR V LEIDEN",
+     "ITP"
+    ],
+    "info": "One of these is the opposite problem: factor V Leiden causes clots, not bleeding. A classic trap.",
+    "level": 1
+   },
+   {
+    "label": "Clues to a bleeding tendency",
+    "words": [
+     "EASY BRUISING",
+     "HEAVY PERIODS",
+     "NOSEBLEEDS",
+     "GUM BLEEDING"
+    ],
+    "info": "Heavy periods are the most commonly ignored. Von Willebrand disease affects about one per cent of people.",
+    "level": 2
+   },
+   {
+    "label": "Red things",
+    "words": [
+     "GARNET",
+     "CARDINAL",
+     "MARS",
+     "RUBY"
+    ],
+    "info": "A gemstone, a bird, a planet and another gemstone. Mars is red from iron oxide, which is rust.",
+    "level": 3
+   },
+   {
+    "label": "___ bank",
+    "words": [
+     "BLOOD",
+     "PIGGY",
+     "RIVER",
+     "WORLD"
+    ],
+    "info": "Blood bank, piggy bank, river bank and World Bank.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "number": 118,
+  "difficulty": "Hard",
+  "super": true,
+  "groups": [
+   {
+    "label": "Women who changed medicine",
+    "words": [
+     "NIGHTINGALE",
+     "FRANKLIN",
+     "ELION",
+     "BLACKWELL",
+     "APGAR"
+    ],
+    "info": "International Day of Women and Girls in Science. Virginia Apgar invented the score every newborn in the world still gets, in 1952.",
+    "level": 1
+   },
+   {
+    "label": "Firsts for women in Australian medicine",
+    "words": [
+     "CONSTANCE STONE",
+     "CLARA STONE",
+     "MARGARET WHYTE",
+     "DAGMAR BERNE",
+     "LILIAN COOPER"
+    ],
+    "info": "Constance Stone trained overseas because no Australian school would take her. Her sister Clara and Margaret Whyte graduated at Melbourne in 1891.",
+    "level": 2
+   },
+   {
+    "label": "Conditions far commoner in women",
+    "words": [
+     "LUPUS",
+     "MIGRAINE",
+     "HASHIMOTO",
+     "FIBROMYALGIA",
+     "SJOGREN"
+    ],
+    "info": "Autoimmunity runs roughly four to one female. Nobody fully knows why; X chromosome dosage is the leading theory.",
+    "level": 3
+   },
+   {
+    "label": "Conditions that took decades to be believed",
+    "words": [
+     "ENDOMETRIOSIS",
+     "ME CFS",
+     "POTS",
+     "LONG COVID",
+     "VULVODYNIA"
+    ],
+    "info": "Average time to an endometriosis diagnosis in Australia is still around six to seven years.",
+    "level": 4
+   },
+   {
+    "label": "___ science",
+    "words": [
+     "ROCKET",
+     "FORENSIC",
+     "DATA",
+     "POLITICAL",
+     "COMPUTER"
+    ],
+    "info": "Rocket science, forensic science, data science, political science and computer science.",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "number": 119,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Darwin's legacy",
+    "words": [
+     "BEAGLE",
+     "GALAPAGOS",
+     "FINCHES",
+     "NATURAL SELECTION"
+    ],
+    "info": "Born 12 February 1809. He sat on the theory for twenty years before Wallace forced his hand.",
+    "level": 1
+   },
+   {
+    "label": "Evolution in medicine, right now",
+    "words": [
+     "ANTIBIOTIC RESISTANCE",
+     "FLU DRIFT",
+     "CANCER CLONES",
+     "SICKLE TRAIT"
+    ],
+    "info": "Sickle cell trait persists because it protects against malaria. Evolution does not optimise; it trades.",
+    "level": 2
+   },
+   {
+    "label": "Galapagos animals",
+    "words": [
+     "MARINE IGUANA",
+     "BLUE FOOTED BOOBY",
+     "GIANT TORTOISE",
+     "FLIGHTLESS CORMORANT"
+    ],
+    "info": "The marine iguana is the only lizard that forages in the sea.",
+    "level": 3
+   },
+   {
+    "label": "___ theory",
+    "words": [
+     "GERM",
+     "STRING",
+     "CONSPIRACY",
+     "MUSIC"
+    ],
+    "info": "Germ theory, string theory, conspiracy theory and music theory.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "number": 120,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Things that cause a false positive",
+    "words": [
+     "BIOTIN",
+     "RHEUMATOID FACTOR",
+     "HOOK EFFECT",
+     "COLD AGGLUTININS"
+    ],
+    "info": "High-dose biotin supplements skew thyroid and troponin assays. Always ask about supplements before chasing a strange result.",
+    "level": 1
+   },
+   {
+    "label": "Hormones made by the thyroid and its neighbours",
+    "words": [
+     "T4",
+     "T3",
+     "CALCITONIN",
+     "PTH"
+    ],
+    "info": "Three from the thyroid, one from the four parathyroid glands sitting behind it.",
+    "level": 2
+   },
+   {
+    "label": "Unlucky things",
+    "words": [
+     "BLACK CAT",
+     "LADDER",
+     "BROKEN MIRROR",
+     "THIRTEEN"
+    ],
+    "info": "Fear of the number thirteen is triskaidekaphobia. Fear of Friday the thirteenth has its own longer name.",
+    "level": 3
+   },
+   {
+    "label": "___ gland",
+    "words": [
+     "PITUITARY",
+     "SWEAT",
+     "PINEAL",
+     "SALIVARY"
+    ],
+    "info": "The pineal gland makes melatonin and sits almost exactly in the middle of the brain.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "number": 121,
+  "difficulty": "Genius",
+  "groups": [
+   {
+    "label": "Congenital heart defects",
+    "words": [
+     "TETRALOGY OF FALLOT",
+     "VSD",
+     "COARCTATION",
+     "TRANSPOSITION"
+    ],
+    "info": "Congenital Heart Defect Awareness week starts today. About one baby in a hundred is born with one.",
+    "level": 1
+   },
+   {
+    "label": "Parts of the conducting system",
+    "words": [
+     "SA NODE",
+     "AV NODE",
+     "BUNDLE OF HIS",
+     "PURKINJE"
+    ],
+    "info": "The sinoatrial node fires about a hundred thousand times a day without being asked.",
+    "level": 2
+   },
+   {
+    "label": "Valentine's traditions",
+    "words": [
+     "ROSES",
+     "CHOCOLATE",
+     "CARDS",
+     "OYSTERS"
+    ],
+    "info": "Oysters are genuinely rich in zinc. Everything else about their reputation is folklore.",
+    "level": 3
+   },
+   {
+    "label": "___ heart",
+    "words": [
+     "BLEEDING",
+     "ATHLETE",
+     "PURPLE",
+     "HEARTBURN"
+    ],
+    "info": "Bleeding heart, athlete's heart, Purple Heart, heartburn. Athlete's heart is enlargement from training, not disease.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "number": 122,
+  "difficulty": "Easy",
+  "groups": [
+   {
+    "label": "Childhood cancers",
+    "words": [
+     "LEUKAEMIA",
+     "NEUROBLASTOMA",
+     "WILMS",
+     "MEDULLOBLASTOMA"
+    ],
+    "info": "International Childhood Cancer Day. Survival for childhood leukaemia has gone from under one in ten in the 1960s to around nine in ten.",
+    "level": 1
+   },
+   {
+    "label": "Symptoms in a child that need same-day review",
+    "words": [
+     "LIMP",
+     "PERSISTENT FEVER",
+     "UNUSUAL BRUISING",
+     "MORNING HEADACHE"
+    ],
+    "info": "A headache that wakes a child or is worse on waking, with vomiting, needs looking at.",
+    "level": 2
+   },
+   {
+    "label": "Gold things",
+    "words": [
+     "MEDAL",
+     "FISH",
+     "RETRIEVER",
+     "STANDARD"
+    ],
+    "info": "The gold ribbon is the symbol of childhood cancer awareness.",
+    "level": 3
+   },
+   {
+    "label": "___ marrow",
+    "words": [
+     "BONE",
+     "MARROW SPOON",
+     "VEGETABLE",
+     "MARROWBONE"
+    ],
+    "info": "Bone marrow, a marrow spoon, a vegetable marrow, and Marrowbone. Only one of them makes blood.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "number": 123,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Causes of acute abdominal pain",
+    "words": [
+     "APPENDICITIS",
+     "PANCREATITIS",
+     "DIVERTICULITIS",
+     "CHOLECYSTITIS"
+    ],
+    "info": "Four itises. Where the pain starts and where it moves to does most of the diagnostic work.",
+    "level": 1
+   },
+   {
+    "label": "Tests that look inside the abdomen",
+    "words": [
+     "ULTRASOUND",
+     "CT",
+     "LAPAROSCOPY",
+     "ERCP"
+    ],
+    "info": "Ultrasound for gallstones, CT for almost everything else, and two that put a camera in.",
+    "level": 2
+   },
+   {
+    "label": "Things with a mouthpiece",
+    "words": [
+     "TRUMPET",
+     "SNORKEL",
+     "MOUTHGUARD",
+     "SPIROMETER"
+    ],
+    "info": "One for music, one for water, one for teeth, one for lungs.",
+    "level": 3
+   },
+   {
+    "label": "___ test",
+    "words": [
+     "SPIROMETRY TEST",
+     "TASTE TEST",
+     "ACID TEST",
+     "TEST MATCH"
+    ],
+    "info": "The acid test comes from assaying gold with nitric acid.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "number": 124,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Signs of dehydration in an adult",
+    "words": [
+     "DRY MOUTH",
+     "DARK URINE",
+     "DIZZY STANDING",
+     "FAST PULSE"
+    ],
+    "info": "Thirst arrives late and skin turgor is unreliable in older people. Postural dizziness is the better bedside clue.",
+    "level": 1
+   },
+   {
+    "label": "Electrolytes on a routine panel",
+    "words": [
+     "SODIUM",
+     "POTASSIUM",
+     "CHLORIDE",
+     "BICARBONATE"
+    ],
+    "info": "The four that make up the anion gap calculation, which is how you tell one acidosis from another.",
+    "level": 2
+   },
+   {
+    "label": "Salty places",
+    "words": [
+     "DEAD SEA",
+     "SALT LAKE CITY",
+     "KAKADU",
+     "SALAR DE UYUNI"
+    ],
+    "info": "The Dead Sea is nearly ten times saltier than the ocean, which is why you float in it.",
+    "level": 3
+   },
+   {
+    "label": "___ water",
+    "words": [
+     "SALT",
+     "FIRE",
+     "WATERMARK",
+     "BACKWATER"
+    ],
+    "info": "Salt water, firewater, watermark and backwater.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "number": 125,
+  "difficulty": "Hard",
+  "super": true,
+  "groups": [
+   {
+    "label": "Metabolic conditions found on the newborn screen",
+    "words": [
+     "PKU",
+     "GALACTOSAEMIA",
+     "MCADD",
+     "MAPLE SYRUP URINE",
+     "HOMOCYSTINURIA"
+    ],
+    "info": "The heel prick. All are rare, all are catastrophic untreated, and all are managed largely by diet.",
+    "level": 1
+   },
+   {
+    "label": "Mitochondrial clues",
+    "words": [
+     "MATERNAL INHERITANCE",
+     "HIGH LACTATE",
+     "DEAFNESS WITH DIABETES",
+     "RAGGED RED FIBRES",
+     "PTOSIS"
+    ],
+    "info": "Mitochondria come only from the egg, so a condition passed down the maternal line with multi-organ oddities earns a second look.",
+    "level": 2
+   },
+   {
+    "label": "Storage diseases",
+    "words": [
+     "GAUCHER",
+     "FABRY",
+     "POMPE",
+     "NIEMANN PICK",
+     "TAY SACHS"
+    ],
+    "info": "The cell cannot break something down, so it accumulates. Several now have enzyme replacement therapy.",
+    "level": 3
+   },
+   {
+    "label": "Where rare disease patients get stuck",
+    "words": [
+     "DIAGNOSTIC ODYSSEY",
+     "NO SPECIALIST",
+     "OFF LABEL",
+     "NO EVIDENCE BASE",
+     "COST"
+    ],
+    "info": "The average rare disease diagnosis still takes four to five years and several wrong labels along the way.",
+    "level": 4
+   },
+   {
+    "label": "___ error",
+    "words": [
+     "INBORN",
+     "TRIAL AND",
+     "MARGIN OF",
+     "HUMAN",
+     "SYSTEM"
+    ],
+    "info": "Inborn error of metabolism, trial and error, margin of error, human error, system error.",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "number": 126,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Causes of clubbing",
+    "words": [
+     "LUNG CANCER",
+     "BRONCHIECTASIS",
+     "CYANOTIC HEART DISEASE",
+     "CIRRHOSIS"
+    ],
+    "info": "Not asthma and not COPD. Finding clubbing in a smoker is a reason to image the chest, not to reassure.",
+    "level": 1
+   },
+   {
+    "label": "Nail signs",
+    "words": [
+     "KOILONYCHIA",
+     "SPLINTER HAEMORRHAGE",
+     "BEAU LINES",
+     "ONYCHOLYSIS"
+    ],
+    "info": "Spoon nails for iron deficiency, splinters for endocarditis, Beau's lines for a past illness, lifting for thyroid or psoriasis.",
+    "level": 2
+   },
+   {
+    "label": "Things with a half-life",
+    "words": [
+     "CAFFEINE",
+     "CARBON 14",
+     "WARFARIN",
+     "GOSSIP"
+    ],
+    "info": "Caffeine is about five hours, which is why an afternoon coffee is still working at bedtime.",
+    "level": 3
+   },
+   {
+    "label": "___ finger",
+    "words": [
+     "TRIGGER",
+     "LADY",
+     "BUTTERFINGERS",
+     "FINGERPRINT"
+    ],
+    "info": "Trigger finger, lady finger, butterfingers and fingerprint.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "number": 127,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Causes of a seizure that are not epilepsy",
+    "words": [
+     "LOW SODIUM",
+     "LOW GLUCOSE",
+     "ALCOHOL WITHDRAWAL",
+     "ECLAMPSIA"
+    ],
+    "info": "A first seizure is a search for a cause, not a diagnosis of epilepsy. Check a glucose before anything else.",
+    "level": 1
+   },
+   {
+    "label": "Antiseizure medicines",
+    "words": [
+     "LEVETIRACETAM",
+     "SODIUM VALPROATE",
+     "LAMOTRIGINE",
+     "CARBAMAZEPINE"
+    ],
+    "info": "Valproate is avoided in anyone who could become pregnant. Lamotrigine needs slow titration because of a dangerous rash.",
+    "level": 2
+   },
+   {
+    "label": "Things that shake",
+    "words": [
+     "EARTHQUAKE",
+     "MARACAS",
+     "POLAROID",
+     "MILKSHAKE"
+    ],
+    "info": "You do not actually need to shake a Polaroid; the company has said so for years.",
+    "level": 3
+   },
+   {
+    "label": "___ fit",
+    "words": [
+     "COUNTERFEIT",
+     "OUTFIT",
+     "FITTING ROOM",
+     "MISFIT"
+    ],
+    "info": "Counterfeit, outfit, fitting room and misfit.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "number": 128,
+  "difficulty": "Genius",
+  "groups": [
+   {
+    "label": "Pupil signs and their meaning",
+    "words": [
+     "HORNER",
+     "ADIE",
+     "ARGYLL ROBERTSON",
+     "MARCUS GUNN"
+    ],
+    "info": "Small with a droopy lid, big and sluggish, accommodates but does not react, and a relative afferent defect.",
+    "level": 1
+   },
+   {
+    "label": "Cranial nerves you can test in a minute",
+    "words": [
+     "FACIAL",
+     "TRIGEMINAL",
+     "OCULOMOTOR",
+     "HYPOGLOSSAL"
+    ],
+    "info": "Smile, feel the face, follow my finger, stick out your tongue. Four nerves, sixty seconds.",
+    "level": 2
+   },
+   {
+    "label": "Languages with more than 200 million speakers",
+    "words": [
+     "MANDARIN",
+     "SPANISH",
+     "HINDI",
+     "ARABIC"
+    ],
+    "info": "21 February is International Mother Language Day, marking the 1952 Bengali language movement.",
+    "level": 3
+   },
+   {
+    "label": "___ nerve",
+    "words": [
+     "PINCHED",
+     "OPTIC",
+     "NERVE RACKING",
+     "SCIATIC"
+    ],
+    "info": "Pinched nerve, optic nerve, nerve racking and sciatic nerve. The sciatic is the thickest nerve in the body.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "number": 129,
+  "difficulty": "Easy",
+  "groups": [
+   {
+    "label": "Vaccines on the Australian childhood schedule",
+    "words": [
+     "MMR",
+     "DTPA",
+     "ROTAVIRUS",
+     "MENINGOCOCCAL B"
+    ],
+    "info": "Free under the National Immunisation Program. Meningococcal B was added for all infants in 2026.",
+    "level": 1
+   },
+   {
+    "label": "What to do after a vaccination",
+    "words": [
+     "STAY 15 MINUTES",
+     "COOL COMPRESS",
+     "PARACETAMOL IF SORE",
+     "NORMAL ACTIVITY"
+    ],
+    "info": "The fifteen-minute wait is for the very rare immediate reaction. Routine paracetamol beforehand is not advised.",
+    "level": 2
+   },
+   {
+    "label": "Things given by needle",
+    "words": [
+     "TATTOO",
+     "ACUPUNCTURE",
+     "INSULIN",
+     "BLOOD DONATION"
+    ],
+    "info": "Only one of them puts something in and takes nothing out.",
+    "level": 3
+   },
+   {
+    "label": "___ shot",
+    "words": [
+     "FLU",
+     "LONG",
+     "MUG SHOT",
+     "SHOTGUN"
+    ],
+    "info": "Flu shot, long shot, mug shot and shotgun.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "number": 130,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Causes of iron deficiency in an adult",
+    "words": [
+     "HEAVY PERIODS",
+     "COELIAC",
+     "BOWEL CANCER",
+     "POOR INTAKE"
+    ],
+    "info": "In a man or a post-menopausal woman, iron deficiency means looking at the bowel until proven otherwise.",
+    "level": 1
+   },
+   {
+    "label": "Iron studies",
+    "words": [
+     "FERRITIN",
+     "TRANSFERRIN SATURATION",
+     "TIBC",
+     "SERUM IRON"
+    ],
+    "info": "Ferritin is also an inflammatory marker, so a normal ferritin with inflammation does not exclude deficiency.",
+    "level": 2
+   },
+   {
+    "label": "Things made of iron",
+    "words": [
+     "ANCHOR",
+     "SKILLET",
+     "GIRDER",
+     "IRON AGE"
+    ],
+    "info": "A cast iron skillet genuinely adds a little iron to acidic food cooked in it.",
+    "level": 3
+   },
+   {
+    "label": "___ pump",
+    "words": [
+     "STOMACH",
+     "PETROL",
+     "PUMPKIN",
+     "HEAT"
+    ],
+    "info": "Stomach pump, petrol pump, pumpkin and heat pump.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "number": 131,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Thyroid tests and what they show",
+    "words": [
+     "TSH",
+     "FREE T4",
+     "TPO ANTIBODIES",
+     "UPTAKE SCAN"
+    ],
+    "info": "TSH moves first and moves opposite. The uptake scan is what separates Graves from a burnt-out thyroiditis.",
+    "level": 1
+   },
+   {
+    "label": "Causes of thyrotoxicosis",
+    "words": [
+     "GRAVES",
+     "TOXIC NODULE",
+     "THYROIDITIS",
+     "AMIODARONE"
+    ],
+    "info": "Thyroiditis burns out on its own and is treated with beta blockers, not carbimazole. Telling them apart changes everything.",
+    "level": 2
+   },
+   {
+    "label": "Things that race",
+    "words": [
+     "GREYHOUND",
+     "PULSE",
+     "MIND",
+     "MELBOURNE CUP"
+    ],
+    "info": "The Melbourne Cup is run over 3200 metres, which is two miles in the old money.",
+    "level": 3
+   },
+   {
+    "label": "___ storm",
+    "words": [
+     "THYROID",
+     "BRAIN",
+     "DESERT",
+     "STORMTROOPER"
+    ],
+    "info": "Thyroid storm, brainstorm, Desert Storm and stormtrooper. Thyroid storm has a mortality around one in ten even treated.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "number": 132,
+  "difficulty": "Hard",
+  "super": true,
+  "groups": [
+   {
+    "label": "Autoinflammatory and periodic fever syndromes",
+    "words": [
+     "FMF",
+     "TRAPS",
+     "PFAPA",
+     "STILL DISEASE",
+     "HIDS"
+    ],
+    "info": "Fevers on a timetable, often from childhood. Familial Mediterranean fever responds to colchicine, which is both treatment and test.",
+    "level": 1
+   },
+   {
+    "label": "Vasculitides",
+    "words": [
+     "GIANT CELL",
+     "TAKAYASU",
+     "GPA",
+     "BEHCET",
+     "IGA VASCULITIS"
+    ],
+    "info": "Giant cell arteritis is the one not to miss: jaw claudication or new visual loss means steroids today, biopsy after.",
+    "level": 2
+   },
+   {
+    "label": "Rare neurological conditions",
+    "words": [
+     "HUNTINGTON",
+     "CJD",
+     "MYASTHENIA",
+     "SYRINGOMYELIA",
+     "NMO"
+    ],
+    "info": "Myasthenia is the treatable one, and the fatigable one: the weakness gets worse the longer you keep going.",
+    "level": 3
+   },
+   {
+    "label": "Rare endocrine causes of hypertension",
+    "words": [
+     "PHAEOCHROMOCYTOMA",
+     "CONN",
+     "CUSHING",
+     "RENAL ARTERY STENOSIS",
+     "ACROMEGALY"
+    ],
+    "info": "Conn syndrome is far commoner than the textbooks suggest: perhaps one in twenty people with hypertension, and it is curable.",
+    "level": 4
+   },
+   {
+    "label": "___ rare",
+    "words": [
+     "RARE EARTH",
+     "RARE STEAK",
+     "RARE BREED",
+     "RAREFIED",
+     "RARE DISEASE"
+    ],
+    "info": "Rare earth, rare steak, rare breed, rarefied and rare disease. Rare Disease Day is this Sunday.",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "number": 133,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Causes of a raised creatine kinase",
+    "words": [
+     "STATIN",
+     "EXERCISE",
+     "RHABDOMYOLYSIS",
+     "MYOSITIS"
+    ],
+    "info": "A gym session two days before a blood test explains more raised CKs than any disease. Ask before you investigate.",
+    "level": 1
+   },
+   {
+    "label": "Muscle conditions",
+    "words": [
+     "DUCHENNE",
+     "POLYMYOSITIS",
+     "MYOTONIC DYSTROPHY",
+     "MCARDLE"
+    ],
+    "info": "McArdle disease causes cramp and dark urine after short bursts of exercise, with a characteristic second wind.",
+    "level": 2
+   },
+   {
+    "label": "Strong things",
+    "words": [
+     "OX",
+     "ESPRESSO",
+     "ARGUMENT",
+     "ADHESIVE"
+    ],
+    "info": "A strong espresso has less caffeine than a large filter coffee, which surprises most people.",
+    "level": 3
+   },
+   {
+    "label": "___ cramp",
+    "words": [
+     "WRITER",
+     "MUSCLE",
+     "CRAMPED",
+     "HEAT"
+    ],
+    "info": "Writer's cramp, muscle cramp, cramped and heat cramp. Writer's cramp is a focal dystonia, not fatigue.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "number": 134,
+  "difficulty": "Hard",
+  "groups": [
+   {
+    "label": "Conditions mistaken for something commoner",
+    "words": [
+     "ADDISON",
+     "PE",
+     "ENDOMETRIOSIS",
+     "SLEEP APNOEA"
+    ],
+    "info": "Tiredness, anxiety, period pain and snoring. Four labels that hide four diagnoses with real treatments.",
+    "level": 1
+   },
+   {
+    "label": "Red flags for back pain",
+    "words": [
+     "NIGHT PAIN",
+     "WEIGHT LOSS",
+     "SADDLE NUMBNESS",
+     "FEVER"
+    ],
+    "info": "Saddle numbness with bladder trouble is cauda equina: an emergency department, today, not a GP appointment next week.",
+    "level": 2
+   },
+   {
+    "label": "Things that hide",
+    "words": [
+     "CHAMELEON",
+     "SUBMARINE",
+     "EASTER EGG",
+     "HIDE AND SEEK"
+    ],
+    "info": "Chameleons change colour mainly to signal mood and temperature, not to match the background.",
+    "level": 3
+   },
+   {
+    "label": "___ silent",
+    "words": [
+     "SILENT KILLER",
+     "SILENT NIGHT",
+     "STRONG AND SILENT",
+     "SILENT PARTNER"
+    ],
+    "info": "Silent killer, Silent Night, strong and silent, silent partner. Hypertension earned the first nickname.",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "date": "2027-02-28",
+  "number": 135,
+  "difficulty": "Genius",
+  "groups": [
+   {
+    "label": "Rare diseases with a treatment that transforms them",
+    "words": [
+     "WILSON",
+     "PKU",
+     "HAEMOCHROMATOSIS",
+     "ACUTE PORPHYRIA"
+    ],
+    "info": "Rare Disease Day, held on the last day of February. Copper, diet, venesection and haem: four cheap answers to four devastating diseases.",
+    "level": 1
+   },
+   {
+    "label": "What makes a disease rare in Australia",
+    "words": [
+     "UNDER 1 IN 2000",
+     "FEW SPECIALISTS",
+     "NO TRIALS",
+     "ORPHAN DRUG"
+    ],
+    "info": "About two million Australians live with a rare disease. Rare individually, common collectively.",
+    "level": 2
+   },
+   {
+    "label": "Zebras in culture",
+    "words": [
+     "CROSSING",
+     "GREVY",
+     "STRIPES",
+     "QUAGGA"
+    ],
+    "info": "The quagga was a half-striped zebra hunted to extinction by 1883. 'When you hear hoofbeats, think horses, not zebras' was coined in the 1940s.",
+    "level": 3
+   },
+   {
+    "label": "___ stripes",
+    "words": [
+     "PINSTRIPES",
+     "EARNED YOUR STRIPES",
+     "CANDY STRIPES",
+     "STARS AND STRIPES"
+    ],
+    "info": "Pinstripes, earned your stripes, candy stripes and the Stars and Stripes.",
+    "level": 4
+   }
+  ]
+ }
+]
