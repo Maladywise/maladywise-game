@@ -884,6 +884,15 @@
    "queued_at": "2026-11-21T01:15+11:00"
   },
   {
+   "date": "2026-12-01",
+   "slot": "pm",
+   "note": "World AIDS Day (made directly in Typefully 17 Nov; marker so automation sees the 6pm slot as taken)",
+   "typefully_id": 11985763,
+   "thread": [
+    "Before combination treatment arrived in 1996, HIV was usually fatal. Today, someone diagnosed early ..."
+   ]
+  },
+  {
    "date": "2026-12-02",
    "slot": "am",
    "pin": true,
@@ -1022,15 +1031,6 @@
    "queued_at": "2026-11-26T12:49+11:00"
   },
   {
-   "date": "2026-12-01",
-   "slot": "pm",
-   "note": "World AIDS Day (made directly in Typefully 17 Nov; marker so automation sees the 6pm slot as taken)",
-   "typefully_id": 11985763,
-   "thread": [
-    "Before combination treatment arrived in 1996, HIV was usually fatal. Today, someone diagnosed early ..."
-   ]
-  },
-  {
    "date": "2026-12-21",
    "slot": "am",
    "pin": true,
@@ -1067,7 +1067,9 @@
    ],
    "answer": [
     "Answer: bilateral ptosis — the first and earliest sign of neurotoxic envenomation, and of a descending paralysis about to reach the diaphragm.\n\nLook at the eyelids before anything else, and look again in an hour. Pressure immobilisation stays on until antivenom is ready."
-   ]
+   ],
+   "typefully_id": "12842500",
+   "queued_at": "2026-12-21T11:09+11:00"
   },
   {
    "date": "2026-12-23",
@@ -1086,7 +1088,9 @@
    ],
    "answer": [
     "Answer: nitrous oxide myeloneuropathy. It oxidises the cobalt atom in B12, inactivating the vitamin while the LEVEL stays normal.\n\nMethylmalonic acid and homocysteine are the tests that matter. MRI shows the inverted V in the dorsal columns. Stopping is what decides recovery."
-   ]
+   ],
+   "typefully_id": "12842501",
+   "queued_at": "2026-12-21T11:09+11:00"
   },
   {
    "date": "2026-12-24",
@@ -1105,7 +1109,9 @@
    ],
    "answer": [
     "Answer: a button battery, not a coin. The halo and the step are the difference, and they turn a wait-and-see into theatre.\n\nCurrent splits water at the wall and the alkaline burn starts within two hours. Endoscopic removal, urgently. Honey while waiting if over 12 months old."
-   ]
+   ],
+   "typefully_id": "12842502",
+   "queued_at": "2026-12-21T11:09+11:00"
   },
   {
    "date": "2026-12-25",
@@ -1125,7 +1131,9 @@
    "answer": [
     "Answer: poinsettia is the myth. It causes mouth irritation and an upset stomach, and essentially nothing worse.\n\nThe ones worth respecting: mistletoe berries, holly berries in quantity, and yew. Far more common than any: the drinks left in reach after everyone goes to bed.",
     "Merry Christmas from Malady Wise 🎄"
-   ]
+   ],
+   "typefully_id": "12842503",
+   "queued_at": "2026-12-21T11:09+11:00"
   },
   {
    "date": "2026-12-26",
@@ -1145,7 +1153,9 @@
    "answer": [
     "Answer: a male platypus, with the spur on its hind leg. Only males have it, and only in breeding season is it loaded.\n\nOpioids famously fail. A regional nerve block is what gives relief. One of very few venomous mammals, and a good reason not to pick one up.",
     "Play Toxiquest → https://maladywise.com/toxiquest/"
-   ]
+   ],
+   "typefully_id": "12842505",
+   "queued_at": "2026-12-21T11:09+11:00"
   },
   {
    "date": "2026-12-27",
@@ -1164,7 +1174,9 @@
    ],
    "answer": [
     "Answer: apparent mineralocorticoid excess. Both hormones low means something mimics aldosterone rather than making it.\n\nThe unasked question: how much liquorice? Glycyrrhizin blocks 11β-HSD2, so her own cortisol acts on the mineralocorticoid receptor. Ask about chewing tobacco."
-   ]
+   ],
+   "typefully_id": "12842506",
+   "queued_at": "2026-12-21T11:09+11:00"
   }
  ]
 }
