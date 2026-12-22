@@ -2727,6 +2727,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   // Auto search box for list pages (medicines, deep dives, …) that don't have one yet.
   function listSearch() {
     var main = document.querySelector("main.doc"); if (!main || document.getElementById("fs-q")) return;
+    // 22 Dec 2026 (owner): a page of cards with a few short lists under it has nothing to filter,
+    // and the box landed in the middle of it. data-nosearch opts a page out.
+    if (main.hasAttribute("data-nosearch")) return;
     // 22 Dec 2026 (owner): the box now ships in the HTML, disabled (_scripts/list_search.py).
     // Creating it here pushed the whole page down once the script ran: 0.158 of layout shift on
     // /tropical/ alone. If it is already there we adopt it and nothing moves; if it is not (an old

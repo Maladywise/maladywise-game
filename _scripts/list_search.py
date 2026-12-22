@@ -15,6 +15,7 @@ import io, os, re, sys, glob
 from bs4 import BeautifulSoup
 
 MARK = "data-lsrch"
+SKIP = {"/crosswords/"}   # a hub of cards, not a list to filter
 NAMES = {"/medicines/": "Search medicines", "/deep-dives/": "Search deep dives"}
 
 
@@ -23,7 +24,9 @@ def url_of(path):
     return "/" + (d + "/" if d not in ("", ".") else "")
 
 
-def wanted(soup):
+def wanted(soup, url=None):
+    if url in SKIP:
+        return None, None
     main = soup.select_one("main.doc")
     if not main or soup.find(id="fs-q"):
         return None, None
@@ -51,7 +54,7 @@ def run(paths):
         s = re.sub(r'\s*<input [^>]*%s[^>]*>' % MARK, "", s0)
         s = re.sub(r'\s*<p class="meta" hidden %s-no>[^<]*</p>' % MARK, "", s)
         soup = BeautifulSoup(s, "html.parser")
-        main, ul = wanted(soup)
+        main, ul = wanted(soup, url_of(p))
         if not main:
             if s != s0:
                 io.open(p, "w", encoding="utf-8").write(s); changed += 1
