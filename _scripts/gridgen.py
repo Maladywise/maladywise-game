@@ -40,17 +40,44 @@ yak yam yap yaw yen yes yet yew yip you
 zap zip zoo""".split()
 
 
+
+# 22 Dec 2026 (owner): a generated grid pulls straight from a dictionary, and the first run put
+# INCEST in a puzzle for a medical education site. Anything a parent, student or patient should
+# not meet in a coffee-break puzzle is excluded here. This list is not exhaustive and never will
+# be: anything generated is still eyeballed before it ships. Clinical terms are fine -- the point
+# is tone, not squeamishness.
+BLOCK = set("""
+incest rape raped rapes rapist molest molested molester nonce paedo pedo
+whore whores slut sluts tart tarts hooker hookers pimp pimps
+semen sperm orgasm orgasms erotic porn porno nude nudes naked arouse aroused
+suicide suicides hang hanged hanging noose gallows
+nazi nazis hitler gestapo slave slaves slavery lynch lynched
+kill killed killer killing murder murders murdered slay slain stab stabbed
+shit shat crap piss pissed fuck fucks damn damned hell bugger wanker tosser
+bitch bitches bastard bastards idiot idiots moron morons cretin cretins
+spastic spaz lunatic lunatics insane madman nutter nutters retard
+drunk drunks junkie junkies addict addicts
+weenie weenies wench wenches harlot harlots
+fart farts turd turds snot bogey bogeys arse arses bum bums
+corpse corpses dead death dying die died dies coffin morgue
+""".split())
+
+
+def allowed(w):
+    return w.lower() not in BLOCK
+
 def load():
     by = collections.defaultdict(set)
     for w in W3:
-        by[3].add(w.upper())
+        if allowed(w):
+            by[3].add(w.upper())
     for p in ("suturix/words.txt",):
         f = os.path.join(ROOT, p)
         if not os.path.isfile(f):
             continue
         for line in io.open(f, encoding="utf-8"):
             w = line.strip().upper()
-            if w.isalpha() and 3 <= len(w) <= 7:
+            if w.isalpha() and 3 <= len(w) <= 7 and allowed(w):
                 by[len(w)].add(w)
     return {k: sorted(v) for k, v in by.items()}
 

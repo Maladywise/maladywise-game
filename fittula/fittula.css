@@ -1,0 +1,35 @@
+/* Fittula: daily medical fill-in. Grid sizes itself from --n so 5x5 and 6x6 both fit a phone. */
+#ftl .wrap{max-width:430px;margin:0 auto}
+#ftl .head{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+#ftl .eyebrow{font:600 13px var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+#ftl .badge{margin-left:auto;border-radius:999px;padding:3px 10px;font:600 12px var(--body);background:var(--hl);color:var(--brand)}
+#ftl .bar{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+#ftl .timer{font:700 20px var(--body);font-variant-numeric:tabular-nums}
+#ftl .tools{margin-left:auto;display:flex;gap:6px}
+#ftl .btn{border:1.5px solid var(--line);background:var(--bg);border-radius:9px;padding:9px 14px;font:600 14px var(--body);color:var(--ink);cursor:pointer}
+#ftl .btn.sm{padding:7px 10px;font-size:13px}
+#ftl .btn:hover{border-color:var(--brand)}
+#ftl .howto{color:var(--muted);font-size:14px;margin:0 0 10px;text-align:center}
+#ftl .grid{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));width:100%;max-width:360px;margin:0 auto;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+#ftl .cell{position:relative;aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:var(--paper);border:1px solid var(--line);cursor:pointer;min-width:0}
+#ftl .cell.blk{background:var(--blk,var(--ink));cursor:default}
+#ftl .cell.on{background:var(--hl)}
+#ftl .cell.hl{outline:2px solid var(--brand);outline-offset:-2px}
+#ftl .cell b{font:600 clamp(15px,min(6.5vw,5svh),28px) var(--body);text-transform:uppercase}
+#ftl .bank{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:14px auto 0;max-width:380px}
+#ftl .bw{border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font:600 13px var(--body);text-transform:uppercase;background:var(--paper);color:var(--ink);cursor:pointer}
+#ftl .bw.on{border-color:var(--brand);background:var(--brand);color:#fff}
+#ftl .bw.used{opacity:.33;text-decoration:line-through;cursor:default}
+#ftl .msg{min-height:22px;text-align:center;color:var(--muted);font-size:14px;margin-top:10px}
+#ftl .result{margin-top:14px;text-align:center}
+#ftl .verdict{font:600 17px var(--body);margin:0 0 10px}
+#ftl .stats{display:flex;gap:10px;justify-content:center;margin:0 0 12px}
+#ftl .stats div{flex:1;max-width:84px}
+#ftl .stats b{display:block;font:700 21px var(--body)}
+#ftl .stats span{font-size:11.5px;color:var(--muted)}
+#ftl .note{color:var(--muted);font-size:13px;text-align:center}
+#ftl .archive{margin-top:16px}
+#ftl .archive summary{cursor:pointer;font:600 14px var(--body)}
+#ftl .alist{display:flex;flex-direction:column;gap:5px;margin-top:9px;max-height:260px;overflow:auto}
+#ftl .arow{display:flex;justify-content:space-between;gap:8px;border:1.5px solid var(--line);background:var(--bg);border-radius:9px;padding:8px 11px;font:600 13px var(--body);color:var(--ink);cursor:pointer}
+#ftl .arow.on{border-color:var(--brand)}

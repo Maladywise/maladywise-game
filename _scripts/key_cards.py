@@ -164,6 +164,17 @@ def g_zebritis():
     return svg("".join(b))
 
 
+def g_fittula():
+    # A fill-in: some slots filled, some waiting, blocks in the corners.
+    sz, letters = 42, {(1, 0): "C", (1, 1): "L", (1, 2): "O", (1, 3): "T",
+                       (0, 2): "I", (2, 2): "T", (3, 2): "S"}
+    b = [grid_lines(5, sz, 65, 20, black=[(0, 0), (0, 4), (4, 0), (4, 4)])]
+    for (i, j), t in letters.items():
+        b.append('<text x="%g" y="%g" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="22" fill="%s">%s</text>'
+                 % (65 + j * sz + sz / 2, 20 + i * sz + 29, INK, t))
+    return svg("".join(b))
+
+
 def g_gridectomy():
     s = 42
     return svg(grid_lines(5, s, 65, 20, black=[(0, 0), (0, 4), (4, 0), (4, 4)], nums=[(0, 1, "1"), (0, 2, "2"), (0, 3, "3"), (1, 0, "4"), (2, 0, "5")]))
@@ -513,6 +524,7 @@ CARDS = [
     game("comorbix", "Comorbix", "Word groups", "Sixteen medical terms. Four hidden groups.", ["mascots/comorbix.svg"], g_comorbix(), "comorbix", extra_urls=archives("comorbix")),
     game("linkase", "Linkase", "Word chain", "Each word links to the next. Fill the chain.", ["mascots/linkase.svg"], g_linkase(), "linkase", extra_urls=archives("linkase")),
     game("zebritis", "Zebritis", "Rarest answer wins", "Name a correct answer. Rare zebras score big.", ["mascots/zebritis.svg"], g_zebritis(), "zebritis", extra_urls=archives("zebritis")),
+    game("fittula", "Fittula", "Fill-in", "No clues. Every word fits exactly one slot.", ["mascots/gridectomy.svg"], g_fittula(), "fittula", extra_urls=archives("fittula")),
     game("gridectomy", "Gridectomy", "Mini crossword", "A five-by-five medical mini crossword.", ["mascots/gridectomy.svg"], g_gridectomy(), "gridectomy", extra_urls=archives("gridectomy")),
     game("sudokrine", "Sudokrine", "Labs · Beta", "Medical sudoku with a hidden word.", ["mascots/sudokrine.svg"], g_sudokrine(), "sudokrine", extra_urls=archives("sudokrine")),
     game("suturix", "Suturix", "Word search", "Find the theme words and the spangram.", ["mascots/suturix.svg"], g_suturix(), "suturix", extra_urls=archives("suturix")),

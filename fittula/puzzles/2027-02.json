@@ -1,0 +1,406 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 32,
+  "difficulty": "Easy",
+  "rows": [
+   "#RIB#",
+   "EERIE",
+   "AGONY",
+   "RANGE",
+   "#LYE#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-02",
+  "number": 33,
+  "difficulty": "Easy",
+  "rows": [
+   "#DISC",
+   "PINTO",
+   "AGLOW",
+   "PIERS",
+   "ATTY#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-03",
+  "number": 34,
+  "difficulty": "Medium",
+  "rows": [
+   "#REST",
+   "KAPPA",
+   "IDIOM",
+   "NICKS",
+   "DOSE#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-04",
+  "number": 35,
+  "difficulty": "Medium",
+  "rows": [
+   "#BEAR",
+   "TUPLE",
+   "WRITS",
+   "ASCOT",
+   "SASS#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-05",
+  "number": 36,
+  "difficulty": "Hard",
+  "rows": [
+   "##REST",
+   "#SEVER",
+   "IMPALA",
+   "DEADLY",
+   "EASES#",
+   "ARTS##"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2027-02-06",
+  "number": 37,
+  "difficulty": "Hard",
+  "rows": [
+   "##BILE",
+   "#CODEX",
+   "MALLEE",
+   "ORDERS",
+   "LEERY#",
+   "ERRS##"
+  ],
+  "words": 11,
+  "med": 2
+ },
+ {
+  "date": "2027-02-07",
+  "number": 38,
+  "difficulty": "Genius",
+  "rows": [
+   "##BOSH",
+   "#JUNTA",
+   "BUNION",
+   "UNTOLD",
+   "SCENE#",
+   "HODS##"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2027-02-08",
+  "number": 39,
+  "difficulty": "Easy",
+  "rows": [
+   "#GUM#",
+   "BALER",
+   "RUTTY",
+   "AGREE",
+   "#EAR#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-09",
+  "number": 40,
+  "difficulty": "Easy",
+  "rows": [
+   "#PUS#",
+   "PONCE",
+   "ULTRA",
+   "SKIER",
+   "#ALE#"
+  ],
+  "words": 9,
+  "med": 2
+ },
+ {
+  "date": "2027-02-10",
+  "number": 41,
+  "difficulty": "Medium",
+  "rows": [
+   "ACRE#",
+   "CHINA",
+   "HIVES",
+   "ENEMA",
+   "#SNAP"
+  ],
+  "words": 9,
+  "med": 2
+ },
+ {
+  "date": "2027-02-11",
+  "number": 42,
+  "difficulty": "Medium",
+  "rows": [
+   "#WARD",
+   "PALEO",
+   "ATOLL",
+   "RENAL",
+   "TREY#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-12",
+  "number": 43,
+  "difficulty": "Hard",
+  "rows": [
+   "##SKIS",
+   "#SWISH",
+   "NEEDLE",
+   "OPENED",
+   "SITES#",
+   "EASY##"
+  ],
+  "words": 12,
+  "med": 3
+ },
+ {
+  "date": "2027-02-13",
+  "number": 44,
+  "difficulty": "Hard",
+  "rows": [
+   "ACNE##",
+   "CHARM#",
+   "MARROW",
+   "ERRATA",
+   "#MOTOR",
+   "##WARD"
+  ],
+  "words": 8,
+  "med": 3
+ },
+ {
+  "date": "2027-02-14",
+  "number": 45,
+  "difficulty": "Genius",
+  "rows": [
+   "##CHIN",
+   "#CLOVE",
+   "BOOTIE",
+   "ELATED",
+   "DICES#",
+   "SCAR##"
+  ],
+  "words": 12,
+  "med": 3
+ },
+ {
+  "date": "2027-02-15",
+  "number": 46,
+  "difficulty": "Easy",
+  "rows": [
+   "#SOAP",
+   "EARLY",
+   "AUGER",
+   "SCARE",
+   "TENT#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-16",
+  "number": 47,
+  "difficulty": "Easy",
+  "rows": [
+   "#SLOT",
+   "EPICS",
+   "VISTA",
+   "ENTER",
+   "REST#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-17",
+  "number": 48,
+  "difficulty": "Medium",
+  "rows": [
+   "CALM#",
+   "AXIOM",
+   "LINGO",
+   "MOGUL",
+   "#MOLE"
+  ],
+  "words": 5,
+  "med": 2
+ },
+ {
+  "date": "2027-02-18",
+  "number": 49,
+  "difficulty": "Medium",
+  "rows": [
+   "#PACE",
+   "HOMEY",
+   "ELIDE",
+   "AIDES",
+   "DOES#"
+  ],
+  "words": 10,
+  "med": 3
+ },
+ {
+  "date": "2027-02-19",
+  "number": 50,
+  "difficulty": "Hard",
+  "rows": [
+   "##PRIM",
+   "#PLANE",
+   "GRATES",
+   "NOSTRA",
+   "UNMET#",
+   "SEAR##"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2027-02-20",
+  "number": 51,
+  "difficulty": "Hard",
+  "rows": [
+   "ASKS##",
+   "BLOAT#",
+   "BOWMAN",
+   "ROTATE",
+   "#PORES",
+   "##WART"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2027-02-21",
+  "number": 52,
+  "difficulty": "Genius",
+  "rows": [
+   "##MALE",
+   "#BOWEL",
+   "LATHES",
+   "ATTIRE",
+   "ROLLS#",
+   "KNEE##"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2027-02-22",
+  "number": 53,
+  "difficulty": "Easy",
+  "rows": [
+   "#NUN#",
+   "MATED",
+   "EVERY",
+   "NERVE",
+   "#LIE#"
+  ],
+  "words": 9,
+  "med": 2
+ },
+ {
+  "date": "2027-02-23",
+  "number": 54,
+  "difficulty": "Easy",
+  "rows": [
+   "#ACID",
+   "CLONE",
+   "LIVEN",
+   "OVERS",
+   "TENT#"
+  ],
+  "words": 10,
+  "med": 3
+ },
+ {
+  "date": "2027-02-24",
+  "number": 55,
+  "difficulty": "Medium",
+  "rows": [
+   "#RIBS",
+   "BETEL",
+   "UTERI",
+   "RIMED",
+   "NEST#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2027-02-25",
+  "number": 56,
+  "difficulty": "Medium",
+  "rows": [
+   "TSAR#",
+   "STREP",
+   "ARENA",
+   "RENAL",
+   "#PALM"
+  ],
+  "words": 5,
+  "med": 3
+ },
+ {
+  "date": "2027-02-26",
+  "number": 57,
+  "difficulty": "Hard",
+  "rows": [
+   "EVER##",
+   "VOMIT#",
+   "EMETIC",
+   "RITUAL",
+   "#TIARA",
+   "##CLAW"
+  ],
+  "words": 6,
+  "med": 2
+ },
+ {
+  "date": "2027-02-27",
+  "number": 58,
+  "difficulty": "Hard",
+  "rows": [
+   "##DROP",
+   "#TIARA",
+   "CRABBY",
+   "RABBIS",
+   "OWLET#",
+   "CLOT##"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2027-02-28",
+  "number": 59,
+  "difficulty": "Genius",
+  "rows": [
+   "##PILL",
+   "#MANIA",
+   "GASHED",
+   "OCTANE",
+   "ORALS#",
+   "DOSE##"
+  ],
+  "words": 12,
+  "med": 3
+ }
+]
