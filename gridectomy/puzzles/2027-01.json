@@ -1038,11 +1038,11 @@
   "number": 87,
   "difficulty": "Easy",
   "rows": [
-   "#SHIN",
-   "SHINE",
-   "CAVES",
-   "ALERT",
-   "BEST#"
+   "#TOGA",
+   "VIRUS",
+   "ABASH",
+   "SILTY",
+   "EASY#"
   ],
   "across": [
    {
@@ -1050,35 +1050,35 @@
     "r": 0,
     "c": 1,
     "len": 4,
-    "clue": "Front of the tibia"
+    "clue": "Roman wrap"
    },
    {
     "n": 5,
     "r": 1,
     "c": 0,
     "len": 5,
-    "clue": "Gleam"
+    "clue": "What dengue and Zika both are"
    },
    {
     "n": 6,
     "r": 2,
     "c": 0,
     "len": 5,
-    "clue": "Cavities, of a sort"
+    "clue": "Embarrass deeply"
    },
    {
     "n": 7,
     "r": 3,
     "c": 0,
     "len": 5,
-    "clue": "Measles ___: health warning listing exposure sites"
+    "clue": "Full of fine sediment, like a wet-season river"
    },
    {
     "n": 8,
     "r": 4,
     "c": 0,
     "len": 4,
-    "clue": "Top"
+    "clue": "Not hard"
    }
   ],
   "down": [
@@ -1087,220 +1087,229 @@
     "r": 0,
     "c": 1,
     "len": 5,
-    "clue": "Fracking rock"
+    "clue": "Flowers go in it"
    },
    {
     "n": 2,
     "r": 0,
     "c": 2,
     "len": 5,
-    "clue": "Itchy welts, or bee homes"
+    "clue": "Shin bone"
    },
    {
     "n": 3,
     "r": 0,
     "c": 3,
     "len": 5,
-    "clue": "Chemically unreactive"
+    "clue": "Spoken exams"
    },
    {
     "n": 4,
     "r": 0,
     "c": 4,
     "len": 4,
-    "clue": "Where eggs are kept"
+    "clue": "Blustery"
    },
    {
     "n": 5,
     "r": 1,
     "c": 0,
     "len": 4,
-    "clue": "Healing crust"
+    "clue": "Pale grey, like cold ash"
    }
-  ]
+  ],
+  "theme": "Tropical week",
+  "themeDay": 1,
+  "themeOf": 5
  },
  {
   "date": "2027-01-12",
   "number": 88,
   "difficulty": "Easy",
   "rows": [
-   "CHEW#",
-   "LUNAR",
-   "OMEGA",
-   "TIMES",
-   "#DASH"
+   "#BARB",
+   "FEVER",
+   "ALIBI",
+   "CLAIM",
+   "TEND#"
   ],
   "across": [
    {
     "n": 1,
     "r": 0,
-    "c": 0,
+    "c": 1,
     "len": 4,
-    "clue": "Masticate"
+    "clue": "Stingray's weapon"
    },
    {
     "n": 5,
     "r": 1,
     "c": 0,
     "len": 5,
-    "clue": "Of the moon"
+    "clue": "Any of it within a year of the tropics means a malaria test"
    },
    {
-    "n": 7,
+    "n": 6,
     "r": 2,
     "c": 0,
     "len": 5,
-    "clue": "___-3 fatty acid"
+    "clue": "I was somewhere else"
    },
    {
-    "n": 8,
+    "n": 7,
     "r": 3,
     "c": 0,
     "len": 5,
-    "clue": "Doses per day, on a script"
+    "clue": "What you lodge with travel insurance"
    },
    {
-    "n": 9,
+    "n": 8,
     "r": 4,
-    "c": 1,
+    "c": 0,
     "len": 4,
-    "clue": "Quick run to the bathroom"
+    "clue": "Look after"
    }
   ],
   "down": [
    {
     "n": 1,
     "r": 0,
-    "c": 0,
-    "len": 4,
-    "clue": "Thrombus"
+    "c": 1,
+    "len": 5,
+    "clue": "Not an opinion"
    },
    {
     "n": 2,
     "r": 0,
-    "c": 1,
+    "c": 2,
     "len": 5,
-    "clue": "Sticky, weather-wise"
+    "clue": "___ of the ball"
    },
    {
     "n": 3,
     "r": 0,
-    "c": 2,
+    "c": 3,
     "len": 5,
-    "clue": "Fluid given from below"
+    "clue": "Of birds, as in the flu"
    },
    {
     "n": 4,
     "r": 0,
-    "c": 3,
-    "len": 5,
-    "clue": "Pay"
-   },
-   {
-    "n": 6,
-    "r": 1,
     "c": 4,
     "len": 4,
-    "clue": "Itchy red patch"
+    "clue": "Offer again at auction"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Part of a hat that keeps the sun off"
    }
-  ]
+  ],
+  "theme": "Tropical week",
+  "themeDay": 2,
+  "themeOf": 5
  },
  {
   "date": "2027-01-13",
   "number": 89,
   "difficulty": "Medium",
   "rows": [
-   "SHE##",
-   "TOXIN",
-   "AMINO",
-   "TESTS",
-   "##TOE"
+   "#BLIP",
+   "ERODE",
+   "LOWER",
+   "SWEAT",
+   "ENDS#"
   ],
   "across": [
    {
     "n": 1,
     "r": 0,
-    "c": 0,
-    "len": 3,
-    "clue": "That woman"
+    "c": 1,
+    "len": 4,
+    "clue": "Small spike on a monitor"
    },
    {
-    "n": 4,
+    "n": 5,
     "r": 1,
     "c": 0,
     "len": 5,
-    "clue": "Poison made by a living thing"
+    "clue": "Wear away"
    },
    {
-    "n": 7,
+    "n": 6,
     "r": 2,
     "c": 0,
     "len": 5,
-    "clue": "Acid group that's NH2"
+    "clue": "Drop the flag to half mast"
    },
    {
-    "n": 8,
+    "n": 7,
     "r": 3,
     "c": 0,
     "len": 5,
-    "clue": "Pathology orders"
+    "clue": "What you do all day in the humidity"
    },
    {
-    "n": 9,
+    "n": 8,
     "r": 4,
-    "c": 2,
-    "len": 3,
-    "clue": "Hallux, for one"
+    "c": 0,
+    "len": 4,
+    "clue": "Finishes"
    }
   ],
   "down": [
    {
     "n": 1,
     "r": 0,
-    "c": 0,
-    "len": 4,
-    "clue": "Right now, in ward-speak. Time is brain"
+    "c": 1,
+    "len": 5,
+    "clue": "Otherwise"
    },
    {
     "n": 2,
     "r": 0,
-    "c": 1,
-    "len": 4,
-    "clue": "Nursing ___"
+    "c": 2,
+    "len": 5,
+    "clue": "Colour of a tropical river in flood"
    },
    {
     "n": 3,
     "r": 0,
-    "c": 2,
+    "c": 3,
     "len": 5,
-    "clue": "Be real"
+    "clue": "Mooed"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Brainwaves"
    },
    {
     "n": 5,
     "r": 1,
-    "c": 3,
+    "c": 0,
     "len": 4,
-    "clue": "Keen on"
-   },
-   {
-    "n": 6,
-    "r": 1,
-    "c": 4,
-    "len": 4,
-    "clue": "Organ that runs in winter"
+    "clue": "Cheeky"
    }
-  ]
+  ],
+  "theme": "Tropical week",
+  "themeDay": 3,
+  "themeOf": 5
  },
  {
   "date": "2027-01-14",
   "number": 90,
   "difficulty": "Medium",
   "rows": [
-   "#MOST",
-   "COVER",
-   "UVULA",
-   "FILLY",
-   "FEES#"
+   "#SCUM",
+   "SHINE",
+   "PALMS",
+   "ARIAS",
+   "SPAN#"
   ],
   "across": [
    {
@@ -1308,35 +1317,35 @@
     "r": 0,
     "c": 1,
     "len": 4,
-    "clue": "The bulk of"
+    "clue": "Film on a stagnant pond"
    },
    {
     "n": 5,
     "r": 1,
     "c": 0,
     "len": 5,
-    "clue": "Insure, as universal health systems aim to do for all"
+    "clue": "What the sun does here"
    },
    {
     "n": 6,
     "r": 2,
     "c": 0,
     "len": 5,
-    "clue": "Dangly bit at the back of the throat"
+    "clue": "Coconut trees"
    },
    {
     "n": 7,
     "r": 3,
     "c": 0,
     "len": 5,
-    "clue": "Young mare"
+    "clue": "Opera solos"
    },
    {
     "n": 8,
     "r": 4,
     "c": 0,
     "len": 4,
-    "clue": "Charges that can put care out of reach"
+    "clue": "Bridge's reach"
    }
   ],
   "down": [
@@ -1345,48 +1354,51 @@
     "r": 0,
     "c": 1,
     "len": 5,
-    "clue": "Contagion, for one"
+    "clue": "Health retreats"
    },
    {
     "n": 2,
     "r": 0,
     "c": 2,
     "len": 5,
-    "clue": "Plant part that becomes a seed"
+    "clue": "Keen as a machete"
    },
    {
     "n": 3,
     "r": 0,
     "c": 3,
     "len": 5,
-    "clue": "Flogs"
+    "clue": "Tiny hairs that sweep the airway"
    },
    {
     "n": 4,
     "r": 0,
     "c": 4,
     "len": 4,
-    "clue": "Theatre nurse's instrument holder"
+    "clue": "Strip of courage from"
    },
    {
     "n": 5,
     "r": 1,
     "c": 0,
     "len": 4,
-    "clue": "Blood pressure wrap"
+    "clue": "State of the tent after a week"
    }
-  ]
+  ],
+  "theme": "Tropical week",
+  "themeDay": 4,
+  "themeOf": 5
  },
  {
   "date": "2027-01-15",
   "number": 91,
   "difficulty": "Hard",
   "rows": [
-   "#LIST",
-   "PINTO",
-   "UTTER",
-   "TREAT",
-   "TELL#"
+   "#SOLO",
+   "STREW",
+   "CORAL",
+   "AMISS",
+   "RASH#"
   ],
   "across": [
    {
@@ -1394,35 +1406,35 @@
     "r": 0,
     "c": 1,
     "len": 4,
-    "clue": "Surgeon's morning order of cases"
+    "clue": "Unaccompanied"
    },
    {
     "n": 5,
     "r": 1,
     "c": 0,
     "len": 5,
-    "clue": "Spotted horse or bean"
+    "clue": "Scatter untidily"
    },
    {
     "n": 6,
     "r": 2,
     "c": 0,
     "len": 5,
-    "clue": "Complete"
+    "clue": "What builds the reef"
    },
    {
     "n": 7,
     "r": 3,
     "c": 0,
     "len": 5,
-    "clue": "Care for, as a bad back"
+    "clue": "Not quite right"
    },
    {
     "n": 8,
     "r": 4,
     "c": 0,
     "len": 4,
-    "clue": "Giveaway in poker"
+    "clue": "What the jellyfish left behind"
    }
   ],
   "down": [
@@ -1431,37 +1443,40 @@
     "r": 0,
     "c": 1,
     "len": 5,
-    "clue": "Fluid bag volume"
+    "clue": "What the wound leaves"
    },
    {
     "n": 2,
     "r": 0,
     "c": 2,
     "len": 5,
-    "clue": "Secret information"
+    "clue": "Surgical opening on the abdomen"
    },
    {
     "n": 3,
     "r": 0,
     "c": 3,
     "len": 5,
-    "clue": "Pinch"
+    "clue": "Iris root used in perfume"
    },
    {
     "n": 4,
     "r": 0,
     "c": 4,
     "len": 4,
-    "clue": "Wrong in civil law, such as negligence"
+    "clue": "Dog lead"
    },
    {
     "n": 5,
     "r": 1,
     "c": 0,
     "len": 4,
-    "clue": "Short golf stroke"
+    "clue": "Birds that hunt at night"
    }
-  ]
+  ],
+  "theme": "Tropical week",
+  "themeDay": 5,
+  "themeOf": 5
  },
  {
   "date": "2027-01-16",

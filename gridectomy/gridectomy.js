@@ -12,6 +12,7 @@
   root.innerHTML =
     '<div class="wrap">' +
     ' <div class="head"><span class="eyebrow" id="grx-eyebrow">Gridectomy</span><span class="badge" id="grx-badge" hidden></span></div>' +
+    ' <div class="grx-theme" id="grx-theme" hidden><span class="nm"></span><span class="dots"></span></div>' +
     ' <div class="bar"><span class="timer" id="grx-timer">0:00</span><span class="tools" id="grx-tools"><button class="btn sm" type="button" id="grx-check">Check</button><button class="btn sm" type="button" id="grx-reveal">Reveal square</button><button class="btn sm" type="button" id="grx-giveup">Give up</button></span></div>' +
     ' <div class="grid" id="grx-grid" role="grid" aria-label="Crossword grid"></div>' +
     ' <div class="dock" id="grx-dock"><div class="cluebar" id="grx-cluebar"><button type="button" class="arr" id="grx-prev" aria-label="Previous clue">\u2039</button><div class="ctext" id="grx-ctext"></div><button type="button" class="arr" id="grx-nxt" aria-label="Next clue">\u203a</button></div>' +
@@ -283,6 +284,20 @@
       if (!st.g || st.g.length !== N()) st.g = P.rows.map(function (row) { return row.split("").map(function () { return ""; }); });
       var first = P.across[0]; sel = { r: first.r, c: first.c, dir: "a" };
       $("eyebrow").textContent = (isLive() ? (big() ? "Big Gridectomy" : "Gridectomy") : "Archive") + " \u00b7 #" + P.number + " \u00b7 " + nice(date);
+      // 22 Dec 2026 (owner): a themed week. When a run of grids shares a theme the puzzle carries
+      // {theme, themeDay, themeOf} and we show the name plus which day of the run this is. Absent
+      // on an ordinary day, so nothing changes for puzzles without it.
+      var th = $("theme");
+      if (th) {
+        if (P.theme && P.themeOf) {
+          th.hidden = false;
+          th.firstChild.textContent = P.theme;
+          var d = "";
+          for (var ti = 1; ti <= P.themeOf; ti++) d += (ti <= (P.themeDay || 1) ? "\u25cf" : "\u25cb");
+          th.lastChild.textContent = d;
+          th.lastChild.setAttribute("aria-label", "Day " + (P.themeDay || 1) + " of " + P.themeOf);
+        } else { th.hidden = true; }
+      }
       var b = $("badge"); b.hidden = false; b.className = "badge " + P.difficulty; b.innerHTML = (P.difficulty === "Einstein" ? ATOM : "") + P.difficulty; root.classList.toggle("einstein", P.difficulty === "Einstein");
       if (!isLive()) say(st.done ? "Archive grid. Already done." : "Archive grid. Doesn't count towards your streak.");
       else if (st.done) say(st.win ? "Solved in " + fmt(st.t) + ". Come back tomorrow." : "You've had your go. Back tomorrow.");
