@@ -73,7 +73,7 @@
   if (NORMIE) (window.MW_GAMES || []).forEach(function (g) {
     if (!g.normie) return;
     var n = typeof g.normie === "object" ? g.normie : {};
-    ["kind", "tagline", "quip", "helpQuip", "help", "weeklyLine", "relday"].forEach(function (f) { if (n[f] !== undefined) g[f] = n[f]; else if (f === "helpQuip") delete g.helpQuip; });
+    ["kind", "tagline", "quip", "helpQuip", "help", "weeklyLine", "monthlyLine", "relday"].forEach(function (f) { if (n[f] !== undefined) g[f] = n[f]; else if (f === "helpQuip") delete g.helpQuip; });
     if (g.store) { var st0 = {}; Object.keys(g.store).forEach(function (k) { st0[k] = g.store[k]; }); st0.stats = "n-" + g.store.stats; st0.day = "n-" + g.store.day; if (n.labels) st0.labels = n.labels; if (n.weekStart != null) st0.weekStart = n.weekStart; g.medStore = g.store; g.store = st0; }
     g.nmode = true;
   });
@@ -428,7 +428,7 @@
   // A weekly crossword stays in the section on its off days, greyed, the way the daily grid shows
   // weekly games: dropping it entirely would make the section change size through the week and
   // hide the fact that it exists at all.
-  function cwShow(g) { return g && !g.archived && (openToday(g) || g.weekly || (g.store && g.store.weekly)); }
+  function cwShow(g) { return g && !g.archived && (openToday(g) || g.weekly || (g.store && g.store.weekly)); } // monthly games are open every day, so they pass on the first test
   function cwGames() {
     var G = window.MW_GAMES || [], out = [];
     CW_ORDER.forEach(function (id) {

@@ -554,3 +554,10 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
 - **Four lists decide what counts as a daily game, not one.** `runGames()` (the run), `order()` (the home grid, Keep playing, progress), `breakList()` ("Or try another") and the Next bar. A game excluded from only some of them appears in two sections at once. All four now filter on `CW_G`/`LAB_G`.
 - The three new crossword games keep their own archive rather than the shell's strip, so they get `cwFoot()` instead of the shell's Next bar. If you add another crossword, add it to `CW_G` and `CW_ORDER` and it picks all of this up.
 - A game with no mascot SVG and no `icon` in games.js renders the word "undefined" in its tile. Give every new game one or the other.
+
+- Cryptoplexy is **monthly**, not weekly (22 Dec 2026): a new cryptic on the first Saturday of each
+  month, up all month. Twenty-eight sound cryptic clues a week is not writable, and the alternative
+  was replaying old grids. It has no `weekly` flag and no `relday`, so it is open every day and the
+  crossword run always shows it; `sat()` in cryptogenic.js resolves the current month's first
+  Saturday. A 5x5 weekly mini was built and rejected: it can hold only 1-2 medical answers, so it
+  would have stopped being a medical cryptic. See the note at the top of _scripts/cry_mini.py.

@@ -1,4 +1,4 @@
-/* Cryptoplexy (was Cryptoplexy): weekly medical cryptic crossword, new every Saturday (Sydney time). 13x13, all answers medical.
+/* Cryptoplexy: monthly medical cryptic crossword, new on the first Saturday of each month (Sydney time), up all month. 13x13, all answers medical.
    Normie mode: everyday-English cryptic from normie.json (same format), stats under "n-" keys.
    puzzles.json / normie.json: [{date (a Saturday), number, rows[13] ('#' = block), across/down:[{n,r,c,len,clue,enum,expl}]}] */
 (function () {
@@ -11,7 +11,7 @@
   }
   root.innerHTML =
     '<div class="wrap">' +
-    ' <div class="head"><span class="eyebrow" id="cry-eyebrow">Cryptoplexy</span><span class="badge">Saturdays</span></div>' +
+    ' <div class="head"><span class="eyebrow" id="cry-eyebrow">Cryptoplexy</span><span class="badge">Monthly</span></div>' +
     ' <div class="bar"><span class="timer" id="cry-timer">0:00</span><span class="tools"><button class="btn sm" type="button" data-a="checkw">Check word</button><button class="btn sm" type="button" data-a="revl">Reveal letter</button><button class="btn sm" type="button" data-a="more">More ⋯</button></span></div>' +
     ' <div class="main"><div class="gcol"><div class="grid" id="cry-grid" role="grid" aria-label="Cryptic crossword grid"></div>' +
     '  <div class="dock" id="cry-dock"><div class="cluebar"><button type="button" class="arr" data-a="prev" aria-label="Previous clue">‹</button><div class="ctext" id="cry-ctext"></div><button type="button" class="arr" data-a="next" aria-label="Next clue">›</button></div>' +
@@ -155,7 +155,17 @@
   function sydToday() { try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } }
   function dayNum(d) { var p = d.split("-").map(Number); return Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5); }
   function iso(n) { return new Date(n * 864e5).toISOString().slice(0, 10); }
-  function sat(d) { var n = dayNum(d), wd = new Date(n * 864e5).getUTCDay(); return iso(n - (wd + 1) % 7); }
+  // 22 Dec 2026 (owner): monthly, not weekly. Twenty-eight sound cryptic clues a week is more
+  // than anyone can write, and the alternative was quietly replaying old grids. A new cryptic
+  // lands on the first Saturday of each month and stays up all month, so the ten written
+  // puzzles are ten months of play instead of ten weeks.
+  function firstSat(y, m) { var d = Date.UTC(y, m, 1), wd = new Date(d).getUTCDay(); return Math.floor(d / 864e5) + ((6 - wd) + 7) % 7; }
+  function sat(d) {
+    var p = d.split("-").map(Number), y = p[0], m = p[1] - 1, n = dayNum(d);
+    var f = firstSat(y, m);
+    if (n < f) { m -= 1; if (m < 0) { m = 11; y -= 1; } f = firstSat(y, m); }
+    return iso(f);
+  }
   function nice(d) { return new Date(dayNum(d) * 864e5).toLocaleDateString("en-AU", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }); }
   function nextNote() {
     var n = dayNum(sydToday()), wd = new Date(n * 864e5).getUTCDay(), days = (6 - wd + 7) % 7 || 7;
@@ -193,17 +203,22 @@
   keyboard(); nextNote();
   fetch(BASE + FILE + "?v=" + BUILD, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (list) {
     ALL = Array.isArray(list) ? list : [];
-    // 10 Dec 2026 (owner): a Labs game now. Saturdays after the last written cryptic replay the bank in order.
+    // 10 Dec 2026 (owner): a Labs game now. Months after the last written cryptic replay the bank in order.
     var bank = ALL.slice().sort(function (a, b) { return dayNum(a.date) - dayNum(b.date); });
     if (bank.length && !NORMIE) {
       var lastC = bank[bank.length - 1];
-      for (var w = dayNum(lastC.date) + 7, k = 0; w <= dayNum(REAL); w += 7, k++) {
+      var lp = lastC.date.split("-").map(Number), ly = lp[0], lm = lp[1] - 1, k = 0, w;
+      for (;;) {
+        lm += 1; if (lm > 11) { lm = 0; ly += 1; }
+        w = firstSat(ly, lm);
+        if (w > dayNum(REAL)) break;
         var o = {}, s0 = bank[k % bank.length]; for (var q in s0) o[q] = s0[q];
         o.date = new Date(w * 864e5).toISOString().slice(0, 10); o.number = lastC.number + k + 1;
         // 22 Dec 2026 (owner): back in the crossword run, so a replay has to say so. Handing a
         // returning solver the same cryptic under a new number is quiet dishonesty.
         o.replayOf = s0.date;
         ALL.push(o);
+        k += 1;
       }
     }
     var live = ALL.filter(function (x) { return dayNum(x.date) <= dayNum(REAL); });
