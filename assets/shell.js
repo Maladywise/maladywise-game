@@ -100,6 +100,15 @@
     return '<img' + (cls ? ' class="' + cls + '"' : "") + ' src="' + src + '"' + (src !== std ? " onerror=\"this.onerror=null;this.src='" + std + "'\"" : " onerror=\"this.remove()\"") + ' alt="' + (alt || "") + '" width="' + w + '" height="' + w + '" decoding="async"' + (cls === "mwx-masc" ? ' loading="lazy"' : "") + '>';
   }
   // Norm, the Normie host mascot. Hidden if the SVG is missing.
+  // 22 Dec 2026 (owner): games added after the icon era (Fittula, Cluetaneous, Acrostasis) have a
+  // mascot but no inline icon SVG, and the raw g.icon printed the string "undefined" in the badge.
+  // One helper for every game badge: mascot first, icon next, nothing rather than a broken slot.
+  function gIcon(g, w) {
+    if (!g) return "";
+    if (g.icon) return g.icon;
+    if ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest") return mascImg(g.id, "", w || 32);
+    return "";
+  }
   function normImg(cls, w) { return '<img class="' + cls + '" src="/assets/mascots/normie/norm.svg" alt="" width="' + w + '" height="' + w + '" onerror="this.remove()">'; }
   function modeSwitch() {
     if (NORMIE_FROZEN) return "";
@@ -1849,7 +1858,7 @@
       var btn = !g.live ? (g.from ? "From " + nice(g.from, { weekday: "short", day: "numeric", month: "short" }) : SOON[(MW_GAMES.indexOf(g) + dayNum(today)) % SOON.length]) : st && st.done ? "Review" : "Play";
       var tag = g.live ? "a" : "div", med = false; // medical-only games are filtered out of Normie mode entirely
       return "<" + tag + ' class="card' + (g.live ? "" : " soon") + (med ? " medonly" : "") + (g.featured ? " feature" : "") + (st && st.done ? " done" : "") + '" data-g="' + g.id + '" style="--accent:' + accentOf(g) + '"' + (g.live ? ' href="' + g.path + '"' : "") + ">" +
-        '<div class="band' + (BAND2 && window.MW_MASCOTS && MW_MASCOTS[g.id] ? " band2" : "") + '">' + (BAND2 && window.MW_MASCOTS && MW_MASCOTS[g.id] ? '<span class="b2i">' + g.icon + "</span>" + mascImg(g.id, "", 64, "band-masc") : st && st.done && window.MW_MASCOTS && MW_MASCOTS[g.id] ? mascImg(g.id, "", 64, "band-masc") : g.icon) + (st && st.done ? '<span class="tick" aria-label="Done today">\u2713</span>' : "") + "</div>" +
+        '<div class="band' + (BAND2 && window.MW_MASCOTS && MW_MASCOTS[g.id] ? " band2" : "") + '">' + (BAND2 && window.MW_MASCOTS && MW_MASCOTS[g.id] ? (g.icon ? '<span class="b2i">' + g.icon + "</span>" : "") + mascImg(g.id, "", 64, "band-masc") : st && st.done && window.MW_MASCOTS && MW_MASCOTS[g.id] ? mascImg(g.id, "", 64, "band-masc") : g.icon) + (st && st.done ? '<span class="tick" aria-label="Done today">\u2713</span>' : "") + "</div>" +
         '<div class="cbody">' +
         '<h2 class="name">' + g.name + "</h2>" + (med ? '<span class="mw-medtag">\ud83e\ude7a Medical only</span>' : g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie</span>' : "") + (!g.weekly && !g.dailyLine && diffFor(g, today, dow) === "Einstein" && g.live ? '<span class="pill ein einc">' + EIN + " Einstein day</span>" : "") + (g.kind ? '<p class="kind">' + g.kind + "</p>" : "") + (g.weekly ? '<span class="pillrow">' + (g.relday && g.relday.indexOf("&") > 0 ? "" : '<span class="pill wk">Weekly</span>') + (g.relday ? '<span class="pill wk day">' + g.relday + "</span>" : "") + "</span>" : "") + (g.special && g.live && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill wk sup">' + g.special.short + "</span>" : "") + '<p class="tag">' + g.tagline + "</p>" +
         '<div class="cfoot"><span class="play">' + btn + '</span><span class="status">' + status + "</span></div>" + "</div></" + tag + ">";
@@ -2387,7 +2396,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var strip = el('<section class="mwx"><div class="mwx-head"><b>Keep playing</b><span>' + (left ? left + " left today" : "All done today. Show-off.") + '</span></div><div class="mwx-list">' +
       others.map(function (o) {
         var done = o.st && o.st.done;
-        return '<a class="mwx-row' + (done ? " done" : "") + (o.m ? " medonly" : "") + '" href="' + base + '' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + o.g.icon + '</span><span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
+        return '<a class="mwx-row' + (done ? " done" : "") + (o.m ? " medonly" : "") + '" href="' + base + '' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + gIcon(o.g, 32) + '</span><span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
       }).join("") + '</div><a class="mwx-all" href="../">All puzzles</a></section>');
     return strip;
   }
@@ -2547,7 +2556,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     return '<section class="mwx sp-more"><div class="mwx-head"><b>Or try another</b><span>' + (bl.left ? bl.left + " more today" : "All done today. Show-off.") + '</span></div><div class="mwx-list">' +
       ls.map(function (o) {
         var done = o.st && o.st.done;
-        return '<a class="mwx-row' + (done ? " done" : "") + '" href="/' + o.g.path + '" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + o.g.icon + '</span><span class="mwx-nm">' + o.g.name + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
+        return '<a class="mwx-row' + (done ? " done" : "") + '" href="/' + o.g.path + '" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + gIcon(o.g, 32) + '</span><span class="mwx-nm">' + o.g.name + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
       }).join("") + '</div><a class="mwx-all" href="/">All puzzles</a></section>';
   }
   function game(id) { setTimeout(social, 0); archiveLink(id);
@@ -2607,7 +2616,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     sp.style.setProperty("--accent", accentOf(g));
     var archNote = LABS_PAGES.some(function (x) { return x[0] === g.id; }) ? '<p class="mw-archived">\ud83e\uddea <b>Labs.</b> Not part of the daily run, and it won\u2019t touch your streak. <a href="/labs/">More Labs games \u203a</a> <a href="/">Today\u2019s games \u203a</a></p>' : g.archived ? '<p class="mw-archived">\ud83d\udce6 <b>Archived game.</b> No new puzzles, but past ones still work. <a href="/">Today\u2019s games \u203a</a></p>' : "";
     var einToday = (!g.weekly && !g.dailyLine || (((g.nmode ? window.MW_EINSTEIN_N : window.MW_EINSTEIN) || {})[g.id] || []).indexOf(today) >= 0) && diffFor(g, today, dow) === "Einstein";
-    sp.innerHTML = '<div class="splash-in">' + archNote + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + (g.id === "toxiquest" ? mascImg(g.id, "", 44) : g.icon) + "</div><h2 class=\"sp-title\">" + g.name + "</h2><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
+    sp.innerHTML = '<div class="splash-in">' + archNote + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + gIcon(g, 44) + "</div><h2 class=\"sp-title\">" + g.name + "</h2><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
       '<button class="big" type="button" id="mw-play">' + (st && st.done ? "Review" : "Play") + "</button>" +
       '<div class="meta"><b>' + nice(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</b><br>" + (g.dailyLine ? g.dailyLine : g.weekly ? (g.weeklyLine || "A new quiz every Monday. Ten questions, one theme.") : "Today: " + diffFor(g, today, dow) + ". " + DIFFQ[diffFor(g, today, dow)]) +
       (st && st.s.streak ? '<span class="sp-streak">Streak &#128293; ' + st.s.streak + "</span>" : "") + "</div><p class=\"mw-live\" hidden></p></div>" + spMore(g);

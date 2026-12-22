@@ -97,3 +97,4 @@
 .mx-spark .mx-mid{stroke:var(--line,#E7E0F2);stroke-dasharray:3 4}
 html[data-theme="dark"] .mx-bar i,html[data-theme="dark"] .mx-spark circle{fill:#B9A8E0;background:#B9A8E0}
 html[data-theme="dark"] .mx-spark path{stroke:#B9A8E0}
+.me-ic img{width:76%;height:76%;display:block}

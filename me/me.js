@@ -1,5 +1,14 @@
 /* My stats page: reads everything from localStorage via MW_myStats (assets/shell.js). No server. */
 (function () {
+  // 22 Dec 2026 (owner): newer games have a mascot but no inline icon SVG, which printed
+  // "undefined" in the badge. Icon first, mascot next, nothing rather than a broken slot.
+  function icOf(g) {
+    if (!g) return "";
+    if (g.icon) return g.icon;
+    if (window.MW_MASCOTS && MW_MASCOTS[g.id]) return '<img src="/assets/mascots/' + g.id + '.svg" alt="" width="42" height="42" loading="lazy" onerror="this.remove()">';
+    return "";
+  }
+
   "use strict";
   var box = document.getElementById("me"); if (!box || !window.MW_myStats) return;
   var view = (window.MW_mode && MW_mode()) || "medical";
@@ -159,7 +168,7 @@
     h += '<section class="me-card"><div class="me-h"><h2>By game</h2><span>' + (N ? "Normie" : "All games") + '</span></div><div class="me-games">' +
       st.rows.map(function (r) {
         var g = r.g, acc = dark() ? g.accentDark : g.accent;
-        return '<a class="me-g' + (r.played ? "" : " none") + '" href="/' + g.path + '" style="--ga:' + acc + '"><span class="me-ic">' + g.icon + '</span><span class="me-gm"><span class="me-gn">' + esc(g.name) + (r.today ? ' <em class="me-tick" title="Done today">✓ today</em>' : "") + (r.weekly ? ' <small>Weekly</small>' : "") + "</span>" +
+        return '<a class="me-g' + (r.played ? "" : " none") + '" href="/' + g.path + '" style="--ga:' + acc + '"><span class="me-ic">' + icOf(g) + '</span><span class="me-gm"><span class="me-gn">' + esc(g.name) + (r.today ? ' <em class="me-tick" title="Done today">✓ today</em>' : "") + (r.weekly ? ' <small>Weekly</small>' : "") + "</span>" +
           (r.played ? '<span class="me-gs"><span><b>' + r.played + "</b> played</span><span><b>" + r.pct + "%</b> wins</span><span><b>" + r.streak + "</b> streak</span><span><b>" + r.best + "</b> best</span></span>" : '<span class="me-gs none">Not played yet. Go on.</span>') + "</span></a>";
       }).join("") + "</div></section>";
     h += '<section class="me-card"><div class="me-h"><h2>Badges</h2><span>' + got + " of " + st.badges.length + ' earned · next tiers unlock as you go</span></div><ul class="me-badges">' +
