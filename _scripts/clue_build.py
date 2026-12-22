@@ -8,6 +8,21 @@ hidden word's position are verified here, so a broken clue cannot reach the site
 """
 import io, json, os, sys, datetime, collections
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gridgen import load as _load_words
+
+_W = None
+
+
+def _words():
+    """Every real word we know, for checking that anagram fodder is itself a word."""
+    global _W
+    if _W is None:
+        _W = set()
+        for n, lst in _load_words().items():
+            _W |= set(lst)
+    return _W
+
 DIFF = ['Genius', 'Easy', 'Easy', 'Medium', 'Medium', 'Hard', 'Hard']
 
 # (date, clue, answer, device, fodder, explanation, hint)
@@ -114,6 +129,13 @@ def check(ans, kind, fodder):
         f = "".join(ch for ch in fodder.upper() if ch.isalpha())
         if sorted(f) != sorted(a):
             return "anagram letters do not match: %s vs %s" % (sorted(f), sorted(a))
+        # 22 Dec 2026 (owner): the letters matching is not enough. Fodder has to be real words,
+        # or you get "Oliveal, rebuilt" -- a scramble dressed up as a clue, which is unsolvable
+        # and insulting. Drafting a cryptic by hand produces these faster than you would think.
+        W = _words()
+        for part in fodder.upper().split():
+            if len(part) > 1 and part not in W:
+                return "anagram fodder %r is not a word" % part
     elif kind == "hidden":
         f = "".join(ch for ch in fodder.upper() if ch.isalpha())
         if a not in f:

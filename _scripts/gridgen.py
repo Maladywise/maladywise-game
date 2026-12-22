@@ -77,7 +77,7 @@ def load():
             continue
         for line in io.open(f, encoding="utf-8"):
             w = line.strip().upper()
-            if w.isalpha() and 3 <= len(w) <= 7 and allowed(w):
+            if w.isalpha() and 3 <= len(w) <= 13 and allowed(w):
                 by[len(w)].add(w)
     return {k: sorted(v) for k, v in by.items()}
 
