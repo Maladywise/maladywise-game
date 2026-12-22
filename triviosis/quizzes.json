@@ -7135,8 +7135,98 @@
   "date": "2026-12-23",
   "number": 67,
   "difficulty": "Medium",
-  "theme": "Spare kidneys",
+  "theme": "Winter vomiting bug",
   "questions": [
+   {
+    "q": "Norovirus takes its old name, the Norwalk agent, from a 1968 school outbreak in?",
+    "a": "Norwalk, Ohio",
+    "w": [
+     "Norfolk, Virginia",
+     "Northern Norway",
+     "Norwich, England"
+    ],
+    "e": "An elementary-school outbreak sickened 116 of 232 pupils and teachers. Albert Kapikian finally saw the 27 nm particles by immune electron microscopy in 1972."
+   },
+   {
+    "q": "Why does alcohol hand rub cope poorly with norovirus?",
+    "a": "It has no lipid envelope",
+    "w": [
+     "It forms hardy spores",
+     "It hides inside skin cells",
+     "It is coated in bile salts"
+    ],
+    "e": "Alcohol works mainly by breaking up a virus's fatty outer layer. Norovirus has only a protein shell, so on a gastro ward wash hands with soap and water."
+   },
+   {
+    "q": "According to CDC infection-control guidance, how many norovirus particles can be enough to infect someone?",
+    "a": "About 10 to 100",
+    "w": [
+     "About 10,000",
+     "About 1 million",
+     "About 1,000 to 5,000"
+    ],
+    "e": "A sick person sheds billions of particles, which is why one vomiting episode in a ward or on a cruise ship can start an outbreak."
+   },
+   {
+    "q": "Norovirus symptoms usually start how long after exposure?",
+    "a": "1 to 2 days",
+    "w": [
+     "1 to 6 hours",
+     "5 to 7 days",
+     "10 to 14 days"
+    ],
+    "e": "NSW Health and CDC give 24 to 48 hours. Vomiting within 1 to 6 hours of a meal points more to a preformed toxin, such as Staphylococcus aureus or Bacillus cereus."
+   },
+   {
+    "q": "NSW Health advice: after norovirus, a food handler or carer returns to work when symptoms have stopped for at least?",
+    "a": "48 hours",
+    "w": [
+     "12 hours",
+     "24 hours",
+     "7 days"
+    ],
+    "e": "People still shed virus after they feel well. The same 48 hours applies to school, child care and residential care."
+   },
+   {
+    "q": "Which norovirus genotype has caused most outbreaks worldwide for decades?",
+    "a": "GII.4",
+    "w": [
+     "GI.1",
+     "GII.17",
+     "GIV.1"
+    ],
+    "e": "CDC says over 80% of confirmed infections are GII.4, with a new variant every few years. GII.17 is the challenger and has surged in some recent seasons."
+   },
+   {
+    "q": "In children with gastro and vomiting, a Cochrane review found oral ondansetron mainly reduced?",
+    "a": "Need for IV rehydration",
+    "w": [
+     "How long diarrhoea lasts",
+     "Spread to the family",
+     "Return visits after a week"
+    ],
+    "e": "About 1 child in 5 avoided a drip during the ED stay. Diarrhoea was reported as a side effect in 4 of the 5 trials. RCH guidance: for children over 6 months."
+   },
+   {
+    "q": "In a 2016 JAMA trial of children aged 6 to 60 months with mild gastro, half-strength apple juice compared with electrolyte solution had?",
+    "a": "Fewer treatment failures",
+    "w": [
+     "More admissions to hospital",
+     "Longer-lasting diarrhoea",
+     "More low sodium levels"
+    ],
+    "e": "Treatment failure was 17% with diluted apple juice versus 25% with electrolyte solution, mostly because children actually drank it. RCH allows it 1:1 with water for mild cases."
+   },
+   {
+    "q": "An adult has vomited for 3 days with little diarrhoea. The typical blood gas and electrolyte picture is?",
+    "a": "Hypokalaemic metabolic alkalosis",
+    "w": [
+     "Hyperkalaemic metabolic acidosis",
+     "Normal anion gap acidosis",
+     "Respiratory acidosis"
+    ],
+    "e": "Vomiting loses acid and chloride from the stomach, and the kidneys then waste potassium. Heavy diarrhoea does the opposite: a normal anion gap acidosis from bicarbonate loss."
+   },
    {
     "q": "Joseph Murray’s team did the first successful kidney transplant on this day in 1954. What kind of surgeon was he?",
     "a": "Plastic surgeon",
@@ -7146,96 +7236,6 @@
      "Cardiac surgeon"
     ],
     "e": "Skin grafts for burned soldiers got him thinking about rejection. Ronald Herrick gave a kidney to his identical twin Richard, and Murray shared a Nobel Prize in 1990."
-   },
-   {
-    "q": "Willem Kolff built the first working dialysis machine in the occupied Netherlands, using membranes made from?",
-    "a": "Sausage casing",
-    "w": [
-     "Rubber gloves",
-     "Silk",
-     "Parachute fabric"
-    ],
-    "e": "With orange juice cans and a washing-machine part. In 1945, a 67-year-old woman, Sofia Schafstadt, became his first patient to survive."
-   },
-   {
-    "q": "In the 1960s, a Seattle committee of mostly non-doctors became notorious for deciding?",
-    "a": "Who would get scarce dialysis",
-    "w": [
-     "Which doctors could practise",
-     "Which organs could be sold",
-     "Whether to fund transplants"
-    ],
-    "e": "A 1962 Life magazine story called them the people who decide who lives and who dies. Often cited as a starting point for modern bioethics."
-   },
-   {
-    "q": "Ciclosporin, which changed transplant medicine, was found in a fungus from soil collected in?",
-    "a": "Norway",
-    "w": [
-     "Peru",
-     "Japan",
-     "Zimbabwe"
-    ],
-    "e": "A Sandoz employee on holiday brought home the sample. Always pack a soil bag, kids."
-   },
-   {
-    "q": "Hyperacute rejection, within minutes or hours of a transplant, is caused by?",
-    "a": "Pre-formed antibodies in the recipient",
-    "w": [
-     "T cells taking days to activate",
-     "Infection in the donor kidney",
-     "The immunosuppressant drugs"
-    ],
-    "e": "Careful cross-matching means surgeons rarely see this any more. Surgeons don’t miss it."
-   },
-   {
-    "q": "Tacrolimus and ciclosporin belong to which drug class?",
-    "a": "Calcineurin inhibitors",
-    "w": [
-     "mTOR inhibitors",
-     "Purine analogues",
-     "Beta blockers"
-    ],
-    "e": "They stop T cells getting their marching orders. Tacrolimus came from Japanese soil near Mount Tsukuba."
-   },
-   {
-    "q": "When a kidney is transplanted, what normally happens to the person’s own kidneys?",
-    "a": "They’re usually left in place",
-    "w": [
-     "They’re removed beforehand",
-     "Only the left one is removed",
-     "They’re moved to the pelvis"
-    ],
-    "e": "So many transplant recipients have three kidneys. The new one usually goes in the groin area, near the iliac vessels."
-   },
-   {
-    "q": "Economist Alvin Roth won a 2012 Nobel Prize partly for work on?",
-    "a": "Matching kidney donors and recipients",
-    "w": [
-     "Pricing dialysis treatment",
-     "Insurance for transplant surgery",
-     "Hospital waiting time models"
-    ],
-    "e": "Paired kidney exchange lets incompatible pairs swap. A rare Nobel where the economics saves lives directly."
-   },
-   {
-    "q": "Which country has for many years led the world in deceased organ donation rates?",
-    "a": "Spain",
-    "w": [
-     "Germany",
-     "The United States",
-     "Iceland"
-    ],
-    "e": "An opt-out law helps, but a well-organised network of transplant coordinators is the real secret."
-   },
-   {
-    "q": "In March 2024, a Boston hospital transplanted a genetically edited kidney from which animal into a living man?",
-    "a": "A pig",
-    "w": [
-     "A baboon",
-     "A sheep",
-     "A chimpanzee"
-    ],
-    "e": "A world first in a living patient. Xenotransplant research is moving quickly, and pigs are not asked for their opinion."
    }
   ]
  },

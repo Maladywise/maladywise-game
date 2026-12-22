@@ -2808,6 +2808,33 @@
     "wordemic-long"
    ],
    "note": "trends-google.json fetched fresh 2026-12-21T08:45Z (7:45pm Sydney) via workflow dispatch. Sensitive: the MERS death is mentioned only as fact in no puzzle; no blame on Xinjiang or camels' owners. Skipped: Regis aged care, Queen Elizabeth University Hospital, dentist wrong tooth (individual cases), EV-D68 and secret weight loss medication (used 21 Dec), COVID vaccine (no specific story), named people and politics."
+  },
+  {
+   "date": "2026-12-23",
+   "main_theme": "Norovirus season (US Health 'norovirus' 10,000+, active; CDC NoroSTAT ~10% positivity early Dec 2026, Kansas school closure 14 Dec; UKHSA report 17 Dec 2026). First successful kidney transplant (priority 4) stays a nod via the monthly build's Dxtective ADPKD, Panelysis tacrolimus, Wordemic SIEVE, Linkase, Gridectomy, 3 Zebritis prompts, 2 Comorbix groups and one Triviosis question.",
+   "source": "trend",
+   "terms_used": [
+    "norovirus: Triviosis 'Winter vomiting bug' replaces 'Spare kidneys' (9 new questions: Norwalk 1968, no envelope and hand rub, 10-100 particles (CDC), 1-2 day incubation, NSW 48-hour exclusion, GII.4, ondansetron (Cochrane via AAFP), half-strength apple juice (Freedman JAMA 2016), vomiting alkalosis; Murray plastic surgeon kept as the nod)",
+    "GII.17 vs GII.4 genotypes (UKHSA 17 Dec 2026; CDC EID 2025): Triviosis",
+    "non-enveloped viruses: Zebritis 'Name a family of human viruses with no lipid envelope' (Astroviridae unicorn) replaces kidney stone types",
+    "alzheimer's disease (AU and GB Health, active; Penn State speech AI screening, 18 Dec 2026): Zebritis 'Name a medicine the US FDA has approved for Alzheimer's disease or its symptoms' (benzgalantamine unicorn; Alzheimer's Association list) replaces RRT modalities",
+    "oral rehydration: Comorbix 'In a WHO oral rehydration sachet' (GLUCOSE SALT CITRATE POTASSIUM; UNICEF ORS spec) replaces 'Parts of the nephron' (duplicated the Zebritis nephron prompt)",
+    "rehydration: Wordemic Long REHYDRATE replaces GANGRENE (moved to reserve.json)",
+    "9am MCQ: already scheduled (first kidney transplant, identical twins), left as is"
+   ],
+   "niche_terms": [
+    "norovirus GII.4 / GII.17",
+    "non-enveloped (naked) virus families",
+    "benzgalantamine",
+    "half-strength apple juice rehydration"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic-long"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-22T08:46Z (7:46pm Sydney) via workflow dispatch. Skipped: MERS (main theme 22 Dec), Bundibugyo Ebola in DRC (sensitive, ongoing deaths; viral haemorrhagic fevers prompt used 14 Dec), Lancet Atlas for Health rare disease 18% (prevalence questions are off-style for Triviosis), 'divorce drug vyvanse' (social-media gossip, brand), Regis aged care and Queen Elizabeth University Hospital (institutions/individual cases), named people."
   }
  ],
  "suggested_days": [
