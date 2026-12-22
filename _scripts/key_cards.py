@@ -164,6 +164,18 @@ def g_zebritis():
     return svg("".join(b))
 
 
+def g_acrostasis():
+    # Clue rows with the initial column picked out: the shape of the game in one glance.
+    x0, y0, bw, bh = 62, 34, 26, 30
+    b = []
+    for r, n in enumerate((6, 7, 5, 6)):
+        for c in range(n):
+            fill = "#EFE9FA" if c == 0 else "none"
+            b.append('<rect x="%g" y="%g" width="%d" height="%d" rx="5" fill="%s" stroke="%s" stroke-width="%d"/>'
+                     % (x0 + c * (bw + 4), y0 + r * (bh + 8), bw, bh, fill, INK, 3 if c == 0 else 2))
+    return svg("".join(b))
+
+
 def g_cluetaneous():
     # One clue, a row of empty boxes: what the game actually looks like.
     sz, w, x0, y0 = 40, 7, 60, 56
@@ -535,6 +547,7 @@ CARDS = [
     game("comorbix", "Comorbix", "Word groups", "Sixteen medical terms. Four hidden groups.", ["mascots/comorbix.svg"], g_comorbix(), "comorbix", extra_urls=archives("comorbix")),
     game("linkase", "Linkase", "Word chain", "Each word links to the next. Fill the chain.", ["mascots/linkase.svg"], g_linkase(), "linkase", extra_urls=archives("linkase")),
     game("zebritis", "Zebritis", "Rarest answer wins", "Name a correct answer. Rare zebras score big.", ["mascots/zebritis.svg"], g_zebritis(), "zebritis", extra_urls=archives("zebritis")),
+    game("acrostasis", "Acrostasis", "Acrostic", "Six clues; their initials spell the word.", ["mascots/gridectomy.svg"], g_acrostasis(), "acrostasis", extra_urls=archives("acrostasis")),
     game("cluetaneous", "Cluetaneous", "Cryptic clue", "One medical cryptic clue a day, explained.", ["mascots/gridectomy.svg"], g_cluetaneous(), "cluetaneous", extra_urls=archives("cluetaneous")),
     game("fittula", "Fittula", "Fill-in", "No clues. Every word fits exactly one slot.", ["mascots/gridectomy.svg"], g_fittula(), "fittula", extra_urls=archives("fittula")),
     game("gridectomy", "Gridectomy", "Mini crossword", "A five-by-five medical mini crossword.", ["mascots/gridectomy.svg"], g_gridectomy(), "gridectomy", extra_urls=archives("gridectomy")),
