@@ -444,5 +444,658 @@
     "clue": "Rat poison turned blood thinner"
    }
   ]
+ },
+ {
+  "date": "2027-01-15",
+  "number": 15,
+  "difficulty": "Hard",
+  "target": "ANGINA",
+  "payoff": "Angina that comes on at rest, or with less effort than last week, is unstable until proven otherwise.",
+  "rows": [
+   {
+    "a": "AORTA",
+    "clue": "Largest artery in the body"
+   },
+   {
+    "a": "NITRATE",
+    "clue": "Spray under the tongue for chest pain"
+   },
+   {
+    "a": "GOITRE",
+    "clue": "Visible swelling of the thyroid"
+   },
+   {
+    "a": "INCUS",
+    "clue": "The anvil, middle of the three ear bones"
+   },
+   {
+    "a": "NEPHRITIS",
+    "clue": "Inflammation of the kidney"
+   },
+   {
+    "a": "ASCITES",
+    "clue": "Fluid collecting in the abdomen"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "number": 16,
+  "difficulty": "Hard",
+  "target": "PLACENTA",
+  "payoff": "Retained placenta is a leading cause of postpartum haemorrhage.",
+  "rows": [
+   {
+    "a": "PERINEUM",
+    "clue": "Between the genitals and the anus"
+   },
+   {
+    "a": "LACTOSE",
+    "clue": "Milk sugar some adults cannot digest"
+   },
+   {
+    "a": "ANTRUM",
+    "clue": "Cavity in the stomach or a sinus"
+   },
+   {
+    "a": "CORNEA",
+    "clue": "Clear dome at the front of the eye"
+   },
+   {
+    "a": "EPISTAXIS",
+    "clue": "A nosebleed, properly named"
+   },
+   {
+    "a": "NEURALGIA",
+    "clue": "Pain along the course of a nerve"
+   },
+   {
+    "a": "TENDON",
+    "clue": "It joins muscle to bone"
+   },
+   {
+    "a": "ANAEMIA",
+    "clue": "Too little haemoglobin"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "number": 17,
+  "difficulty": "Genius",
+  "target": "THYROID",
+  "payoff": "A single TSH picks up most thyroid disease; free T4 only matters once it is abnormal.",
+  "rows": [
+   {
+    "a": "TRACHEA",
+    "clue": "The windpipe"
+   },
+   {
+    "a": "HAEMATOMA",
+    "clue": "A collection of clotted blood"
+   },
+   {
+    "a": "YAWN",
+    "clue": "Deep involuntary breath, famously catching"
+   },
+   {
+    "a": "RETINA",
+    "clue": "Light-sensitive layer at the back of the eye"
+   },
+   {
+    "a": "OVARY",
+    "clue": "It releases an egg each month"
+   },
+   {
+    "a": "INSULIN",
+    "clue": "Pancreatic hormone that lowers blood sugar"
+   },
+   {
+    "a": "DIURETIC",
+    "clue": "Tablet that makes you pass more urine"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "number": 18,
+  "difficulty": "Easy",
+  "target": "VERTIGO",
+  "payoff": "True vertigo is the room spinning, not light-headedness. The difference decides the work-up.",
+  "rows": [
+   {
+    "a": "VERTEBRA",
+    "clue": "One bone of the spinal column"
+   },
+   {
+    "a": "ENZYME",
+    "clue": "Protein that speeds a reaction up"
+   },
+   {
+    "a": "RHINITIS",
+    "clue": "Inflamed, runny nasal lining"
+   },
+   {
+    "a": "TINNITUS",
+    "clue": "Ringing in the ears"
+   },
+   {
+    "a": "ILEUM",
+    "clue": "Last part of the small bowel"
+   },
+   {
+    "a": "GLAUCOMA",
+    "clue": "Raised pressure damaging the optic nerve"
+   },
+   {
+    "a": "OEDEMA",
+    "clue": "Swelling from fluid in the tissues"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-19",
+  "number": 19,
+  "difficulty": "Easy",
+  "target": "JAUNDICE",
+  "payoff": "Painless jaundice with weight loss is pancreatic cancer until imaging says otherwise.",
+  "rows": [
+   {
+    "a": "JEJUNUM",
+    "clue": "Middle part of the small bowel"
+   },
+   {
+    "a": "ANTIBODY",
+    "clue": "Protein that recognises an invader"
+   },
+   {
+    "a": "URAEMIA",
+    "clue": "Waste building up when kidneys fail"
+   },
+   {
+    "a": "NAUSEA",
+    "clue": "The feeling before vomiting"
+   },
+   {
+    "a": "DIGOXIN",
+    "clue": "Foxglove-derived drug for the heart"
+   },
+   {
+    "a": "INCISOR",
+    "clue": "Front cutting tooth"
+   },
+   {
+    "a": "CALCIUM",
+    "clue": "Mineral measured with albumin"
+   },
+   {
+    "a": "EMBOLUS",
+    "clue": "A clot that has travelled"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "number": 20,
+  "difficulty": "Medium",
+  "target": "ABDOMEN",
+  "payoff": "A rigid abdomen with rebound tenderness is a surgical referral, not a review next week.",
+  "rows": [
+   {
+    "a": "APPENDIX",
+    "clue": "Blind-ended tube off the caecum"
+   },
+   {
+    "a": "BILIRUBIN",
+    "clue": "Pigment that yellows the skin"
+   },
+   {
+    "a": "DUODENUM",
+    "clue": "First part of the small bowel"
+   },
+   {
+    "a": "OMENTUM",
+    "clue": "Fatty apron hanging over the bowel"
+   },
+   {
+    "a": "MELAENA",
+    "clue": "Black, tarry, digested blood"
+   },
+   {
+    "a": "ENDOSCOPE",
+    "clue": "Camera on a tube, passed inside"
+   },
+   {
+    "a": "NEPHRON",
+    "clue": "Filtering unit of the kidney"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "number": 21,
+  "difficulty": "Medium",
+  "target": "MIGRAINE",
+  "payoff": "Aura, photophobia, nausea: migraine is a diagnosis, not a word for a bad headache.",
+  "rows": [
+   {
+    "a": "MYELIN",
+    "clue": "Insulating sheath around a nerve fibre"
+   },
+   {
+    "a": "INSOMNIA",
+    "clue": "Not being able to sleep"
+   },
+   {
+    "a": "GANGRENE",
+    "clue": "Tissue death from lost blood supply"
+   },
+   {
+    "a": "RETINOL",
+    "clue": "Vitamin A"
+   },
+   {
+    "a": "ANTIGEN",
+    "clue": "What the immune system recognises"
+   },
+   {
+    "a": "INCUBATE",
+    "clue": "To keep warm while something develops"
+   },
+   {
+    "a": "NEURON",
+    "clue": "The cell that carries the impulse"
+   },
+   {
+    "a": "EPIDURAL",
+    "clue": "Injection around the spinal cord"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "number": 22,
+  "difficulty": "Hard",
+  "target": "CATARACT",
+  "payoff": "Cataract surgery is the most commonly performed operation in the world.",
+  "rows": [
+   {
+    "a": "CORTISOL",
+    "clue": "The stress hormone from the adrenal"
+   },
+   {
+    "a": "ARTERY",
+    "clue": "It carries blood away from the heart"
+   },
+   {
+    "a": "TIBIA",
+    "clue": "The shin bone"
+   },
+   {
+    "a": "ALVEOLUS",
+    "clue": "Tiny air sac in the lung"
+   },
+   {
+    "a": "RECTUM",
+    "clue": "Last stretch of the large bowel"
+   },
+   {
+    "a": "ABSCESS",
+    "clue": "A walled-off collection of pus"
+   },
+   {
+    "a": "CORNEAL",
+    "clue": "Of the clear front of the eye"
+   },
+   {
+    "a": "THROMBUS",
+    "clue": "A clot formed where it sits"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "number": 23,
+  "difficulty": "Hard",
+  "target": "PNEUMONIA",
+  "payoff": "CURB-65 decides hospital or home: confusion, urea, respiratory rate, blood pressure, age 65.",
+  "rows": [
+   {
+    "a": "PLEURA",
+    "clue": "Membrane lining the lung"
+   },
+   {
+    "a": "NOSTRIL",
+    "clue": "One of a pair, divided by the septum"
+   },
+   {
+    "a": "EPIGLOTTIS",
+    "clue": "Flap that stops food entering the airway"
+   },
+   {
+    "a": "URETHRA",
+    "clue": "It carries urine out of the body"
+   },
+   {
+    "a": "MUCUS",
+    "clue": "What the airway lining produces"
+   },
+   {
+    "a": "OXYGEN",
+    "clue": "What the alveoli are for"
+   },
+   {
+    "a": "NEBULISER",
+    "clue": "Machine that turns medicine into mist"
+   },
+   {
+    "a": "INHALER",
+    "clue": "Puffer for asthma"
+   },
+   {
+    "a": "APNOEA",
+    "clue": "A pause in breathing"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "number": 24,
+  "difficulty": "Genius",
+  "target": "ECZEMA",
+  "payoff": "Moisturiser is the treatment, not the add-on: most eczema fails on too little of it.",
+  "rows": [
+   {
+    "a": "EPIDERMIS",
+    "clue": "Outermost layer of skin"
+   },
+   {
+    "a": "COLLAGEN",
+    "clue": "Protein that gives skin its strength"
+   },
+   {
+    "a": "ZINC",
+    "clue": "Mineral in barrier creams and taste"
+   },
+   {
+    "a": "EMOLLIENT",
+    "clue": "A moisturiser, properly named"
+   },
+   {
+    "a": "MELANIN",
+    "clue": "Pigment that darkens skin"
+   },
+   {
+    "a": "ALLERGEN",
+    "clue": "What sets off the immune reaction"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "number": 25,
+  "difficulty": "Easy",
+  "target": "ANAEMIA",
+  "payoff": "Iron deficiency in a man or a post-menopausal woman means looking at the bowel.",
+  "rows": [
+   {
+    "a": "ALBUMIN",
+    "clue": "Main protein in blood plasma"
+   },
+   {
+    "a": "NEUTROPHIL",
+    "clue": "Commonest white cell, first to an infection"
+   },
+   {
+    "a": "ARTERIOLE",
+    "clue": "The smallest artery"
+   },
+   {
+    "a": "ENDOCRINE",
+    "clue": "The system of hormone-producing glands"
+   },
+   {
+    "a": "MARROW",
+    "clue": "Where blood cells are made"
+   },
+   {
+    "a": "IRON",
+    "clue": "What haemoglobin is built around"
+   },
+   {
+    "a": "ANTRAL",
+    "clue": "Of a cavity in the stomach or sinus"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "number": 26,
+  "difficulty": "Easy",
+  "target": "GOITRE",
+  "payoff": "A goitre with a hoarse voice or difficulty swallowing needs imaging, not reassurance.",
+  "rows": [
+   {
+    "a": "GLUCOSE",
+    "clue": "The sugar in a finger-prick test"
+   },
+   {
+    "a": "OVULATION",
+    "clue": "Release of the egg, mid-cycle"
+   },
+   {
+    "a": "IODINE",
+    "clue": "The element the thyroid concentrates"
+   },
+   {
+    "a": "TRACHEAL",
+    "clue": "Of the windpipe"
+   },
+   {
+    "a": "RENIN",
+    "clue": "Kidney enzyme that raises blood pressure"
+   },
+   {
+    "a": "ENAMEL",
+    "clue": "Hardest substance in the body"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "number": 27,
+  "difficulty": "Medium",
+  "target": "SEIZURE",
+  "payoff": "A first seizure is a search for a cause. Check a glucose before anything else.",
+  "rows": [
+   {
+    "a": "SYNAPSE",
+    "clue": "The gap a nerve signal crosses"
+   },
+   {
+    "a": "EPILEPSY",
+    "clue": "A tendency to recurrent seizures"
+   },
+   {
+    "a": "INCONTINENCE",
+    "clue": "Loss of bladder or bowel control"
+   },
+   {
+    "a": "ZYGOTE",
+    "clue": "The cell made at fertilisation"
+   },
+   {
+    "a": "URAEMIA",
+    "clue": "Waste building up when kidneys fail"
+   },
+   {
+    "a": "RETINA",
+    "clue": "Light-sensitive layer at the back of the eye"
+   },
+   {
+    "a": "ELECTRODE",
+    "clue": "What the EEG sticks to the scalp"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "number": 28,
+  "difficulty": "Medium",
+  "target": "TREMOR",
+  "payoff": "A tremor that stops when the hand is still and worsens on reaching is cerebellar, not Parkinson's.",
+  "rows": [
+   {
+    "a": "THALAMUS",
+    "clue": "The brain's relay station"
+   },
+   {
+    "a": "RIGIDITY",
+    "clue": "Stiffness felt throughout a limb's movement"
+   },
+   {
+    "a": "ETHANOL",
+    "clue": "The alcohol in drinks"
+   },
+   {
+    "a": "MYOCLONUS",
+    "clue": "A sudden brief muscle jerk"
+   },
+   {
+    "a": "OLFACTORY",
+    "clue": "Of the sense of smell"
+   },
+   {
+    "a": "RECEPTOR",
+    "clue": "What a hormone or drug binds to"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "number": 29,
+  "difficulty": "Hard",
+  "target": "CIRRHOSIS",
+  "payoff": "Cirrhosis is often silent until it decompensates: ascites, bleeding, or confusion.",
+  "rows": [
+   {
+    "a": "CHOLESTASIS",
+    "clue": "Bile flow slowing or stopping"
+   },
+   {
+    "a": "INR",
+    "clue": "Clotting ratio the liver controls"
+   },
+   {
+    "a": "RETICULOCYTE",
+    "clue": "A young red blood cell"
+   },
+   {
+    "a": "RECTAL",
+    "clue": "Of the last stretch of the bowel"
+   },
+   {
+    "a": "HEPATIC",
+    "clue": "Of the liver"
+   },
+   {
+    "a": "OESOPHAGUS",
+    "clue": "Tube from throat to stomach"
+   },
+   {
+    "a": "SPLENIC",
+    "clue": "Of the organ behind the stomach"
+   },
+   {
+    "a": "ITCH",
+    "clue": "What bile salts in the skin cause"
+   },
+   {
+    "a": "SPIDER",
+    "clue": "___ naevus, a sign of liver disease"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "number": 30,
+  "difficulty": "Hard",
+  "target": "FRACTURE",
+  "payoff": "A scaphoid fracture can be invisible on the first X-ray and still kill the bone.",
+  "rows": [
+   {
+    "a": "FEMUR",
+    "clue": "The thigh bone"
+   },
+   {
+    "a": "RADIUS",
+    "clue": "Forearm bone on the thumb side"
+   },
+   {
+    "a": "ANKLE",
+    "clue": "Joint between leg and foot"
+   },
+   {
+    "a": "CARTILAGE",
+    "clue": "Smooth tissue capping a joint"
+   },
+   {
+    "a": "TRACTION",
+    "clue": "Steady pull used to align a bone"
+   },
+   {
+    "a": "ULNA",
+    "clue": "Forearm bone on the little-finger side"
+   },
+   {
+    "a": "REDUCTION",
+    "clue": "Putting the broken ends back together"
+   },
+   {
+    "a": "ELEVATION",
+    "clue": "Raising a limb to settle swelling"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-31",
+  "number": 31,
+  "difficulty": "Genius",
+  "target": "DELIRIUM",
+  "payoff": "Delirium is sudden, fluctuating and reversible. Dementia is none of those things.",
+  "rows": [
+   {
+    "a": "DOPAMINE",
+    "clue": "Transmitter short in Parkinson's"
+   },
+   {
+    "a": "ELECTROLYTE",
+    "clue": "Sodium, potassium and the rest"
+   },
+   {
+    "a": "LUMBAR",
+    "clue": "Of the lower back"
+   },
+   {
+    "a": "INFECTION",
+    "clue": "The commonest trigger of the condition above"
+   },
+   {
+    "a": "RESTRAINT",
+    "clue": "What makes the condition above worse"
+   },
+   {
+    "a": "INSOMNIA",
+    "clue": "Not being able to sleep"
+   },
+   {
+    "a": "URINARY",
+    "clue": "Of the system that makes and stores urine"
+   },
+   {
+    "a": "MEDICATION",
+    "clue": "The second commonest trigger"
+   }
+  ]
  }
 ]
