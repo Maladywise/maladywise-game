@@ -551,5 +551,6 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
 - `CW_G` in shell.js is the crossword family. A game listed there is **excluded from `runGames()`**, so it is not in the daily run.
 - `CW_ORDER` sets the crossword order by hand (mini, fill-in, then the two that ask more). It is not the popularity ranking: the new games have no play data.
 - **Next stays inside the run you are in**, decided by the game you are on, not by the URL. Finishing a crossword must not hand you a diagnostic case.
+- **Four lists decide what counts as a daily game, not one.** `runGames()` (the run), `order()` (the home grid, Keep playing, progress), `breakList()` ("Or try another") and the Next bar. A game excluded from only some of them appears in two sections at once. All four now filter on `CW_G`/`LAB_G`.
 - The three new crossword games keep their own archive rather than the shell's strip, so they get `cwFoot()` instead of the shell's Next bar. If you add another crossword, add it to `CW_G` and `CW_ORDER` and it picks all of this up.
 - A game with no mascot SVG and no `icon` in games.js renders the word "undefined" in its tile. Give every new game one or the other.

@@ -465,8 +465,14 @@
   var BREAK_LAB = { sudokrine: 1, stackulus: 1, nomulous: 1, gaslitis: 1, bunkemia: 1, sensitosis: 1, suturix: 1, cryptogenic: 1, dactylosis: 1, "dxtective-gauntlet": 1 };
   function breakList(exId, n) {
     var t = sydToday(), dw = new Date(t + "T12:00:00").getDay(), sk = get("mw-skip-" + t, []) || [];
+    // 22 Dec 2026 (owner): stay in the run. This list feeds "Or try another" and the Keep playing
+    // strip, so without this a crossword offered diagnostic cases and every daily game offered
+    // crosswords, which is the mixing the separate runs exist to stop. No exId (the whole-day
+    // list) means the daily run.
+    var want = exId ? runOf(exId) : "daily";
     var gl = (window.MW_GAMES || []).filter(function (x) {
       if (!x.live || x.id === exId || !inMode(x) || BREAK_LAB[x.id] || (x.from && x.from > t)) return false;
+      if (runOf(x.id) !== want) return false;
       if (x.weekly) { var ws = relDays(x.store && x.store.weekStart, Math.floor(Date.UTC(+t.slice(0, 4), +t.slice(5, 7) - 1, +t.slice(8, 10)) / 864e5)); if (ws.indexOf(dw) < 0) return false; }
       return true;
     }).map(function (x) { return { g: x, st: readStats(x), m: 0 }; });
@@ -2211,7 +2217,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     function order() {
       var ORD = window.MW_ORDER || [], DAYS = { Thursdays: 4, Saturdays: 6, Sundays: 0 }, dw = new Date(dayNum(sydToday()) * 864e5).getUTCDay();
-      return MW_GAMES.filter(inMode).filter(function (g) { return !LAB_G[g.id] && !(g.moon && !openToday(g)); }).map(function (g, i) {
+      // 22 Dec 2026 (owner): crosswords come out here too, not just out of runGames(). This is the
+      // list the daily grid, the Keep playing strip and the progress count are all built from, so
+      // leaving them in put every crossword in two sections at once.
+      return MW_GAMES.filter(inMode).filter(function (g) { return !LAB_G[g.id] && !CW_G[g.id] && !(g.moon && !openToday(g)); }).map(function (g, i) {
         var st = g.live ? readStats(g) : null, k = ORD.indexOf(g.id); k = k < 0 ? 100 + i : k;
         return { g: g, i: k, d: st && st.done ? 1 : 0, m: inMode(g) ? 0 : 1 };
       })
