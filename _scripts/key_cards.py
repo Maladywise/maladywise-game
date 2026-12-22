@@ -164,6 +164,17 @@ def g_zebritis():
     return svg("".join(b))
 
 
+def g_cluetaneous():
+    # One clue, a row of empty boxes: what the game actually looks like.
+    sz, w, x0, y0 = 40, 7, 60, 56
+    b = ['<rect x="%d" y="%d" width="%d" height="26" rx="8" fill="%s" opacity="0.18"/>' % (x0, y0 - 44, 232, INK),
+         '<text x="%d" y="%d" font-family="Poppins" font-weight="600" font-size="15" fill="%s">Doctor, confused...</text>' % (x0 + 12, y0 - 25, INK)]
+    for i in range(w):
+        b.append('<rect x="%g" y="%g" width="%d" height="%d" rx="6" fill="none" stroke="%s" stroke-width="3"/>'
+                 % (x0 + i * (sz + 6), y0 + 10, sz, sz + 6, INK))
+    return svg("".join(b))
+
+
 def g_fittula():
     # A fill-in: some slots filled, some waiting, blocks in the corners.
     sz, letters = 42, {(1, 0): "C", (1, 1): "L", (1, 2): "O", (1, 3): "T",
@@ -524,6 +535,7 @@ CARDS = [
     game("comorbix", "Comorbix", "Word groups", "Sixteen medical terms. Four hidden groups.", ["mascots/comorbix.svg"], g_comorbix(), "comorbix", extra_urls=archives("comorbix")),
     game("linkase", "Linkase", "Word chain", "Each word links to the next. Fill the chain.", ["mascots/linkase.svg"], g_linkase(), "linkase", extra_urls=archives("linkase")),
     game("zebritis", "Zebritis", "Rarest answer wins", "Name a correct answer. Rare zebras score big.", ["mascots/zebritis.svg"], g_zebritis(), "zebritis", extra_urls=archives("zebritis")),
+    game("cluetaneous", "Cluetaneous", "Cryptic clue", "One medical cryptic clue a day, explained.", ["mascots/gridectomy.svg"], g_cluetaneous(), "cluetaneous", extra_urls=archives("cluetaneous")),
     game("fittula", "Fittula", "Fill-in", "No clues. Every word fits exactly one slot.", ["mascots/gridectomy.svg"], g_fittula(), "fittula", extra_urls=archives("fittula")),
     game("gridectomy", "Gridectomy", "Mini crossword", "A five-by-five medical mini crossword.", ["mascots/gridectomy.svg"], g_gridectomy(), "gridectomy", extra_urls=archives("gridectomy")),
     game("sudokrine", "Sudokrine", "Labs · Beta", "Medical sudoku with a hidden word.", ["mascots/sudokrine.svg"], g_sudokrine(), "sudokrine", extra_urls=archives("sudokrine")),

@@ -1,0 +1,37 @@
+/* Cluetaneous: one cryptic clue a day. */
+#clt .wrap{max-width:430px;margin:0 auto}
+#clt .head{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+#clt .eyebrow{font:600 13px var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+#clt .badge{margin-left:auto;border-radius:999px;padding:3px 10px;font:600 12px var(--body);background:var(--hl);color:var(--brand)}
+#clt .card{border:2px solid var(--ink);border-radius:14px;padding:16px;background:var(--paper)}
+#clt .kicker{font:600 11.5px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0}
+#clt .clue{font:600 20px var(--head);line-height:1.34;margin:7px 0 4px}
+#clt .enum{color:var(--muted);font-size:14px;margin:0 0 13px}
+#clt .boxes{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:12px}
+#clt .boxes i{width:30px;height:36px;border:1.5px solid var(--line);border-radius:5px;background:var(--bg);font-style:normal;
+  display:flex;align-items:center;justify-content:center;font:600 17px var(--body);text-transform:uppercase}
+#clt .boxes i.on{border-color:var(--ink)}
+#clt .boxes i.hint{color:var(--brand);border-color:var(--brand);background:var(--hl)}
+#clt .entry{width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:9px;padding:11px;font:600 16px var(--body);
+  text-transform:uppercase;letter-spacing:.08em;background:var(--bg);color:var(--ink);margin-bottom:12px}
+#clt .entry:focus{outline:2px solid var(--brand);outline-offset:-1px}
+#clt .acts{display:flex;gap:8px}
+#clt .btn{flex:1;border:1.5px solid var(--line);background:var(--bg);border-radius:9px;padding:10px;font:600 14px var(--body);color:var(--ink);cursor:pointer}
+#clt .btn.go{background:var(--brand);color:#fff;border-color:var(--brand)}
+#clt .btn:disabled{opacity:.45;cursor:default}
+#clt .msg{min-height:22px;text-align:center;color:var(--muted);font-size:14px;margin-top:11px}
+#clt .why{border-left:3px solid var(--brand);background:var(--hl);border-radius:0 10px 10px 0;padding:11px 13px;margin-top:4px}
+#clt .why .dev{font:600 11.5px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--brand);margin:0 0 5px}
+#clt .why p{margin:0;font-size:14.5px;line-height:1.45}
+#clt .result{margin-top:14px;text-align:center}
+#clt .stats{display:flex;gap:10px;justify-content:center;margin:0 0 12px}
+#clt .stats div{flex:1;max-width:84px}
+#clt .stats b{display:block;font:700 21px var(--body)}
+#clt .stats span{font-size:11.5px;color:var(--muted)}
+#clt .result .btn{flex:none;padding:10px 22px}
+#clt .archive,#clt .prim{margin-top:16px}
+#clt .archive summary,#clt .prim summary{cursor:pointer;font:600 14px var(--body)}
+#clt .prim p,#clt .prim li{font-size:14px;line-height:1.5}
+#clt .alist{display:flex;flex-direction:column;gap:5px;margin-top:9px;max-height:260px;overflow:auto}
+#clt .arow{display:flex;justify-content:space-between;gap:8px;border:1.5px solid var(--line);background:var(--bg);border-radius:9px;padding:8px 11px;font:600 13px var(--body);color:var(--ink);cursor:pointer}
+#clt .arow.on{border-color:var(--brand)}
