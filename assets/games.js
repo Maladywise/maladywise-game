@@ -421,7 +421,7 @@ window.MW_XGAMES = [
   // it would never collect any. Those sit straight after the fixed three, newest first, until they
   // have numbers of their own.
   /* POPULAR:BEGIN - generated, do not edit by hand */
-  window.MW_POPULAR = { "window_days": 28, "metric": "finishes", "generated": "2026-12-22", "counts": { "dx": 1007, "wordemic": 645, "zebritis": 546, "glimpsis": 537, "opacitis": 521, "labelosis": 481, "panelysis": 398, "comorbix": 366, "arrhythmix": 363, "linkase": 344, "gridectomy": 244, "triviosis": 235, "toxiquest": 158, "morphemia": 110, "wordemic-long": 82 } };
+  window.MW_POPULAR = {"window_days": 28, "metric": "finishes", "generated": "2026-12-23", "counts": {"dx": 1019, "wordemic": 651, "zebritis": 568, "glimpsis": 554, "opacitis": 541, "labelosis": 498, "panelysis": 412, "comorbix": 384, "arrhythmix": 376, "linkase": 358, "gridectomy": 240, "triviosis": 239, "toxiquest": 179, "morphemia": 114, "wordemic-long": 88, "sensitosis": 28, "suturix": 20}};
   /* POPULAR:END */
   var FIXED = ["dx", "wordemic", "zebritis"];                      // always 1, 2, 3
   var FALLBACK = ["dx", "wordemic", "zebritis", "glimpsis", "opacitis", "labelosis", "panelysis", "arrhythmix",
