@@ -386,7 +386,7 @@ window.MW_XGAMES = [
   // Grand Rounds un-archived 6 Dec 2026 (owner): it was the second best performing game on the
   // site by search while switched off — 78 clicks and 1,114 impressions over 16 months across
   // /grand-rounds/ and the old /grandrounds/ URL, behind only Zebritis.
-  var ARCH = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1 };
+  var ARCH = { suturix: 1, sudokrine: 1, sensitosis: 1 } // 22 Dec 2026 (owner): Cryptoplexy revived, weekly, in the crossword run;
   window.MW_ARCHIVED = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1, "dxtective-gauntlet": 1, triagic: 1, nomulous: 1, fridaemia: 1, dactylosis: 1 };
   MW_GAMES.filter(function (g) { return ARCH[g.id]; }).forEach(function (g) { g.archived = true; MW_XGAMES.push(g); });
   window.MW_GAMES = MW_GAMES.filter(function (g) { return !ARCH[g.id]; });

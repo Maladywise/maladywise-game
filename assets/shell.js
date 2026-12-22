@@ -409,7 +409,7 @@
   // puzzles, which made one long mixed list; a crossword and a diagnostic case are different
   // appetites. Each run has its own section and its own play button, and "Next" stays inside
   // the run you are already in, decided by the game you are on rather than by the URL.
-  var CW_G = { gridectomy: 1, fittula: 1, cluetaneous: 1, acrostasis: 1 };
+  var CW_G = { gridectomy: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 };
   function runOf(id) { return CW_G[id] ? "cw" : LAB_G[id] ? "labs" : "daily"; }
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
@@ -424,16 +424,22 @@
   // The crossword run, in the same order the tiles show.
   // Deliberate order, not the popularity ranking: the mini is the way in, then the fill-in (no
   // clues to read), then the two that ask for more. The new ones have no play data anyway.
-  var CW_ORDER = ["gridectomy", "fittula", "cluetaneous", "acrostasis"];
+  var CW_ORDER = ["gridectomy", "fittula", "cluetaneous", "acrostasis", "cryptogenic"];
+  // A weekly crossword stays in the section on its off days, greyed, the way the daily grid shows
+  // weekly games: dropping it entirely would make the section change size through the week and
+  // hide the fact that it exists at all.
+  function cwShow(g) { return g && !g.archived && (openToday(g) || g.weekly || (g.store && g.store.weekly)); }
   function cwGames() {
     var G = window.MW_GAMES || [], out = [];
     CW_ORDER.forEach(function (id) {
       var g = G.filter(function (x) { return x.id === id; })[0];
-      if (g && !g.archived && openToday(g)) out.push(g);
+      if (cwShow(g)) out.push(g);
     });
-    G.forEach(function (g) { if (CW_G[g.id] && !g.archived && openToday(g) && out.indexOf(g) < 0) out.push(g); });
+    G.forEach(function (g) { if (CW_G[g.id] && cwShow(g) && out.indexOf(g) < 0) out.push(g); });
     return out;
   }
+  // the run itself only offers what you can actually play now
+  function cwPlayable() { return cwGames().filter(function (g) { return openToday(g); }); }
   window.MW_cwGames = cwGames;
   // 9 Dec 2026 (owner): the sweep celebration used every live non-weekly game, which included Lunicorn (open only on a
   // full moon) and the Labs games, so it could never fire. It now uses the same list the home page ticks off.
@@ -1555,7 +1561,7 @@
   var LABS_PAGES = [["nomulous", "Nomulous", "/nomulous/"], ["triagic", "Triagic", "/triagic/"],
     ["fridaemia", "Fridaemia", "/fridaemia/"], ["bunkemia", "Bunkemia", "/lab/bunkemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
     ["sensitosis", "Sensitosis", "/sensitosis/"], ["suturix", "Suturix", "/suturix/"], ["sudokrine", "Sudokrine", "/sudokrine/"],
-    ["cryptogenic", "Cryptoplexy", "/cryptoplexy/"], ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
+    ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
     ["dactylosis", "Dactylosis", "/dactylosis/"]]; // 10 Dec 2026 (owner): every archived game moved to Labs
   // Labs games built on the daily-game engine already get Next / More / Skip and a Past puzzles list, so no second bar.
   var LABS_OWNBAR = { sensitosis: 1, suturix: 1, sudokrine: 1, cryptogenic: 1, dactylosis: 1 };
@@ -1606,7 +1612,7 @@
   // their own archive rather than the shell's strip, so the shell's Next bar never built for
   // them and a run that could not continue was not a run. Same shape as the Labs bar.
   function cwFoot() {
-    var list = cwGames();
+    var list = cwPlayable();
     if (!list.length) return;
     var here = -1;
     list.forEach(function (g, i) { if (location.pathname.indexOf("/" + g.path) === 0) here = i; });
@@ -2155,7 +2161,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       ["sensitosis", "Sensitosis", "sensitosis", "/sensitosis/", "#B5540C", "#F2A35E", "Test accuracy"],
       ["suturix", "Suturix", "suturix", "/suturix/", "#C2553A", "#EE8A6A", "Word search"],
       ["sudokrine", "Sudokrine", "sudokrine", "/sudokrine/", "#5B7F1F", "#A6CF62", "Medical sudoku"],
-      ["cryptogenic", "Cryptoplexy", "cryptogenic", "/cryptoplexy/", "#7A3E8C", "#D59BE6", "Cryptic crossword"],
       ["dxtective-gauntlet", "Dx Gauntlet", "dx", "/dxtective-gauntlet/", "#4A3480", "#B9A6E8", "10 cases, no slips"],
       ["dactylosis", "Dactylosis", "dactylosis", "/dactylosis/", "#B4452F", "#F59A80", "Fingerspelling"]
     ];
@@ -2166,12 +2171,12 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     ];
     // 22 Dec 2026 (owner): Crosswords, its own section with its own play button, above Arcade.
     function crossTiles() {
-      var list = cwGames();
+      var list = cwGames(), playable = cwPlayable();
       if (!list.length) return "";
-      var left = undone(list).length;
+      var left = undone(playable).length;
       return '<section class="tls" id="g-cross" aria-labelledby="cwh"><div class="t3-head"><h2 id="cwh">Crosswords</h2>' +
         '<span class="t3-right">' + (left ? left + " left" : "All done today") + ' \u00b7 <a href="/crosswords/">About</a></span></div>' +
-        '<div class="tl-grid">' + playTileFor(list) + list.map(function (g) { return tile(g, ""); }).join("") + "</div></section>";
+        '<div class="tl-grid">' + playTileFor(playable) + list.map(function (g) { return tile(g, ""); }).join("") + "</div></section>";
     }
     function arcadeTiles() {
       var dk = root.getAttribute("data-theme") === "dark";

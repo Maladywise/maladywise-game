@@ -169,7 +169,11 @@
     P.across.forEach(function (x) { x.d = "a"; E.push(x); }); P.down.forEach(function (x) { x.d = "d"; E.push(x); });
     st = load(KEY, null); if (!st || !st.g || st.g.length !== N) st = fresh();
     sel = { r: E[0].r, c: E[0].c, d: "a" }; $("result").hidden = true; say("");
-    $("eyebrow").textContent = (week === REAL ? "Cryptoplexy" : "Archive") + " · #" + P.number + " · " + nice(week);
+    $("eyebrow").textContent = (week === REAL ? "Cryptoplexy" : "Archive") + " · #" + P.number + " · " + nice(week) + (P.replayOf ? " · replay" : "");
+    var rp = document.getElementById("cry-replay");
+    if (!rp) { rp = document.createElement("p"); rp.id = "cry-replay"; rp.className = "cry-replay"; var hd = $("eyebrow").parentNode; hd.parentNode.insertBefore(rp, hd.nextSibling); }
+    if (P.replayOf) { rp.hidden = false; rp.textContent = "A repeat of the cryptic first published " + nice(P.replayOf) + ". New ones are being written."; }
+    else rp.hidden = true;
     (function () { var bd = root.querySelector(".head .badge"), ein = P.difficulty === "Einstein"; if (bd) { bd.className = "badge" + (ein ? " Einstein" : ""); bd.innerHTML = ein ? '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/></svg>' + "Einstein" : "Saturdays"; } root.classList.toggle("einstein", ein); })();
     render(); startTimer(); if (st.done) { st.done = false; check(); }
     renderArchive();
@@ -195,7 +199,11 @@
       var lastC = bank[bank.length - 1];
       for (var w = dayNum(lastC.date) + 7, k = 0; w <= dayNum(REAL); w += 7, k++) {
         var o = {}, s0 = bank[k % bank.length]; for (var q in s0) o[q] = s0[q];
-        o.date = new Date(w * 864e5).toISOString().slice(0, 10); o.number = lastC.number + k + 1; ALL.push(o);
+        o.date = new Date(w * 864e5).toISOString().slice(0, 10); o.number = lastC.number + k + 1;
+        // 22 Dec 2026 (owner): back in the crossword run, so a replay has to say so. Handing a
+        // returning solver the same cryptic under a new number is quiet dishonesty.
+        o.replayOf = s0.date;
+        ALL.push(o);
       }
     }
     var live = ALL.filter(function (x) { return dayNum(x.date) <= dayNum(REAL); });
