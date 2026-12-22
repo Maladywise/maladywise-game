@@ -405,16 +405,36 @@
   // 5 Dec 2026 (owner): Dxtective, Wordemic, then the game of the day; topped up from MW_ORDER if one isn't open.
   // The whole day's run, in play order: Dxtective, Wordemic, the game of the day, then the rest of MW_ORDER.
   var LAB_G = { sudokrine: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
+  // 22 Dec 2026 (owner): crosswords are their own run now. They used to sit inside the daily
+  // puzzles, which made one long mixed list; a crossword and a diagnostic case are different
+  // appetites. Each run has its own section and its own play button, and "Next" stays inside
+  // the run you are already in, decided by the game you are on rather than by the URL.
+  var CW_G = { gridectomy: 1, fittula: 1, cluetaneous: 1, acrostasis: 1 };
+  function runOf(id) { return CW_G[id] ? "cw" : LAB_G[id] ? "labs" : "daily"; }
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
     // 22 Dec 2026 (owner): Dxtective, Wordemic, Zebritis, then the game of the day, then the rest of
     // MW_ORDER (which is ranked by how commonly each game is played).
     ["dx", "wordemic", "zebritis", dayGameId()].concat(window.MW_ORDER || []).forEach(function (id) {
-      var g = by(id); if (g && openToday(g) && out.indexOf(g) < 0) out.push(g);
+      var g = by(id); if (g && openToday(g) && !CW_G[id] && out.indexOf(g) < 0) out.push(g);
     });
     return out;
   }
   window.MW_runGames = runGames;
+  // The crossword run, in the same order the tiles show.
+  // Deliberate order, not the popularity ranking: the mini is the way in, then the fill-in (no
+  // clues to read), then the two that ask for more. The new ones have no play data anyway.
+  var CW_ORDER = ["gridectomy", "fittula", "cluetaneous", "acrostasis"];
+  function cwGames() {
+    var G = window.MW_GAMES || [], out = [];
+    CW_ORDER.forEach(function (id) {
+      var g = G.filter(function (x) { return x.id === id; })[0];
+      if (g && !g.archived && openToday(g)) out.push(g);
+    });
+    G.forEach(function (g) { if (CW_G[g.id] && !g.archived && openToday(g) && out.indexOf(g) < 0) out.push(g); });
+    return out;
+  }
+  window.MW_cwGames = cwGames;
   // 9 Dec 2026 (owner): the sweep celebration used every live non-weekly game, which included Lunicorn (open only on a
   // full moon) and the Labs games, so it could never fire. It now uses the same list the home page ticks off.
   function todayList() { return runGames().filter(function (g) { return !LAB_G[g.id] && g.store; }); }
@@ -1582,6 +1602,29 @@
   }
   // Deferred scripts run while readyState is "interactive", so the old "loading" test fired this before the game’s own
   // script had set MW_LABPAST / MW_LABDATED, and the past-days button never appeared.
+  // 22 Dec 2026 (owner): the crossword run needs its own way onward. The three new games keep
+  // their own archive rather than the shell's strip, so the shell's Next bar never built for
+  // them and a run that could not continue was not a run. Same shape as the Labs bar.
+  function cwFoot() {
+    var list = cwGames();
+    if (!list.length) return;
+    var here = -1;
+    list.forEach(function (g, i) { if (location.pathname.indexOf("/" + g.path) === 0) here = i; });
+    if (here < 0) return;
+    var main = document.querySelector("main"); if (!main || document.getElementById("mw-cwfoot")) return;
+    var me = list[here];
+    var rest = list.filter(function (g, i) { return i !== here; });
+    var left = rest.filter(function (g) { var r = readStats(g); return !(r && r.done); });
+    var nxt = (left[0] || rest[0]);
+    var html = '<div id="mw-cwfoot" class="mwx-nexttop mwx-lead"><div class="mwx-btns">' +
+      (nxt ? '<a class="mwx-today" href="/' + nxt.path + '?play">Next: ' + nxt.name + "<small>" + (left.length ? left.length + " crossword" + (left.length > 1 ? "s" : "") + " left" : "another crossword") + "</small></a>" : "") +
+      '<a class="mwx-skip mwx-pill2" href="/crosswords/">All crosswords<small>' + list.length + " games</small></a>" +
+      '<a class="mwx-skip mwx-pill2" href="/">Today\u2019s puzzles<small>the daily run</small></a>' +
+      "</div></div>";
+    var at = main.querySelector("p.how") || main.querySelector("footer.site");
+    if (at) at.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
+  }
+  if (document.readyState === "complete") cwFoot(); else document.addEventListener("DOMContentLoaded", cwFoot);
   if (document.readyState === "complete") labsFoot(); else document.addEventListener("DOMContentLoaded", labsFoot);
 
   // ---------- top menu (window.MW_NAV, below): links and dropdown groups. Same menu on every page, games included (15 Dec 2026). ----------
@@ -1857,13 +1900,16 @@
       return '<a class="mt-arc" href="' + a.href + '"><b>' + a.t + '</b> <span>' + a.d + '</span></a>';
     }
     function playLeft() { var all = runGames(); return all.filter(function (g) { var r = readStats(g); return !(r && r.done); }); }
-    function playTile() { // tile 1 of the grid: start the run, or carry on where you left off
-      var all = runGames(), left = playLeft();
-      if (!all.length || !left.length) return "";
-      var first = left.length === all.length;
+    function undone(list) { return list.filter(function (g) { var r = readStats(g); return !(r && r.done); }); }
+    // tile 1 of a run's grid: start it, or carry on where you left off. One per run (22 Dec 2026).
+    function playTileFor(list) {
+      var left = undone(list);
+      if (!list.length || !left.length) return "";
+      var first = left.length === list.length;
       return '<a class="tl tl-play" href="' + left[0].path + '?play"><span class="tl-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2 19 12 8 18.8Z" fill="currentColor"/></svg></span>' +
-        "<b>" + (first ? "Play all " + all.length : "Keep going") + "</b><small>" + (first ? "In order" : left.length + " left") + "</small></a>";
+        "<b>" + (first ? "Play all " + list.length : "Keep going") + "</b><small>" + (first ? "In order" : left.length + " left") + "</small></a>";
     }
+    function playTile() { return playTileFor(runGames()); }
 
     // 9 Dec 2026 (owner): finishing the day used to end on "See you at midnight", which is a dead end and no reward.
     // Now a proper finish card: the sweep, how many days running, and three ways to keep playing.
@@ -1972,7 +2018,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var t = g.live ? "a" : "div";
       return "<" + t + ' class="tl' + (dn ? " done" : "") + (off ? " tl-off" : "") + (g.live ? "" : " soon") + '" data-g="' + g.id + '" style="--accent:' + accentOf(g) + '"' + (g.live ? ' href="' + g.path + '"' : "") + ">" +
         // 13 Dec 2026: the bare Einstein atom meant nothing on its own, so it carries a label now
-        (tag ? '<span class="tl-tag"' + (tag === EIN ? ' title="Einstein day" aria-label="Einstein day"' : "") + ">" + tag + "</span>" : "") + '<span class="tl-ic">' + ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest" ? mascImg(g.id, "", 46) : g.icon) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : "") + "</span>" +
+        (tag ? '<span class="tl-tag"' + (tag === EIN ? ' title="Einstein day" aria-label="Einstein day"' : "") + ">" + tag + "</span>" : "") + '<span class="tl-ic">' + ((window.MW_MASCOTS && MW_MASCOTS[g.id]) || g.id === "toxiquest" ? mascImg(g.id, "", 46) : (g.icon || "")) + (dn ? '<span class="tick" aria-label="Done today">✓</span>' : "") + "</span>" +
         "<b>" + g.name + "</b><small>" + (g.kind || "") + "</small>" + (chip || "") + "</" + t + ">";
     }
     // Games the player has hidden (mw-hide-games). They move to the "Hidden games" section below Arcade and can be shown again.
@@ -2118,6 +2164,15 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       ["mergeon", "Mergeon", "mergeon", "/mergeon/", "#5E7A2E", "#A8C77A", "Organ merge"],
       ["stackulus", "Stackulus", "stackulus", "/stackulus/", "#4A3480", "#B9A6E8", "Block stacker"]
     ];
+    // 22 Dec 2026 (owner): Crosswords, its own section with its own play button, above Arcade.
+    function crossTiles() {
+      var list = cwGames();
+      if (!list.length) return "";
+      var left = undone(list).length;
+      return '<section class="tls" id="g-cross" aria-labelledby="cwh"><div class="t3-head"><h2 id="cwh">Crosswords</h2>' +
+        '<span class="t3-right">' + (left ? left + " left" : "All done today") + ' \u00b7 <a href="/crosswords/">About</a></span></div>' +
+        '<div class="tl-grid">' + playTileFor(list) + list.map(function (g) { return tile(g, ""); }).join("") + "</div></section>";
+    }
     function arcadeTiles() {
       var dk = root.getAttribute("data-theme") === "dark";
       return '<section class="tls" id="g-arcade"><div class="t3-head"><h2>Arcade</h2><span>Bonus games. Play all day.</span></div><div class="tl-grid">' +
@@ -2125,10 +2180,18 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
           return '<a class="tl" data-g="' + x[0] + '" href="' + x[3] + '" style="--accent:' + (dk ? x[5] : x[4]) + '"><span class="tl-ic"><img src="/assets/mascots/' + x[2] + '.svg" alt="" width="46" height="46" data-nolink></span><b>' + x[1] + '</b><small>' + x[6] + "</small></a>";
         }).join("") + "</div></section>";
     }
+    // 22 Dec 2026 (owner): Labs gets a play button like the other runs. Labs games are not in
+    // MW_GAMES and keep no stats, so this is simply "start at the first one" rather than a
+    // streak-aware tile: there is no "left today" to count.
+    function labsPlayTile() {
+      if (!LABS.length) return "";
+      return '<a class="tl tl-play" href="' + LABS[0][3] + '?play"><span class="tl-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2 19 12 8 18.8Z" fill="currentColor"/></svg></span>' +
+        "<b>Play all " + LABS.length + "</b><small>In order</small></a>";
+    }
     function labsTiles() {
       if (NORMIE) return "";
       var dk = root.getAttribute("data-theme") === "dark";
-      return '<section class="tls" id="g-labs"><div class="t3-head"><h2>Labs</h2><span>Outside the daily run. No streak, no schedule. <a href="/labs/">About Labs \u203a</a></span></div><div class="tl-grid">' +
+      return '<section class="tls" id="g-labs"><div class="t3-head"><h2>Labs</h2><span>Outside the daily run. No streak, no schedule. <a href="/labs/">About Labs \u203a</a></span></div><div class="tl-grid">' + labsPlayTile() + '' +
         LABS.map(function (x) {
           return '<a class="tl" data-g="' + x[0] + '" href="' + x[3] + '" style="--accent:' + (dk ? x[5] : x[4]) + '"><span class="tl-ic"><img src="/assets/mascots/' + x[2] + '.svg" alt="" width="46" height="46" data-nolink></span><b>' + x[1] + '</b><small>' + x[6] + "</small></a>";
         }).join("") + "</div></section>";
@@ -2268,7 +2331,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function draw() {
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() +
-        tiles([]) + progress() + homeBottom() + arcadeTiles() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + progress() + homeBottom() + crossTiles() + arcadeTiles() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
@@ -2356,7 +2419,10 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var done = curSt && curSt.done, tb = document.getElementById("mw-next-top");
       // today's next unplayed game in this mode: today's 3 first, then MW_ORDER (skipped games last resort)
       var tday = sydToday(), skipK = "mw-skip-" + tday, skips = get(skipK, []) || [];
-      var left = MW_GAMES.filter(function (x) { if (x.id === g.id || !openToday(x)) return false; var r = readStats(x); return !(r && r.done); })
+      // 22 Dec 2026 (owner): stay inside the run. Finishing a crossword used to hand you a
+      // diagnostic case, which is the jolt the separate runs exist to avoid.
+      var myRun = runOf(g.id);
+      var left = MW_GAMES.filter(function (x) { if (x.id === g.id || !openToday(x) || runOf(x.id) !== myRun) return false; var r = readStats(x); return !(r && r.done); })
         .sort(function (a, b) { return playRank(a.id) - playRank(b.id); });
       var pool = left.filter(function (x) { return skips.indexOf(x.id) < 0; }); if (!pool.length) { pool = left; if (skips.length) set(skipK, []); }
       // daily games still to finish today, counted like the home page (this game included until today's is done)

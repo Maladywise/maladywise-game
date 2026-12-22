@@ -84,7 +84,7 @@
   }
 
   $("rows").addEventListener("input", function (e) {
-    var el = e.target.closest(".in"); if (!el || st.done) return;
+    var el = e.target.closest(".in"); if (!el || !P || !st || st.done) return;
     var i = +el.dataset.i;
     el.value = el.value.toUpperCase().replace(/[^A-Z]/g, "").slice(0, P.rows[i].a.length);
     st.ans[i] = el.value; put(key(), st);
@@ -101,11 +101,11 @@
     }
   });
   $("check").addEventListener("click", function () {
-    if (st.done) return;
+    if (!P || !st || st.done) return;
     var n = P.rows.filter(function (r, i) { return got(i); }).length;
     say(n === 0 ? "Nothing right yet." : n + " of " + P.rows.length + " so far.");
   });
-  $("give").addEventListener("click", function () { if (!st.done) finish(false); });
+  $("give").addEventListener("click", function () { if (P && st && !st.done) finish(false); });
 
   function start(d) {
     date = d;

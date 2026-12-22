@@ -145,6 +145,7 @@
 
   /* ---- events ---- */
   $("grid").addEventListener("click", function (e) {
+    if (!P || !st) return;
     var cell = e.target.closest(".cell"); if (!cell || cell.classList.contains("blk") || st.done) return;
     var r = +cell.dataset.r, c = +cell.dataset.c;
     if (sel && sel.kind === "word") {
@@ -160,22 +161,23 @@
     if (filled.length) { lift(filled[filled.length - 1]); say("Taken out."); }
   });
   $("bank").addEventListener("click", function (e) {
+    if (!P || !st) return;
     var w = e.target.closest(".bw"); if (!w || st.done) return;
     var i = +w.dataset.i;
     sel = (sel && sel.kind === "word" && sel.i === i) ? null : { kind: "word", i: i };
     say(sel ? "Now tap where " + P.bank[i] + " goes." : "");
     render();
   });
-  $("clear").addEventListener("click", function () { if (st.done) return; st.placed = {}; sel = null; put(key(), st); render(); say(""); });
-  $("check").addEventListener("click", function () { check(false); });
+  $("clear").addEventListener("click", function () { if (!P || !st || st.done) return; st.placed = {}; sel = null; put(key(), st); render(); say(""); });
+  $("check").addEventListener("click", function () { if (P && st) check(false); });
   $("give").addEventListener("click", function () {
-    if (st.done) return;
+    if (!P || !st || st.done) return;
     P.slots.forEach(function (sl) { st.placed[sl.i] = sl.word; });
     finish(false);
   });
 
   function check(auto) {
-    if (st.done) return;
+    if (!P || !st || st.done) return;
     var wrong = P.slots.filter(function (sl) { return st.placed[sl.i] !== sl.word; });
     if (!wrong.length) { finish(true); return; }
     if (auto) { say(wrong.length === 1 ? "One word is in the wrong place." : wrong.length + " words are in the wrong place."); return; }

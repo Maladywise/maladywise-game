@@ -543,3 +543,13 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
 - **Take a median of three runs.** A single throttled run is noisy enough to be worthless: the same page measured 0 and 0.376 on consecutive runs. Numbers quoted from one sample have been wrong before.
 - Verified medians, 390px mobile, 1.6 Mbps, 4x CPU (22 Dec 2026): `/` 0.111 FAIL, `/dxtective/` 0.438 FAIL, `/tropical/` 0.038, `/medicines/` 0, `/conditions/` 0, `/sepsis/` 0.
 - The two failures are the same cause and still open: the home page builds its whole body in JS (index.html holds only a noscript list), and a game page builds its board, so everything below arrives late. Fixing them needs a correctly sized skeleton, not a min-height: the tile grid reflows from 844px tall at 390px wide to 578px at 1200px.
+
+## The three runs
+
+- **Today's Puzzles** (the daily run), **Crosswords**, **Arcade**, **Labs** — in that order on the home page. Crosswords sits above Arcade.
+- Each run has its own play button. Crosswords and the daily run count what is left; Labs does not, because Labs games keep no stats.
+- `CW_G` in shell.js is the crossword family. A game listed there is **excluded from `runGames()`**, so it is not in the daily run.
+- `CW_ORDER` sets the crossword order by hand (mini, fill-in, then the two that ask more). It is not the popularity ranking: the new games have no play data.
+- **Next stays inside the run you are in**, decided by the game you are on, not by the URL. Finishing a crossword must not hand you a diagnostic case.
+- The three new crossword games keep their own archive rather than the shell's strip, so they get `cwFoot()` instead of the shell's Next bar. If you add another crossword, add it to `CW_G` and `CW_ORDER` and it picks all of this up.
+- A game with no mascot SVG and no `icon` in games.js renders the word "undefined" in its tile. Give every new game one or the other.

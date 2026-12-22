@@ -83,17 +83,18 @@
   }
 
   $("entry").addEventListener("input", function () {
+    if (!P || !st) return;
     this.value = this.value.toUpperCase().replace(/[^A-Z]/g, "").slice(0, P.enum);
     boxes(); say("");
   });
   $("entry").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); $("check").click(); } });
   $("hint").addEventListener("click", function () {
-    if (st.done) return;
+    if (!P || !st || st.done) return;
     st.hinted = true; put(key(), st); boxes();
     say(P.hint);
   });
   $("check").addEventListener("click", function () {
-    if (st.done) return;
+    if (!P || !st || st.done) return;
     var v = ($("entry").value || "").toUpperCase().replace(/[^A-Z]/g, "");
     if (v.length < P.enum) { say("That is " + v.length + " letters; the answer is " + P.enum + "."); return; }
     st.tries = (st.tries || 0) + 1; put(key(), st);

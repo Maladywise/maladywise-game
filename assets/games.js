@@ -167,7 +167,7 @@ window.MW_GAMES = [
     tagline: "Link the chain without dropping it.",
     accent: "#2F5DA8", accentDark: "#6E98E0",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><rect x="5" y="17" width="20" height="14" rx="7"/><rect x="23" y="17" width="20" height="14" rx="7"/></svg>' },
-  { id: "acrostasis", kind: "Acrostic", name: "Acrostasis", path: "acrostasis/", live: true, from: "2026-12-22",
+  { id: "acrostasis", accent: "#8A5A2B", accentDark: "#E0B183", icon: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="5" y="7" width="11" height="10" rx="2" fill="currentColor" stroke="none"/><rect x="5" y="21" width="11" height="10" rx="2" fill="currentColor" stroke="none"/><rect x="5" y="35" width="11" height="8" rx="2" fill="currentColor" stroke="none"/><rect x="20" y="7" width="23" height="10" rx="2"/><rect x="20" y="21" width="16" height="10" rx="2"/><rect x="20" y="35" width="20" height="8" rx="2"/></svg>', kind: "Acrostic", name: "Acrostasis", path: "acrostasis/", live: true, from: "2026-12-22",
       store: { stats: "acr-stats", day: "acr-day-", labels: ["All six", "Five", "Four", "Three", "Fewer", "Gave up"], distTitle: " (clues solved)" },
       quip: "Six clues. Their initials spell the word you are after.",
       helpQuip: "Stuck on one? Solve the others and the first letter falls out.",
@@ -179,7 +179,7 @@ window.MW_GAMES = [
         "A partly filled strip tells you what the remaining answers must start with.",
         "New set every day at midnight, Sydney time."
       ] },
-    { id: "cluetaneous", kind: "Cryptic clue", name: "Cluetaneous", path: "cluetaneous/", live: true, from: "2026-12-22",
+    { id: "cluetaneous", accent: "#7A4A80", accentDark: "#D3A8DC", icon: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="4" y="8" width="40" height="24" rx="6"/><path d="M16 32l-4 8 10-8"/><path d="M14 20h6M26 20h8"/></svg>', kind: "Cryptic clue", name: "Cluetaneous", path: "cluetaneous/", live: true, from: "2026-12-22",
       store: { stats: "clt-stats", day: "clt-day-", labels: ["1st go", "2nd go", "3rd go", "Hint", "Missed"], distTitle: " (goes taken)" },
       quip: "One clue. Three goes. The workings shown afterwards.",
       helpQuip: "Find the definition first. It is at one end or the other, never the middle.",
@@ -191,7 +191,7 @@ window.MW_GAMES = [
         "Hint gives you the first letter and a nudge about the device.",
         "However it ends, you get the full explanation of how the clue works."
       ] },
-    { id: "fittula", kind: "Fill-in", name: "Fittula", path: "fittula/", live: true, from: "2026-12-22",
+    { id: "fittula", accent: "#2E6B7D", accentDark: "#8FC6D8", icon: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="4"/><path d="M5 17h38M5 31h38M17 5v38M31 5v38"/><rect x="19" y="19" width="10" height="10" fill="currentColor" stroke="none"/></svg>', kind: "Fill-in", name: "Fittula", path: "fittula/", live: true, from: "2026-12-22",
       store: { stats: "ftl-stats", day: "ftl-day-", labels: ["<1m", "<2m", "<3m", "<5m", "<10m", "10m+", "Help"], distTitle: " (solve time)" },
       quip: "No clues. Just a bag of words and a hole each one fits.",
       helpQuip: "Start with the longest word. It has the fewest homes.",
