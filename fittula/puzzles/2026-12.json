@@ -1,0 +1,145 @@
+[
+ {
+  "date": "2026-12-22",
+  "number": 1,
+  "difficulty": "Easy",
+  "rows": [
+   "#CURE",
+   "PALER",
+   "INTER",
+   "LORDS",
+   "LEAS#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2026-12-23",
+  "number": 2,
+  "difficulty": "Medium",
+  "rows": [
+   "#CLOT",
+   "CHIME",
+   "LEVEE",
+   "OMENS",
+   "TORS#"
+  ],
+  "words": 8,
+  "med": 2
+ },
+ {
+  "date": "2026-12-24",
+  "number": 3,
+  "difficulty": "Medium",
+  "rows": [
+   "WARD#",
+   "ILIAC",
+   "MINGY",
+   "PESOS",
+   "#NEST"
+  ],
+  "words": 10,
+  "med": 3
+ },
+ {
+  "date": "2026-12-25",
+  "number": 4,
+  "difficulty": "Hard",
+  "rows": [
+   "##PHAT",
+   "#FLARE",
+   "PRAISE",
+   "AISLES",
+   "NAMED#",
+   "TRAD##"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2026-12-26",
+  "number": 5,
+  "difficulty": "Hard",
+  "rows": [
+   "##LAME",
+   "#PARER",
+   "SAMBAR",
+   "UNIONS",
+   "MINUS#",
+   "SCAR##"
+  ],
+  "words": 12,
+  "med": 3
+ },
+ {
+  "date": "2026-12-27",
+  "number": 6,
+  "difficulty": "Genius",
+  "rows": [
+   "##THUS",
+   "#HEART",
+   "SALVIA",
+   "ASSENT",
+   "STONE#",
+   "HENS##"
+  ],
+  "words": 12,
+  "med": 2
+ },
+ {
+  "date": "2026-12-28",
+  "number": 7,
+  "difficulty": "Easy",
+  "rows": [
+   "#CARE",
+   "BORER",
+   "INSTR",
+   "LEERS",
+   "EDDY#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2026-12-29",
+  "number": 8,
+  "difficulty": "Easy",
+  "rows": [
+   "#FAT#",
+   "CELEB",
+   "ATONE",
+   "WANED",
+   "#LET#"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2026-12-30",
+  "number": 9,
+  "difficulty": "Medium",
+  "rows": [
+   "MASS#",
+   "ADMAN",
+   "SMITE",
+   "CILIA",
+   "#TENT"
+  ],
+  "words": 10,
+  "med": 2
+ },
+ {
+  "date": "2026-12-31",
+  "number": 10,
+  "difficulty": "Medium",
+  "rows": [
+   "#TOWS",
+   "BURRO",
+   "ORDER",
+   "OBESE",
+   "SORT#"
+  ],
+  "words": 9,
+  "med": 2
+ }
+]

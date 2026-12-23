@@ -1,0 +1,122 @@
+[
+ {
+  "date": "2026-12-22",
+  "number": 1,
+  "difficulty": "Easy",
+  "clue": "Beat, or a bean",
+  "answer": "PULSE",
+  "enum": 5,
+  "device": "dd",
+  "fodder": "",
+  "why": "Two plain meanings side by side: the beat at the wrist, and pulses you eat — lentils, beans, chickpeas.",
+  "hint": "No wordplay to unpick. Two definitions, one word."
+ },
+ {
+  "date": "2026-12-23",
+  "number": 2,
+  "difficulty": "Medium",
+  "clue": "Cinema in a shambles, and looking washed out",
+  "answer": "ANAEMIC",
+  "enum": 7,
+  "device": "anag",
+  "fodder": "CINEMA A",
+  "why": "Anagram of CINEMA and A. “In a shambles” says rearrange; “looking washed out” is the definition.",
+  "hint": "The definition sits at one end. Count the letters you have been handed."
+ },
+ {
+  "date": "2026-12-24",
+  "number": 3,
+  "difficulty": "Medium",
+  "clue": "Barter yachts, hiding a vessel of another kind",
+  "answer": "ARTERY",
+  "enum": 6,
+  "device": "hidden",
+  "fodder": "BARTER YACHTS",
+  "why": "Hidden in bARTER Yachts. “Hiding” marks it, and “vessel of another kind” is the definition.",
+  "hint": "Read straight across the gap between two words."
+ },
+ {
+  "date": "2026-12-25",
+  "number": 4,
+  "difficulty": "Hard",
+  "clue": "Womb rearranged into a stitch",
+  "answer": "SUTURE",
+  "enum": 6,
+  "device": "anag",
+  "fodder": "UTERUS",
+  "why": "Anagram of UTERUS. “Rearranged” does the work; “a stitch” defines it.",
+  "hint": "The womb is not the answer. It is the raw material."
+ },
+ {
+  "date": "2026-12-26",
+  "number": 5,
+  "difficulty": "Hard",
+  "clue": "Below, we find a part of the gut",
+  "answer": "BOWEL",
+  "enum": 5,
+  "device": "anag",
+  "fodder": "BELOW",
+  "why": "Anagram of BELOW. A gentle one: the letters are all there, just shuffled.",
+  "hint": "Five letters, and they are already in front of you."
+ },
+ {
+  "date": "2026-12-27",
+  "number": 6,
+  "difficulty": "Genius",
+  "clue": "A bang, inane chatter, then crushing chest pain",
+  "answer": "ANGINA",
+  "enum": 6,
+  "device": "hidden",
+  "fodder": "BANG INANE",
+  "why": "Hidden in bANG INAne. The definition is “crushing chest pain”.",
+  "hint": "Something is buried across the words."
+ },
+ {
+  "date": "2026-12-28",
+  "number": 7,
+  "difficulty": "Easy",
+  "clue": "Armband aged badly, covering a dressing",
+  "answer": "BANDAGE",
+  "enum": 7,
+  "device": "hidden",
+  "fodder": "ARMBAND AGED",
+  "why": "Hidden in armBAND AGEd. “Covering” is the signal; “a dressing” is the definition.",
+  "hint": "Ignore what the words mean. Look at the letters they make."
+ },
+ {
+  "date": "2026-12-29",
+  "number": 8,
+  "difficulty": "Easy",
+  "clue": "The earth, upset, is at the centre of it all",
+  "answer": "HEART",
+  "enum": 5,
+  "device": "anag",
+  "fodder": "EARTH",
+  "why": "Anagram of EARTH. “Upset” signals the rearrangement.",
+  "hint": "An old favourite: two words, same five letters."
+ },
+ {
+  "date": "2026-12-30",
+  "number": 9,
+  "difficulty": "Medium",
+  "clue": "Absorb ladders, oddly, to find what holds the urine",
+  "answer": "BLADDER",
+  "enum": 7,
+  "device": "hidden",
+  "fodder": "ABSORB LADDERS",
+  "why": "Hidden in absorB LADDERs.",
+  "hint": "The answer runs across the break between two words."
+ },
+ {
+  "date": "2026-12-31",
+  "number": 10,
+  "difficulty": "Medium",
+  "clue": "A bristle, shaken, raises one",
+  "answer": "BLISTER",
+  "enum": 7,
+  "device": "anag",
+  "fodder": "BRISTLE",
+  "why": "Anagram of BRISTLE. “Shaken” is the signal; “raises one” points at a blister.",
+  "hint": "Seven letters, all present already."
+ }
+]

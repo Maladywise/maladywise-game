@@ -1,7 +1,7 @@
 [
  {
   "date": "2027-02-01",
-  "number": 32,
+  "number": 42,
   "difficulty": "Easy",
   "rows": [
    "#RIB#",
@@ -15,7 +15,7 @@
  },
  {
   "date": "2027-02-02",
-  "number": 33,
+  "number": 43,
   "difficulty": "Easy",
   "rows": [
    "#DISC",
@@ -29,7 +29,7 @@
  },
  {
   "date": "2027-02-03",
-  "number": 34,
+  "number": 44,
   "difficulty": "Medium",
   "rows": [
    "#REST",
@@ -43,7 +43,7 @@
  },
  {
   "date": "2027-02-04",
-  "number": 35,
+  "number": 45,
   "difficulty": "Medium",
   "rows": [
    "#BEAR",
@@ -57,7 +57,7 @@
  },
  {
   "date": "2027-02-05",
-  "number": 36,
+  "number": 46,
   "difficulty": "Hard",
   "rows": [
    "##REST",
@@ -72,7 +72,7 @@
  },
  {
   "date": "2027-02-06",
-  "number": 37,
+  "number": 47,
   "difficulty": "Hard",
   "rows": [
    "##BILE",
@@ -87,7 +87,7 @@
  },
  {
   "date": "2027-02-07",
-  "number": 38,
+  "number": 48,
   "difficulty": "Genius",
   "rows": [
    "##BOSH",
@@ -102,7 +102,7 @@
  },
  {
   "date": "2027-02-08",
-  "number": 39,
+  "number": 49,
   "difficulty": "Easy",
   "rows": [
    "#GUM#",
@@ -116,7 +116,7 @@
  },
  {
   "date": "2027-02-09",
-  "number": 40,
+  "number": 50,
   "difficulty": "Easy",
   "rows": [
    "#PUS#",
@@ -130,7 +130,7 @@
  },
  {
   "date": "2027-02-10",
-  "number": 41,
+  "number": 51,
   "difficulty": "Medium",
   "rows": [
    "ACRE#",
@@ -144,7 +144,7 @@
  },
  {
   "date": "2027-02-11",
-  "number": 42,
+  "number": 52,
   "difficulty": "Medium",
   "rows": [
    "#WARD",
@@ -158,7 +158,7 @@
  },
  {
   "date": "2027-02-12",
-  "number": 43,
+  "number": 53,
   "difficulty": "Hard",
   "rows": [
    "##SKIS",
@@ -173,7 +173,7 @@
  },
  {
   "date": "2027-02-13",
-  "number": 44,
+  "number": 54,
   "difficulty": "Hard",
   "rows": [
    "ACNE##",
@@ -188,7 +188,7 @@
  },
  {
   "date": "2027-02-14",
-  "number": 45,
+  "number": 55,
   "difficulty": "Genius",
   "rows": [
    "##CHIN",
@@ -203,7 +203,7 @@
  },
  {
   "date": "2027-02-15",
-  "number": 46,
+  "number": 56,
   "difficulty": "Easy",
   "rows": [
    "#SOAP",
@@ -217,7 +217,7 @@
  },
  {
   "date": "2027-02-16",
-  "number": 47,
+  "number": 57,
   "difficulty": "Easy",
   "rows": [
    "#SLOT",
@@ -231,7 +231,7 @@
  },
  {
   "date": "2027-02-17",
-  "number": 48,
+  "number": 58,
   "difficulty": "Medium",
   "rows": [
    "CALM#",
@@ -245,7 +245,7 @@
  },
  {
   "date": "2027-02-18",
-  "number": 49,
+  "number": 59,
   "difficulty": "Medium",
   "rows": [
    "#PACE",
@@ -259,7 +259,7 @@
  },
  {
   "date": "2027-02-19",
-  "number": 50,
+  "number": 60,
   "difficulty": "Hard",
   "rows": [
    "##PRIM",
@@ -274,7 +274,7 @@
  },
  {
   "date": "2027-02-20",
-  "number": 51,
+  "number": 61,
   "difficulty": "Hard",
   "rows": [
    "ASKS##",
@@ -289,7 +289,7 @@
  },
  {
   "date": "2027-02-21",
-  "number": 52,
+  "number": 62,
   "difficulty": "Genius",
   "rows": [
    "##MALE",
@@ -304,7 +304,7 @@
  },
  {
   "date": "2027-02-22",
-  "number": 53,
+  "number": 63,
   "difficulty": "Easy",
   "rows": [
    "#NUN#",
@@ -318,7 +318,7 @@
  },
  {
   "date": "2027-02-23",
-  "number": 54,
+  "number": 64,
   "difficulty": "Easy",
   "rows": [
    "#ACID",
@@ -332,7 +332,7 @@
  },
  {
   "date": "2027-02-24",
-  "number": 55,
+  "number": 65,
   "difficulty": "Medium",
   "rows": [
    "#RIBS",
@@ -346,7 +346,7 @@
  },
  {
   "date": "2027-02-25",
-  "number": 56,
+  "number": 66,
   "difficulty": "Medium",
   "rows": [
    "TSAR#",
@@ -360,7 +360,7 @@
  },
  {
   "date": "2027-02-26",
-  "number": 57,
+  "number": 67,
   "difficulty": "Hard",
   "rows": [
    "EVER##",
@@ -375,7 +375,7 @@
  },
  {
   "date": "2027-02-27",
-  "number": 58,
+  "number": 68,
   "difficulty": "Hard",
   "rows": [
    "##DROP",
@@ -390,7 +390,7 @@
  },
  {
   "date": "2027-02-28",
-  "number": 59,
+  "number": 69,
   "difficulty": "Genius",
   "rows": [
    "##PILL",

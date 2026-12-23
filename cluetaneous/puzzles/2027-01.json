@@ -1,128 +1,8 @@
 [
  {
   "date": "2027-01-01",
-  "number": 1,
-  "difficulty": "Hard",
-  "clue": "Beat, or a bean",
-  "answer": "PULSE",
-  "enum": 5,
-  "device": "dd",
-  "fodder": "",
-  "why": "Two plain meanings side by side: the beat at the wrist, and pulses you eat — lentils, beans, chickpeas.",
-  "hint": "No wordplay to unpick. Two definitions, one word."
- },
- {
-  "date": "2027-01-02",
-  "number": 2,
-  "difficulty": "Hard",
-  "clue": "Cinema in a shambles, and looking washed out",
-  "answer": "ANAEMIC",
-  "enum": 7,
-  "device": "anag",
-  "fodder": "CINEMA A",
-  "why": "Anagram of CINEMA and A. “In a shambles” says rearrange; “looking washed out” is the definition.",
-  "hint": "The definition sits at one end. Count the letters you have been handed."
- },
- {
-  "date": "2027-01-03",
-  "number": 3,
-  "difficulty": "Genius",
-  "clue": "Barter yachts, hiding a vessel of another kind",
-  "answer": "ARTERY",
-  "enum": 6,
-  "device": "hidden",
-  "fodder": "BARTER YACHTS",
-  "why": "Hidden in bARTER Yachts. “Hiding” marks it, and “vessel of another kind” is the definition.",
-  "hint": "Read straight across the gap between two words."
- },
- {
-  "date": "2027-01-04",
-  "number": 4,
-  "difficulty": "Easy",
-  "clue": "Womb rearranged into a stitch",
-  "answer": "SUTURE",
-  "enum": 6,
-  "device": "anag",
-  "fodder": "UTERUS",
-  "why": "Anagram of UTERUS. “Rearranged” does the work; “a stitch” defines it.",
-  "hint": "The womb is not the answer. It is the raw material."
- },
- {
-  "date": "2027-01-05",
-  "number": 5,
-  "difficulty": "Easy",
-  "clue": "Below, we find a part of the gut",
-  "answer": "BOWEL",
-  "enum": 5,
-  "device": "anag",
-  "fodder": "BELOW",
-  "why": "Anagram of BELOW. A gentle one: the letters are all there, just shuffled.",
-  "hint": "Five letters, and they are already in front of you."
- },
- {
-  "date": "2027-01-06",
-  "number": 6,
-  "difficulty": "Medium",
-  "clue": "A bang, inane chatter, then crushing chest pain",
-  "answer": "ANGINA",
-  "enum": 6,
-  "device": "hidden",
-  "fodder": "BANG INANE",
-  "why": "Hidden in bANG INAne. The definition is “crushing chest pain”.",
-  "hint": "Something is buried across the words."
- },
- {
-  "date": "2027-01-07",
-  "number": 7,
-  "difficulty": "Medium",
-  "clue": "Armband aged badly, covering a dressing",
-  "answer": "BANDAGE",
-  "enum": 7,
-  "device": "hidden",
-  "fodder": "ARMBAND AGED",
-  "why": "Hidden in armBAND AGEd. “Covering” is the signal; “a dressing” is the definition.",
-  "hint": "Ignore what the words mean. Look at the letters they make."
- },
- {
-  "date": "2027-01-08",
-  "number": 8,
-  "difficulty": "Hard",
-  "clue": "The earth, upset, is at the centre of it all",
-  "answer": "HEART",
-  "enum": 5,
-  "device": "anag",
-  "fodder": "EARTH",
-  "why": "Anagram of EARTH. “Upset” signals the rearrangement.",
-  "hint": "An old favourite: two words, same five letters."
- },
- {
-  "date": "2027-01-09",
-  "number": 9,
-  "difficulty": "Hard",
-  "clue": "Absorb ladders, oddly, to find what holds the urine",
-  "answer": "BLADDER",
-  "enum": 7,
-  "device": "hidden",
-  "fodder": "ABSORB LADDERS",
-  "why": "Hidden in absorB LADDERs.",
-  "hint": "The answer runs across the break between two words."
- },
- {
-  "date": "2027-01-10",
-  "number": 10,
-  "difficulty": "Genius",
-  "clue": "A bristle, shaken, raises one",
-  "answer": "BLISTER",
-  "enum": 7,
-  "device": "anag",
-  "fodder": "BRISTLE",
-  "why": "Anagram of BRISTLE. “Shaken” is the signal; “raises one” points at a blister.",
-  "hint": "Seven letters, all present already."
- },
- {
-  "date": "2027-01-11",
   "number": 11,
-  "difficulty": "Easy",
+  "difficulty": "Hard",
   "clue": "Gallery refurbished — it might make you sneeze",
   "answer": "ALLERGY",
   "enum": 7,
@@ -132,9 +12,9 @@
   "hint": "The definition is doing the sneezing."
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-02",
   "number": 12,
-  "difficulty": "Easy",
+  "difficulty": "Hard",
   "clue": "Chorale arranged — it empties you out",
   "answer": "CHOLERA",
   "enum": 7,
@@ -144,9 +24,9 @@
   "hint": "A singing group, rearranged into something far less pleasant."
  },
  {
-  "date": "2027-01-13",
+  "date": "2027-01-03",
   "number": 13,
-  "difficulty": "Medium",
+  "difficulty": "Genius",
   "clue": "Solicit new business and get an inflamed colon",
   "answer": "COLITIS",
   "enum": 7,
@@ -156,9 +36,9 @@
   "hint": "Seven letters, already in the clue."
  },
  {
-  "date": "2027-01-14",
+  "date": "2027-01-04",
   "number": 14,
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "clue": "Payouts reorganised after a post-mortem",
   "answer": "AUTOPSY",
   "enum": 7,
@@ -168,9 +48,9 @@
   "hint": "Money, shuffled, becomes something rather grimmer."
  },
  {
-  "date": "2027-01-15",
+  "date": "2027-01-05",
   "number": 15,
-  "difficulty": "Hard",
+  "difficulty": "Easy",
   "clue": "Gentian, cut up, provokes an immune response",
   "answer": "ANTIGEN",
   "enum": 7,
@@ -180,9 +60,9 @@
   "hint": "A flower rearranged into immunology."
  },
  {
-  "date": "2027-01-16",
+  "date": "2027-01-06",
   "number": 16,
-  "difficulty": "Hard",
+  "difficulty": "Medium",
   "clue": "Detail, reworked, means to widen",
   "answer": "DILATE",
   "enum": 6,
@@ -192,9 +72,9 @@
   "hint": "Six letters, all given."
  },
  {
-  "date": "2027-01-17",
+  "date": "2027-01-07",
   "number": 17,
-  "difficulty": "Genius",
+  "difficulty": "Medium",
   "clue": "A fringe cut gives you a digit",
   "answer": "FINGER",
   "enum": 6,
@@ -204,9 +84,9 @@
   "hint": "A haircut, rearranged."
  },
  {
-  "date": "2027-01-18",
+  "date": "2027-01-08",
   "number": 18,
-  "difficulty": "Easy",
+  "difficulty": "Hard",
   "clue": "Brief rearrangement of roughage",
   "answer": "FIBRE",
   "enum": 5,
@@ -216,9 +96,9 @@
   "hint": "Five letters, already there."
  },
  {
-  "date": "2027-01-19",
+  "date": "2027-01-09",
   "number": 19,
-  "difficulty": "Easy",
+  "difficulty": "Hard",
   "clue": "Alter course and stay watchful",
   "answer": "ALERT",
   "enum": 5,
@@ -228,9 +108,9 @@
   "hint": "A near-twin of the first word."
  },
  {
-  "date": "2027-01-20",
+  "date": "2027-01-10",
   "number": 20,
-  "difficulty": "Medium",
+  "difficulty": "Genius",
   "clue": "Bather, troubled, takes one in",
   "answer": "BREATH",
   "enum": 6,
@@ -240,9 +120,9 @@
   "hint": "Six letters, already in the clue."
  },
  {
-  "date": "2027-01-21",
+  "date": "2027-01-11",
   "number": 21,
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "clue": "Rubies scattered leave a mark",
   "answer": "BRUISE",
   "enum": 6,
@@ -252,9 +132,9 @@
   "hint": "Gemstones, shuffled."
  },
  {
-  "date": "2027-01-22",
+  "date": "2027-01-12",
   "number": 22,
-  "difficulty": "Hard",
+  "difficulty": "Easy",
   "clue": "A bairn, confused, uses this most of all",
   "answer": "BRAIN",
   "enum": 5,
@@ -264,9 +144,9 @@
   "hint": "Five letters, Scottish child."
  },
  {
-  "date": "2027-01-23",
+  "date": "2027-01-13",
   "number": 23,
-  "difficulty": "Hard",
+  "difficulty": "Medium",
   "clue": "Techs reorganised the ribcage area",
   "answer": "CHEST",
   "enum": 5,
@@ -276,9 +156,9 @@
   "hint": "Five letters, already given."
  },
  {
-  "date": "2027-01-24",
+  "date": "2027-01-14",
   "number": 24,
-  "difficulty": "Genius",
+  "difficulty": "Medium",
   "clue": "Dimers break down into skin",
   "answer": "DERMIS",
   "enum": 6,
@@ -288,9 +168,9 @@
   "hint": "Chemistry, rearranged into anatomy."
  },
  {
-  "date": "2027-01-25",
+  "date": "2027-01-15",
   "number": 25,
-  "difficulty": "Easy",
+  "difficulty": "Hard",
   "clue": "Lariat thrown around the heart's upper chamber",
   "answer": "ATRIAL",
   "enum": 6,
@@ -300,9 +180,9 @@
   "hint": "A lasso, thrown."
  },
  {
-  "date": "2027-01-26",
+  "date": "2027-01-16",
   "number": 26,
-  "difficulty": "Easy",
+  "difficulty": "Hard",
   "clue": "Acrobat axial twists conceal unsteadiness",
   "answer": "ATAXIA",
   "enum": 6,
@@ -312,9 +192,9 @@
   "hint": "Across the break again."
  },
  {
-  "date": "2027-01-27",
+  "date": "2027-01-17",
   "number": 27,
-  "difficulty": "Medium",
+  "difficulty": "Genius",
   "clue": "Acerbic epsilon hides the muscle you flex",
   "answer": "BICEPS",
   "enum": 6,
@@ -324,9 +204,9 @@
   "hint": "Look across the join."
  },
  {
-  "date": "2027-01-28",
+  "date": "2027-01-18",
   "number": 28,
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "clue": "Almanac hinges on this discomfort",
   "answer": "ACHING",
   "enum": 6,
@@ -336,9 +216,9 @@
   "hint": "Buried across two words."
  },
  {
-  "date": "2027-01-29",
+  "date": "2027-01-19",
   "number": 29,
-  "difficulty": "Hard",
+  "difficulty": "Easy",
   "clue": "Adamant acidity masks what settles the stomach",
   "answer": "ANTACID",
   "enum": 7,
@@ -348,9 +228,9 @@
   "hint": "Across the gap, as usual."
  },
  {
-  "date": "2027-01-30",
+  "date": "2027-01-20",
   "number": 30,
-  "difficulty": "Hard",
+  "difficulty": "Medium",
   "clue": "Affair waylaid what you breathe through",
   "answer": "AIRWAY",
   "enum": 6,
@@ -360,9 +240,9 @@
   "hint": "Two words, one answer spanning them."
  },
  {
-  "date": "2027-01-31",
+  "date": "2027-01-21",
   "number": 31,
-  "difficulty": "Genius",
+  "difficulty": "Medium",
   "clue": "Bivalve olives conceal the lung's air sacs",
   "answer": "ALVEOLI",
   "enum": 7,

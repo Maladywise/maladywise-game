@@ -258,7 +258,7 @@ P = [
    ("ULCER", "A break in a surface that will not heal"),
    ("XIPHOID", "Small cartilage at the sternum's tip")]),
 ]
-START = datetime.date(2027, 1, 1)
+START = datetime.date(2026, 12, 22)
 
 
 def build():
