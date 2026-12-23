@@ -423,6 +423,26 @@ async function zAdd(d, m, p, a, id) {
   if (zSeen.has(uk)) return; zSeen.add(uk);
   const o = zMem.get(ck) || {}; o[a] = (o[a] || 0) + 1; zMem.set(ck, o); zCache.delete(d + m);
 }
+// 24 Dec 2026 (owner): which prompt people quit on. zAdd only fires on a SCORING answer, so its
+// counts measure how winnable each prompt was, not how far anyone got (they are not even monotonic).
+// zStep records that a prompt was SHOWN, deduped per player per prompt per day, so shown-vs-answered
+// gives the real drop-off curve. Zebritis is the most-opened game on the site and only about a third
+// of opens finish, and it goes from 3 prompts to 5 on 1 Jan 2027, so this needs answering first.
+async function zStep(d, m, p, id) {
+  const h = crypto.createHash("sha256").update("zb|" + id).digest("hex").slice(0, 16);
+  const uk = "zsu:" + d + ":" + m + ":" + p + ":" + h, ck = "zst:" + d + ":" + m;
+  if (kv && kv.isReady) {
+    const fresh = await kv.set(uk, "1", { NX: true, EX: 3 * 86400 }); if (!fresh) return;
+    await kv.hIncrBy(ck, String(p), 1); await kv.expire(ck, 400 * 86400); return;
+  }
+  if (zSeen.has(uk)) return; zSeen.add(uk);
+  const o = zMem.get(ck) || {}; o[p] = (o[p] || 0) + 1; zMem.set(ck, o);
+}
+async function zSteps(d, m) {
+  const ck = "zst:" + d + ":" + m;
+  if (kv && kv.isReady) { try { const h = await kv.hGetAll(ck); const o = {}; for (const k in h || {}) o[k] = Number(h[k] || 0); return o; } catch (e) { return {}; } }
+  return zMem.get(ck) || {};
+}
 async function zCounts(d, m) {
   const ck = d + m, hit = zCache.get(ck); if (hit && Date.now() - hit.t < 30000) return hit.v;
   const out = {};
@@ -455,6 +475,16 @@ const server = http.createServer(async (req, res) => {
       const q = url.searchParams, d = q.get("d") || "", m = q.get("m") === "n" ? "n" : "m", p = String(q.get("p") || ""), a = Number(q.get("a")), id = clean(q.get("id"), 24);
       if (zDayOk(d) && /^([0-9]|s)$/.test(p) && Number.isInteger(a) && a >= 0 && a < 100 && id.length >= 8 && !limited("zb" + ip, 120)) await zAdd(d, m, p, a, id);
       res.writeHead(204); return res.end();
+    }
+    if (url.pathname === "/zstep" && req.method === "POST") {
+      const q = url.searchParams, d = q.get("d") || "", m = q.get("m") === "n" ? "n" : "m", p = String(q.get("p") || ""), id = clean(q.get("id"), 24);
+      if (zDayOk(d) && /^([0-9]|s)$/.test(p) && id.length >= 8 && !limited("zs" + ip, 120)) await zStep(d, m, p, id);
+      res.writeHead(204); return res.end();
+    }
+    if (url.pathname === "/zsteps") {
+      const q = url.searchParams, d = q.get("d") || "", m = q.get("m") === "n" ? "n" : "m";
+      res.writeHead(200, { "Content-Type": "application/json" });
+      return res.end(JSON.stringify({ d, m, shown: /^\d{4}-\d{2}-\d{2}$/.test(d) ? await zSteps(d, m) : {}, answered: /^\d{4}-\d{2}-\d{2}$/.test(d) ? await zCounts(d, m) : {} }));
     }
     if (url.pathname === "/zcounts") {
       const q = url.searchParams, d = q.get("d") || "", m = q.get("m") === "n" ? "n" : "m";

@@ -1,3 +1,4 @@
 dump.rdb
 __pycache__/
 *.pyc
+presence/node_modules/

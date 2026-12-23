@@ -156,6 +156,7 @@
     if (st.done) { $("card").hidden = true; renderResult(); return; }
     $("card").hidden = false; $("result").hidden = true;
     var i = st.i, x = P.prompts[i], answered = st.picks.length > i, tries = st.tries[i] || [];
+    try { zStep(i); } catch (e) {}
     var h = '<p class="qn">Prompt ' + (i + 1) + " of " + n + '</p><h2 class="qt">' + esc(x.q) + "</h2>";
     if (!answered) {
       var left = TRIES - tries.length;
@@ -250,6 +251,15 @@
   var ZURL = "https://mw-presence.onrender.com", ZMIN = 500, zLive = {};
   function zId() { var k = "mw-zid", v = load(k, ""); if (!v) { v = Math.random().toString(36).slice(2, 12) + Math.random().toString(36).slice(2, 8); put(k, v); } return v; }
   function zKey(i) { return st.swap === i ? "s" : String(i); }
+  // 24 Dec 2026 (owner): tell the server a prompt was SHOWN, so shown-vs-answered gives the drop-off
+  // curve. zSend only fires on a scoring answer, which says how winnable a prompt was, not how far
+  // people got. Sent once per prompt per page; the server dedupes per player per day as well.
+  var zShown = {};
+  function zStep(i) {
+    if (!isLive() || zShown[i]) return;
+    zShown[i] = 1;
+    try { fetch(ZURL + "/zstep?d=" + day + "&m=" + (NORMIE ? "n" : "m") + "&p=" + zKey(i) + "&id=" + zId(), { method: "POST", mode: "cors", keepalive: true }).catch(function () {}); } catch (e) {}
+  }
   function zSend(i, a) {
     if (!isLive()) return;
     try { fetch(ZURL + "/zpick?d=" + day + "&m=" + (NORMIE ? "n" : "m") + "&p=" + zKey(i) + "&a=" + a + "&id=" + zId(), { method: "POST", mode: "cors", keepalive: true }).catch(function () {}); } catch (e) {}
