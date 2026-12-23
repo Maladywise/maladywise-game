@@ -544,20 +544,36 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
 - Verified medians, 390px mobile, 1.6 Mbps, 4x CPU (22 Dec 2026): `/` 0.111 FAIL, `/dxtective/` 0.438 FAIL, `/tropical/` 0.038, `/medicines/` 0, `/conditions/` 0, `/sepsis/` 0.
 - The two failures are the same cause and still open: the home page builds its whole body in JS (index.html holds only a noscript list), and a game page builds its board, so everything below arrives late. Fixing them needs a correctly sized skeleton, not a min-height: the tile grid reflows from 844px tall at 390px wide to 578px at 1200px.
 
-## The three runs
+## The runs
 
-- **Today's Puzzles** (the daily run), **Crosswords**, **Arcade**, **Labs** — in that order on the home page. Crosswords sits above Arcade.
-- Each run has its own play button. Crosswords and the daily run count what is left; Labs does not, because Labs games keep no stats.
-- `CW_G` in shell.js is the crossword family. A game listed there is **excluded from `runGames()`**, so it is not in the daily run.
-- `CW_ORDER` sets the crossword order by hand (mini, fill-in, then the two that ask more). It is not the popularity ranking: the new games have no play data.
-- **Next stays inside the run you are in**, decided by the game you are on, not by the URL. Finishing a crossword must not hand you a diagnostic case.
-- **Four lists decide what counts as a daily game, not one.** `runGames()` (the run), `order()` (the home grid, Keep playing, progress), `breakList()` ("Or try another") and the Next bar. A game excluded from only some of them appears in two sections at once. All four now filter on `CW_G`/`LAB_G`.
-- The three new crossword games keep their own archive rather than the shell's strip, so they get `cwFoot()` instead of the shell's Next bar. If you add another crossword, add it to `CW_G` and `CW_ORDER` and it picks all of this up.
-- A game with no mascot SVG and no `icon` in games.js renders the word "undefined" in its tile. Give every new game one or the other.
+- **Today's Puzzles** (the daily run), **Arcade**, **Labs** — in that order on the home page.
+- The daily run has a play button that counts what is left. Labs has one too, but it counts nothing,
+  because Labs games keep no stats and are not a daily habit.
+- `LAB_G` in shell.js is the Labs family. A game listed there is **excluded from `runGames()`**, so it
+  is not in the daily run, and it appears in the Labs section instead of the game tiles.
+- **Next stays inside the run you are in**, decided by the game you are on, not by the URL. Finishing a
+  Labs game must not hand you a diagnostic case.
+- **Four lists decide what counts as a daily game, not one.** `runGames()` (the run), `order()` (the home
+  grid, Keep playing, progress), `breakList()` (Next and "Or try another") and the tile filter. Change one
+  and you will see the game in the other three. This caused a real bug on 22 Dec 2026.
+- A game with no mascot SVG and no `icon` in games.js renders the word "undefined" in its tile. Give every
+  new game one or the other.
+- A Labs game added to `LAB_G` also needs a card in `labs/index.html` (a static page, not generated) and an
+  entry in `LABS` and `LABS_PAGES` in shell.js. The home page Labs section comes from `LABS`; the /labs/
+  page does not, so it goes stale silently.
+- **There is no crossword run.** One existed from 22 to 24 December 2026, holding Gridectomy, Fittula,
+  Cluetaneous, Acrostasis and Cryptoplexy. It was deleted: splitting five games out of the daily list made
+  the home page longer rather than simpler, and three of the five were two days old with no audience to
+  split. Gridectomy went back to the daily run; the other four went to Labs. `CW_G`, `CW_ORDER`, `cwGames`,
+  `crossTiles` and `cwFoot` are gone. Do not rebuild it without being asked.
 
 - Cryptoplexy is **monthly**, not weekly (22 Dec 2026): a new cryptic on the first Saturday of each
   month, up all month. Twenty-eight sound cryptic clues a week is not writable, and the alternative
-  was replaying old grids. It has no `weekly` flag and no `relday`, so it is open every day and the
-  crossword run always shows it; `sat()` in cryptogenic.js resolves the current month's first
-  Saturday. A 5x5 weekly mini was built and rejected: it can hold only 1-2 medical answers, so it
-  would have stopped being a medical cryptic. See the note at the top of _scripts/cry_mini.py.
+  was replaying old grids. It has no `weekly` flag and no `relday`, so it is open every day;
+  `sat()` in cryptogenic.js resolves the current month's first Saturday. A 5x5 weekly mini was built
+  and rejected: it can hold only 1-2 medical answers, so it would have stopped being a medical
+  cryptic. See the note at the top of _scripts/cry_mini.py.
+
+- **A new game needs puzzles for today, not just for next month.** On 22 December 2026 Fittula,
+  Cluetaneous and Acrostasis all launched with their first puzzle dated 1 January, so all three showed
+  "Couldn't load today's puzzle" from the day they went live. Check the FIRST date as well as the last.
