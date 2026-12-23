@@ -2835,6 +2835,36 @@
     "wordemic-long"
    ],
    "note": "trends-google.json fetched fresh 2026-12-22T08:46Z (7:46pm Sydney) via workflow dispatch. Skipped: MERS (main theme 22 Dec), Bundibugyo Ebola in DRC (sensitive, ongoing deaths; viral haemorrhagic fevers prompt used 14 Dec), Lancet Atlas for Health rare disease 18% (prevalence questions are off-style for Triviosis), 'divorce drug vyvanse' (social-media gossip, brand), Regis aged care and Queen Elizabeth University Hospital (institutions/individual cases), named people."
+  },
+  {
+   "date": "2026-12-24",
+   "main_theme": "Salmonella outbreaks (GB Health 'salmonella source found uk' 10,000+, active; UKHSA outbreak report 21 Dec 2026: S. Typhimurium ST1805, 43 cases, 1 death, pre-cut mango from one producer outside Europe; US Health 'salmonella'). James Joule's birthday (priority 4) and National Eggnog Day (priority 5) stay as nods via the monthly build's Dxtective button battery, Wordemic BASAL, Panelysis Graves', Anatomegaly, Gridectomy, Linkase, Morphemia and kept Triviosis questions.",
+   "source": "trend",
+   "terms_used": [
+    "UKHSA Salmonella Typhimurium ST1805 / pre-cut mango (GOV.UK 21 Dec 2026): Triviosis Q2",
+    "Salmonella incubation 6 h to 6 days (CDC): Triviosis Q3",
+    "antibiotics and Salmonella carriage (Cochrane CD001167, RR 1.96): Triviosis Q4",
+    "sodium dichloroacetate FDA approval for PDC deficiency, 11 Dec 2026 (AJMC): Triviosis Q6, energy nod to Joule",
+    "'dementia jab' ARO-MAPT tau siRNA (US and GB Health 10,000+/5,000+; UCL 21 Dec 2026): Triviosis Q10",
+    "Triviosis theme 'Salmonella, eggnog and the night before Christmas' replaces 'Joules, and the night before Christmas' (removed kcal/kJ, alcohol kJ, BMR (gave away Wordemic BASAL), Widdowson, tryptophan; kept Joule brewer, UCP1, full moon BMJ, ice lollies, Christmas Eve MI)",
+    "CDC FoodNet: Zebritis 'Name a pathogen tracked by the US CDC's FoodNet surveillance network' (Cyclospora unicorn) replaces EU energy conversion factors",
+    "Salmonella outbreak vehicles: Comorbix group 'Salmonella outbreak sources' (TURTLES CHICKS EGGS SPROUTS TOMATOES; CDC, ECDC, UKHSA) replaces 'Santa, by other names'",
+    "eggnog / pasteurisation: Wordemic Long PASTEURISE replaces METFORMIN (moved to reserve.json); pasteurise added to wordemic/words10.txt",
+    "9am MCQ: already scheduled (holiday heart), left as is"
+   ],
+   "niche_terms": [
+    "Salmonella Typhimurium ST1805 pre-cut mango",
+    "ARO-MAPT tau siRNA",
+    "sodium dichloroacetate (Kindosys) for PDC deficiency",
+    "CDC FoodNet / Cyclospora"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic-long"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-23T08:45Z via workflow dispatch. Skipped: MERS (main theme 22 Dec), norovirus (23 Dec), Ebola (sensitive, ongoing), celebrity and named-person terms, 'singer quits gig over vaping' (gossip), ianalumab for Sjögren's (not needed). Comorbix 26 Dec already has SALMONELLA in 'Bugs that love leftovers'; different label and words."
   }
  ],
  "suggested_days": [

@@ -7243,7 +7243,7 @@
   "date": "2026-12-24",
   "number": 68,
   "difficulty": "Medium",
-  "theme": "Joules, and the night before Christmas",
+  "theme": "Salmonella, eggnog and the night before Christmas",
   "questions": [
    {
     "q": "James Joule, born on this date in 1818 and honoured by the unit of energy, was by trade a?",
@@ -7256,34 +7256,34 @@
     "e": "He did his precise heat experiments in the family brewery, where accurate thermometers mattered."
    },
    {
-    "q": "One kilocalorie is equal to about how many kilojoules?",
-    "a": "4.2",
+    "q": "This week the UKHSA named the likely vehicle in a UK Salmonella Typhimurium outbreak that made 43 people ill. What was it?",
+    "a": "Pre-cut mango",
     "w": [
-     "0.42",
-     "42",
-     "420"
+     "Bagged salad leaves",
+     "Frozen berries",
+     "Raw pet food"
     ],
-    "e": "Handy for comparing a mince pie to anything at all on a label from Australia."
+    "e": "Several retailers had it from one producer outside Europe. Seven people had bloodstream infections, about a third of those interviewed went to hospital, and one death was linked (UKHSA, 21 Dec 2026)."
    },
    {
-    "q": "Fat holds about 37 kJ per gram. Roughly how many does alcohol hold?",
-    "a": "29",
+    "q": "A guest has fever, cramps and diarrhoea after the Christmas Eve buffet. If it’s non-typhoidal Salmonella, symptoms usually began?",
+    "a": "6 hours to 6 days after",
     "w": [
-     "4",
-     "17",
-     "44"
+     "1 to 6 hours after",
+     "1 to 3 weeks after",
+     "4 to 6 weeks after"
     ],
-    "e": "Second only to fat, and well above carbs and protein at about 17. The festive punch has a lot to answer for."
+    "e": "Under 6 hours points to a preformed toxin, such as Staph aureus or Bacillus cereus. One to three weeks is typhoid territory. Salmonella illness usually lasts 4 to 7 days (CDC)."
    },
    {
-    "q": "For most adults, the largest share of daily energy use goes on?",
-    "a": "Basal metabolic rate",
+    "q": "In otherwise healthy people with non-typhoidal Salmonella diarrhoea, a Cochrane review found antibiotics nearly doubled the chance of?",
+    "a": "Still shedding it at a month",
     "w": [
-     "Exercise",
-     "Digesting food",
-     "Thinking"
+     "Needing a hospital admission",
+     "Relapse within the first week",
+     "Developing reactive arthritis"
     ],
-    "e": "Around 60 to 75%. And no, the Christmas crossword doesn’t count as a workout."
+    "e": "No faster recovery, more side effects, and the same serovar in the stool at one month about twice as often (RR 1.96). The trials left out babies, very old people and invasive disease."
    },
    {
     "q": "Brown fat makes heat using a protein called?",
@@ -7296,14 +7296,14 @@
     "e": "It lets protons bypass ATP production and burn fuel for warmth. Also known as thermogenin."
    },
    {
-    "q": "Elsie Widdowson’s work with Robert McCance on wartime diets led Britain to add what to bread in World War II?",
-    "a": "Calcium",
+    "q": "On 11 December the US FDA approved dichloroacetate as the first drug for pyruvate dehydrogenase complex deficiency. Which enzyme does it block?",
+    "a": "Pyruvate dehydrogenase kinase",
     "w": [
-     "Iodine",
-     "Fluoride",
-     "Vitamin D"
+     "Pyruvate carboxylase",
+     "Lactate dehydrogenase",
+     "Pyruvate kinase"
     ],
-    "e": "They tested rations on themselves first. Their book ‘The Composition of Foods’ became the dietitian’s bible."
+    "e": "The kinase switches the complex off. Blocking it lets the leftover enzyme turn pyruvate into fuel instead of lactate. Joule would approve. Dosing uses a GSTZ1 gene test."
    },
    {
     "q": "Today’s full moon is the closest of 2026. In its Christmas 2000 issue, the BMJ ran two studies asking if animals bite people more at full moon. They found?",
@@ -7336,14 +7336,14 @@
     "e": "Up 37%, on a Swedish register of nearly 300,000 cases. A busy night for cardiologists, and not only Santa."
    },
    {
-    "q": "Turkey gets the blame for the post-lunch slump because it contains which amino acid?",
-    "a": "Tryptophan",
+    "q": "The ‘dementia jab’ in this week’s news, ARO-MAPT, cut spinal fluid tau by an average of 73% in healthy volunteers. How does it work?",
+    "a": "siRNA silencing the tau gene",
     "w": [
-     "Tyrosine",
-     "Leucine",
-     "Glutamine"
+     "Antibody that clears tau",
+     "Vaccine raising tau antibodies",
+     "Antisense against amyloid"
     ],
-    "e": "It does contain it, but no more than many other meats. Blame the big meal, the wine and the relatives instead."
+    "e": "A small interfering RNA injected under the skin, with a ‘brain shuttle’ to cross the blood–brain barrier. It’s now in a trial in early Alzheimer’s at UCL; nobody knows yet whether it slows memory loss."
    }
   ]
  },
