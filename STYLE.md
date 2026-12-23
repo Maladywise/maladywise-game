@@ -577,3 +577,26 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
 - **A new game needs puzzles for today, not just for next month.** On 22 December 2026 Fittula,
   Cluetaneous and Acrostasis all launched with their first puzzle dated 1 January, so all three showed
   "Couldn't load today's puzzle" from the day they went live. Check the FIRST date as well as the last.
+
+## Weekend Triviosis and the retirement of Grand Rounds (24 Dec 2026, owner)
+
+- **Grand Rounds is retired.** It was hand-written every week and drew 0-3 plays, the worst return for
+  effort on the site. It is in `ARCH` in games.js, so it leaves the daily run and the tiles while its
+  page and past quizzes stay up. Nothing new is written for it: it is out of the weekly runway check.
+- **Triviosis runs 20 questions on Saturdays and Sundays**, 10 the rest of the week, badged "Weekend
+  Triviosis". The game already sized itself from `questions.length`, so this is content, not code: a
+  weekend entry in triviosis/quizzes.json simply holds 20 questions instead of 10.
+- `special.dow` now takes an array as well as a number (`dow: [6, 0]`), because a weekly special can
+  run on more than one day. `spDow()` in shell.js is the one place that decides it.
+- Keep the splash tagline true on every day of the week. It said "Ten questions... every day" for an
+  hour while the badge above it said twenty.
+
+## Lunicorn is a moon-gated daily game (24 Dec 2026, owner)
+
+- Lunicorn appears in the daily games list **only on the day of a full moon**, in the player's own time
+  zone, and is absent the rest of the month. It is a normal entry in games.js with `moon: true`.
+- The shell has had the rule since November (`openToday` checks `MW_FULLMOON`, and the tile grid drops a
+  moon game when it is shut) but no game used it, and Lunicorn was not registered at all. lunicorn.js has
+  written stats in the shell's shape since 8 Dec, so nothing in the game itself changed.
+- Full moon dates come from `MW_FMLIST` in games.js, the same PyEphem list lunicorn.js uses. It runs to
+  2035; when it runs out, Lunicorn silently stops appearing.

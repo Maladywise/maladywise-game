@@ -243,14 +243,25 @@ window.MW_GAMES = [
     tagline: "Find the hidden theme words. Neat stitches.",
     accent: "#C2553A", accentDark: "#EE8A6A",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 30c6-12 12-12 18 0s12 12 18 0"/><path d="M12 18l4 6M22 20l2 7M32 22l-2 6M38 18l-3 6"/></svg>' },
-  { id: "triviosis", normieMascot: true, kind: "Daily quiz", name: "Triviosis", path: "triviosis/", live: true, store: { stats: "trv-stats", day: "trv-day-", labels: ["10", "8-9", "6-7", "4-5", "0-3"], distTitle: " (scores)" },
+  // 24 Dec 2026 (owner): Lunicorn joins the daily list on the day of a full moon and is absent the
+  // rest of the month. The shell has had the `moon` rule since November (openToday checks
+  // MW_FULLMOON, and the tile grid drops a moon game when it is shut) but no game ever used it.
+  // lunicorn.js has written stats in the shell's shape since 8 Dec, so nothing there changes.
+  { id: "lunicorn", moon: true, kind: "Full moon game", name: "Lunicorn", path: "lunicorn/", live: true, from: "2026-12-24",
+    tagline: "Ten colours of medicine, once in a full moon.",
+    quip: "Here for one day. Like a locum, but prettier.",
+    helpQuip: "Ten questions, one rainbow.",
+    accent: "#6A4FB0", accentDark: "#B9A6E8",
+    help: ["Ten questions, one for each colour.", "It opens only on the day of a full moon, in your own time zone.", "Miss it and the next one is a month away."],
+    store: { stats: "lun-stats", day: "lun-day-", labels: ["0-3", "4-6", "7-9", "All ten"] } },
+  { id: "triviosis", normieMascot: true, kind: "Daily quiz", name: "Triviosis", path: "triviosis/", live: true, special: { dow: [6, 0], from: "2026-12-26", short: "\ud83e\udde0 Weekend", label: "\ud83e\udde0 Weekend Triviosis \u00b7 20 questions", help1: "Twenty questions instead of ten, every Saturday and Sunday." }, store: { stats: "trv-stats", day: "trv-day-", labels: ["10", "8-9", "6-7", "4-5", "0-3"], distTitle: " (scores)" },
     normie: { kind: "Daily quiz", tagline: "Ten questions. One theme. No medicine.", quip: "Pub trivia, minus the pub. And the medicine.", help: [
       "Ten multiple-choice questions on one everyday theme. Normie mode: no medicine.",
       "Tap an answer to lock it in. You\u2019ll see the right answer and a short explanation.",
       "Six or more is a pass. Ten is bragging rights.",
       "A new quiz every day at midnight, Sydney time. Past quizzes stay in the archive."
     ] },
-    tagline: "Ten questions. One theme. Every day.",
+    tagline: "One theme, ten questions. Twenty at weekends.",
     quip: "Pub trivia, but the pub is a hospital and nobody\u2019s had a break.",
     helpQuip: "Wrong answers come with an explanation. Pretend you knew.",
     help: [
@@ -386,7 +397,9 @@ window.MW_XGAMES = [
   // Grand Rounds un-archived 6 Dec 2026 (owner): it was the second best performing game on the
   // site by search while switched off — 78 clicks and 1,114 impressions over 16 months across
   // /grand-rounds/ and the old /grandrounds/ URL, behind only Zebritis.
-  var ARCH = { suturix: 1, sudokrine: 1, sensitosis: 1 } // 22 Dec 2026 (owner): Cryptoplexy revived, weekly, in the crossword run;
+  // 24 Dec 2026 (owner): Grand Rounds retired. Hand-written every week for 0-3 plays, the worst
+  // return on the site for the effort. Its page and past quizzes stay up; nothing new is written.
+  var ARCH = { suturix: 1, sudokrine: 1, sensitosis: 1, grandrounds: 1 } // 22 Dec 2026 (owner): Cryptoplexy revived, weekly, in the crossword run;
   window.MW_ARCHIVED = { suturix: 1, sudokrine: 1, sensitosis: 1, cryptogenic: 1, "dxtective-gauntlet": 1, triagic: 1, nomulous: 1, fridaemia: 1, dactylosis: 1 };
   MW_GAMES.filter(function (g) { return ARCH[g.id]; }).forEach(function (g) { g.archived = true; MW_XGAMES.push(g); });
   window.MW_GAMES = MW_GAMES.filter(function (g) { return !ARCH[g.id]; });

@@ -387,9 +387,16 @@
   // the old weekday table still applies, and if that day is blank we rotate through the games that
   // never otherwise get near the top, so every game gets its turn.
   var DAYGAME = ["labelosis", "arrhythmix", "glimpsis", "", "comorbix", "", "linkase"];
+  // 24 Dec 2026 (owner): a weekly special can now run on more than one day (Weekend Triviosis is
+  // Saturday and Sunday), so special.dow takes a number or an array of them.
+  function spDow(sp, dow) {
+    if (!sp) return false;
+    if (typeof sp.dow === "number") return sp.dow === dow;
+    return Array.isArray(sp.dow) && sp.dow.indexOf(dow) >= 0;
+  }
   function specialToday(g, t) {
     var sp = g.special;
-    if (sp && typeof sp.dow === "number" && sp.dow === new Date(dayNum(t) * 864e5).getUTCDay() && !(sp.from && t < sp.from)) return true;
+    if (spDow(sp, new Date(dayNum(t) * 864e5).getUTCDay()) && !(sp.from && t < sp.from)) return true;
     var E = (window.MW_EINSTEIN || {})[g.id];
     return !!(E && E.indexOf(t) >= 0);
   }
@@ -1821,7 +1828,7 @@
       return "<" + tag + ' class="card' + (g.live ? "" : " soon") + (med ? " medonly" : "") + (g.featured ? " feature" : "") + (st && st.done ? " done" : "") + '" data-g="' + g.id + '" style="--accent:' + accentOf(g) + '"' + (g.live ? ' href="' + g.path + '"' : "") + ">" +
         '<div class="band' + (BAND2 && window.MW_MASCOTS && MW_MASCOTS[g.id] ? " band2" : "") + '">' + (BAND2 && window.MW_MASCOTS && MW_MASCOTS[g.id] ? (g.icon ? '<span class="b2i">' + g.icon + "</span>" : "") + mascImg(g.id, "", 64, "band-masc") : st && st.done && window.MW_MASCOTS && MW_MASCOTS[g.id] ? mascImg(g.id, "", 64, "band-masc") : g.icon) + (st && st.done ? '<span class="tick" aria-label="Done today">\u2713</span>' : "") + "</div>" +
         '<div class="cbody">' +
-        '<h2 class="name">' + g.name + "</h2>" + (med ? '<span class="mw-medtag">\ud83e\ude7a Medical only</span>' : g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie</span>' : "") + (!g.weekly && !g.dailyLine && diffFor(g, today, dow) === "Einstein" && g.live ? '<span class="pill ein einc">' + EIN + " Einstein day</span>" : "") + (g.kind ? '<p class="kind">' + g.kind + "</p>" : "") + (g.weekly ? '<span class="pillrow">' + (g.relday && g.relday.indexOf("&") > 0 ? "" : '<span class="pill wk">Weekly</span>') + (g.relday ? '<span class="pill wk day">' + g.relday + "</span>" : "") + "</span>" : "") + (g.special && g.live && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill wk sup">' + g.special.short + "</span>" : "") + '<p class="tag">' + g.tagline + "</p>" +
+        '<h2 class="name">' + g.name + "</h2>" + (med ? '<span class="mw-medtag">\ud83e\ude7a Medical only</span>' : g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie</span>' : "") + (!g.weekly && !g.dailyLine && diffFor(g, today, dow) === "Einstein" && g.live ? '<span class="pill ein einc">' + EIN + " Einstein day</span>" : "") + (g.kind ? '<p class="kind">' + g.kind + "</p>" : "") + (g.weekly ? '<span class="pillrow">' + (g.relday && g.relday.indexOf("&") > 0 ? "" : '<span class="pill wk">Weekly</span>') + (g.relday ? '<span class="pill wk day">' + g.relday + "</span>" : "") + "</span>" : "") + (g.special && g.live && spDow(g.special, dow) && !(g.special.from && today < g.special.from) ? '<span class="pill wk sup">' + g.special.short + "</span>" : "") + '<p class="tag">' + g.tagline + "</p>" +
         '<div class="cfoot"><span class="play">' + btn + '</span><span class="status">' + status + "</span></div>" + "</div></" + tag + ">";
     }
     // Start here: today's 3 (MW_START in games.js), topped up from MW_ORDER if one is missing in this mode.
@@ -1994,7 +2001,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // Compact game tiles (new home layout): mascot, name, short kind, small tag. Today's 3 are skipped.
     function shortDay(r) { return r.split(/\s*[&,]\s*/).map(function (x) { return x.slice(0, 3); }).join(" + "); }
     function tile(g, chip) {
-      var st = g.live ? readStats(g) : null, dn = st && st.done, sp = g.special && g.live && g.special.dow === dow && !(g.special.from && today < g.special.from);
+      var st = g.live ? readStats(g) : null, dn = st && st.done, sp = g.special && g.live && spDow(g.special, dow) && !(g.special.from && today < g.special.from);
       var off = !!(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); // weekly game, not its day
       var tag = sp ? g.special.short : g.weekly ? (g.relday ? shortDay(g.relday) : "Weekly") : g.live && !g.dailyLine && diffFor(g, today, dow) === "Einstein" ? EIN : !g.live ? "Soon" : "";
       var t = g.live ? "a" : "div";
@@ -2531,13 +2538,13 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       // 4 Dec 2026: no how-to pop-up on first visit (13 in a row was too many). One line of rules under the title instead; full rules behind the ? icon.
       if (g.help && !medOnly && !box.querySelector(".mw-rule1")) { var r1 = document.createElement("p"); r1.className = "mw-rule1"; // 21 Dec 2026 (owner): on a special day (Super Comorbix, say) the one-line rule still described the
       // ordinary game, so a 5x5 grid was introduced as "four groups of four". Same override the tagline uses.
-      var h1 = g.special && g.special.help1 && g.special.dow === dow && !(g.special.from && today < g.special.from) ? g.special.help1 : g.help[0];
+      var h1 = g.special && g.special.help1 && spDow(g.special, dow) && !(g.special.from && today < g.special.from) ? g.special.help1 : g.help[0];
       r1.innerHTML = "\ud83d\udca1 " + String(h1).replace(/<[^>]+>/g, "") + ' <button type="button" class="mw-rule1-more">How to play</button>'; var gt0 = box.querySelector(".gtitle") || box.querySelector("h1"); if (gt0 && gt0.tagName === "H1" && gt0.nextElementSibling && gt0.nextElementSibling.tagName === "P") gt0 = gt0.nextElementSibling; if (gt0) gt0.parentNode.insertBefore(r1, gt0.nextSibling); else box.insertBefore(r1, box.firstChild); r1.querySelector("button").onclick = function () { var hb = document.querySelector('[data-a="help"]'); if (hb) hb.click(); }; set("mw-seen-" + g.id, 1); }
     }
     if (g.id !== "dx" && box && !box.querySelector(".gtitle") && !box.hasAttribute("data-notitle")) {
       var gt = document.createElement("header"); gt.className = "gtitle";
       gt.style.setProperty("--ga", g.accent); gt.style.setProperty("--gad", g.accentDark);
-      var spT = g.special && g.special.tagline && g.special.dow === dow && !(g.special.from && today < g.special.from) ? g.special.tagline : g.tagline;
+      var spT = g.special && g.special.tagline && spDow(g.special, dow) && !(g.special.from && today < g.special.from) ? g.special.tagline : g.tagline;
       // One line under the title, not two. The tagline and the rules line said the same thing on nine games
       // ("Find the hidden theme words" over "Find the theme words"), so where a rules line is coming, the
       // tagline is left to the splash and the home card. 10 Dec 2026 (owner).
@@ -2573,7 +2580,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     sp.style.setProperty("--accent", accentOf(g));
     var archNote = LABS_PAGES.some(function (x) { return x[0] === g.id; }) ? '<p class="mw-archived">\ud83e\uddea <b>Labs.</b> Not part of the daily run, and it won\u2019t touch your streak. <a href="/labs/">More Labs games \u203a</a> <a href="/">Today\u2019s games \u203a</a></p>' : g.archived ? '<p class="mw-archived">\ud83d\udce6 <b>Archived game.</b> No new puzzles, but past ones still work. <a href="/">Today\u2019s games \u203a</a></p>' : "";
     var einToday = (!g.weekly && !g.dailyLine || (((g.nmode ? window.MW_EINSTEIN_N : window.MW_EINSTEIN) || {})[g.id] || []).indexOf(today) >= 0) && diffFor(g, today, dow) === "Einstein";
-    sp.innerHTML = '<div class="splash-in">' + archNote + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && g.special.dow === dow && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + gIcon(g, 44) + "</div><h2 class=\"sp-title\">" + g.name + "</h2><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
+    sp.innerHTML = '<div class="splash-in">' + archNote + medNote + (g.nmode ? '<span class="mw-npill">\ud83d\ude42 Normie mode</span>' : "") + (g.special && spDow(g.special, dow) && !(g.special.from && today < g.special.from) ? '<span class="pill sup">' + g.special.label + "</span>" : "") + (einToday ? '<span class="pill ein">' + EIN + " Einstein day</span>" : "") + '<div class="tile' + (einToday ? " ein" : "") + '">' + gIcon(g, 44) + "</div><h2 class=\"sp-title\">" + g.name + "</h2><p>" + g.tagline + "</p>" + spPrev(g.id) + (g.quip ? '<p class="meta">' + g.quip + "</p>" : "") +
       '<button class="big" type="button" id="mw-play">' + (st && st.done ? "Review" : "Play") + "</button>" +
       '<div class="meta"><b>' + nice(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + "</b><br>" + (g.dailyLine ? g.dailyLine : g.weekly ? (g.weeklyLine || "A new quiz every Monday. Ten questions, one theme.") : "Today: " + diffFor(g, today, dow) + ". " + DIFFQ[diffFor(g, today, dow)]) +
       (st && st.s.streak ? '<span class="sp-streak">Streak &#128293; ' + st.s.streak + "</span>" : "") + "</div><p class=\"mw-live\" hidden></p></div>" + spMore(g);

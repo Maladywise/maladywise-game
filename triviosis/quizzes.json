@@ -7560,6 +7560,106 @@
      "Childhood leukaemia"
     ],
     "e": "Its bone-seeking trick is finally put to good use. A century on, radium turned out to be useful after all."
+   },
+   {
+    "q": "Radium won the Curies a share of the 1903 Nobel Prize in which field, alongside Henri Becquerel?",
+    "a": "Physics",
+    "w": [
+     "Chemistry",
+     "Medicine",
+     "Peace"
+    ],
+    "e": "Marie was nearly left off the nomination entirely. Pierre objected, loudly, and she became the first woman to win a Nobel."
+   },
+   {
+    "q": "The old unit of radioactivity named after the Curies was defined by the activity of one gram of which isotope?",
+    "a": "Radium-226",
+    "w": [
+     "Uranium-238",
+     "Polonium-210",
+     "Caesium-137"
+    ],
+    "e": "The curie. Retired in favour of the becquerel, which is a far less glamorous number."
+   },
+   {
+    "q": "Marie Curie’s laboratory notebooks are still too radioactive to handle freely. Where are they kept?",
+    "a": "In lead-lined boxes at France’s national library",
+    "w": [
+     "Sealed in a vault at CERN",
+     "Buried at the Sorbonne",
+     "In a bunker outside Warsaw"
+    ],
+    "e": "Readers sign a waiver first. Her cookbook is contaminated too, which rather spoils the recipes."
+   },
+   {
+    "q": "The jaw destruction seen in the dial painters became known as?",
+    "a": "Radium jaw",
+    "w": [
+     "Phossy jaw",
+     "Chalk jaw",
+     "Dial necrosis"
+    ],
+    "e": "Phossy jaw was the matchgirls, from phosphorus. Different industry, same pattern: cheap labour, expensive bones."
+   },
+   {
+    "q": "During the First World War Marie Curie ran mobile radiography units at the front, nicknamed?",
+    "a": "Petites Curies",
+    "w": [
+     "Rayons Marie",
+     "Les Lumières",
+     "Curie Wagons"
+    ],
+    "e": "She learnt to drive and trained the operators herself. Roughly a million soldiers were X-rayed."
+   },
+   {
+    "q": "Radon, the gas radium decays into, is the second leading cause of which cancer?",
+    "a": "Lung cancer",
+    "w": [
+     "Bone sarcoma",
+     "Thyroid cancer",
+     "Leukaemia"
+    ],
+    "e": "First is smoking, by a distance. Radon is the reason basements get tested."
+   },
+   {
+    "q": "Radium-226 has a half-life of roughly?",
+    "a": "1,600 years",
+    "w": [
+     "16 years",
+     "160 years",
+     "16,000 years"
+    ],
+    "e": "Which is why the Radium Girls’ graves still register on a Geiger counter."
+   },
+   {
+    "q": "Radium needles once delivered brachytherapy. Which isotope is the workhorse of modern high-dose-rate brachytherapy?",
+    "a": "Iridium-192",
+    "w": [
+     "Cobalt-60",
+     "Caesium-137",
+     "Strontium-90"
+    ],
+    "e": "Same idea, better shielding, and nobody carries it in a waistcoat pocket."
+   },
+   {
+    "q": "Ève Curie, Marie’s younger daughter, took a different path from the family laboratory. What did she do?",
+    "a": "Wrote her mother’s biography and worked as a war correspondent",
+    "w": [
+     "Discovered francium",
+     "Ran the Radium Institute",
+     "Chaired the IAEA"
+    ],
+    "e": "She later represented UNICEF when it won the 1965 Nobel Peace Prize. The only Curie who never won one herself, she joked."
+   },
+   {
+    "q": "The Radium Girls’ litigation is credited with establishing which principle?",
+    "a": "That workers can sue employers for occupational disease",
+    "w": [
+     "That radiation has no safe dose",
+     "That factories must be ventilated",
+     "That compensation is capped by statute"
+    ],
+    "e": "Their case helped build industrial safety law. Several testified while too ill to raise their arms to be sworn in."
    }
   ]
  },
@@ -7668,6 +7768,106 @@
      "Fisher and Pearson"
     ],
     "e": "Susceptible, infected, recovered. A surprisingly simple set of equations that still gets a workout."
+   },
+   {
+    "q": "John Snow’s less famous 1854 work compared cholera deaths between households supplied by which two water companies?",
+    "a": "Southwark and Vauxhall, and Lambeth",
+    "w": [
+     "Chelsea and Grand Junction",
+     "New River and East London",
+     "Kent and West Middlesex"
+    ],
+    "e": "Lambeth had moved its intake upstream of the sewage. A natural experiment delivered by corporate accident."
+   },
+   {
+    "q": "The effective reproduction number Rt differs from R0 because it accounts for?",
+    "a": "Immunity and control measures already in the population",
+    "w": [
+     "The incubation period",
+     "The case fatality rate",
+     "Reporting delays"
+    ],
+    "e": "R0 is the virus in a vacuum. Rt is the virus in the world you actually live in."
+   },
+   {
+    "q": "In outbreak investigation, the index case is best defined as?",
+    "a": "The first case brought to attention",
+    "w": [
+     "The first person infected",
+     "The most infectious case",
+     "The first laboratory-confirmed case"
+    ],
+    "e": "The primary case is the first infected. They are often not the same person, and conflating them has started more than one witch hunt."
+   },
+   {
+    "q": "Mary Mallon, a healthy carrier who infected dozens with typhoid, worked as a?",
+    "a": "Cook",
+    "w": [
+     "Laundress",
+     "Nurse",
+     "Dairymaid"
+    ],
+    "e": "Her peach ice cream was reportedly excellent. She spent 26 years in isolation, never accepting she was a carrier."
+   },
+   {
+    "q": "The 1918 influenza pandemic had an unusual W-shaped mortality curve because of high death rates in?",
+    "a": "Young adults",
+    "w": [
+     "Newborns",
+     "People over 80",
+     "Pregnant women only"
+    ],
+    "e": "Most infections kill the very young and very old. This one took healthy 25-year-olds, and nobody has fully settled why."
+   },
+   {
+    "q": "Semmelweis cut puerperal fever deaths on his ward by introducing what?",
+    "a": "Handwashing in chlorinated lime",
+    "w": [
+     "Boiling instruments",
+     "Isolating febrile mothers",
+     "Opening the windows"
+    ],
+    "e": "His colleagues took it as an accusation, which it was. He died in an asylum; Lister read him properly twenty years later."
+   },
+   {
+    "q": "Legionnaires’ disease got its name from a 1976 outbreak at a convention in which city?",
+    "a": "Philadelphia",
+    "w": [
+     "Chicago",
+     "Boston",
+     "Detroit"
+    ],
+    "e": "Thirty-four people died before the organism was found in the hotel’s cooling tower. Cooling towers have been under suspicion ever since."
+   },
+   {
+    "q": "The 1998 Nipah virus outbreak in Malaysia spread to people mainly through which animal?",
+    "a": "Pigs",
+    "w": [
+     "Horses",
+     "Dogs",
+     "Rats"
+    ],
+    "e": "Fruit bats dropped part-eaten fruit into piggeries. Over a million pigs were culled."
+   },
+   {
+    "q": "The herd immunity threshold for a directly transmitted infection is usually approximated as?",
+    "a": "1 minus 1 divided by R0",
+    "w": [
+     "R0 divided by 2",
+     "1 minus R0",
+     "The square root of R0"
+    ],
+    "e": "At R0 of 15, measles needs about 93% immune. That is why measles is always the first to come back."
+   },
+   {
+    "q": "Wild poliovirus type 1 remains endemic in how many countries?",
+    "a": "Two",
+    "w": [
+     "Five",
+     "Nine",
+     "Fourteen"
+    ],
+    "e": "Afghanistan and Pakistan. The last mile of eradication has taken longer than the first ten thousand."
    }
   ]
  },
