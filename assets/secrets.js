@@ -121,7 +121,7 @@ window.MW_secrets = function (checkBadges, esc2, get, set, mwFullNear, root, syd
       codeyellow: function () { pageFx("mw-flicker", 3200); pill("🟡 Code Yellow: internal emergency. The coffee machine is down.", 4200); },
       codegrey: function () { breathe(); pill("🩶 Code Grey: everybody take a breath. Nobody needs to shout.", 4800); },
       // the mascots (5 letters, all valid Wordemic guesses)
-      zebra: function () { walker(M("zebritis"), { size: 96, hop: 12, ms: 5600 }); pill("🦓 Ziggy marches through. Hoofbeats? Think horses… unless it’s Ziggy.", 4200); },
+      zebra: function () { walker(M("zebritis"), { size: 96, hop: 12, ms: 5600 }); }, // 24 Dec 2026 (owner): no caption, the zebra just walks
       march: function () { parade(); },
       snake: function () { walker(M("linkase"), { size: 90, hop: 0, wave: 16, steps: 30, ms: 6200 }); pill("🐍 Cadi slithers past. Asclepius would be proud.", 3600); },
       polly: function () { walker(M("triviosis"), { size: 80, top: 90, hop: 18, wave: 26, steps: 24, ms: 4200 }); pill("🦜 Echo wants a cracker. And a quiz.", 3200); },
@@ -181,7 +181,15 @@ window.MW_secrets = function (checkBadges, esc2, get, set, mwFullNear, root, syd
     };
     var CODE_KEYS = Object.keys(CODES).sort(function (a, b) { return b.length - a.length; });
     window.MW_CODE_COUNT = CODE_KEYS.length;
+    // 24 Dec 2026 (owner): a code could fire twice and send two zebras across the screen. There are
+    // three ways a code can be entered (typing, a game keyboard, submitting it as an answer) and a
+    // repeated Enter on a phone keyboard is enough to run one of them twice, so the guard goes here,
+    // where all three meet, rather than in any one path. The same code inside two seconds is ignored.
+    var lastCode = { id: "", at: 0 };
     function runCode(code) {
+      var now = Date.now();
+      if (code === lastCode.id && now - lastCode.at < 2000) return;
+      lastCode = { id: code, at: now };
       var f = get("mw-codes", []) || []; if (f.indexOf(code) < 0) { f.push(code); set("mw-codes", f); }
       if (code === "codeblue") flag("code");
       try { CODES[code](); } catch (e) {}
