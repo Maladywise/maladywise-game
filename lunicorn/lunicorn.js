@@ -50,11 +50,24 @@
   }
   var tick = null;
   function stopTick() { if (tick) { clearInterval(tick); tick = null; } }
+  function align() {
+    var g = $("lu-game"); if (!g || g.hidden) return;
+    var bar = document.querySelector("header.bar");
+    var off = (bar && getComputedStyle(bar).position === "sticky" ? bar.getBoundingClientRect().height : 0) + 8;
+    var go = function () { window.scrollTo(0, Math.max(0, g.getBoundingClientRect().top + window.pageYOffset - off)); };
+    if (window.requestAnimationFrame) requestAnimationFrame(go); else go();
+  }
   function card() {
-    stopTick(); window.scrollTo(0, Math.max(0, $("lu-q").getBoundingClientRect().top + window.pageYOffset - 90));
+    stopTick();
     var c = SET[idx], opts = G.shuffle([c[2]].concat(c[3]));
     $("lu-n").textContent = (idx + 1) + "/" + SET.length;
     $("lu-q").innerHTML = '<div class="lu-top"><span class="lu-chip" style="background:' + c[0] + '"></span><p class="mg-case">' + G.esc(c[1]) + '</p></div><p class="mg-q">What’s behind it?</p><div class="mg-opts">' + opts.map(function (o) { return '<button type="button">' + G.esc(o) + "</button>"; }).join("") + '</div><div id="lu-why"></div>';
+    // 24 Dec 2026 (owner): the question used to creep down the page. The scroll ran at the TOP of
+    // card(), measuring the previous card while it was still on screen and still carrying its
+    // explanation, then the shorter new card shrank the page and the browser clamped the scroll back
+    // up. Align AFTER the new card is in the DOM, and align to the panel's title bar rather than the
+    // question, so "Lunicorn / Colours of medicine" and the score stay in view.
+    align();
     var bs = $("lu-q").querySelectorAll(".mg-opts button");
     Array.prototype.forEach.call(bs, function (b) {
       b.onclick = function () {
