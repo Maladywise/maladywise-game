@@ -1297,15 +1297,15 @@
   "difficulty": "Hard",
   "groups": [
    {
-    "label": "Mildly toxic festive plants",
+    "label": "Christmas pudding spices",
     "level": 1,
     "words": [
-     "HOLLY",
-     "MISTLETOE",
-     "IVY",
-     "POINSETTIA"
+     "NUTMEG",
+     "CLOVE",
+     "CINNAMON",
+     "GINGER"
     ],
-    "info": "Mostly cause tummy upset. Poinsettia's danger is overrated."
+    "info": "Clove’s eugenol is used in dentistry, ginger has trials in nausea, and a lot of nutmeg is toxic."
    },
    {
     "label": "Nursing pioneers",
@@ -1319,15 +1319,15 @@
     "info": "Clara Barton (US Red Cross), Florence Nightingale, Mary Seacole, Edith Cavell."
    },
    {
-    "label": "Christmas pudding spices",
+    "label": "Structural proteins of SARS-CoV-2",
     "level": 3,
     "words": [
-     "NUTMEG",
-     "CLOVE",
-     "CINNAMON",
-     "GINGER"
+     "SPIKE",
+     "ENVELOPE",
+     "MEMBRANE",
+     "NUCLEOCAPSID"
     ],
-    "info": "Clove’s eugenol is used in dentistry, ginger has trials in nausea, and a lot of nutmeg is toxic."
+    "info": "Spike grips the ACE2 receptor and is what most COVID vaccines target. Nucleocapsid packages the RNA and is what most rapid antigen tests detect."
    },
    {
     "label": "Christmas tree ___",

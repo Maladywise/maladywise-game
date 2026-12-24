@@ -7351,7 +7351,7 @@
   "date": "2026-12-25",
   "number": 69,
   "difficulty": "Hard",
-  "theme": "Nurses, and a medical Christmas",
+  "theme": "Summer COVID, nurses and a medical Christmas",
   "questions": [
    {
     "q": "Clara Barton was born on Christmas Day in 1821. After the American Civil War, she ran an office in Washington to find?",
@@ -7364,14 +7364,14 @@
     "e": "It received more than 63,000 inquiries and helped trace over 20,000 men. She went on to found the American Red Cross in 1881."
    },
    {
-    "q": "The Red Cross itself grew out of Henry Dunant’s horror at the aftermath of which 1859 battle?",
-    "a": "Solferino",
+    "q": "PJ.2.1, the omicron descendant behind Australia’s December 2026 COVID rise, is classed by the WHO as a?",
+    "a": "Variant under monitoring",
     "w": [
-     "Waterloo",
-     "Sevastopol",
-     "Gettysburg"
+     "Variant of concern",
+     "Variant of interest",
+     "Variant of high consequence"
     ],
-    "e": "His book led to the Geneva Convention. He then shared the first Nobel Peace Prize in 1901."
+    "e": "The lowest of the WHO’s three tiers, with public health risk rated low. Australian experts say it spreads a little more easily but is no more severe, and vaccines still work against it."
    },
    {
     "q": "In England in the winter of 2024–25, emergency department attendances fell by 25% on Christmas Day. Which group didn’t fall?",
@@ -7394,44 +7394,44 @@
     "e": "Wilson disease gets a ‘sunflower’ cataract and galactosaemia an ‘oil droplet’. Whoever names cataracts is having a lovely time."
    },
    {
-    "q": "Which festive plant has a fearsome reputation, but in reality usually causes only mild stomach upset?",
-    "a": "Poinsettia",
+    "q": "Molnupiravir works against SARS-CoV-2 by?",
+    "a": "Seeding copying errors into the viral RNA",
     "w": [
-     "Yew",
-     "Mistletoe",
-     "Holly"
+     "Stopping the viral RNA chain from growing",
+     "Blocking the main viral protease",
+     "Stopping the virus from leaving the cell"
     ],
-    "e": "Keep kids away from holly and mistletoe berries. The poinsettia, however, has been slandered for a century."
+    "e": "Its active form, N-hydroxycytidine, is taken up by the viral polymerase and pairs with two bases, so errors pile up until the virus can’t copy itself. This is called lethal mutagenesis."
    },
    {
-    "q": "Mary Breckinridge founded the Frontier Nursing Service in 1925, sending nurse-midwives through rural Kentucky on?",
-    "a": "Horseback",
+    "q": "In the RECOVERY trial, dexamethasone cut 28-day deaths most in which COVID-19 inpatients?",
+    "a": "Those on invasive ventilation",
     "w": [
-     "Bicycles",
-     "Riverboats",
-     "Early motorcars"
+     "Those on supplemental oxygen alone",
+     "Those needing no oxygen at all",
+     "Those on high-flow nasal oxygen"
     ],
-    "e": "Maternal deaths among their patients fell far below the national rate. Not bad for a service that ran on oats."
+    "e": "Deaths fell from 41.4% to 29.3% on a ventilator, and from 26.2% to 23.3% on oxygen alone. Without oxygen there was no benefit, and possibly harm (NEJM 2021)."
    },
    {
-    "q": "The word ‘midwife’ comes from Old English meaning?",
-    "a": "With woman",
+    "q": "Cochrane’s 2022 review found that in people WITHOUT symptoms, rapid antigen tests pick up about what share of COVID-19 infections?",
+    "a": "About half",
     "w": [
-     "Middle of life",
-     "Wise woman",
-     "Helper of wives"
+     "About a quarter",
+     "About three quarters",
+     "About nine in ten"
     ],
-    "e": "‘Mid’ meant with. A job description that’s stayed good for a thousand years."
+    "e": "Pooled sensitivity was 55% in people without symptoms, higher in people with symptoms. Specificity was 99.5%, so a positive is usually real and a negative is not the final word."
    },
    {
-    "q": "After being told by the War Office to ‘go home and sit still’, Scottish doctor Elsie Inglis set up which World War I organisation?",
-    "a": "The Scottish Women’s Hospitals",
+    "q": "In most cases of Ewing sarcoma, the EWSR1 gene is fused with which gene?",
+    "a": "FLI1",
     "w": [
-     "The Women’s Royal Air Force",
-     "The Voluntary Aid Detachment",
-     "The Royal Army Nursing Corps"
+     "PAX3",
+     "SS18",
+     "MYCN"
     ],
-    "e": "Its all-female teams served in France, Serbia and Russia. The War Office has rarely looked so silly."
+    "e": "PAX3 fusions belong to alveolar rhabdomyosarcoma and SS18 to synovial sarcoma. In December 2026 California reported five cases in young people in one Orange County area, about 7.5 times the expected number, with no cause found."
    },
    {
     "q": "In 1879, Mary Eliza Mahoney became the first African American to?",

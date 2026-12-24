@@ -2865,6 +2865,38 @@
     "wordemic-long"
    ],
    "note": "trends-google.json fetched fresh 2026-12-23T08:45Z via workflow dispatch. Skipped: MERS (main theme 22 Dec), norovirus (23 Dec), Ebola (sensitive, ongoing), celebrity and named-person terms, 'singer quits gig over vaping' (gossip), ianalumab for Sjögren's (not needed). Comorbix 26 Dec already has SALMONELLA in 'Bugs that love leftovers'; different label and words."
+  },
+  {
+   "date": "2026-12-25",
+   "main_theme": "Australia's summer COVID-19 rise (AU Health 'australia summer covid 19 wave' 20,000+, active; related 'pj.2.1 covid variant australia'; ABC 24 Dec 2026: Respiratory Surveillance Report cases up 51.3% Oct to Nov, NSW ~2,000 cases in week to 19 Dec; WHO variant under monitoring, low risk). Clara Barton's birthday (priority 4) stays a nod via the monthly build's Red Cross Zebritis, nursing Comorbix, Panelysis, Anatomegaly and kept Triviosis questions.",
+   "source": "trend",
+   "terms_used": [
+    "PJ.2.1 / WHO variant under monitoring (ABC 24 Dec 2026): Triviosis Q2",
+    "molnupiravir lethal mutagenesis (Kabinger, NSMB 2021): Triviosis Q5",
+    "RECOVERY dexamethasone by respiratory support (NEJM 2021): Triviosis Q6",
+    "rapid antigen test sensitivity 55% without symptoms (Cochrane CD013705.pub3): Triviosis Q7",
+    "California Ewing sarcoma cluster (US Health; CDPH assessment 17 Dec 2026, 5 cases, SIR 7.45): Triviosis Q8 EWSR1-FLI1",
+    "Triviosis theme 'Summer COVID, nurses and a medical Christmas' replaces 'Nurses, and a medical Christmas' (removed Solferino, poinsettia (clashed with the scheduled 9am MCQ and Comorbix), Breckinridge, 'midwife' etymology, Elsie Inglis)",
+    "WHO Greek-letter variant labels (WHO weekly epi update 8 Jun 2021): Zebritis 'Name a Greek letter the WHO has given to a SARS-CoV-2 variant' (Theta unicorn) replaces single clotting factor deficiencies (its Christmas disease note gave away Panelysis haemophilia B)",
+    "SARS-CoV-2 structural proteins: Comorbix group (SPIKE ENVELOPE MEMBRANE NUCLEOCAPSID) replaces 'Mildly toxic festive plants' (clashed with the 9am MCQ)",
+    "antivirals within 5 days: Wordemic Long ANTIVIRAL replaces OESOPHAGUS (moved to reserve.json)",
+    "Gridectomy EVENT clue: 'Super-spreader ___'",
+    "9am MCQ: already scheduled (Christmas plants), left as is"
+   ],
+   "niche_terms": [
+    "PJ.2.1 variant under monitoring",
+    "SARS-CoV-2 nucleocapsid protein (RAT target)",
+    "Ladera Ranch Ewing sarcoma cluster / EWSR1-FLI1",
+    "Theta (P.3) and other retired WHO variant labels"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic-long",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-24T08:45Z via workflow dispatch. Sensitive: Ewing sarcoma cluster stated as fact only (no cause found), no blame. Skipped: MERS (22 Dec), salmonella (24 Dec), dementia jab (used 22 and 24 Dec), Bundibugyo Ebola and Nipah in Telangana (ongoing deaths), named people and celebrity terms. Not fixed: Dxtective 25 Dec (holiday heart) repeats the topic of the 24 Dec 9am MCQ."
   }
  ],
  "suggested_days": [
