@@ -2025,3 +2025,30 @@ html.medp-on .medp .medp-cols ul.skip.evl>li::before{display:none!important} /* 
 .ddfig svg>text:not([style*="--bg"]){paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
 figure.ddfig figcaption{margin-top:10px}
 @media print{main.doc figure.ddfig figcaption{font-size:10px;line-height:1.35;margin-top:4px;color:#333}}
+
+/* 24 Dec 2026 (owner): home page sections for the rest of the site -- quizzes, look-up and the
+   doctors' shelf -- plus the one-line Arcade and Labs rows that replaced their tile grids. */
+.hm-sec{margin-top:26px}
+.hm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.hm-c{display:block;background:var(--card,#fff);border:1px solid var(--line,#EADFF0);border-radius:12px;padding:12px;text-decoration:none}
+.hm-c b{display:block;font-size:14px;color:var(--ink)}
+.hm-c span{font-size:12px;color:var(--mute,#6B5A93)}
+.hm-c:hover{border-color:var(--accent,#4A3480)}
+.hm-all{display:inline-block;margin-top:9px;font-size:13px;font-weight:600}
+.hm-find{display:flex;align-items:center;gap:9px;width:100%;box-sizing:border-box;border:1px solid var(--line,#D9CEEA);background:var(--card,#fff);border-radius:999px;padding:12px 16px;font:inherit;font-size:14px;color:var(--mute,#6B5A93);cursor:pointer;text-align:left}
+.hm-find:hover{border-color:var(--accent,#4A3480)}
+.hm-find svg{width:17px;height:17px;flex:0 0 auto}
+.hm-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.hm-n{display:block;background:var(--soft,#F1ECF8);border-radius:12px;padding:12px 8px;text-align:center;text-decoration:none}
+.hm-n b{display:block;font-family:Lora,Georgia,serif;font-size:19px;color:var(--accent,#4A3480)}
+.hm-n span{font-size:11.5px;color:var(--ink)}
+.hm-rows{display:flex;flex-direction:column;gap:8px}
+.hm-r{display:flex;align-items:center;gap:11px;background:var(--card,#fff);border:1px solid var(--line,#EADFF0);border-radius:12px;padding:12px 14px;text-decoration:none;min-height:44px;box-sizing:border-box}
+.hm-r:hover{border-color:var(--accent,#4A3480)}
+.hm-r b{display:block;font-size:14px;color:var(--ink)}
+.hm-r small{display:block;font-size:12px;color:var(--mute,#6B5A93)}
+.hm-r-hi{background:var(--soft,#F1ECF8);border-color:transparent}
+.hm-slim{display:block;background:var(--card,#fff);border:1px solid var(--line,#EADFF0);border-radius:12px;padding:12px 14px;margin-top:9px;font-size:13.5px;text-decoration:none;color:var(--mute,#6B5A93);min-height:44px;box-sizing:border-box}
+.hm-slim b{color:var(--ink)}
+.hm-slim:hover{border-color:var(--accent,#4A3480)}
+@media (min-width:700px){.hm-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hm-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}

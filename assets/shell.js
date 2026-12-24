@@ -2157,6 +2157,57 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       ["stackulus", "Stackulus", "stackulus", "/stackulus/", "#4A3480", "#B9A6E8", "Block stacker"]
     ];
     // 22 Dec 2026 (owner): Crosswords, its own section with its own play button, above Arcade.
+    // 24 Dec 2026 (owner): the home page now shows the whole site, not only the games.
+    // Before this it held puzzles, arcade, Labs, GP School and the newsletter, and nothing else:
+    // 454 fact sheets, 129 medicines, 94 quizzes, 62 signs, 24 printables and 23 deep dives were
+    // reachable only through the menu. Labs alone took 738px of a 3,545px page for games getting
+    // under 8 opens a day, so Arcade and Labs are now one line each and the space goes to the
+    // sections below. Counts come from window.MW_COUNTS (_scripts/counts.py) so they cannot rot.
+    function cnt(k) { var c = window.MW_COUNTS || {}; return c[k] || 0; }
+    function cards(list) {
+      return '<div class="hm-grid">' + list.map(function (x) {
+        return '<a class="hm-c" href="' + x[0] + '"><b>' + x[1] + '</b><span>' + x[2] + "</span></a>";
+      }).join("") + "</div>";
+    }
+    function quizRow() {
+      if (NORMIE) return "";
+      var n = cnt("quizzes");
+      return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2>Test what you actually know</h2><span>' +
+        (n ? n + " quizzes" : "Quizzes") + ', untimed, with every answer explained.</span></div>' +
+        cards([["/ecg-quiz/", "ECG quiz", "Rhythms and blocks"],
+               ["/anatomy-quiz/", "Anatomy", "By region"],
+               ["/x-ray-quiz/", "X-ray quiz", "Spot the finding"],
+               ["/pharmacology-quiz/", "Pharmacology", "Doses and classes"]]) +
+        '<a class="hm-all" href="/quizzes/">All ' + (n || "the") + " quizzes \u203a</a></section>";
+    }
+    function lookupRow() {
+      if (NORMIE) return "";
+      var num = function (k, href, label) {
+        var v = cnt(k); return v ? '<a class="hm-n" href="' + href + '"><b>' + v + "</b><span>" + label + "</span></a>" : "";
+      };
+      return '<section class="tls hm-sec" id="h-look"><div class="t3-head"><h2>Look it up</h2>' +
+        "<span>Plain English, no jargon, free to print.</span></div>" +
+        '<button type="button" class="hm-find" id="hm-find">' + I.search + "<span>Search a condition or medicine</span></button>" +
+        '<div class="hm-nums">' + num("conditions", "/conditions/", "Conditions") +
+        num("medicines", "/medicines/", "Medicines") + num("bloodtests", "/blood-tests/", "Blood tests") + "</div></section>";
+    }
+    function doctorsRow() {
+      if (NORMIE) return "";
+      var rows = [["/deep-dives/", "Deep dives", cnt("deepdives") + " topics, twice a week"],
+                  ["/tools/", "Calculators", cnt("tools") + " tools \u00b7 iron, eGFR, CHA\u2082DS\u2082-VASc"],
+                  ["/printables/", "Printables", cnt("printables") + " one-page handouts and criteria"],
+                  ["/signs/", "Clinical signs", cnt("signs") + " eponyms, drawn and explained"]];
+      return '<section class="tls hm-sec" id="h-doc"><div class="t3-head"><h2>For doctors and students</h2>' +
+        "<span>Evidence, tools and handouts you can use in a consult.</span></div><div class=\"hm-rows\">" +
+        rows.map(function (x) {
+          return '<a class="hm-r" href="' + x[0] + '"><span><b>' + x[1] + "</b><small>" + x[2] + "</small></span></a>";
+        }).join("") +
+        '<a class="hm-r hm-r-hi" href="/gp-school/"><img src="/assets/mascots/gpschool.svg" alt="" width="34" height="34" loading="lazy"><span><b>GP School</b><small>Free, game-style GP training</small></span></a>' +
+        "</div></section>";
+    }
+    function slimRow(id, href, title, note) {
+      return '<a class="hm-slim" id="' + id + '" href="' + href + '"><span><b>' + title + "</b> " + note + "</span></a>";
+    }
     function arcadeTiles() {
       var dk = root.getAttribute("data-theme") === "dark";
       return '<section class="tls" id="g-arcade"><div class="t3-head"><h2>Arcade</h2><span>Bonus games. Play all day.</span></div><div class="tl-grid">' +
@@ -2318,8 +2369,12 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function draw() {
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() +
-        tiles([]) + progress() + homeBottom() + arcadeTiles() + labsTiles() + gpsBanner() + modeCta() + nlSlim() +
+        tiles([]) + progress() + homeBottom() + quizRow() + lookupRow() + doctorsRow() +
+        slimRow('g-arcade', '/mergeon/', 'Arcade', 'Bonus games. Play all day.') +
+        slimRow('g-labs', '/labs/', 'Labs', 'Experiments, outside the daily run.') + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
+      var fb = document.getElementById("hm-find");
+      if (fb) fb.onclick = function () { try { siteSearch(""); } catch (e) { location.href = "/conditions/"; } };
       if (allg && !NORMIE) {
         main.insertBefore(allg, main.querySelector("footer.site"));
         // phones: the full list repeats the game sections above, so fold it behind one button (still in the page for search engines)

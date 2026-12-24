@@ -600,3 +600,22 @@ one each from Arrhythmix, Anatomegaly, Panelysis, Opacitis, Glimpsis and Comorbi
   written stats in the shell's shape since 8 Dec, so nothing in the game itself changed.
 - Full moon dates come from `MW_FMLIST` in games.js, the same PyEphem list lunicorn.js uses. It runs to
   2035; when it runs out, Lunicorn silently stops appearing.
+
+## Home page: the whole site, not only the games (24 Dec 2026, owner)
+
+Order: today's puzzle hero, the world-day themes, Today's Puzzles, **Test what you actually know**
+(quizzes), **Look it up** (conditions, medicines, blood tests), **For doctors and students**, then
+one-line Arcade and Labs rows, Zebra Mail, footer.
+
+- Before this the page held puzzles, Arcade, Labs, GP School and the newsletter and nothing else:
+  454 fact sheets, 129 medicines, 94 quizzes, 62 signs, 24 printables and 23 deep dives were
+  reachable only from the menu. Labs alone was 738px of a 3,545px page, for games under 8 opens
+  a day. Arcade and Labs are now 46px each; the page is the same length and carries far more.
+- **Never hand-type a count.** `_scripts/counts.py` writes `window.MW_COUNTS` into games.js between
+  the COUNTS markers, and the sections read it. A draft of this page claimed 621 fact sheets
+  because it counted top-level folders, which includes every game, hub and about page: the real
+  figure is 454, taken from the links on /conditions/. Run counts.py in the build pipeline.
+- The "Look it up" box is a button that opens the existing site search (`siteSearch`), not a second
+  search of its own.
+- The world-day block stays directly under the hero. The owner asked for it kept.
+- GP School moved inside "For doctors and students"; `gpsBanner()` is no longer in the page.
