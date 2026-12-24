@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Give every quiz an icon, reusing Mergeon's organs.
+
+24 Dec 2026 (owner): quiz pages and quiz cards were text only. The organ drawings from
+Mergeon already exist and already look like the site, so they are extracted to
+assets/organs/*.svg (eleven of them) and joined by nine more drawn to match: skull, bone,
+muscle, ear, nerve, pill, scan, gut, artery.
+
+Matching is by keyword against the quiz's slug and its heading, longest keyword first, so
+"coronary-arteries" beats "artery" and "x-ray" beats "ray". A quiz that matches nothing
+gets the stethoscope-ish default rather than a wrong organ: an icon that argues with the
+title is worse than a neutral one.
+
+    python3 _scripts/quiz_icons.py          # stamp every quiz page and card
+    python3 _scripts/quiz_icons.py --list   # show what each quiz would get
+"""
+
+import io
+import os
+import re
+import sys
+import glob
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DEFAULT = "scan"
+
+# longest first; first hit wins
+MAP = [
+    ("coronary-arteries", "artery"), ("cranial-nerves", "nerve"), ("dermatomes", "nerve"),
+    ("circle-of-willis", "artery"), ("head-and-neck", "skull"), ("coeliac", "gut"),
+    ("cushings", "pill"), ("adhd", "brain"), ("thyroid", "pill"), ("crohn", "gut"),
+    ("ibs", "gut"), ("reflux", "stomach"), ("gallstone", "gallbladder"), ("stroke", "brain"),
+    ("epilepsy", "brain"), ("parkinson", "brain"), ("depression", "brain"), ("sleep", "lungs"),
+    ("nuclear-medicine", "scan"), ("medical-terminology", "brain"), ("medical-specialty", "scan"),
+    ("atrial-fibrillation", "heart"), ("heart-failure", "heart"), ("blood-pressure", "artery"),
+    ("haemochromatosis", "liver"), ("fatty-liver", "liver"), ("osteoporosis", "bone"),
+    ("osteoarthritis", "bone"), ("kidney-stones", "kidney"), ("multiple-sclerosis", "nerve"),
+    ("type-1-diabetes", "pill"), ("off-label-medicines", "pill"), ("pharmacology", "pill"),
+    ("physiology", "heart"), ("concussion", "brain"), ("dementia", "brain"), ("migraine", "brain"),
+    ("menopause", "pill"), ("first-aid", "blood-drop"), ("ehlers-danlos", "bone"),
+    ("kawasaki", "heart"), ("addisons", "pill"), ("hyperthyroid", "pill"), ("vitamin-d", "bone"),
+    ("low-b12", "blood-drop"), ("anaemia", "blood-drop"), ("low-ferritin", "blood-drop"),
+    ("high-alt", "liver"), ("tropical-medicine", "microbe"), ("pneumonia", "lungs"),
+    ("sepsis", "microbe"), ("copd", "lungs"), ("asthma", "lungs"), ("uti", "bladder"),
+    ("eczema", "microbe"), ("upper-limb", "bone"), ("lower-limb", "bone"),
+    ("x-ray", "scan"), ("ultrasound", "scan"), ("mri", "scan"), ("ct", "scan"), ("ecg", "heart"),
+    ("digestive", "gut"), ("abdomen", "gut"), ("stomach", "stomach"), ("liver", "liver"),
+    ("kidney", "kidney"), ("bladder", "bladder"), ("lungs", "lungs"), ("lung", "lungs"),
+    ("heart", "heart"), ("brain", "brain"), ("skull", "skull"), ("spine", "nerve"),
+    ("nerve", "nerve"), ("muscle", "muscle"), ("bones", "bone"), ("bone", "bone"),
+    ("eye", "eye"), ("ear", "ear"), ("gut", "gut"), ("blood", "blood-drop"),
+    ("artery", "artery"), ("arteries", "artery"), ("infection", "microbe"), ("medicine", "pill"),
+    ("infectious", "microbe"), ("infectious-diseases", "microbe"), ("shingles", "nerve"),
+    ("guillain-barre", "nerve"), ("myasthenia", "muscle"), ("huntingtons", "brain"),
+    ("vertigo", "ear"), ("wilson", "liver"), ("sarcoidosis", "lungs"), ("gout", "bone"),
+    ("rheumatoid", "bone"), ("arthritis", "bone"), ("marfan", "heart"), ("pots", "heart"),
+    ("cholesterol", "artery"), ("potassium", "blood-drop"), ("tsh", "pill"), ("pcos", "pill"),
+    ("diabetes", "pill"), ("dosage", "pill"), ("calculation", "pill"), ("abbreviations", "brain"),
+    ("kidney-function", "kidney"), ("lupus", "microbe"), ("endometriosis", "gut"),
+    ("atypical-presentations", "heart"),
+]
+
+
+def icon_for(slug, title=""):
+    """Whole-word matching. A plain substring test let the two-letter key "ct" match inside
+    practice, function and infectious, which quietly sent the ECG quiz to the scan icon."""
+    flat = re.sub(r"[^a-z0-9]+", " ", (slug + " " + title).lower()).strip()
+    hay = " " + flat + " "
+    for key, ic in MAP:
+        k = re.sub(r"[^a-z0-9]+", " ", key)
+        # short keys must be whole words; longer ones may sit inside a word, so that
+        # "thyroid" still catches hyperthyroidism and hypothyroidism
+        if (" " + k + " ") in hay or (len(k) > 4 and k in flat):
+            return ic
+    return DEFAULT
+
+
+def quiz_pages():
+    out = []
+    for p in sorted(glob.glob(os.path.join(ROOT, "*-quiz", "index.html")) +
+                    glob.glob(os.path.join(ROOT, "anatomy-quiz", "*", "index.html"))):
+        rel = os.path.relpath(p, ROOT)
+        out.append(("/" + os.path.dirname(rel).replace(os.sep, "/") + "/", p))
+    return out
+
+
+def stamp_page(url, path):
+    """Put the icon beside the h1."""
+    s = io.open(path, encoding="utf-8").read()
+    if 'class="qk-hero"' in s:
+        s = re.sub(r'<img class="qk-hero"[^>]*>', "", s)
+    m = re.search(r"<h1>(.*?)</h1>", s, re.S)
+    if not m:
+        return False
+    ic = icon_for(url.strip("/").replace("/", "-"), re.sub(r"<[^>]+>", "", m.group(1)))
+    img = ('<img class="qk-hero" src="/assets/organs/%s.svg" width="56" height="56" alt="" loading="lazy">' % ic)
+    s = s[:m.start()] + img + s[m.start():]
+    io.open(path, "w", encoding="utf-8").write(s)
+    return ic
+
+
+def stamp_cards(path, href_re):
+    """Put a small icon inside each quiz card that has no image yet.
+
+    The check looks at the whole anchor, not just its opening tag: /quizzes/ cards already
+    carry a game mascot, and a first version of this matched only the <a ...> and gave every
+    one of them a second icon."""
+    if not os.path.exists(path):
+        return 0
+    s = io.open(path, encoding="utf-8").read()
+    n = [0]
+
+    def fix(m):
+        whole, href = m.group(0), m.group(1)
+        if "<img" in whole or "<svg" in whole:
+            return whole
+        label = re.search(r"<b>(.*?)</b>", whole)
+        ic = icon_for(href.strip("/").replace("/", "-"), label.group(1) if label else "")
+        n[0] += 1
+        img = '<img class="qk-ic" src="/assets/organs/%s.svg" width="34" height="34" alt="" loading="lazy">' % ic
+        return m.group(2) + img + whole[len(m.group(2)):]
+
+    s = re.sub(r'(<a (?:class="[^"]*" )?href="(' + href_re + r')"[^>]*>).*?</a>',
+               lambda m: fix_anchor(m, n), s, flags=re.S)
+    if n[0]:
+        io.open(path, "w", encoding="utf-8").write(s)
+    return n[0]
+
+
+def fix_anchor(m, n):
+    whole, open_tag, href = m.group(0), m.group(1), m.group(2)
+    if "<img" in whole or "<svg" in whole:
+        return whole
+    label = re.search(r"<b>(.*?)</b>", whole)
+    ic = icon_for(href.strip("/").replace("/", "-"), label.group(1) if label else "")
+    n[0] += 1
+    img = '<img class="qk-ic" src="/assets/organs/%s.svg" width="34" height="34" alt="" loading="lazy">' % ic
+    return open_tag + img + whole[len(open_tag):]
+
+
+def main():
+    pages = quiz_pages()
+    if "--list" in sys.argv:
+        for url, path in pages:
+            s = io.open(path, encoding="utf-8").read()
+            m = re.search(r"<h1>(.*?)</h1>", s, re.S)
+            print("%-34s %s" % (url, icon_for(url.strip("/").replace("/", "-"),
+                                              re.sub(r"<[^>]+>", "", m.group(1)) if m else "")))
+        return
+    done = sum(1 for url, path in pages if stamp_page(url, path))
+    cards = stamp_cards(os.path.join(ROOT, "anatomy-quiz", "index.html"), r"/anatomy-quiz/[a-z0-9-]+/")
+    cards += stamp_cards(os.path.join(ROOT, "quizzes", "index.html"), r"/[a-z0-9-]+-quiz/")
+    print("quiz icons: %d pages, %d cards" % (done, cards))
+
+
+if __name__ == "__main__":
+    main()
