@@ -55,6 +55,13 @@
 "label": "Condition",
 "title": "Acute mesenteric ischaemia"
 },
+"acute-otitis-media": {
+"url": "/acute-otitis-media/",
+"key": "f31dbebfdc27",
+"v": "fadb1a5d",
+"label": "Condition",
+"title": "Acute otitis media"
+},
 "acute-pancreatitis": {
 "url": "/acute-pancreatitis/",
 "key": "571f4d2f1413",
@@ -656,6 +663,13 @@
 "v": "ee259117",
 "label": "Condition",
 "title": "Button batteries"
+},
+"button-battery-ingestion": {
+"url": "/button-battery-ingestion/",
+"key": "a478aae50734",
+"v": "d77d6478",
+"label": "Condition",
+"title": "Button battery ingestion"
 },
 "cadmium": {
 "url": "/cadmium/",
@@ -2386,6 +2400,13 @@
 "label": "Condition",
 "title": "Iron Deficiency"
 },
+"iron-deficiency-anaemia": {
+"url": "/iron-deficiency-anaemia/",
+"key": "61ef82b7c37e",
+"v": "91a48e97",
+"label": "Condition",
+"title": "Iron deficiency anaemia"
+},
 "iron-infusion": {
 "url": "/iron-infusion/",
 "key": "b9388c566524",
@@ -2420,6 +2441,13 @@
 "v": "04e2a0f7",
 "label": "Condition",
 "title": "Juvenile myoclonic epilepsy"
+},
+"kawasaki-disease": {
+"url": "/kawasaki-disease/",
+"key": "84f51f5dbe31",
+"v": "34d42297",
+"label": "Condition",
+"title": "Kawasaki disease"
 },
 "kawasaki-disease-quiz": {
 "url": "/kawasaki-disease-quiz/",

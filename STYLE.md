@@ -623,3 +623,22 @@ one-line Arcade and Labs rows, Zebra Mail, footer.
   someone searches for. Re-rank from the data, not from what feels balanced.
 - The world-day block stays directly under the hero. The owner asked for it kept.
 - GP School moved inside "For doctors and students"; `gpsBanner()` is no longer in the page.
+
+## Linking out to other sites (24 Dec 2026, owner)
+
+Linking out is **encouraged**, and was never banned. The "Never: DermNet, Radiopaedia, LITFL…"
+line in Image sources is about **copying their pictures**, and the "never cite" line in the
+scheduled tasks is about **sourcing a medical claim from a tertiary summary** instead of a
+guideline or paper. Neither was ever a rule against a link, and Claude twice told the owner it
+was. It isn't.
+
+- **Link freely** where another site explains something better or deeper than we do: DermNet for a
+  skin condition, RCH clinical practice guidelines for paediatrics, LITFL for ECGs and toxicology,
+  WHO and CDC for infections, the relevant Australian college or peak body.
+- **Still never:** copy their images or text, or pass a tertiary summary off as the source of a
+  figure. Cite the guideline or paper the figure comes from.
+- The owner is explicit that losing the reader is fine (24 Dec 2026): the site's job is to be
+  helpful, useful, fun, sassy, interesting, weird and to fill the gaps in standard care. Send
+  people somewhere better when somewhere better exists, and say why it is worth their time.
+- Prefer a fact sheet of our own where we can genuinely add something: plain English, what the
+  evidence actually shows, what to skip, and the Australian context. Link out as well, not instead.

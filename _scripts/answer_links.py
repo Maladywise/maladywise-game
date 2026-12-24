@@ -44,7 +44,6 @@ ALIAS = {
     "Systemic lupus erythematosus (SLE)": "/lupus/",
     "Vitamin B12 deficiency (metformin-related)": "/b12/",
     "Kidney stone (renal colic)": "/kidney-stones/",
-    "Iron deficiency anaemia": "/low-ferritin/",
     "Migraine with aura": "/migraine/",
     "Strep throat (streptococcal tonsillitis)": "/sore-throat/",
     "Ringworm (tinea corporis)": "/tinea/",
