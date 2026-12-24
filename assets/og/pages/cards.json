@@ -1441,6 +1441,13 @@
 "label": "Condition",
 "title": "Depression"
 },
+"diabetic-foot-infection": {
+"url": "/diabetic-foot-infection/",
+"key": "66bbaa636bba",
+"v": "ed384bc5",
+"label": "Condition",
+"title": "Diabetic foot infection"
+},
 "diabetic-foot-osteomyelitis": {
 "url": "/diabetic-foot-osteomyelitis/",
 "key": "995b8f3f4ae8",
@@ -2742,6 +2749,13 @@
 "v": "f637925f",
 "label": "Condition",
 "title": "Manganese Toxicity"
+},
+"marfan-syndrome": {
+"url": "/marfan-syndrome/",
+"key": "a9b8984f6f43",
+"v": "38ad6ad0",
+"label": "Condition",
+"title": "Marfan syndrome"
 },
 "marfan-syndrome-quiz": {
 "url": "/marfan-syndrome-quiz/",
@@ -4226,6 +4240,13 @@
 "v": "e9c39c9c",
 "label": "Condition",
 "title": "Perioral Dermatitis"
+},
+"peripartum-cardiomyopathy": {
+"url": "/peripartum-cardiomyopathy/",
+"key": "37d9d0c63333",
+"v": "9437fbe0",
+"label": "Condition",
+"title": "Peripartum cardiomyopathy"
 },
 "peritonsillar-abscess": {
 "url": "/peritonsillar-abscess/",
@@ -6312,6 +6333,13 @@
 "v": "1d002f1a",
 "label": "Condition",
 "title": "Whooping Cough (Pertussis)"
+},
+"wilson-disease": {
+"url": "/wilson-disease/",
+"key": "a6bf9ea8cd56",
+"v": "162eda13",
+"label": "Condition",
+"title": "Wilson disease"
 },
 "wilson-disease-quiz": {
 "url": "/wilson-disease-quiz/",
