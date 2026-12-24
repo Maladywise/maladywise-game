@@ -2953,36 +2953,6 @@
  ],
  "news_nods": [
   {
-   "date": "2026-11-20",
-   "term": "measles elimination lost (US, Mexico, Bolivia)",
-   "link": "/measles/"
-  },
-  {
-   "date": "2026-11-20",
-   "term": "Bundibugyo virus (Ebola family), DR Congo",
-   "link": "/zebra-mail/2026-11-20/"
-  },
-  {
-   "date": "2026-11-20",
-   "term": "orforglipron (Foundayo) GLP-1 pill, TGA",
-   "link": "/glp-1/"
-  },
-  {
-   "date": "2026-11-20",
-   "term": "capsule sponge test for Barrett's oesophagus",
-   "link": "/reflux/"
-  },
-  {
-   "date": "2026-11-20",
-   "term": "Jeremy Bentham's head CT (dental pain)",
-   "link": "/zebra-mail/2026-11-20/"
-  },
-  {
-   "date": "2026-11-20",
-   "term": "Niemann-Pick type C (adrabetadex approval)",
-   "link": "/zebra-mail/2026-11-20/"
-  },
-  {
    "date": "2026-11-27",
    "term": "first H5N1 death linked to dairy cattle (WHO, Washington)",
    "link": "/bird-flu/"
@@ -3101,6 +3071,36 @@
    "date": "2026-12-18",
    "term": "champagne cork retinal tear (BMJ Case Reports)",
    "link": "/zebra-mail/2026-12-18/"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "lorundrostat: aldosterone synthase inhibitor for resistant hypertension",
+   "link": "/blood-pressure/"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "clade Ib mpox spreading locally in the US (CDC alert)",
+   "link": "/zebra-mail/2026-12-25/"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "Bundibugyo Ebola: 13,668 cases, vaccine trial with three candidates",
+   "link": "/zebra-mail/2026-12-25/"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "psilocybin application for treatment-resistant depression accepted",
+   "link": "/zebra-mail/2026-12-25/"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "18% of England has a rare disease in hospital records (Lancet Atlas)",
+   "link": "/zebra-mail/2026-12-25/"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "heavy metal vocalists, Home Alone concussions (BMJ Christmas)",
+   "link": "/zebra-mail/2026-12-25/"
   }
  ]
 }
