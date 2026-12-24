@@ -48,6 +48,8 @@ ALIAS = {
     "Strep throat (streptococcal tonsillitis)": "/sore-throat/",
     "Ringworm (tinea corporis)": "/tinea/",
     "Hypermobile Ehlers-Danlos syndrome (hEDS)": "/ehlers-danlos-syndrome/",
+    "Norovirus gastroenteritis": "/norovirus/",
+    "Osteomyelitis of the foot (diabetic foot infection)": "/diabetic-foot-infection/",
 }
 
 # leading words that qualify a diagnosis without changing which sheet explains it
