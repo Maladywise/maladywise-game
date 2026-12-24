@@ -1140,6 +1140,13 @@
 "label": "Condition",
 "title": "Crohn’s Disease"
 },
+"crosswords": {
+"url": "/crosswords/",
+"key": "df33306d4f37",
+"v": "d1d2b5c4",
+"label": "Medical crosswords",
+"title": "Mini, Sunday big and cryptic"
+},
 "croup": {
 "url": "/croup/",
 "key": "bb1953a6b843",
@@ -1216,6 +1223,13 @@
 "v": "34e030d0",
 "label": "Condition",
 "title": "Decompression sickness"
+},
+"deep-dives": {
+"url": "/deep-dives/",
+"key": "e5e657160edc",
+"v": "cf1f8741",
+"label": "Deep dives for clinicians",
+"title": "Evidence-dense topic reviews"
 },
 "deep-dives-adhd": {
 "url": "/deep-dives/adhd/",
@@ -1735,6 +1749,13 @@
 "label": "Exercise handout",
 "title": "Tennis Elbow Exercises"
 },
+"exertional-heat-stroke": {
+"url": "/exertional-heat-stroke/",
+"key": "ceaede627150",
+"v": "b76321d8",
+"label": "Condition",
+"title": "Exertional heat stroke"
+},
 "explaining-adhd-autism-to-kids": {
 "url": "/explaining-adhd-autism-to-kids/",
 "key": "97e445b7bd46",
@@ -2154,6 +2175,13 @@
 "v": "db6c19d4",
 "label": "Practice quiz",
 "title": "Heart Failure"
+},
+"heat-exhaustion": {
+"url": "/heat-exhaustion/",
+"key": "5bda380e250e",
+"v": "64399d5f",
+"label": "Condition",
+"title": "Heat exhaustion"
 },
 "heatstroke": {
 "url": "/heatstroke/",
@@ -4962,6 +4990,13 @@
 "label": "Condition",
 "title": "Scombroid Fish Poisoning"
 },
+"scurvy": {
+"url": "/scurvy/",
+"key": "d86d3305118e",
+"v": "3e156d95",
+"label": "Condition",
+"title": "Scurvy"
+},
 "seb-derm": {
 "url": "/seb-derm/",
 "key": "b4ed9e02ad7f",
@@ -6053,6 +6088,13 @@
 "v": "fee0d030",
 "label": "Condition",
 "title": "Trigger Finger"
+},
+"tropical": {
+"url": "/tropical/",
+"key": "bc481674504c",
+"v": "b688af2c",
+"label": "Tropical medicine",
+"title": "Diseases of hot places"
 },
 "tropical-medicine-quiz": {
 "url": "/tropical-medicine-quiz/",

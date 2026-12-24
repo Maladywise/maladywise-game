@@ -97,7 +97,11 @@ def indexable(src):
         return False
     if re.search(r'<meta[^>]+name="robots"[^>]+noindex', head, re.I):
         return False
-    return bool(re.search(r'<link rel="canonical"', head))
+    # 24 Dec 2026 (owner): match the canonical tag whatever order its attributes are in. Seven
+    # pages, including the /tropical/, /medicines/, /blood-tests/ and /deep-dives/ hubs, had been
+    # rewritten at some point by an HTML parser into <link href="..." rel="canonical"/>, which this
+    # regex missed. They silently dropped out of the index, so they got no share card and no nav.
+    return bool(re.search(r'<link\b[^>]*\brel="canonical"', head))
 
 
 def mw_data():
