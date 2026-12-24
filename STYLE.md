@@ -617,5 +617,9 @@ one-line Arcade and Labs rows, Zebra Mail, footer.
   figure is 454, taken from the links on /conditions/. Run counts.py in the build pipeline.
 - The "Look it up" box is a button that opens the existing site search (`siteSearch`), not a second
   search of its own.
+- The four quiz cards are **ranked by measured opens, not taste**. 7 days to 24 Dec 2026: anatomy 185,
+  ECG 30, CT 16, MRI 15, nuclear medicine 15, X-ray 13, pharmacology 3. The first draft of this page
+  showed pharmacology on a guess. Every card says "quiz" in its name, because the label is also what
+  someone searches for. Re-rank from the data, not from what feels balanced.
 - The world-day block stays directly under the hero. The owner asked for it kept.
 - GP School moved inside "For doctors and students"; `gpsBanner()` is no longer in the page.

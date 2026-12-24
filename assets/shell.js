@@ -2174,10 +2174,14 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var n = cnt("quizzes");
       return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2>Test what you actually know</h2><span>' +
         (n ? n + " quizzes" : "Quizzes") + ', untimed, with every answer explained.</span></div>' +
-        cards([["/ecg-quiz/", "ECG quiz", "Rhythms and blocks"],
-               ["/anatomy-quiz/", "Anatomy", "By region"],
-               ["/x-ray-quiz/", "X-ray quiz", "Spot the finding"],
-               ["/pharmacology-quiz/", "Pharmacology", "Doses and classes"]]) +
+        // Ranked by opens over the 7 days to 24 Dec 2026, from the presence service: anatomy 185,
+        // ECG 30, CT 16, MRI 15. Pharmacology was in the first draft of this page on my guess and
+        // turned out to be 3, so it is out. Nuclear medicine 15 and X-ray 13 are the next two and
+        // sit within noise of MRI. Re-rank from the data rather than taste when it next changes.
+        cards([["/anatomy-quiz/", "Anatomy quiz", "By region, 17 of them"],
+               ["/ecg-quiz/", "ECG quiz", "Rhythms and blocks"],
+               ["/ct-quiz/", "CT quiz", "Slice by slice"],
+               ["/mri-quiz/", "MRI quiz", "Sequences and signals"]]) +
         '<a class="hm-all" href="/quizzes/">All ' + (n || "the") + " quizzes \u203a</a></section>";
     }
     function lookupRow() {
