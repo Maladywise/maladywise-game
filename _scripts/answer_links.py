@@ -31,6 +31,10 @@ BEGIN, END = "/* SHEETS:BEGIN */", "/* SHEETS:END */"
 
 # answer -> the page that explains it, where no rule can work it out
 ALIAS = {
+    # the porphyria page covers the acute and the skin types; separate sheets would be thin
+    "Acute intermittent porphyria": "/porphyria/",
+    "Erythropoietic protoporphyria": "/porphyria/",
+    "Nipah virus encephalitis": "/nipah-virus/",
     "Community-acquired pneumonia": "/pneumonia/",
     "Gastro-oesophageal reflux disease (GORD)": "/reflux/",
     "Cystitis (bladder infection)": "/uti/",
@@ -77,6 +81,17 @@ def page_names():
     for d in sorted(os.listdir(ROOT)):
         if os.path.isfile(os.path.join(ROOT, d, "index.html")):
             out.setdefault(norm(d), "/" + d + "/")
+    # A page's SEO title is cut at the colon, so /cpvt/ was only ever known as "CPVT"
+    # and never as catecholaminergic polymorphic ventricular tachycardia. MW_FACTS holds
+    # the full subject each page claims, so key on that too.
+    js = os.path.join(ROOT, "assets", "site.js")
+    if os.path.exists(js):
+        t = io.open(js, encoding="utf-8").read()
+        m = re.search(r"window\.MW_FACTS\s*=\s*(\{.*?\});?\s*$", t, re.S | re.M)
+        if m:
+            for url, v in json.loads(m.group(1)).items():
+                if v.get("t") and os.path.isfile(os.path.join(ROOT, url.strip("/"), "index.html")):
+                    out.setdefault(norm(v["t"]), url)
     return out
 
 

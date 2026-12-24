@@ -26,6 +26,19 @@ DEFAULT = "scan"
 
 # longest first; first hit wins
 MAP = [
+    # Added after looking at the first run: there was no skin organ at all, so the eczema
+    # quiz was given a microbe and the psoriasis quiz a scan. First match wins, so these
+    # specific keys sit above the general ones they override.
+    ("eczema", "skin"), ("psoriasis", "skin"), ("dermatitis", "skin"), ("acne", "skin"),
+    ("rosacea", "skin"), ("urticaria", "skin"), ("melanoma", "skin"), ("shingles", "skin"),
+    ("skin", "skin"), ("rash", "skin"), ("lupus", "skin"),
+    ("thyroid", "thyroid"), ("tsh", "thyroid"), ("goitre", "thyroid"),
+    ("arthritis", "joint"), ("gout", "joint"), ("joint", "joint"),
+    ("endometriosis", "womb"), ("pcos", "womb"), ("menopause", "womb"),
+    ("cervical", "womb"), ("ovarian", "womb"), ("pregnancy", "womb"), ("menstrual", "womb"),
+    ("first-aid", "bandage"), ("wound", "bandage"), ("burns", "bandage"),
+    ("medical-specialty", "steth"), ("medical-terminology", "steth"),
+    ("medical-abbreviations", "steth"), ("daily-medical", "steth"),
     ("coronary-arteries", "artery"), ("cranial-nerves", "nerve"), ("dermatomes", "nerve"),
     ("circle-of-willis", "artery"), ("head-and-neck", "skull"), ("coeliac", "gut"),
     ("cushings", "pill"), ("adhd", "brain"), ("thyroid", "pill"), ("crohn", "gut"),
