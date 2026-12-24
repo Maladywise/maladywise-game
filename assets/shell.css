@@ -2052,3 +2052,5 @@ figure.ddfig figcaption{margin-top:10px}
 .hm-slim b{color:var(--ink)}
 .hm-slim:hover{border-color:var(--accent,#4A3480)}
 @media (min-width:700px){.hm-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hm-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 24 Dec 2026 (owner): "Read the fact sheet on X" under a solved Dxtective case. */
+.dx-sheet{display:inline-block;margin:2px 0 10px;font-size:14px;font-weight:600;min-height:44px;line-height:44px}
