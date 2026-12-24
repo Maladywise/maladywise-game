@@ -1501,57 +1501,6 @@
   "difficulty": "Medium",
   "groups": [
    {
-    "label": "Golf scores",
-    "level": 1,
-    "words": [
-     "BIRDIE",
-     "EAGLE",
-     "BOGEY",
-     "PAR"
-    ],
-    "info": "Birdie = 1 under par, eagle = 2 under, bogey = 1 over."
-   },
-   {
-    "label": "Classic endometriosis symptoms",
-    "level": 2,
-    "words": [
-     "DYSMENORRHOEA",
-     "DYSPAREUNIA",
-     "DYSCHEZIA",
-     "SUBFERTILITY"
-    ],
-    "info": "Dyschezia = pain opening bowels. Average diagnosis takes about 6.5 years in Australia."
-   },
-   {
-    "label": "Injuries named after athletes",
-    "level": 3,
-    "words": [
-     "GOLFER'S ELBOW",
-     "JUMPER'S KNEE",
-     "RUNNER'S KNEE",
-     "SKIER'S THUMB"
-    ],
-    "info": "Golfer's elbow: inner elbow tendon. Jumper's knee: patellar tendon. Skier's thumb: torn thumb ligament (UCL)."
-   },
-   {
-    "label": "Hidden golf kit",
-    "level": 4,
-    "words": [
-     "CLUBFOOT",
-     "ENVIRONMENT",
-     "COMMITTEE",
-     "SPUTTERING"
-    ],
-    "info": "CLUBfoot, envIRONment, commitTEE, sPUTTERing."
-   }
-  ]
- },
- {
-  "date": "2026-12-30",
-  "number": 75,
-  "difficulty": "Medium",
-  "groups": [
-   {
     "label": "Folk hangover cures",
     "level": 1,
     "words": [
@@ -1594,6 +1543,57 @@
      "ELEVEN"
     ],
     "info": "Each hides EVE: sleEVE, bEVErage, sEVErity, elEVEn."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "number": 75,
+  "difficulty": "Medium",
+  "groups": [
+   {
+    "label": "Golf scores",
+    "level": 1,
+    "words": [
+     "BIRDIE",
+     "EAGLE",
+     "BOGEY",
+     "PAR"
+    ],
+    "info": "Birdie = 1 under par, eagle = 2 under, bogey = 1 over."
+   },
+   {
+    "label": "Classic endometriosis symptoms",
+    "level": 2,
+    "words": [
+     "DYSMENORRHOEA",
+     "DYSPAREUNIA",
+     "DYSCHEZIA",
+     "SUBFERTILITY"
+    ],
+    "info": "Dyschezia = pain opening bowels. Average diagnosis takes about 6.5 years in Australia."
+   },
+   {
+    "label": "Injuries named after athletes",
+    "level": 3,
+    "words": [
+     "GOLFER'S ELBOW",
+     "JUMPER'S KNEE",
+     "RUNNER'S KNEE",
+     "SKIER'S THUMB"
+    ],
+    "info": "Golfer's elbow: inner elbow tendon. Jumper's knee: patellar tendon. Skier's thumb: torn thumb ligament (UCL)."
+   },
+   {
+    "label": "Hidden golf kit",
+    "level": 4,
+    "words": [
+     "CLUBFOOT",
+     "ENVIRONMENT",
+     "COMMITTEE",
+     "SPUTTERING"
+    ],
+    "info": "CLUBfoot, envIRONment, commitTEE, sPUTTERing."
    }
   ]
  },

@@ -18733,6 +18733,109 @@
    },
    "art_from": "kiri",
    "mood": "confused"
+  },
+  "bea7": {
+   "id": "bea7",
+   "who": "Bea",
+   "art_from": "bea",
+   "scene": "Dinner Party",
+   "file": "Case file 213 · Bea, nurse bee and keen cook",
+   "note": "Bea skipped the champagne at midnight because she was driving, then turned beetroot red after one glass at New Year’s Day lunch.",
+   "clues": [
+    [
+     "Symptoms",
+     "About 15 minutes after one glass of sparkling wine at lunch: a hot red face, neck and chest, a pounding heart, tingling hands, then vomiting."
+    ],
+    [
+     "Exam",
+     "Pulse 124, blood pressure 94/60. Flushed from the forehead to the waist. No hives, no wheeze, no swelling of the lips or tongue. Pupils normal, skin dry."
+    ],
+    [
+     "Tests",
+     "ECG shows a fast sinus rhythm and nothing else. Glucose, lactate, liver and kidney tests all normal. Tryptase normal."
+    ],
+    [
+     "Course",
+     "With fluids and an antiemetic she settles over about three hours. She has never reacted to alcohol before."
+    ],
+    [
+     "History",
+     "No regular medicines and no antibiotics this month. Lunch was salad and bread. Last night she cooked a New Year’s Eve omelette with mushrooms picked from a park lawn after rain, drank only sparkling water, and felt perfectly well."
+    ],
+    [
+     "Evidence",
+     "The leftover mushrooms in her fridge: grey, bell-shaped caps whose crowded gills have melted into black ink. No ring on the stalk."
+    ]
+   ],
+   "solver": "the ED team",
+   "team": "&#128657; ED’s plan",
+   "suspects": [
+    {
+     "n": 1,
+     "name": "Death cap",
+     "src": "Amanita phalloides",
+     "toxin": "Amatoxins"
+    },
+    {
+     "n": 2,
+     "name": "Shaggy ink cap",
+     "src": "Coprinus comatus",
+     "toxin": "No coprine, edible when young"
+    },
+    {
+     "n": 3,
+     "name": "Common ink cap",
+     "src": "Coprinopsis atramentaria",
+     "toxin": "Coprine"
+    },
+    {
+     "n": 4,
+     "name": "Fly agaric",
+     "src": "Amanita muscaria",
+     "toxin": "Muscimol and ibotenic acid"
+    },
+    {
+     "n": 5,
+     "name": "Fool’s funnel",
+     "src": "Clitocybe dealbata",
+     "toxin": "Muscarine"
+    },
+    {
+     "n": 6,
+     "name": "Seared tuna",
+     "src": "Poorly chilled fish",
+     "toxin": "Histamine (scombroid)"
+    },
+    {
+     "n": 7,
+     "name": "Metronidazole",
+     "src": "Antibiotic",
+     "toxin": "Nitroimidazole"
+    },
+    {
+     "n": 8,
+     "name": "Green-gilled parasol",
+     "src": "Chlorophyllum molybdites",
+     "toxin": "Gut irritant"
+    }
+   ],
+   "ans": 3,
+   "win": "Coprine poisoning, the mushroom nicknamed tippler’s bane. On its own the common ink cap does nothing. Its metabolite, 1-aminocyclopropanol, blocks aldehyde dehydrogenase, so the acetaldehyde from a drink taken in the next few days piles up: flushing, a racing heart, vomiting and sometimes low blood pressure, starting 5 to 10 minutes after the drink.<br><br><b>Pearl:</b> It is the same reaction as disulfiram (Antabuse), the medicine for alcohol dependence, and the same enzyme behind the ‘alcohol flush’ in people who carry the slow ALDH2 variant.",
+   "plan": "<b>Antidote:</b> none is needed. The reaction burns itself out, usually within 2 to 3 hours once no more alcohol is drunk.<br><b>Supportive:</b> lie flat and give IV fluids for low blood pressure, an antiemetic for the vomiting, and ECG monitoring, because an arrhythmia such as atrial fibrillation occasionally occurs.<br><b>Check the mushrooms:</b> identify the leftovers. Foraged bags are often mixed, and a death cap needs liver tests and a very different plan.<br><b>Then:</b> no alcohol at all for at least 3 days after the mushroom meal, because the reaction can recur with even a small drink.",
+   "recov": "Home by dinner time with a pulse of 76 and her normal colour back. She binned the leftovers and is off the bubbles until the weekend.",
+   "tip": "If you are not completely sure what a wild mushroom is, don’t eat it. If you have eaten wild mushrooms and feel unwell, or flush after a drink a day later, ring a Poisons Information Centre (13 11 26 in Australia) and keep a sample.",
+   "why": {
+    "1": "Death cap causes profuse watery diarrhoea 6 to 24 hours after the meal whether or not anyone drinks, then liver injury. It doesn’t flush you red minutes after a glass of wine.",
+    "2": "The shaggy ink cap also melts into ink, but it is tall and shaggy, usually with a ring on the stalk, and it contains no coprine. It is a well-known edible.",
+    "4": "Fly agaric causes confusion, agitation and visual distortion within a couple of hours of eating it, with no alcohol needed.",
+    "5": "Fool’s funnel causes sweating, drooling, tears and a slow pulse within an hour of the meal. Her skin is dry and her pulse is fast.",
+    "6": "Scombroid also flushes you red within minutes, but it follows fish, often with a peppery taste and hives. Lunch was salad.",
+    "7": "The metronidazole and alcohol reaction is far less certain than its reputation, and she hasn’t taken any.",
+    "8": "Green-gilled parasol causes vomiting and diarrhoea 1 to 3 hours after the meal, not the next day after a drink."
+   },
+   "answer": "Common ink cap",
+   "toxin": "Coprine",
+   "mood": "sweaty"
   }
  }
 }

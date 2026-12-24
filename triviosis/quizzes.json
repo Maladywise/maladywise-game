@@ -8124,14 +8124,14 @@
     "e": "Cut needless X-rays while missing almost no fractures. A small victory for common sense."
    },
    {
-    "q": "Non-contact ACL tears occur several times more often in which group of athletes?",
+    "q": "France won the women’s European handball title on 20 December. In pivoting sports like handball, non-contact ACL tears occur several times more often in which group of athletes?",
     "a": "Women",
     "w": [
      "Men",
      "Older players",
      "Tall players"
     ],
-    "e": "Football and basketball show it most clearly. Research into why, and training to prevent it, is finally catching up."
+    "e": "Women tear the ACL roughly two to eight times as often as men in the same sport. Some of the first prevention trials were run in Norwegian women’s handball, and neuromuscular warm-ups now cut non-contact ACL tears in female athletes by about two-thirds in pooled trials."
    },
    {
     "q": "Which bedside test is the classic for spotting an ACL tear?",
@@ -8370,14 +8370,14 @@
     "e": "The pump handle was removed. Germ theory was still decades away."
    },
    {
-    "q": "Gray’s Anatomy was first published in which year?",
-    "a": "1858",
+    "q": "In 1933, London scientists first proved flu is caused by a virus by dripping filtered throat washings from a sick colleague into the noses of which animals?",
+    "a": "Ferrets",
     "w": [
-     "1758",
-     "1908",
-     "1958"
+     "Mice",
+     "Rabbits",
+     "Guinea pigs"
     ],
-    "e": "Henry Gray died three years later, aged 34, of smallpox caught from a nephew."
+    "e": "Wilson Smith, Christopher Andrewes and Patrick Laidlaw’s ferrets were sneezing within 48 hours (The Lancet, July 1933). Ferrets are still the standard animal model for flu, which is busy filling northern-hemisphere hospitals this winter."
    },
    {
     "q": "Which 1847 discovery by Ignaz Semmelweis was mocked by his colleagues?",
@@ -8516,6 +8516,106 @@
      "Leg"
     ],
     "e": "Asimov wrote the novelisation of the 1966 film."
+   },
+   {
+    "q": "SpaceX’s Starship flew its 16th test flight on 21 December. Calcium leaching from astronauts’ bones in orbit raises their risk of?",
+    "a": "Kidney stones",
+    "w": [
+     "Gallstones",
+     "Gout",
+     "Pancreatitis"
+    ],
+    "e": "Bone breakdown in weightlessness dumps calcium into the urine, so kidney stones are one of the conditions NASA plans for on long missions. Plenty of water and exercise on the station help."
+   },
+   {
+    "q": "Astronauts back from months in orbit often feel faint when they first stand up. This is called?",
+    "a": "Orthostatic intolerance",
+    "w": [
+     "Vasovagal syncope",
+     "Cough syncope",
+     "Carotid sinus syncope"
+    ],
+    "e": "In orbit the body sheds fluid and the heart and vessels decondition, so on landing blood pools in the legs on standing. It usually settles over days to a couple of weeks."
+   },
+   {
+    "q": "On the Space Shuttle, which drug, given as an injection into muscle, was the standard treatment for space motion sickness?",
+    "a": "Promethazine",
+    "w": [
+     "Ondansetron",
+     "Metoclopramide",
+     "Domperidone"
+    ],
+    "e": "A NASA review of the first 44 Shuttle flights found about 9 in 10 treated crew felt better within 2 hours. Oddly, fewer than 1 in 20 felt drowsy in orbit, far fewer than on the ground."
+   },
+   {
+    "q": "A swallowed camera pill, first approved in 2001, is mainly used to look at which part of the gut that standard scopes reach poorly?",
+    "a": "Small intestine",
+    "w": [
+     "Oesophagus",
+     "Stomach",
+     "Rectum"
+    ],
+    "e": "Capsule endoscopy films several metres of small bowel that gastroscopes and colonoscopes can’t reach, classically to find the source of hidden bleeding. It leaves the usual way."
+   },
+   {
+    "q": "Which valve stops the contents of the colon flowing back into the small intestine?",
+    "a": "Ileocaecal valve",
+    "w": [
+     "Pyloric sphincter",
+     "Sphincter of Oddi",
+     "Lower oesophageal sphincter"
+    ],
+    "e": "It sits where the ileum meets the caecum. If it holds firm while the colon is blocked further down, the caecum can swell dangerously, a closed-loop obstruction."
+   },
+   {
+    "q": "Fat absorbed from the gut travels in lymph and reaches the bloodstream mainly through the?",
+    "a": "Thoracic duct",
+    "w": [
+     "Right lymphatic duct",
+     "Azygos vein",
+     "Portal vein"
+    ],
+    "e": "Chylomicrons enter gut lacteals, collect in the cisterna chyli and ride the thoracic duct up to where the left subclavian and internal jugular veins meet. Damage it in surgery and you get chylothorax: milky fluid around the lung."
+   },
+   {
+    "q": "Sound travels from the eardrum along the three ossicles to the inner ear through the?",
+    "a": "Oval window",
+    "w": [
+     "Round window",
+     "Eustachian tube",
+     "Semicircular canals"
+    ],
+    "e": "The stapes footplate rocks in the oval window. The round window bulges outwards to let the fluid of the cochlea move."
+   },
+   {
+    "q": "Most cerebrospinal fluid is made by the?",
+    "a": "Choroid plexus",
+    "w": [
+     "Arachnoid granulations",
+     "Pineal gland",
+     "Pituitary stalk"
+    ],
+    "e": "The choroid plexus in the ventricles makes about 500 mL a day; the arachnoid granulations absorb it back into the venous sinuses. Block the flow in between and you get hydrocephalus."
+   },
+   {
+    "q": "Isaac Asimov is credited with coining which word, now part of surgery’s vocabulary?",
+    "a": "Robotics",
+    "w": [
+     "Cybernetics",
+     "Android",
+     "Robot"
+    ],
+    "e": "He used ‘robotics’ in a 1941 short story. ‘Robot’ came earlier, from Karel Čapek’s 1920 play R.U.R., and ‘cybernetics’ from Norbert Wiener in 1948."
+   },
+   {
+    "q": "Flu kills the ciliated cells lining the airways. Which bacterium causes the classic fast, severe pneumonia that follows influenza?",
+    "a": "Staphylococcus aureus",
+    "w": [
+     "Escherichia coli",
+     "Mycoplasma pneumoniae",
+     "Legionella pneumophila"
+    ],
+    "e": "Streptococcus pneumoniae is the commonest bacterial pneumonia after flu, but Staphylococcus aureus, sometimes MRSA, is the notorious one: high fever and a sick patient days after the flu seemed to be improving."
    }
   ]
  },
@@ -8586,14 +8686,14 @@
     "e": "The back border is latissimus dorsi; the base is about the level of the nipple."
    },
    {
-    "q": "A Foley catheter is held in the bladder by?",
-    "a": "A water-filled balloon",
+    "q": "A ureteric stone most often sticks at one of three narrowings: the pelviureteric junction, where the ureter crosses the pelvic brim, and?",
+    "a": "The vesicoureteric junction",
     "w": [
-     "A spring coil",
-     "A suture",
-     "A suction cup"
+     "The renal papilla",
+     "The bladder neck",
+     "The urethral meatus"
     ],
-    "e": "Frederic Foley designed it in the 1930s."
+    "e": "The vesicoureteric junction, where the ureter tunnels into the bladder wall, is the tightest and the commonest place for a stone to stop. Most stones under 5 mm pass on their own."
    },
    {
     "q": "An underwater seal on a chest drain works because?",
@@ -8624,6 +8724,106 @@
      "A heating coil to help the blood clot"
     ],
     "e": "It reduces the risk of patients inhaling saliva and blood."
+   },
+   {
+    "q": "Which cranial nerve carries the sensation that triggers the gag reflex?",
+    "a": "Glossopharyngeal (IX)",
+    "w": [
+     "Vagus (X)",
+     "Hypoglossal (XII)",
+     "Facial (VII)"
+    ],
+    "e": "The glossopharyngeal nerve is the sensory limb and the vagus is the motor limb that makes the pharynx contract. A missing gag on one side points to a lesion of IX or X."
+   },
+   {
+    "q": "Zenker’s diverticulum pushes out through Killian’s dehiscence, a weak spot between?",
+    "a": "Thyropharyngeus and cricopharyngeus",
+    "w": [
+     "Superior and middle constrictors",
+     "Middle and inferior constrictors",
+     "Cricopharyngeus and the oesophagus"
+    ],
+    "e": "Both are parts of the inferior constrictor. The pouch traps food, so the classic story is an older person regurgitating undigested food hours later, with bad breath and a gurgling neck."
+   },
+   {
+    "q": "Before an NG tube is used for feeding, an aspirate is tested with pH paper. Which reading allows feeding to start?",
+    "a": "5.5 or lower",
+    "w": [
+     "6.5 or higher",
+     "7.5 or higher",
+     "Between 6 and 7"
+    ],
+    "e": "Stomach acid gives a pH of 1 to 5.5, which rules out the lungs. Above that, the tube could be in the oesophagus, lung or small bowel, so the next step is an X-ray, not a feed."
+   },
+   {
+    "q": "Aspirated material in someone lying flat on their back most often lands in which part of the lung?",
+    "a": "Superior segment of the right lower lobe",
+    "w": [
+     "Medial segment of the right middle lobe",
+     "Lingular segment of the left upper lobe",
+     "Apical segment of the left upper lobe"
+    ],
+    "e": "The right main bronchus is wider and more vertical, and the superior segment’s bronchus points straight down when lying supine. Sitting upright, the basal segments of the lower lobes take the hit instead."
+   },
+   {
+    "q": "Where in the fallopian tube do most ectopic pregnancies implant?",
+    "a": "Ampulla",
+    "w": [
+     "Isthmus",
+     "Fimbriae",
+     "Interstitial (cornual) part"
+    ],
+    "e": "The ampulla, where fertilisation usually happens, hosts about 7 in 10 tubal ectopics. The interstitial part is rare but bleeds the most when it ruptures, because it sits in the muscle of the uterus."
+   },
+   {
+    "q": "A patulous Eustachian tube, which stays open and makes people hear their own voice and breathing loudly, is classically triggered by?",
+    "a": "Rapid weight loss",
+    "w": [
+     "Rapid weight gain",
+     "Hay fever",
+     "Swimming"
+    ],
+    "e": "Losing the fat pad around the tube lets it gape. It often eases on lying down or bending forward, when venous blood refills the tissues around it."
+   },
+   {
+    "q": "With flu season in full swing in the north, how should a nasopharyngeal swab travel through the nose?",
+    "a": "Straight back, parallel to the palate",
+    "w": [
+     "Upwards, towards the forehead",
+     "Upwards, along the nasal bridge",
+     "Diagonally, towards the eye"
+    ],
+    "e": "CDC guidance: parallel to the palate, not upwards, to a depth about equal to the distance from the nostril to the ear. Aiming up hits the turbinates and the skull base, which hurts and misses the sample."
+   },
+   {
+    "q": "A speaking valve on a tracheostomy tube is only safe to fit when the tube’s cuff is?",
+    "a": "Fully deflated",
+    "w": [
+     "Fully inflated",
+     "Half inflated",
+     "Filled with saline"
+    ],
+    "e": "The valve lets air in through the tube but sends it out past the vocal cords. With the cuff up, the breath has nowhere to go."
+   },
+   {
+    "q": "Henry Heimlich, of the choking manoeuvre, also invented a one-way flutter valve for?",
+    "a": "Chest drains",
+    "w": [
+     "Tracheostomy tubes",
+     "Urinary catheters",
+     "Feeding tubes"
+    ],
+    "e": "Described in 1965, the Heimlich valve lets air and fluid out of the chest without an underwater seal bottle, which means the patient can walk about."
+   },
+   {
+    "q": "The main pancreatic duct, which joins the bile duct at the ampulla of Vater, is named after?",
+    "a": "Wirsung",
+    "w": [
+     "Santorini",
+     "Stensen",
+     "Wharton"
+    ],
+    "e": "Johann Wirsung described it in 1642. Santorini’s is the accessory pancreatic duct; Stensen’s and Wharton’s drain the parotid and submandibular glands."
    }
   ]
  },
