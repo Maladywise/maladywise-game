@@ -46,9 +46,22 @@ def run(quiet=False):
             else:
                 blk = '<section class="related" data-also><h2>Related</h2><ul>%s</ul></section>' % "".join(items)
                 anchor = s.find('<div id="nl-slot">')
+                # 25 Dec 2026 (owner): on pages with no newsletter slot the only anchor left
+                # was </main>, which on eleven pages sits after the in-main footer, so the
+                # Related section (and the share card, which is placed before it) ended up
+                # below the footer. Prefer the footer as the anchor.
+                if anchor < 0: anchor = s.find('<footer class="site"')
                 if anchor < 0: anchor = s.find("</main>")
                 if anchor < 0: continue
                 s = s[:anchor] + blk + "\n" + s[anchor:]
+        # move a Related section that an earlier run left below the footer
+        fo = s.find('<footer class="site"')
+        mr = re.search(r'<section class="related"[^>]*>.*?</section>\s*', s, re.S)
+        if fo >= 0 and mr and mr.start() > fo:
+            s = s[:mr.start()] + s[mr.end():]
+            fo = s.find('<footer class="site"')
+            s = s[:fo] + mr.group(0).rstrip() + "\n" + s[fo:]
+
         if s != s0:
             open(p, "w", encoding="utf-8").write(s); n += 1
     if not quiet: print("also_read: %d page(s) updated" % n)
