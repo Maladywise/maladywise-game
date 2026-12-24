@@ -65,8 +65,9 @@
   function score() { return st.ans.filter(function (a, i) { return a === Z.questions[i].a; }).length; }
 
   // ---------- render ----------
-  // view: index of an earlier question being reviewed (null = the current one). AUTO: seconds before moving on after answering.
-  var view = null, autoI = null, AUTO = 10, lastMsg = "";
+  // view: index of an earlier question being reviewed (null = the current one).
+  // 24 Dec 2026 (owner): the post-answer countdown is gone; moving on is a tap.
+  var view = null, autoI = null, lastMsg = "";
   function stopAuto() { if (autoI) { clearInterval(autoI); autoI = null; } }
   function goNext() { stopAuto(); st.pending = false; if (st.ans.length >= Z.questions.length) finish(); put(KEY, st); render(); var qc = root.querySelector(".qcard") || root, qt = qc.getBoundingClientRect().top; if (qt < 70 || qt > innerHeight * 0.5) window.scrollTo({ top: qt + scrollY - 76, behavior: "smooth" }); }
   function reviewCard(i) {
@@ -121,8 +122,7 @@
     if ($("go")) {
       $("go").onclick = goNext;
       try { var gb = $("go").getBoundingClientRect(); if (gb.bottom > innerHeight - 8) window.scrollBy({ top: gb.bottom - innerHeight + 24, behavior: "smooth" }); } catch (e) {}
-      var left = AUTO, cd = $("cd"); cd.textContent = left + "s";
-      autoI = setInterval(function () { left--; if (cd) cd.textContent = left + "s"; if (left <= 0) goNext(); }, 1000);
+      var cd = $("cd"); if (cd) cd.textContent = ""; // 24 Dec 2026 (owner): no timed move to the next page; the button waits for a tap.
     }
   }
   function curI() { return st.pending ? st.ans.length - 1 : st.ans.length; }

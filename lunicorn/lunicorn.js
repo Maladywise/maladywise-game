@@ -78,12 +78,10 @@
         var stripe = $("lu-stripe").children[idx]; if (stripe) { stripe.style.background = ok ? c[0] : "transparent"; }
         $("lu-s").textContent = score;
         $("lu-why").innerHTML = '<p class="mg-why"><b>' + (ok ? "Magic." : "Not quite.") + "</b> It’s <b>" + G.esc(c[2]) + "</b>. " + G.esc(c[4]) + (c[5] ? ' <a class="lu-more" href="' + G.esc(c[5]) + '" target="_blank" rel="noopener">More on ' + G.esc(c[2]) + (/^https?:/.test(c[5]) ? " ↗" : " ›") + "</a>" : "") + '</p><p style="text-align:right;margin-top:10px"><button class="big" type="button" id="lu-next">' + (idx + 1 < SET.length ? "Next colour" : "See your rainbow") + "</button></p>";
-        var nb = $("lu-next"), lbl = nb.textContent, left = 10;
+        var nb = $("lu-next");
         function go() { stopTick(); idx++; if (idx < SET.length) card(); else end(); }
         nb.onclick = go; nb.focus({ preventScroll: true });
-        nb.textContent = lbl + " (" + left + ")";
-        tick = setInterval(function () { left--; if (left <= 0) go(); else nb.textContent = lbl + " (" + left + ")"; }, 1000);
-        $("lu-why").querySelector(".mg-why").onclick = function () { if (tick) { stopTick(); nb.textContent = lbl; } };
+        stopTick(); // 24 Dec 2026 (owner): no timed move to the next page; the button waits for a tap.
       };
     });
   }

@@ -26,20 +26,42 @@ DEFAULT = "scan"
 
 # longest first; first hit wins
 MAP = [
-    # Added after looking at the first run: there was no skin organ at all, so the eczema
-    # quiz was given a microbe and the psoriasis quiz a scan. First match wins, so these
-    # specific keys sit above the general ones they override.
+    # Mergeon has eleven chain organs and thirty-one hidden finds; all forty-two are in
+    # assets/organs/. Order matters, first match wins, so the specific keys come first.
+    ("gout", "bigtoe"), ("bunion", "bigtoe"),
+    ("osteoarthritis", "cartilage"), ("rheumatoid", "cartilage"), ("arthritis", "cartilage"),
+    ("achilles", "tendon"), ("tendon", "tendon"), ("tendinopathy", "tendon"),
+    ("kidney-stone", "kidneystone"), ("renal-colic", "kidneystone"),
+    ("gallstone", "gallstone"), ("cholecystitis", "gallstone"),
+    ("addisons", "adrenal"), ("cushings", "adrenal"), ("adrenal", "adrenal"),
+    ("diabetes", "pancreas"), ("pancreatitis", "pancreas"), ("insulin", "pancreas"),
+    ("thyroid", "thyroid"), ("tsh", "thyroid"), ("goitre", "thyroid"),
+    ("sleep-apnoea", "lungs"), ("apnoea", "lungs"),
+    ("sleep", "pineal"), ("insomnia", "pineal"), ("melatonin", "pineal"),
+    ("tonsil", "tonsils"), ("sore-throat", "tonsils"), ("quinsy", "tonsils"),
+    ("sinus", "nose"), ("rhinitis", "nose"), ("hay-fever", "nose"), ("nosebleed", "nose"),
+    ("laryngitis", "larynx"), ("hoarse", "larynx"), ("croup", "larynx"),
+    ("reflux", "oesophagus"), ("gord", "oesophagus"), ("dysphagia", "oesophagus"),
+    ("coeliac", "smallint"), ("crohn", "smallint"), ("malabsorption", "smallint"),
+    ("ibs", "colon"), ("colitis", "colon"), ("bowel", "colon"), ("constipation", "colon"),
+    ("endometriosis", "uterus"), ("menopause", "uterus"), ("cervical", "uterus"),
+    ("menstrual", "uterus"), ("pregnancy", "uterus"), ("fibroid", "uterus"),
+    ("pcos", "ovary"), ("ovarian", "ovary"),
+    ("prostate", "testicle"), ("testic", "testicle"), ("mens-health", "testicle"),
+    ("lymphoma", "lymph"), ("glandular", "lymph"), ("lymph", "lymph"),
+    ("multiple-sclerosis", "spinalcord"), ("spine", "spinalcord"), ("spinal", "spinalcord"),
+    ("dermatome", "spinalcord"),
+    ("dental", "tooth"), ("tooth", "tooth"), ("teeth", "tooth"),
+    ("myasthenia", "muscle"), ("muscle", "muscle"), ("muscular", "muscle"),
     ("eczema", "skin"), ("psoriasis", "skin"), ("dermatitis", "skin"), ("acne", "skin"),
     ("rosacea", "skin"), ("urticaria", "skin"), ("melanoma", "skin"), ("shingles", "skin"),
     ("skin", "skin"), ("rash", "skin"), ("lupus", "skin"),
-    ("thyroid", "thyroid"), ("tsh", "thyroid"), ("goitre", "thyroid"),
-    ("arthritis", "joint"), ("gout", "joint"), ("joint", "joint"),
-    ("endometriosis", "womb"), ("pcos", "womb"), ("menopause", "womb"),
-    ("cervical", "womb"), ("ovarian", "womb"), ("pregnancy", "womb"), ("menstrual", "womb"),
+    ("diaphragm", "diaphragm"), ("hiccup", "diaphragm"), ("hernia", "diaphragm"),
+    ("osteoporosis", "bone"), ("fracture", "bone"), ("vitamin-d", "bone"),
     ("first-aid", "bandage"), ("wound", "bandage"), ("burns", "bandage"),
     ("medical-specialty", "steth"), ("medical-terminology", "steth"),
     ("medical-abbreviations", "steth"), ("daily-medical", "steth"),
-    ("coronary-arteries", "artery"), ("cranial-nerves", "nerve"), ("dermatomes", "nerve"),
+
     ("circle-of-willis", "artery"), ("head-and-neck", "skull"), ("coeliac", "gut"),
     ("cushings", "pill"), ("adhd", "brain"), ("thyroid", "pill"), ("crohn", "gut"),
     ("ibs", "gut"), ("reflux", "stomach"), ("gallstone", "gallbladder"), ("stroke", "brain"),
@@ -74,6 +96,22 @@ MAP = [
 ]
 
 
+# 24 Dec 2026 (owner): assets/mascots/quiz/ already held purpose-built quiz icons in the same
+# house style (joint, pancreas, adrenal, skin, thyroid, uterus, the X-ray film, the probe),
+# and forty pages were already using them. Prefer those; fall back to the Mergeon organs.
+QUIZ_MASCOT = os.path.join(ROOT, "assets", "mascots", "quiz")
+ALIAS_IC = {"bone": "bones", "muscle": "muscles", "scan": "scanner", "spinalcord": "spine",
+            "cartilage": "joint", "womb": "uterus", "smallint": "stomach", "colon": "stomach"}
+
+
+def icon_src(ic):
+    """Served path for an icon name, preferring the quiz mascot of that name."""
+    for n in (ALIAS_IC.get(ic, ic), ic):
+        if os.path.isfile(os.path.join(QUIZ_MASCOT, n + ".svg")):
+            return "/assets/mascots/quiz/" + n + ".svg"
+    return "/assets/organs/" + ic + ".svg"
+
+
 def icon_for(slug, title=""):
     """Whole-word matching. A plain substring test let the two-letter key "ct" match inside
     practice, function and infectious, which quietly sent the ECG quiz to the scan icon."""
@@ -106,8 +144,11 @@ def stamp_page(url, path):
     if not m:
         return False
     ic = icon_for(url.strip("/").replace("/", "-"), re.sub(r"<[^>]+>", "", m.group(1)))
-    img = ('<img class="qk-hero" src="/assets/organs/%s.svg" width="56" height="56" alt="" loading="lazy">' % ic)
-    s = s[:m.start()] + img + s[m.start():]
+    # the established pattern on the imaging quizzes: icon and h1 in one flex row, so the
+    # icon does not sit on a line of its own above the title
+    img = ('<div class="mw-sec-hero qk-head"><img class="qk-hero" src="%s" width="56" height="56" '
+           'alt="" loading="lazy"><h1 style="margin:0">%s</h1></div>' % (icon_src(ic), m.group(1)))
+    s = s[:m.start()] + img + s[m.end():]
     io.open(path, "w", encoding="utf-8").write(s)
     return ic
 
@@ -130,7 +171,7 @@ def stamp_cards(path, href_re):
         label = re.search(r"<b>(.*?)</b>", whole)
         ic = icon_for(href.strip("/").replace("/", "-"), label.group(1) if label else "")
         n[0] += 1
-        img = '<img class="qk-ic" src="/assets/organs/%s.svg" width="34" height="34" alt="" loading="lazy">' % ic
+        img = '<img class="qk-ic" src="%s" width="34" height="34" alt="" loading="lazy">' % icon_src(ic)
         return m.group(2) + img + whole[len(m.group(2)):]
 
     s = re.sub(r'(<a (?:class="[^"]*" )?href="(' + href_re + r')"[^>]*>).*?</a>',
@@ -147,7 +188,7 @@ def fix_anchor(m, n):
     label = re.search(r"<b>(.*?)</b>", whole)
     ic = icon_for(href.strip("/").replace("/", "-"), label.group(1) if label else "")
     n[0] += 1
-    img = '<img class="qk-ic" src="/assets/organs/%s.svg" width="34" height="34" alt="" loading="lazy">' % ic
+    img = '<img class="qk-ic" src="%s" width="34" height="34" alt="" loading="lazy">' % icon_src(ic)
     return open_tag + img + whole[len(open_tag):]
 
 

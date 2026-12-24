@@ -66,11 +66,10 @@
         var last = !ok || idx + 1 >= SET.length;
         $("gt-why").innerHTML = '<p class="mg-why"><b>' + (ok ? "Solved: " : "It was ") + G.esc(c.answer) + ".</b> " + G.esc(c.pearl || "") + "</p>" +
           '<p style="text-align:right;margin-top:10px"><button class="big mg-next" type="button" id="gt-next">' + (last ? "See the verdict" : "Next case") + "</button></p>";
-        var nb = $("gt-next"), left = 5;
+        var nb = $("gt-next");
         function go() { clearInterval(AUTO); if (last) end(ok && idx + 1 >= SET.length); else { idx++; shown = 1; card(true); } }
         nb.onclick = go; nb.focus({ preventScroll: true });
-        clearInterval(AUTO);
-        if (!last) { nb.textContent = "Next case (" + left + ")"; AUTO = setInterval(function () { left--; if (left <= 0) go(); else nb.textContent = "Next case (" + left + ")"; }, 1000); }
+        clearInterval(AUTO); // 24 Dec 2026 (owner): no timed move to the next page; the button waits for a tap.
       };
     });
   }

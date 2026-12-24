@@ -2720,14 +2720,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var sn = document.querySelector(".static-nav");
     if (sn && !f.contains(sn)) f.insertBefore(sn, f.firstChild);
     var base = f.querySelector(".ft-base"), links = base && base.querySelector(".ft-links");
-    if (L.length && !f.querySelector(".soc")) {
-      var d = document.createElement("div"); d.className = "soc";
-      d.innerHTML = '<span>Follow</span>' + L.map(function (x) { return '<a href="' + x[1] + '" target="_blank" rel="noopener" aria-label="' + x[0] + ' ' + x[2] + '">' + x[3] + "<b>" + x[2] + "</b></a>"; }).join("");
-      f.insertBefore(d, base || null);
-    }
     if (!f.querySelector(".mw-fbl")) {
       var btn = '<button type="button" class="mw-fbl">Report a problem</button>';
-      if (links) links.insertAdjacentHTML("beforeend", " " + btn);
+      if (links) links.insertAdjacentHTML("beforeend", btn);
       else f.insertAdjacentHTML("beforeend", '<p class="ft-base"><span class="ft-links">' + btn + "</span></p>");
       f.querySelector(".mw-fbl").onclick = function () { feedback(); };
     }
@@ -2737,8 +2732,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // in one wrapped line with no column headings; the legal links and one short legal line.
     if (!f.classList.contains("mwf")) {
       f.classList.add("mwf");
-      var tag = f.querySelector(".ft-tag"), soc = f.querySelector(".soc");
-      if (tag || soc) { var top = document.createElement("div"); top.className = "mwf-top"; if (tag) top.appendChild(tag); if (soc) top.appendChild(soc); f.insertBefore(top, f.firstChild); }
+      var tag = f.querySelector(".ft-tag");
+      if (tag) { var top = document.createElement("div"); top.className = "mwf-top"; top.appendChild(tag); f.insertBefore(top, f.firstChild); }
       var nav = f.querySelector(".static-nav");
       if (nav) {
         var A = {}; [].forEach.call(nav.querySelectorAll("a"), function (x) { A[x.getAttribute("href")] = x; });
@@ -2754,7 +2749,15 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }
     }
     // Acknowledgement of Country (Newcastle: Awabakal and Worimi peoples), kept short.
-    if (!f.querySelector(".ft-ack")) f.insertAdjacentHTML("beforeend", '<p class="ft-ack">Made in Newcastle, on Awabakal and Worimi land. We pay our respects to Elders past and present.</p>');
+    // 24 Dec 2026 (owner): the legal note, the legal links, Report a problem and the
+    // Acknowledgement of Country run together as one paragraph, instead of four blocks
+    // with a gap between each. The wording of each part is unchanged.
+    if (!f.querySelector(".ft-ack")) {
+      var b = f.querySelector(".ft-base");
+      var ack = 'Made in Newcastle, on Awabakal and Worimi land. We pay our respects to Elders past and present.';
+      if (b) { b.classList.add("ft-ack"); b.insertAdjacentHTML("beforeend", ' <span class="ft-made">' + ack + '</span>'); }
+      else f.insertAdjacentHTML("beforeend", '<p class="ft-ack">' + ack + '</p>');
+    }
   }
   // Auto search box for list pages (medicines, deep dives, …) that don't have one yet.
   function listSearch() {

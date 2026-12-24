@@ -1181,7 +1181,8 @@ a.hday-chip:hover .hc-go{text-decoration:underline}
 .back::after{content:"";position:absolute;inset:-13px -10px}
 .mw-about details summary,.mw-faq summary,details.od-rules summary,main details>summary{min-height:44px;padding-top:11px;padding-bottom:11px;box-sizing:border-box;cursor:pointer}
 .static-nav a{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center}
-footer.site .soc a,footer.site .ft-links a,footer.site .mw-fbl{min-height:44px;display:inline-flex;align-items:center}
+footer.site .ft-links a,footer.site .mw-fbl{min-height:44px;display:inline-flex;align-items:center}
+footer.site.mwf .ft-links a,footer.site.mwf .mw-fbl{min-height:0;display:inline}
 .mw-sc-btn{min-height:44px}
 .mwx-all{display:inline-flex;align-items:center;min-height:44px}
 html[data-theme="dark"] .mwstreak b{color:#F08A6E}
@@ -1804,29 +1805,32 @@ a[href*="fridaemia"] .t3-ic,.tl[data-g="fridaemia"] .tl-ic{background:#F6DFA4!im
 .hday-slim .hs-l{align-self:center}
 .hday-slim .hs-also{font-size:14px;line-height:1.4;color:inherit}.hday-slim .hs-also a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
 .mw-strip-t{padding-top:16px;border-top:1px solid var(--line)}.mw-strip-t .tl-ic svg{width:30px;height:30px}
-/* 29 Nov 2026: footer tidy-up (one clean block; overrides the older stacked footer rules) */
-footer.site.mwf{display:block;text-align:left;padding:20px 0 16px;margin-top:32px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+/* 29 Nov 2026: footer tidy-up (one clean block; overrides the older stacked footer rules)
+   24 Dec 2026 (owner): tighter again, and the legal note, legal links, Report a problem and
+   the Acknowledgement of Country run as one wrapped paragraph rather than four blocks. The
+   Follow / Buy me a coffee row is gone. */
+footer.site.mwf{display:block;text-align:left;padding:14px 0 12px;margin-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer.site.mwf>*{margin:0}
-footer.site.mwf .mwf-top{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;padding-bottom:12px}
-footer.site.mwf .ft-tag{font-family:var(--serif,Lora,serif);font-size:16px;color:var(--ink);text-align:left}
+footer.site.mwf .mwf-top{display:flex;justify-content:space-between;align-items:center;gap:4px 24px;flex-wrap:wrap;padding-bottom:7px}
+footer.site.mwf .ft-tag{font-family:var(--serif,Lora,serif);font-size:15px;color:var(--ink);text-align:left}
 footer.site.mwf .ft-tag b{font-weight:700}
-footer.site.mwf .soc{justify-content:flex-end;gap:4px 14px}
-footer.site.mwf .mwf-row{display:flex;flex-wrap:wrap;align-items:center;gap:2px 18px;padding:0 0 14px}
-footer.site.mwf .mwf-row a{color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;padding:7px 0;display:inline-flex;align-items:center}
+footer.site.mwf .mwf-row{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;padding:0 0 8px}
+footer.site.mwf .mwf-row a{color:var(--ink);text-decoration:none;font-weight:500;font-size:13.5px;padding:3px 0;display:inline-flex;align-items:center;min-height:0}
 footer.site.mwf .mwf-row a:hover{text-decoration:underline}
-footer.site.mwf .ft-base{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 20px;border-top:1px solid var(--line);padding-top:12px;font-size:12.5px;text-align:left}
+/* one paragraph: everything flows inline and wraps */
+footer.site.mwf .ft-base{display:block;border-top:1px solid var(--line);padding-top:8px;font-size:12.5px;line-height:1.55;text-align:left}
 footer.site.mwf .ft-note{display:inline;margin:0}
-footer.site.mwf .ft-links{column-gap:16px;justify-content:flex-end}
-footer.site.mwf .ft-ack{margin:6px 0 0;max-width:none;font-size:12px;text-align:left}
+footer.site.mwf .ft-links{display:inline;margin:0}
+footer.site.mwf .ft-links>a,footer.site.mwf .ft-links>button{display:inline;min-height:0;padding:0;font-size:inherit;line-height:inherit;vertical-align:baseline}
+footer.site.mwf .ft-links>*::before{content:"\00b7";margin:0 6px;color:var(--muted)}
+footer.site.mwf .ft-made{display:inline}
+footer.site.mwf .ft-made::before{content:"\00b7";margin:0 6px;color:var(--muted)}
 @media (max-width:600px){
   footer.site.mwf .mwf-top{flex-direction:column;align-items:flex-start}
-  footer.site.mwf .soc{justify-content:flex-start}
-  footer.site.mwf .mwf-row{gap:0 14px}
-  footer.site.mwf .mwf-row a{font-size:13.5px}
-  footer.site.mwf .ft-base{flex-direction:column;align-items:flex-start}
-  footer.site.mwf .ft-links{justify-content:flex-start}
+  footer.site.mwf .mwf-row{gap:0 13px}
+  footer.site.mwf .mwf-row a{font-size:13px}
 }
-footer.site.mwf .ft-links>*+*::before{content:none!important}footer.site.mwf .mwf-top,footer.site.mwf .mwf-row,footer.site.mwf .ft-base,footer.site.mwf .ft-ack{padding-left:4px;padding-right:4px}
+footer.site.mwf .mwf-top,footer.site.mwf .mwf-row,footer.site.mwf .ft-base{padding-left:4px;padding-right:4px}
 /* 29 Nov 2026: phones show "MW" next to the back arrow on game pages (the full name is hidden there) */
 .bar .back .back-mw{display:none}
 @media (max-width:520px){ .bar .back .back-mw{display:inline;font-family:var(--title);font-weight:700;font-size:20px;letter-spacing:.01em;color:var(--brand);margin-right:2px} }
@@ -2060,3 +2064,21 @@ figure.ddfig figcaption{margin-top:10px}
    beside each other, and it stacks better on a phone anyway */
 .qk-ic{display:block;width:34px;height:34px;margin:0 0 6px}
 .dh-c>.qk-ic{width:44px;height:44px}
+
+/* 24 Dec 2026 (owner): "simplify and tighten the footer, less spaces between everything".
+   Later rules in this file re-assert 44px tap targets on footer links, which is what was
+   making the link rows so tall. The targets stay 44px; negative vertical margins pull the
+   rows together so the pitch is about 32px. The legal paragraph's links go inline, so
+   they read as one sentence rather than a row of buttons. */
+footer.site.mwf .mwf-row a{min-height:44px;margin:-6px 0;padding:0}
+footer.site.mwf .ft-links a,footer.site.mwf .ft-links button.mw-fbl{min-height:0;min-width:0;display:inline;padding:0;margin:0;vertical-align:baseline;line-height:inherit}
+footer.site.mwf .ft-base{padding-top:8px}
+footer.site.mwf .ft-tag{margin:0}
+
+/* 24 Dec 2026 (owner): "heart is on its own line looks stupid". The imaging quizzes already
+   put the icon beside the h1, but with an inline style, so .mw-sec-hero itself had no flex
+   rule to inherit. Stamped quiz pages get it from here instead of repeating inline styles. */
+.mw-sec-hero.qk-head{display:flex;align-items:center;gap:12px;margin:6px 0 4px}
+.mw-sec-hero.qk-head>.qk-hero{flex:0 0 auto;width:52px;height:52px;margin:0}
+.mw-sec-hero.qk-head>h1{margin:0}
+@media (max-width:420px){.mw-sec-hero.qk-head{gap:10px}.mw-sec-hero.qk-head>.qk-hero{width:44px;height:44px}}

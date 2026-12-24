@@ -61,7 +61,6 @@
           fb.hidden = false; next.hidden = false;
           var svg = q.querySelector("svg.ecg"); if (svg) svg.classList.add("show");
           upd(); try { next.focus({ preventScroll: true }); } catch (e) {}
-          autoNext(qi, next);
         };
         return b;
       });
@@ -71,23 +70,11 @@
     // auto-advance 3 seconds after an answer (paused while the pointer rests on the explanation); arrows move between questions
     var autoT = null, autoI = null, hold = false;
     function stopAuto() { clearTimeout(autoT); clearInterval(autoI); autoT = autoI = null; qs.forEach(function (q) { var b = q.querySelector(".qk-next"); if (b && b._lab) b.textContent = b._lab; }); }
-    function autoNext(qi, btn) {
-      // 13 Dec 2026 (owner): the last question used to sit there waiting for a click. It now runs the
-      // same 3-second countdown and goes to the score page by itself.
-      stopAuto();
-      var last = qi === qs.length - 1;
-      btn._lab = btn._lab || btn.textContent; var left = 3;
-      btn.textContent = btn._lab + " (" + left + ")";
-      autoI = setInterval(function () {
-        if (hold) return;
-        left--;
-        if (left > 0) { btn.textContent = btn._lab + " (" + left + ")"; return; }
-        stopAuto();
-        if (cur !== qi) return;
-        if (last) end(); else show(qi + 1, true);
-      }, 1000);
-    }
-    qs.forEach(function (q) { var fb = q.querySelector(".qk-fb"); if (fb) { fb.addEventListener("mouseenter", function () { hold = true; }); fb.addEventListener("mouseleave", function () { hold = false; }); } });
+    // 24 Dec 2026 (owner): "Remove all timed prompts to move to next page. Make it a manual
+    // click." The Next button used to show a three-second countdown and move on by itself,
+    // including onto the score page. It now waits for a tap. stopAuto() is kept because the
+    // keyboard and click handlers still call it, and because an older page may be cached
+    // mid-countdown. Timed animations on the score page are untouched.
     document.addEventListener("keydown", function (e) {
       if (!sec.classList.contains("qk-on") || sec.querySelector(".qk-end") || e.altKey || e.ctrlKey || e.metaKey) return;
       var tg = e.target && e.target.tagName; if (/^(INPUT|TEXTAREA|SELECT)$/.test(tg)) return;
