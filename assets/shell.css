@@ -2202,3 +2202,5 @@ html[data-theme="dark"] .mwx-btns button.mwx-skip,html[data-theme="dark"] .mwx-n
   border:1px solid var(--line);border-radius:999px;padding:1px 5px}
 /* the quiz tagline, under the title on the tile */
 .qz-tl small{display:block;margin-top:2px;font-size:11px;line-height:1.25;color:var(--muted);font-weight:500}
+/* one line per name: the row scales anything still too wide rather than wrapping it */
+.qz-tl b{white-space:nowrap}

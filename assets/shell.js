@@ -2245,6 +2245,20 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         }).join("") + "</div>" +
         '<a class="hm-all" href="/quizzes/">All ' + (n || "the") + " quizzes \u203a</a></section>";
     }
+    // 25 Dec 2026 (owner): "make all the quiz names fit one line". Dropping "Quiz" and
+    // shortening the longest topics gets most of the way; real words like Hyperthyroidism
+    // are still wider than the 88px a tile gives on a small phone. Rather than abbreviate a
+    // condition into something nobody searches for, the few that are still over are scaled
+    // down to fit, no smaller than 9.5px.
+    function fitQuizNames() {
+      var ts = document.querySelectorAll(".qz-tl > b");
+      Array.prototype.forEach.call(ts, function (b) {
+        b.style.fontSize = "";
+        var box = b.parentNode.clientWidth - 14;
+        if (box <= 0) return;
+        for (var px = 12; px >= 9.5 && b.scrollWidth > box; px -= 0.5) b.style.fontSize = px + "px";
+      });
+    }
     function lookupRow() {
       if (NORMIE) return "";
       var num = function (k, href, label) {
@@ -2442,6 +2456,13 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         slimRow('g-labs', '/labs/', 'Labs', 'Experiments, outside the daily run.') +
         '</div>' + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
+      // measured before the web font arrives, Pharmacology was sized against the fallback
+      // and then overflowed once Poppins loaded, so fit again when the fonts are ready
+      try {
+        fitQuizNames();
+        window.addEventListener("resize", fitQuizNames);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitQuizNames);
+      } catch (e) {}
       var fb = document.getElementById("hm-find");
       if (fb) fb.onclick = function () { try { siteSearch(""); } catch (e) { location.href = "/conditions/"; } };
       if (allg && !NORMIE) {

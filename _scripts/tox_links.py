@@ -32,6 +32,27 @@ TOXINS = LIB + "toxins/"         # envenoming: snakes, spiders, marine, plants, 
 # Confirmed to exist. Add to this as links are checked, one at a time.
 SPECIFIC = {}
 
+# 25 Dec 2026: answers whose subject we already cover under another name. Checked that each
+# target exists and genuinely covers the agent, so these need an alias rather than a new sheet.
+OURS = {
+    "Irukandji": "/irukandji-syndrome/",
+    "Box jellyfish": "/marine-stings/",
+    "Bluebottle": "/marine-stings/",
+    "Blue-ringed octopus": "/marine-stings/",
+    "Stonefish": "/marine-stings/",
+    "Lionfish": "/marine-stings/",
+    "Sea urchin": "/marine-stings/",
+    "Stingray": "/marine-stings/",
+    "Cone snail": "/marine-stings/",
+    "Fentanyl patch": "/medicines/opioids/",
+    "Long-acting oxycodone": "/medicines/opioids/",
+    "Redback spider": "/bites-and-stings/",
+    "White-tailed spider": "/bites-and-stings/",
+    "Funnel-web spider": "/bites-and-stings/",
+    "Jack jumper ant": "/bites-and-stings/",
+    "Paralysis tick": "/bites-and-stings/",
+}
+
 # Answers that are envenoming or a natural toxin rather than a drug or chemical.
 NATURAL = re.compile(
     r"snake|spider|taipan|adder|octopus|jellyfish|bluebottle|irukandji|stonefish|lionfish|"
@@ -50,7 +71,7 @@ def answers():
 
 
 def link_for(a, pages):
-    url = al.ALIAS.get(a) or pages.get(al.norm(a))
+    url = OURS.get(a) or al.ALIAS.get(a) or pages.get(al.norm(a))
     if url:
         return url, "sheet"
     if a in SPECIFIC:

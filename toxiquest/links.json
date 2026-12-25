@@ -52,20 +52,20 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Blue-ringed octopus": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Bluebottle": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Boric acid": {
 "k": "library",
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Box jellyfish": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Button battery": {
 "k": "library",
@@ -144,8 +144,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Cone snail": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Coral trout": {
 "k": "library",
@@ -220,8 +220,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Fentanyl patch": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicines/opioids/"
 },
 "Fermented seal": {
 "k": "library",
@@ -236,8 +236,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Funnel-web spider": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/bites-and-stings/"
 },
 "GHB": {
 "k": "library",
@@ -300,8 +300,8 @@
 "u": "/medicines/iron-tablets/"
 },
 "Irukandji": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/irukandji-syndrome/"
 },
 "Isoniazid": {
 "k": "library",
@@ -312,8 +312,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Jack jumper ant": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/bites-and-stings/"
 },
 "Japanese star anise": {
 "k": "library",
@@ -344,8 +344,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Lionfish": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Liquorice root": {
 "k": "library",
@@ -356,8 +356,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Long-acting oxycodone": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicines/opioids/"
 },
 "Loperamide": {
 "k": "library",
@@ -452,8 +452,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Paralysis tick": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/bites-and-stings/"
 },
 "Paralytic shellfish poisoning": {
 "k": "library",
@@ -524,8 +524,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Redback spider": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/bites-and-stings/"
 },
 "Rhubarb leaves": {
 "k": "library",
@@ -552,8 +552,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Sea urchin": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Seared tuna": {
 "k": "library",
@@ -588,12 +588,12 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Stingray": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Stonefish": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/marine-stings/"
 },
 "Strychnine": {
 "k": "library",
@@ -680,8 +680,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "White-tailed spider": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/bites-and-stings/"
 },
 "Wild honey": {
 "k": "library",

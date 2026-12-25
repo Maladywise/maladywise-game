@@ -120,9 +120,55 @@ TAGLINE = {
 }
 
 
+# 25 Dec 2026 (owner): "Make all the quiz names on the home page fit one line." A tile is 88px
+# wide inside its padding on a 360px phone, which is about twelve characters, so the word
+# "Quiz" is dropped from the tile (the heading above already says Medical quizzes) and the
+# longest topics get a shorter name here. The row then auto-shrinks anything still over.
+SHORT = {
+    "/medical-specialty-quiz/": "Which specialty",
+    "/anatomy-quiz/lungs/": "Lungs",
+    "/anatomy-quiz/digestive-system/": "Digestion",
+    "/anatomy-quiz/head-and-neck/": "Head & neck",
+    "/anatomy-quiz/heart/": "Heart",
+    "/anatomy-quiz/brain/": "Brain",
+    "/anatomy-quiz/skull/": "Skull",
+    "/anatomy-quiz/muscles/": "Muscles",
+    "/anatomy-quiz/bones/": "Bones",
+    "/anatomy-quiz/ear/": "Ear",
+    "/anatomy-quiz/eye/": "Eye",
+    "/anatomy-quiz/spine/": "Spine",
+    "/anatomy-quiz/lower-limb/": "Lower limb",
+    "/anatomy-quiz/upper-limb/": "Upper limb",
+    "/anatomy-quiz/coronary-arteries/": "Coronaries",
+    "/anatomy-quiz/cranial-nerves/": "Cranial nerves",
+    "/anatomy-quiz/circle-of-willis/": "Circle of Willis",
+    "/anatomy-quiz/dermatomes/": "Dermatomes",
+    "/kidney-function-quiz/": "Kidney function",
+    "/ehlers-danlos-syndrome-quiz/": "Ehlers-Danlos",
+    "/atypical-presentations-quiz/": "Atypical cases",
+    "/medical-abbreviations-quiz/": "Abbreviations",
+    "/medical-terminology-quiz/": "Terminology",
+    "/off-label-medicines-quiz/": "Off-label",
+    "/dosage-calculation-quiz/": "Dosages",
+    "/rheumatoid-arthritis-quiz/": "Rheumatoid",
+    "/cpr-and-first-aid-quiz/": "First aid",
+    "/first-aid-quiz/": "First aid",
+    "/high-blood-pressure-quiz/": "Blood pressure",
+    "/high-cholesterol-quiz/": "Cholesterol",
+    "/high-potassium-quiz/": "Potassium",
+    "/infectious-diseases-quiz/": "Infections",
+    "/atrial-fibrillation-quiz/": "AF",
+    "/guillain-barre-syndrome-quiz/": "Guillain-Barr\u00e9",
+    "/daily-medical-quiz/": "Daily quiz",
+}
+
+
 def short(title, slug):
     """A tile-sized name: drop the subtitle, keep 'quiz' on the end."""
-    t = re.sub(r"\s*[:\u2013\u2014].*$", "", title).strip()
+    # a dash only ends the title when it is spaced like a subtitle separator; "Guillain-Barre"
+    # and "Ehlers-Danlos" were being cut in half by the old pattern
+    t = re.sub(r"\s*:.*$", "", title)
+    t = re.sub(r"\s+[\u2013\u2014-]\s+.*$", "", t).strip()
     t = re.sub(r"\s*\(.*?\)\s*$", "", t).strip()
     if not re.search(r"quiz(zes)?$", t, re.I):
         t += " quiz"
@@ -146,7 +192,14 @@ def main():
         # the hubs are not single quizzes; they have their own link under the row
         if url in ("/quizzes/", "/anatomy-quiz/"):
             continue
-        row = {"u": url, "n": short(title, url), "i": ic.group(1)}
+        # the tile drops "Quiz": the heading says Medical quizzes, and 88px is twelve characters
+        name = SHORT.get(url) or re.sub(r"\s*quiz(zes)?$", "", short(title, url), flags=re.I).strip()
+        # "Coeliac Disease" was still over at the smallest phone width even at the 9.5px floor.
+        # Dropping a trailing Disease or Syndrome from the longer names costs nothing: nobody
+        # reads "Coeliac" on a medical quiz tile and wonders which coeliac.
+        if len(name) > 12:
+            name = re.sub(r"\s+(disease|syndrome)$", "", name, flags=re.I)
+        row = {"u": url, "n": name, "i": ic.group(1)}
         if TAGLINE.get(url):
             row["t"] = TAGLINE[url]
         out.append(row)
