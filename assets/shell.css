@@ -2084,3 +2084,65 @@ footer.site.mwf .ft-tag{margin:0}
 .mw-sec-hero.qk-head>.qk-hero{flex:0 0 auto;width:52px;height:52px;margin:0}
 .mw-sec-hero.qk-head>h1{margin:0}
 @media (max-width:420px){.mw-sec-hero.qk-head{gap:10px}.mw-sec-hero.qk-head>.qk-hero{width:44px;height:44px}}
+
+/* ---------------------------------------------------------------------------
+   25 Dec 2026 (owner): the Next / More / Skip bar, option B. Three squircles
+   side by side instead of stacked pills, colour-coded by what they do: green
+   to go on, amber to stay with this game, red to skip.
+
+   Only the three verbs are coloured. "All Labs", "Today's puzzles" and the
+   mode toggle share the .mwx-skip class but navigate rather than skip, so
+   they stay neutral; they are told apart by being links rather than buttons.
+   --------------------------------------------------------------------------- */
+.mwx-btns,
+.mwx-nexttop .mwx-btns{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;
+  width:100%;max-width:440px;margin:0 auto;flex-wrap:initial}
+/* the old two-column rules made a lone third child span the row */
+.mwx-nexttop .mwx-btns>:last-child:nth-child(odd){grid-column:auto}
+.mwx-nexttop.mwx-lead .mwx-btns .mwx-today{grid-column:auto;min-height:66px;font-size:14px}
+
+.mwx-btns>*,
+.mwx-nexttop .mwx-btns>*{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  min-width:0;min-height:66px;margin:0;padding:10px 7px;border:1.5px solid transparent;
+  border-radius:16px;font:600 13.5px/1.15 Poppins,system-ui,sans-serif;text-align:center;
+  text-decoration:none;cursor:pointer;box-shadow:none}
+/* three to a row leaves about 113px each on a phone, so a one-line sub-label cut with an
+   ellipsis ("another Labs ...") loses the useful half. Let it run to two lines instead. */
+.mwx-btns small,
+.mwx-nexttop .mwx-btns small{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  max-width:100%;font-size:11px;font-weight:500;opacity:.8;line-height:1.2;
+  white-space:normal;overflow:hidden;overflow-wrap:anywhere}
+
+/* go on */
+.mwx-btns .mwx-today,.mwx-nexttop .mwx-btns .mwx-today{
+  background:#E4F3EB!important;color:#1B6B44!important;border-color:#BFE3D0;box-shadow:none}
+/* stay with this game */
+.mwx-btns .mwx-more2,.mwx-nexttop .mwx-btns .mwx-more2{
+  background:#FBEFD9!important;color:#8A5810!important;border-color:#EED9AE;box-shadow:none}
+/* skip */
+.mwx-btns button.mwx-skip,.mwx-nexttop .mwx-btns button.mwx-skip{
+  background:#FBE7E4!important;color:#A33629!important;border-color:#F0C8C2!important;
+  text-decoration:none;box-shadow:none}
+/* navigational, not a skip */
+.mwx-btns a.mwx-skip,.mwx-nexttop .mwx-btns a.mwx-skip,
+.mwx-btns .mwx-mode,.mwx-nexttop .mwx-btns .mwx-mode{
+  background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important;
+  text-decoration:none;box-shadow:none}
+
+.mwx-btns>*:hover{filter:brightness(.97)}
+.mwx-btns>*:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+html[data-theme="dark"] .mwx-btns .mwx-today,html[data-theme="dark"] .mwx-nexttop .mwx-btns .mwx-today{
+  background:#17352663!important;color:#7FD6A6!important;border-color:#2C5B43}
+html[data-theme="dark"] .mwx-btns .mwx-more2,html[data-theme="dark"] .mwx-nexttop .mwx-btns .mwx-more2{
+  background:#3A2C1263!important;color:#E7BC72!important;border-color:#5C4620}
+html[data-theme="dark"] .mwx-btns button.mwx-skip,html[data-theme="dark"] .mwx-nexttop .mwx-btns button.mwx-skip{
+  background:#3A1E1B63!important;color:#F0A196!important;border-color:#5C2F29!important}
+
+@media (max-width:360px){
+  .mwx-btns>*,.mwx-nexttop .mwx-btns>*{font-size:12.5px;padding:9px 5px}
+  .mwx-btns small,.mwx-nexttop .mwx-btns small{font-size:10.5px}
+}
