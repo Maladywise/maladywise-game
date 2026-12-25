@@ -479,6 +479,11 @@ window.MW_XGAMES = [
     } catch (e) { return FALLBACK.slice(); }
   })();
   // 5 Dec 2026: Mergeon and Basil + Clover sit in the one list with the rest, but always last, and they never take a heat badge.
+  // 25 Dec 2026 (owner): "Move GP school and Mergeon to the end of the daily games list but
+  // don't include in the daily run. Move nomulous, triagic and bunkemia to this section too."
+  // Everything here sits after the chequered flag that closes the run. The three Labs games
+  // carry a Labs tag; they were already outside the run, just mixed into the grid.
   window.MW_PINNED = ["mergeon", "basil-clover"];
+  window.MW_LABSTAG = ["nomulous", "triagic", "bunkemia"];
   window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["glimpsis", 3]], normie: MW_START.normie };
 })();

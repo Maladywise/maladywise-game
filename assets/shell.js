@@ -2017,6 +2017,40 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // 4 Dec 2026: the hide-games feature was removed. Every daily game shows in the one list.
     // 5 Dec 2026: Mergeon and Basil + Clover stay in the one list, pinned to the end, and never rank for a heat badge.
     function isPinned(id) { return (window.MW_PINNED || []).indexOf(id) > -1; }
+    var LABSTAG = window.MW_LABSTAG || [];
+    // the Labs tag already says these sit outside the run, so the line says what the game is
+    var LABBLURB = { nomulous: "Eponyms", triagic: "Sort the waiting room", bunkemia: "Myth or medicine" };
+    // 25 Dec 2026 (owner): "Move GP school and Mergeon to the end of the daily games list but
+    // don't include in the daily run. Move nomulous, triagic and bunkemia to this section too
+    // so they are visible but not part of the daily run. Put a labs label on them."
+    // These are not in the grid's own list: Arcade was split out on 8 December and Labs games
+    // belong to the Labs run, so they have to be added rather than sorted into place. A
+    // chequered flag marks where the run ends and this section begins.
+    function flagTile() {
+      return '<div class="tl tl-flag" aria-hidden="true"><span class="tl-flagic">\ud83c\udfc1</span>' +
+        '<b>End of today\u2019s run</b><small>Below: play any time, not counted</small></div>';
+    }
+    function afterRun() {
+      if (NORMIE) return "";
+      var out = "";
+      // Labs games are not in MW_GAMES; they live in LABS_PAGES as [id, name, path].
+      LABSTAG.forEach(function (id) {
+        var lp = LABS_PAGES.filter(function (x) { return x[0] === id; })[0];
+        if (!lp) return;
+        out += '<a class="tl tl-lab tl-after" href="' + lp[2] + '"><span class="tl-ic">' +
+          '<img src="/assets/mascots/' + id + '.svg" width="34" height="34" alt="" loading="lazy"></span>' +
+          "<b>" + esc2(lp[1]) + "</b><small>" + (LABBLURB[id] || "Outside the daily run") + "</small></a>";
+      });
+      extraList().forEach(function (x) {
+        if (x[0] !== "mergeon") return;
+        out += extraTile(x, (get("mw-tdone", {}) || {})[x[0]] === sydToday(), "");
+      });
+      out += '<a class="tl tl-after" href="/gp-school/"><span class="tl-ic">' +
+        '<img src="/assets/mascots/gpschool.svg" width="34" height="34" alt="" loading="lazy"></span>' +
+        '<b>GP School</b><small>Free GP training</small></a>';
+      return out ? flagTile() + out : "";
+    }
+
     function tiles(skip) {
       // 5 Dec 2026 (owner): weekly games (Arrhythmix and friends) stay on the grid every day, dimmed
       // and tagged with the days they run, instead of vanishing. Players asked where the ECG went.
@@ -2054,10 +2088,13 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var all = runGames(), swept = all.length && !playLeft().length;
       return '<section class="tls" id="g-more" aria-labelledby="t3h"><div class="t3-head"><h2 id="t3h">Today\u2019s Puzzles</h2><span class="t3-right">' + streakPill() + '<a class="mw-mestat" href="/me/">\ud83c\udfc5 My stats</a></span></div>' +
         (swept ? doneCard(all.length) : "") +
+        // 25 Dec 2026 (owner): a chequered flag closes the daily run. Everything after it -
+        // the Labs games, Mergeon, Basil + Clover and GP School - is there to be seen and
+        // played, but is not part of today's run and does not count towards finishing it.
         '<div class="tl-grid">' + playTile() + items.map(function (it) {
           var bd = BADGE[it.id], c = bd ? chip(bd) : "", h = it.g ? tile(it.g, c) : it.h ? timedTile(it.h, true, it.done, c) : extraTile(it.x, it.done, c);
           return bd ? h.replace('class="tl', 'class="tl tl-' + bd[2]) : h;
-        }).join("") + hiddenTiles(false) + "</div></section>"; // closed timed games sit at the end with their HIDDEN stamp (24 Nov 2026)
+        }).join("") + hiddenTiles(false) + afterRun() + "</div></section>"; // closed timed games sit at the end with their HIDDEN stamp (24 Nov 2026)
     }
     // Daily games that aren't in MW_GAMES yet (Medical only). Shown at the end of the grid; can be hidden like the rest.
     var EXTRA = [["mergeon", "Mergeon", "mergeon", "Organ merge game", "#5E7A2E", "#A8C77A", "all", "Sea creature merge game"], ["basil-clover", "Basil + Clover", "basil", "Cat chaos", "#2B5E80", "#8EB8E8", "all"]]; // 29 Nov 2026: arcade games are normal tiles now (Nomulous moved to Labs 26 Nov)
