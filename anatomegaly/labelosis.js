@@ -74,16 +74,36 @@
   var SASS = {
     right: ["Correct. Smug is allowed.", "Nailed it. Anatomy lab flashbacks?", "Yes. The cadaver nods approvingly.", "Spot on. Gray would be proud.", "Correct. Textbook, literally.", "That’s the one. Gold star.", "Right. You’ve clearly done the reading."],
     wrong: ["Close. Anatomically speaking, no.", "Wrong side of the body, metaphorically.", "Bold. Incorrect, but bold.", "That’s a real structure. Just not this one.", "The anatomy textbook would like a word.", "Not quite. Happens to surgeons too.", "Respectfully: no."],
-    win: [["Survived. Barely, but it counts.", "Three out of five. A pass is a pass."], ["Four out of five. Registrar energy.", "Four. Nearly flawless. Nearly."], ["Perfect five. Do you teach this?", "Five from five. The anatomy lab salutes you."]],
+    // 25 Dec 2026 (owner): these used to name the score ("Three out of five"), written when
+    // every day had five rounds. Weekdays have three, so a perfect three was congratulated
+    // as "Three out of five. A pass is a pass." The heading already prints the real score,
+    // so the lines just react to how well it went.
+    win: { scrape: ["Survived. Barely, but it counts.", "A pass is a pass.", "Scraped home. The cadaver says nothing."],
+           good: ["Registrar energy.", "Nearly flawless. Nearly.", "Strong work. One got away."],
+           perfect: ["Flawless. Do you teach this?", "The anatomy lab bows.", "Every one. Gray would be proud."] },
     lose: ["The diagrams win today. Rematch tomorrow.", "Under the pass mark. The explanations are a free lesson.", "Not today. Tomorrow’s body parts are already labelled.", "Rough one. Even surgeons check the textbook."]
   };
   if (NORMIE) SASS = {
     right: ["Correct. Somewhere a nature narrator nods.", "Nailed it. Nature documentary energy.", "Yes. The octopus applauds. With all eight arms.", "Spot on. Zookeeper material.", "Correct. Weird, but correct.", "That’s the one. Have a gold star. Or a fish.", "Right. You’ve clearly been watching animal videos."],
     wrong: ["Close. The animal disagrees.", "Bold. Incorrect, but bold.", "That’s a real thing. Just not this one.", "Nature says no.", "The owl turned its head 270 degrees to look away.", "Respectfully: no.", "Plausible. Also wrong."],
-    win: [["Survived. Barely, but it counts.", "Three out of five. A pass is a pass."], ["Four out of five. Wildlife ranger energy.", "Four. Nearly flawless. Nearly."], ["Perfect five. Do you live in a zoo?", "Five from five. The octopus is clapping. Eight times."]],
+    win: { scrape: ["Survived. Barely, but it counts.", "A pass is a pass.", "Scraped home. The octopus shrugs."],
+           good: ["Wildlife ranger energy.", "Nearly flawless. Nearly.", "Strong work. One slipped away."],
+           perfect: ["Flawless. Do you live in a zoo?", "The whole animal kingdom applauds.", "Every one. Remarkable."] },
     lose: ["The animals win today. Rematch tomorrow.", "Under the pass mark. The explanations are a free nature doco.", "Not today. Tomorrow’s critters are already lining up.", "Rough one. Nature is weird. That’s the point."]
   };
   var NCHEER = ["Gills out. Very impressed.", "Eight arms couldn’t have done it better.", "Wildlife ranger energy.", "Nature documentary narrator voice: magnificent.", "I’d regrow a leg just to see that again.", "Zoo-level knowledge.", "Owl-ready a genius.", "Feet up, facts down.", "Day off, and you’re still this sharp?", "Weird animal facts: mastered."];
+  function align(el) {
+    if (!el || !window.requestAnimationFrame) { if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        var pad = 8, bar = document.querySelector("header.site, .site-head, #mw-bar");
+        if (bar && getComputedStyle(bar).position === "sticky") pad += bar.getBoundingClientRect().height;
+        var y = el.getBoundingClientRect().top + window.pageYOffset - pad;
+        try { window.scrollTo({ top: Math.max(0, y), behavior: "smooth" }); } catch (e) { window.scrollTo(0, Math.max(0, y)); }
+      });
+    });
+  }
+
   function scrollToMsg() {
     var m = $("msg"); if (!m || !window.scrollTo) return;
     var y = m.getBoundingClientRect().top + (window.pageYOffset || 0) - 72;   // clear of the site header
@@ -192,7 +212,7 @@
     if (P.difficulty === "Einstein") {
       say(win ? "⚛️ Einstein passed. Roughly a once-in-50-days set, and you named the lot. Screenshot this." : (NORMIE ? "Even Einstein would have asked a zookeeper. Respect for taking on the rare one." : "Even Einstein would have reached for the atlas. Respect for taking on the rare one."));
       if (win && isLive()) { var tro = load(PFX + "mw-einstein", []); if (!tro.some(function (t) { return t.g === "labelosis" && t.d === today; })) { tro.push({ g: "labelosis", d: today }); put(PFX + "mw-einstein", tro); } }
-    } else say(win ? pick(N === 1 ? (NORMIE ? ["Named it. The octopus approves.", "Spot on. Wildlife ranger energy."] : ["Named it. The anatomy lab approves.", "Spot on. Textbook."]) : SASS.win[s - PASS]) : pick(SASS.lose));
+    } else say(win ? pick(N === 1 ? (NORMIE ? ["Named it. The octopus approves.", "Spot on. Wildlife ranger energy."] : ["Named it. The anatomy lab approves.", "Spot on. Textbook."]) : SASS.win[s === N ? "perfect" : (s - PASS > 0 ? "good" : "scrape")]) : pick(SASS.lose));
   }
   $("opts").addEventListener("click", function (e) {
     var b = e.target.closest(".opt"); if (!b || !P || st.done || b.disabled || view !== st.picks.length) return;
@@ -206,8 +226,13 @@
     scrollToMsg();
   });
   $("next").addEventListener("click", function () {
-    if (view < N - 1) { view++; say(""); paint(); $("pips").scrollIntoView({ behavior: "smooth", block: "start" }); }
-    else $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+    // 25 Dec 2026 (owner): "the third question wouldn't scroll up properly". scrollIntoView ran
+    // in the same tick as paint(), so it measured the page while the taller previous round was
+    // still laid out; the page then got shorter and the browser clamped the scroll back. Worst
+    // on the last round, where the page is shortest. Align on the next frame, and offset by the
+    // sticky bar so the pips are not hidden behind it.
+    if (view < N - 1) { view++; say(""); paint(); align($("pips")); }
+    else align($("result"));
   });
 
   // ---------- load ----------
