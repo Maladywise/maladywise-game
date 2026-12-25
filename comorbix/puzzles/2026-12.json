@@ -1370,15 +1370,15 @@
     "info": "Marie Curie found polonium and radium. Curium is named after the Curies."
    },
    {
-    "label": "External-beam radiotherapy",
+    "label": "Orthopoxviruses",
     "level": 3,
     "words": [
-     "LINAC",
-     "COBALT",
-     "GAMMA KNIFE",
-     "PROTON"
+     "VARIOLA",
+     "VACCINIA",
+     "COWPOX",
+     "ECTROMELIA"
     ],
-    "info": "Linac = linear accelerator. Gamma Knife focuses cobalt beams on the brain. Protons stop at a set depth."
+    "info": "Smallpox (variola), its vaccine virus, cowpox and mousepox (ectromelia) share a genus with mpox virus. Chickenpox is a herpesvirus."
    },
    {
     "label": "Boxing Day punches",

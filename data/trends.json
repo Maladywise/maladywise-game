@@ -2897,6 +2897,32 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-24T08:45Z via workflow dispatch. Sensitive: Ewing sarcoma cluster stated as fact only (no cause found), no blame. Skipped: MERS (22 Dec), salmonella (24 Dec), dementia jab (used 22 and 24 Dec), Bundibugyo Ebola and Nipah in Telangana (ongoing deaths), named people and celebrity terms. Not fixed: Dxtective 25 Dec (holiday heart) repeats the topic of the 24 Dec 9am MCQ."
+  },
+  {
+   "date": "2026-12-26",
+   "main_theme": "Clade Ib mpox spreading within the US (CDC Health Advisory CDCHAN-00535, 21 Dec 2026: 360+ confirmed clade Ib cases in 31 states and Puerto Rico since Nov 2024, most new cases without travel; general-population risk low). Discovery of radium (priority 4) and Candy Cane Day (priority 5) stay as nods via the monthly build's radium-themed Wordemic, Panelysis, Dxtective, Anatomegaly, Comorbix and Zebritis.",
+   "source": "trend",
+   "terms_used": [
+    "clade Ib mpox, 31 US states (CDC HAN 21 Dec 2026): Gridectomy STATE clue",
+    "orthopoxviruses (ICTV: variola, vaccinia, cowpox, ectromelia): Comorbix group 'Orthopoxviruses' replaces 'External-beam radiotherapy' (second radiation group)",
+    "cidofovir/brincidofovir with tecovirimat for severe mpox (CDC HAN; PALM007/STOMP): Wordemic Long CIDOFOVIR replaces VENTILATOR (moved to reserve.json); cidofovir added to wordemic/words9.txt",
+    "FDA tissue donor TB screening guidance (Becker's 22 Dec 2026): Zebritis 'Name a tissue that can be donated in Australia' (health.gov.au list; amniotic tissue unicorn) replaces ICRP tissue weighting factors",
+    "9am MCQ: already scheduled (radium girls), left as is"
+   ],
+   "niche_terms": [
+    "clade Ib vs IIb mpox",
+    "ectromelia (mousepox) / orthopoxvirus genus",
+    "cidofovir and brincidofovir",
+    "FDA adds TB to tissue donor screening",
+    "amniotic tissue donation"
+   ],
+   "games": [
+    "gridectomy",
+    "comorbix",
+    "wordemic-long",
+    "zebritis"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-25T08:45Z via workflow dispatch; Christmas Day lists were thin (COVID, salmonella, MERS already used 22-25 Dec). Skipped: Bundibugyo Ebola and Nipah in Telangana (ongoing deaths), celebrity health terms (Bruce Willis, Clint Eastwood), tsunami (no current event; 2004 anniversary is sensitive). Mpox handled factually, no stigma. Also fixed Weekend Triviosis wording copied from weekday quizzes: 26 Dec 'Today is World Meditation Day' -> 'Monday was', Joule 'born on this date' -> 'Christmas Eve 1818'; 27 Dec Ramanujan 'born on this day' -> '22 December 1887'. _scripts/triv_weekend.py copies questions verbatim, so a re-run would bring these back."
   }
  ],
  "suggested_days": [
