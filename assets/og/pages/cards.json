@@ -244,6 +244,13 @@
 "label": "Condition",
 "title": "Do I Need Antibiotics?"
 },
+"anticholinergic-syndrome": {
+"url": "/anticholinergic-syndrome/",
+"key": "828db7972be2",
+"v": "6c9c3ef3",
+"label": "Condition",
+"title": "Anticholinergic syndrome"
+},
 "anxiety": {
 "url": "/anxiety/",
 "key": "5ffcc1a5d238",
@@ -713,6 +720,13 @@
 "label": "Condition",
 "title": "Carbon monoxide poisoning"
 },
+"cardiac-glycoside-poisoning": {
+"url": "/cardiac-glycoside-poisoning/",
+"key": "b64e1381a0c5",
+"v": "8916a890",
+"label": "Condition",
+"title": "Cardiac glycosides"
+},
 "carotid-artery-dissection": {
 "url": "/carotid-artery-dissection/",
 "key": "d9c07f223b5d",
@@ -740,6 +754,13 @@
 "v": "925abbee",
 "label": "Condition",
 "title": "Cauda equina syndrome"
+},
+"caustic-ingestion": {
+"url": "/caustic-ingestion/",
+"key": "5ac8c870f4de",
+"v": "ff723b88",
+"label": "Condition",
+"title": "Caustic ingestion"
 },
 "cellulitis": {
 "url": "/cellulitis/",
@@ -1195,6 +1216,13 @@
 "v": "848d7b62",
 "label": "Practice quiz",
 "title": "Cushing’s Syndrome"
+},
+"cyanide-poisoning": {
+"url": "/cyanide-poisoning/",
+"key": "813af9e8a2e3",
+"v": "5fbb95e5",
+"label": "Condition",
+"title": "Cyanide"
 },
 "cyclical-vomiting-syndrome": {
 "url": "/cyclical-vomiting-syndrome/",
@@ -2631,6 +2659,13 @@
 "label": "Condition",
 "title": "Lithium toxicity"
 },
+"local-anaesthetic-toxicity": {
+"url": "/local-anaesthetic-toxicity/",
+"key": "e1f8b45b18b7",
+"v": "c4052809",
+"label": "Condition",
+"title": "Local anaesthetic toxicity"
+},
 "long-covid": {
 "url": "/long-covid/",
 "key": "f4da6efa1b3f",
@@ -3933,6 +3968,13 @@
 "label": "Condition",
 "title": "Murray Valley encephalitis"
 },
+"mushroom-poisoning": {
+"url": "/mushroom-poisoning/",
+"key": "6ea2e8c8d168",
+"v": "35f51b8d",
+"label": "Condition",
+"title": "Mushroom poisoning"
+},
 "myasthenia-gravis": {
 "url": "/myasthenia-gravis/",
 "key": "8fceb290b0c7",
@@ -4065,6 +4107,13 @@
 "v": "afc98562",
 "label": "Condition",
 "title": "Oral Thrush in Babies"
+},
+"organophosphate-poisoning": {
+"url": "/organophosphate-poisoning/",
+"key": "2466a1ddba09",
+"v": "d1375fa7",
+"label": "Condition",
+"title": "Organophosphates"
 },
 "osteoarthritis": {
 "url": "/osteoarthritis/",
@@ -5067,6 +5116,13 @@
 "label": "Condition",
 "title": "Septic arthritis"
 },
+"serotonin-toxicity": {
+"url": "/serotonin-toxicity/",
+"key": "71496e6dad4d",
+"v": "72d340d4",
+"label": "Condition",
+"title": "Serotonin toxicity"
+},
 "sexually-transmitted-infections": {
 "url": "/sexually-transmitted-infections/",
 "key": "e69582287291",
@@ -5234,6 +5290,13 @@
 "v": "e2762756",
 "label": "Rare condition",
 "title": "Smith-Magenis syndrome"
+},
+"snake-bite": {
+"url": "/snake-bite/",
+"key": "82ac6e89eee3",
+"v": "acfdeb6b",
+"label": "Condition",
+"title": "Snake bite"
 },
 "social-media": {
 "url": "/social-media/",
@@ -6067,6 +6130,13 @@
 "v": "0e36f902",
 "label": "Condition",
 "title": "Tourette Syndrome"
+},
+"toxic-alcohol-poisoning": {
+"url": "/toxic-alcohol-poisoning/",
+"key": "2074f6479414",
+"v": "4ef5b24a",
+"label": "Condition",
+"title": "Toxic alcohols"
 },
 "toxic-shock-syndrome": {
 "url": "/toxic-shock-syndrome/",

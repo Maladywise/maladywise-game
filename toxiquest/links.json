@@ -24,16 +24,16 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Angel’s trumpet": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/anticholinergic-syndrome/"
 },
 "Antifreeze": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/toxic-alcohol-poisoning/"
 },
 "Apricot kernels": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/cyanide-poisoning/"
 },
 "Arsenic": {
 "k": "sheet",
@@ -44,12 +44,12 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Benzocaine or prilocaine spray": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/local-anaesthetic-toxicity/"
 },
 "Bitter cassava": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/cyanide-poisoning/"
 },
 "Blue-ringed octopus": {
 "k": "sheet",
@@ -68,8 +68,8 @@
 "u": "/marine-stings/"
 },
 "Button battery": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/caustic-ingestion/"
 },
 "Cadmium fume": {
 "k": "library",
@@ -80,16 +80,16 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Camp stove": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/toxic-alcohol-poisoning/"
 },
 "Cane toad": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/cardiac-glycoside-poisoning/"
 },
 "Carbon monoxide": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/carbon-monoxide-poisoning/"
 },
 "Carprofen": {
 "k": "library",
@@ -100,8 +100,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Cheap cocktails": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/toxic-alcohol-poisoning/"
 },
 "Cheese and salami board": {
 "k": "library",
@@ -140,8 +140,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Common ink cap": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/mushroom-poisoning/"
 },
 "Cone snail": {
 "k": "sheet",
@@ -168,12 +168,12 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Deadly nightshade": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/anticholinergic-syndrome/"
 },
 "Death cap": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/mushroom-poisoning/"
 },
 "Dextromethorphan": {
 "k": "library",
@@ -184,20 +184,20 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Digoxin": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/cardiac-glycoside-poisoning/"
 },
 "Diphenhydramine": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/anticholinergic-syndrome/"
 },
 "Drain cleaner": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/caustic-ingestion/"
 },
 "Eastern brown snake": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/snake-bite/"
 },
 "Ephedrine": {
 "k": "library",
@@ -212,12 +212,12 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Exhaust fumes": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/carbon-monoxide-poisoning/"
 },
 "False morel": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/mushroom-poisoning/"
 },
 "Fentanyl patch": {
 "k": "sheet",
@@ -228,12 +228,12 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Fly agaric": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/mushroom-poisoning/"
 },
 "Foxglove": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/cardiac-glycoside-poisoning/"
 },
 "Funnel-web spider": {
 "k": "sheet",
@@ -260,8 +260,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Hand sanitiser": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/toxic-alcohol-poisoning/"
 },
 "Heat stroke": {
 "k": "library",
@@ -284,16 +284,16 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Insecticide concentrate": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/organophosphate-poisoning/"
 },
 "Insulin": {
 "k": "library",
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Iodine": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/caustic-ingestion/"
 },
 "Iron tablets": {
 "k": "sheet",
@@ -336,12 +336,12 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Lemonade bottle": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/toxic-alcohol-poisoning/"
 },
 "Lily of the valley": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/cardiac-glycoside-poisoning/"
 },
 "Lionfish": {
 "k": "sheet",
@@ -396,16 +396,16 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Mulga (king brown) snake": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/snake-bite/"
 },
 "Mulga snake": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/snake-bite/"
 },
 "Nerve block catheter": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/local-anaesthetic-toxicity/"
 },
 "Niacin": {
 "k": "sheet",
@@ -432,16 +432,16 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Oleander": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/cardiac-glycoside-poisoning/"
 },
 "Organophosphate": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/organophosphate-poisoning/"
 },
 "Organophosphate insecticide": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/organophosphate-poisoning/"
 },
 "Paracetamol": {
 "k": "sheet",
@@ -520,8 +520,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Red-bellied black": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/snake-bite/"
 },
 "Redback spider": {
 "k": "sheet",
@@ -532,8 +532,8 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Rust remover": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/caustic-ingestion/"
 },
 "SARMs": {
 "k": "library",
@@ -548,8 +548,8 @@
 "u": "/scombroid/"
 },
 "Sea snake": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/snake-bite/"
 },
 "Sea urchin": {
 "k": "sheet",
@@ -564,16 +564,16 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Serotonin toxicity": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/serotonin-toxicity/"
 },
 "Sibutramine": {
 "k": "library",
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Smoke inhalation": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/cyanide-poisoning/"
 },
 "Snow blindness": {
 "k": "library",
@@ -600,8 +600,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Taipan": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/snake-bite/"
 },
 "Thallium": {
 "k": "sheet",
@@ -616,12 +616,12 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Thornapple": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/anticholinergic-syndrome/"
 },
 "Tiger snake": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/snake-bite/"
 },
 "Tilmicosin": {
 "k": "library",
@@ -632,8 +632,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Tramadol": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/serotonin-toxicity/"
 },
 "Unripe ackee": {
 "k": "library",
@@ -672,12 +672,12 @@
 "u": "https://litfl.com/tox-library/toxins/"
 },
 "Webcap": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/mushroom-poisoning/"
 },
 "Wheel cleaner": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/caustic-ingestion/"
 },
 "White-tailed spider": {
 "k": "sheet",
