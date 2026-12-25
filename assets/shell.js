@@ -2374,7 +2374,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       // 5 Dec 2026: games come first. The health-day chip and the live site stats sit below them.
       main.innerHTML = homeTop() + '<div id="mw-hday" class="hday-slot"></div>' + healthLinks() +
         tiles([]) + progress() + homeBottom() + quizRow() + lookupRow() + doctorsRow() +
-        slimRow('g-arcade', '/mergeon/', 'Arcade', 'Bonus games. Play all day.') +
+        slimRow('g-arcade', '/medical-games/#arcade', 'Arcade', 'Bonus games. Play all day.') +
         slimRow('g-labs', '/labs/', 'Labs', 'Experiments, outside the daily run.') + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       var fb = document.getElementById("hm-find");
