@@ -1784,7 +1784,20 @@
            '<span class="mw-pop" hidden><button type="button" data-a="stats">' + I.stats + ' Your stats</button><button type="button" data-a="archive">' + I.archive + " Past puzzles</button></span></span>") : "") +
       (!g ? '<button class="icon-btn" data-a="search" aria-label="Search the site">' + I.search + "</button>" : "") +
       '<button class="icon-btn" data-a="settings" aria-label="Settings">' + I.gear + "</button></nav></div></header>");
+    // 25 Dec 2026 (owner): "clicking Malady Wise does nothing". It is a link to the home page,
+    // so on the home page the browser goes to the page you are already on and nothing moves.
+    // There, send it to the top instead; everywhere else the link works as it always did.
     bar.addEventListener("click", function (e) {
+      var lg = e.target.closest(".logo");
+      if (lg) {
+        var here = location.pathname.replace(/index\.html$/, "");
+        var dest = lg.pathname.replace(/index\.html$/, "");
+        if (here === dest && !location.search && !location.hash) {
+          e.preventDefault();
+          try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (x) { window.scrollTo(0, 0); }
+        }
+        return;
+      }
       var mb = e.target.closest(".mw-mode [data-mode]");
       if (mb) { var nm = mb.getAttribute("data-mode"); if (nm !== MODE) { Array.prototype.forEach.call(mb.parentNode.children, function (c) { c.setAttribute("aria-pressed", c === mb); }); setMode(nm); } return; }
       var b = e.target.closest("[data-a]"); if (!b) return;
