@@ -26,7 +26,8 @@ TAGS = {
     'pots': 'cardio,neuro',
     'guillain-barre-syndrome': 'neuro,id',
     'myasthenia-gravis': 'neuro,pharm',
-    'medical-terminology': 'anatomy,history',
+    # 25 Dec 2026: no tags. The three terminology sections are vocabulary quizzes;
+    # borrowed anatomy trivia is off-theme however well it matches a tag.
     'dementia': 'neuro',
     'dosage-calculation': 'pharm',
     'hyperthyroidism': 'endocrine,labs',

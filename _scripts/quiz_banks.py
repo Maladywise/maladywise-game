@@ -274,6 +274,23 @@ def run():
             if q["from"] in rel.get(qid, ()) or (family(q["from"]) == family(qid) and r.search(q["q"] + " " + q["a"])):
                 extra.append({kk: v for kk, v in q.items() if kk != "from"}); seen.add(k)
         bank_attr = ' data-bank="/data/quizbank/%s.json"' % qid
+        # 25 Dec 2026: this script used to own the bank file outright, rebuilding it from the
+        # Triviosis pool and deleting it when the keywords matched too little. Questions written
+        # by hand straight into a bank were therefore wiped on the next build, silently. A
+        # harvested question always carries a date; a hand-written evergreen one does not, so
+        # the undated ones are read back and kept, and they count towards keeping the bank.
+        kept = []
+        existing = os.path.join(OUT, qid + ".json")
+        if os.path.exists(existing):
+            try:
+                prev = json.load(open(existing, encoding="utf-8")).get("extra", [])
+                have = {norm(q["q"]) for q in extra}
+                for q in prev:
+                    if not q.get("d") and norm(q["q"]) not in have:
+                        kept.append(q); have.add(norm(q["q"]))
+            except Exception:
+                kept = []
+        extra = kept + extra
         if len(extra) < MIN_EXTRA:
             t = s.replace(bank_attr, "")
             # 13 Dec 2026: dropping the bank used to leave the old JSON on disk. Nothing loaded it, but it
@@ -287,7 +304,7 @@ def run():
             made += 1
         nown = len(re.findall(r'<li class="qk-q"', t))
         if bank_attr in t and nown:
-            n = min(PER_PLAY, nown + len([q for q in extra if q["d"] <= today]))
+            n = min(PER_PLAY, nown + len([q for q in extra if q.get("d", "") <= today]))
             t = sync_page(t, n)
         else:
             n = nown
