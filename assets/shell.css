@@ -2204,3 +2204,5 @@ html[data-theme="dark"] .mwx-btns button.mwx-skip,html[data-theme="dark"] .mwx-n
 .qz-tl small{display:block;margin-top:2px;font-size:11px;line-height:1.25;color:var(--muted);font-weight:500}
 /* one line per name: the row scales anything still too wide rather than wrapping it */
 .qz-tl b{white-space:nowrap}
+/* 25 Dec 2026 (owner): how many questions the quiz has to draw on */
+.qk-pool{margin-left:auto;font-size:12px;color:var(--muted);font-weight:600;white-space:nowrap}

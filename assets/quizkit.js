@@ -40,7 +40,11 @@
     sec.classList.add("qk-on");
     [].forEach.call(sec.querySelectorAll(".qk-ecg[data-ecg]"), drawEcg);
 
-    var bar = h("div", "qk-bar", '<span class="pos"></span><span class="trk"><i></i></span><span class="sc"></span>');
+    // 25 Dec 2026 (owner): say how big the bank is, so ten of sixty-two reads as a sample
+    // rather than the whole quiz.
+    var pool = +sec.getAttribute("data-banked") || qs.length;
+    var bar = h("div", "qk-bar", '<span class="pos"></span><span class="trk"><i></i></span><span class="sc"></span>' +
+      (pool > qs.length ? '<span class="qk-pool">' + qs.length + " of " + pool + "</span>" : ""));
     bar.setAttribute("aria-live", "polite");
     sec.insertBefore(bar, sec.querySelector(".qk-list"));
 
@@ -108,7 +112,7 @@
       var box = h("div", "qk-end");
       box.innerHTML = '<p class="qk-big">' + score + "/" + n + '</p><p class="qk-line">' + line(p) + '</p><p class="qk-grid" aria-label="' + score + " right, " + (n - score) + ' wrong">' + grid + "</p>" +
         '<p class="qk-bst">' + (score > best && best ? "New best! Previous best " + best + "/" + n + "." : best ? "Your best: " + Math.max(best, score) + "/" + n + "." : "") + "</p>" +
-        '<button type="button" class="qk-btn sh">Share score</button><button type="button" class="qk-btn ghost again">Try again</button><button type="button" class="qk-btn ghost rv">Review answers</button><p class="qk-copied" aria-live="polite"></p>';
+        '<button type="button" class="qk-btn sh">Share score</button><button type="button" class="qk-btn ghost again">' + (pool > qs.length ? "Another " + qs.length + " questions" : "Try again") + '</button><button type="button" class="qk-btn ghost rv">Review answers</button><p class="qk-copied" aria-live="polite"></p>';
       if (more) { var m = h("div", "qk-mr", "<b>" + (more.getAttribute("data-label") || "Try another quiz") + "</b>"); [].forEach.call(more.querySelectorAll("a"), function (a) { m.appendChild(a.cloneNode(true)); }); box.appendChild(m); }
       qs.forEach(function (q) { q.classList.remove("cur"); });
       bar.hidden = true;
@@ -146,7 +150,21 @@
   }
   // Question banks (30 Nov 2026): a quiz with data-bank="/data/quizbank/<id>.json" mixes its own questions with past daily
   // Triviosis questions on the same topic and plays a fresh random set of up to 15 each time. Without JS, the fixed list stays.
-  var PER_PLAY = 15;
+  // 25 Dec 2026 (owner): "limit each quiz to 10 questions ... after the 10 you can run it back
+  // and do 10 more if there are that many available."
+  var PER_PLAY = 10;
+  // Questions already served, per quiz, so a second round is new material rather than a reshuffle
+  // of the same ten. Cleared and started again once the bank has been seen through.
+  function seenKey(id) { return "qk-seen-" + id; }
+  // qkey() returns a PAIR of fingerprints for the duplicate check, so it cannot be used as a
+  // set member: indexOf on an array of arrays never matches and every question looked unseen.
+  function skey(q) { return qkey(q)[0]; }
+  function seenList(id) { try { return JSON.parse(get(seenKey(id)) || "[]") || []; } catch (e) { return []; } }
+  function markSeen(id, keys, total) {
+    var l = seenList(id).concat(keys);
+    if (l.length >= total) l = [];           // been through the bank: start it again
+    put(seenKey(id), JSON.stringify(l.slice(-400)));
+  }
   function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c]; }); }
   function sydToday() { try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney" }).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } }
   function headroom() {
@@ -195,9 +213,30 @@
     });
     return out;
   }
+  // Deal one round: unseen questions first, then shuffle, then the first ten.
+  function deal(sec, list, all) {
+    var id = sec.getAttribute("data-id") || "quiz";
+    var seen = seenList(id), total = all.length;
+    var fresh = [], old = [];
+    shuffle(all).forEach(function (q) { (seen.indexOf(skey(q)) < 0 ? fresh : old).push(q); });
+    var order = fresh.concat(old), n = Math.min(PER_PLAY, total);
+    [].slice.call(list.querySelectorAll(".qk-q")).forEach(function (q) { if (q.parentNode) q.parentNode.removeChild(q); });
+    var served = order.slice(0, n);
+    served.forEach(function (q, i) { var lab = q.querySelector(".qk-n"); if (lab) lab.textContent = "Question " + (i + 1) + " of " + n; list.appendChild(q); });
+    markSeen(id, served.map(skey), total);
+    sec.setAttribute("data-banked", total);
+  }
+
   function bank(sec, go) {
     var url = sec.getAttribute("data-bank"), list = sec.querySelector(".qk-list");
-    if (!url || !list || !window.fetch || !window.Promise) return go(sec);
+    if (!list || !window.fetch || !window.Promise) return go(sec);
+    // 25 Dec 2026 (owner): a quiz with no bank file used to skip sampling entirely and ask all
+    // of its questions. Every quiz is now ten a round, whether its pool is a bank or the page.
+    if (!url) {
+      var own0 = dedupe([].slice.call(list.querySelectorAll(".qk-q")));
+      if (own0.length) deal(sec, list, own0);
+      return go(sec);
+    }
     var done = false, t = setTimeout(function () { if (!done) { done = true; go(sec); } }, 2500); // slow network: play the fixed set
     fetch(url).then(function (r) { return r.json(); }).then(function (b) {
       if (done) return; done = true; clearTimeout(t);
@@ -206,10 +245,7 @@
       // 13 Dec 2026 (owner): a round must never ask the same thing twice. The page's own questions and the
       // bank's are written separately, so the same fact can arrive from both in different words. Drop any
       // question whose wording or whose correct answer is already in the round.
-      var all = dedupe(shuffle(own.concat(extra))), n = Math.min(PER_PLAY, all.length);
-      own.forEach(function (q) { q.parentNode.removeChild(q); });
-      all.slice(0, n).forEach(function (q, i) { var lab = q.querySelector(".qk-n"); if (lab) lab.textContent = "Question " + (i + 1) + " of " + n; list.appendChild(q); });
-      sec.setAttribute("data-banked", own.length + extra.length);
+      deal(sec, list, dedupe(own.concat(extra)));
       go(sec);
     }).catch(function () { if (!done) { done = true; clearTimeout(t); go(sec); } });
   }
