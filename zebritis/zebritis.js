@@ -8,7 +8,12 @@
    Ties share a rank number. Never reorder a: saved picks are indices into it. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "19", TRIES = 3, WIN = 24;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "20", TRIES = 3, WIN = 24, CORE = 3;
+  // 25 Dec 2026 (owner): January puzzles carry five prompts. Only the first CORE count
+  // towards the score, the stars, the streak and the shared result; any beyond that are
+  // bonus rounds, so the daily ask stays the same size it has been.
+  function coreN() { return Math.min(CORE, P.prompts.length); }
+  function hasBonus() { return P.prompts.length > coreN(); }
   var root = document.getElementById("zbr");
   // Normie mode: everyday prompts from puzzles/normie/, stats under "n-" keys (tracking prefixed "normie/" by the shell).
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", FIRST = NORMIE ? "2026-10-24" : "2026-10-18";
@@ -142,18 +147,20 @@
     if (bestD === 1.5 && Object.keys(ov).length > 1) return -1;
     return best;
   }
-  function sc3(s) { return s * 3 / P.prompts.length; }
-  function score() { return st.picks.reduce(function (t, p, i) { return t + (p >= 0 ? P.prompts[i].a[p][1] : 0); }, 0); }
+  function sc3(s) { return s * 3 / coreN(); }
+  function score() { return st.picks.slice(0, coreN()).reduce(function (t, p, i) { return t + (p >= 0 ? P.prompts[i].a[p][1] : 0); }, 0); }
+  function bonusScore() { return st.picks.slice(coreN()).reduce(function (t, p, i) { var x = P.prompts[coreN() + i]; return t + (p >= 0 && x ? x.a[p][1] : 0); }, 0); }
 
   // ---------- render ----------
   function render(msg, bad) {
     if (!P) return;
-    var n = P.prompts.length;
-    $("prog").innerHTML = P.prompts.map(function (x, i) {
+    var n = st.bonus ? P.prompts.length : coreN();
+    $("prog").innerHTML = P.prompts.slice(0, n).map(function (x, i) {
       var p = st.picks[i]; var t = i < st.picks.length ? (p >= 0 ? TIER[x.a[p][1]].e : "\u274c") : "";
-      return '<span class="pip' + (i === st.i && !st.done ? " cur" : "") + (i < st.picks.length ? " done" : "") + '">' + (t || i + 1) + "</span>";
+      return '<span class="pip' + (i === st.i && !st.done ? " cur" : "") + (i < st.picks.length ? " done" : "") + (i >= coreN() ? " bonus" : "") + '">' + (t || i + 1) + "</span>";
     }).join("") + '<span class="tot">' + score() + " pts</span>";
-    if (st.done) { $("card").hidden = true; renderResult(); return; }
+    if (st.done && !st.bonus) { $("card").hidden = true; renderResult(); return; }
+    if (st.bonus) { var rr = $("result"); if (rr) rr.hidden = true; }
     $("card").hidden = false; $("result").hidden = true;
     var i = st.i, x = P.prompts[i], answered = st.picks.length > i, tries = st.tries[i] || [];
     try { zStep(i); } catch (e) {}
@@ -201,8 +208,8 @@
       (rsrc(x) ? '<p class="rsrc">Ranked: ' + esc(rsrc(x)) + "</p>" : "") + "</details>";
   }
   function renderResult() {
-    var r = $("result"), s = score(), max = P.prompts.length * 20;
-    var em = P.prompts.map(function (x, i) { var p = st.picks[i]; return p >= 0 ? TIER[x.a[p][1]].e : "\u274c"; }).join("");
+    var r = $("result"), s = score(), max = coreN() * 20;
+    var em = P.prompts.slice(0, coreN()).map(function (x, i) { var p = st.picks[i]; return p >= 0 ? TIER[x.a[p][1]].e : "\u274c"; }).join("");
     var share = "Zebritis" + (NORMIE ? " (Normie)" : "") + " #" + P.number + (isLive() ? "" : " (archive)") + "\n" + em + " " + s + "/" + max + "\nmaladywise.com";
     var pct = stats.played ? Math.round(stats.wins / stats.played * 100) : 0;
     var verdict = P.prompts.some(function (x, i) { var p = st.picks[i]; return p >= 0 && x.a[p][1] >= 18; }) ? "A unicorn sighting. Mythical. Unbearable." : sc3(s) >= 45 ? "A dazzle of zebras. Unbearable." : sc3(s) >= 36 ? "Strong stripes. Consultant material." : sc3(s) >= 24 ? "Solid. A few stripes showing." : s >= 1 ? "Mostly horses. Safe, sensible, forgettable." : "Nothing on the list. Bold strategy.";
@@ -210,6 +217,9 @@
     r.innerHTML = '<p class="em-row">' + em + '</p><p class="score">' + s + "<span>/" + max + '</span></p><p class="verdict">' + esc(verdict) + "</p>" +
       '<div class="stats"><div><b>' + stats.played + '</b><span>Played</span></div><div><b>' + pct + '</b><span>Win %</span></div><div><b>' + stats.streak + '</b><span>Streak</span></div><div><b>' + stats.best + "</b><span>Best</span></div></div>" +
       '<pre id="zbr-share">' + esc(share) + '</pre><button class="btn solid" type="button" id="zbr-copy">Copy result</button>' +
+      (hasBonus() && st.picks.length < P.prompts.length
+        ? '<p class="zbr-bonus"><button class="btn" type="button" id="zbr-bonus">Bonus round \u00b7 ' + (P.prompts.length - coreN()) + ' more</button><small>Today is already done. These do not change your score or streak.</small></p>'
+        : (hasBonus() ? '<p class="zbr-bonus"><small>Bonus rounds played \u00b7 ' + bonusScore() + ' extra points, not counted.</small></p>' : '')) +
       '<div class="review">' + P.prompts.map(function (x, i) {
         var p = st.picks[i];
         return '<div class="rv"><b>' + esc(x.q) + "</b><span>" + (p >= 0 ? TIER[x.a[p][1]].e + " " + esc(cap(x.a[p][0])) + " (+" + x.a[p][1] + (rk(x.a[p]) !== null ? " \u00b7 " + rlab(x, x.a[p]) : "") + ")" : "\u274c No score") + "</span>" + reveal(x, p).replace(" open", "") + "</div>";
@@ -279,7 +289,7 @@
   }
   var pend = null;
   function lock(p, msg) { pend = null; st.picks[st.i] = p; st.pts = st.pts || {}; st.pts[st.i] = (P.prompts[st.i].a[p] || [0, 0])[1]; put(KEY, st); zSend(st.i, p); render(msg);
-    if (st.i >= P.prompts.length - 1 && !st.done) setTimeout(function () { var g = $("go"); if (g && !st.done) g.click(); }, 2600); } // 4 Dec 2026: last prompt goes straight to the score
+  } // 25 Dec 2026 (owner): no timed jump to the score; the player taps on.
   root.addEventListener("submit", function (e) {
     if (e.target.id !== "zbr-form") return; e.preventDefault();
     var inp = $("in"), g = (inp.value || "").trim(); if (!g || st.done) return;
@@ -297,7 +307,9 @@
     else { render(pick(MISS), true); var c = $("card"); c.classList.remove("shake"); void c.offsetWidth; c.classList.add("shake"); }
   });
   root.addEventListener("click", function (e) {
-    var b = e.target.closest("button"); if (!b || !P || st.done) return;
+    var b = e.target.closest("button"); if (!b || !P) return;
+    // the bonus button lives on the result, so it has to pass the done guard
+    if (st.done && !st.bonus && b.id !== "zbr-bonus") return;
     if (b.dataset.sug) {
       var k = +b.dataset.sug, t = (st.tries[st.i] || [])[k]; if (t === undefined) return;
       st.sug = st.sug || {}; (st.sug[st.i] = st.sug[st.i] || []).push(k); put(KEY, st);
@@ -308,8 +320,11 @@
     if (b.id === "zbr-no" && pend) { var tr = st.tries[st.i] = st.tries[st.i] || []; tr.push(pend.g); pend = null; put(KEY, st); if (tr.length >= TRIES) { logAns("none"); lock(-1, "Three strikes. Here\u2019s what we had."); } else render(pick(MISS), true); return; }
     if (b.id === "zbr-swap" && P.spare && st.swap === undefined) { st.swap = st.i; st.tries[st.i] = []; P.prompts[st.i] = P.spare; pend = null; put(KEY, st); render("Swapped. Fresh prompt, same stakes."); return; }
     if (b.id === "zbr-skip") { logAns("none"); lock(-1, "Given up. No shame. Some shame."); return; }
+    if (b.id === "zbr-bonus") { st.bonus = true; st.i = coreN(); put(KEY, st); render("Bonus round. Nothing at stake but pride."); window.scrollTo({ top: root.getBoundingClientRect().top + scrollY - 70, behavior: "smooth" }); return; }
     if (b.id === "zbr-go") {
-      st.i++; if (st.i >= P.prompts.length) { st.i = P.prompts.length - 1; finish(); }
+      st.i++;
+      var stop = st.bonus ? P.prompts.length : coreN();
+      if (st.i >= stop) { st.i = stop - 1; if (st.bonus) { st.bonus = false; put(KEY, st); render(); return; } finish(); }
       put(KEY, st); render(); window.scrollTo({ top: root.getBoundingClientRect().top + scrollY - 70, behavior: "smooth" });
     }
   });
