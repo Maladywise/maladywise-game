@@ -2146,3 +2146,15 @@ html[data-theme="dark"] .mwx-btns button.mwx-skip,html[data-theme="dark"] .mwx-n
   .mwx-btns>*,.mwx-nexttop .mwx-btns>*{font-size:12.5px;padding:9px 5px}
   .mwx-btns small,.mwx-nexttop .mwx-btns small{font-size:10.5px}
 }
+
+/* 25 Dec 2026 (owner): desktop tidy-up of the home page.
+   Two things looked wrong at 1366px. The "For doctors and students" grid holds five cards
+   in two columns, so GP School sat alone with about 500px of empty space beside it. And
+   Arcade and Labs were full-width bars carrying one short line of text each. */
+@media (min-width:700px){
+  /* the highlighted card finishes the row rather than being orphaned by it */
+  .hm-rows>.hm-r-hi:last-child{grid-column:1/-1}
+  .hm-slims{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+  .hm-slims>.hm-slim{margin:0}
+}
+@media (max-width:699px){.hm-slims>.hm-slim{margin:8px 0}}
