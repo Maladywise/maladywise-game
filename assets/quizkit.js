@@ -222,13 +222,23 @@
   function lvOf(q) { var v = +(q.getAttribute("data-lv") || 0); return v >= 1 && v <= 4 ? v : 2; }
   // Build the round level by level, preferring unseen questions and borrowing from the
   // nearest level when one runs short, so a thin bank still fills ten.
-  function ladder(order, n) {
-    // 25 Dec 2026: the shared pool fills gaps, it does not set the subject. Two shelves per
-    // level: the quiz's own questions and the borrowed ones. A round exhausts every own
-    // question, at whatever level, before borrowing - an all-images quiz with nothing easy of
-    // its own should stay on its subject rather than open on a stranger's easy question.
-    var own = { 1: [], 2: [], 3: [], 4: [] }, sh = { 1: [], 2: [], 3: [], 4: [] }, out = [];
-    order.forEach(function (q) { (q.getAttribute("data-shared") ? sh : own)[lvOf(q)].push(q); });
+  // Four shelves of four: the quiz's own unseen questions, its own seen ones, then the
+  // shared pool's unseen and seen. A slot is filled from the first shelf that can supply it,
+  // which encodes the order of preference: this quiz's subject beats a borrowed one, and a
+  // question never asked beats one the player has already had.
+  //
+  // 25 Dec 2026: holding the 3/3/3/1 shape rigidly made round two repeat. Three rounds need
+  // nine easy questions and several quizzes own two or three, so the same easy ones came back
+  // every time while unseen medium ones sat unused. A nearby unseen question is now preferred
+  // over an exact-level repeat, which keeps the shape wherever supply allows and quietly
+  // relaxes it where it does not.
+  function ladder(order, n, seen) {
+    function shelves() { return { 1: [], 2: [], 3: [], 4: [] }; }
+    var ownNew = shelves(), ownOld = shelves(), shNew = shelves(), shOld = shelves(), out = [];
+    order.forEach(function (q) {
+      var isShared = !!q.getAttribute("data-shared"), isSeen = seen.indexOf(skey(q)) >= 0;
+      (isShared ? (isSeen ? shOld : shNew) : (isSeen ? ownOld : ownNew))[lvOf(q)].push(q);
+    });
     function pick(shelf, lv) {
       if (shelf[lv].length) return shelf[lv].shift();
       for (var d = 1; d <= 3; d++) {
@@ -237,8 +247,12 @@
       }
       return null;
     }
-    function take(lv) { return pick(own, lv) || pick(sh, lv); }
+    function take(lv) {
+      return pick(ownNew, lv) || pick(shNew, lv) || pick(ownOld, lv) || pick(shOld, lv);
+    }
     for (var i = 0; i < n; i++) { var q = take(LADDER[i] || 2); if (q) out.push(q); }
+    // Whatever the supply allowed, serve it easiest first so the round still climbs.
+    out.sort(function (a, b) { return lvOf(a) - lvOf(b); });
     return out;
   }
 
@@ -249,7 +263,7 @@
     shuffle(all).forEach(function (q) { (seen.indexOf(skey(q)) < 0 ? fresh : old).push(q); });
     var order = fresh.concat(old), n = Math.min(PER_PLAY, total);
     [].slice.call(list.querySelectorAll(".qk-q")).forEach(function (q) { if (q.parentNode) q.parentNode.removeChild(q); });
-    var served = ladder(order, n);
+    var served = ladder(order, n, seen);
     served.forEach(function (q, i) { var lab = q.querySelector(".qk-n"); if (lab) lab.textContent = "Question " + (i + 1) + " of " + n; list.appendChild(q); });
     markSeen(id, served.map(skey), total);
     sec.setAttribute("data-banked", total);
