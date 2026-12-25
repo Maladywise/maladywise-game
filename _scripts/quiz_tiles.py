@@ -19,6 +19,33 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BEGIN, END = "/* QUIZZES:BEGIN", "/* QUIZZES:END */"
 
 
+# 25 Dec 2026 (owner): "fun, niche, funny, sassy tag lines per topic to go under the title".
+# They poke at the medicine, never at the patient. A quiz with no line here shows none, so the
+# list can grow without the tiles looking half-finished.
+TAGLINE = {
+    "/sarcoidosis-quiz/": "Can you ACE it?",
+    "/ecg-quiz/": "Read between the lines.",
+    "/multiple-sclerosis-quiz/": "Lesions in time and space.",
+    "/gout-quiz/": "The big toe knows.",
+    "/coeliac-disease-quiz/": "Gluten for punishment.",
+    "/addisons-disease-quiz/": "Low salt, high drama.",
+    "/hyperthyroidism-quiz/": "Running hot.",
+    "/hypothyroidism-quiz/": "Everything, but slower.",
+    "/wilson-disease-quiz/": "Copper-bottomed.",
+    "/psoriasis-quiz/": "Plaques and stares.",
+    "/kidney-stones-quiz/": "This too shall pass.",
+    "/sepsis-quiz/": "The hour that counts.",
+    "/marfan-syndrome-quiz/": "Long story short.",
+    "/x-ray-quiz/": "Fifty shades of grey.",
+    "/ct-quiz/": "A slice at a time.",
+    "/mri-quiz/": "Loud, slow, brilliant.",
+    "/medical-terminology-quiz/": "It's all Greek. And Latin.",
+    "/tropical-medicine-quiz/": "Souvenirs nobody wanted.",
+    "/first-aid-quiz/": "Don't just stand there.",
+    "/stroke-quiz/": "Time is brain.",
+}
+
+
 def short(title, slug):
     """A tile-sized name: drop the subtitle, keep 'quiz' on the end."""
     t = re.sub(r"\s*[:\u2013\u2014].*$", "", title).strip()
@@ -34,7 +61,9 @@ def main():
     files += sorted(glob.glob(os.path.join(ROOT, "anatomy-quiz", "*", "index.html")))
     for f in files:
         s = io.open(f, encoding="utf-8").read()
-        ic = re.search(r'class="qk-hero" src="([^"]+)"', s)
+        # the imaging quizzes use the older .mw-qm-hero markup rather than the stamped one
+        ic = (re.search(r'class="qk-hero" src="([^"]+)"', s)
+              or re.search(r'class="mw-qm-hero" src="([^"]+)"', s))
         h1 = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
         if not ic or not h1:
             continue
@@ -43,7 +72,10 @@ def main():
         # the hubs are not single quizzes; they have their own link under the row
         if url in ("/quizzes/", "/anatomy-quiz/"):
             continue
-        out.append({"u": url, "n": short(title, url), "i": ic.group(1)})
+        row = {"u": url, "n": short(title, url), "i": ic.group(1)}
+        if TAGLINE.get(url):
+            row["t"] = TAGLINE[url]
+        out.append(row)
 
     # Sorted by slug, a day's three would be alphabetical neighbours: Huntington's,
     # hyperthyroidism, hypothyroidism all at once. Interleave with a fixed seed so the stored

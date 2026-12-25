@@ -2228,7 +2228,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         '<div class="tl-grid qz-grid">' + pick.map(function (q, i) {
           return '<a class="tl qz-tl' + (i >= 3 ? " qz-wide" : "") + '" href="' + q.u + '">' +
             '<img src="' + q.i + '" width="40" height="40" alt="" loading="lazy">' +
-            "<b>" + esc2(q.n) + "</b></a>";
+            "<b>" + esc2(q.n) + "</b>" + (q.t ? "<small>" + esc2(q.t) + "</small>" : "") + "</a>";
         }).join("") + "</div>" +
         '<a class="hm-all" href="/quizzes/">All ' + (n || "the") + " quizzes \u203a</a></section>";
     }
