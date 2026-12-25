@@ -102,3 +102,15 @@ html[data-theme="dark"] #pnl .rhead{color:#16121F}
 #pnl .arow.on{border-color:var(--accent)}
 #pnl .arow .badge{font-size:10px;padding:2px 8px}
 html[data-motion="reduce"] #pnl *{animation:none!important;scroll-behavior:auto!important}
+
+/* 25 Dec 2026 (owner): the spacing round the question was inverted. The panel ran straight
+   into "What's the diagnosis?", then a wide gap sat between that line and the first answer.
+   The gap was the empty .msg holding its 22px min-height plus three 10px grid gaps, so the
+   heading floated away from the answers it belongs to. Now: room below the panel, then the
+   heading sitting close to its answers, like an ordinary paragraph. */
+#pnl .pzl{gap:8px;margin-top:22px}
+#pnl .msg:empty{display:none}
+#pnl .hints:empty{display:none}
+#pnl .tries{margin-bottom:2px}
+/* and room before the Keep playing strip, which was hard up against the last answer */
+#pnl .pzl,#pnl .result{margin-bottom:26px}

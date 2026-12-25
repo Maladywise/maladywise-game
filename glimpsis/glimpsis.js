@@ -4,7 +4,8 @@
    PD, CC0, CC BY, CC BY-SA) with attribution. The file name is only linked after answering (it often names the sign).
    Normie mode ("What is it?"): puzzles/normie/YYYY-MM.json, same entry format (why = what it is, pearl = fun fact, assoc optional),
    images self-hosted in img/normie/, "n-" storage keys, no medicine. Missing Normie file -> MW_noNormie. Check with glimpsis/check.py.
-   Practice ("Sign spotting practice"): 5 random PAST daily images a round, one pick each, never counts (no stats, streaks or shares).
+   Practice: 5 random PAST daily images a round, one pick each, never counts (no stats, streaks or shares).
+   25 Dec 2026 (owner): the button that started it was removed; the code stays for Glimpsathon.
    Glimpsathon ("Ten on Tuesday", from 2026-11-17): puzzles/athon/YYYY-MM-DD.json (Normie: puzzles/athon/normie/) =
    {date, number, items:[10 x {difficulty, context?, img:{url, source, page, author, licence, licence_url, alt}, answer, wrong:[5], why, look?, pearl}]},
    items ramp 3 Easy, 3 Medium, 3 Hard, 1 Genius; images in img/athon/(normie/)YYYY-MM-DD-NN.jpg. One pick each, one scored go,
@@ -31,7 +32,9 @@
     ' </div>' +
     ' <div class="result" id="glm-result" hidden></div>' +
     ' <p class="note" id="glm-next"></p>' +
-    ' <div class="pbar"><button type="button" class="btn ghost" id="glm-prac">' + (NORMIE ? "Close-up spotting practice" : "Sign spotting practice") + '</button><small>Past images, 5 a round. Practice: doesn’t count.</small></div>' +
+    // 25 Dec 2026 (owner): "Remove sign spotting practice button". The practice mode itself
+    // stays, because Glimpsathon shares the same sprint code; it just has no entry point.
+
     ' <details class="archive" id="glm-archive"><summary>Past images</summary><div class="alist" id="glm-alist"></div></details>' +
     ' <p class="note">' + (NORMIE ? NT.foot : "Real clinical photos, mostly from the CDC Public Health Image Library (public domain), credited under each image. Scenarios are fictional. General education, not personal medical advice.") + '</p>' +
     "</div>" +
@@ -285,7 +288,7 @@
       var pool = [].concat.apply([], ls).filter(function (x) { return x && x.date < REAL && x.date >= START; });
       var seen = []; try { seen = JSON.parse(sessionStorage.getItem(PRAC_KEY)) || []; } catch (e) {}
       var fresh = pool.filter(function (x) { return seen.indexOf(x.date) < 0; }), note = "";
-      if (!pool.length) { $("prac").textContent = "No past images yet"; return; }
+      if (!pool.length) { var pb = $("prac"); if (pb) pb.textContent = "No past images yet"; return; }
       if (fresh.length < Math.min(5, pool.length)) { seen = []; fresh = pool.slice(); note = "You’ve seen every past image this session, so the pile is shuffled again."; }
       for (var k = fresh.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = fresh[k]; fresh[k] = fresh[j]; fresh[j] = t; }
       var items = fresh.slice(0, 5);
@@ -382,7 +385,7 @@
       try { navigator.clipboard.writeText(share).then(function () { b.textContent = "Copied"; }, sel); } catch (e) { sel(); }
     };
   }
-  $("prac").onclick = startPractice;
+  if ($("prac")) $("prac").onclick = startPractice;
 
   tick(); setInterval(tick, 60000);
   show(today);
