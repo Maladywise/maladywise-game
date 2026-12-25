@@ -88,3 +88,14 @@ html[data-motion="reduce"] #mph *{animation:none!important;transition:none!impor
 #mph .result pre{text-align:center}
 #mph .result > div{justify-content:center}
 #mph .mph-donenote{text-align:center}
+
+/* 25 Dec 2026 (owner): the hive leads, the cursor sits under it, the word list under that.
+   The old order put the list and the cursor above the hive, and the empty cursor still held
+   its 44px, which is what made the gap between the list and the hive so wide. */
+#mph .hive{margin-top:4px}
+#mph .entry{min-height:40px;margin:6px 0 2px}
+#mph .entry:empty{min-height:22px}
+#mph .found{margin-top:6px}
+/* one row of secondary actions instead of three stacked ones */
+#mph .mw-tools{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px;margin-top:10px}
+#mph .mw-tools .pk-tog{order:3}

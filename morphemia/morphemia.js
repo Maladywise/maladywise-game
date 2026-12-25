@@ -3,7 +3,7 @@
    Puzzles in puzzles/YYYY-MM.json: {date, number, difficulty, centre, outer, words[], medical[], pangrams[], max} */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "21";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "22";
   // Normie mode: everyday letters from puzzles/normie/, stats under "n-" keys, no medical double-score words.
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", NAME = NORMIE ? "Morphemia (Normie)" : "Morphemia";
   var root = document.getElementById("mph");
@@ -17,15 +17,18 @@
     ' <div class="head"><span class="eyebrow" id="mph-eyebrow">Morphemia</span><span class="badge" id="mph-badge" hidden></span></div>' +
     ' <div class="rank"><div class="rank-top"><span class="rank-name" id="mph-rank">' + RANKS[0][0] + '</span><span class="rank-score" id="mph-score">0 pts</span></div>' +
     '  <div class="bar"><i id="mph-bar" style="width:0"></i></div><div class="ticks" id="mph-ticks"></div></div>' +
-    ' <details class="found" id="mph-found" open><summary><span id="mph-fcount">You have found 0 words</span><span>&#9662;</span></summary><div class="words" id="mph-words"></div></details>' +
+    // 25 Dec 2026 (owner): order rebuilt. The hive is the game, so it comes first; the typing
+    // cursor sits directly under it where you are looking, and the found-words list under that.
+    // Previously the list and the cursor were above the hive, which left a tall empty gap
+    // between them and pushed the hive most of a screen down.
     ' <div class="mw-hints" id="mph-hints" aria-live="polite" hidden></div>' +
     ' <div class="msg" id="mph-msg" aria-live="polite"></div>' +
+    ' <div class="hive" id="mph-hive"></div>' +
     ' <div class="entry" id="mph-entry"></div>' +
     ' <form class="pk-form" id="mph-pkform" hidden><input id="mph-pkin" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="19" aria-label="Type a word with your phone keyboard, Enter to submit"></form>' +
-    ' <div class="hive" id="mph-hive"></div>' +
     ' <div class="ctrls" id="mph-ctrls"><button class="btn" type="button" id="mph-del" aria-label="Delete last letter">Delete</button><button class="btn" type="button" id="mph-shuf" aria-label="Shuffle letters">&#8635;</button><button class="btn solid" type="button" id="mph-enter" aria-label="Submit word">Enter</button></div>' +
-    ' <div class="pk" id="mph-pkrow"><button class="pk-tog" type="button" id="mph-pktog" aria-pressed="false" aria-label="Use phone keyboard">\u2328\ufe0f Phone keyboard</button></div>' +
-    ' <div class="mw-tools" id="mph-tools"><button class="btn sm" type="button" id="mph-hint">\ud83d\udca1 Hint</button><button class="btn sm" type="button" id="mph-done2" hidden>\u2713 Done for today</button><button class="mw-giveup" type="button" id="mph-give">Give up and show answers</button></div>' +
+    ' <details class="found" id="mph-found" open><summary><span id="mph-fcount">You have found 0 words</span><span>&#9662;</span></summary><div class="words" id="mph-words"></div></details>' +
+    ' <div class="mw-tools" id="mph-tools"><button class="pk-tog btn sm" type="button" id="mph-pktog" aria-pressed="false" aria-label="Use phone keyboard">\u2328\ufe0f Phone keyboard</button><button class="btn sm" type="button" id="mph-hint">\ud83d\udca1 Hint</button><button class="btn sm" type="button" id="mph-done2" hidden>\u2713 Done for today</button><button class="mw-giveup" type="button" id="mph-give">Give up and show answers</button></div>' +
     '<details class="legend"><summary id="mph-legs">' + (NORMIE ? "Long words earn bonuses." : "<b>Medical words</b> score double. Long words earn bonuses.") + ' <u>Scoring</u></summary><ul><li>4 letters: 1 point</li><li>5+ letters: 1 point per letter</li><li>8 letters: +8 bonus</li><li>9 letters: +10 bonus</li><li>10 letters: +12 bonus</li><li>11+ letters: +15 bonus</li><li>Pangram (all seven letters): +7 bonus</li>' + (NORMIE ? '<li id="mph-legt" hidden>Theme word: whole score doubled</li>' : "<li>Medical word: whole score doubled</li>") + '</ul></details>' +
     ' <div class="result" id="mph-result" hidden></div>' +
     ' <p class="note" id="mph-next"></p>' +
@@ -141,31 +144,43 @@
     $("hint").disabled = !nextHint() || H.length >= 3;
     // 4 Dec 2026: "Done for today" sits next to Hint (it was hidden under the keyboard), so players can bank the day and move on
     var d2 = $("done2"); d2.hidden = !(isLive() && !st.done && st.found.length);
-    if (!d2._w) { d2._w = 1; d2.onclick = function () { var s0 = $("stop"); if (!s0) return; s0.click(); d2.textContent = s0._sure ? "Bank it? Tap again" : "\u2713 Done for today"; if (s0._sure) setTimeout(function () { d2.textContent = "\u2713 Done for today"; }, 3000); }; }
+    if (!d2._w) {
+      d2._w = 1;
+      d2.onclick = function () {
+        if (!d2._sure) { d2._sure = 1; d2.textContent = "Bank " + rankNow() + "? Tap again"; setTimeout(function () { d2._sure = 0; d2.textContent = "\u2713 Done for today"; }, 3000); return; }
+        d2._sure = 0; bankDay();
+      };
+    }
   }
+  // rk used to be a local inside renderResult; the Done button needs it too.
+  function rankNow() { return st.found.length === P.words.length ? TOP : RANKS[rankIdx(st.score)][0]; }
+
+  function bankDay() {
+    recordPlay(); st.done = true; st.win = false; st.banked = true; put(KEY, st);
+    say("Banked: " + rankNow() + ". See you at midnight."); render();
+  }
+
   function renderResult(nMed) {
     var r = $("result");
     // 17 Dec 2026 (owner): giving up with no words found left the result panel hidden, so the shared
     // Next bar had nothing to anchor to and the game ended with no result and no Next button at all.
     if (!st.found.length && !st.done) { r.hidden = true; return; }
-    var rk = st.found.length === P.words.length ? TOP : RANKS[rankIdx(st.score)][0];
+    var rk = rankNow();
     var share = NAME + " #" + P.number + (isLive() ? "" : " (archive)") + " \u00b7 " + P.difficulty + " " + ICON[P.difficulty]  + "\nRank: " + rk + ((st.hints || []).length ? " \u00b7 \ud83d\udca1" + st.hints.length : "") + " \u00b7 " + st.found.length + " word" + (st.found.length === 1 ? "" : "s") + (NORMIE ? (P.theme ? " \u00b7 " + nMed + " \u2b50 theme" : "") : " \u00b7 " + nMed + " medical") + "\nmaladywise.com";
     r.hidden = false;
     r.innerHTML = '<pre id="mph-share">' + esc(share) + '</pre><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn solid" type="button" id="mph-copy">Copy result</button>' +
       (!isLive() ? '<button class="btn" type="button" id="mph-reveal">' + (st.reveal ? "Hide answers" : "Reveal all answers") + "</button>" : "") +
       // "Done for today" (24 Nov 2026): most players stop before Genius, so let them bank the day. It counts as played
       // (streak, home tick, live count); Genius still counts as the win, and they can keep finding words afterwards.
-      (isLive() && !st.done ? '<button class="btn" type="button" id="mph-stop">Done for today</button>' : "") + "</div>" +
+      // 25 Dec 2026 (owner): there were two "Done for today" buttons, this one and the toolbar
+      // one beside Hint, which only clicked this. One is enough, and the toolbar is where it is
+      // seen; bankDay() below now holds the behaviour.
+      "</div>" +
       (isLive() && st.done && !st.win && !st.gaveUp ? '<p class="mph-donenote" style="margin:8px 0 0;font-size:13px;opacity:.8">Banked as ' + rk + ". Keep going if you like: Genius still counts.</p>" : "");
     $("copy").onclick = function () {
       var b = this;
       function selx() { var rg = document.createRange(); rg.selectNodeContents($("share")); var w = getSelection(); w.removeAllRanges(); w.addRange(rg); b.textContent = "Selected. Copy it"; }
       try { navigator.clipboard.writeText(share).then(function () { b.textContent = "Copied"; }, selx); } catch (e) { selx(); }
-    };
-    if ($("stop")) $("stop").onclick = function () {
-      var b = this; b.blur();
-      if (!b._sure) { b._sure = 1; b.textContent = "Bank " + rk + "? Tap again"; setTimeout(function () { b._sure = 0; b.textContent = "Done for today"; }, 3000); return; }
-      recordPlay(); st.done = true; st.win = false; st.banked = true; put(KEY, st); say("Banked: " + rk + ". See you at midnight."); render();
     };
     if ($("reveal")) $("reveal").onclick = function () { st.reveal = !st.reveal; put(KEY, st); $("found").open = true; render(); };
   }
