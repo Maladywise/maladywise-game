@@ -5,7 +5,7 @@
    Storage: tq-stats, tq-day-YYYY-MM-DD (shell watches tq-day- for "done"). Medical only. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "5", OPEN = "2026-12-01";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "6", OPEN = "2026-12-01";
   var root = document.getElementById("tq");
   if (!document.querySelector("link[data-tq]")) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "tq.css?v=" + BUILD; l.setAttribute("data-tq", ""); document.head.appendChild(l); }
   root.innerHTML =
@@ -117,6 +117,26 @@
     return '<svg viewBox="0 0 120 120" aria-hidden="true">' + svg + "</svg>";
   }
 
+  // 25 Dec 2026 (owner): every answer gets somewhere to read more. Our own fact sheet where
+  // one exists, otherwise the LITFL Toxicology Library. Built by _scripts/tox_links.py into
+  // toxiquest/links.json, so the link improves as sheets are written without touching this.
+  var TOXLINKS = null;
+  try {
+    fetch(new URL("links.json", document.currentScript ? document.currentScript.src : location.href).href)
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (o) { if (o) { TOXLINKS = o; var h = document.querySelector(".tq-src"); if (h && C) h.outerHTML = sourceLink(C); } })
+      .catch(function () {});
+  } catch (e) {}
+
+  function sourceLink(C) {
+    var e = C && C.answer && TOXLINKS ? TOXLINKS[C.answer] : null;
+    if (!e) return '<p class="tq-src"></p>';
+    var own = e.k === "sheet";
+    return '<p class="tq-src"><a href="' + e.u + '"' + (own ? "" : ' target="_blank" rel="noopener"') + '>' +
+      (own ? "Read the fact sheet \u203a" : e.k === "litfl" ? "Read it on LITFL \u203a" : "Look it up in the LITFL Toxicology Library \u203a") +
+      "</a></p>";
+  }
+
   function render() {
     var solved = st.done && st.win;
     $("card").innerHTML = '<div class="chead"><span>' + esc(C.file || "Case file") + "</span></div>" +
@@ -143,7 +163,8 @@
     // leaving it in the gap between the card and the Next button. 11 Dec 2026 (owner).
     var nd = $("nextday"); if (nd && nd.parentNode) nd.parentNode.appendChild(nd);
     r.innerHTML = '<p class="verdict ' + (st.win ? "ok" : "no") + '">' + (st.win ? "Case closed " + "★".repeat(stars) + "☆".repeat(3 - stars) : "Case unsolved") + "</p>" +
-      "<h2>" + esc(C.answer) + "</h2><p class=\"tox\">" + esc(C.toxin) + "</p>" +
+      '<h2 class="tq-ans">' + esc(C.answer) + (st.win ? ' <span class="tq-tick" aria-label="Correct">\u2713</span>' : "") + "</h2>" +
+      '<p class="tox">' + esc(C.toxin) + "</p>" + sourceLink(C) +
       '<div class="box"><p>' + C.win + "</p></div>" +
       '<div class="box plan"><p class="lab">' + (C.team || "The treatment plan") + "</p><p>" + C.plan + "</p></div>" +
       '<details class="rmore"><summary>Stay safe, stats and share</summary>' +

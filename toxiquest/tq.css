@@ -95,3 +95,11 @@ html[data-theme="dark"] #tq .clues .k{color:#16121F}
 /* With the answer on screen the countdown is moved to the end of the page (tq.js), so it reads as a
    sign-off rather than noise between the card and the Next button. 11 Dec 2026 (owner). */
 #tq .wrap:has(.result:not([hidden])) #tq-nextday{margin-top:14px;text-align:center}
+
+/* 25 Dec 2026 (owner): a green tick beside the answer, so being right reads instantly,
+   and a link to read more under the toxin line. */
+.tq-ans{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tq-tick{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+  border-radius:999px;background:#1F7A4D;color:#fff;font-size:17px;line-height:1;font-weight:700;flex:0 0 auto}
+.tq-src{margin:6px 0 0;font-size:13.5px}
+.tq-src a{color:var(--brand);font-weight:600}

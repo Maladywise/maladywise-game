@@ -1,0 +1,702 @@
+{
+"1080": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Aconite": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Adrenaline": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Altitude sickness": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Amitriptyline": {
+"k": "sheet",
+"u": "/medicines/amitriptyline/"
+},
+"Anabolic steroids": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Angel’s trumpet": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Antifreeze": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Apricot kernels": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Arsenic": {
+"k": "sheet",
+"u": "/arsenic/"
+},
+"Autumn crocus": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Benzocaine or prilocaine spray": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Bitter cassava": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Blue-ringed octopus": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Bluebottle": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Boric acid": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Box jellyfish": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Button battery": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Cadmium fume": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Caffeine tablets": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Camp stove": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Cane toad": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Carbon monoxide": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Carprofen": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Castor beans": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Cheap cocktails": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Cheese and salami board": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Chloramine gas": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Chlorine gas": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Clenbuterol": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Clozapine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Cocaine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Colchicine": {
+"k": "sheet",
+"u": "/medicines/colchicine/"
+},
+"Colloidal silver": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Comfrey tea": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Common ink cap": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Cone snail": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Coral trout": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Curing salt": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Cycad seeds": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"DNP": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Daffodil bulbs": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Deadly nightshade": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Death cap": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Dextromethorphan": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Dieffenbachia": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Digoxin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Diphenhydramine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Drain cleaner": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Eastern brown snake": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Ephedrine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Epsom salts": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Eucalyptus oil": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Exhaust fumes": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"False morel": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Fentanyl patch": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Fermented seal": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Fly agaric": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Foxglove": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Funnel-web spider": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"GHB": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Giant hogweed": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Gliclazide": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Grapefruit juice": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Green potatoes": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Hand sanitiser": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Heat stroke": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Hemlock": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Honey": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Hydrogen sulfide": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Hypothermia": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Insecticide concentrate": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Insulin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Iodine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Iron tablets": {
+"k": "sheet",
+"u": "/medicines/iron-tablets/"
+},
+"Irukandji": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Isoniazid": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Ivermectin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Jack jumper ant": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Japanese star anise": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Ketamine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Lamp oil": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Lead": {
+"k": "sheet",
+"u": "/lead/"
+},
+"Lead in turmeric": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Lemonade bottle": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Lily of the valley": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Lionfish": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Liquorice root": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Lithium": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Long-acting oxycodone": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Loperamide": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Low sodium from water and MDMA": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Low-salt substitute plus medicines": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Mercury cream": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Mercury vapour": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Metformin": {
+"k": "sheet",
+"u": "/medicines/metformin/"
+},
+"Methotrexate": {
+"k": "sheet",
+"u": "/medicines/methotrexate/"
+},
+"Monkshood": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Mothballs": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Mulga (king brown) snake": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Mulga snake": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Nerve block catheter": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Niacin": {
+"k": "sheet",
+"u": "/niacin/"
+},
+"Nitazene": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Nitrogen dioxide": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Nitrous oxide": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Nutmeg": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Oil of wintergreen": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Oleander": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Organophosphate": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Organophosphate insecticide": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Paracetamol": {
+"k": "sheet",
+"u": "/medicines/paracetamol/"
+},
+"Paracetamol elixir": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Paralysis tick": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Paralytic shellfish poisoning": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Paraquat": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Permethrin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Phenytoin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Phosphine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Platypus spur": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Polar bear liver": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Potassium concentrate": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Pre-workout": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Propranolol": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Pseudoephedrine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Pufferfish": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Rat bait": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Raw elderberries": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Red kidney beans": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Red scorpion": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Red-bellied black": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Redback spider": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Rhubarb leaves": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Rust remover": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"SARMs": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Satay skewers": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Scombroid": {
+"k": "sheet",
+"u": "/scombroid/"
+},
+"Sea snake": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Sea urchin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Seared tuna": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Senna": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Serotonin toxicity": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Sibutramine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Smoke inhalation": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Snow blindness": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Soluble aspirin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Star fruit juice": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Stingray": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Stonefish": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Strychnine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Taipan": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Thallium": {
+"k": "sheet",
+"u": "/thallium/"
+},
+"The sun": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Theophylline": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Thornapple": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Tiger snake": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Tilmicosin": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Toluene": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Tramadol": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Unripe ackee": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Vape liquid": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Verapamil": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Vincristine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Vitamin A": {
+"k": "sheet",
+"u": "/vitamin-a/"
+},
+"Vitamin D": {
+"k": "sheet",
+"u": "/vitamin-d/"
+},
+"Warfarin plus a new antibiotic": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Water bottles": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Water hemlock": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Webcap": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Wheel cleaner": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"White-tailed spider": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Wild honey": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Xylazine": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+},
+"Yew": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxins/"
+},
+"Zinc fume": {
+"k": "library",
+"u": "https://litfl.com/tox-library/toxicants/"
+}
+}

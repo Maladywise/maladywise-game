@@ -1823,6 +1823,9 @@ footer.site.mwf .ft-note{display:inline;margin:0}
 footer.site.mwf .ft-links{display:inline;margin:0}
 footer.site.mwf .ft-links>a,footer.site.mwf .ft-links>button{display:inline;min-height:0;padding:0;font-size:inherit;line-height:inherit;vertical-align:baseline}
 footer.site.mwf .ft-links>*::before{content:"\00b7";margin:0 6px;color:var(--muted)}
+/* the first separator would otherwise wrap onto a new line and read as a bullet */
+footer.site.mwf .ft-links>*:first-child::before{content:none}
+footer.site.mwf .ft-links{margin-left:6px}
 footer.site.mwf .ft-made{display:inline}
 footer.site.mwf .ft-made::before{content:"\00b7";margin:0 6px;color:var(--muted)}
 @media (max-width:600px){
@@ -1830,7 +1833,6 @@ footer.site.mwf .ft-made::before{content:"\00b7";margin:0 6px;color:var(--muted)
   footer.site.mwf .mwf-row{gap:0 13px}
   footer.site.mwf .mwf-row a{font-size:13px}
 }
-footer.site.mwf .mwf-top,footer.site.mwf .mwf-row,footer.site.mwf .ft-base{padding-left:4px;padding-right:4px}
 /* 29 Nov 2026: phones show "MW" next to the back arrow on game pages (the full name is hidden there) */
 .bar .back .back-mw{display:none}
 @media (max-width:520px){ .bar .back .back-mw{display:inline;font-family:var(--title);font-weight:700;font-size:20px;letter-spacing:.01em;color:var(--brand);margin-right:2px} }
