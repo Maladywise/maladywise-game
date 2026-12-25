@@ -132,7 +132,7 @@ def url_to_file(loc):
 
 def main():
     pages = list(walk((".html",)))
-    issues = {k: [] for k in ("links", "drift", "meta", "bigimg", "alt", "sitemap", "json", "long")}
+    issues = {k: [] for k in ("links", "drift", "meta", "bigimg", "alt", "sitemap", "json", "long", "banks")}
     versions = {}      # asset -> {page: [versions]}
     parsed = {}
     for p in pages:
@@ -221,6 +221,34 @@ def main():
                 if n > 160:
                     issues["long"].append(f"{r} {day.get('date', '?')} {g.get('label', '?')}: info {n} chars (max 160)")
 
+    # 26 Dec 2026: the build has twice deleted hand-written bank questions silently, because a
+    # thinner quiz looks exactly like a working one. Compare against the recorded baseline.
+    try:
+        gpath = os.path.join(ROOT, "data", "quizbank", "_guard.json")
+        want = json.load(open(gpath, encoding="utf-8")).get("banks", {})
+        for name, n in sorted(want.items()):
+            bp = os.path.join(ROOT, "data", "quizbank", name + ".json")
+            if not os.path.exists(bp):
+                issues["banks"].append(f"{name}: bank file gone, expected {n} hand-written questions")
+                continue
+            extra = json.load(open(bp, encoding="utf-8")).get("extra", [])
+            have = sum(1 for q in extra if not q.get("d"))
+            if have < n:
+                issues["banks"].append(f"{name}: {have} hand-written questions, expected {n}")
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        issues["banks"].append(f"guard check failed: {e}")
+    # a page pointing at a bank that is not there plays only its own questions, quietly
+    for p in pages:
+        try:
+            t = open(p, encoding="utf-8").read()
+        except Exception:
+            continue
+        for m in re.findall(r'data-bank="([^"]+)"', t):
+            if not os.path.exists(os.path.join(ROOT, m.lstrip("/"))):
+                issues["banks"].append(f"{rel(p)}: data-bank -> {m} (missing)")
+
     labels = {
         "links": "1. Broken internal links",
         "drift": "2. Asset version drift",
@@ -230,6 +258,7 @@ def main():
         "sitemap": "5. Sitemap problems",
         "json": "6. JSON parse failures",
         "long": "7. Comorbix answer blurbs over 160 characters",
+        "banks": "8. Quiz banks that lost hand-written questions",
     }
     total = 0
     print(f"Checked {len(pages)} HTML pages.")

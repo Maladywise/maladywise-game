@@ -235,40 +235,84 @@
   // 25 Dec 2026 (owner): "3 easy, 3 medium, 3 hard, 1 einstein or extra hard".
   // Each question carries a level 1-4 (data-lv, or lv in a bank file). A round is built
   // to this shape and served in it, so question 10 is always the hardest one going.
-  var LADDER = [1, 1, 1, 2, 2, 2, 3, 3, 3, 4];
+  // 26 Dec 2026 (owner): "make the easy med hard thing a rough guide". It was a quota, and a
+  // quota it could not meet - every quiz holds fewer than nine easy questions, so three rounds
+  // of three easy each was never going to work and the shape was being faked by borrowing.
+  // IDEAL is now a preference, not a requirement: take what the quiz actually has at each level
+  // up to the ideal, then spread the remaining slots across whatever is left, nearest level
+  // first. The round still climbs from easiest to hardest and still ends on the hardest
+  // question available; how many sit on each rung depends on what has been written.
+  var IDEAL = { 1: 3, 2: 3, 3: 3, 4: 1 };
   function lvOf(q) { var v = +(q.getAttribute("data-lv") || 0); return v >= 1 && v <= 4 ? v : 2; }
-  // Build the round level by level, preferring unseen questions and borrowing from the
-  // nearest level when one runs short, so a thin bank still fills ten.
-  // Four shelves of four: the quiz's own unseen questions, its own seen ones, then the
-  // shared pool's unseen and seen. A slot is filled from the first shelf that can supply it,
-  // which encodes the order of preference: this quiz's subject beats a borrowed one, and a
-  // question never asked beats one the player has already had.
-  //
-  // 25 Dec 2026: holding the 3/3/3/1 shape rigidly made round two repeat. Three rounds need
-  // nine easy questions and several quizzes own two or three, so the same easy ones came back
-  // every time while unseen medium ones sat unused. A nearby unseen question is now preferred
-  // over an exact-level repeat, which keeps the shape wherever supply allows and quietly
-  // relaxes it where it does not.
+
+  // Four shelves per level: the quiz's own unseen questions, borrowed unseen, its own seen,
+  // then borrowed seen. A slot is filled from the first shelf that can supply it, so this
+  // quiz's subject beats a borrowed one and a question never asked beats a repeat.
   function ladder(order, n, seen) {
     function shelves() { return { 1: [], 2: [], 3: [], 4: [] }; }
-    var ownNew = shelves(), ownOld = shelves(), shNew = shelves(), shOld = shelves(), out = [];
+    var ownNew = shelves(), ownOld = shelves(), shNew = shelves(), shOld = shelves();
     order.forEach(function (q) {
       var isShared = !!q.getAttribute("data-shared"), isSeen = seen.indexOf(skey(q)) >= 0;
       (isShared ? (isSeen ? shOld : shNew) : (isSeen ? ownOld : ownNew))[lvOf(q)].push(q);
     });
-    function pick(shelf, lv) {
-      if (shelf[lv].length) return shelf[lv].shift();
+    var fresh = [ownNew, shNew], stale = [ownOld, shOld];
+    function count(group, lv) {
+      var t = 0;
+      group.forEach(function (sh) { t += sh[lv].length; });
+      return t;
+    }
+    // Plan against the unseen questions, so the shape adapts as a player works through a bank
+    // instead of asking for the same rungs every round and refilling them with repeats.
+    function supply(lv) { return count(fresh, lv) || count(stale, lv); }
+    // How many to ask at each level: the ideal where it exists, then share out the rest.
+    var want = { 1: 0, 2: 0, 3: 0, 4: 0 }, left = {}, slots = 0, lv;
+    for (lv = 1; lv <= 4; lv++) {
+      left[lv] = supply(lv);
+      want[lv] = Math.min(IDEAL[lv], left[lv]);
+      left[lv] -= want[lv];
+      slots += want[lv];
+    }
+    for (var guard = 0; slots < n && guard < 40; guard++) {
+      var best = 0, bestD = 99;
+      for (lv = 1; lv <= 4; lv++) {
+        if (!left[lv]) continue;
+        // prefer the rung closest to where the ideal ran out, so the curve stays smooth
+        var d = want[lv] < IDEAL[lv] ? 0 : want[lv] - IDEAL[lv] + 1;
+        if (d < bestD) { bestD = d; best = lv; }
+      }
+      if (!best) break;
+      want[best]++; left[best]--; slots++;
+    }
+    // The plan above counts unseen questions, which can be fewer than a full round late in a
+    // bank. Top up from everything that exists so a round always deals ten where ten exist.
+    for (lv = 1; lv <= 4; lv++) left[lv] = count(fresh, lv) + count(stale, lv) - want[lv];
+    for (var g2 = 0; slots < n && g2 < 40; g2++) {
+      var pick2 = 0;
+      for (lv = 1; lv <= 4; lv++) if (left[lv] > 0 && (!pick2 || want[lv] < want[pick2])) pick2 = lv;
+      if (!pick2) break;
+      want[pick2]++; left[pick2]--; slots++;
+    }
+    var plan = [];
+    for (lv = 1; lv <= 4; lv++) { for (var k = 0; k < want[lv]; k++) plan.push(lv); }
+    // Fill order matters more than the plan does. An unseen question one rung away beats a
+    // repeat on the exact rung, which is what stops round two asking the same things.
+    function from(group, lv, spread) {
+      for (var i = 0; i < group.length; i++) if (group[i][lv].length) return group[i][lv].shift();
+      if (!spread) return null;
       for (var d = 1; d <= 3; d++) {
-        if (shelf[lv - d] && shelf[lv - d].length) return shelf[lv - d].shift();
-        if (shelf[lv + d] && shelf[lv + d].length) return shelf[lv + d].shift();
+        for (var j = 0; j < group.length; j++) {
+          if (group[j][lv - d] && group[j][lv - d].length) return group[j][lv - d].shift();
+          if (group[j][lv + d] && group[j][lv + d].length) return group[j][lv + d].shift();
+        }
       }
       return null;
     }
-    function take(lv) {
-      return pick(ownNew, lv) || pick(shNew, lv) || pick(ownOld, lv) || pick(shOld, lv);
-    }
-    for (var i = 0; i < n; i++) { var q = take(LADDER[i] || 2); if (q) out.push(q); }
-    // Whatever the supply allowed, serve it easiest first so the round still climbs.
+    var out = [];
+    plan.forEach(function (lv) {
+      var q = from(fresh, lv, false) || from(fresh, lv, true) ||
+              from(stale, lv, false) || from(stale, lv, true);
+      if (q) out.push(q);
+    });
     out.sort(function (a, b) { return lvOf(a) - lvOf(b); });
     return out;
   }
