@@ -176,6 +176,10 @@ footer.site .ft-links>a,.ft-links>button{display:inline-block;padding:5px 1px;te
 .mwx-st{font-size:16px;color:var(--muted);white-space:nowrap}
 .mwx-row:not(.done) .mwx-st{color:var(--ink);font-weight:600}
 .mwx-row.done{opacity:.7}
+/* 25 Dec 2026 (owner): a skipped game is settled for the day, so it is marked off like a
+   finished one. It says "Skipped" rather than "Done", because they did not play it. */
+.mwx-row.skipped{opacity:.6}
+.mwx-row.skipped .mwx-st{font-size:11.5px;font-weight:600;color:var(--muted)}
 .mwx-all{justify-self:center;font-size:13px;font-weight:600;color:var(--muted)}
 .mwx-more{width:100%;padding:8px;border-radius:10px;border:1px dashed var(--line);background:transparent;color:var(--muted);font:600 13px Poppins,"Segoe UI",system-ui,sans-serif;cursor:pointer}
 .mwx-row[hidden],.arow[hidden]{display:none!important}

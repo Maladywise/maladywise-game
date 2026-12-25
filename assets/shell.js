@@ -470,10 +470,13 @@
       if (runOf(x.id) !== want) return false;
       if (x.weekly) { var ws = relDays(x.store && x.store.weekStart, Math.floor(Date.UTC(+t.slice(0, 4), +t.slice(5, 7) - 1, +t.slice(8, 10)) / 864e5)); if (ws.indexOf(dw) < 0) return false; }
       return true;
-    }).map(function (x) { return { g: x, st: readStats(x), m: 0 }; });
+    }).map(function (x) { return { g: x, st: readStats(x), m: 0, sk: sk.indexOf(x.id) >= 0 }; });
     function rk(o) { return (o.st && o.st.done ? 5000 : 0) + (sk.indexOf(o.g.id) >= 0 ? 1000 : 0) + playRank(o.g.id); }
     gl.sort(function (a, b) { return rk(a) - rk(b); });
-    return { list: gl.slice(0, n || 5), left: gl.filter(function (o) { return !(o.st && o.st.done); }).length };
+    // 25 Dec 2026 (owner): a skip settles the game for the day. It used only to push the game
+    // down the order while still counting as something left to do, so "11 left today" included
+    // games you had deliberately passed on and the day never closed.
+    return { list: gl.slice(0, n || 5), left: gl.filter(function (o) { return !(o.st && o.st.done) && !o.sk; }).length };
   }
   function playedDays() {
     var seen = {}; get(mk("mw-days"), []).forEach(function (d) { seen[d] = 1; });
@@ -2419,11 +2422,12 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   function keepStrip(exId, base, done) {
     var bl = breakList(exId, 99), others = bl.list;
     var left = bl.left, gs0 = readStats({ id: exId });
-    if (!BREAK_LAB[exId] && !(gs0 && gs0.done)) left++; // count this game too until it's done, like the home page
+    var skNow = get("mw-skip-" + sydToday(), []) || [];
+    if (!BREAK_LAB[exId] && !(gs0 && gs0.done) && skNow.indexOf(exId) < 0) left++; // count this game too until it's done or skipped
     var strip = el('<section class="mwx"><div class="mwx-head"><b>Keep playing</b><span>' + (left ? left + " left today" : "All done today. Show-off.") + '</span></div><div class="mwx-list">' +
       others.map(function (o) {
         var done = o.st && o.st.done;
-        return '<a class="mwx-row' + (done ? " done" : "") + (o.m ? " medonly" : "") + '" href="' + base + '' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + gIcon(o.g, 32) + '</span><span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : "\u203a") + "</span></a>";
+        return '<a class="mwx-row' + (done ? " done" : o.sk ? " skipped" : "") + (o.m ? " medonly" : "") + '" href="' + base + '' + o.g.path + '?play" style="--ga:' + accentOf(o.g) + '"><span class="mwx-ic">' + gIcon(o.g, 32) + '</span><span class="mwx-nm">' + o.g.name + (o.m ? '<small class="mw-medtag">Medical only</small>' : "") + '</span><span class="mwx-st">' + (done ? (o.st.win ? "\u2713" : "Done") : o.sk ? "Skipped" : "\u203a") + "</span></a>";
       }).join("") + '</div><a class="mwx-all" href="../">All puzzles</a></section>');
     return strip;
   }
@@ -2480,7 +2484,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         .sort(function (a, b) { return playRank(a.id) - playRank(b.id); });
       var pool = left.filter(function (x) { return skips.indexOf(x.id) < 0; }); if (!pool.length) { pool = left; if (skips.length) set(skipK, []); }
       // daily games still to finish today, counted like the home page (this game included until today's is done)
-      var gst = readStats(g), nLeft = left.length + (openToday(g) && !(gst && gst.done) ? 1 : 0);
+      // 25 Dec 2026 (owner): a skip settles the game for the day, so it drops out of the count
+      // as a finish does. "left" above is everything unfinished; pool is that minus skips.
+      var gst = readStats(g), nLeft = pool.length + (openToday(g) && !(gst && gst.done) && skips.indexOf(g.id) < 0 ? 1 : 0);
       var sh0 = strip.querySelector(".mwx-head span"), ht = nLeft ? nLeft + " left today" : "All done today. Show-off."; if (sh0 && sh0.textContent !== ht) sh0.textContent = ht;
       var ng = pool[0];
       var r0 = todo[0], d0 = r0 ? rowDate(r0) : null;
@@ -2583,7 +2589,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
   // Splash "not this one?" list (15 Dec 2026, owner): the rest of today's puzzles under the Play button, so the page isn't a dead end.
   function spMore(g) {
     if (BREAK_LAB[g.id] || g.archived) return "";
-    var bl = breakList(g.id, 99), ls = bl.list.filter(function (o) { return openToday(o.g); }); if (!ls.length) return ""; bl.left = ls.filter(function (o) { return !(o.st && o.st.done); }).length; // openToday: no Lunicorn off the full moon, no off-day weeklies, same as the home page
+    var bl = breakList(g.id, 99), ls = bl.list.filter(function (o) { return openToday(o.g); }); if (!ls.length) return ""; bl.left = ls.filter(function (o) { return !(o.st && o.st.done) && !o.sk; }).length; // openToday: no Lunicorn off the full moon, no off-day weeklies, same as the home page
     return '<section class="mwx sp-more"><div class="mwx-head"><b>Or try another</b><span>' + (bl.left ? bl.left + " more today" : "All done today. Show-off.") + '</span></div><div class="mwx-list">' +
       ls.map(function (o) {
         var done = o.st && o.st.done;
