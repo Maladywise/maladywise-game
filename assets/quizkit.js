@@ -297,7 +297,10 @@
     fetch(url).then(function (r) { return r.json(); }).then(function (b) {
       if (done) return; done = true; clearTimeout(t);
       var today = sydToday(), own = [].slice.call(list.querySelectorAll(".qk-q"));
-      var extra = (b.extra || []).filter(function (q) { return q.d && q.d <= today; }).map(bankItem);
+      // 25 Dec 2026: a bank question with no date is evergreen, not unreleased. The old test
+      // required a date, so every question written straight into a bank rather than harvested
+      // from a dated puzzle was silently dropped and never asked.
+      var extra = (b.extra || []).filter(function (q) { return !q.d || q.d <= today; }).map(bankItem);
       // 13 Dec 2026 (owner): a round must never ask the same thing twice. The page's own questions and the
       // bank's are written separately, so the same fact can arrive from both in different words. Drop any
       // question whose wording or whose correct answer is already in the round.
