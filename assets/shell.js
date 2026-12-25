@@ -2457,7 +2457,11 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function rowDate(r) { return r.getAttribute("data-d") || r.getAttribute("data-w"); }
     var pageDay = sydToday(); // the day this page opened on, so passing midnight doesn't hide the buttons
     var stuckAt = Date.now();
-    function stuckReady() { return Date.now() - stuckAt > 60000; }
+    // 17 Dec 2026: the exit used to be on screen from the first second, and the three
+    // worst-completed games were the three longest, so it is held back a minute.
+    // 25 Dec 2026 (owner): Triviosis shows it from the start, so a player stuck on a question
+    // can see the way out. g.earlyExit opts a game in.
+    function stuckReady() { return g.earlyExit || Date.now() - stuckAt > 60000; }
     function nextUnsolved() {
       if (!g.store || !g.store.day) return;
       var rows = Array.prototype.slice.call(arch.querySelectorAll(".arow")), t = sydToday(), cur = (rows.filter(function (r) { return r.classList.contains("on"); })[0]);

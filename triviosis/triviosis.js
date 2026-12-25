@@ -110,14 +110,17 @@
         return '<button type="button" class="' + cls + '" data-o="' + esc(o) + '"' + (chosen !== null ? " disabled" : "") + ">" + esc(o) + "</button>";
       }).join("") + "</div>" +
       (chosen !== null ? '<div class="explain"><b>' + esc(msg || (chosen === x.a ? "Correct." : "Not quite.")) + "</b> " + esc(x.e) + (x.more && /^https:/.test(x.more.url) ? ' <a class="more" href="' + esc(x.more.url) + '" target="_blank" rel="noopener">' + esc(x.more.label || "Read more") + " \u2197</a>" : "") + '</div><div class="navrow">' + (i > 0 ? '<button type="button" class="nav" id="trv-prev">\u2190 Back</button>' : "<span></span>") + '<button type="button" class="next" id="trv-go"><span>' + (i + 1 < total ? "Next question" : "See your score") + '</span><i class="cd" id="trv-cd"></i></button></div>' : '<div class="navrow skiprow">' + (i > 0 ? '<button type="button" class="nav" id="trv-prev">\u2190 Back</button>' : "<span></span>") +
-        '<button type="button" class="nav" id="trv-skip">Skip \u2192</button></div>');
+        // 25 Dec 2026 (owner): "maybe a give up button". Skip already was one - it stores a blank
+        // answer, scores it wrong and shows the explanation - but "Skip" reads as "move on without
+        // seeing it", so nobody stuck would press it. The label now says what it does.
+        '<button type="button" class="nav" id="trv-skip">Give up \u00b7 show answer</button></div>');
     if ($("prev")) $("prev").onclick = function () { stopAuto(); view = i - 1; render(); };
     // 21 Dec 2026 (owner): a way forward without guessing. A skip is stored as an empty answer, so it
     // scores as wrong and still shows the explanation: you move on, but you learn the answer.
     if ($("skip")) $("skip").onclick = function () {
       if (st.done || st.pending) return;
       stopAuto(); bank(); st.ans.push(""); st.pending = true; put(KEY, st);
-      render("Skipped.");
+      render("Gave up. No shame, it still counts as wrong.");
     };
     if ($("go")) {
       $("go").onclick = goNext;

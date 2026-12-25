@@ -260,7 +260,7 @@ window.MW_GAMES = [
     accent: "#6A4FB0", accentDark: "#B9A6E8",
     help: ["Ten questions, one for each colour.", "It opens only on the day of a full moon, in your own time zone.", "Miss it and the next one is a month away."],
     store: { stats: "lun-stats", day: "lun-day-", labels: ["0-3", "4-6", "7-9", "All ten"] } },
-  { id: "triviosis", normieMascot: true, kind: "Daily quiz", name: "Triviosis", path: "triviosis/", live: true, special: { dow: [6, 0], from: "2026-12-26", short: "\ud83e\udde0 Weekend", label: "\ud83e\udde0 Weekend mix \u00b7 the week\u2019s themes", help1: "Ten questions pulled from every theme you played this week, Saturday and Sunday." }, store: { stats: "trv-stats", day: "trv-day-", labels: ["10", "8-9", "6-7", "4-5", "0-3"], distTitle: " (scores)" },
+  { id: "triviosis", normieMascot: true, earlyExit: true, kind: "Daily quiz", name: "Triviosis", path: "triviosis/", live: true, special: { dow: [6, 0], from: "2026-12-26", short: "\ud83e\udde0 Weekend", label: "\ud83e\udde0 Weekend mix \u00b7 the week\u2019s themes", help1: "Ten questions pulled from every theme you played this week, Saturday and Sunday." }, store: { stats: "trv-stats", day: "trv-day-", labels: ["10", "8-9", "6-7", "4-5", "0-3"], distTitle: " (scores)" },
     normie: { kind: "Daily quiz", tagline: "Ten questions. One theme. No medicine.", quip: "Pub trivia, minus the pub. And the medicine.", help: [
       "Ten multiple-choice questions on one everyday theme. Normie mode: no medicine.",
       "Tap an answer to lock it in. You\u2019ll see the right answer and a short explanation.",
