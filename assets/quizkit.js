@@ -188,6 +188,7 @@
   function bankItem(q) {
     var opts = shuffle([q.a].concat(q.w)), ai = opts.indexOf(q.a), li = h("li", "qk-q");
     li.setAttribute("data-a", ai);
+    if (q.lv) li.setAttribute("data-lv", q.lv);
     li.innerHTML = '<p class="qk-n"></p><h3 class="qk-p">' + esc(q.q) + '</h3><ol class="qk-opts" type="A">' + opts.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") +
       '</ol><details class="qk-ans"><summary>Show answer</summary><p><b>Answer: ' + esc(q.a) + '.</b> <span class="why">' + esc(q.e || "") +
       (q.src ? ' <small class="qk-src">From <a href="' + esc(q.href || "/triviosis/archive/") + '">' + esc(q.src) + "</a>.</small>" : "") + "</span></p></details>";
@@ -214,6 +215,28 @@
     return out;
   }
   // Deal one round: unseen questions first, then shuffle, then the first ten.
+  // 25 Dec 2026 (owner): "3 easy, 3 medium, 3 hard, 1 einstein or extra hard".
+  // Each question carries a level 1-4 (data-lv, or lv in a bank file). A round is built
+  // to this shape and served in it, so question 10 is always the hardest one going.
+  var LADDER = [1, 1, 1, 2, 2, 2, 3, 3, 3, 4];
+  function lvOf(q) { var v = +(q.getAttribute("data-lv") || 0); return v >= 1 && v <= 4 ? v : 2; }
+  // Build the round level by level, preferring unseen questions and borrowing from the
+  // nearest level when one runs short, so a thin bank still fills ten.
+  function ladder(order, n) {
+    var by = { 1: [], 2: [], 3: [], 4: [] }, out = [];
+    order.forEach(function (q) { by[lvOf(q)].push(q); });
+    function take(lv) {
+      if (by[lv].length) return by[lv].shift();
+      for (var d = 1; d <= 3; d++) {
+        if (by[lv - d] && by[lv - d].length) return by[lv - d].shift();
+        if (by[lv + d] && by[lv + d].length) return by[lv + d].shift();
+      }
+      return null;
+    }
+    for (var i = 0; i < n; i++) { var q = take(LADDER[i] || 2); if (q) out.push(q); }
+    return out;
+  }
+
   function deal(sec, list, all) {
     var id = sec.getAttribute("data-id") || "quiz";
     var seen = seenList(id), total = all.length;
@@ -221,10 +244,31 @@
     shuffle(all).forEach(function (q) { (seen.indexOf(skey(q)) < 0 ? fresh : old).push(q); });
     var order = fresh.concat(old), n = Math.min(PER_PLAY, total);
     [].slice.call(list.querySelectorAll(".qk-q")).forEach(function (q) { if (q.parentNode) q.parentNode.removeChild(q); });
-    var served = order.slice(0, n);
+    var served = ladder(order, n);
     served.forEach(function (q, i) { var lab = q.querySelector(".qk-n"); if (lab) lab.textContent = "Question " + (i + 1) + " of " + n; list.appendChild(q); });
     markSeen(id, served.map(skey), total);
     sec.setAttribute("data-banked", total);
+  }
+
+  // 25 Dec 2026 (owner): "You can use questions for different quizzes i.e. a liver question
+  // might fit gastro but also alcohol." Rather than copy a question into every bank that
+  // wants it, shared questions live once in _shared.json carrying their own topic tags, and
+  // a quiz pulls in whichever match the tags on its section. One edit fixes it everywhere.
+  var SHARED_URL = "/data/quizbank/_shared.json", sharedP = null;
+  function sharedPool(tags) {
+    if (!tags) return Promise.resolve([]);
+    var want = tags.split(/\s*,\s*/).filter(Boolean);
+    if (!want.length) return Promise.resolve([]);
+    if (!sharedP) sharedP = fetch(SHARED_URL).then(function (r) { return r.json(); }).catch(function () { return { q: [] }; });
+    return sharedP.then(function (b) {
+      var today = sydToday();
+      return (b.q || []).filter(function (q) {
+        if (q.d && q.d > today) return false;
+        var t = q.t || [];
+        for (var i = 0; i < want.length; i++) if (t.indexOf(want[i]) >= 0) return true;
+        return false;
+      }).map(bankItem);
+    }).catch(function () { return []; });
   }
 
   function bank(sec, go) {
@@ -232,10 +276,17 @@
     if (!list || !window.fetch || !window.Promise) return go(sec);
     // 25 Dec 2026 (owner): a quiz with no bank file used to skip sampling entirely and ask all
     // of its questions. Every quiz is now ten a round, whether its pool is a bank or the page.
+    var tags = sec.getAttribute("data-tags");
     if (!url) {
       var own0 = dedupe([].slice.call(list.querySelectorAll(".qk-q")));
-      if (own0.length) deal(sec, list, own0);
-      return go(sec);
+      if (!tags) { if (own0.length) deal(sec, list, own0); return go(sec); }
+      var t0 = setTimeout(function () { if (own0.length) deal(sec, list, own0); go(sec); }, 2500);
+      return sharedPool(tags).then(function (sh) {
+        clearTimeout(t0);
+        var allq = dedupe(own0.concat(sh));
+        if (allq.length) deal(sec, list, allq);
+        go(sec);
+      });
     }
     var done = false, t = setTimeout(function () { if (!done) { done = true; go(sec); } }, 2500); // slow network: play the fixed set
     fetch(url).then(function (r) { return r.json(); }).then(function (b) {
@@ -245,8 +296,10 @@
       // 13 Dec 2026 (owner): a round must never ask the same thing twice. The page's own questions and the
       // bank's are written separately, so the same fact can arrive from both in different words. Drop any
       // question whose wording or whose correct answer is already in the round.
-      deal(sec, list, dedupe(own.concat(extra)));
-      go(sec);
+      sharedPool(tags).then(function (sh) {
+        deal(sec, list, dedupe(own.concat(extra, sh)));
+        go(sec);
+      });
     }).catch(function () { if (!done) { done = true; clearTimeout(t); go(sec); } });
   }
   function run() { [].forEach.call(document.querySelectorAll("section.qk"), function (sec) { bank(sec, init); }); hub(); normieNote(); }
