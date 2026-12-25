@@ -2172,19 +2172,27 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         return '<a class="hm-c" href="' + x[0] + '"><b>' + x[1] + '</b><span>' + x[2] + "</span></a>";
       }).join("") + "</div>";
     }
+    // 25 Dec 2026 (owner): "change Test what you know to Medical Quizzes - have squares for
+    // each like the games but rotate through them so each day has 3 new quizzes - 3 on mobile
+    // and 5 on desktop." The row shows five; a phone sees three because the last two are
+    // hidden by CSS rather than by guessing the screen width in JS. The window moves on by
+    // however many are shown, so a phone and a desktop both get a fresh set each day.
     function quizRow() {
       if (NORMIE) return "";
-      var n = cnt("quizzes");
-      return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2>Test what you actually know</h2><span>' +
+      var all = window.MW_QUIZZES || [], n = cnt("quizzes");
+      if (!all.length) return "";
+      var SHOWN = 5;
+      var day = Math.floor(Date.parse(sydToday() + "T00:00:00Z") / 864e5);
+      var start = (day * 3) % all.length;   // three new a day on a phone
+      var pick = [];
+      for (var i = 0; i < Math.min(SHOWN, all.length); i++) pick.push(all[(start + i) % all.length]);
+      return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2>Medical quizzes</h2><span>' +
         (n ? n + " quizzes" : "Quizzes") + ', untimed, with every answer explained.</span></div>' +
-        // Ranked by opens over the 7 days to 24 Dec 2026, from the presence service: anatomy 185,
-        // ECG 30, CT 16, MRI 15. Pharmacology was in the first draft of this page on my guess and
-        // turned out to be 3, so it is out. Nuclear medicine 15 and X-ray 13 are the next two and
-        // sit within noise of MRI. Re-rank from the data rather than taste when it next changes.
-        cards([["/anatomy-quiz/", "Anatomy quiz", "By region, 17 of them"],
-               ["/ecg-quiz/", "ECG quiz", "Rhythms and blocks"],
-               ["/ct-quiz/", "CT quiz", "Slice by slice"],
-               ["/mri-quiz/", "MRI quiz", "Sequences and signals"]]) +
+        '<div class="tl-grid qz-grid">' + pick.map(function (q, i) {
+          return '<a class="tl qz-tl' + (i >= 3 ? " qz-wide" : "") + '" href="' + q.u + '">' +
+            '<img src="' + q.i + '" width="40" height="40" alt="" loading="lazy">' +
+            "<b>" + esc2(q.n) + "</b></a>";
+        }).join("") + "</div>" +
         '<a class="hm-all" href="/quizzes/">All ' + (n || "the") + " quizzes \u203a</a></section>";
     }
     function lookupRow() {
