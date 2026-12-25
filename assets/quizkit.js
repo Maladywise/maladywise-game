@@ -223,16 +223,21 @@
   // Build the round level by level, preferring unseen questions and borrowing from the
   // nearest level when one runs short, so a thin bank still fills ten.
   function ladder(order, n) {
-    var by = { 1: [], 2: [], 3: [], 4: [] }, out = [];
-    order.forEach(function (q) { by[lvOf(q)].push(q); });
-    function take(lv) {
-      if (by[lv].length) return by[lv].shift();
+    // 25 Dec 2026: the shared pool fills gaps, it does not set the subject. Two shelves per
+    // level: the quiz's own questions and the borrowed ones. A round exhausts every own
+    // question, at whatever level, before borrowing - an all-images quiz with nothing easy of
+    // its own should stay on its subject rather than open on a stranger's easy question.
+    var own = { 1: [], 2: [], 3: [], 4: [] }, sh = { 1: [], 2: [], 3: [], 4: [] }, out = [];
+    order.forEach(function (q) { (q.getAttribute("data-shared") ? sh : own)[lvOf(q)].push(q); });
+    function pick(shelf, lv) {
+      if (shelf[lv].length) return shelf[lv].shift();
       for (var d = 1; d <= 3; d++) {
-        if (by[lv - d] && by[lv - d].length) return by[lv - d].shift();
-        if (by[lv + d] && by[lv + d].length) return by[lv + d].shift();
+        if (shelf[lv - d] && shelf[lv - d].length) return shelf[lv - d].shift();
+        if (shelf[lv + d] && shelf[lv + d].length) return shelf[lv + d].shift();
       }
       return null;
     }
+    function take(lv) { return pick(own, lv) || pick(sh, lv); }
     for (var i = 0; i < n; i++) { var q = take(LADDER[i] || 2); if (q) out.push(q); }
     return out;
   }
@@ -267,7 +272,7 @@
         var t = q.t || [];
         for (var i = 0; i < want.length; i++) if (t.indexOf(want[i]) >= 0) return true;
         return false;
-      }).map(bankItem);
+      }).map(function (q) { var li = bankItem(q); li.setAttribute("data-shared", "1"); return li; });
     }).catch(function () { return []; });
   }
 
