@@ -3276,7 +3276,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     function mount() {
       var m = document.getElementById("mw-keepplaying");
       if (!m || m.firstChild) return;
-      try { m.appendChild(keepStrip("", "/")); } catch (e) {}
+      // 25 Dec 2026 (owner): a game using this mount would otherwise list itself, because the
+      // quiz pages it was built for are not in the run. data-game names the game to leave out.
+      try { m.appendChild(keepStrip(m.getAttribute("data-game") || "", "/")); } catch (e) {}
     }
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
   })();
