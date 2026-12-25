@@ -284,10 +284,16 @@ def run():
         if os.path.exists(existing):
             try:
                 prev = json.load(open(existing, encoding="utf-8")).get("extra", [])
-                have = {norm(q["q"]) for q in extra}
+                # 26 Dec 2026: key on the answer and the image too, not the question alone.
+                # Image questions legitimately share a stem - "What does this X-ray show?" is
+                # the whole question - so deduping on the stem collapsed thirty of them into one.
+                def key(q):
+                    return (norm(q.get("q", "")), norm(q.get("a", "")),
+                            (q.get("img") or {}).get("url", ""))
+                have = {key(q) for q in extra}
                 for q in prev:
-                    if not q.get("d") and norm(q["q"]) not in have:
-                        kept.append(q); have.add(norm(q["q"]))
+                    if not q.get("d") and key(q) not in have:
+                        kept.append(q); have.add(key(q))
             except Exception:
                 kept = []
         extra = kept + extra

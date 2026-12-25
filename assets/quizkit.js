@@ -189,7 +189,24 @@
     var opts = shuffle([q.a].concat(q.w)), ai = opts.indexOf(q.a), li = h("li", "qk-q");
     li.setAttribute("data-a", ai);
     if (q.lv) li.setAttribute("data-lv", q.lv);
-    li.innerHTML = '<p class="qk-n"></p><h3 class="qk-p">' + esc(q.q) + '</h3><ol class="qk-opts" type="A">' + opts.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") +
+    // 26 Dec 2026: a bank question can now carry a picture, so the imaging quizzes can draw on
+    // past Opacitis rounds. The credit line is part of the question, not decoration: these
+    // images are used under their licence and the attribution travels with them.
+    var fig = "";
+    if (q.img && q.img.url) {
+      var cred = esc(q.img.author || q.img.source || "");
+      if (q.img.licence) {
+        cred += (cred ? " \u00b7 " : "") + (q.img.licence_url
+          ? '<a href="' + esc(q.img.licence_url) + '" target="_blank" rel="noopener">' + esc(q.img.licence) + "</a>"
+          : esc(q.img.licence));
+      }
+      if (q.img.page) cred += ' \u00b7 <a href="' + esc(q.img.page) + '" target="_blank" rel="noopener">source</a>';
+      fig = '<figure class="qk-xr"><img src="' + esc(q.img.url) + '" alt="' + esc(q.img.alt || "") +
+        '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+        (cred ? "<figcaption>" + cred + "</figcaption>" : "") + "</figure>";
+    }
+    li.innerHTML = '<p class="qk-n"></p>' + (q.ctx ? '<p class="qk-case">' + esc(q.ctx) + "</p>" : "") +
+      '<h3 class="qk-p">' + esc(q.q) + '</h3>' + fig + '<ol class="qk-opts" type="A">' + opts.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") +
       '</ol><details class="qk-ans"><summary>Show answer</summary><p><b>Answer: ' + esc(q.a) + '.</b> <span class="why">' + esc(q.e || "") +
       (q.src ? ' <small class="qk-src">From <a href="' + esc(q.href || "/triviosis/archive/") + '">' + esc(q.src) + "</a>.</small>" : "") + "</span></p></details>";
     return li;
