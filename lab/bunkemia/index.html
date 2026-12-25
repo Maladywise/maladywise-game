@@ -39,6 +39,18 @@
 #lb-game .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 18px;min-height:190px;display:flex;flex-direction:column;gap:10px}
 #lb-game .kind{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 #lb-game .claim{font:700 23px/1.3 var(--display);margin:0;text-wrap:balance}
+/* 25 Dec 2026 (owner): a counting number beside the claim, so the urgency is readable at a
+   glance rather than only in the bar. Red and shaking for the last three seconds. */
+#lb-game .bk-row{display:flex;align-items:flex-start;gap:12px}
+#lb-game .bk-row .claim{flex:1 1 auto}
+#lb-game .bk-cd{flex:0 0 auto;width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+ font:800 23px/1 var(--display);color:var(--ink);background:var(--bg);border:2px solid var(--line);font-variant-numeric:tabular-nums}
+#lb-game .bk-cd.warn{color:#fff;background:#B23A2F;border-color:#B23A2F}
+#lb-game .bk-cd.tick{animation:bkpop .3s ease}
+#lb-game .bk-cd.warn.tick{animation:bkshake .4s ease}
+@keyframes bkpop{0%{transform:scale(1)}40%{transform:scale(1.14)}100%{transform:scale(1)}}
+@keyframes bkshake{0%,100%{transform:translateX(0) scale(1)}20%{transform:translateX(-3px) scale(1.1)}50%{transform:translateX(3px) scale(1.1)}80%{transform:translateX(-2px) scale(1.05)}}
+@media (prefers-reduced-motion:reduce){#lb-game .bk-cd.tick,#lb-game .bk-cd.warn.tick{animation:none}}
 #lb-game .timer{height:8px;border-radius:999px;background:var(--line);overflow:hidden;margin-top:auto}
 #lb-game .timer i{display:block;height:100%;width:100%;background:var(--gold);transform-origin:left;transition:transform 1s linear}
 #lb-game .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0}
@@ -83,7 +95,7 @@
 #lb-game .lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}
 #lb-game .lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}
 .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}.mg-intro .mg-tag{display:block;background:none;border:0;padding:0;margin:0 auto 12px;text-align:center;font:700 15px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92}.mg-warn{margin:14px auto 0;max-width:520px;border:2px solid var(--mg-hi,#FFE08A);border-radius:16px;padding:14px 16px;text-align:left;background:rgba(0,0,0,.18)}.mg-warn > b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}.mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}.mg-warn details{margin-top:6px}.mg-warn summary{cursor:pointer;font:700 13px Poppins,system-ui,sans-serif;color:var(--mg-hi,#FFE08A)}.mg-warn details[open] summary{margin-bottom:8px}</style>
-<script defer src="/assets/games.js?v=187"></script>
+<script defer src="/assets/games.js?v=188"></script>
 <script defer src="/assets/shell.js?v=534"></script>
 <script type="application/ld+json" id="mw-share-ld">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://maladywise.com/nomulous/#webpage", "url": "https://maladywise.com/nomulous/", "name": "Nomulous: Name the Medical Eponym | Malady Wise", "image": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/nomulous.png?v=57631157", "width": 1200, "height": 630}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/nomulous.png?v=57631157", "width": 1200, "height": 630}}</script>
 </head>
@@ -108,10 +120,10 @@
 </main>
 <script defer src="/assets/boot.js?v=1" data-mw="page"></script>
 <script>
-document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();g.scrollIntoView({behavior:"smooth",block:"start"});};
+document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();};/* 25 Dec 2026 (owner): no scroll on Play. The game replaces the intro in place, and scrolling put the claim under the sticky bar. */
 (function(){var k="mw-labvote-bunkemia",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
 
-document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();g.scrollIntoView({behavior:"smooth",block:"start"});};
+document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();};
 (function(){var k="mw-labvote-bunkemia",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
 
 (function(){
@@ -163,10 +175,13 @@ function todayIdx(){var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.get
 function start(ix,extra){S={ix:ix,extra:!!extra,c:FLAT[ix][0],g:FLAT[ix][1],res:null};ask()}
 function ask(){
  var c=S.c,left=TIME;
- app.innerHTML='<div class="lbar"><span>'+(S.extra?"Another claim":"Today\u2019s claim")+'</span></div><div class="card"><span class="kind">'+esc(c[0])+'</span><p class="claim">'+esc(c[1])+'</p><div class="timer"><i id="tb"></i></div></div><div class="btns"><button class="b t" id="bt">True</button><button class="b f" id="bf">False</button></div><div id="v"></div>';
+ app.innerHTML='<div class="lbar"><span>'+(S.extra?"Another claim":"Today\u2019s claim")+'</span></div><div class="card"><span class="kind">'+esc(c[0])+'</span><div class="bk-row"><p class="claim">'+esc(c[1])+'</p><span class="bk-cd" id="cd" aria-hidden="true">'+left+'</span></div><div class="timer"><i id="tb"></i></div></div><div class="btns"><button class="b t" id="bt">True</button><button class="b f" id="bf">False</button></div><div id="v"></div>';
  var tb=document.getElementById("tb");
  requestAnimationFrame(function(){tb.style.transform="scaleX("+((left-1)/TIME)+")"});
- clearInterval(timer);timer=setInterval(function(){left--;tb.style.transform="scaleX("+(Math.max(0,left-1)/TIME)+")";if(left<=0)answer(null)},1000);
+ var cd=document.getElementById("cd");
+ clearInterval(timer);timer=setInterval(function(){left--;tb.style.transform="scaleX("+(Math.max(0,left-1)/TIME)+")";
+  if(cd){cd.textContent=Math.max(0,left);cd.classList.toggle("warn",left<=3);cd.classList.remove("tick");void cd.offsetWidth;cd.classList.add("tick");}
+  if(left<=0)answer(null)},1000);
  document.getElementById("bt").onclick=function(){answer(1)};document.getElementById("bf").onclick=function(){answer(0)};
 }
 function answer(a){
