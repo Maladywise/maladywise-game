@@ -7458,416 +7458,216 @@
  {
   "date": "2026-12-26",
   "number": 70,
-  "difficulty": "Hard",
-  "theme": "Glowing reviews: radium",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "The Curies announced radium on 26 December 1898, after extracting it from tonnes of which ore?",
-    "a": "Pitchblende",
+    "q": "Today is World Meditation Day. ‘Rest and digest’ is the job of which part of the nervous system?",
+    "a": "Parasympathetic",
     "w": [
-     "Bauxite",
-     "Haematite",
-     "Galena"
+     "Sympathetic",
+     "Somatic",
+     "Central"
     ],
-    "e": "Hauled by the bag and stirred by Marie in a leaky shed. The Boxing Day sales had nothing on her."
+    "e": "The vagus nerve does most of the work here. A bit like you, on your sofa."
    },
    {
-    "q": "The 1920s ‘Radium Girls’ took in radium in their factory jobs by?",
-    "a": "Licking paintbrushes to a point",
+    "q": "Which brain network is busiest when your mind wanders, and quieter in experienced meditators?",
+    "a": "Default mode network",
     "w": [
-     "Breathing it in from machinery",
-     "Handling hot metal",
-     "Drinking contaminated water"
+     "Salience network",
+     "Dorsal attention network",
+     "Frontoparietal network"
     ],
-    "e": "Told it was safe, they painted watch dials and sometimes even their nails. Bosses knew better. Five of them sued."
+    "e": "A 2011 brain scan study found its main hubs less active in experienced meditators, across three kinds of meditation. It’s also busy when you replay an awkward chat from 2014."
    },
    {
-    "q": "Why did radium end up in the jawbones and skeletons of those exposed?",
-    "a": "It behaves like calcium",
+    "q": "China has just reported three MERS cases in Urumqi. In 2003 its cousin SARS reached people through which market animal?",
+    "a": "Masked palm civets",
     "w": [
-     "It’s attracted to iron in the bone",
-     "It binds to collagen",
-     "Teeth are magnetised by radiation"
+     "Pangolins",
+     "Bamboo rats",
+     "Macaques"
     ],
-    "e": "Same column of the periodic table. Bone has trouble telling them apart."
+    "e": "Civets in a Shenzhen market carried SARS-like virus (Guan et al, Science 2003); bats are the likely original source. MERS mostly comes from dromedary camels, but the Urumqi patients had no known camel contact (WHO, Dec 2026)."
    },
    {
-    "q": "Wealthy American golfer Eben Byers died in 1932 after years of drinking which radium health tonic?",
-    "a": "Radithor",
+    "q": "SARS-CoV-2 enters cells through ACE2. Which receptor does MERS coronavirus use?",
+    "a": "DPP-4",
     "w": [
-     "Vigoraine",
-     "Cherry Tonic",
-     "Glow-Tone"
+     "CD4",
+     "Aminopeptidase N",
+     "TMPRSS2"
     ],
-    "e": "‘The radium water worked fine until his jaw came off,’ noted the Wall Street Journal. The FDA got a lot more interested."
+    "e": "Dipeptidyl peptidase-4, also called CD26 (Raj et al, Nature 2013), the same enzyme that gliptin diabetes tablets block. Aminopeptidase N is the receptor for the cold virus 229E."
    },
    {
-    "q": "Marie Curie died in 1934 from?",
-    "a": "Aplastic anaemia",
+    "q": "Norovirus takes its old name, the Norwalk agent, from a 1968 school outbreak in?",
+    "a": "Norwalk, Ohio",
     "w": [
-     "Lung cancer",
-     "Tuberculosis",
-     "Leukaemia"
+     "Norfolk, Virginia",
+     "Northern Norway",
+     "Norwich, England"
     ],
-    "e": "Almost certainly due to her years around radiation. Her notebooks are still radioactive, and kept in lead-lined boxes."
+    "e": "An elementary-school outbreak sickened 116 of 232 pupils and teachers. Albert Kapikian finally saw the 27 nm particles by immune electron microscopy in 1972."
    },
    {
-    "q": "Which element did the Curies name after Marie’s homeland?",
-    "a": "Polonium",
+    "q": "Why does alcohol hand rub cope poorly with norovirus?",
+    "a": "It has no lipid envelope",
     "w": [
-     "Francium",
-     "Germanium",
-     "Ruthenium"
+     "It forms hardy spores",
+     "It hides inside skin cells",
+     "It is coated in bile salts"
     ],
-    "e": "Named in 1898, when Poland didn’t officially exist on the map. A bit of chemistry with a political edge."
+    "e": "Alcohol works mainly by breaking up a virus's fatty outer layer. Norovirus has only a protein shell, so on a gastro ward wash hands with soap and water."
    },
    {
-    "q": "Irène Joliot-Curie, Marie’s daughter, won the 1935 Nobel Prize in Chemistry, with her husband Frédéric, for?",
-    "a": "Creating artificial radioactivity",
+    "q": "James Joule, born on this date in 1818 and honoured by the unit of energy, was by trade a?",
+    "a": "Brewer",
     "w": [
-     "Isolating polonium",
-     "Inventing the Geiger counter",
-     "Discovering the neutron"
+     "Physician",
+     "Clockmaker",
+     "Sailor"
     ],
-    "e": "Two generations, five Nobel Prizes in the family. Dinner must have been something."
+    "e": "He did his precise heat experiments in the family brewery, where accurate thermometers mattered."
    },
    {
-    "q": "The 1987 Goiânia accident in Brazil, in which people were drawn to a strange blue glow from an abandoned radiotherapy machine, involved?",
-    "a": "Caesium-137",
+    "q": "This week the UKHSA named the likely vehicle in a UK Salmonella Typhimurium outbreak that made 43 people ill. What was it?",
+    "a": "Pre-cut mango",
     "w": [
-     "Radium-226",
-     "Iodine-131",
-     "Cobalt-60"
+     "Bagged salad leaves",
+     "Frozen berries",
+     "Raw pet food"
     ],
-    "e": "Four people died, including a six-year-old girl, and thousands needed checking. One of the worst radiological accidents in history."
+    "e": "Several retailers had it from one producer outside Europe. Seven people had bloodstream infections, about a third of those interviewed went to hospital, and one death was linked (UKHSA, 21 Dec 2026)."
    },
    {
-    "q": "Which New Jersey medical examiner both investigated the Radium Girls and, in 1928, gave boxing’s ‘punch drunk’ its medical description?",
-    "a": "Harrison Martland",
+    "q": "Clara Barton was born on Christmas Day in 1821. After the American Civil War, she ran an office in Washington to find?",
+    "a": "Missing soldiers",
     "w": [
-     "Alice Hamilton",
-     "Frederick Flinn",
-     "Cecil Drinker"
+     "Orphaned children",
+     "Nurses for hospitals",
+     "Stolen medical supplies"
     ],
-    "e": "A Boxing Day nod for you. He took both groups seriously when their employers would not."
+    "e": "It received more than 63,000 inquiries and helped trace over 20,000 men. She went on to found the American Red Cross in 1881."
    },
    {
-    "q": "Radium-223 is used today to treat?",
-    "a": "Bone metastases from prostate cancer",
+    "q": "PJ.2.1, the omicron descendant behind Australia’s December 2026 COVID rise, is classed by the WHO as a?",
+    "a": "Variant under monitoring",
     "w": [
-     "Liver metastases from bowel cancer",
-     "Overactive thyroid nodules",
-     "Childhood leukaemia"
+     "Variant of concern",
+     "Variant of interest",
+     "Variant of high consequence"
     ],
-    "e": "Its bone-seeking trick is finally put to good use. A century on, radium turned out to be useful after all."
-   },
-   {
-    "q": "Radium won the Curies a share of the 1903 Nobel Prize in which field, alongside Henri Becquerel?",
-    "a": "Physics",
-    "w": [
-     "Chemistry",
-     "Medicine",
-     "Peace"
-    ],
-    "e": "Marie was nearly left off the nomination entirely. Pierre objected, loudly, and she became the first woman to win a Nobel."
-   },
-   {
-    "q": "The old unit of radioactivity named after the Curies was defined by the activity of one gram of which isotope?",
-    "a": "Radium-226",
-    "w": [
-     "Uranium-238",
-     "Polonium-210",
-     "Caesium-137"
-    ],
-    "e": "The curie. Retired in favour of the becquerel, which is a far less glamorous number."
-   },
-   {
-    "q": "Marie Curie’s laboratory notebooks are still too radioactive to handle freely. Where are they kept?",
-    "a": "In lead-lined boxes at France’s national library",
-    "w": [
-     "Sealed in a vault at CERN",
-     "Buried at the Sorbonne",
-     "In a bunker outside Warsaw"
-    ],
-    "e": "Readers sign a waiver first. Her cookbook is contaminated too, which rather spoils the recipes."
-   },
-   {
-    "q": "The jaw destruction seen in the dial painters became known as?",
-    "a": "Radium jaw",
-    "w": [
-     "Phossy jaw",
-     "Chalk jaw",
-     "Dial necrosis"
-    ],
-    "e": "Phossy jaw was the matchgirls, from phosphorus. Different industry, same pattern: cheap labour, expensive bones."
-   },
-   {
-    "q": "During the First World War Marie Curie ran mobile radiography units at the front, nicknamed?",
-    "a": "Petites Curies",
-    "w": [
-     "Rayons Marie",
-     "Les Lumières",
-     "Curie Wagons"
-    ],
-    "e": "She learnt to drive and trained the operators herself. Roughly a million soldiers were X-rayed."
-   },
-   {
-    "q": "Radon, the gas radium decays into, is the second leading cause of which cancer?",
-    "a": "Lung cancer",
-    "w": [
-     "Bone sarcoma",
-     "Thyroid cancer",
-     "Leukaemia"
-    ],
-    "e": "First is smoking, by a distance. Radon is the reason basements get tested."
-   },
-   {
-    "q": "Radium-226 has a half-life of roughly?",
-    "a": "1,600 years",
-    "w": [
-     "16 years",
-     "160 years",
-     "16,000 years"
-    ],
-    "e": "Which is why the Radium Girls’ graves still register on a Geiger counter."
-   },
-   {
-    "q": "Radium needles once delivered brachytherapy. Which isotope is the workhorse of modern high-dose-rate brachytherapy?",
-    "a": "Iridium-192",
-    "w": [
-     "Cobalt-60",
-     "Caesium-137",
-     "Strontium-90"
-    ],
-    "e": "Same idea, better shielding, and nobody carries it in a waistcoat pocket."
-   },
-   {
-    "q": "Ève Curie, Marie’s younger daughter, took a different path from the family laboratory. What did she do?",
-    "a": "Wrote her mother’s biography and worked as a war correspondent",
-    "w": [
-     "Discovered francium",
-     "Ran the Radium Institute",
-     "Chaired the IAEA"
-    ],
-    "e": "She later represented UNICEF when it won the 1965 Nobel Peace Prize. The only Curie who never won one herself, she joked."
-   },
-   {
-    "q": "The Radium Girls’ litigation is credited with establishing which principle?",
-    "a": "That workers can sue employers for occupational disease",
-    "w": [
-     "That radiation has no safe dose",
-     "That factories must be ventilated",
-     "That compensation is capped by statute"
-    ],
-    "e": "Their case helped build industrial safety law. Several testified while too ill to raise their arms to be sworn in."
+    "e": "The lowest of the WHO’s three tiers, with public health risk rated low. Australian experts say it spreads a little more easily but is no more severe, and vaccines still work against it."
    }
   ]
  },
  {
   "date": "2026-12-27",
   "number": 71,
-  "difficulty": "Genius",
-  "theme": "Outbreak",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "Today is International Day of Epidemic Preparedness. The WHO Pandemic Agreement of 2025 was only the second made under Article 19 of the WHO Constitution. What was the first?",
-    "a": "Tobacco control convention",
+    "q": "Who coined the phrase ‘fight or flight’ in the early 20th century?",
+    "a": "Walter Cannon",
     "w": [
-     "International Health Regulations",
-     "Declaration of Alma-Ata",
-     "Biological Weapons Convention"
+     "Hans Selye",
+     "Ivan Pavlov",
+     "Sigmund Freud"
     ],
-    "e": "The Framework Convention on Tobacco Control, adopted in 2003. The International Health Regulations are older, but they were made under a different article."
+    "e": "Selye came along later with the word ‘stress’. Nobody got to coin ‘freeze’."
    },
    {
-    "q": "An infection’s ‘serial interval’ is the time between?",
-    "a": "Symptoms starting in one case and in the person they infect",
+    "q": "Mindfulness-based stress reduction was developed in 1979 at the University of Massachusetts by?",
+    "a": "Jon Kabat-Zinn",
     "w": [
-     "Being infected and becoming able to infect other people",
-     "Being infected and noticing the first symptoms",
-     "The first symptoms and the end of the infectious period"
+     "Deepak Chopra",
+     "Thich Nhat Hanh",
+     "Herbert Benson"
     ],
-    "e": "Infection to first symptoms is the incubation period, and infection to becoming infectious is the latent period. If the serial interval is shorter than the incubation period, people are spreading it before they feel ill."
+    "e": "Eight weeks, a lot of sitting. A molecular biologist by training, as it happens."
    },
    {
-    "q": "Onesimus, an enslaved West African man, described smallpox inoculation to which Boston minister, who then championed it in the 1721 epidemic?",
-    "a": "Cotton Mather",
+    "q": "The MERS incubation period is up to about how long, which sets the length of contact monitoring?",
+    "a": "14 days",
     "w": [
-     "Zabdiel Boylston",
-     "Jonathan Edwards",
-     "John Winthrop"
+     "5 days",
+     "21 days",
+     "42 days"
     ],
-    "e": "Onesimus had been inoculated himself as a child. Boylston was the doctor who tried it, and those he inoculated died far less often than people who caught smallpox naturally."
+    "e": "WHO gives 2 to 14 days. In Urumqi, 367 contacts were traced and none of the 281 who had finished 14 days of monitoring tested positive."
    },
    {
-    "q": "In 1975, Rahima Banu, a young girl in Bangladesh, became known for what?",
-    "a": "The last naturally occurring case of variola major smallpox",
+    "q": "Ramanujan was born on this day in 1887. When G.H. Hardy visited him in hospital and mentioned a dull taxi number, he replied it was the smallest sum of two cubes in two ways. Which number?",
+    "a": "1729",
     "w": [
-     "The first polio vaccine recipient in Asia",
-     "The first recorded case of avian flu",
-     "The last case of guinea worm in Asia"
+     "1089",
+     "2187",
+     "9973"
     ],
-    "e": "She survived. Her case marked the end of the most deadly form of one of humanity’s oldest killers."
+    "e": "Now called the taxicab number. Doctors have never found a way to answer a colleague like that on rounds."
    },
    {
-    "q": "After smallpox, which disease became the second ever to be declared eradicated, in 2011?",
-    "a": "Rinderpest",
+    "q": "According to CDC infection-control guidance, how many norovirus particles can be enough to infect someone?",
+    "a": "About 10 to 100",
     "w": [
-     "Polio",
-     "Guinea worm",
-     "Yaws"
+     "About 10,000",
+     "About 1 million",
+     "About 1,000 to 5,000"
     ],
-    "e": "A cattle plague that had ravaged farmers and herders for centuries. Polio is taking its time."
+    "e": "A sick person sheds billions of particles, which is why one vomiting episode in a ward or on a cruise ship can start an outbreak."
    },
    {
-    "q": "Which British statistician’s 1965 criteria, including strength, consistency and temporality, still help judge whether something causes disease?",
-    "a": "Austin Bradford Hill",
+    "q": "Norovirus symptoms usually start how long after exposure?",
+    "a": "1 to 2 days",
     "w": [
-     "Richard Doll",
-     "Ronald Fisher",
-     "William Farr"
+     "1 to 6 hours",
+     "5 to 7 days",
+     "10 to 14 days"
     ],
-    "e": "Nine ‘viewpoints’, as he called them. He did not intend them to be a tick-box. Everyone uses them as a tick-box."
+    "e": "NSW Health and CDC give 24 to 48 hours. Vomiting within 1 to 6 hours of a meal points more to a preformed toxin, such as Staphylococcus aureus or Bacillus cereus."
    },
    {
-    "q": "Janet Lane-Claypon, an often overlooked pioneer, developed which two study designs in the early 20th century?",
-    "a": "Cohort and case-control studies",
+    "q": "A guest has fever, cramps and diarrhoea after the Christmas Eve buffet. If it’s non-typhoidal Salmonella, symptoms usually began?",
+    "a": "6 hours to 6 days after",
     "w": [
-     "Randomised trials and meta-analysis",
-     "Cross-over and factorial trials",
-     "Screening and sampling"
+     "1 to 6 hours after",
+     "1 to 3 weeks after",
+     "4 to 6 weeks after"
     ],
-    "e": "Looking at feeding in babies and later breast cancer. Then she had to give up her career after marrying, under civil service rules."
+    "e": "Under 6 hours points to a preformed toxin, such as Staph aureus or Bacillus cereus. One to three weeks is typhoid territory. Salmonella illness usually lasts 4 to 7 days (CDC)."
    },
    {
-    "q": "Who was the Congolese scientist who took the first samples in the 1976 Ebola outbreak, and has been a leader in the fight ever since?",
-    "a": "Jean-Jacques Muyembe",
+    "q": "In otherwise healthy people with non-typhoidal Salmonella diarrhoea, a Cochrane review found antibiotics nearly doubled the chance of?",
+    "a": "Still shedding it at a month",
     "w": [
-     "Peter Piot",
-     "Karl Johnson",
-     "Denis Mukwege"
+     "Needing a hospital admission",
+     "Relapse within the first week",
+     "Developing reactive arthritis"
     ],
-    "e": "He went to the village of Yambuku, then in Zaire, and later led development of the ebola antibody treatment mAb114."
+    "e": "No faster recovery, more side effects, and the same serovar in the stool at one month about twice as often (RR 1.96). The trials left out babies, very old people and invasive disease."
    },
    {
-    "q": "Which WHO doctor raised the alarm about SARS in Hanoi in 2003, before dying of it himself?",
-    "a": "Carlo Urbani",
+    "q": "In England in the winter of 2024–25, emergency department attendances fell by 25% on Christmas Day. Which group didn’t fall?",
+    "a": "Ambulance arrivals",
     "w": [
-     "Liu Jianlun",
-     "Li Wenliang",
-     "Tedros Adhanom"
+     "Walk-in patients",
+     "Non-urgent cases",
+     "Standard-need cases"
     ],
-    "e": "An Italian infectious disease specialist. He persuaded Vietnam to act fast, which helped save many lives."
+    "e": "Walk-ins dropped by 38% and non-urgent cases by 45%. The study, out this month in the Emergency Medicine Journal, covered 8.7 million adult visits."
    },
    {
-    "q": "The classic SIR epidemic model of 1927 was developed by?",
-    "a": "Kermack and McKendrick",
+    "q": "A ‘Christmas tree’ cataract, twinkling with coloured crystals, is a classic clue to which condition?",
+    "a": "Myotonic dystrophy",
     "w": [
-     "Ross and Hudson",
-     "Snow and Farr",
-     "Fisher and Pearson"
+     "Wilson disease",
+     "Galactosaemia",
+     "Marfan syndrome"
     ],
-    "e": "Susceptible, infected, recovered. A surprisingly simple set of equations that still gets a workout."
-   },
-   {
-    "q": "John Snow’s less famous 1854 work compared cholera deaths between households supplied by which two water companies?",
-    "a": "Southwark and Vauxhall, and Lambeth",
-    "w": [
-     "Chelsea and Grand Junction",
-     "New River and East London",
-     "Kent and West Middlesex"
-    ],
-    "e": "Lambeth had moved its intake upstream of the sewage. A natural experiment delivered by corporate accident."
-   },
-   {
-    "q": "The effective reproduction number Rt differs from R0 because it accounts for?",
-    "a": "Immunity and control measures already in the population",
-    "w": [
-     "The incubation period",
-     "The case fatality rate",
-     "Reporting delays"
-    ],
-    "e": "R0 is the virus in a vacuum. Rt is the virus in the world you actually live in."
-   },
-   {
-    "q": "In outbreak investigation, the index case is best defined as?",
-    "a": "The first case brought to attention",
-    "w": [
-     "The first person infected",
-     "The most infectious case",
-     "The first laboratory-confirmed case"
-    ],
-    "e": "The primary case is the first infected. They are often not the same person, and conflating them has started more than one witch hunt."
-   },
-   {
-    "q": "Mary Mallon, a healthy carrier who infected dozens with typhoid, worked as a?",
-    "a": "Cook",
-    "w": [
-     "Laundress",
-     "Nurse",
-     "Dairymaid"
-    ],
-    "e": "Her peach ice cream was reportedly excellent. She spent 26 years in isolation, never accepting she was a carrier."
-   },
-   {
-    "q": "The 1918 influenza pandemic had an unusual W-shaped mortality curve because of high death rates in?",
-    "a": "Young adults",
-    "w": [
-     "Newborns",
-     "People over 80",
-     "Pregnant women only"
-    ],
-    "e": "Most infections kill the very young and very old. This one took healthy 25-year-olds, and nobody has fully settled why."
-   },
-   {
-    "q": "Semmelweis cut puerperal fever deaths on his ward by introducing what?",
-    "a": "Handwashing in chlorinated lime",
-    "w": [
-     "Boiling instruments",
-     "Isolating febrile mothers",
-     "Opening the windows"
-    ],
-    "e": "His colleagues took it as an accusation, which it was. He died in an asylum; Lister read him properly twenty years later."
-   },
-   {
-    "q": "Legionnaires’ disease got its name from a 1976 outbreak at a convention in which city?",
-    "a": "Philadelphia",
-    "w": [
-     "Chicago",
-     "Boston",
-     "Detroit"
-    ],
-    "e": "Thirty-four people died before the organism was found in the hotel’s cooling tower. Cooling towers have been under suspicion ever since."
-   },
-   {
-    "q": "The 1998 Nipah virus outbreak in Malaysia spread to people mainly through which animal?",
-    "a": "Pigs",
-    "w": [
-     "Horses",
-     "Dogs",
-     "Rats"
-    ],
-    "e": "Fruit bats dropped part-eaten fruit into piggeries. Over a million pigs were culled."
-   },
-   {
-    "q": "The herd immunity threshold for a directly transmitted infection is usually approximated as?",
-    "a": "1 minus 1 divided by R0",
-    "w": [
-     "R0 divided by 2",
-     "1 minus R0",
-     "The square root of R0"
-    ],
-    "e": "At R0 of 15, measles needs about 93% immune. That is why measles is always the first to come back."
-   },
-   {
-    "q": "Wild poliovirus type 1 remains endemic in how many countries?",
-    "a": "Two",
-    "w": [
-     "Five",
-     "Nine",
-     "Fourteen"
-    ],
-    "e": "Afghanistan and Pakistan. The last mile of eradication has taken longer than the first ten thousand."
+    "e": "Wilson disease gets a ‘sunflower’ cataract and galactosaemia an ‘oil droplet’. Whoever names cataracts is having a lovely time."
    }
   ]
  },
@@ -8414,416 +8214,216 @@
  {
   "date": "2027-01-02",
   "number": 77,
-  "difficulty": "Hard",
-  "theme": "Fantastic voyage: a trip through the body",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "Isaac Asimov, born around this date, was also a professor of?",
-    "a": "Biochemistry",
+    "q": "Today is Stan Lee’s birthday. In Marvel comics, Bruce Banner became the Hulk after exposure to?",
+    "a": "Gamma radiation",
     "w": [
-     "Neurology",
-     "Astronomy",
-     "Anatomy"
+     "A spider bite",
+     "Cosmic rays",
+     "A chemical spill"
     ],
-    "e": "He taught at Boston University’s medical school and wrote a biochemistry textbook."
+    "e": "In reality, radiation causes burns and cancer risk, not green muscle. Please don’t try."
    },
    {
-    "q": "Swallowed food leaves the stomach through which valve?",
-    "a": "Pylorus",
+    "q": "Highly superior autobiographical memory, or hyperthymesia, was first described in 2006 in?",
+    "a": "Jill Price",
     "w": [
-     "Cardia",
-     "Ileocaecal valve",
-     "Sphincter of Oddi"
+     "Clive Wearing",
+     "Temple Grandin",
+     "Solomon Shereshevsky"
     ],
-    "e": "Pylorus is Greek for gatekeeper."
+    "e": "She can recall almost every day of her life since she was a teenager. It isn’t always a gift, she says."
    },
    {
-    "q": "A red blood cell squeezes through capillaries narrower than itself. About how wide is it?",
-    "a": "7 to 8 micrometres",
+    "q": "Today is Charles Goodyear’s birthday. Vulcanisation, the process he found, involves heating rubber with?",
+    "a": "Sulfur",
     "w": [
-     "70 to 80 micrometres",
-     "0.7 micrometres",
-     "1 millimetre"
+     "Lead",
+     "Salt",
+     "Charcoal"
     ],
-    "e": "Its doughnut shape lets it fold up like a taco."
+    "e": "A lucky spill on a hot stove, according to the legend. He died in debt."
    },
    {
-    "q": "Roughly how long does a red blood cell take to do one full lap of the body at rest?",
-    "a": "About a minute",
+    "q": "Natural latex comes from which tree?",
+    "a": "Hevea brasiliensis",
     "w": [
-     "About a second",
-     "About an hour",
-     "About a day"
+     "Eucalyptus globulus",
+     "Ficus benjamina",
+     "Acacia senegal"
     ],
-    "e": "Cardiac output at rest is about 5 litres a minute, roughly your whole blood volume."
+    "e": "From the Amazon, famously smuggled to Asian plantations in the 1870s."
    },
    {
-    "q": "Which is the only artery to carry oxygen-poor blood after birth?",
-    "a": "Pulmonary artery",
+    "q": "Today is Tiger Woods’s birthday. He won the 2019 Masters less than two years after surgery on his?",
+    "a": "Lower back",
     "w": [
-     "Aorta",
-     "Carotid artery",
-     "Renal artery"
+     "Neck",
+     "Left hip",
+     "Right shoulder"
     ],
-    "e": "Arteries carry blood away from the heart, whatever its oxygen level."
+    "e": "A spinal fusion in 2017, then his 15th major title. Few had seen that coming."
    },
    {
-    "q": "Bile is stored in the gallbladder but made in the?",
-    "a": "Liver",
+    "q": "Golfer’s elbow is pain at the?",
+    "a": "Medial epicondyle",
     "w": [
-     "Pancreas",
-     "Spleen",
-     "Duodenum"
+     "Lateral epicondyle",
+     "Olecranon",
+     "Radial head"
     ],
-    "e": "The liver makes up to about a litre a day."
+    "e": "Tennis elbow gets the outside. Most sufferers have played neither, which rather spoils the naming."
    },
    {
-    "q": "About how long is the small intestine in a living adult?",
-    "a": "3 to 5 metres",
+    "q": "Herman Boerhaave, born on this date in 1668, described the oesophageal rupture named after him in 1724, in?",
+    "a": "A Dutch grand admiral",
     "w": [
-     "30 centimetres",
-     "1 metre",
-     "20 metres"
+     "A Scottish king",
+     "A French cardinal",
+     "A Spanish sailor"
     ],
-    "e": "It’s longer at autopsy, when the muscle has relaxed."
+    "e": "Baron van Wassenaer feasted, vomited and died. It remains a poor way to round off a big dinner."
    },
    {
-    "q": "Air travels from the trachea into tiny sacs. Roughly how many alveoli do adult lungs have?",
-    "a": "About 480 million",
+    "q": "Boerhaave syndrome is a full-thickness oesophageal tear. A Mallory-Weiss tear is?",
+    "a": "A mucosal tear, usually less serious",
     "w": [
-     "About 480",
-     "About 480,000",
-     "About 480 billion"
+     "A tear in the stomach only",
+     "A tear in the vocal cords",
+     "The same thing, in a younger person"
     ],
-    "e": "Spread flat, their surface would cover roughly half a tennis court."
+    "e": "Mallory-Weiss usually settles on its own. Boerhaave’s is one of the great surgical emergencies."
    },
    {
-    "q": "In the kidney, blood is first filtered in a tuft of capillaries called the?",
-    "a": "Glomerulus",
+    "q": "Public Domain Day frees old works. Which 1628 book by William Harvey first described the circulation of blood?",
+    "a": "De Motu Cordis",
     "w": [
-     "Loop of Henle",
-     "Collecting duct",
-     "Renal pelvis"
+     "De Humani Corporis Fabrica",
+     "The Canon of Medicine",
+     "Micrographia"
     ],
-    "e": "Together the kidneys filter about 180 litres a day, and return all but a litre or two."
+    "e": "Harvey showed the heart pumps blood round in a circuit, overturning 1,400 years of Galen."
    },
    {
-    "q": "Fantastic Voyage’s miniaturised crew aimed to destroy a blood clot in the?",
-    "a": "Brain",
+    "q": "Andreas Vesalius’s 1543 anatomy masterpiece is called?",
+    "a": "De Humani Corporis Fabrica",
     "w": [
-     "Heart",
-     "Lung",
-     "Leg"
+     "De Motu Cordis",
+     "Gray’s Anatomy",
+     "Anatomia Mundini"
     ],
-    "e": "Asimov wrote the novelisation of the 1966 film."
-   },
-   {
-    "q": "SpaceX’s Starship flew its 16th test flight on 21 December. Calcium leaching from astronauts’ bones in orbit raises their risk of?",
-    "a": "Kidney stones",
-    "w": [
-     "Gallstones",
-     "Gout",
-     "Pancreatitis"
-    ],
-    "e": "Bone breakdown in weightlessness dumps calcium into the urine, so kidney stones are one of the conditions NASA plans for on long missions. Plenty of water and exercise on the station help."
-   },
-   {
-    "q": "Astronauts back from months in orbit often feel faint when they first stand up. This is called?",
-    "a": "Orthostatic intolerance",
-    "w": [
-     "Vasovagal syncope",
-     "Cough syncope",
-     "Carotid sinus syncope"
-    ],
-    "e": "In orbit the body sheds fluid and the heart and vessels decondition, so on landing blood pools in the legs on standing. It usually settles over days to a couple of weeks."
-   },
-   {
-    "q": "On the Space Shuttle, which drug, given as an injection into muscle, was the standard treatment for space motion sickness?",
-    "a": "Promethazine",
-    "w": [
-     "Ondansetron",
-     "Metoclopramide",
-     "Domperidone"
-    ],
-    "e": "A NASA review of the first 44 Shuttle flights found about 9 in 10 treated crew felt better within 2 hours. Oddly, fewer than 1 in 20 felt drowsy in orbit, far fewer than on the ground."
-   },
-   {
-    "q": "A swallowed camera pill, first approved in 2001, is mainly used to look at which part of the gut that standard scopes reach poorly?",
-    "a": "Small intestine",
-    "w": [
-     "Oesophagus",
-     "Stomach",
-     "Rectum"
-    ],
-    "e": "Capsule endoscopy films several metres of small bowel that gastroscopes and colonoscopes can’t reach, classically to find the source of hidden bleeding. It leaves the usual way."
-   },
-   {
-    "q": "Which valve stops the contents of the colon flowing back into the small intestine?",
-    "a": "Ileocaecal valve",
-    "w": [
-     "Pyloric sphincter",
-     "Sphincter of Oddi",
-     "Lower oesophageal sphincter"
-    ],
-    "e": "It sits where the ileum meets the caecum. If it holds firm while the colon is blocked further down, the caecum can swell dangerously, a closed-loop obstruction."
-   },
-   {
-    "q": "Fat absorbed from the gut travels in lymph and reaches the bloodstream mainly through the?",
-    "a": "Thoracic duct",
-    "w": [
-     "Right lymphatic duct",
-     "Azygos vein",
-     "Portal vein"
-    ],
-    "e": "Chylomicrons enter gut lacteals, collect in the cisterna chyli and ride the thoracic duct up to where the left subclavian and internal jugular veins meet. Damage it in surgery and you get chylothorax: milky fluid around the lung."
-   },
-   {
-    "q": "Sound travels from the eardrum along the three ossicles to the inner ear through the?",
-    "a": "Oval window",
-    "w": [
-     "Round window",
-     "Eustachian tube",
-     "Semicircular canals"
-    ],
-    "e": "The stapes footplate rocks in the oval window. The round window bulges outwards to let the fluid of the cochlea move."
-   },
-   {
-    "q": "Most cerebrospinal fluid is made by the?",
-    "a": "Choroid plexus",
-    "w": [
-     "Arachnoid granulations",
-     "Pineal gland",
-     "Pituitary stalk"
-    ],
-    "e": "The choroid plexus in the ventricles makes about 500 mL a day; the arachnoid granulations absorb it back into the venous sinuses. Block the flow in between and you get hydrocephalus."
-   },
-   {
-    "q": "Isaac Asimov is credited with coining which word, now part of surgery’s vocabulary?",
-    "a": "Robotics",
-    "w": [
-     "Cybernetics",
-     "Android",
-     "Robot"
-    ],
-    "e": "He used ‘robotics’ in a 1941 short story. ‘Robot’ came earlier, from Karel Čapek’s 1920 play R.U.R., and ‘cybernetics’ from Norbert Wiener in 1948."
-   },
-   {
-    "q": "Flu kills the ciliated cells lining the airways. Which bacterium causes the classic fast, severe pneumonia that follows influenza?",
-    "a": "Staphylococcus aureus",
-    "w": [
-     "Escherichia coli",
-     "Mycoplasma pneumoniae",
-     "Legionella pneumophila"
-    ],
-    "e": "Streptococcus pneumoniae is the commonest bacterial pneumonia after flu, but Staphylococcus aureus, sometimes MRSA, is the notorious one: high fever and a sick patient days after the flu seemed to be improving."
+    "e": "Its woodcut illustrations are still reproduced, freely, almost 500 years on."
    }
   ]
  },
  {
   "date": "2027-01-03",
   "number": 78,
-  "difficulty": "Genius",
-  "theme": "Through a tube: tubes in medicine",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "The drinking straw was patented in 1888. A nasogastric tube passes through the nose into the?",
-    "a": "Stomach",
+    "q": "A person who sees letters and numbers in particular colours has a form of?",
+    "a": "Synaesthesia",
     "w": [
-     "Trachea",
-     "Duodenum only",
-     "Oesophagus only"
+     "Achromatopsia",
+     "Prosopagnosia",
+     "Dyslexia"
     ],
-    "e": "Checking its tip is in the stomach, not the lung, before feeding is critical."
+    "e": "Grapheme-colour is the most common kind. Your 7 is yellow? Theirs may be blue, and they’re quite sure."
    },
    {
-    "q": "Which tube is named after an Italian anatomist and connects the middle ear to the throat?",
-    "a": "Eustachian tube",
+    "q": "Which gene, when inactive, gives Belgian Blue cattle and one rare German boy unusually big muscles?",
+    "a": "Myostatin",
     "w": [
-     "Fallopian tube",
-     "Bartholin’s duct",
-     "Stensen’s duct"
+     "Dystrophin",
+     "Titin",
+     "Collagen"
     ],
-    "e": "Bartolomeo Eustachi described it in the 1500s."
+    "e": "Myostatin normally limits muscle growth. A boy described in 2004 had very large muscles from birth."
    },
    {
-    "q": "The Sengstaken–Blakemore tube is used to stop bleeding from?",
-    "a": "Oesophageal varices",
+    "q": "Caroline Hampton, the nurse who became William Halsted’s wife, is the reason surgical rubber gloves exist. Why?",
+    "a": "Antiseptics were harming her hands",
     "w": [
-     "Nosebleeds",
-     "Stomach ulcers",
-     "Haemorrhoids"
+     "She was allergic to soap",
+     "She wanted warmer hands",
+     "She needed a better grip on instruments"
     ],
-    "e": "Balloons press on the bleeding veins as a temporary measure."
+    "e": "Goodyear made her some thin ones. The romance wrote itself, and everyone else followed later."
    },
    {
-    "q": "A Swan-Ganz catheter is floated through the heart into the?",
-    "a": "Pulmonary artery",
+    "q": "People with latex allergy may also react to which fruits?",
+    "a": "Banana, avocado and kiwi",
     "w": [
-     "Aorta",
-     "Coronary arteries",
-     "Left atrium directly"
+     "Apple, pear and peach",
+     "Orange, lemon and lime",
+     "Strawberry, raspberry and grape"
     ],
-    "e": "A small balloon on its tip lets blood flow carry it there."
+    "e": "Latex-fruit syndrome. The proteins look similar, and the immune system isn’t fussy."
    },
    {
-    "q": "Which tube’s cuff, if over-inflated for a long time, can damage the trachea?",
-    "a": "Endotracheal tube",
+    "q": "The Ottawa ankle rules help decide?",
+    "a": "Whether an ankle injury needs an X-ray",
     "w": [
-     "Nasogastric tube",
-     "Chest drain",
-     "Urinary catheter"
+     "How long to rest",
+     "Whether to strap the ankle",
+     "When to return to sport"
     ],
-    "e": "Cuff pressure is kept low to protect the tracheal lining."
+    "e": "Cut needless X-rays while missing almost no fractures. A small victory for common sense."
    },
    {
-    "q": "A chest drain for a pneumothorax is classically inserted in the ‘triangle of safety’. Which muscle forms its front border?",
-    "a": "Pectoralis major",
+    "q": "France won the women’s European handball title on 20 December. In pivoting sports like handball, non-contact ACL tears occur several times more often in which group of athletes?",
+    "a": "Women",
     "w": [
-     "Latissimus dorsi",
-     "Serratus anterior",
-     "Trapezius"
+     "Men",
+     "Older players",
+     "Tall players"
     ],
-    "e": "The back border is latissimus dorsi; the base is about the level of the nipple."
+    "e": "Women tear the ACL roughly two to eight times as often as men in the same sport. Some of the first prevention trials were run in Norwegian women’s handball, and neuromuscular warm-ups now cut non-contact ACL tears in female athletes by about two-thirds in pooled trials."
    },
    {
-    "q": "A ureteric stone most often sticks at one of three narrowings: the pelviureteric junction, where the ureter crosses the pelvic brim, and?",
-    "a": "The vesicoureteric junction",
+    "q": "Mackler’s triad of Boerhaave syndrome is vomiting, lower chest pain and?",
+    "a": "Subcutaneous emphysema",
     "w": [
-     "The renal papilla",
-     "The bladder neck",
-     "The urethral meatus"
+     "Fever",
+     "Jaundice",
+     "Haematemesis"
     ],
-    "e": "The vesicoureteric junction, where the ureter tunnels into the bladder wall, is the tightest and the commonest place for a stone to stop. Most stones under 5 mm pass on their own."
+    "e": "Air under the skin of the neck. Only a minority have all three, so the suspicious doctor wins."
    },
    {
-    "q": "An underwater seal on a chest drain works because?",
-    "a": "Air can bubble out but water stops it getting back in",
+    "q": "Boerhaave was famous for bringing students to the bedside at which Dutch university?",
+    "a": "Leiden",
     "w": [
-     "Water pumps air out",
-     "Water cools the lung",
-     "Water filters out blood"
+     "Utrecht",
+     "Amsterdam",
+     "Groningen"
     ],
-    "e": "It acts like a one-way valve."
+    "e": "Students came from all over Europe, and modern clinical teaching owes him a lot. Letters addressed to him simply as ‘Boerhaave, Europe’ supposedly arrived."
    },
    {
-    "q": "Which Australian invented the CPAP machine for sleep apnoea, using a vacuum cleaner motor?",
-    "a": "Colin Sullivan",
+    "q": "Robert Hooke coined the word ‘cell’ in Micrographia (1665) after looking at?",
+    "a": "Cork",
     "w": [
-     "Graeme Clark",
-     "Fiona Wood",
-     "Victor Chang"
+     "Blood",
+     "Pond water",
+     "Onion skin"
     ],
-    "e": "Sydney, 1980. The company it spawned became ResMed."
+    "e": "The empty boxes reminded him of monks’ cells."
    },
    {
-    "q": "The Minnesota tube differs from the Sengstaken–Blakemore by adding?",
-    "a": "A port to suck out the oesophagus above the balloon",
+    "q": "Edward Jenner’s 1798 paper on vaccination described protection using material from?",
+    "a": "Cowpox",
     "w": [
-     "A camera at the tip to see the bleeding",
-     "A feeding port passing into the jejunum",
-     "A heating coil to help the blood clot"
+     "Smallpox scabs from monkeys",
+     "Horse serum",
+     "Chickenpox"
     ],
-    "e": "It reduces the risk of patients inhaling saliva and blood."
-   },
-   {
-    "q": "Which cranial nerve carries the sensation that triggers the gag reflex?",
-    "a": "Glossopharyngeal (IX)",
-    "w": [
-     "Vagus (X)",
-     "Hypoglossal (XII)",
-     "Facial (VII)"
-    ],
-    "e": "The glossopharyngeal nerve is the sensory limb and the vagus is the motor limb that makes the pharynx contract. A missing gag on one side points to a lesion of IX or X."
-   },
-   {
-    "q": "Zenker’s diverticulum pushes out through Killian’s dehiscence, a weak spot between?",
-    "a": "Thyropharyngeus and cricopharyngeus",
-    "w": [
-     "Superior and middle constrictors",
-     "Middle and inferior constrictors",
-     "Cricopharyngeus and the oesophagus"
-    ],
-    "e": "Both are parts of the inferior constrictor. The pouch traps food, so the classic story is an older person regurgitating undigested food hours later, with bad breath and a gurgling neck."
-   },
-   {
-    "q": "Before an NG tube is used for feeding, an aspirate is tested with pH paper. Which reading allows feeding to start?",
-    "a": "5.5 or lower",
-    "w": [
-     "6.5 or higher",
-     "7.5 or higher",
-     "Between 6 and 7"
-    ],
-    "e": "Stomach acid gives a pH of 1 to 5.5, which rules out the lungs. Above that, the tube could be in the oesophagus, lung or small bowel, so the next step is an X-ray, not a feed."
-   },
-   {
-    "q": "Aspirated material in someone lying flat on their back most often lands in which part of the lung?",
-    "a": "Superior segment of the right lower lobe",
-    "w": [
-     "Medial segment of the right middle lobe",
-     "Lingular segment of the left upper lobe",
-     "Apical segment of the left upper lobe"
-    ],
-    "e": "The right main bronchus is wider and more vertical, and the superior segment’s bronchus points straight down when lying supine. Sitting upright, the basal segments of the lower lobes take the hit instead."
-   },
-   {
-    "q": "Where in the fallopian tube do most ectopic pregnancies implant?",
-    "a": "Ampulla",
-    "w": [
-     "Isthmus",
-     "Fimbriae",
-     "Interstitial (cornual) part"
-    ],
-    "e": "The ampulla, where fertilisation usually happens, hosts about 7 in 10 tubal ectopics. The interstitial part is rare but bleeds the most when it ruptures, because it sits in the muscle of the uterus."
-   },
-   {
-    "q": "A patulous Eustachian tube, which stays open and makes people hear their own voice and breathing loudly, is classically triggered by?",
-    "a": "Rapid weight loss",
-    "w": [
-     "Rapid weight gain",
-     "Hay fever",
-     "Swimming"
-    ],
-    "e": "Losing the fat pad around the tube lets it gape. It often eases on lying down or bending forward, when venous blood refills the tissues around it."
-   },
-   {
-    "q": "With flu season in full swing in the north, how should a nasopharyngeal swab travel through the nose?",
-    "a": "Straight back, parallel to the palate",
-    "w": [
-     "Upwards, towards the forehead",
-     "Upwards, along the nasal bridge",
-     "Diagonally, towards the eye"
-    ],
-    "e": "CDC guidance: parallel to the palate, not upwards, to a depth about equal to the distance from the nostril to the ear. Aiming up hits the turbinates and the skull base, which hurts and misses the sample."
-   },
-   {
-    "q": "A speaking valve on a tracheostomy tube is only safe to fit when the tube’s cuff is?",
-    "a": "Fully deflated",
-    "w": [
-     "Fully inflated",
-     "Half inflated",
-     "Filled with saline"
-    ],
-    "e": "The valve lets air in through the tube but sends it out past the vocal cords. With the cuff up, the breath has nowhere to go."
-   },
-   {
-    "q": "Henry Heimlich, of the choking manoeuvre, also invented a one-way flutter valve for?",
-    "a": "Chest drains",
-    "w": [
-     "Tracheostomy tubes",
-     "Urinary catheters",
-     "Feeding tubes"
-    ],
-    "e": "Described in 1965, the Heimlich valve lets air and fluid out of the chest without an underwater seal bottle, which means the patient can walk about."
-   },
-   {
-    "q": "The main pancreatic duct, which joins the bile duct at the ampulla of Vater, is named after?",
-    "a": "Wirsung",
-    "w": [
-     "Santorini",
-     "Stensen",
-     "Wharton"
-    ],
-    "e": "Johann Wirsung described it in 1642. Santorini’s is the accessory pancreatic duct; Stensen’s and Wharton’s drain the parotid and submandibular glands."
+    "e": "The word vaccine comes from the Latin vacca, cow."
    }
   ]
  },
@@ -9374,216 +8974,216 @@
  {
   "date": "2027-01-09",
   "number": 84,
-  "difficulty": "Hard",
-  "theme": "Screens, thumbs and phones",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "The iPhone was unveiled on this date in 2007. ‘Texting thumb’ is usually?",
-    "a": "De Quervain’s tenosynovitis",
+    "q": "World Braille Day marks the birthday of Louis Braille. How did he lose his sight?",
+    "a": "An accident with a tool in his father’s workshop, then infection",
     "w": [
-     "Carpal tunnel syndrome",
-     "Trigger thumb only",
-     "Gout"
+     "Measles during an epidemic as a small child",
+     "Glaucoma that went untreated for several years",
+     "He was born blind, as his brother had been"
     ],
-    "e": "Inflamed tendons at the base of the thumb."
+    "e": "He was three. The infection spread to both eyes."
    },
    {
-    "q": "‘Cubital tunnel syndrome’ from holding a phone to your ear with a bent elbow squeezes the?",
-    "a": "Ulnar nerve",
+    "q": "Each Braille cell is made of up to how many raised dots?",
+    "a": "Six",
     "w": [
-     "Median nerve",
-     "Radial nerve",
-     "Axillary nerve"
+     "Four",
+     "Eight",
+     "Ten"
     ],
-    "e": "Tingling in the ring and little fingers."
+    "e": "Two columns of three."
    },
    {
-    "q": "Blue light from screens at night mainly affects sleep by suppressing?",
-    "a": "Melatonin",
+    "q": "‘Canary in a coal mine’ comes from miners using canaries to detect?",
+    "a": "Carbon monoxide",
     "w": [
-     "Cortisol",
-     "Insulin",
-     "Adrenaline"
+     "Gold",
+     "Methane fires",
+     "Earthquakes"
     ],
-    "e": "Light, of any colour, tells the brain it’s daytime."
+    "e": "Birds breathe fast and show poisoning before people do."
    },
    {
-    "q": "‘Text neck’ refers to?",
-    "a": "Neck and upper back strain from looking down",
+    "q": "Which flu is carried by wild water birds?",
+    "a": "Bird flu (avian influenza)",
     "w": [
-     "A contact rash from phone case materials",
-     "A swollen thyroid from pressure on the neck",
-     "Hearing loss from holding the phone to the ear"
+     "Swine flu",
+     "Man flu",
+     "Spanish flu only"
     ],
-    "e": "Tilting the head forward multiplies the load on the neck."
+    "e": "H5N1 is the best-known strain."
    },
    {
-    "q": "Phones carry bacteria. Compared with a toilet seat, studies often find phones carry?",
-    "a": "More bacteria",
+    "q": "A cylinder of inhaled nitric oxide, used in intensive care, is mostly?",
+    "a": "Nitrogen",
     "w": [
-     "Far fewer",
-     "None",
-     "Only viruses"
+     "Nitric oxide",
+     "Oxygen",
+     "Helium"
     ],
-    "e": "Toilet seats get cleaned more often."
+    "e": "Medical nitric oxide comes very diluted, around 800 parts per million, in nitrogen. Neat nitric oxide is toxic and reacts with oxygen."
    },
    {
-    "q": "Which eye problem from screen use causes dry, tired eyes?",
-    "a": "Digital eye strain",
+    "q": "Heliox helps air get past a narrowed airway because helium is?",
+    "a": "Much less dense than nitrogen",
     "w": [
-     "Glaucoma",
-     "Cataract",
-     "Retinal detachment"
+     "Better at carrying oxygen",
+     "A muscle relaxant",
+     "Absorbed faster by the lungs"
     ],
-    "e": "We blink less when staring at screens."
+    "e": "Lighter gas flows more smoothly through tight spots. It also makes you sound like a cartoon chipmunk."
    },
    {
-    "q": "The ‘20-20-20 rule’ suggests every 20 minutes, look at something 20 feet away for?",
-    "a": "20 seconds",
+    "q": "Astronauts on long missions lose bone density at roughly what rate?",
+    "a": "About 1% a month",
     "w": [
-     "20 minutes",
-     "2 seconds",
-     "20 breaths"
+     "About 1% a year",
+     "About 10% a month",
+     "None, if they exercise"
     ],
-    "e": "It relaxes the focusing muscles."
+    "e": "Weight-bearing matters: bones need load to stay strong."
    },
    {
-    "q": "‘Phantom vibration syndrome’ is?",
-    "a": "Feeling a phone buzz that didn’t",
+    "q": "Why do astronauts’ faces look puffy in orbit?",
+    "a": "Fluid shifts towards the head",
     "w": [
-     "Hearing a ring in your ear",
-     "A heart rhythm problem",
-     "Tingling from a phone battery"
+     "Radiation burns",
+     "Weight gain",
+     "Low oxygen"
     ],
-    "e": "Most heavy phone users report it."
+    "e": "Without gravity, fluid no longer pools in the legs: ‘puffy face, bird legs’."
    },
    {
-    "q": "Which phone feature helps paramedics even when your phone is locked?",
-    "a": "Medical ID (emergency health info)",
+    "q": "Stephen Hawking, born on this date in 1942, lived with motor neurone disease for about?",
+    "a": "55 years",
     "w": [
-     "Face ID",
-     "Do Not Disturb",
-     "Airplane mode"
+     "5 years",
+     "15 years",
+     "25 years"
     ],
-    "e": "Paramedics can see allergies, medicines and contacts."
+    "e": "Most people with MND live 2 to 5 years from diagnosis. His was unusually slow."
    },
    {
-    "q": "Hearing damage from earbuds depends on volume and?",
-    "a": "How long you listen",
+    "q": "Motor neurone disease (ALS) affects?",
+    "a": "Both upper and lower motor neurones",
     "w": [
-     "Phone brand",
-     "Song genre",
-     "Battery level"
+     "Sensory nerves, causing numbness first",
+     "The muscle fibres themselves, not the nerves",
+     "The cerebellum, causing unsteadiness alone"
     ],
-    "e": "The 60/60 rule: under 60% volume, under 60 minutes at a time."
+    "e": "That’s why stiffness and wasting appear together."
    }
   ]
  },
  {
   "date": "2027-01-10",
   "number": 85,
-  "difficulty": "Genius",
-  "theme": "Global health",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "Which single vaccine is estimated to prevent the most deaths worldwide each year?",
-    "a": "Measles",
+    "q": "Which part of the body has the highest density of touch receptors?",
+    "a": "Fingertips",
     "w": [
-     "Tetanus",
-     "Hepatitis B",
-     "Yellow fever"
+     "Back",
+     "Elbows",
+     "Shins"
     ],
-    "e": "Measles is brutally contagious and still kills over 100,000 children a year, nearly all unvaccinated. The vaccine has been the biggest single life-saver of the childhood schedule."
+    "e": "Lips and tongue are close behind."
    },
    {
-    "q": "Which disease is the only human disease eradicated so far?",
-    "a": "Smallpox",
+    "q": "The clear front window of the eye is the?",
+    "a": "Cornea",
     "w": [
-     "Polio",
-     "Measles",
-     "Guinea worm"
+     "Lens",
+     "Retina",
+     "Iris"
     ],
-    "e": "Declared eradicated in 1980."
+    "e": "It does most of the eye’s focusing."
    },
    {
-    "q": "Polio remains endemic in which two countries?",
-    "a": "Pakistan and Afghanistan",
+    "q": "In folklore, which bird delivers babies?",
+    "a": "Stork",
     "w": [
-     "Nigeria and India",
-     "Brazil and Peru",
-     "Egypt and Sudan"
+     "Owl",
+     "Pelican",
+     "Crow"
     ],
-    "e": "Wild poliovirus cases have fallen by over 99% since 1988."
+    "e": "Stork bites are also the nickname for pink birthmarks on a baby’s neck."
    },
    {
-    "q": "Guinea worm disease is close to eradication, largely through?",
-    "a": "Filtering drinking water and health education",
+    "q": "Psittacosis, a pneumonia, is caught from?",
+    "a": "Parrots and other birds",
     "w": [
-     "A vaccine rolled out across Africa",
-     "A new drug that kills the adult worm",
-     "Gene drive technology in the host insect"
+     "Dogs",
+     "Fish",
+     "Cows"
     ],
-    "e": "Cases fell from an estimated 3.5 million a year in 1986 to 10 in 2025, with no drug and no vaccine."
+    "e": "Breathing in dried droppings or feather dust."
    },
    {
-    "q": "Which infection kills the most people worldwide each year?",
-    "a": "Tuberculosis",
+    "q": "Propofol, the anaesthetic drug, is nicknamed ‘milk of amnesia’ because it?",
+    "a": "Is a white, milky emulsion",
     "w": [
-     "Malaria",
-     "HIV",
-     "Dengue"
+     "Is made from cow’s milk",
+     "Was first given in milk",
+     "Makes people crave milk"
     ],
-    "e": "Over a million deaths a year."
+    "e": "It's dissolved in a soybean oil emulsion, which is why it looks like milk."
    },
    {
-    "q": "A child is bitten by a stray dog in a rabies-endemic country. After washing the wound thoroughly, what else is needed?",
-    "a": "Rabies vaccine, plus immunoglobulin for deep bites",
+    "q": "Rising pressure inside the skull classically causes Cushing’s reflex: high blood pressure, irregular breathing and?",
+    "a": "A slow heart rate",
     "w": [
-     "Antibiotics alone",
-     "Tetanus booster only",
-     "Nothing, if the dog looks well"
+     "A fast heart rate",
+     "A fever",
+     "A rash"
     ],
-    "e": "Once symptoms appear, rabies is essentially always fatal. Before that, washing plus vaccination is almost completely effective — which is why it is never ‘wait and see’."
+    "e": "The body pushes blood pressure up to keep blood reaching the brain. A slowing pulse is a late, worrying sign."
    },
    {
-    "q": "Which malaria parasite causes nearly all malaria deaths?",
-    "a": "Plasmodium falciparum",
+    "q": "Spaceflight-associated neuro-ocular syndrome mainly affects?",
+    "a": "Vision",
     "w": [
-     "Plasmodium vivax",
-     "Plasmodium ovale",
-     "Plasmodium malariae"
+     "Hearing",
+     "Smell",
+     "Balance only"
     ],
-    "e": "Falciparum sticks infected red cells to blood vessel walls, which is why it causes cerebral malaria. Vivax makes you miserable and relapses; falciparum is the one that kills."
+    "e": "Swelling at the back of the eye can blur sight for months."
    },
    {
-    "q": "Severe acute malnutrition in children is now treated at home, where possible, with what?",
-    "a": "Ready-to-use therapeutic food, a peanut paste",
+    "q": "Which inner-ear organs sense gravity and get confused in space?",
+    "a": "Otolith organs",
     "w": [
-     "Intravenous nutrition",
-     "Fortified milk in hospital",
-     "High-dose vitamins alone"
+     "Cochlea",
+     "Semicircular canals only",
+     "Eardrum"
     ],
-    "e": "It needs no water, no fridge and no cooking, so families can treat a child at home. It moved malnutrition care out of hospitals and saved an enormous number of lives."
+    "e": "Hence space motion sickness in the first few days."
    },
    {
-    "q": "Oral rehydration solution is a mix of water, salt and?",
-    "a": "Sugar",
+    "q": "Which senses are usually spared in MND?",
+    "a": "Sensation and eye movements",
     "w": [
-     "Vinegar",
-     "Milk",
-     "Charcoal"
+     "Hearing only",
+     "None",
+     "Smell only"
     ],
-    "e": "The glucose helps the gut absorb the salt and water. It has saved millions of children."
+    "e": "Eye-tracking can let people communicate late in the illness."
    },
    {
-    "q": "Which mosquito-borne disease has a vaccine (RTS,S) recommended by WHO since 2021?",
-    "a": "Malaria",
+    "q": "Fasciculations are?",
+    "a": "Visible flickering twitches of muscle",
     "w": [
-     "Dengue only",
-     "Zika",
-     "Chikungunya"
+     "Clicking sounds from a moving joint",
+     "Small fluid-filled blisters on the skin",
+     "Extra heartbeats felt in the chest"
     ],
-    "e": "A second, R21, followed in 2023."
+    "e": "Common and harmless on their own; worrying with weakness and wasting."
    }
   ]
  },
@@ -10134,216 +9734,216 @@
  {
   "date": "2027-01-16",
   "number": 91,
-  "difficulty": "Hard",
-  "theme": "Alcohol and the body",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "US Prohibition was ratified on this date in 1919. Which enzyme does most of the work breaking down alcohol in the liver?",
-    "a": "Alcohol dehydrogenase",
+    "q": "On this date in 1922, Leonard Thompson became the first person given insulin. He was?",
+    "a": "A 14-year-old boy",
     "w": [
-     "Lipase",
-     "Amylase",
-     "Catalase only"
+     "A 60-year-old man",
+     "A newborn",
+     "A dog"
     ],
-    "e": "It turns ethanol into acetaldehyde."
+    "e": "In Toronto. A purer second dose worked."
    },
    {
-    "q": "The ‘Asian flush’ after drinking is due to?",
-    "a": "Slow breakdown of acetaldehyde",
+    "q": "Which organ makes insulin?",
+    "a": "Pancreas",
     "w": [
-     "An allergy to grapes",
-     "Fast breakdown of alcohol",
-     "Low blood sugar"
+     "Liver",
+     "Kidney",
+     "Thyroid"
     ],
-    "e": "A variant of ALDH2. It also raises oesophageal cancer risk."
+    "e": "In the islets of Langerhans."
    },
    {
-    "q": "Disulfiram (Antabuse) makes people sick when they drink by blocking?",
-    "a": "Aldehyde dehydrogenase",
+    "q": "Charles Perrault, born on this date, wrote Sleeping Beauty. Sleeping for years is a bit like which real condition?",
+    "a": "Kleine-Levin syndrome",
     "w": [
-     "Alcohol dehydrogenase",
-     "Stomach emptying",
-     "Liver blood flow"
+     "Narcolepsy",
+     "Insomnia",
+     "Jet lag"
     ],
-    "e": "Acetaldehyde builds up."
+    "e": "Rare episodes of sleeping up to 20 hours a day for weeks."
    },
    {
-    "q": "Wernicke’s encephalopathy in heavy drinkers is from lack of which vitamin?",
-    "a": "Thiamine (B1)",
+    "q": "Rapunzel’s hair could hold a prince. A single human hair can hold about?",
+    "a": "100 grams",
     "w": [
-     "Vitamin C",
-     "Vitamin B12",
-     "Vitamin D"
+     "1 gram",
+     "10 kilograms",
+     "100 kilograms"
     ],
-    "e": "Give thiamine before glucose."
+    "e": "A full head of hair could, in theory, hold a couple of elephants."
    },
    {
-    "q": "Australia’s guideline is no more than how many standard drinks a week?",
-    "a": "10",
+    "q": "In carbon monoxide poisoning, a pulse oximeter usually reads?",
+    "a": "Falsely normal",
     "w": [
-     "4",
-     "21",
-     "28"
+     "Falsely low",
+     "Zero",
+     "Exactly 85%"
     ],
-    "e": "And no more than 4 on any one day."
+    "e": "It can’t tell carboxyhaemoglobin from oxyhaemoglobin. A blood gas with co-oximetry can."
    },
    {
-    "q": "A standard drink in Australia contains how much pure alcohol?",
-    "a": "10 grams",
+    "q": "Methaemoglobinaemia classically makes a pulse oximeter read about?",
+    "a": "85%, whatever the real oxygen level",
     "w": [
-     "5 grams",
-     "20 grams",
-     "30 grams"
+     "100%, masking real hypoxia",
+     "50%, tracking the true level",
+     "A reading that swings with each breath"
     ],
-    "e": "A pint of full-strength beer is about 2."
+    "e": "Chocolate-brown blood is the bedside clue."
    },
    {
-    "q": "Alcohol makes you wee more by blocking which hormone?",
-    "a": "Antidiuretic hormone",
+    "q": "Albert Schweitzer, born on this date in 1875, built his hospital at Lambaréné on which river?",
+    "a": "The Ogooué",
     "w": [
-     "Insulin",
-     "Aldosterone",
-     "Thyroxine"
+     "The Congo",
+     "The Niger",
+     "The Zambezi"
     ],
-    "e": "Hence the dehydrated hangover."
+    "e": "Lambaréné sits on the Ogooué (Ogowe) in Gabon. Schweitzer won the 1952 Nobel Peace Prize."
    },
    {
-    "q": "Delirium tremens from alcohol withdrawal usually starts?",
-    "a": "2 to 3 days after the last drink",
+    "q": "Plasmodium knowlesi, a cause of severe malaria in South-East Asia, naturally lives in?",
+    "a": "Long-tailed macaques",
     "w": [
-     "Within an hour",
-     "After a month",
-     "Only while drinking"
+     "Orangutans",
+     "Fruit bats",
+     "Pangolins"
     ],
-    "e": "It can be fatal without treatment."
+    "e": "Long-tailed and pig-tailed macaques are its reservoir. It multiplies every 24 hours, so parasite counts climb fast."
    },
    {
-    "q": "Methanol poisoning damages which organ especially?",
-    "a": "The eyes",
+    "q": "Wikipedia launched on this date in 2001. Myth or fact: we only use 10% of our brains?",
+    "a": "Myth",
     "w": [
-     "The ears",
-     "The skin",
-     "The teeth"
+     "Fact",
+     "True only when asleep",
+     "True for children"
     ],
-    "e": "Its breakdown product, formic acid, harms the optic nerve."
+    "e": "Scans show activity across the whole brain."
    },
    {
-    "q": "A ‘holiday heart’ after a binge is usually which rhythm?",
-    "a": "Atrial fibrillation",
+    "q": "Cracking your knuckles causes arthritis?",
+    "a": "Myth",
     "w": [
-     "Complete heart block",
-     "Ventricular fibrillation",
-     "Normal sinus rhythm"
+     "Fact",
+     "Only in thumbs",
+     "Only after age 60"
     ],
-    "e": "Often settles once sober."
+    "e": "A doctor cracked one hand for 60 years and found no difference."
    }
   ]
  },
  {
   "date": "2027-01-17",
   "number": 92,
-  "difficulty": "Genius",
-  "theme": "Inventor-doctors: Franklin and friends",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "Benjamin Franklin, born on this date in 1706, is credited with inventing?",
-    "a": "Bifocal glasses",
+    "q": "Insulin lowers blood sugar by?",
+    "a": "Helping cells take in glucose",
     "w": [
-     "The stethoscope",
-     "The thermometer",
-     "Contact lenses"
+     "Burning sugar in the blood",
+     "Making you wee it out",
+     "Turning sugar into protein"
     ],
-    "e": "He cut two lenses in half and joined them."
+    "e": "Muscle, fat and liver all respond."
    },
    {
-    "q": "Franklin also designed a flexible urinary catheter for?",
-    "a": "His brother",
+    "q": "Type 1 diabetes happens because?",
+    "a": "The immune system destroys insulin-making cells",
     "w": [
-     "Himself",
-     "George Washington",
-     "His dog"
+     "Years of eating too much sugar",
+     "The pancreas is worn out by overwork",
+     "The body makes too much insulin at first"
     ],
-    "e": "His brother John had bladder stones."
+    "e": "It’s not caused by lifestyle."
    },
    {
-    "q": "Who invented the modern clinical thermometer, small enough to read in five minutes?",
-    "a": "Thomas Clifford Allbutt",
+    "q": "Snow White fell asleep after eating?",
+    "a": "A poisoned apple",
     "w": [
-     "Galileo",
-     "Fahrenheit",
-     "Celsius"
+     "A spinning wheel prick",
+     "A pea",
+     "A frog"
     ],
-    "e": "Earlier ones were a foot long and took 20 minutes."
+    "e": "Apple seeds do contain a little cyanide-releasing chemical, but you’d need to chew a lot."
    },
    {
-    "q": "The first successful human-to-human blood transfusion with blood typing was possible after Karl Landsteiner discovered blood groups in?",
-    "a": "1901",
+    "q": "Pinocchio’s nose grew when he lied. A long, bulbous red nose is called?",
+    "a": "Rhinophyma",
     "w": [
-     "1801",
-     "1951",
-     "1981"
+     "Rhinitis",
+     "Rhinoplasty",
+     "Rhinorrhoea"
     ],
-    "e": "He won a Nobel Prize in 1930."
+    "e": "A complication of rosacea."
    },
    {
-    "q": "Willem Einthoven built the first practical ECG machine, weighing about?",
-    "a": "270 kg",
+    "q": "Why does a patient on ECMO sometimes have bright red blood in the legs but blue fingers?",
+    "a": "‘Harlequin’ or north–south syndrome from mixing of flows",
     "w": [
-     "2 kg",
-     "27 kg",
-     "2,700 kg"
+     "A blood clot in one arm",
+     "A dye reaction",
+     "Hypothermia"
     ],
-    "e": "Patients put their limbs in buckets of salty water."
+    "e": "Well-oxygenated ECMO blood meets poorly oxygenated blood from the patient’s own heart."
    },
    {
-    "q": "The Australian-invented bionic ear (cochlear implant) was pioneered by?",
-    "a": "Graeme Clark",
+    "q": "The ‘P’ in PEEP stands for?",
+    "a": "Positive",
     "w": [
-     "Fiona Wood",
-     "Howard Florey",
-     "Colin Sullivan"
+     "Pulmonary",
+     "Peak",
+     "Pressure-limited"
     ],
-    "e": "First implanted in Melbourne in 1978."
+    "e": "Positive end-expiratory pressure keeps small airways open."
    },
    {
-    "q": "Spray-on skin for burns was developed by?",
-    "a": "Fiona Wood",
+    "q": "Which two malaria species leave dormant hypnozoites in the liver that cause relapses?",
+    "a": "P. vivax and P. ovale",
     "w": [
-     "Graeme Clark",
-     "Ian Frazer",
-     "Barry Marshall"
+     "P. falciparum and P. malariae",
+     "P. knowlesi and P. vivax",
+     "P. malariae and P. ovale"
     ],
-    "e": "Used after the 2002 Bali bombings."
+    "e": "That's why primaquine or tafenoquine is added: to clear the liver stage after the blood stage is treated."
    },
    {
-    "q": "Which Australian developed the HPV vaccine technology with Jian Zhou?",
-    "a": "Ian Frazer",
+    "q": "Romaña's sign, painless swelling of one eyelid, marks where which parasite got in?",
+    "a": "Trypanosoma cruzi",
     "w": [
-     "Howard Florey",
-     "Fiona Stanley",
-     "Peter Doherty"
+     "Loa loa",
+     "Onchocerca volvulus",
+     "Leishmania braziliensis"
     ],
-    "e": "Now preventing cervical cancer worldwide."
+    "e": "The kissing bug's faeces get rubbed into the eye. T. cruzi causes Chagas disease."
    },
    {
-    "q": "Franklin noticed lead poisoning among?",
-    "a": "Printers and other tradespeople",
+    "q": "Hair and nails keep growing after death?",
+    "a": "Myth: the skin shrinks back",
     "w": [
-     "Sailors",
-     "Farmers",
-     "Soldiers"
+     "Fact",
+     "Only hair",
+     "Only nails"
     ],
-    "e": "He linked ‘dry gripes’ to handling lead type."
+    "e": "Drying skin retracts, making them look longer."
    },
    {
-    "q": "Franklin’s ‘glass armonica’ was later blamed, wrongly, for?",
-    "a": "Causing madness",
+    "q": "You lose most of your body heat through your head?",
+    "a": "Myth",
     "w": [
-     "Curing gout",
-     "Causing deafness",
-     "Spreading smallpox"
+     "Fact",
+     "True for babies only",
+     "True only in wind"
     ],
-    "e": "People thought its eerie tones overstimulated the nerves."
+    "e": "Any uncovered part loses heat. Babies’ heads are relatively big, though."
    }
   ]
  },
@@ -10894,216 +10494,216 @@
  {
   "date": "2027-01-23",
   "number": 98,
-  "difficulty": "Hard",
-  "theme": "Women in medicine",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "Elizabeth Blackwell became the first woman to earn a US medical degree on this date in?",
-    "a": "1849",
+    "q": "Tuesday’s Dxtective: 71-year-old woman with burning pain around the right side of her chest for 3 days. What was it?",
+    "a": "Shingles (herpes zoster)",
     "w": [
-     "1749",
-     "1899",
-     "1929"
+     "Spaceflight-associated neuro-ocular syndrome (SANS)",
+     "Carotid artery dissection",
+     "Acute appendicitis"
     ],
-    "e": "Her classmates voted to admit her, thinking it was a joke."
+    "e": "Pain often comes 2–3 days before the rash. Start antivirals within 72 hours of rash onset. A blister on the tip of the nose (Hutchinson's sign) means the eye may be involved: refer urgently."
    },
    {
-    "q": "Who was the first woman to qualify as a doctor in Britain, by passing the Apothecaries’ exam?",
-    "a": "Elizabeth Garrett Anderson",
+    "q": "Friday’s Dxtective: 48-year-old woman with vague, on-and-off tummy pain and bloating. What was it?",
+    "a": "Strongyloidiasis",
     "w": [
-     "Florence Nightingale",
-     "Sophia Jex-Blake",
-     "Mary Seacole"
+     "Button battery ingestion",
+     "Norovirus gastroenteritis",
+     "Murray Valley encephalitis"
     ],
-    "e": "The Society then changed its rules to stop other women doing the same."
+    "e": "The worm can reinfect the same person for decades, long after they've left an endemic area. Steroids can trigger a fatal overwhelming infection, which is why post-arrival screening for refugees and migrants matters.…"
    },
    {
-    "q": "James Barry, a 19th-century British army surgeon, was found after death to be?",
-    "a": "Assigned female at birth",
+    "q": "Edgar Allan Poe, born on this date in 1809, wrote about being buried alive. Fear of this is called?",
+    "a": "Taphophobia",
     "w": [
-     "Not a qualified doctor",
-     "Two different people",
-     "A famous poet"
+     "Arachnophobia",
+     "Claustrophobia only",
+     "Hydrophobia"
     ],
-    "e": "Barry performed one of the first successful caesareans in Africa."
+    "e": "Some Victorian coffins had bells for the ‘dead’ to ring."
    },
    {
-    "q": "Who was Australia’s first registered female doctor?",
-    "a": "Constance Stone",
+    "q": "Poe’s ‘The Tell-Tale Heart’ is about a heartbeat. A normal adult resting heart rate is?",
+    "a": "60 to 100 beats a minute",
     "w": [
-     "Fiona Stanley",
-     "Lilian Cooper",
-     "Elizabeth Kenny"
+     "10 to 20",
+     "150 to 200",
+     "300"
     ],
-    "e": "She founded the Queen Victoria Hospital in Melbourne."
+    "e": "Athletes can sit lower."
    },
    {
-    "q": "Marie Curie won Nobel Prizes in physics and?",
-    "a": "Chemistry",
+    "q": "Penguin Awareness Day: emperor penguins dive for over 20 minutes partly by?",
+    "a": "Storing oxygen in muscle myoglobin and slowing the heart",
     "w": [
-     "Medicine",
-     "Peace",
-     "Literature"
+     "Absorbing oxygen through the skin while submerged",
+     "Trapping air bubbles between their feathers",
+     "Using gill-like structures behind the throat"
     ],
-    "e": "She remains the only person to win in two sciences."
+    "e": "Their heart rate can drop to a few beats a minute."
    },
    {
-    "q": "Virginia Apgar’s score for newborns checks five things, including?",
-    "a": "Heart rate and breathing",
+    "q": "The mammalian diving reflex is triggered mainly by?",
+    "a": "Cold water on the face",
     "w": [
-     "Weight and length",
-     "Blood type",
-     "Eye colour"
+     "Warm water on the feet",
+     "Holding your nose",
+     "Eating fish"
     ],
-    "e": "Scored at 1 and 5 minutes."
+    "e": "It slows the heart: one trick for stopping SVT."
    },
    {
-    "q": "Gertrude Elion won a Nobel Prize for developing drugs including?",
-    "a": "Aciclovir and azathioprine",
+    "q": "National Hugging Day: which hormone rises with hugs and touch?",
+    "a": "Oxytocin",
     "w": [
-     "Penicillin",
-     "Insulin",
-     "Aspirin"
+     "Cortisol",
+     "Adrenaline",
+     "Glucagon"
     ],
-    "e": "She never finished a PhD."
+    "e": "Sometimes called the bonding hormone."
    },
    {
-    "q": "Which Australian nurse developed a controversial polio treatment using hot packs and movement?",
-    "a": "Sister Elizabeth Kenny",
+    "q": "‘Kangaroo care’ for newborns means?",
+    "a": "Skin-to-skin contact on a parent’s chest",
     "w": [
-     "Vivian Bullwinkel",
-     "Nancy Wake",
-     "Olive Pink"
+     "Carrying in a pouch-like sling only",
+     "Feeding with formula",
+     "Sleeping on their tummy"
     ],
-    "e": "Her methods influenced modern physiotherapy."
+    "e": "It helps regulate temperature, breathing and feeding."
    },
    {
-    "q": "Rosalind Franklin’s Photo 51 helped reveal the structure of?",
-    "a": "DNA",
+    "q": "Francis Bacon, born on this date, reportedly died after stuffing a chicken with?",
+    "a": "Snow",
     "w": [
-     "Insulin",
-     "Haemoglobin",
-     "Viruses"
+     "Salt",
+     "Ice cream",
+     "Sawdust"
     ],
-    "e": "She died at 37, before the 1962 Nobel Prize."
+    "e": "Testing whether cold preserves meat. He caught a chill, probably pneumonia."
    },
    {
-    "q": "Françoise Barré-Sinoussi shared a Nobel Prize for discovering?",
-    "a": "HIV",
+    "q": "Moderate hypothermia starts below which core temperature?",
+    "a": "32°C",
     "w": [
-     "Hepatitis C",
-     "Prions",
-     "H. pylori"
+     "36°C",
+     "28°C",
+     "35.5°C"
     ],
-    "e": "With Luc Montagnier, in 2008."
+    "e": "Mild is 32 to 35°C."
    }
   ]
  },
  {
   "date": "2027-01-24",
   "number": 99,
-  "difficulty": "Genius",
-  "theme": "Lessons in medicine: International Day of Education",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "Whose 1910 report closed many poor-quality North American medical schools?",
-    "a": "Abraham Flexner",
+    "q": "Tuesday’s Toxiquest: Pippa cooked a big Jamaican breakfast on holiday, vomited all morning, seemed to settle, then couldn’t be woken from her afternoon nap. Which was it?",
+    "a": "Unripe ackee",
     "w": [
-     "William Osler",
-     "John Shaw Billings",
-     "William Halsted"
+     "Rum punch",
+     "Bammy",
+     "Saltfish"
     ],
-    "e": "The Flexner Report pushed for science-based, university medical schools. It also shut most schools that trained Black and women doctors."
+    "e": "Eat ackee only when the pod has turned red and opened by itself on the tree. Never force it open, and never eat the seeds or the pink membrane. Throw out any fruit that is unripe, overripe or bruised."
    },
    {
-    "q": "Elizabeth Garrett Anderson qualified in 1865 through a loophole in which body's licence?",
-    "a": "The Society of Apothecaries",
+    "q": "Thursday’s Toxiquest: Lottie foraged for ‘wild garlic’ on a January camping trip and was vomiting by dinner. Which was it?",
+    "a": "Lily of the valley",
     "w": [
-     "The Royal College of Physicians",
-     "The Royal College of Surgeons",
-     "The University of London"
+     "Autumn crocus",
+     "Wild garlic",
+     "Monkshood"
     ],
-    "e": "Its charter didn't exclude women, so she passed its exam. It promptly changed the rules."
+    "e": "If you forage, be certain of every leaf. Smell is the test for wild garlic, and ‘probably’ isn’t good enough."
    },
    {
-    "q": "Which bedside sign, drilled into every student, is dullness to percussion that moves when the patient rolls onto their side?",
-    "a": "Shifting dullness",
+    "q": "What’s the medical name for a death-like trance with rigid limbs?",
+    "a": "Catalepsy",
     "w": [
-     "Murphy’s sign",
-     "Rovsing’s sign",
-     "Tinel’s sign"
+     "Narcolepsy",
+     "Epilepsy",
+     "Cataplexy"
     ],
-    "e": "It suggests free fluid in the abdomen. The fluid moves, the gas-filled bowel floats, and the dull note shifts with it."
+    "e": "Victorians feared it was mistaken for death."
    },
    {
-    "q": "The OSCE, the circuit-of-stations clinical exam, was first described in 1975 by Ronald Harden at?",
-    "a": "Dundee",
+    "q": "Which disease killed Poe’s wife, Virginia, and was called ‘consumption’?",
+    "a": "Tuberculosis",
     "w": [
-     "Edinburgh",
-     "Glasgow",
-     "McMaster"
+     "Cholera",
+     "Typhoid",
+     "Smallpox"
     ],
-    "e": "Published in the BMJ. Students worldwide have been nervously watching the bell ever since."
+    "e": "It ‘consumed’ the body."
    },
    {
-    "q": "Generations of students have learned SOCRATES. What is it for?",
-    "a": "Taking a pain history",
+    "q": "Adenosine for SVT is given as a fast push because it?",
+    "a": "Lasts only seconds in the blood",
     "w": [
-     "Examining a lump",
-     "Assessing consciousness",
-     "Reading a chest X-ray"
+     "Burns the vein",
+     "Is very thick",
+     "Needs to reach the brain"
     ],
-    "e": "Site, Onset, Character, Radiation, Associations, Timing, Exacerbating and relieving factors, Severity. Clunky, and still the fastest route to a diagnosis."
+    "e": "Patients often describe a brief sense of doom."
    },
    {
-    "q": "Students are taught that a painless jaundice with a palpable gallbladder is unlikely to be caused by gallstones. What is that rule called?",
-    "a": "Courvoisier’s law",
+    "q": "Why does an endotracheal tube sometimes end up in the right main bronchus?",
+    "a": "It’s wider and more vertical than the left",
     "w": [
-     "Charcot’s triad",
-     "Murphy’s law",
-     "Virchow’s triad"
+     "It’s shorter",
+     "The left is blocked by the heart",
+     "Tubes are curved to the right"
     ],
-    "e": "A gallbladder scarred by stones usually cannot stretch. A soft, distended one points instead to something blocking the duct from outside — often a pancreatic cancer."
+    "e": "Listening to both sides checks for it."
    },
    {
-    "q": "The surgical residency system, with its 'see one, do one, teach one' reputation, is most linked to which Johns Hopkins surgeon?",
-    "a": "William Halsted",
+    "q": "Kangaroo care was pioneered in 1978 in?",
+    "a": "Colombia",
     "w": [
-     "Harvey Cushing",
-     "Joseph Lister",
-     "William Osler"
+     "Australia",
+     "Sweden",
+     "Japan"
     ],
-    "e": "Halsted built the first formal surgical residency in the 1890s."
+    "e": "Bogotá, when incubators were scarce."
    },
    {
-    "q": "The Hippocratic Oath promises to teach the art of medicine, without fee, to?",
-    "a": "The teacher's own children",
+    "q": "Which touch receptors respond to slow, gentle stroking?",
+    "a": "C-tactile fibres",
     "w": [
-     "Any patient who asks",
-     "The king's physicians",
-     "Orphans of the city"
+     "Pacinian corpuscles only",
+     "Pain fibres",
+     "Muscle spindles"
     ],
-    "e": "Medicine was a family guild. Modern versions replace this with respect for teachers and sharing knowledge."
+    "e": "They prefer touch at skin temperature."
    },
    {
-    "q": "Who is regarded as the first Māori medical doctor, graduating in 1899?",
-    "a": "Māui Pōmare",
+    "q": "‘Nobody is dead until warm and dead’ refers to?",
+    "a": "Resuscitating hypothermic patients longer",
     "w": [
-     "Peter Buck",
-     "Āpirana Ngata",
-     "James Carroll"
+     "Warming bodies before autopsy",
+     "Fever after death",
+     "Frostbite"
     ],
-    "e": "He trained in Chicago and became New Zealand's first Māori health officer. Peter Buck (Te Rangi Hīroa) graduated from Otago in 1904."
+    "e": "Cold protects the brain. People have survived hours of CPR."
    },
    {
-    "q": "The 512 Hz tuning fork, handed out in first year, is used for which pair of bedside tests?",
-    "a": "Rinne and Weber",
+    "q": "‘Paradoxical undressing’ in hypothermia happens because?",
+    "a": "Constricted blood vessels suddenly dilate, causing a feeling of heat",
     "w": [
-     "Romberg and Trendelenburg",
-     "Phalen and Tinel",
-     "Allen and Adson"
+     "Clothes freeze",
+     "Confusion about colour",
+     "Shivering stops"
     ],
-    "e": "512 Hz is the compromise: low enough to be heard well, high enough not to be felt as a buzz. The same fork is also used to test vibration sense."
+    "e": "Rescuers find people partly undressed in the snow."
    }
   ]
  },
@@ -11654,216 +11254,216 @@
  {
   "date": "2027-01-30",
   "number": 105,
-  "difficulty": "Hard",
-  "theme": "Neglected tropical diseases",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "Chagas disease is spread by the triatomine ‘kissing bug’. How does the parasite actually get in?",
-    "a": "In the bug’s faeces, rubbed into the bite or the eye",
+    "q": "Haggis, eaten on Burns Night, traditionally contains a sheep’s heart, liver and?",
+    "a": "Lungs",
     "w": [
-     "In its saliva as it bites",
-     "Through contaminated water",
-     "By breathing in dried dust"
+     "Brain",
+     "Kidneys only",
+     "Tongue"
     ],
-    "e": "The bug bites, then defecates beside the wound; scratching does the rest. Swelling of one eyelid after this is called Romaña’s sign."
+    "e": "Lungs are banned in haggis sold in the US."
    },
    {
-    "q": "River blindness (onchocerciasis) is spread by?",
-    "a": "Blackflies",
+    "q": "Haggis is traditionally cooked inside a sheep’s?",
+    "a": "Stomach",
     "w": [
-     "Mosquitoes",
-     "Ticks",
-     "Snails"
+     "Bladder",
+     "Intestine",
+     "Lung"
     ],
-    "e": "Ivermectin, donated since 1987, has transformed control."
+    "e": "Most now use synthetic casings."
    },
    {
-    "q": "Which NTD is spread by freshwater snails?",
-    "a": "Schistosomiasis",
+    "q": "Thunderstorm asthma, which killed ten people in Melbourne in 2016, happens when storm conditions burst what into breathable fragments?",
+    "a": "Grass pollen grains",
     "w": [
-     "Leprosy",
-     "Trachoma",
-     "Dengue"
+     "Mould spores from soil",
+     "Diesel soot",
+     "Sea salt crystals"
     ],
-    "e": "Larvae burrow through skin in contaminated water."
+    "e": "Whole pollen grains lodge in the nose. Rupture them and the fragments are small enough to reach the lower airways, in enormous numbers, all at once."
    },
    {
-    "q": "Trachoma, the leading infectious cause of blindness, is still found in?",
-    "a": "Some remote Aboriginal communities in Australia",
+    "q": "Household air pollution mostly comes from cooking and heating with?",
+    "a": "Wood, coal, dung or kerosene",
     "w": [
-     "Only in sub-Saharan Africa these days",
-     "Only in parts of rural South America",
-     "Nowhere: it was eliminated worldwide in 2000"
+     "Gas or electric stoves",
+     "Microwave ovens",
+     "Induction cooktops"
     ],
-    "e": "Australia is working to eliminate it."
+    "e": "About 2 billion people still cook on open fires or simple stoves burning polluting fuels, WHO says."
    },
    {
-    "q": "The ‘SAFE’ strategy for trachoma includes surgery, antibiotics, facial cleanliness and?",
-    "a": "Environmental improvement",
+    "q": "Mozart was born on this date. One theory blames his death on?",
+    "a": "Kidney failure after a strep infection",
     "w": [
-     "Spectacles",
-     "Sunscreen",
-     "Exercise"
+     "A poisoned pastry",
+     "Dehydration",
+     "Scurvy"
     ],
-    "e": "Clean water and toilets."
+    "e": "Hundreds of theories exist; poisoning by Salieri is a myth."
    },
    {
-    "q": "Lymphatic filariasis causes?",
-    "a": "Elephantiasis",
+    "q": "Why can a central line placed in the neck cause a pneumothorax?",
+    "a": "The lung’s top sits just behind the vein",
     "w": [
-     "Blindness",
-     "Paralysis",
-     "Hair loss"
+     "The needle pops the heart",
+     "Air in the drip",
+     "The patient coughs"
     ],
-    "e": "Spread by mosquitoes."
+    "e": "Ultrasound guidance makes this rarer."
    },
    {
-    "q": "Which NTD was the 2015 Nobel Prize partly awarded for treating, with ivermectin?",
-    "a": "River blindness and filariasis",
+    "q": "Data Privacy Day. Which ancient oath includes keeping patients’ secrets?",
+    "a": "The Hippocratic Oath",
     "w": [
-     "Malaria",
-     "Leprosy",
-     "Rabies"
+     "The Nightingale Pledge only",
+     "The Olympic Oath",
+     "Magna Carta"
     ],
-    "e": "William Campbell and Satoshi Ōmura."
+    "e": "‘Whatever I see or hear… I will not divulge.’"
    },
    {
-    "q": "Guinea worm would be the first disease eradicated without which of these?",
-    "a": "Any drug or vaccine",
+    "q": "In Australia, the national online health summary is called?",
+    "a": "My Health Record",
     "w": [
-     "A global surveillance network",
-     "Door-to-door case finding",
-     "International funding"
+     "Medicare Online",
+     "HealthBook",
+     "Patient Cloud"
     ],
-    "e": "There is still no treatment but winding the worm out on a stick. It is being beaten by filtering drinking water: 3.5 million cases in 1986, 10 in 2025."
+    "e": "People can set access controls or opt out."
    },
    {
-    "q": "After a snakebite in rural Africa or Asia, which first aid genuinely helps?",
-    "a": "Immobilise the limb, keep still, and get to hospital",
+    "q": "Sunday’s Dxtective: Baby girl born at 27 weeks, now 5 days old in the NICU. What was it?",
+    "a": "Patent ductus arteriosus",
     "w": [
-     "Cut and suck the wound",
-     "Apply a tight arterial tourniquet",
-     "Pack the limb in ice"
+     "Secondary syphilis",
+     "Hereditary haemochromatosis",
+     "Impetigo (school sores)"
     ],
-    "e": "Cutting, sucking, tourniquets and ice all cause harm and waste time. Keeping the limb still and getting to antivenom is the whole of it."
+    "e": "The ductus arteriosus usually closes within days of birth. In very premature babies it often stays open, so extra blood floods the lungs and runs off from the body: bounding pulses and a wide pulse pressure are the…"
    },
    {
-    "q": "Which NTD causes ‘dog-bite’ deaths almost entirely preventable by vaccinating dogs?",
-    "a": "Rabies",
+    "q": "Monday’s Dxtective: 17-year-old girl, exhausted for two weeks during exam time. What was it?",
+    "a": "Glandular fever (infectious mononucleosis)",
     "w": [
-     "Leptospirosis",
-     "Toxoplasmosis",
-     "Tetanus"
+     "Trench fever (Bartonella quintana)",
+     "Erythema ab igne",
+     "Melioidosis"
     ],
-    "e": "Almost always fatal once symptoms start."
+    "e": "Avoid contact sport for at least 3 to 4 weeks because the swollen spleen can rupture. The amoxicillin rash isn’t a true penicillin allergy. Tiredness can linger for months."
    }
   ]
  },
  {
   "date": "2027-01-31",
   "number": 106,
-  "difficulty": "Genius",
-  "theme": "Leprosy (Hansen’s disease)",
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
   "questions": [
    {
-    "q": "World Leprosy Day falls on the last Sunday of January. Leprosy is caused by?",
-    "a": "Mycobacterium leprae",
+    "q": "Which organ cleans your blood and makes bile?",
+    "a": "Liver",
     "w": [
-     "Mycobacterium tuberculosis",
-     "Treponema pallidum",
-     "Borrelia"
+     "Heart",
+     "Lungs",
+     "Spleen"
     ],
-    "e": "Gerhard Hansen identified it in 1873."
+    "e": "The largest internal organ."
    },
    {
-    "q": "Which animal can naturally carry leprosy in the Americas?",
-    "a": "Nine-banded armadillo",
+    "q": "How many chambers does a human heart have?",
+    "a": "Four",
     "w": [
-     "Kangaroo",
-     "Bat",
-     "Pig"
+     "Two",
+     "Three",
+     "Six"
     ],
-    "e": "Its cool body temperature suits the bacteria."
+    "e": "Two atria and two ventricles."
    },
    {
-    "q": "Leprosy prefers cooler parts of the body, so it affects?",
-    "a": "Skin, nerves near the surface, nose and eyes",
+    "q": "What is the first treatment for carbon monoxide poisoning?",
+    "a": "High-flow 100% oxygen",
     "w": [
-     "The liver and the brain, which run warm",
-     "The heart muscle and its valves alone",
-     "The bone marrow and the spleen"
+     "Intravenous fluids",
+     "Activated charcoal",
+     "A bronchodilator"
     ],
-    "e": "Hence loss of eyebrows and a collapsed nose."
+    "e": "Oxygen competes carbon monoxide off haemoglobin, cutting its half-life from hours to about an hour. Hyperbaric oxygen is reserved for coma, seizures, pregnancy or very high levels."
    },
    {
-    "q": "Is leprosy highly contagious?",
-    "a": "No: most people are naturally immune",
+    "q": "PM2.5 is airborne particles smaller than 2.5?",
+    "a": "Micrometres",
     "w": [
-     "Yes, through brief skin-to-skin contact",
-     "Yes, through sharing food and utensils",
-     "Only through blood or an open wound"
+     "Millimetres",
+     "Centimetres",
+     "Nanometres"
     ],
-    "e": "Spread is mainly by droplets after long close contact."
+    "e": "About 30 times thinner than a human hair, small enough to reach the alveoli and the bloodstream."
    },
    {
-    "q": "Multidrug therapy for leprosy includes rifampicin, dapsone and?",
-    "a": "Clofazimine",
+    "q": "‘Refeeding syndrome’ is dangerous mainly because of a sudden drop in?",
+    "a": "Phosphate",
     "w": [
-     "Penicillin",
-     "Isoniazid",
-     "Metronidazole"
+     "Sodium",
+     "Glucose",
+     "Calcium"
     ],
-    "e": "Free from WHO since 1995."
+    "e": "Feeding drives phosphate into cells. Start slowly."
    },
    {
-    "q": "Clofazimine can turn skin?",
-    "a": "Reddish-brown",
+    "q": "In sepsis, lactate rises partly because adrenaline?",
+    "a": "Speeds up glycolysis",
     "w": [
-     "Bright blue",
-     "Yellow",
-     "Green"
+     "Blocks the liver",
+     "Is made of lactate",
+     "Slows the heart"
     ],
-    "e": "It fades after stopping."
+    "e": "High lactate isn’t always from lack of oxygen."
    },
    {
-    "q": "Why do people with leprosy lose fingers and toes?",
-    "a": "Numbness leads to unnoticed injuries and infection",
+    "q": "A doctor may break confidentiality when?",
+    "a": "There’s a serious risk of harm to someone",
     "w": [
-     "The bacteria dissolve bone directly",
-     "Frostbite, since the disease prefers cold",
-     "Surgery done to stop the spread"
+     "A friend asks nicely",
+     "The patient is famous",
+     "Never, under any circumstance"
     ],
-    "e": "The disease itself doesn’t make digits fall off."
+    "e": "And when the law requires, such as some notifiable diseases."
    },
    {
-    "q": "Which famous Hawaiian settlement isolated people with leprosy?",
-    "a": "Kalaupapa on Molokai",
+    "q": "Which diseases must doctors report to public health, even without consent?",
+    "a": "Notifiable diseases like measles and tuberculosis",
     "w": [
-     "Waikiki",
-     "Pearl Harbor",
-     "Hilo"
+     "Colds and other flu-like illnesses",
+     "Serious allergic reactions to food",
+     "Sprains and fractures seen in clinic"
     ],
-    "e": "Father Damien worked there and died of leprosy."
+    "e": "So outbreaks can be traced."
    },
    {
-    "q": "Leprosy’s Hansen’s disease name was promoted partly to reduce?",
-    "a": "Stigma",
+    "q": "Friday’s Toxiquest: Riff was recovering well after surgery until he went blue, despite a normal oxygen reading on the blood gas. Which was it?",
+    "a": "Benzocaine or prilocaine spray",
     "w": [
-     "Confusion with TB",
-     "Spelling errors",
-     "Costs"
+     "Nitrous oxide",
+     "Pneumothorax",
+     "Blood clot in the lung"
     ],
-    "e": "‘Leper’ is a stigmatising word to avoid."
+    "e": "Topical anaesthetic sprays are not risk-free. Use the smallest effective amount, especially in babies and the elderly."
    },
    {
-    "q": "A leprosy reaction where nerves suddenly become painful and swollen is treated with?",
-    "a": "Steroids",
+    "q": "Sunday’s Toxiquest: Bea, volunteering at a village clinic in Maharashtra, India, arrived on the back of a motorbike at dawn, soaked in sweat and gasping. Which was it?",
+    "a": "Red scorpion",
     "w": [
-     "More antibiotics only",
-     "Surgery first",
-     "Nothing"
+     "Yellow oleander",
+     "Giant centipede",
+     "Widow spider"
     ],
-    "e": "To prevent permanent nerve damage."
+    "e": "In scorpion country, shake out shoes, bedding and clothes, use a torch at night, and wear closed footwear. Any child who is stung needs a hospital, fast."
    }
   ]
  },
