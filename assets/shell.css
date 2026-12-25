@@ -2059,7 +2059,11 @@ figure.ddfig figcaption{margin-top:10px}
 .hm-slim:hover{border-color:var(--accent,#4A3480)}
 @media (min-width:700px){.hm-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hm-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* 24 Dec 2026 (owner): "Read the fact sheet on X" under a solved Dxtective case. */
-.dx-sheet{display:inline-block;margin:2px 0 10px;font-size:14px;font-weight:600;min-height:44px;line-height:44px}
+/* 25 Dec 2026 (owner): the fact sheet link now sits inside the pearl paragraph, so it has
+   to flow with the sentence. It was a 44px-tall inline-block, which inside running text
+   pushed the lines apart. Padding keeps it comfortably tappable without doing that. */
+.dx-sheet{display:inline;font-weight:600;color:var(--brand,#4A3480);padding:6px 0;text-decoration:underline;text-underline-offset:3px}
+html[data-theme="dark"] .dx-sheet{color:var(--brand,#B9A6EC)}
 /* 24 Dec 2026 (owner): organ icons on quiz pages and quiz cards (_scripts/quiz_icons.py). */
 .qk-hero{display:block;width:56px;height:56px;margin:0 0 4px}
 /* the icon sits above the title: a row would put the blurb and the question count

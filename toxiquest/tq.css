@@ -101,5 +101,4 @@ html[data-theme="dark"] #tq .clues .k{color:#16121F}
 .tq-ans{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .tq-tick{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
   border-radius:999px;background:#1F7A4D;color:#fff;font-size:17px;line-height:1;font-weight:700;flex:0 0 auto}
-.tq-src{margin:6px 0 0;font-size:13.5px}
-.tq-src a{color:var(--brand);font-weight:600}
+.tq-src{font-size:inherit}

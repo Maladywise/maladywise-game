@@ -173,11 +173,22 @@
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
-  function sheetLink() {
+  // 25 Dec 2026 (owner): one link, inside the pearl box, not two below it.
+  // There were two sources. The generated map keys on the answer itself; a handful of cases
+  // also carry an older hand-typed "fact" field. Of the nine cases setting both, five
+  // disagreed, and every time the map was the more specific page: holiday heart rather than
+  // atrial fibrillation, cauda equina rather than sciatica, Irukandji rather than marine
+  // stings. So the map leads and the case field is only a fallback.
+  function sheetHref() {
     if (NORMIE) return "";
-    var map = window.MW_SHEET || {}, href = C && C.answer ? map[C.answer] : null;
+    var map = window.MW_SHEET || {}, href = (C && C.answer ? map[C.answer] : null) || (C && C.fact) || "";
+    return /^\/[a-z0-9\/-]+\/$/.test(href) ? href : "";
+  }
+
+  function sheetLink() {
+    var href = sheetHref();
     if (!href) return "";
-    return '<a class="dx-sheet" href="' + href + '">Read the fact sheet on ' +
+    return ' <a class="dx-sheet" href="' + href + '">Read the fact sheet on ' +
       esc(String(C.answer).replace(/\s*\([^)]*\)/, "").toLowerCase()) + " \u203a</a>";
   }
 
@@ -209,12 +220,10 @@
     r.hidden = false;
     r.innerHTML = '<span class="verdict ' + (st.win ? "win" : "lose") + '">' + (st.win ? "Solved on clue " + st.revealed + " of 6" : "Out of clues") + "</span>" +
       "<h2>" + esc(C.answer) + "</h2>" +
-      (!NORMIE || C.pearl ? '<p class="pearl"><b>' + (NORMIE ? "Fun fact:" : "Pearl:") + '</b> ' + esc(C.pearl) + "</p>" : "") +
+      (!NORMIE || C.pearl ? '<p class="pearl"><b>' + (NORMIE ? "Fun fact:" : "Pearl:") + '</b> ' + esc(C.pearl) + sheetLink() + "</p>" : "") +
       // 24 Dec 2026 (owner): a solved case named the diagnosis and stopped there. Where this site
       // already explains it, offer the fact sheet. The map is built by _scripts/answer_links.py
       // from the answers themselves, so no case file carries a hand-typed link to go stale.
-      sheetLink() +
-      (!NORMIE && /^\/[a-z0-9\/-]+\/$/.test(C.fact || "") ? '<div class="share"><a class="btn ghost" style="text-decoration:none" href="' + esc(C.fact) + '">Read the fact sheet ›</a></div>' : "") +
       '<div class="dist" aria-label="Your solve history">' + dist + "</div>" +
       '<pre class="sharetext" id="dxw-sharetext">' + esc(share) + "</pre>" +
       '<div class="share"><button class="btn" type="button" id="dxw-copy">Copy result</button></div>';
