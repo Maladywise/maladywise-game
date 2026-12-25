@@ -14,6 +14,7 @@ def kind(u):
     if u.startswith("/compare/"): return "Compare"
     if u.startswith("/deep-dives/"): return "Deep dive"
     if u.startswith("/glp-1/"): return "GLP-1 guide"
+    if u.startswith("/criteria/"): return "Criteria"
     if u.startswith("/anatomy-quiz/"): return "Quiz"
     if u in ("/research/", "/medicine-recalls/"): return "Guide"
     return "Fact sheet"
@@ -25,8 +26,29 @@ def label(u):
     m = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S) or re.search(r"<title>(.*?)(?: \| Malady Wise)?</title>", s)
     return re.sub(r"<[^>]+>", "", m.group(1)).strip() if m else None
 
+# A condition page and its printable criteria page belong together: someone reading about
+# fibromyalgia is exactly who wants the criteria to print. Pairing them here rather than in
+# also-read.json means a new criteria page is wired up the moment it exists.
+CRIT_SLUG = {"heds": "ehlers-danlos-syndrome", "polymyalgia-rheumatica": "polymyalgia",
+             "sjogrens": "sjogrens-syndrome"}
+
+def crit_pairs():
+    out = {}
+    d = os.path.join(ROOT, "criteria")
+    if not os.path.isdir(d): return out
+    for slug in sorted(os.listdir(d)):
+        if not os.path.isdir(os.path.join(d, slug)): continue
+        page = CRIT_SLUG.get(slug, slug)
+        if os.path.exists(os.path.join(ROOT, page, "index.html")):
+            out["/%s/" % page] = "/criteria/%s/" % slug
+    return out
+
+
 def run(quiet=False):
     cfg = json.load(open(os.path.join(ROOT, "data", "also-read.json"), encoding="utf-8"))["links"]
+    for page, crit in crit_pairs().items():
+        t = cfg.setdefault(page, [])
+        if crit not in t: t.insert(0, crit)
     n = 0
     for page, targets in cfg.items():
         p = os.path.join(ROOT, page.strip("/"), "index.html")
