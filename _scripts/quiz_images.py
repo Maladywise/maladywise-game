@@ -46,6 +46,72 @@ def route(p):
     return None
 
 
+# Glimpsis rounds are clinical signs, so they route on the answer rather than the modality.
+# A sign can legitimately serve more than one quiz - shingles belongs in both the infectious
+# diseases round and its own - so every matching quiz gets a copy.
+SIGNS = {
+    "infectious-diseases-quiz":
+        r"measles|koplik|chickenpox|varicella|shingles|herpes zoster|scabies|syphilis|anthrax"
+        r"|smallpox|diphtheria|leprosy|impetigo|mpox|erysipelas|tularaem|slapped cheek"
+        r"|fifth disease|cold sore|herpes labialis|conjunctivitis|head lice|endocarditis"
+        r"|candidiasis|thrush|leukoplakia|tinea|ringworm|erythema migrans",
+    "tropical-medicine-quiz":
+        r"leishmania|rocky mountain|filariasis|onchocerciasis|chromoblastomycosis|mycetoma"
+        r"|pinta|yaws|leprosy|orf|favus|tularaem|anthrax|kwashiorkor",
+    "shingles-quiz": r"shingles|herpes zoster|chickenpox|varicella",
+    "psoriasis-quiz": r"psoriasis",
+    "eczema-quiz": r"eczema|contact dermatitis",
+    "sarcoidosis-quiz": r"erythema nodosum",
+    "wilson-disease-quiz": r"kayser",
+    "anaemia-quiz": r"koilonychia|perifollicular|scurvy",
+    "vitamin-d-quiz": r"rickets",
+    "hyperthyroidism-quiz": r"goitre",
+    "hypothyroidism-quiz": r"goitre",
+    "copd-quiz": r"clubbing",
+    "heart-failure-quiz": r"pitting oedema",
+}
+
+
+def collect_signs():
+    """Past Glimpsis rounds, routed by what the sign is."""
+    today = datetime.date.today().isoformat()
+    by_quiz = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "glimpsis", "puzzles", "*.json"))):
+        for p in json.load(io.open(f, encoding="utf-8")):
+            d = p.get("date", "")
+            if not d or d > today:
+                continue
+            img = p.get("img") or {}
+            if not img.get("url") or not p.get("answer"):
+                continue
+            wrong = [w for w in (p.get("wrong") or []) if w != p["answer"]][:3]
+            if len(wrong) < 2:
+                continue
+            blob = (p["answer"] + " " + p.get("title", "") + " " + img.get("alt", "")).lower()
+            for quiz, pat in SIGNS.items():
+                if not re.search(pat, blob):
+                    continue
+                by_quiz.setdefault(quiz, []).append({
+                    "q": p.get("question") or "What does this image show?",
+                    "ctx": p.get("context", ""),
+                    "a": p["answer"],
+                    "w": wrong,
+                    "e": (p.get("teaching") or p.get("pearl") or
+                          "From the Glimpsis round of %s." % d),
+                    "lv": level_of(p),
+                    "img": {
+                        "url": "/glimpsis/" + img["url"].lstrip("/"),
+                        "alt": img.get("alt", ""),
+                        "author": img.get("author", ""),
+                        "source": img.get("source", ""),
+                        "licence": img.get("licence", ""),
+                        "licence_url": img.get("licence_url", ""),
+                        "page": img.get("page", ""),
+                    },
+                })
+    return by_quiz
+
+
 def collect():
     today = datetime.date.today().isoformat()
     by_quiz = {}
@@ -122,7 +188,11 @@ def wire(quiz, qid):
 
 def run(quiet=False):
     total = 0
-    for quiz, items in sorted(collect().items()):
+    merged = {}
+    for src in (collect(), collect_signs()):
+        for quiz, items in src.items():
+            merged.setdefault(quiz, []).extend(items)
+    for quiz, items in sorted(merged.items()):
         qid = quiz[:-5]
         added, size = merge(quiz, items)
         wired = wire(quiz, qid)
