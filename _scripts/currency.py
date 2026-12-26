@@ -34,6 +34,18 @@ STORE = os.path.join(ROOT, 'data', 'currency.json')
 # Months between checks, by tier.
 INTERVAL = {1: 6, 2: 12, 3: 24}
 
+# A 'triaged' page was machine-screened, not read: the script searched it for
+# funding claims, vaccine schedules, screening intervals, numeric thresholds
+# and 'no longer / now recommended' wording, and either found none or found
+# some and had them read. That is weaker than a real check, so it buys less
+# time than one, whatever the tier.
+TRIAGED_INTERVAL = 6
+
+# ok      = a person read the page against current guidance and it was right.
+# changed = the same, and something had moved, so the page was corrected.
+# triaged = machine-screened only. See TRIAGED_INTERVAL.
+RESULTS = ('ok', 'changed', 'triaged')
+
 # Tier 1: common, and the guidance genuinely moves.
 TIER1 = {
     'asthma', 'copd', 'heart-attack', 'atrial-fibrillation', 'stroke', 'sepsis',
@@ -114,6 +126,12 @@ def save(d):
         json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True))
 
 
+def interval(slug, rec):
+    if rec.get('result') == 'triaged':
+        return min(TRIAGED_INTERVAL, INTERVAL[tier(slug)])
+    return INTERVAL[tier(slug)]
+
+
 def months_since(iso, today):
     if not iso:
         return 999
@@ -127,7 +145,7 @@ def pick(n, today):
     for slug in clinical_pages():
         rec = d.get(slug, {})
         t = tier(slug)
-        due = months_since(rec.get('checked'), today) - INTERVAL[t]
+        due = months_since(rec.get('checked'), today) - interval(slug, rec)
         rows.append((due, t, slug, rec.get('checked'), rec.get('result')))
     # most overdue first; within that, highest-churn tier first
     rows.sort(key=lambda r: (-r[0], r[1], r[2]))
@@ -139,12 +157,17 @@ def main():
     ap.add_argument('--pick', type=int, metavar='N')
     ap.add_argument('--record', nargs='+', metavar='ARG')
     ap.add_argument('--status', action='store_true')
+    ap.add_argument('--unread', type=int, nargs='?', const=10, metavar='N',
+                    help='pages never properly read, triaged ones included, '
+                         'highest-churn tier first')
     a = ap.parse_args()
     today = dt.date.today()
 
     if a.record:
         slug = a.record[0]
         result = a.record[1] if len(a.record) > 1 else 'ok'
+        if result not in RESULTS:
+            raise SystemExit('result must be one of: %s' % ', '.join(RESULTS))
         note = ' '.join(a.record[2:]) if len(a.record) > 2 else ''
         d = load()
         d[slug] = {'checked': today.isoformat(), 'result': result, 'note': note,
@@ -158,15 +181,33 @@ def main():
         pages = clinical_pages()
         never = [p for p in pages if p not in d]
         changed = [k for k, v in d.items() if v.get('result') == 'changed']
-        print('clinical pages: %d | checked at least once: %d | never: %d'
-              % (len(pages), len(pages) - len(never), len(never)))
+        triaged = [p for p in pages if d.get(p, {}).get('result') == 'triaged']
+        read = len(pages) - len(never) - len(triaged)
+        print('clinical pages: %d | read: %d | triaged only: %d | never: %d'
+              % (len(pages), read, len(triaged), len(never)))
         print('tier 1: %d, tier 2: %d, tier 3: %d'
               % (sum(1 for p in pages if tier(p) == 1),
                  sum(1 for p in pages if tier(p) == 2),
                  sum(1 for p in pages if tier(p) == 3)))
         print('found out of date at some point: %d' % len(changed))
+        if triaged:
+            print('triaged pages are machine-screened, not read: they come '
+                  'back round after %d months' % TRIAGED_INTERVAL)
         due = pick(9999, today)
         print('due now: %d' % len(due))
+        return
+
+    if a.unread is not None:
+        d = load()
+        rows = [(tier(p), p, d.get(p, {}).get('result'))
+                for p in clinical_pages()
+                if d.get(p, {}).get('result') in (None, 'triaged')]
+        rows.sort()
+        print('%d of %d clinical pages have never been read against current '
+              'guidance.\n' % (len(rows), len(clinical_pages())))
+        for t, slug, result in rows[:a.unread]:
+            print('  %-34s tier %d  %-14s look at: %s'
+                  % (slug, t, result or 'never checked', source_hint(slug)))
         return
 
     n = a.pick or 8
@@ -176,8 +217,9 @@ def main():
         return
     print('%d pages due for a guideline currency check:\n' % len(rows))
     for due, t, slug, checked, result in rows:
-        print('  %-34s tier %d  last checked: %-10s  look at: %s'
-              % (slug, t, checked or 'never', source_hint(slug)))
+        print('  %-34s tier %d  last: %-10s %-9s look at: %s'
+              % (slug, t, checked or 'never',
+                 '(triaged)' if result == 'triaged' else '', source_hint(slug)))
 
 
 if __name__ == '__main__':

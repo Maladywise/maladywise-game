@@ -1,4 +1,106 @@
 {
+ "achilles-tendon-rupture": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "acromegaly": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "acute-angle-closure-glaucoma": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "acute-cholecystitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "acute-mesenteric-ischaemia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "acute-pancreatitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: threshold. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "acute-rheumatic-fever": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "addisons-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "adpkd": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "alpha-1-antitrypsin-deficiency": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "alport-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening,changed,guideline. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "ankylosing-spondylitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "anogenital-warts": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "anticholinergic-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "aortic-dissection": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "apathetic-hyperthyroidism": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "arsenic": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
  "asthma": {
   "checked": "2026-12-26",
   "note": "Australian Asthma Handbook current",
@@ -11,11 +113,125 @@
   "result": "ok",
   "tier": 1
  },
+ "autoimmune-polyendocrine-syndrome-type-1": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "autonomic-dysreflexia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "bedwetting": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "benign-acute-childhood-myositis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "biotin": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "bipolar-disorder-mania": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed,guideline. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "bird-flu": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "blue-rubber-bleb-naevus-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "brucellosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "bunions": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "buruli-ulcer": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "carbon-monoxide-poisoning": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "cardiac-glycoside-poisoning": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "carotid-artery-dissection": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "cat-scratch-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "cauda-equina-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
  "cellulitis": {
   "checked": "2026-12-26",
   "note": "Flucloxacillin/cefalexin still first-line for non-purulent cellulitis; PATCH I prophylaxis figures unchanged.",
   "result": "ok",
   "tier": 1
+ },
+ "chagas-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "chikungunya": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "cholera": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
  },
  "cholesterol": {
   "checked": "2026-12-26",
@@ -29,11 +245,53 @@
   "result": "ok",
   "tier": 1
  },
+ "chronic-rhinosinusitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "ciguatera-poisoning": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "coarctation-of-the-aorta": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "cobalt": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
  "coeliac-disease": {
   "checked": "2026-12-26",
   "note": "Testing order (tTG-IgA with total IgA, then biopsy in adults), gluten challenge and HLA rule-out all current per Coeliac Australia.",
   "result": "ok",
   "tier": 1
+ },
+ "common-cold": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "concussion": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "congenital-ptosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
  },
  "copd": {
   "checked": "2026-12-26",
@@ -41,11 +299,71 @@
   "result": "ok",
   "tier": 1
  },
+ "copper": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "corneal-abrasion": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
  "covid": {
   "checked": "2026-12-26",
   "note": "ATAGI advice changed when COVID vaccines joined the NIP on 1 Oct 2026: 75+ now two funded doses a year ~6 months apart; 65-74 one a year with a second only to consider if medical risk condition or immunocompromise; under 65 without risk factors no longer routinely recommended and not funded; First Nations 50-74 with risk conditions added; pregnancy from 20 weeks. Page and FAQ rewritten.",
   "result": "changed",
   "tier": 1
+ },
+ "cpvt": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "crohns-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "crps": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "cte": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "cteph": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "cushings-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "cyanide-poisoning": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "deep-vein-thrombosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
  },
  "dementia": {
   "checked": "2026-12-26",
@@ -53,11 +371,29 @@
   "result": "changed",
   "tier": 1
  },
+ "dengue-fever": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "dental-abscess": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
  "diabetic-foot-infection": {
   "checked": "2026-12-26",
   "note": "Probe-to-bone, delayed X-ray changes and MRI as the settling test all current per IWGDF.",
   "result": "ok",
   "tier": 1
+ },
+ "diabetic-foot-osteomyelitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
  },
  "diabetic-ketoacidosis": {
   "checked": "2026-12-26",
@@ -65,17 +401,209 @@
   "result": "ok",
   "tier": 1
  },
+ "distal-renal-tubular-acidosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "ear-barotrauma": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "ectopic-pregnancy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "eosinophilic-oesophagitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,screening,guideline. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "epiglottitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
  "epilepsy": {
   "checked": "2026-12-26",
   "note": "ILAE definition, 5-minute status threshold and valproate-in-pregnancy advice all current; levetiracetam/lamotrigine still usual first choices.",
   "result": "ok",
   "tier": 1
  },
+ "ergotism": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "erythema-ab-igne": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "exertional-heat-stroke": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "fabry-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "falciparum-malaria": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "familial-mediterranean-fever": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "fat-embolism-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "fibroids": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "folate": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "foreign-accent-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "frontotemporal-dementia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "functional-dyspepsia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "giant-cell-arteritis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "granulomatosis-with-polyangiitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "graves-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "guillain-barre-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "guinea-worm": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "h-pylori": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "haemochromatosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: threshold. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "haemolytic-uraemic-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "haemophilia-b": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
  "heart-attack": {
   "checked": "2026-12-26",
   "note": "2025 NHF/CSANZ: ACOMI adopted; page rewritten 26 Dec 2026",
   "result": "changed",
   "tier": 1
+ },
+ "hepatitis-a": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "hereditary-angioedema": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "hereditary-gelsolin-amyloidosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "hip-dysplasia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "holiday-heart-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "hypertrophic-cardiomyopathy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
  },
  "hypothyroidism": {
   "checked": "2026-12-26",
@@ -89,6 +617,12 @@
   "result": "ok",
   "tier": 1
  },
+ "inflammatory-bowel-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
  "influenza": {
   "checked": "2026-12-26",
   "note": "NIP funding groups and the 48-hour oseltamivir window unchanged.",
@@ -101,11 +635,341 @@
   "result": "ok",
   "tier": 1
  },
+ "irukandji-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "japanese-encephalitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "juvenile-myoclonic-epilepsy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "kawasaki-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "keratoconus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "keratosis-pilaris": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "kikuchi-fujimoto-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "klinefelter-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "lactose-intolerance": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "legionnaires-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "leprosy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "leptospirosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "lipoedema": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "lithium-toxicity": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: threshold. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "local-anaesthetic-toxicity": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
  "long-covid": {
   "checked": "2026-12-26",
   "note": "Pacing in, blanket graded exercise out; PEM recognised; no specific medicine. Matches current Australian and NICE positions.",
   "result": "ok",
   "tier": 1
+ },
+ "long-qt-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "low-testosterone": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "lupus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "lymphoma": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "malignant-hyperthermia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "mallory-weiss-tear": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "manganese": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "mastocytosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: threshold. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "mcardle-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "measles": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "melioidosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "meningococcal": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "mercury": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "mould": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "multiple-sclerosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "mumps": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "murray-valley-encephalitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "myasthenia-gravis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "necrobiosis-lipoidica": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "niacin": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "nipah-virus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "normal-pressure-hydrocephalus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "norovirus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "oral-thrush-babies": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "organophosphate-poisoning": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "otitis-externa": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "otosclerosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "ovarian-cysts": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "overactive-bladder": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "overflow-incontinence": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "pancreatic-cancer": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "pantothenic-acid": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "paracetamol-overdose": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "patent-ductus-arteriosus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "peritonsillar-abscess": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "phaeochromocytoma": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "pharmacogenomics": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "podoconiosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "post-streptococcal-glomerulonephritis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "pre-eclampsia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
  },
  "prediabetes": {
   "checked": "2026-12-26",
@@ -113,17 +977,137 @@
   "result": "ok",
   "tier": 1
  },
+ "primary-aldosteronism": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "primary-biliary-cholangitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "primary-ciliary-dyskinesia": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "primary-hyperparathyroidism": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "progressive-supranuclear-palsy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
  "prostate-cancer": {
   "checked": "2026-12-26",
   "note": "Australia's prostate cancer early-detection guidelines overhauled 2026 (NHMRC-approved May, published Aug; RACGP-endorsed), first in a decade: GPs proactively offer 2-yearly PSA at 50-69 after shared decision-making, from 45 if higher risk (was 40-45), action level 3.0 repeated at 1-3 months, age-banded thresholds, routine DRE out of the primary care pathway, mpMRI before biopsy, ERSPC 13% mortality reduction. Fact sheet rewritten; deep dive was already current.",
   "result": "changed",
   "tier": 1
  },
+ "psittacosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "pulmonary-alveolar-proteinosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "pulmonary-embolism": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: threshold,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "pulmonary-fibrosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "radiation-pneumonitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "rheumatic-mitral-stenosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
  "rheumatoid-arthritis": {
   "checked": "2026-12-26",
   "note": "Weekly methotrexate first-line, treat-to-target remission, TB/hepatitis screening before biologics or JAK inhibitors - current.",
   "result": "ok",
   "tier": 1
+ },
+ "riboflavin": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "ross-river-virus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "sarcoidosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening,guideline. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "scarlet-fever": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "schistosomiasis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "scleroderma": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "scombroid": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "scurvy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "secondary-syphilis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
  },
  "sepsis": {
   "checked": "2026-12-26",
@@ -137,16 +1121,274 @@
   "result": "ok",
   "tier": 1
  },
+ "serotonin-toxicity": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "sibo": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "sinusitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "sjogrens-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "snake-bite": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "splenic-rupture": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "spondylolysis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "spontaneous-coronary-artery-dissection": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "spontaneous-pneumothorax": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "stiff-person-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "stimulant-toxicity": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "strabismus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "stress-incontinence": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
  "stroke": {
   "checked": "2026-12-26",
   "note": "Stroke Foundation living guidelines: thrombolysis to 4.5 h, thrombectomy to 24 h in selected large-vessel occlusion, same-day TIA assessment, stroke unit care.",
   "result": "ok",
   "tier": 1
  },
+ "strongyloidiasis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "subarachnoid-haemorrhage": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "takayasu-arteritis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "takotsubo-cardiomyopathy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "temporal-lobe-epilepsy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "tetanus": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "thallium": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "thiamine": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "thyroid-cancer": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "toxic-alcohol-poisoning": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "toxic-shock-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "trench-fever": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "trench-foot": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "tuberculosis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "twin-to-twin-transfusion-syndrome": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
  "type-2-diabetes": {
   "checked": "2026-12-26",
   "note": "Diagnostic thresholds, metformin first-line, early SGLT2i/GLP-1 for cardiorenal indications and DiRECT remission data all current.",
   "result": "ok",
   "tier": 1
+ },
+ "typhoid": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "ulcerative-colitis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: funding,vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "varicocele": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "varicose-veins": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "vasovagal-syncope": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "viral-myocarditis": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "vitamin-c": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "vitamin-e": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "von-willebrand-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening,guideline. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "wernicke-encephalopathy": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "whipples-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "whooping-cough": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "wilson-disease": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: screening,changed. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 3
+ },
+ "xanthelasma": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read. Screen found no funding or PBS claim, vaccine schedule, screening interval, numeric threshold or 'no longer / now recommended' wording, so nothing on it is pinned to guidance that moves. Not a substitute for reading it.",
+  "result": "triaged",
+  "tier": 2
+ },
+ "yellow-fever": {
+  "checked": "2026-12-26",
+  "note": "Machine-screened 26 Dec 2026, not read in full. Screen flagged: vaccine,screening. Those specific claims were read against current Australian guidance and were accurate. The rest of the page was not reviewed.",
+  "result": "triaged",
+  "tier": 2
  }
 }
