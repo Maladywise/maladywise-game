@@ -1,7 +1,7 @@
 {
 "1080": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/agricultural-poisons/"
 },
 "Aconite": {
 "k": "sheet",
@@ -60,8 +60,8 @@
 "u": "/marine-stings/"
 },
 "Boric acid": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/home-remedy-poisoning/"
 },
 "Box jellyfish": {
 "k": "sheet",
@@ -104,8 +104,8 @@
 "u": "/toxic-alcohol-poisoning/"
 },
 "Cheese and salami board": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/food-and-medicine-interactions/"
 },
 "Chloramine gas": {
 "k": "sheet",
@@ -132,8 +132,8 @@
 "u": "/medicines/colchicine/"
 },
 "Colloidal silver": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/home-remedy-poisoning/"
 },
 "Comfrey tea": {
 "k": "sheet",
@@ -152,8 +152,8 @@
 "u": "/ciguatera-poisoning/"
 },
 "Curing salt": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/food-and-medicine-interactions/"
 },
 "Cycad seeds": {
 "k": "sheet",
@@ -208,8 +208,8 @@
 "u": "/medicines/magnesium/"
 },
 "Eucalyptus oil": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/home-remedy-poisoning/"
 },
 "Exhaust fumes": {
 "k": "sheet",
@@ -252,8 +252,8 @@
 "u": "/medicine-overdose/"
 },
 "Grapefruit juice": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/food-and-medicine-interactions/"
 },
 "Green potatoes": {
 "k": "sheet",
@@ -460,8 +460,8 @@
 "u": "/seafood-toxins/"
 },
 "Paraquat": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/agricultural-poisons/"
 },
 "Permethrin": {
 "k": "sheet",
@@ -476,8 +476,8 @@
 "u": "/toxic-gas-exposure/"
 },
 "Platypus spur": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/bites-and-stings/"
 },
 "Polar bear liver": {
 "k": "sheet",
@@ -516,8 +516,8 @@
 "u": "/plant-poisoning/"
 },
 "Red scorpion": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/bites-and-stings/"
 },
 "Red-bellied black": {
 "k": "sheet",
@@ -584,8 +584,8 @@
 "u": "/medicines/antiplatelets/"
 },
 "Star fruit juice": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/food-and-medicine-interactions/"
 },
 "Stingray": {
 "k": "sheet",

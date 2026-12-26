@@ -37,6 +37,17 @@ SPECIFIC = {}
 OURS = {
     # 26 Dec 2026: the last answers that were falling through to a generic library link.
     # Four new cluster sheets, plus aliases where an existing page already covers it.
+    "1080": "/agricultural-poisons/",
+    "Paraquat": "/agricultural-poisons/",
+    "Grapefruit juice": "/food-and-medicine-interactions/",
+    "Star fruit juice": "/food-and-medicine-interactions/",
+    "Cheese and salami board": "/food-and-medicine-interactions/",
+    "Curing salt": "/food-and-medicine-interactions/",
+    "Boric acid": "/home-remedy-poisoning/",
+    "Colloidal silver": "/home-remedy-poisoning/",
+    "Eucalyptus oil": "/home-remedy-poisoning/",
+    "Platypus spur": "/bites-and-stings/",
+    "Red scorpion": "/bites-and-stings/",
     "Fermented seal": "/botulism/",
     "Honey": "/botulism/",
     "Paralytic shellfish poisoning": "/seafood-toxins/",
