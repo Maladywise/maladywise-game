@@ -90,6 +90,16 @@
   // ---------- helpers ----------
   function esc(x) { return String(x == null ? "" : x).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function pick(list, r) { return list[Math.floor((r || Math.random)() * list.length)]; }
+  // Option order. The correct diagnosis sat first in 116 of 167 cases and the
+  // right safety-net second in 117, because options rendered in data order.
+  // Always picking the first diagnosis scored 69% without reading anything.
+  // Seeded on the day and the case, so the order holds while you decide and
+  // changes tomorrow. Render in this order but keep passing each option's
+  // ORIGINAL index, so scoring and stored answers are untouched.
+  function ordOf(cid, kind, n) {
+    var a = []; for (var i = 0; i < n; i++) a.push(i);
+    return shuffle(a, rng(TODAY + "|" + cid + "|" + kind));
+  }
   function byId(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
   function room(id) { return byId(ROOMS, id) || { name: id, sub: "" }; }
   function clamp(n) { return Math.max(0, Math.min(100, Math.round(n))); }
@@ -403,7 +413,7 @@
     var panel =
       dsec("dx", "Diagnosis", cur.dx !== null,
         '<p class="us-plabel">Most likely diagnosis (pick one)</p>' +
-        c.dx.options.map(function (o, k) { return opt("dx", k, o, cur.dx === k); }).join("")) +
+        ordOf(c.id, "dx", c.dx.options.length).map(function (k) { return opt("dx", k, c.dx.options[k], cur.dx === k); }).join("")) +
       dsec("plan", "Plan", cur.plan.length > 0,
         '<p class="us-plabel">Pick all that apply</p>' +
         c.plan.options.map(function (o, k) {
@@ -412,7 +422,7 @@
         }).join("")) +
       dsec("safety", "Safety-net", cur.safety !== null,
         '<p class="us-plabel">What you tell them to watch for (pick one)</p>' +
-        c.safety.options.map(function (o, k) { return opt("safety", k, o, cur.safety === k); }).join("")) +
+        ordOf(c.id, "safety", c.safety.options.length).map(function (k) { return opt("safety", k, c.safety.options[k], cur.safety === k); }).join("")) +
       dsec("bill", "Billing", cur.bill !== null, billBody);
 
     var ready = cur.dx !== null && cur.plan.length && cur.safety !== null && cur.bill !== null;
