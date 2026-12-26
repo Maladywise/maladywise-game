@@ -4,11 +4,7 @@
   "number": 6,
   "difficulty": "",
   "ids": [
-   "ohca-survival-au",
-   "statin-nnt",
-   "kidney-filter",
-   "zero-dose",
-   "ctg-gap-women"
+   "measles-mcv2"
   ]
  },
  {
@@ -16,11 +12,7 @@
   "number": 7,
   "difficulty": "",
   "ids": [
-   "ctg-gap-men",
-   "ohca-utstein",
-   "kidney-output",
-   "statin-nnh-diabetes",
-   "zero-dose"
+   "ctg-gap-men"
   ]
  },
  {
@@ -28,11 +20,7 @@
   "number": 8,
   "difficulty": "",
   "ids": [
-   "statin-nnt",
-   "ctg-remote",
-   "ohca-utstein",
-   "kidney-filter",
-   "zero-dose"
+   "ddimer-falsealarm"
   ]
  },
  {
@@ -40,11 +28,7 @@
   "number": 9,
   "difficulty": "",
   "ids": [
-   "fine-vf",
-   "endo-delay",
-   "zero-dose",
-   "quit-40",
-   "kidney-filter"
+   "ohca-survival-au"
   ]
  },
  {
@@ -52,11 +36,7 @@
   "number": 10,
   "difficulty": "",
   "ids": [
-   "kidney-output",
-   "fine-vf",
-   "ctg-remote",
-   "statin-nnh-diabetes",
-   "measles-mcv2"
+   "quit-40"
   ]
  },
  {
@@ -64,11 +44,7 @@
   "number": 11,
   "difficulty": "",
   "ids": [
-   "zero-dose",
-   "quit-40",
-   "kidney-output",
-   "ctg-gap-men",
-   "bystander-cpr"
+   "slr-falsealarm"
   ]
  },
  {
@@ -76,11 +52,7 @@
   "number": 12,
   "difficulty": "",
   "ids": [
-   "kidney-output",
-   "statin-nnh-diabetes",
-   "zero-dose",
-   "ohca-survival-au",
-   "ctg-gap-women"
+   "ctg-remote"
   ]
  },
  {
@@ -88,11 +60,7 @@
   "number": 13,
   "difficulty": "",
   "ids": [
-   "kidney-output",
-   "fine-vf",
-   "ctg-gap-women",
-   "measles-mcv2",
-   "statin-nnt"
+   "fine-vf"
   ]
  },
  {
@@ -100,11 +68,7 @@
   "number": 14,
   "difficulty": "",
   "ids": [
-   "kidney-filter",
-   "statin-nnt",
-   "zero-dose",
-   "ctg-remote",
-   "ohca-utstein"
+   "brudz-catch"
   ]
  },
  {
@@ -112,11 +76,7 @@
   "number": 15,
   "difficulty": "",
   "ids": [
-   "measles-mcv2",
-   "kidney-output",
-   "ohca-survival-au",
-   "statin-nnt",
-   "endo-delay"
+   "zero-dose"
   ]
  },
  {
@@ -124,11 +84,7 @@
   "number": 16,
   "difficulty": "",
   "ids": [
-   "kidney-filter",
-   "statin-nnh-diabetes",
-   "ctg-gap-men",
-   "fine-vf",
-   "zero-dose"
+   "kidney-filter"
   ]
  },
  {
@@ -136,11 +92,7 @@
   "number": 17,
   "difficulty": "",
   "ids": [
-   "bystander-cpr",
-   "kidney-output",
-   "quit-40",
-   "ctg-gap-women",
-   "zero-dose"
+   "statin-nnt"
   ]
  },
  {
@@ -148,11 +100,7 @@
   "number": 18,
   "difficulty": "",
   "ids": [
-   "kidney-filter",
-   "zero-dose",
-   "statin-nnh-diabetes",
-   "ohca-survival-au",
-   "ctg-remote"
+   "cspine-falsealarm"
   ]
  },
  {
@@ -160,11 +108,7 @@
   "number": 19,
   "difficulty": "",
   "ids": [
-   "statin-nnh-diabetes",
-   "kidney-output",
-   "ohca-utstein",
-   "ctg-gap-men",
-   "measles-mcv2"
+   "ctg-gap-women"
   ]
  },
  {
@@ -172,11 +116,7 @@
   "number": 20,
   "difficulty": "",
   "ids": [
-   "endo-delay",
-   "statin-nnh-diabetes",
-   "fine-vf",
-   "kidney-output",
-   "zero-dose"
+   "bystander-cpr"
   ]
  },
  {
@@ -184,11 +124,7 @@
   "number": 21,
   "difficulty": "",
   "ids": [
-   "kidney-output",
-   "measles-mcv2",
-   "statin-nnt",
-   "ctg-gap-women",
-   "fine-vf"
+   "s3-catch"
   ]
  },
  {
@@ -196,11 +132,7 @@
   "number": 22,
   "difficulty": "",
   "ids": [
-   "quit-40",
-   "ctg-gap-women",
-   "fine-vf",
-   "zero-dose",
-   "kidney-filter"
+   "endo-delay"
   ]
  },
  {
@@ -208,11 +140,7 @@
   "number": 23,
   "difficulty": "",
   "ids": [
-   "kidney-filter",
-   "bystander-cpr",
-   "statin-nnh-diabetes",
-   "measles-mcv2",
-   "endo-delay"
+   "ohca-utstein"
   ]
  },
  {
@@ -220,11 +148,7 @@
   "number": 24,
   "difficulty": "",
   "ids": [
-   "ctg-remote",
-   "kidney-filter",
-   "ohca-survival-au",
-   "statin-nnt",
-   "zero-dose"
+   "statin-nnh-diabetes"
   ]
  },
  {
@@ -232,11 +156,7 @@
   "number": 25,
   "difficulty": "",
   "ids": [
-   "zero-dose",
-   "ohca-utstein",
-   "ctg-gap-men",
-   "statin-nnt",
-   "kidney-output"
+   "ottawa-falsealarm"
   ]
  },
  {
@@ -244,11 +164,7 @@
   "number": 26,
   "difficulty": "",
   "ids": [
-   "zero-dose",
-   "ohca-survival-au",
-   "kidney-filter",
-   "ctg-remote",
-   "statin-nnh-diabetes"
+   "measles-mcv2"
   ]
  },
  {
@@ -256,11 +172,7 @@
   "number": 27,
   "difficulty": "",
   "ids": [
-   "ctg-gap-men",
-   "measles-mcv2",
-   "ohca-survival-au",
-   "kidney-output",
-   "statin-nnt"
+   "kidney-output"
   ]
  },
  {
@@ -268,11 +180,7 @@
   "number": 28,
   "difficulty": "",
   "ids": [
-   "quit-40",
-   "kidney-output",
-   "fine-vf",
-   "measles-mcv2",
-   "ctg-gap-women"
+   "psa3-catch"
   ]
  },
  {
@@ -280,11 +188,7 @@
   "number": 29,
   "difficulty": "",
   "ids": [
-   "bystander-cpr",
-   "endo-delay",
-   "kidney-output",
-   "statin-nnh-diabetes",
-   "zero-dose"
+   "ctg-gap-men"
   ]
  },
  {
@@ -292,11 +196,7 @@
   "number": 30,
   "difficulty": "",
   "ids": [
-   "ohca-utstein",
-   "kidney-filter",
-   "endo-delay",
-   "statin-nnt",
-   "zero-dose"
+   "ohca-survival-au"
   ]
  },
  {
@@ -304,11 +204,7 @@
   "number": 31,
   "difficulty": "",
   "ids": [
-   "quit-40",
-   "measles-mcv2",
-   "bystander-cpr",
-   "kidney-filter",
-   "ctg-gap-men"
+   "ottawa-catch"
   ]
  },
  {
@@ -316,11 +212,7 @@
   "number": 32,
   "difficulty": "",
   "ids": [
-   "ctg-remote",
-   "fine-vf",
-   "quit-40",
-   "kidney-filter",
-   "measles-mcv2"
+   "droparm-catch"
   ]
  },
  {
@@ -328,11 +220,7 @@
   "number": 33,
   "difficulty": "",
   "ids": [
-   "kidney-output",
-   "ohca-survival-au",
-   "quit-40",
-   "ctg-gap-men",
-   "measles-mcv2"
+   "ctg-remote"
   ]
  },
  {
@@ -340,10 +228,6 @@
   "number": 34,
   "difficulty": "",
   "ids": [
-   "kidney-output",
-   "ctg-gap-women",
-   "statin-nnt",
-   "measles-mcv2",
    "fine-vf"
   ]
  },
@@ -352,11 +236,7 @@
   "number": 35,
   "difficulty": "",
   "ids": [
-   "statin-nnh-diabetes",
-   "bystander-cpr",
-   "kidney-output",
-   "endo-delay",
-   "zero-dose"
+   "quit-40"
   ]
  },
  {
@@ -364,11 +244,7 @@
   "number": 36,
   "difficulty": "",
   "ids": [
-   "measles-mcv2",
-   "statin-nnt",
-   "ohca-utstein",
-   "kidney-output",
-   "ctg-remote"
+   "psa4-catch"
   ]
  }
 ]

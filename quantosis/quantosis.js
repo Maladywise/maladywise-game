@@ -1,4 +1,4 @@
-/* Quantosis: one slider, one number. Five questions a day.
+/* Quantosis: one slider, one number. One question a day.
    Bank: questions.json {questions: {id: {subject, q, cat, scale, v, lo, hi, says, note, src, checked}}}
    Days: puzzles/YYYY-MM.json [{date, number, difficulty, ids:[...]}]; a missing day is generated from the date.
    SCALES: every question in a scale uses the SAME min/max, whatever its answer, so the bar never hints at it.
@@ -6,8 +6,8 @@
    Because the fade is a fraction of the range, a 0-100 question and a 0-20 one mark the same way. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "1";
-  var N = 5, FADE = 0.35, FADE_EINSTEIN = 0.2;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "2";
+  var N = 1, FADE = 0.35, FADE_EINSTEIN = 0.2;
   var root = document.getElementById("qnt");
   if (!root) return;
 
@@ -91,15 +91,15 @@
     var ans = (S.ans || {})[id];
     var start = sc.min + (sc.max - sc.min) / 2;
     var val = ans ? ans.guess : (S.live != null ? S.live : start);
-    var dots = DAY.ids.map(function (x, k) {
+    var dots = DAY.ids.length < 2 ? "" : DAY.ids.map(function (x, k) {
       var a = (S.ans || {})[x];
       return '<span class="qnt-dot' + (k === i ? " on" : "") + (a ? " did" : "") + '"></span>';
     }).join("");
 
     var body =
-      '<div class="qnt-dots">' + dots + "</div>" +
+      (dots ? '<div class="qnt-dots">' + dots + "</div>" : "") +
       '<div class="qnt-card">' +
-      '  <span class="qnt-cat">' + esc(CATLABEL[q.cat] || q.cat) + " &middot; " + (i + 1) + " of " + DAY.ids.length + "</span>" +
+      '  <span class="qnt-cat">' + esc(CATLABEL[q.cat] || q.cat) + (DAY.ids.length > 1 ? " &middot; " + (i + 1) + " of " + DAY.ids.length : "") + "</span>" +
       '  <h2 class="qnt-subj">' + esc(q.subject) + "</h2>" +
       '  <p class="qnt-q">' + esc(q.q) + "</p>" +
       '  <output class="qnt-val" id="qnt-val">' + fmt(val, sc) + "</output>" +
@@ -122,7 +122,10 @@
               return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + "</a>";
             }).join(" &middot; ") + (q.checked ? ' <span class="qnt-checked">Checked ' + esc(q.checked) + "</span>" : "") + "</p>" +
         "  </div>" +
-        '  <button type="button" class="qnt-btn" id="qnt-next">' + (i + 1 >= DAY.ids.length ? "See your score" : "Next") + "</button>";
+        (DAY.ids.length < 2
+          ? '  <p class="qnt-solo">' + esc(verdict(pts)) + '</p>' +
+            '  <button type="button" class="qnt-btn" id="qnt-share">Share</button>'
+          : '  <button type="button" class="qnt-btn" id="qnt-next">' + (i + 1 >= DAY.ids.length ? "See your score" : "Next") + "</button>");
     }
     body += "</div>";
     root.innerHTML = body;
@@ -143,6 +146,28 @@
     });
     var nx = document.getElementById("qnt-next");
     if (nx) nx.addEventListener("click", function () { S.i = i + 1; S.live = null; save(S); render(); });
+    if (ans && DAY.ids.length < 2) wireShare(ans.score);
+  }
+
+  function verdict(avg) {
+    return avg >= 85 ? "Calibrated. You know what you don't know."
+      : avg >= 60 ? "Decent. The band caught you more than the number did."
+      : avg >= 35 ? "Ballpark, mostly. Which is the point of the exercise."
+      : "The numbers are stranger than they look. That's why we ask.";
+  }
+
+  function wireShare(avg) {
+    var sh = document.getElementById("qnt-share");
+    if (!sh) return;
+    sh.addEventListener("click", function () {
+      var bars = DAY.ids.map(function (id) {
+        var s2 = ((S.ans || {})[id] || {}).score || 0;
+        return s2 === 100 ? "\uD83D\uDFE3" : s2 >= 50 ? "\uD83D\uDFE1" : "\u26AA";
+      }).join("");
+      var txt = "Quantosis " + TODAY + "\n" + bars + " " + avg + "/100\nmaladywise.com/quantosis/";
+      if (navigator.share) navigator.share({ text: txt }).catch(function () {});
+      else if (navigator.clipboard) { navigator.clipboard.writeText(txt); sh.textContent = "Copied"; }
+    });
   }
 
   function done() {
@@ -153,10 +178,7 @@
         '<em>' + fmt(q.v, sc) + "</em></li>";
     }).join("");
     var avg = Math.round(tot / DAY.ids.length);
-    var line = avg >= 85 ? "Calibrated. You know what you don't know."
-      : avg >= 60 ? "Decent. The bands caught you more than the numbers did."
-      : avg >= 35 ? "Ballpark, mostly. Which is the point of the exercise."
-      : "The numbers are stranger than they look. That's why we ask.";
+    var line = verdict(avg);
     root.innerHTML =
       '<div class="qnt-card qnt-end">' +
       '  <span class="qnt-cat">Quantosis &middot; ' + esc(TODAY) + "</span>" +
@@ -166,16 +188,7 @@
       '  <button type="button" class="qnt-btn" id="qnt-share">Share</button>' +
       '  <p class="qnt-foot">Figures are rounded from published sources, linked on every reveal. Studies vary, so treat them as ballpark. General education, not personal medical advice.</p>' +
       "</div>";
-    var sh = document.getElementById("qnt-share");
-    if (sh) sh.addEventListener("click", function () {
-      var bars = DAY.ids.map(function (id) {
-        var s = ((S.ans || {})[id] || {}).score || 0;
-        return s === 100 ? "\uD83D\uDFE3" : s >= 50 ? "\uD83D\uDFE1" : "\u26AA";
-      }).join("");
-      var txt = "Quantosis " + TODAY + "\n" + bars + " " + avg + "/100\nmaladywise.com/quantosis/";
-      if (navigator.share) navigator.share({ text: txt }).catch(function () {});
-      else if (navigator.clipboard) { navigator.clipboard.writeText(txt); sh.textContent = "Copied"; }
-    });
+    wireShare(avg);
   }
 
   fetch(BASE + "questions.json?v=" + BUILD).then(function (r) { return r.json(); }).then(function (d) {

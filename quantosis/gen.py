@@ -1,7 +1,7 @@
 """Write Quantosis monthly puzzle files.
 
-Five questions a day. Spreads categories within a day and keeps a question
-from coming back for as long as the bank allows.
+One question a day. Rotates categories day to day and keeps a question from coming back for as
+long as the bank allows.
 
   python3 quantosis/gen.py 2026-12-27 2027-01-31
 """
@@ -10,7 +10,7 @@ from collections import defaultdict
 from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-N = 5
+N = 1
 
 def load():
     return json.load(io.open(os.path.join(ROOT, 'questions.json'), encoding='utf-8'))['questions']
@@ -25,19 +25,53 @@ def main(a, b):
         by[v['cat']].append(k)
     cats = sorted(by)
     gap = max(1, len(q) // N - 1)          # days before a question may repeat
+    # Category order, weighted by how many questions each holds and spread evenly
+    # (Bresenham style). A flat rotation gave a two-question category the same
+    # number of slots as a seventeen-question one, so the small ones recycled
+    # every few days while most of the bank sat unused.
+    # No category may take more than CAP of the days, however many questions it
+    # holds. Without it, test accuracy (half the bank) landed every second day,
+    # which is the thing the rebuild was meant to stop.
+    CAP = 0.30
+    w = {c: float(len(by[c])) for c in cats}
+    for _ in range(20):                      # capping lowers the total, so repeat until stable
+        total = sum(w.values())
+        over = [c for c in cats if w[c] > CAP * total + 1e-9]
+        if not over:
+            break
+        rest = sum(w[c] for c in cats if c not in over)
+        for c in over:                       # solve w / (w + rest) = CAP
+            w[c] = CAP * rest / (1 - CAP) / len(over)
+    total = sum(w.values())
+    L = max(len(q), 12)
+    cycle, acc = [], {c: 0.0 for c in cats}
+    for _ in range(L):
+        for c in cats:
+            acc[c] += w[c] / total
+        lead = max(cats, key=lambda c: acc[c])
+        cycle.append(lead); acc[lead] -= 1.0
     last, out = {}, defaultdict(list)
     d, end = date.fromisoformat(a), date.fromisoformat(b)
-    n = 1
+    n = idx = 1
     while d <= end:
         iso, r = d.isoformat(), seeded('quantosis|' + d.isoformat())
         day, used = [], set()
-        # one from each category first, rarest category first, so a day is never all one kind
-        for c in sorted(cats, key=lambda c: len(by[c])):
-            pool = [i for i in by[c] if i not in used and (iso_days(last.get(i), d) is None or iso_days(last[i], d) > gap)]
+        # Rotate which category leads, by day, so consecutive days differ. Picking
+        # "rarest category first" every day meant a one-a-day run served the
+        # smallest category forever.
+        lead = cycle[idx % len(cycle)]
+        order = [lead] + [c for c in cats if c != lead]
+        for c in order:
+            if len(day) >= N:
+                break
+            pool = [i for i in by[c] if i not in used
+                    and (iso_days(last.get(i), d) is None or iso_days(last[i], d) > gap)]
             if not pool:
                 pool = [i for i in by[c] if i not in used]
-            if pool and len(day) < N:
-                p = r.choice(sorted(pool)); day.append(p); used.add(p)
+            if pool:
+                # within a category, the one left longest comes first
+                pool.sort(key=lambda i: (last.get(i) or date.min, r.random()))
+                day.append(pool[0]); used.add(pool[0])
         rest = [i for i in sorted(q) if i not in used]
         rest.sort(key=lambda i: (iso_days(last.get(i), d) is not None and iso_days(last[i], d) <= gap, r.random()))
         while len(day) < N and rest:
@@ -46,7 +80,7 @@ def main(a, b):
         for i in day:
             last[i] = d
         out[iso[:7]].append({'date': iso, 'number': n, 'difficulty': '', 'ids': day})
-        n += 1
+        n += 1; idx += 1
         d += timedelta(days=1)
     os.makedirs(os.path.join(ROOT, 'puzzles'), exist_ok=True)
     for m, days in sorted(out.items()):

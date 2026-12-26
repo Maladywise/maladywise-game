@@ -4,11 +4,7 @@
   "number": 1,
   "difficulty": "",
   "ids": [
-   "kidney-output",
-   "ohca-utstein",
-   "statin-nnt",
-   "zero-dose",
-   "ctg-gap-men"
+   "endo-delay"
   ]
  },
  {
@@ -16,11 +12,7 @@
   "number": 2,
   "difficulty": "",
   "ids": [
-   "kidney-filter",
-   "ohca-survival-au",
-   "quit-40",
-   "ctg-remote",
-   "measles-mcv2"
+   "ohca-utstein"
   ]
  },
  {
@@ -28,11 +20,7 @@
   "number": 3,
   "difficulty": "",
   "ids": [
-   "endo-delay",
-   "kidney-output",
-   "zero-dose",
-   "statin-nnh-diabetes",
-   "fine-vf"
+   "statin-nnh-diabetes"
   ]
  },
  {
@@ -40,11 +28,7 @@
   "number": 4,
   "difficulty": "",
   "ids": [
-   "quit-40",
-   "measles-mcv2",
-   "bystander-cpr",
-   "kidney-filter",
-   "ctg-gap-women"
+   "cspine-catch"
   ]
  },
  {
@@ -52,11 +36,7 @@
   "number": 5,
   "difficulty": "",
   "ids": [
-   "ctg-gap-women",
-   "statin-nnt",
-   "zero-dose",
-   "kidney-filter",
-   "bystander-cpr"
+   "kidney-output"
   ]
  }
 ]
