@@ -8,6 +8,18 @@ import glob, html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "quizbank")
 MIN_EXTRA = 3
+
+# A question can match a quiz's keyword and still be about something else: "cervical" catches
+# cervical cancer as readily as the cervical spine, and "inhaled corticosteroid" catches COPD.
+# These patterns disqualify a harvested question for that quiz.
+NOT = {
+    "multiple-sclerosis": r"\becg\b|pr interval|\bqrs\b|sodium|hyponatr",
+    "anat-spine": r"cervical cancer|cervical screen|\bhpv\b|heel.prick|lazarus|blood is made",
+    "anat-bones": r"cushing|anthony nolan|lazarus|where is most blood made",
+    "asthma": r"\bcopd\b|emphysema|\bgold\b|bode index",
+    "phys-lung": r"haggis|cushing|penguin|lazarus|therapeutic hypothermia|burns night",
+    "anat-ear": r"cushing|battle|skull is made|cochlear implant",
+}
 DATED = re.compile(r"\bthis (week|month|morning)\b|\btoday\b|\brecently\b|\bon this date\b|\bin the news\b|\bthis week’s\b|\bsurging\b|\bnow (trending|in the news)\b|\bAnd it’s\b", re.I)  # news-of-the-day questions go stale  # only attach a bank when it adds at least this many questions
 
 # topic keywords per quiz id (regex, case-insensitive, matched on question + answer + explanation)
@@ -42,7 +54,9 @@ KW = {
     "lupus": r"lupus|\bsle\b|butterfly rash|anti.?dsdna",
     "marfan-syndrome": r"marfan|fibrillin",
     "migraine": r"migraine|aura|triptan|headache",
-    "multiple-sclerosis": r"multiple sclerosis|\bms\b(?! word)|demyelinat|optic neuritis",
+    # 26 Dec 2026: \bms\b matched milliseconds, so ECG paper-speed, PR interval and QRS
+    # questions were all being asked in the multiple sclerosis quiz.
+    "multiple-sclerosis": r"multiple sclerosis|demyelinat|optic neuritis",
     "myasthenia-gravis": r"myasthenia|acetylcholine receptor|ptosis",
     "osteoporosis": r"osteoporo|bone density|\bdexa\b|bisphosphonate|denosumab|fragility fracture",
     "pcos": r"\bpcos\b|polycystic ovar",
@@ -265,13 +279,17 @@ def run():
             continue
         own = {norm(x) for x in re.findall(r'<h3 class="qk-p">(.*?)</h3>', s)}
         r = re.compile(r"\b(?:" + kw_rx(rx) + r")", re.I)  # matches must start at a word boundary
-        extra = [q for q in pool if norm(q["q"]) not in own and r.search(q["q"] + " " + q["a"])]  # topic must be in the question or answer
+        no = re.compile(NOT[qid], re.I) if qid in NOT else None
+        def fits(q):
+            blob = q["q"] + " " + q["a"]
+            return r.search(blob) and not (no and no.search(blob))
+        extra = [q for q in pool if norm(q["q"]) not in own and fits(q)]  # topic must be in the question or answer
         seen = own | {norm(q["q"]) for q in extra}
         for q in qpool:  # other quizzes' questions: close cousins share everything; same-family quizzes share on-topic ones
             k = norm(q["q"])
             if q["from"] == qid or k in seen:
                 continue
-            if q["from"] in rel.get(qid, ()) or (family(q["from"]) == family(qid) and r.search(q["q"] + " " + q["a"])):
+            if q["from"] in rel.get(qid, ()) or (family(q["from"]) == family(qid) and fits(q)):
                 extra.append({kk: v for kk, v in q.items() if kk != "from"}); seen.add(k)
         bank_attr = ' data-bank="/data/quizbank/%s.json"' % qid
         # 25 Dec 2026: this script used to own the bank file outright, rebuilding it from the
@@ -297,6 +315,15 @@ def run():
             except Exception:
                 kept = []
         extra = kept + extra
+        # the dated pool can hold the same question twice (a puzzle reused on another day),
+        # so drop repeats here rather than leaving two identical questions in one bank
+        dd_seen, dd = set(), []
+        for q in extra:
+            k = (norm(q.get("q", "")), norm(q.get("a", "")), (q.get("img") or {}).get("url", ""))
+            if k in dd_seen:
+                continue
+            dd_seen.add(k); dd.append(q)
+        extra = dd
         if len(extra) < MIN_EXTRA:
             t = s.replace(bank_attr, "")
             # 13 Dec 2026: dropping the bank used to leave the old JSON on disk. Nothing loaded it, but it
