@@ -860,6 +860,13 @@
 "label": "Condition",
 "title": "Ciguatera poisoning"
 },
+"clinical-cases-quiz": {
+"url": "/clinical-cases-quiz/",
+"key": "1b8f04e45b62",
+"v": "951b10b7",
+"label": "Practice quiz",
+"title": "Clinical Case"
+},
 "coarctation-of-the-aorta": {
 "url": "/coarctation-of-the-aorta/",
 "key": "4fb5c30dd63e",

@@ -217,7 +217,14 @@
     function flat(t) { return String(t || "").replace(/<[^>]*>/g, " ").replace(/[^a-z0-9 ]/gi, "").replace(/\s+/g, " ").trim().toLowerCase(); }
     var stem = li.querySelector(".qk-p"), opts = li.querySelectorAll(".qk-opts > li"), ai = +li.getAttribute("data-a");
     var ans = opts && opts[ai] ? opts[ai] : null;
-    return [flat(stem && stem.textContent), flat(ans && ans.textContent)];
+    // 26 Dec 2026: a case vignette or an image carries the question, and the stem above it is
+    // deliberately generic - "What is the most likely diagnosis?" is the stem of dozens of
+    // different cases. Fingerprinting the stem alone collapsed 32 cases into 19. Include the
+    // vignette and the picture, so the fingerprint is the question as the player meets it.
+    var ctx = li.querySelector(".qk-case"), img = li.querySelector("figure img");
+    var who = flat(stem && stem.textContent) + " " + flat(ctx && ctx.textContent) +
+      " " + (img ? img.getAttribute("src") || "" : "");
+    return [who.trim(), flat(ans && ans.textContent)];
   }
   function dedupe(items) {
     var seenQ = {}, seenA = {}, out = [];
