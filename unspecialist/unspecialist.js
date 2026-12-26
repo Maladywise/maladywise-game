@@ -318,7 +318,7 @@
     if (ok) addPoints(10);
     hd.cur = { id: q.id, pick: k, ok: ok, v: pick(ok ? SASS.right : SASS.wrong) };
     save(); render(true);
-    var fb = app.querySelector(".us-fb"); if (fb && fb.scrollIntoView) fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    revealFeedback();
   }
   function huddleNext() {
     var hd = huddleDay();
@@ -570,6 +570,21 @@
   function scen(id) { return byId(D.billing.scenarios, id); }
   function sameSet(a, b) { if (a.length !== b.length) return false; var x = a.slice().sort(), y = b.slice().sort(); for (var i = 0; i < x.length; i++) if (x[i] !== y[i]) return false; return true; }
   function srcList(list) { return '<ul class="us-src sm">' + (list || []).map(function (s) { return "<li>" + srcLink(s.url, s.t) + "</li>"; }).join("") + "</ul>"; }
+  // After an answer, put the explanation at the top of the screen with the
+  // Next button below it. scrollIntoView with "nearest" often decided the
+  // feedback was close enough and scrolled nothing, leaving the answer wedged
+  // at the bottom and the button just off the end of the page.
+  function revealFeedback() {
+    var fb = app.querySelector(".us-fb");
+    if (!fb || !fb.getBoundingClientRect) return;
+    var bar = document.querySelector("header.bar");
+    var pad = (bar && bar.getBoundingClientRect ? bar.getBoundingClientRect().height : 0) + 10;
+    var y = fb.getBoundingClientRect().top + (window.pageYOffset || window.scrollY || 0) - pad;
+    if (y < 0) y = 0;
+    try { window.scrollTo({ top: y, behavior: "smooth" }); }
+    catch (e) { window.scrollTo(0, y); }
+  }
+
   function desk() {
     var dk = deskDay(), n = dk.ids.length, i = dk.ans.length;
     if (!n) return topRow("#", "Home", "") + head("Front desk", "Closed for now", "We couldn't load today's billing scenarios. Refresh to try again.");
@@ -628,7 +643,7 @@
     if (ok) addPoints(10);
     dk.cur = { id: s.id, pick: choice, ok: ok, v: pick(ok ? SASS.desk.right : SASS.desk.wrong) };
     save(); render(true);
-    var fb = app.querySelector(".us-fb"); if (fb && fb.scrollIntoView) fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    revealFeedback();
   }
   function deskNext() {
     var dk = deskDay(); if (!dk.cur) return;
