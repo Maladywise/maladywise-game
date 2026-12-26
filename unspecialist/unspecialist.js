@@ -401,9 +401,11 @@
     var ready = cur.dx !== null && cur.plan.length && cur.safety !== null && cur.bill !== null;
     var fu = c.followup ? esc(c.name) + " may come back. Whatever you decide today follows them." : "Every choice counts, including the ones you skip.";
     return topRow("#clinic", "Waiting room", clock) +
-      head("Consult · 15-minute clock" + (cl.late ? ' · <span class="us-latei">running ' + cl.late + " min late</span>" : ""), c.name + ", " + c.age, "", "us-head-pt") +
-      '<p class="us-said">' + esc(c.opening) + "</p>" +
-      '<p class="us-who">' + esc(c.who) + "</p>" +
+      '<div class="us-ptcard">' +
+        head("Consult · 15-minute clock" + (cl.late ? ' · <span class="us-latei">running ' + cl.late + " min late</span>" : ""), c.name + ", " + c.age, "", "us-head-pt") +
+        '<p class="us-said">' + esc(c.opening) + "</p>" +
+        '<p class="us-who">' + esc(c.who) + "</p>" +
+      "</div>" +
       chipGroup(c, cur, "h", "Ask (each costs time)") + (notes ? '<div class="us-notes">' + notes + "</div>" : "") +
       chipGroup(c, cur, "e", "Examine") + chipGroup(c, cur, "t", "Tests") +
       '<div class="us-decide">' + tabH + '<div class="us-panel" role="tabpanel">' + panel + "</div></div>" +
