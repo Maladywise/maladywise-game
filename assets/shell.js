@@ -2037,12 +2037,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // don't include in the daily run. Move nomulous, triagic and bunkemia to this section too
     // so they are visible but not part of the daily run. Put a labs label on them."
     // These are not in the grid's own list: Arcade was split out on 8 December and Labs games
-    // belong to the Labs run, so they have to be added rather than sorted into place. A
-    // chequered flag marks where the run ends and this section begins.
-    function flagTile() {
-      return '<div class="tl tl-flag" aria-hidden="true"><span class="tl-flagic">\ud83c\udfc1</span>' +
-        '<b>End of today\u2019s run</b><small>Below: play any time, not counted</small></div>';
-    }
+    // belong to the Labs run, so they have to be added rather than sorted into place.
+    // 26 Dec 2026 (owner): the chequered end-of-run tile is gone. These five just sit on the
+    // end of the list, still outside the daily run.
     function afterRun() {
       if (NORMIE) return "";
       var out = "";
@@ -2061,7 +2058,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       out += '<a class="tl tl-after" href="/gp-school/"><span class="tl-ic">' +
         '<img src="/assets/mascots/gpschool.svg" width="34" height="34" alt="" loading="lazy"></span>' +
         '<b>GP School</b><small>Free GP training</small></a>';
-      return out ? flagTile() + out : "";
+      return out;
     }
 
     function tiles(skip) {
