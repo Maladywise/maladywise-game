@@ -2236,8 +2236,17 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var SHOWN = 6;
       var day = Math.floor(Date.parse(sydToday() + "T00:00:00Z") / 864e5);
       var start = (day * SHOWN) % all.length;
-      var pick = [];
-      for (var i = 0; i < Math.min(SHOWN, all.length); i++) pick.push(all[(start + i) % all.length]);
+      // Several quizzes legitimately share an organ (Brain and Dementia both use the
+      // brain), and two of them landing side by side read as the same tile twice. Walk
+      // the list from today's start and take the next quiz whose icon is not already in
+      // this set, so a shown row never repeats an icon.
+      var pick = [], used = {};
+      for (var i = 0; i < all.length && pick.length < Math.min(SHOWN, all.length); i++) {
+        var q = all[(start + i) % all.length];
+        if (used[q.i]) continue;
+        used[q.i] = 1;
+        pick.push(q);
+      }
       return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2><a href="/quizzes/">Medical quizzes</a></h2><span>' +
         (n ? n + " quizzes" : "Quizzes") + ', untimed, with every answer explained.</span></div>' +
         '<div class="tl-grid qz-grid">' + pick.map(function (q, i) {

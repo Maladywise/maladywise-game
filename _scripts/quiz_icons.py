@@ -62,16 +62,20 @@ MAP = [
     ("medical-specialty", "steth"), ("medical-terminology", "steth"),
     ("medical-abbreviations", "steth"), ("daily-medical", "steth"),
 
+    # 26 Dec 2026 (owner): too many quizzes shared the brain, so two could sit side by
+    # side in the homepage row looking like the same tile. Where a more specific organ
+    # genuinely fits, it is used: skull for concussion, artery for stroke, nerve for
+    # epilepsy. The row itself also refuses to show one icon twice in a set.
     ("circle-of-willis", "artery"), ("head-and-neck", "skull"), ("coeliac", "gut"),
     ("cushings", "pill"), ("adhd", "brain"), ("thyroid", "pill"), ("crohn", "gut"),
-    ("ibs", "gut"), ("reflux", "stomach"), ("gallstone", "gallbladder"), ("stroke", "brain"),
-    ("epilepsy", "brain"), ("parkinson", "brain"), ("depression", "brain"), ("sleep", "lungs"),
+    ("ibs", "gut"), ("reflux", "stomach"), ("gallstone", "gallbladder"), ("stroke", "artery"),
+    ("epilepsy", "nerve"), ("parkinson", "brain"), ("depression", "brain"), ("sleep", "lungs"),
     ("nuclear-medicine", "scan"), ("medical-terminology", "brain"), ("medical-specialty", "scan"),
     ("atrial-fibrillation", "heart"), ("heart-failure", "heart"), ("blood-pressure", "artery"),
     ("haemochromatosis", "liver"), ("fatty-liver", "liver"), ("osteoporosis", "bone"),
     ("osteoarthritis", "bone"), ("kidney-stones", "kidney"), ("multiple-sclerosis", "nerve"),
     ("type-1-diabetes", "pill"), ("off-label-medicines", "pill"), ("pharmacology", "pill"),
-    ("physiology", "heart"), ("concussion", "brain"), ("dementia", "brain"), ("migraine", "brain"),
+    ("physiology", "heart"), ("concussion", "skull"), ("dementia", "brain"), ("migraine", "brain"),
     ("menopause", "pill"), ("first-aid", "blood-drop"), ("ehlers-danlos", "bone"),
     ("kawasaki", "heart"), ("addisons", "pill"), ("hyperthyroid", "pill"), ("vitamin-d", "bone"),
     ("low-b12", "blood-drop"), ("anaemia", "blood-drop"), ("low-ferritin", "blood-drop"),
@@ -86,7 +90,7 @@ MAP = [
     ("eye", "eye"), ("ear", "ear"), ("gut", "gut"), ("blood", "blood-drop"),
     ("artery", "artery"), ("arteries", "artery"), ("infection", "microbe"), ("medicine", "pill"),
     ("infectious", "microbe"), ("infectious-diseases", "microbe"), ("shingles", "nerve"),
-    ("guillain-barre", "nerve"), ("myasthenia", "muscle"), ("huntingtons", "brain"),
+    ("guillain-barre", "nerve"), ("myasthenia", "muscle"), ("huntingtons", "spinalcord"),
     ("vertigo", "ear"), ("wilson", "liver"), ("sarcoidosis", "lungs"), ("gout", "bone"),
     ("rheumatoid", "bone"), ("arthritis", "bone"), ("marfan", "heart"), ("pots", "heart"),
     ("cholesterol", "artery"), ("potassium", "blood-drop"), ("tsh", "pill"), ("pcos", "pill"),
@@ -136,10 +140,24 @@ def quiz_pages():
 
 
 def stamp_page(url, path):
-    """Put the icon beside the h1."""
+    """Put the icon beside the h1.
+
+    A page that has already been stamped has its h1 wrapped and carries a
+    style attribute, so the bare-h1 search below never matched it again and a
+    change to the icon mapping could not reach the pages. Update the existing
+    image in place instead, then fall through for pages not yet stamped.
+    """
     s = io.open(path, encoding="utf-8").read()
-    if 'class="qk-hero"' in s:
-        s = re.sub(r'<img class="qk-hero"[^>]*>', "", s)
+    m0 = re.search(r'<img class="qk-hero" src="([^"]*)"', s)
+    if m0:
+        h = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
+        want = icon_src(icon_for(url.strip("/").replace("/", "-"),
+                                 re.sub(r"<[^>]+>", "", h.group(1)) if h else ""))
+        if m0.group(1) == want:
+            return False
+        s = s[:m0.start(1)] + want + s[m0.end(1):]
+        io.open(path, "w", encoding="utf-8").write(s)
+        return True
     m = re.search(r"<h1>(.*?)</h1>", s, re.S)
     if not m:
         return False
