@@ -65,10 +65,88 @@
   "result": "ok",
   "tier": 1
  },
+ "epilepsy": {
+  "checked": "2026-12-26",
+  "note": "ILAE definition, 5-minute status threshold and valproate-in-pregnancy advice all current; levetiracetam/lamotrigine still usual first choices.",
+  "result": "ok",
+  "tier": 1
+ },
  "heart-attack": {
   "checked": "2026-12-26",
   "note": "2025 NHF/CSANZ: ACOMI adopted; page rewritten 26 Dec 2026",
   "result": "changed",
+  "tier": 1
+ },
+ "hypothyroidism": {
+  "checked": "2026-12-26",
+  "note": "TSH-based diagnosis, treat above ~10 or with positive antibodies and symptoms, lower thresholds in pregnancy, 6-week rechecks, desiccated thyroid not recommended - all current ESA/Australian guidance.",
+  "result": "ok",
+  "tier": 1
+ },
+ "infective-endocarditis": {
+  "checked": "2026-12-26",
+  "note": "Three sets of cultures before antibiotics, modified Duke criteria, CT/FDG-PET for prostheses, and prophylaxis restricted to highest-risk groups all current; partial oral therapy for selected stable patients noted.",
+  "result": "ok",
+  "tier": 1
+ },
+ "influenza": {
+  "checked": "2026-12-26",
+  "note": "NIP funding groups and the 48-hour oseltamivir window unchanged.",
+  "result": "ok",
+  "tier": 1
+ },
+ "iron-deficiency-anaemia": {
+  "checked": "2026-12-26",
+  "note": "Ferritin under ~30 as deficient (up to ~100 with inflammation), alternate-day oral dosing, and mandatory gut investigation in men and postmenopausal women all current.",
+  "result": "ok",
+  "tier": 1
+ },
+ "long-covid": {
+  "checked": "2026-12-26",
+  "note": "Pacing in, blanket graded exercise out; PEM recognised; no specific medicine. Matches current Australian and NICE positions.",
+  "result": "ok",
+  "tier": 1
+ },
+ "prediabetes": {
+  "checked": "2026-12-26",
+  "note": "Australian HbA1c 6.0-6.4% range, AUSDRISK, DPP figures and off-label metformin all current; GLP-1s still not PBS-subsidised for weight loss.",
+  "result": "ok",
+  "tier": 1
+ },
+ "prostate-cancer": {
+  "checked": "2026-12-26",
+  "note": "Australia's prostate cancer early-detection guidelines overhauled 2026 (NHMRC-approved May, published Aug; RACGP-endorsed), first in a decade: GPs proactively offer 2-yearly PSA at 50-69 after shared decision-making, from 45 if higher risk (was 40-45), action level 3.0 repeated at 1-3 months, age-banded thresholds, routine DRE out of the primary care pathway, mpMRI before biopsy, ERSPC 13% mortality reduction. Fact sheet rewritten; deep dive was already current.",
+  "result": "changed",
+  "tier": 1
+ },
+ "rheumatoid-arthritis": {
+  "checked": "2026-12-26",
+  "note": "Weekly methotrexate first-line, treat-to-target remission, TB/hepatitis screening before biologics or JAK inhibitors - current.",
+  "result": "ok",
+  "tier": 1
+ },
+ "sepsis": {
+  "checked": "2026-12-26",
+  "note": "Matches the Sepsis Clinical Care Standard: antibiotics within the hour in suspected septic shock, cultures first where they do not delay, lactate, source control.",
+  "result": "ok",
+  "tier": 1
+ },
+ "septic-arthritis": {
+  "checked": "2026-12-26",
+  "note": "Aspiration before antibiotics, >50,000 WCC guide with no excluding cut-off, crystals do not exclude infection, 3-4 weeks IV then oral - current.",
+  "result": "ok",
+  "tier": 1
+ },
+ "stroke": {
+  "checked": "2026-12-26",
+  "note": "Stroke Foundation living guidelines: thrombolysis to 4.5 h, thrombectomy to 24 h in selected large-vessel occlusion, same-day TIA assessment, stroke unit care.",
+  "result": "ok",
+  "tier": 1
+ },
+ "type-2-diabetes": {
+  "checked": "2026-12-26",
+  "note": "Diagnostic thresholds, metformin first-line, early SGLT2i/GLP-1 for cardiorenal indications and DiRECT remission data all current.",
+  "result": "ok",
   "tier": 1
  }
 }
