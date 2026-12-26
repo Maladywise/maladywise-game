@@ -1,0 +1,644 @@
+{
+ "_about": "Quantosis question bank. One slider, one number. scale names a fixed range in quantosis.js: the SAME range is used for every question in that scale, whatever the answer, so the position of the bar never hints at it. v = the figure shown on reveal; lo/hi = the band that scores full marks (a confidence interval, or the spread across studies). Scoring is a fraction of the slider range, so a 0-100 question and a 0-20 one mark the same way. cat: tests | resus | equity | global | effect | body. Test questions are deliberately a small, curated set: only the ones that make a teaching point, such as a sign everyone is taught that catches 1 in 20, or a rule built to over-call on purpose. They were migrated from the Sensitosis bank (checked 1-2 Nov 2026), with specificity reframed as false alarms, so v = 100 minus the specificity. Every figure was read from the linked source.",
+ "questions": {
+  "brudz-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 5,
+   "kind": "sign",
+   "lo": 5,
+   "note": "One study of 297 adults with suspected meningitis (Thomas 2002). Kernig’s sign scored exactly the same.",
+   "q": "Out of 100 people who really have meningitis, how many does it pick up?",
+   "says": "Kernig’s famous sibling, and just as useless for ruling out: it caught 1 in 20 cases. A negative Brudzinski’s should reassure nobody.",
+   "scale": "per100",
+   "scenario": "Fever and a pounding headache. You lie flat and the doctor lifts your head towards your chest. If your hips and knees bend up by themselves, that’s positive.",
+   "src": [
+    [
+     "Thomas 2002 (Clin Infect Dis), summarised in American Family Physician",
+     "https://www.aafp.org/pubs/afp/issues/2002/1115/p1952.html"
+    ]
+   ],
+   "subject": "Brudzinski’s sign",
+   "v": 5
+  },
+  "bystander-cpr": {
+   "cat": "resus",
+   "checked": "27 Dec 2026",
+   "hi": 50,
+   "lo": 36,
+   "note": "Aus-ROC data: almost 60% received no bystander CPR, with rates of 36% to 50% between regions.",
+   "q": "Out of 100 people who arrest outside hospital, how many get CPR from a bystander before the ambulance arrives?",
+   "says": "Fewer than half. Bystander CPR can more than double survival, which makes this the biggest unclaimed win in resuscitation.",
+   "scale": "per100",
+   "src": [
+    [
+     "Monash University, on the Aus-ROC Resuscitation study",
+     "https://monash.edu/news/articles/calls-to-increase-cpr-education-following-new-data-on-survival-rates"
+    ]
+   ],
+   "subject": "Bystander CPR in Australia",
+   "v": 41
+  },
+  "cspine-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 100,
+   "kind": "rule",
+   "lo": 99,
+   "note": "Michaleff 2012 review (CMAJ), the 4 prospective studies that used the full rule. Across all 9 studies it caught 90 to 100 and cleared anywhere from 1 to 77.",
+   "q": "Out of 100 people who really have a serious neck injury, how many does it pick up?",
+   "says": "Built to miss nothing, and it very nearly doesn’t. The price: more than half of people with no injury still get imaged.",
+   "scale": "per100",
+   "scenario": "Rear-ended at the lights, neck sore. The doctor asks your age, how the crash happened and about any tingling, then checks whether you can turn your head. It decides who needs a scan.",
+   "src": [
+    [
+     "Michaleff 2012 systematic review (CMAJ)",
+     "https://www.cmaj.ca/content/184/16/e867"
+    ]
+   ],
+   "subject": "Canadian C-spine rule",
+   "v": 99
+  },
+  "cspine-falsealarm": {
+   "asks": "falsealarm",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 58,
+   "kind": "rule",
+   "lo": 55,
+   "note": "Michaleff 2012 review (CMAJ), the 4 prospective studies that used the full rule. Across all 9 studies it caught 90 to 100 and cleared anywhere from 1 to 77.",
+   "q": "Out of 100 people who do not have a serious neck injury, how many does it wrongly flag?",
+   "says": "Built to miss nothing, and it very nearly doesn’t. The price: more than half of people with no injury still get imaged.",
+   "scale": "per100",
+   "scenario": "Rear-ended at the lights, neck sore. The doctor asks your age, how the crash happened and about any tingling, then checks whether you can turn your head. It decides who needs a scan.",
+   "src": [
+    [
+     "Michaleff 2012 systematic review (CMAJ)",
+     "https://www.cmaj.ca/content/184/16/e867"
+    ]
+   ],
+   "subject": "Canadian C-spine rule",
+   "v": 56
+  },
+  "ctg-gap-men": {
+   "cat": "equity",
+   "checked": "27 Dec 2026",
+   "hi": 9.5,
+   "lo": 8.0,
+   "note": "ABS estimates for 2020-2022. The gap is narrower than in 2005-2007 (11.4 years) but slightly wider than the 2015-2017 estimate, partly because more people are identified as Indigenous in the data.",
+   "q": "How many years shorter is life expectancy at birth for Aboriginal and Torres Strait Islander men than for non-Indigenous men?",
+   "says": "71.9 years against 80.6. The Closing the Gap target is to erase this by 2031.",
+   "scale": "gapyears",
+   "src": [
+    [
+     "Aboriginal and Torres Strait Islander Health Performance Framework: life expectancy",
+     "https://www.indigenoushpf.gov.au/reports/summary-reports/summary-report/4-tier-1-%E2%80%93-health-status-and-outcomes/life-expectancy"
+    ]
+   ],
+   "subject": "Life expectancy gap, First Nations men",
+   "v": 8.8
+  },
+  "ctg-gap-women": {
+   "cat": "equity",
+   "checked": "27 Dec 2026",
+   "hi": 8.8,
+   "lo": 7.5,
+   "note": "ABS estimates for 2020-2022.",
+   "q": "How many years shorter is life expectancy at birth for Aboriginal and Torres Strait Islander women than for non-Indigenous women?",
+   "says": "75.6 years against 83.8. Slightly narrower than the gap for men, and moving just as slowly.",
+   "scale": "gapyears",
+   "src": [
+    [
+     "Aboriginal and Torres Strait Islander Health Performance Framework: life expectancy",
+     "https://www.indigenoushpf.gov.au/reports/summary-reports/summary-report/4-tier-1-%E2%80%93-health-status-and-outcomes/life-expectancy"
+    ]
+   ],
+   "subject": "Life expectancy gap, First Nations women",
+   "v": 8.1
+  },
+  "ctg-remote": {
+   "cat": "equity",
+   "checked": "27 Dec 2026",
+   "hi": 6,
+   "lo": 4,
+   "note": "ABS 2020-2022: 67.3 years for men in remote and very remote areas against 72.5 in major cities.",
+   "q": "For First Nations people, how many years shorter is life expectancy in remote and very remote areas than in major cities?",
+   "says": "About 5 years, before you compare anyone with anyone else. Distance from services is its own risk factor.",
+   "scale": "gapyears",
+   "src": [
+    [
+     "Aboriginal and Torres Strait Islander Health Performance Framework: life expectancy",
+     "https://www.indigenoushpf.gov.au/reports/summary-reports/summary-report/4-tier-1-%E2%80%93-health-status-and-outcomes/life-expectancy"
+    ]
+   ],
+   "subject": "Remoteness and life expectancy",
+   "v": 5
+  },
+  "ddimer-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 98,
+   "kind": "lab",
+   "lo": 95,
+   "note": "Older pooled data for lab (ELISA) assays; specificity was about 35 to 54% depending on the assay. Only useful when your risk is low to moderate.",
+   "q": "Out of 100 people who really have a clot in the leg (DVT), how many does it catch?",
+   "says": "The classic rule-out test. Negative? A clot is very unlikely. Positive? Means little on its own: pregnancy, cancer, surgery, injury and inflammation all raise it.",
+   "scale": "per100",
+   "scenario": "Swollen calf after a long flight. Your risk looks low, so the doctor orders a D-dimer to rule out a clot.",
+   "src": [
+    [
+     "Bounameaux 1997 review (QJM): pooled D-dimer accuracy by assay",
+     "https://doc.rero.ch/record/298441/files/9302426.pdf"
+    ],
+    [
+     "StatPearls: D-dimer test",
+     "https://www.ncbi.nlm.nih.gov/books/NBK431064/"
+    ]
+   ],
+   "subject": "D-dimer blood test",
+   "v": 97
+  },
+  "ddimer-falsealarm": {
+   "asks": "falsealarm",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 65,
+   "kind": "lab",
+   "lo": 46,
+   "note": "Older pooled data for lab (ELISA) assays; specificity was about 35 to 54% depending on the assay. Only useful when your risk is low to moderate.",
+   "q": "Out of 100 people who do not have a clot in the leg (DVT), how many does it wrongly flag?",
+   "says": "The classic rule-out test. Negative? A clot is very unlikely. Positive? Means little on its own: pregnancy, cancer, surgery, injury and inflammation all raise it.",
+   "scale": "per100",
+   "scenario": "Swollen calf after a long flight. Your risk looks low, so the doctor orders a D-dimer to rule out a clot.",
+   "src": [
+    [
+     "Bounameaux 1997 review (QJM): pooled D-dimer accuracy by assay",
+     "https://doc.rero.ch/record/298441/files/9302426.pdf"
+    ],
+    [
+     "StatPearls: D-dimer test",
+     "https://www.ncbi.nlm.nih.gov/books/NBK431064/"
+    ]
+   ],
+   "subject": "D-dimer blood test",
+   "v": 60
+  },
+  "droparm-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 35,
+   "kind": "sign",
+   "lo": 4,
+   "note": "Hughes 2008 review: 4 to 35 caught, 88 to 100 cleared across studies. The grid shows the middle of the range.",
+   "q": "Out of 100 people who really have a full tear of a shoulder tendon (rotator cuff), how many does it pick up?",
+   "says": "Rarely positive, but when it is, take notice. It misses most tears.",
+   "scale": "per100",
+   "scenario": "The doctor lifts your arm out to the side, then asks you to lower it slowly. If it drops or you can’t control it, that’s positive.",
+   "src": [
+    [
+     "Hughes 2008 systematic review, summarised by BestBETs",
+     "https://www.bestbets.org/?p=5119"
+    ]
+   ],
+   "subject": "Drop arm test",
+   "v": 20
+  },
+  "endo-delay": {
+   "cat": "equity",
+   "checked": "27 Dec 2026",
+   "hi": 12,
+   "lo": 6,
+   "note": "Estimates vary with how they are measured, from about 6.4 years in one survey to 12.3 in another. Delay appears shorter for people first seen since 2018.",
+   "q": "In Australia, how many years pass on average between the first symptoms of endometriosis and a diagnosis?",
+   "says": "About 8 years: roughly 3 years before seeking care, then another 5 waiting for a diagnosis. Period pain gets normalised by everyone, patients included.",
+   "scale": "delayyears",
+   "src": [
+    [
+     "MJA: endometriosis in Australian general practice",
+     "https://www.mja.com.au/system/files/issues/223_11/mja270062.pdf"
+    ],
+    [
+     "'A name to the pain': diagnostic delay in Australians with endometriosis",
+     "https://experts.mcmaster.ca/display/publication3584008"
+    ]
+   ],
+   "subject": "Getting an endometriosis diagnosis",
+   "v": 8
+  },
+  "fast-falsealarm": {
+   "asks": "falsealarm",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 62,
+   "kind": "rule",
+   "lo": 22,
+   "note": "Chen 2022 meta-analysis: 9 studies, 6,151 people, in ambulances, emergency departments and wards. Very mixed results for false alarms.",
+   "q": "Out of 100 people who do not have a stroke, how many does it wrongly flag?",
+   "says": "It misses about 1 in 4 strokes, which is why longer versions like BE-FAST add Balance and Eyes. If you see it, still call 000.",
+   "scale": "per100",
+   "scenario": "Someone suddenly can’t smile evenly. FAST checks the Face, both Arms and Speech, and if any is off, it’s Time to call 000.",
+   "src": [
+    [
+     "Chen 2022 meta-analysis, FAST vs BE-FAST (Frontiers in Neurology)",
+     "https://www.frontiersin.org/articles/10.3389/fneur.2021.765069/pdf"
+    ]
+   ],
+   "subject": "FAST stroke check",
+   "v": 40
+  },
+  "fine-vf": {
+   "cat": "resus",
+   "checked": "27 Dec 2026",
+   "hi": 20,
+   "lo": 6,
+   "note": "From a single small ED cohort using TEE during arrest, so treat the number as a signal, not a settled figure. Standard practice is still not to shock asystole.",
+   "q": "Out of 100 cardiac arrest patients the monitor calls asystole, how many are actually in fine VF?",
+   "says": "A small emergency department study using transoesophageal echo found fine VF in about 1 in 8 patients thought to be in asystole, and every one of them was then shocked. It is part of why flat-looking is not the same as flat.",
+   "scale": "per100",
+   "src": [
+    [
+     "Evaluation of out-of-hospital cardiac arrest using transoesophageal echocardiography in the emergency department",
+     "https://www.med.upenn.edu/pennultrasound/assets/user-content/documents/evaluationout-of-hospitalcardiacarrest-tee.pdf"
+    ]
+   ],
+   "subject": "Fine VF hiding as asystole",
+   "v": 12
+  },
+  "fit-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 89,
+   "kind": "lab",
+   "lo": 73,
+   "note": "Figures are for cancer, from a 2014 meta-analysis. They vary with the brand and the cut-off used.",
+   "q": "Out of 100 people who really have bowel cancer, how many does it catch?",
+   "says": "Catches about 4 in 5 bowel cancers from one simple sample, and most people without cancer get a clear result. One reason the kit comes back every two years.",
+   "scale": "per100",
+   "scenario": "The bowel screening kit arrives in the mail. You do the poo stick thing and post it back.",
+   "src": [
+    [
+     "Lee 2014 meta-analysis (Ann Intern Med), summarised in American Family Physician",
+     "https://www.aafp.org/pubs/afp/issues/2014/0815/od4.html"
+    ]
+   ],
+   "subject": "Bowel screening poo test (FIT)",
+   "v": 82
+  },
+  "fluA-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 60,
+   "kind": "lab",
+   "lo": 48,
+   "note": "Rapid antigen tests, meta-analysis 2012. Specificity was reported for all ages combined.",
+   "q": "Out of 100 people who really have the flu, how many does it catch?",
+   "says": "A coin toss for catching flu in adults, but a positive is very believable. Good for ruling in, bad for ruling out.",
+   "scale": "per100",
+   "scenario": "Fever, aches, the works. A quick nose swab for influenza at the clinic.",
+   "src": [
+    [
+     "Chartrand 2012 meta-analysis (Ann Intern Med), summarised by ACP",
+     "https://immattersacp.org/weekly/archives/2012/02/28/1.htm"
+    ]
+   ],
+   "subject": "Rapid flu test (adults)",
+   "v": 54
+  },
+  "homans-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 56,
+   "kind": "sign",
+   "lo": 8,
+   "note": "No usable single figure for false alarms (only ‘more than half’), so one slider today. The grid shows the middle of the range.",
+   "q": "Out of 100 people who really have a clot in the leg (DVT), how many does it pick up?",
+   "says": "Old-school and unreliable: it shows up in anywhere from under 1 in 10 to about half of people with a clot. More than half of people without a clot have it too. Scores, D-dimer and ultrasound took over.",
+   "scale": "per100",
+   "scenario": "A sore, swollen calf after a long flight. The doctor bends your foot up towards your shin. Calf pain is positive.",
+   "src": [
+    [
+     "GPnotebook: Homans’ sign (citing Joshua 2005, Intern Med J)",
+     "https://gpnotebook.com/en-AU/pages/cardiovascular-medicine/homans-sign"
+    ]
+   ],
+   "subject": "Homans’ sign",
+   "v": 32
+  },
+  "kernig-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 8,
+   "kind": "sign",
+   "lo": 3,
+   "note": "One study of 297 adults with suspected meningitis (Thomas 2002). Brudzinski’s sign did no better.",
+   "q": "Out of 100 people who really have meningitis, how many does it pick up?",
+   "says": "Famous, and nearly useless for ruling out. It missed 19 in 20 cases. A negative Kernig’s means nothing; worry anyway.",
+   "scale": "per100",
+   "scenario": "Fever and headache. The doctor bends your hip and knee, then straightens the knee. Pain or resistance is positive.",
+   "src": [
+    [
+     "Thomas 2002 (Clin Infect Dis), summarised in American Family Physician",
+     "https://www.aafp.org/pubs/afp/issues/2002/1115/p1952.html"
+    ]
+   ],
+   "subject": "Kernig’s sign",
+   "v": 5
+  },
+  "kidney-filter": {
+   "cat": "body",
+   "checked": "27 Dec 2026",
+   "hi": 190,
+   "lo": 150,
+   "note": "Standard physiology: GFR about 120 mL/min. Closer to 150 L/day in women.",
+   "q": "How many litres of fluid do the kidneys filter in a day?",
+   "says": "About 180 litres filtered, and about 178.5 of it reabsorbed, to produce roughly 1.5 litres of urine. A 5% drop in reabsorption would mean 9 litres of urine a day.",
+   "scale": "litres",
+   "src": [
+    [
+     "StatPearls: physiology, glomerular filtration rate",
+     "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    ]
+   ],
+   "subject": "What the kidneys get through in a day",
+   "v": 180
+  },
+  "kidney-output": {
+   "cat": "body",
+   "checked": "27 Dec 2026",
+   "hi": 25,
+   "lo": 20,
+   "note": "Standard physiology: 20-25% of cardiac output, about 1.0 to 1.1 litres a minute.",
+   "q": "What percentage of the heart's output goes to the kidneys?",
+   "says": "Around a fifth to a quarter, for two organs that are about 1% of body weight. They pass your entire blood volume every few minutes.",
+   "scale": "pct",
+   "src": [
+    [
+     "StatPearls: physiology, glomerular filtration rate",
+     "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    ]
+   ],
+   "subject": "The kidneys' share of the blood",
+   "v": 22
+  },
+  "measles-mcv2": {
+   "cat": "global",
+   "checked": "27 Dec 2026",
+   "hi": 80,
+   "lo": 74,
+   "note": "WHO/UNICEF estimates for 2025. Measles deaths are at a historic low of about 72,000 a year, down 91% since 2000.",
+   "q": "What percentage of the world's children get the SECOND dose of measles vaccine?",
+   "says": "77%, against the 95% needed to stop measles spreading. The first dose sits at 84%, so the gap is mostly children who start the course and never finish it.",
+   "scale": "pct",
+   "src": [
+    [
+     "WHO: historic low in measles deaths, but immunization gaps threaten progress",
+     "https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress"
+    ]
+   ],
+   "subject": "Measles, second dose worldwide",
+   "v": 77
+  },
+  "ohca-survival-au": {
+   "cat": "resus",
+   "checked": "27 Dec 2026",
+   "hi": 14,
+   "lo": 9,
+   "note": "Aus-ROC Epistry, which now covers all of Australia and New Zealand. Survival varied from about 10% to 21% between ambulance services.",
+   "q": "Out of 100 people who have a cardiac arrest outside hospital in Australia, how many leave hospital alive?",
+   "says": "About 1 in 8. It is a sobering number, and it is also one of the few that bystanders can move.",
+   "scale": "per100",
+   "src": [
+    [
+     "Aus-ROC binational OHCA report (Resuscitation)",
+     "https://espace.curtin.edu.au/handle/20.500.11937/93322"
+    ]
+   ],
+   "subject": "Out-of-hospital cardiac arrest in Australia",
+   "v": 12
+  },
+  "ohca-utstein": {
+   "cat": "resus",
+   "checked": "27 Dec 2026",
+   "hi": 42,
+   "lo": 27,
+   "note": "The Utstein comparator group. Ranged from 27.4% to 42.0% across ambulance services in the Aus-ROC data.",
+   "q": "Out of 100 people whose arrest was seen by a bystander AND was in a shockable rhythm, how many leave hospital alive?",
+   "says": "Roughly a third, against about 1 in 8 for arrests overall. Seen early and shockable is the best hand you can be dealt.",
+   "scale": "per100",
+   "src": [
+    [
+     "Aus-ROC binational OHCA report (Resuscitation)",
+     "https://espace.curtin.edu.au/handle/20.500.11937/93322"
+    ]
+   ],
+   "subject": "Cardiac arrest, witnessed and shockable",
+   "v": 34
+  },
+  "ottawa-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 99,
+   "kind": "rule",
+   "lo": 96,
+   "note": "Specificity varied a lot between studies.",
+   "q": "Out of 100 people who really have a broken bone, how many does it pick up?",
+   "says": "A champion rule-out tool. It almost never misses a fracture, but most people it sends for an X-ray are fine. That’s the deal: it still cuts X-rays by about a third.",
+   "scale": "per100",
+   "scenario": "You rolled your ankle. The doctor presses a few bony spots and asks you to walk four steps. ‘Positive’ means: get an X-ray.",
+   "src": [
+    [
+     "Bachmann 2003 systematic review (BMJ), summarised in American Family Physician",
+     "https://www.aafp.org/pubs/afp/issues/2003/0815/p745a.html"
+    ]
+   ],
+   "subject": "Ottawa ankle rules",
+   "v": 98
+  },
+  "ottawa-falsealarm": {
+   "asks": "falsealarm",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 76,
+   "kind": "rule",
+   "lo": 56,
+   "note": "Specificity varied a lot between studies.",
+   "q": "Out of 100 people who do not have a broken bone, how many does it wrongly flag?",
+   "says": "A champion rule-out tool. It almost never misses a fracture, but most people it sends for an X-ray are fine. That’s the deal: it still cuts X-rays by about a third.",
+   "scale": "per100",
+   "scenario": "You rolled your ankle. The doctor presses a few bony spots and asks you to walk four steps. ‘Positive’ means: get an X-ray.",
+   "src": [
+    [
+     "Bachmann 2003 systematic review (BMJ), summarised in American Family Physician",
+     "https://www.aafp.org/pubs/afp/issues/2003/0815/p745a.html"
+    ]
+   ],
+   "subject": "Ottawa ankle rules",
+   "v": 68
+  },
+  "psa3-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 34,
+   "kind": "lab",
+   "lo": 30,
+   "note": "Prostate Cancer Prevention Trial placebo group (Thompson 2005).",
+   "q": "Out of 100 people who really have prostate cancer, how many does it catch?",
+   "says": "Lower the bar and you catch more cancers (about 1 in 3), but false alarms jump too. Every cut-off is a trade.",
+   "scale": "per100",
+   "scenario": "Same big US study, everyone biopsied. This time a PSA above 3 counts as positive.",
+   "src": [
+    [
+     "Thompson 2005 (JAMA), abstract via US National Cancer Institute EDRN",
+     "https://edrn.cancer.gov/data-and-resources/publications/15998892-1845-operating-characteristics-of-prostate-specific-antigen-in-men-with-an-initial-psa-level-of-30-ngml-or-lower"
+    ]
+   ],
+   "subject": "PSA blood test (above 3 counts as high)",
+   "v": 32
+  },
+  "psa4-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "1 Nov 2026",
+   "hi": 23,
+   "kind": "lab",
+   "lo": 19,
+   "note": "From the Prostate Cancer Prevention Trial placebo group (Thompson 2005). Lower cut-offs catch more cancers but cause more false alarms.",
+   "q": "Out of 100 people who really have prostate cancer, how many does it catch?",
+   "says": "Ouch. At this cut-off, PSA missed about 4 in 5 of the cancers found on biopsy. No PSA level is both sensitive and specific.",
+   "scale": "per100",
+   "scenario": "In a big US study, men had a prostate biopsy whatever their PSA was. A PSA above 4 counted as positive.",
+   "src": [
+    [
+     "Thompson 2005 (JAMA), abstract via US National Cancer Institute EDRN",
+     "https://edrn.cancer.gov/data-and-resources/publications/15998892-1845-operating-characteristics-of-prostate-specific-antigen-in-men-with-an-initial-psa-level-of-30-ngml-or-lower"
+    ]
+   ],
+   "subject": "PSA blood test (above 4 counts as high)",
+   "v": 21
+  },
+  "quit-40": {
+   "cat": "effect",
+   "checked": "27 Dec 2026",
+   "hi": 10,
+   "lo": 7,
+   "note": "Jha et al, NEJM 2013, from the US National Health Interview Survey linked to death records.",
+   "q": "How many years of life does someone who quits smoking between 35 and 44 get back?",
+   "says": "About 9 years. Quitting before 40 avoids roughly 90% of the excess risk of carrying on. Quit at 25 to 34 and it is about 10 years; at 45 to 54, about 6.",
+   "scale": "yearsgained",
+   "src": [
+    [
+     "Jha et al: 21st-century hazards of smoking and benefits of cessation (NEJM 2013)",
+     "https://www.dcp-3.org/node/1230"
+    ]
+   ],
+   "subject": "Quitting smoking in your late thirties",
+   "v": 9
+  },
+  "s3-catch": {
+   "asks": "catch",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 13,
+   "kind": "sign",
+   "lo": 13,
+   "note": "Wang 2005 JAMA review of breathless adults in emergency departments.",
+   "q": "Out of 100 people who really have heart failure, how many does it pick up?",
+   "says": "Rare, but rarely wrong. It caught about 1 in 8, yet a real S3 all but shouts the diagnosis. Hearing one takes a good ear and a quiet room.",
+   "scale": "per100",
+   "scenario": "Same breathless patient. The doctor listens for an extra, low ‘gallop’ beat after the usual lub-dub.",
+   "src": [
+    [
+     "Wang 2005 JAMA review, teaching summary (University of Florida)",
+     "https://com-dom-im-a2.sites.medinfo.ufl.edu/files/2012/06/5.16.21.-Does-this-patient-have-CHF-review.pdf"
+    ]
+   ],
+   "subject": "Third heart sound (S3)",
+   "v": 13
+  },
+  "slr-falsealarm": {
+   "asks": "falsealarm",
+   "cat": "tests",
+   "checked": "2 Nov 2026",
+   "hi": 82,
+   "kind": "sign",
+   "lo": 60,
+   "note": "Cochrane 2010, mostly in people having surgery, so general practice may differ. Specificity ranged from 10 to 100 across studies.",
+   "q": "Out of 100 people who do not have sciatica from a slipped disc, how many does it wrongly flag?",
+   "says": "Brilliant at catching it, hopeless at clearing it: lots of people without a slipped disc get leg pain too. A negative test is the useful one. Lifting the other leg flips it: 28 caught, 90 cleared.",
+   "scale": "per100",
+   "scenario": "Back pain shooting down one leg. You lie flat and the doctor slowly lifts your straight leg. If that brings on the pain down your leg, it’s positive.",
+   "src": [
+    [
+     "Cochrane review: physical examination for lumbar radiculopathy (2010)",
+     "https://www.cochrane.org/evidence/CD007431_physical-examination-diagnosis-lumbar-radiculopathy-due-disc-herniation-patients-low-back-pain-and"
+    ]
+   ],
+   "subject": "Straight leg raise",
+   "v": 72
+  },
+  "statin-nnh-diabetes": {
+   "cat": "effect",
+   "checked": "27 Dec 2026",
+   "hi": 100,
+   "lo": 35,
+   "note": "TheNNT's number needed to harm for new-onset diabetes in primary prevention.",
+   "q": "How many people take a statin for 5 years for ONE extra person to develop diabetes?",
+   "says": "About 50. Worth putting beside the 104 needed to prevent one heart attack, because patients deserve both numbers, not just the flattering one.",
+   "scale": "nnt",
+   "src": [
+    [
+     "TheNNT: statins for primary prevention, summarised",
+     "https://cheatsheets.davidveksler.com/nnt-medical-interventions.html"
+    ]
+   ],
+   "subject": "Statins and new diabetes",
+   "v": 50
+  },
+  "statin-nnt": {
+   "cat": "effect",
+   "checked": "27 Dec 2026",
+   "hi": 150,
+   "lo": 60,
+   "note": "Depends enormously on baseline risk: roughly 20-30 in high-risk primary prevention, 50-100 at intermediate risk. TheNNT also reports no clear mortality benefit in primary prevention, and one extra case of diabetes per 50 treated.",
+   "q": "How many people take a statin for 5 years to prevent ONE non-fatal heart attack, if none has had heart disease?",
+   "says": "About 104 on TheNNT's figures. The other 103 take a daily tablet for five years and get nothing from it. That is not an argument against statins; it is the argument for working out someone's actual risk first.",
+   "scale": "nnt",
+   "src": [
+    [
+     "TheNNT: statins for primary prevention, summarised",
+     "https://cheatsheets.davidveksler.com/nnt-medical-interventions.html"
+    ]
+   ],
+   "subject": "Statins, no previous heart attack",
+   "v": 104
+  },
+  "zero-dose": {
+   "cat": "global",
+   "checked": "27 Dec 2026",
+   "hi": 15,
+   "lo": 12,
+   "note": "WHO/UNICEF estimates for 2025.",
+   "q": "How many children worldwide got not a single vaccine in their first year?",
+   "says": "13.5 million zero-dose children. The number fell by about 750,000 in a year, which is progress and nowhere near enough.",
+   "scale": "millions",
+   "src": [
+    [
+     "UNICEF and WHO: global childhood immunization coverage inches forward",
+     "https://www.unicef.org/press-releases/global-childhood-immunization-coverage-inches-forward-despite-conflict-and-hesitancy"
+    ]
+   ],
+   "subject": "Children with no vaccines at all",
+   "v": 13.5
+  }
+ }
+}

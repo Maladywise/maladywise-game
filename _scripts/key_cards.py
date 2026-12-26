@@ -282,6 +282,23 @@ def g_anatomyquiz():
     return svg("".join(b))
 
 
+
+def g_quantosis():
+    # One slider: a shaded band where full marks live, and a thumb sitting just inside it.
+    return svg('<text x="170" y="52" text-anchor="middle" font-family="Lora" font-weight="700" '
+               'font-size="46" fill="%s">8.8</text>'
+               '<rect x="34" y="104" width="272" height="16" rx="8" fill="%s"/>'
+               '<rect x="150" y="104" width="62" height="16" rx="8" fill="%s"/>'
+               '<circle cx="178" cy="112" r="21" fill="%s" stroke="#fff" stroke-width="5"/>'
+               '<rect x="34" y="150" width="2" height="12" fill="%s"/>'
+               '<rect x="169" y="150" width="2" height="12" fill="%s"/>'
+               '<rect x="304" y="150" width="2" height="12" fill="%s"/>'
+               '<text x="34" y="188" font-family="Poppins" font-size="17" fill="%s">0</text>'
+               '<text x="170" y="188" text-anchor="middle" font-family="Poppins" font-size="17" fill="%s">10</text>'
+               '<text x="306" y="188" text-anchor="end" font-family="Poppins" font-size="17" fill="%s">20</text>'
+               % (PUR, LIL, "#C9B8EA", PUR, GRY, GRY, GRY, GRY, GRY, GRY))
+
+
 def g_sensitosis():
     dots = []
     for i in range(30):
@@ -557,6 +574,8 @@ CARDS = [
     game("arrhythmix", "Arrhythmix", "ECG game", "Read the ECG. Name the rhythm in three tries.", ["mascots/arrhythmix.svg"], g_arrhythmix(), "arrhythmix",
          foot="Free · new ECG every Monday, Wednesday and Friday", extra_urls=archives("arrhythmix")),
     game("anatomegaly", "Anatomegaly", "Anatomy game", "Five body parts. Name every one.", ["mascots/labelosis.svg"], g_anatomegaly(), "anatomegaly", extra_urls=archives("anatomegaly")),
+    game("quantosis", "Quantosis", "Guess the number", "One slider. One number. How close can you get?",
+         ["mascots/sensitosis.svg"], g_quantosis(), "quantosis"),
     game("sensitosis", "Sensitosis", "Tests and signs", "How good are real medical tests? Slide your guess.", ["mascots/sensitosis.svg"], g_sensitosis(), "sensitosis", extra_urls=archives("sensitosis")),
     game("cryptoplexy", "Cryptoplexy", "Cryptic crossword", "A medical cryptic, with every clue explained.", ["mascots/cryptogenic.svg"], g_cryptoplexy(), "cryptoplexy",
          foot="Free · new crossword every Saturday", extra_urls=archives("cryptoplexy")),
