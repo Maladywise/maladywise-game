@@ -1,0 +1,374 @@
+[
+ {
+  "date": "2027-01-01",
+  "number": 6,
+  "difficulty": "",
+  "ids": [
+   "ohca-survival-au",
+   "statin-nnt",
+   "kidney-filter",
+   "zero-dose",
+   "ctg-gap-women"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "number": 7,
+  "difficulty": "",
+  "ids": [
+   "ctg-gap-men",
+   "ohca-utstein",
+   "kidney-output",
+   "statin-nnh-diabetes",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "number": 8,
+  "difficulty": "",
+  "ids": [
+   "statin-nnt",
+   "ctg-remote",
+   "ohca-utstein",
+   "kidney-filter",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-04",
+  "number": 9,
+  "difficulty": "",
+  "ids": [
+   "fine-vf",
+   "endo-delay",
+   "zero-dose",
+   "quit-40",
+   "kidney-filter"
+  ]
+ },
+ {
+  "date": "2027-01-05",
+  "number": 10,
+  "difficulty": "",
+  "ids": [
+   "kidney-output",
+   "fine-vf",
+   "ctg-remote",
+   "statin-nnh-diabetes",
+   "measles-mcv2"
+  ]
+ },
+ {
+  "date": "2027-01-06",
+  "number": 11,
+  "difficulty": "",
+  "ids": [
+   "zero-dose",
+   "quit-40",
+   "kidney-output",
+   "ctg-gap-men",
+   "bystander-cpr"
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "number": 12,
+  "difficulty": "",
+  "ids": [
+   "kidney-output",
+   "statin-nnh-diabetes",
+   "zero-dose",
+   "ohca-survival-au",
+   "ctg-gap-women"
+  ]
+ },
+ {
+  "date": "2027-01-08",
+  "number": 13,
+  "difficulty": "",
+  "ids": [
+   "kidney-output",
+   "fine-vf",
+   "ctg-gap-women",
+   "measles-mcv2",
+   "statin-nnt"
+  ]
+ },
+ {
+  "date": "2027-01-09",
+  "number": 14,
+  "difficulty": "",
+  "ids": [
+   "kidney-filter",
+   "statin-nnt",
+   "zero-dose",
+   "ctg-remote",
+   "ohca-utstein"
+  ]
+ },
+ {
+  "date": "2027-01-10",
+  "number": 15,
+  "difficulty": "",
+  "ids": [
+   "measles-mcv2",
+   "kidney-output",
+   "ohca-survival-au",
+   "statin-nnt",
+   "endo-delay"
+  ]
+ },
+ {
+  "date": "2027-01-11",
+  "number": 16,
+  "difficulty": "",
+  "ids": [
+   "kidney-filter",
+   "statin-nnh-diabetes",
+   "ctg-gap-men",
+   "fine-vf",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "number": 17,
+  "difficulty": "",
+  "ids": [
+   "bystander-cpr",
+   "kidney-output",
+   "quit-40",
+   "ctg-gap-women",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "number": 18,
+  "difficulty": "",
+  "ids": [
+   "kidney-filter",
+   "zero-dose",
+   "statin-nnh-diabetes",
+   "ohca-survival-au",
+   "ctg-remote"
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "number": 19,
+  "difficulty": "",
+  "ids": [
+   "statin-nnh-diabetes",
+   "kidney-output",
+   "ohca-utstein",
+   "ctg-gap-men",
+   "measles-mcv2"
+  ]
+ },
+ {
+  "date": "2027-01-15",
+  "number": 20,
+  "difficulty": "",
+  "ids": [
+   "endo-delay",
+   "statin-nnh-diabetes",
+   "fine-vf",
+   "kidney-output",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "number": 21,
+  "difficulty": "",
+  "ids": [
+   "kidney-output",
+   "measles-mcv2",
+   "statin-nnt",
+   "ctg-gap-women",
+   "fine-vf"
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "number": 22,
+  "difficulty": "",
+  "ids": [
+   "quit-40",
+   "ctg-gap-women",
+   "fine-vf",
+   "zero-dose",
+   "kidney-filter"
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "number": 23,
+  "difficulty": "",
+  "ids": [
+   "kidney-filter",
+   "bystander-cpr",
+   "statin-nnh-diabetes",
+   "measles-mcv2",
+   "endo-delay"
+  ]
+ },
+ {
+  "date": "2027-01-19",
+  "number": 24,
+  "difficulty": "",
+  "ids": [
+   "ctg-remote",
+   "kidney-filter",
+   "ohca-survival-au",
+   "statin-nnt",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "number": 25,
+  "difficulty": "",
+  "ids": [
+   "zero-dose",
+   "ohca-utstein",
+   "ctg-gap-men",
+   "statin-nnt",
+   "kidney-output"
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "number": 26,
+  "difficulty": "",
+  "ids": [
+   "zero-dose",
+   "ohca-survival-au",
+   "kidney-filter",
+   "ctg-remote",
+   "statin-nnh-diabetes"
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "number": 27,
+  "difficulty": "",
+  "ids": [
+   "ctg-gap-men",
+   "measles-mcv2",
+   "ohca-survival-au",
+   "kidney-output",
+   "statin-nnt"
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "number": 28,
+  "difficulty": "",
+  "ids": [
+   "quit-40",
+   "kidney-output",
+   "fine-vf",
+   "measles-mcv2",
+   "ctg-gap-women"
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "number": 29,
+  "difficulty": "",
+  "ids": [
+   "bystander-cpr",
+   "endo-delay",
+   "kidney-output",
+   "statin-nnh-diabetes",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "number": 30,
+  "difficulty": "",
+  "ids": [
+   "ohca-utstein",
+   "kidney-filter",
+   "endo-delay",
+   "statin-nnt",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "number": 31,
+  "difficulty": "",
+  "ids": [
+   "quit-40",
+   "measles-mcv2",
+   "bystander-cpr",
+   "kidney-filter",
+   "ctg-gap-men"
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "number": 32,
+  "difficulty": "",
+  "ids": [
+   "ctg-remote",
+   "fine-vf",
+   "quit-40",
+   "kidney-filter",
+   "measles-mcv2"
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "number": 33,
+  "difficulty": "",
+  "ids": [
+   "kidney-output",
+   "ohca-survival-au",
+   "quit-40",
+   "ctg-gap-men",
+   "measles-mcv2"
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "number": 34,
+  "difficulty": "",
+  "ids": [
+   "kidney-output",
+   "ctg-gap-women",
+   "statin-nnt",
+   "measles-mcv2",
+   "fine-vf"
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "number": 35,
+  "difficulty": "",
+  "ids": [
+   "statin-nnh-diabetes",
+   "bystander-cpr",
+   "kidney-output",
+   "endo-delay",
+   "zero-dose"
+  ]
+ },
+ {
+  "date": "2027-01-31",
+  "number": 36,
+  "difficulty": "",
+  "ids": [
+   "measles-mcv2",
+   "statin-nnt",
+   "ohca-utstein",
+   "kidney-output",
+   "ctg-remote"
+  ]
+ }
+]
