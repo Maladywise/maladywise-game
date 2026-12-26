@@ -157,6 +157,12 @@ def quiz_pool(pages):
             if not li:
                 continue
             body = chunk.split("</details>")[0]
+            # A question that leans on a picture or a case vignette cannot be
+            # carried into another quiz's pool: the figure and the vignette are
+            # left behind and the question arrives unanswerable ("What does this
+            # PSMA PET/CT show?" with no scan). Leave those on their own page.
+            if "<figure" in body or "qk-case" in body:
+                continue
             q = re.search(r'<h3 class="qk-p">(.*?)</h3>', body, re.S)
             opts = re.search(r'<ol class="qk-opts"[^>]*>(.*?)</ol>', body, re.S)
             if not q or not opts:
