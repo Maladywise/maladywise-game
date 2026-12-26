@@ -158,6 +158,26 @@ OURS = {
     "Anabolic steroids": "/stimulant-toxicity/",
     "Adrenaline": "/stimulant-toxicity/",
     "Low sodium from water and MDMA": "/stimulant-toxicity/",
+    # 26 Dec 2026: medicines and recreational sedatives.
+    "Clozapine": "/medicine-overdose/",
+    "Gliclazide": "/medicine-overdose/",
+    "Insulin": "/medicine-overdose/",
+    "Isoniazid": "/medicine-overdose/",
+    "Lithium": "/medicine-overdose/",
+    "Phenytoin": "/medicine-overdose/",
+    "Theophylline": "/medicine-overdose/",
+    "Vincristine": "/medicine-overdose/",
+    "Senna": "/medicine-overdose/",
+    "Potassium concentrate": "/medicine-overdose/",
+    "Oil of wintergreen": "/medicine-overdose/",
+    "Low-salt substitute plus medicines": "/medicine-overdose/",
+    "GHB": "/recreational-sedative-toxicity/",
+    "Ketamine": "/recreational-sedative-toxicity/",
+    "Dextromethorphan": "/recreational-sedative-toxicity/",
+    "Loperamide": "/recreational-sedative-toxicity/",
+    "Nitazene": "/recreational-sedative-toxicity/",
+    "Xylazine": "/recreational-sedative-toxicity/",
+    "Vape liquid": "/recreational-sedative-toxicity/",
 }
 
 # Answers that are envenoming or a natural toxin rather than a drug or chemical.

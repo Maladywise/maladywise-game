@@ -243,6 +243,10 @@
   // first. The round still climbs from easiest to hardest and still ends on the hardest
   // question available; how many sit on each rung depends on what has been written.
   var IDEAL = { 1: 3, 2: 3, 3: 3, 4: 1 };
+  // 26 Dec 2026 (owner): cap the einstein rung. Late in a bank the easier unseen questions run
+  // out and a round could come back as ten einstein questions in a row - correct by the rules,
+  // miserable to play. Three is enough of a sting.
+  var MOST = { 1: 10, 2: 10, 3: 10, 4: 3 };
   function lvOf(q) { var v = +(q.getAttribute("data-lv") || 0); return v >= 1 && v <= 4 ? v : 2; }
 
   // Four shelves per level: the quiz's own unseen questions, borrowed unseen, its own seen,
@@ -275,7 +279,7 @@
     for (var guard = 0; slots < n && guard < 40; guard++) {
       var best = 0, bestD = 99;
       for (lv = 1; lv <= 4; lv++) {
-        if (!left[lv]) continue;
+        if (!left[lv] || want[lv] >= MOST[lv]) continue;
         // prefer the rung closest to where the ideal ran out, so the curve stays smooth
         var d = want[lv] < IDEAL[lv] ? 0 : want[lv] - IDEAL[lv] + 1;
         if (d < bestD) { bestD = d; best = lv; }
@@ -288,7 +292,10 @@
     for (lv = 1; lv <= 4; lv++) left[lv] = count(fresh, lv) + count(stale, lv) - want[lv];
     for (var g2 = 0; slots < n && g2 < 40; g2++) {
       var pick2 = 0;
-      for (lv = 1; lv <= 4; lv++) if (left[lv] > 0 && (!pick2 || want[lv] < want[pick2])) pick2 = lv;
+      for (lv = 1; lv <= 4; lv++) {
+        if (left[lv] <= 0 || want[lv] >= MOST[lv]) continue;
+        if (!pick2 || want[lv] < want[pick2]) pick2 = lv;
+      }
       if (!pick2) break;
       want[pick2]++; left[pick2]--; slots++;
     }
@@ -296,14 +303,24 @@
     for (lv = 1; lv <= 4; lv++) { for (var k = 0; k < want[lv]; k++) plan.push(lv); }
     // Fill order matters more than the plan does. An unseen question one rung away beats a
     // repeat on the exact rung, which is what stops round two asking the same things.
+    // The cap has to hold here, not only in the plan. When the easier unseen questions run out,
+    // the spread below is what reaches for a harder rung, and that is how a round of ten
+    // einstein questions happened: the plan asked for easy ones and the fill substituted.
+    var taken = { 1: 0, 2: 0, 3: 0, 4: 0 };
+    function grab(group, lv) {
+      if (lv < 1 || lv > 4) return null;
+      if (taken[lv] >= MOST[lv]) return null;
+      for (var i = 0; i < group.length; i++) {
+        if (group[i][lv].length) { taken[lv]++; return group[i][lv].shift(); }
+      }
+      return null;
+    }
     function from(group, lv, spread) {
-      for (var i = 0; i < group.length; i++) if (group[i][lv].length) return group[i][lv].shift();
-      if (!spread) return null;
+      var q = grab(group, lv);
+      if (q || !spread) return q;
       for (var d = 1; d <= 3; d++) {
-        for (var j = 0; j < group.length; j++) {
-          if (group[j][lv - d] && group[j][lv - d].length) return group[j][lv - d].shift();
-          if (group[j][lv + d] && group[j][lv + d].length) return group[j][lv + d].shift();
-        }
+        q = grab(group, lv - d) || grab(group, lv + d);
+        if (q) return q;
       }
       return null;
     }

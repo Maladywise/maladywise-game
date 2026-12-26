@@ -120,8 +120,8 @@
 "u": "/stimulant-toxicity/"
 },
 "Clozapine": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Cocaine": {
 "k": "sheet",
@@ -176,8 +176,8 @@
 "u": "/mushroom-poisoning/"
 },
 "Dextromethorphan": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/recreational-sedative-toxicity/"
 },
 "Dieffenbachia": {
 "k": "sheet",
@@ -240,16 +240,16 @@
 "u": "/bites-and-stings/"
 },
 "GHB": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/recreational-sedative-toxicity/"
 },
 "Giant hogweed": {
 "k": "sheet",
 "u": "/plant-poisoning/"
 },
 "Gliclazide": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Grapefruit juice": {
 "k": "library",
@@ -288,8 +288,8 @@
 "u": "/organophosphate-poisoning/"
 },
 "Insulin": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Iodine": {
 "k": "sheet",
@@ -304,8 +304,8 @@
 "u": "/irukandji-syndrome/"
 },
 "Isoniazid": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Ivermectin": {
 "k": "library",
@@ -320,8 +320,8 @@
 "u": "/plant-poisoning/"
 },
 "Ketamine": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/recreational-sedative-toxicity/"
 },
 "Lamp oil": {
 "k": "sheet",
@@ -352,24 +352,24 @@
 "u": "/plant-poisoning/"
 },
 "Lithium": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Long-acting oxycodone": {
 "k": "sheet",
 "u": "/medicines/opioids/"
 },
 "Loperamide": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/recreational-sedative-toxicity/"
 },
 "Low sodium from water and MDMA": {
 "k": "sheet",
 "u": "/stimulant-toxicity/"
 },
 "Low-salt substitute plus medicines": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Mercury cream": {
 "k": "sheet",
@@ -412,8 +412,8 @@
 "u": "/niacin/"
 },
 "Nitazene": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/recreational-sedative-toxicity/"
 },
 "Nitrogen dioxide": {
 "k": "sheet",
@@ -428,8 +428,8 @@
 "u": "/plant-poisoning/"
 },
 "Oil of wintergreen": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Oleander": {
 "k": "sheet",
@@ -468,8 +468,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Phenytoin": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Phosphine": {
 "k": "sheet",
@@ -484,8 +484,8 @@
 "u": "/vitamin-a/"
 },
 "Potassium concentrate": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Pre-workout": {
 "k": "sheet",
@@ -560,8 +560,8 @@
 "u": "/scombroid/"
 },
 "Senna": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Serotonin toxicity": {
 "k": "sheet",
@@ -612,8 +612,8 @@
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Theophylline": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Thornapple": {
 "k": "sheet",
@@ -640,16 +640,16 @@
 "u": "/plant-poisoning/"
 },
 "Vape liquid": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/recreational-sedative-toxicity/"
 },
 "Verapamil": {
 "k": "sheet",
 "u": "/medicines/calcium-channel-blockers/"
 },
 "Vincristine": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/medicine-overdose/"
 },
 "Vitamin A": {
 "k": "sheet",
@@ -688,8 +688,8 @@
 "u": "/plant-poisoning/"
 },
 "Xylazine": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/recreational-sedative-toxicity/"
 },
 "Yew": {
 "k": "sheet",
