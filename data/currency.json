@@ -5,6 +5,66 @@
   "result": "ok",
   "tier": 1
  },
+ "atrial-fibrillation": {
+  "checked": "2026-12-26",
+  "note": "CHA2DS2-VA is current Australian practice (NHF/CSANZ 2018, echoed by 2024 ESC); page describes a sex-free score and the calculator leads with VA. Anticoagulation thresholds 0/1/2+ unchanged.",
+  "result": "ok",
+  "tier": 1
+ },
+ "cellulitis": {
+  "checked": "2026-12-26",
+  "note": "Flucloxacillin/cefalexin still first-line for non-purulent cellulitis; PATCH I prophylaxis figures unchanged.",
+  "result": "ok",
+  "tier": 1
+ },
+ "cholesterol": {
+  "checked": "2026-12-26",
+  "note": "Matches 2023 Australian CVD risk guideline: assess all 45-79, diabetes from 35, First Nations from 30, 5-year risk via Aus CVD Risk Calculator.",
+  "result": "ok",
+  "tier": 1
+ },
+ "chronic-pain": {
+  "checked": "2026-12-26",
+  "note": "ICD-11 chronic primary pain and IASP nociplastic descriptor current; 1 in 5 aged 45+ still the AIHW figure.",
+  "result": "ok",
+  "tier": 1
+ },
+ "coeliac-disease": {
+  "checked": "2026-12-26",
+  "note": "Testing order (tTG-IgA with total IgA, then biopsy in adults), gluten challenge and HLA rule-out all current per Coeliac Australia.",
+  "result": "ok",
+  "tier": 1
+ },
+ "copd": {
+  "checked": "2026-12-26",
+  "note": "COPD-X framework unchanged: smoking cessation, pulmonary rehab, vaccines, stepped inhalers, written action plan, home oxygen for resting hypoxaemia.",
+  "result": "ok",
+  "tier": 1
+ },
+ "covid": {
+  "checked": "2026-12-26",
+  "note": "ATAGI advice changed when COVID vaccines joined the NIP on 1 Oct 2026: 75+ now two funded doses a year ~6 months apart; 65-74 one a year with a second only to consider if medical risk condition or immunocompromise; under 65 without risk factors no longer routinely recommended and not funded; First Nations 50-74 with risk conditions added; pregnancy from 20 weeks. Page and FAQ rewritten.",
+  "result": "changed",
+  "tier": 1
+ },
+ "dementia": {
+  "checked": "2026-12-26",
+  "note": "Donanemab (Kisunla, TGA May 2025) and lecanemab (Leqembi, TGA Sep 2025) now registered for early Alzheimer's; neither PBS-listed; APOE e4 homozygotes excluded; 2026 Cochrane review found small benefit. Replaced the vague 'availability is limited' line with specifics.",
+  "result": "changed",
+  "tier": 1
+ },
+ "diabetic-foot-infection": {
+  "checked": "2026-12-26",
+  "note": "Probe-to-bone, delayed X-ray changes and MRI as the settling test all current per IWGDF.",
+  "result": "ok",
+  "tier": 1
+ },
+ "diabetic-ketoacidosis": {
+  "checked": "2026-12-26",
+  "note": "Reviewed 11 Dec 2026; no guideline change since.",
+  "result": "ok",
+  "tier": 1
+ },
  "heart-attack": {
   "checked": "2026-12-26",
   "note": "2025 NHF/CSANZ: ACOMI adopted; page rewritten 26 Dec 2026",
