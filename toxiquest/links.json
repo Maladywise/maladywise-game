@@ -12,8 +12,8 @@
 "u": "/stimulant-toxicity/"
 },
 "Altitude sickness": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/outdoor-exposure/"
 },
 "Amitriptyline": {
 "k": "sheet",
@@ -92,8 +92,8 @@
 "u": "/carbon-monoxide-poisoning/"
 },
 "Carprofen": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/veterinary-medicine-poisoning/"
 },
 "Castor beans": {
 "k": "sheet",
@@ -224,8 +224,8 @@
 "u": "/medicines/opioids/"
 },
 "Fermented seal": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/botulism/"
 },
 "Fly agaric": {
 "k": "sheet",
@@ -272,16 +272,16 @@
 "u": "/plant-poisoning/"
 },
 "Honey": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/botulism/"
 },
 "Hydrogen sulfide": {
 "k": "sheet",
 "u": "/toxic-gas-exposure/"
 },
 "Hypothermia": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/outdoor-exposure/"
 },
 "Insecticide concentrate": {
 "k": "sheet",
@@ -308,8 +308,8 @@
 "u": "/medicine-overdose/"
 },
 "Ivermectin": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/veterinary-medicine-poisoning/"
 },
 "Jack jumper ant": {
 "k": "sheet",
@@ -456,16 +456,16 @@
 "u": "/bites-and-stings/"
 },
 "Paralytic shellfish poisoning": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/seafood-toxins/"
 },
 "Paraquat": {
 "k": "library",
 "u": "https://litfl.com/tox-library/toxicants/"
 },
 "Permethrin": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/veterinary-medicine-poisoning/"
 },
 "Phenytoin": {
 "k": "sheet",
@@ -500,8 +500,8 @@
 "u": "/stimulant-toxicity/"
 },
 "Pufferfish": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxins/"
+"k": "sheet",
+"u": "/seafood-toxins/"
 },
 "Rat bait": {
 "k": "sheet",
@@ -540,8 +540,8 @@
 "u": "/stimulant-toxicity/"
 },
 "Satay skewers": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/anaphylaxis/"
 },
 "Scombroid": {
 "k": "sheet",
@@ -576,8 +576,8 @@
 "u": "/cyanide-poisoning/"
 },
 "Snow blindness": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/outdoor-exposure/"
 },
 "Soluble aspirin": {
 "k": "sheet",
@@ -608,8 +608,8 @@
 "u": "/thallium/"
 },
 "The sun": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/heatstroke/"
 },
 "Theophylline": {
 "k": "sheet",
@@ -624,8 +624,8 @@
 "u": "/snake-bite/"
 },
 "Tilmicosin": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/veterinary-medicine-poisoning/"
 },
 "Toluene": {
 "k": "sheet",
@@ -664,8 +664,8 @@
 "u": "/medicines/blood-thinners/"
 },
 "Water bottles": {
-"k": "library",
-"u": "https://litfl.com/tox-library/toxicants/"
+"k": "sheet",
+"u": "/outdoor-exposure/"
 },
 "Water hemlock": {
 "k": "sheet",

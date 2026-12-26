@@ -35,6 +35,22 @@ SPECIFIC = {}
 # 25 Dec 2026: answers whose subject we already cover under another name. Checked that each
 # target exists and genuinely covers the agent, so these need an alias rather than a new sheet.
 OURS = {
+    # 26 Dec 2026: the last answers that were falling through to a generic library link.
+    # Four new cluster sheets, plus aliases where an existing page already covers it.
+    "Fermented seal": "/botulism/",
+    "Honey": "/botulism/",
+    "Paralytic shellfish poisoning": "/seafood-toxins/",
+    "Pufferfish": "/seafood-toxins/",
+    "Altitude sickness": "/outdoor-exposure/",
+    "Hypothermia": "/outdoor-exposure/",
+    "Snow blindness": "/outdoor-exposure/",
+    "Water bottles": "/outdoor-exposure/",
+    "The sun": "/heatstroke/",
+    "Satay skewers": "/anaphylaxis/",
+    "Carprofen": "/veterinary-medicine-poisoning/",
+    "Ivermectin": "/veterinary-medicine-poisoning/",
+    "Tilmicosin": "/veterinary-medicine-poisoning/",
+    "Permethrin": "/veterinary-medicine-poisoning/",
     "Irukandji": "/irukandji-syndrome/",
     "Box jellyfish": "/marine-stings/",
     "Bluebottle": "/marine-stings/",

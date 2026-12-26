@@ -2224,23 +2224,24 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }).join("") + "</div>";
     }
     // 25 Dec 2026 (owner): "change Test what you know to Medical Quizzes - have squares for
-    // each like the games but rotate through them so each day has 3 new quizzes - 3 on mobile
-    // and 5 on desktop." The row shows five; a phone sees three because the last two are
-    // hidden by CSS rather than by guessing the screen width in JS. The window moves on by
-    // however many are shown, so a phone and a desktop both get a fresh set each day.
+    // each like the games but rotate through them". 26 Dec: five on desktop, six on a phone,
+    // because a phone lays them out three to a row and six fills two rows cleanly while five
+    // leaves a gap. Six are rendered and the last is hidden on wide screens, so the count
+    // stays a CSS decision rather than a guess at the screen width in JS. The window moves on
+    // by six a day, so a phone gets a wholly fresh set and a desktop never repeats one.
     function quizRow() {
       if (NORMIE) return "";
       var all = window.MW_QUIZZES || [], n = cnt("quizzes");
       if (!all.length) return "";
-      var SHOWN = 5;
+      var SHOWN = 6;
       var day = Math.floor(Date.parse(sydToday() + "T00:00:00Z") / 864e5);
-      var start = (day * 3) % all.length;   // three new a day on a phone
+      var start = (day * SHOWN) % all.length;
       var pick = [];
       for (var i = 0; i < Math.min(SHOWN, all.length); i++) pick.push(all[(start + i) % all.length]);
-      return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2>Medical quizzes</h2><span>' +
+      return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2><a href="/quizzes/">Medical quizzes</a></h2><span>' +
         (n ? n + " quizzes" : "Quizzes") + ', untimed, with every answer explained.</span></div>' +
         '<div class="tl-grid qz-grid">' + pick.map(function (q, i) {
-          return '<a class="tl qz-tl' + (i >= 3 ? " qz-wide" : "") + '" href="' + q.u + '">' +
+          return '<a class="tl qz-tl' + (i >= 5 ? " qz-phone" : "") + '" href="' + q.u + '">' +
             '<img src="' + q.i + '" width="40" height="40" alt="" loading="lazy">' +
             "<b>" + esc2(q.n) + "</b>" + (q.t ? "<small>" + esc2(q.t) + "</small>" : "") + "</a>";
         }).join("") + "</div>" +

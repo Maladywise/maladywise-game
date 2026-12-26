@@ -622,6 +622,13 @@
 "label": "Condition",
 "title": "Boils and Staph Skin Infections"
 },
+"botulism": {
+"url": "/botulism/",
+"key": "041c09e9ec1f",
+"v": "6162bb46",
+"label": "Condition",
+"title": "Botulism"
+},
 "bowel-cancer": {
 "url": "/bowel-cancer/",
 "key": "f0daa55a722a",
@@ -4178,6 +4185,13 @@
 "label": "Condition",
 "title": "Otosclerosis"
 },
+"outdoor-exposure": {
+"url": "/outdoor-exposure/",
+"key": "4d871f01fa5a",
+"v": "8cee3020",
+"label": "Condition",
+"title": "Outdoor exposure"
+},
 "ovarian-cancer": {
 "url": "/ovarian-cancer/",
 "key": "c44eca7f5bc4",
@@ -5094,6 +5108,13 @@
 "v": "3e156d95",
 "label": "Condition",
 "title": "Scurvy"
+},
+"seafood-toxins": {
+"url": "/seafood-toxins/",
+"key": "0589e0c86a74",
+"v": "24562f8a",
+"label": "Condition",
+"title": "Seafood toxins"
 },
 "seb-derm": {
 "url": "/seb-derm/",
@@ -6347,6 +6368,13 @@
 "v": "f35cd397",
 "label": "Practice quiz",
 "title": "Vertigo"
+},
+"veterinary-medicine-poisoning": {
+"url": "/veterinary-medicine-poisoning/",
+"key": "de223f1b7f66",
+"v": "082eac12",
+"label": "Condition",
+"title": "Veterinary medicines"
 },
 "viral-myocarditis": {
 "url": "/viral-myocarditis/",
