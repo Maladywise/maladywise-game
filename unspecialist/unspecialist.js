@@ -369,7 +369,7 @@
     var has = function (id) { return cur.used.indexOf(id) >= 0; };
     var chips = c.actions.filter(function (a) { return a.g === g && (!a.needs || has(a.needs)); }).map(function (a) {
       var done = has(a.id);
-      return '<button type="button" class="us-chip' + (a.flag === "else" ? " else" : "") + (done ? " done" : "") + '" data-act="ask" data-id="' + a.id + '"' + (done ? " disabled" : "") + ">" + esc(a.label) + " · " + (done ? "done" : a.min + " min") + "</button>";
+      return '<button type="button" class="us-chip' + (done ? " done" : "") + '" data-act="ask" data-id="' + a.id + '"' + (done ? " disabled" : "") + ">" + esc(a.label) + " · " + (done ? "done" : a.min + " min") + "</button>";
     }).join("");
     return chips ? '<div class="us-grp"><span class="us-glabel">' + label + '</span><div class="us-chips">' + chips + "</div></div>" : "";
   }
@@ -387,7 +387,13 @@
     var tabH = '<div class="us-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" aria-selected="' + (cur.tab === t[0]) + '" class="' + (cur.tab === t[0] ? "on" : "") + (t[2] ? " ok" : "") + '" data-act="tab" data-t="' + t[0] + '">' + (t[2] ? "&#10003; " : "") + t[1] + "</button>"; }).join("") + "</div>";
     var panel = "";
     if (cur.tab === "dx") panel = '<p class="us-plabel">Most likely diagnosis (pick one)</p>' + c.dx.options.map(function (o, k) { return opt("dx", k, o, cur.dx === k); }).join("");
-    if (cur.tab === "plan") panel = '<p class="us-plabel">Plan (pick all that apply)</p>' + c.plan.options.map(function (o, k) { return opt("plan", k, o, cur.plan.indexOf(k) >= 0, true); }).join("");
+    if (cur.tab === "plan") {
+      var lk = planLinks(c);
+      panel = '<p class="us-plabel">Plan (pick all that apply)</p>' + c.plan.options.map(function (o, k) {
+        var fromConsult = lk[k] && cur.used.indexOf(lk[k]) >= 0;
+        return opt("plan", k, o, cur.plan.indexOf(k) >= 0, true, fromConsult ? "already done" : "");
+      }).join("");
+    }
     if (cur.tab === "safety") panel = '<p class="us-plabel">Safety-net advice (pick one)</p>' + c.safety.options.map(function (o, k) { return opt("safety", k, o, cur.safety === k); }).join("");
     if (cur.tab === "bill") {
       var pm = procMins(c, cur.used), ex = extrasOf(c), sel = cur.extra || [];
@@ -407,13 +413,45 @@
         '<p class="us-who">' + esc(c.who) + "</p>" +
       "</div>" +
       chipGroup(c, cur, "h", "Ask (each costs time)") + (notes ? '<div class="us-notes">' + notes + "</div>" : "") +
-      chipGroup(c, cur, "e", "Examine") + chipGroup(c, cur, "t", "Tests") +
+      chipGroup(c, cur, "e", "Examine") + chipGroup(c, cur, "t", "Tests and actions") +
       '<div class="us-decide">' + tabH + '<div class="us-panel" role="tabpanel">' + panel + "</div></div>" +
       '<button type="button" class="us-btn" data-act="finish"' + (ready ? "" : " disabled") + ">" + (ready ? "Finish consult" : "Choose a diagnosis, plan, safety-net and billing") + "</button>" +
       '<div class="us-scored"><span class="us-kick">Scored on</span><div class="us-five"><span>Safety</span><span>Accuracy</span><span>Time</span><span>Patient</span><span>Billing</span></div><span class="us-fu">' + fu + "</span></div>";
   }
-  function opt(kind, k, text, on, multi) {
-    return '<button type="button" class="us-opt sm' + (on ? " sel" : "") + (multi ? " multi" : "") + '" aria-pressed="' + !!on + '" data-act="choose" data-kind="' + kind + '" data-k="' + k + '">' + esc(text) + "</button>";
+  // A test ordered during the consult should not have to be ticked again in the
+  // plan. These match plan options to actions already taken, skipping options
+  // that negate the action ("Do not give aspirin before imaging").
+  var PLAN_STRIP = /\b(now|today|immediately|first|properly|urgently|and|the|a|an|to|for|with|of|in|on|at)\b/g;
+  var PLAN_NEG = /\b(wait for|before deciding|before treating|rather than|instead of|only if|decline|refuse|do not)\b/;
+  function planNorm(s) {
+    return String(s || "").toLowerCase().replace(/[^a-z0-9 ]/g, " ")
+      .replace(PLAN_STRIP, " ").replace(/\s+/g, " ").trim();
+  }
+  function planLinks(c) {
+    if (c._plink) return c._plink;
+    var map = {};
+    (c.plan.options || []).forEach(function (o, k) {
+      var no = planNorm(o);
+      if (!no) return;
+      c.actions.forEach(function (a) {
+        if (a.g !== "t" || map[k]) return;
+        var na = planNorm(a.label);
+        if (!na) return;
+        // exact match is safe at any length; a partial match needs enough text
+        // behind it that it cannot be a coincidence
+        var exact = na === no;
+        if (!exact && (na.length < 10 || no.length < 10)) return;
+        if (!exact && na.indexOf(no) < 0 && no.indexOf(na) < 0) return;
+        if (PLAN_NEG.test(String(o).toLowerCase()) && !PLAN_NEG.test(String(a.label).toLowerCase())) return;
+        map[k] = a.id;
+      });
+    });
+    c._plink = map;
+    return map;
+  }
+
+  function opt(kind, k, text, on, multi, tag) {
+    return '<button type="button" class="us-opt sm' + (on ? " sel" : "") + (multi ? " multi" : "") + '" aria-pressed="' + !!on + '" data-act="choose" data-kind="' + kind + '" data-k="' + k + '">' + esc(text) + (tag ? ' <em class="us-didtag">' + esc(tag) + "</em>" : "") + "</button>";
   }
   function levelFor(m) { return m < 6 ? 0 : m < 20 ? 1 : m < 40 ? 2 : 3; }
   function scoreCase(c, cur, slot, slots) {
@@ -464,6 +502,7 @@
     var sc = { safety: clamp(safety), acc: clamp(acc), time: clamp(time), pc: clamp(100 * pg / pw), bill: clamp(bill) };
     sc.total = clamp((sc.safety + sc.acc + sc.time + sc.pc + sc.bill) / 5);
     sc.claim = claim; sc.orders = (typeof orders !== 'undefined') ? orders : []; sc.billSrc = ex.map(function (x) { return x.src; }).filter(Boolean);
+    missed.sort(function (a, b) { return (b.red ? 1 : 0) - (a.red ? 1 : 0); });
     sc.mins = mins; sc.over = over; sc.missed = missed; sc.danger = danger; sc.lastCrit = lastCrit;
     sc.critEarly = !!c.critical && slot <= 1;
     return sc;
@@ -697,6 +736,10 @@
     var cl = S.days[TODAY] && S.days[TODAY].clinic, cur = cl && cl.cur;
     if (act === "ask" && cur) {
       var id = b.getAttribute("data-id"); if (cur.used.indexOf(id) < 0) cur.used.push(id);
+      var cse = byId(D.cases, cur.id), lk = planLinks(cse);
+      Object.keys(lk).forEach(function (k) {
+        if (lk[k] === id && cur.plan.indexOf(+k) < 0) cur.plan.push(+k);
+      });
       save(); render(true);
       var last = app.querySelector(".us-notes > :last-child"); if (last && last.scrollIntoView) last.scrollIntoView({ block: "nearest", behavior: "smooth" });
       return;

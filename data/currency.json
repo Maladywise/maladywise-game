@@ -1,0 +1,14 @@
+{
+ "asthma": {
+  "checked": "2026-12-26",
+  "note": "Australian Asthma Handbook current",
+  "result": "ok",
+  "tier": 1
+ },
+ "heart-attack": {
+  "checked": "2026-12-26",
+  "note": "2025 NHF/CSANZ: ACOMI adopted; page rewritten 26 Dec 2026",
+  "result": "changed",
+  "tier": 1
+ }
+}
