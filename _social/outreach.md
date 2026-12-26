@@ -24,131 +24,223 @@ Standing rules for every submission:
   society pages, FOAMed link pages and newsletters get a page that lists many things, normally
   /medical-games/, or /quizzes/ where the audience is revision rather than play. A single game
   reads as an advert on a resource list; a hub reads as a resource.
+- No outreach emails are drafted or sent on a schedule (owner, 13 Dec 2026). This task reports;
+  the owner says in chat what gets submitted.
 
-| Site | Game | Submitted | Status (checked 20 Dec 2026) |
-|---|---|---|---|
-| DleCentral (dlecentral.com) | Dxtective | 2026-12-20 | NOT LISTED after two re-checks. Site now lists 268 games and has added other medical ones since we submitted; /games sweep and site search both find nothing. Their paid tiers are $9 homepage, $19 pinned. Treat as a dud; do not pay. Leave the link on /puzzle-friends/ and check again in February |
-| Dles (dles.gg) | Dxtective | 2026-12-20 | Queued, ~13 months. Not visible, as expected |
-| Nestdle (nestdle.com) | Dxtective | 2026-12-20 | In review, ~2 days. Full A–Z swept, not yet listed |
-| relaydle (relaydle.com) | Dxtective | 2026-12-20 | In review. Not yet listed. Reciprocal link given on /puzzle-friends/ |
-| Dle Hunt (dlehunt.com) | Dxtective | 2026-12-20 | Queued, ~163 days, nofollow. Not visible, as expected |
-| Dailydle (dailydle.org) | Anatomegaly | 2026-12-20 | Queued, est. Apr 2028. Not visible, as expected |
-| Dailydles (dailydles.com) | Dxtective | 2026-12-20 | In review, ~1 week. Not yet listed |
-| Indielisted (indielisted.com) | Dxtective | 2026-12-20 | Queued, est. Apr 2027. Not visible, as expected |
-| 0x9 dles (dailies.0x9.ca) | Dxtective | 2026-12-20 | In review. Not yet listed |
-| Krillionverse (krillionverse.com) | Dxtective | 2026-12-20 | In review. Full A–Z of 456 games swept, not listed |
-| The Dles (dles.aukspot.com) | Dxtective | 2026-12-20 | Suggested via Tally form. Changelog updated 19 Dec (10 dles added that day), so turnaround looks fast |
+## Submissions, all made 20 Dec 2026
 
-All 11 were submitted and logged on 20 Dec 2026 and checked the same day, so nothing could
-reasonably be live yet. No rejections, no removals, and none of the 11 directories has gone
-dead or paid-only. Every one still takes free submissions. Next week is the first review
-where a status change should be expected.
+Status column checked 27 Dec 2026 (one week on). Nothing has gone live anywhere.
 
-## Round 2, submitted 20 Dec 2026
-
-| Site | Game | Status |
+| Site | Game | Status (checked 27 Dec 2026) |
 |---|---|---|
-| Playlin (playlin.io) | Zebritis + Dxtective + Anatomegaly | In review. Their form asks for multiple games and reviews them as a set, which is faster. Queue slow through Dec for their 2026 Awards |
-| Listdle (listdle.com) | Dxtective | In review, ~1 week. Category Mystery |
-| Best Daily Games (bestdaily.games) | Dxtective | In review. Logic & deduction. Reference af9ac52b-dead-425a-89aa-dcee7c053d6d |
-| DLEDB (dledb.com) | Dxtective | In review, free tier. Science & Nature. Reference b78e1d13-5bea-4573-a0b7-d4c74041b67c |
+| DleCentral (dlecentral.com) | Dxtective | NOT LISTED, third re-check. /games (10 pages) and /play both swept. Catalogue has SHRUNK 268 → 233 games in a week, so they are pruning, not adding. Dud: do not pay, do not re-pitch. Leave the link on /puzzle-friends/ and look again in February |
+| Dles (dles.gg) | Dxtective | Not listed. 1,434 games swept. As expected (~13-month queue) |
+| Nestdle (nestdle.com) | Dxtective | GONE QUIET. Full sweep of 672 games, complete D-section, absent. Their stated "~2 days" review is now 7 days overdue |
+| relaydle (relaydle.com) | Dxtective | Not listed. Complete A–Z read, all 49 D-titles. We gave them a reciprocal badge on 20 Dec and have had nothing back |
+| Dle Hunt (dlehunt.com) | Dxtective | Still queued. 1,437 games swept. As expected (~163 days, nofollow) |
+| Dailydle (dailydle.org) | Anatomegaly | Still queued. As expected (est. Apr 2028) |
+| Dailydles (dailydles.com) | Dxtective | GONE QUIET, and the clearest negative of the lot: /new shows a 27-game batch published 22 Dec, two days after our submission, without us. Also absent from /archive |
+| Indielisted (indielisted.com) | Dxtective | Still queued. As expected (est. Apr 2027) |
+| 0x9 dles (dailies.0x9.ca) | Dxtective | Not yet listed, but the check is not conclusive: the page shows only a sample of 1,214 games and no D-titles were visible |
+| Krillionverse (krillionverse.com) | Dxtective | Not listed. Complete D-section (32 titles) read. Catalogue now well past the 456 games recorded last week |
+| The Dles (dles.aukspot.com) | Dxtective | NOT LISTED, conclusive two ways. Full A–Z of 822 games, and their changelog is current to 24 Dec with adds on 19, 22 and 24 Dec and no entry for us. They are processing submissions and have skipped ours |
+| Playlin (playlin.io) | Zebritis + Dxtective + Anatomegaly | Not listed. ~1,002 games, and /collections/just-added/ shows 20 adds this week, none of ours. Their form reviews multiple games as a set, so this is one decision, not three |
+| Listdle (listdle.com) | Dxtective | NOT LISTED, conclusive. Entire A–Z read, 1,113 games. The Mystery category we were pitched for still holds only 10 games |
+| Best Daily Games (bestdaily.games) | Dxtective | NOT LISTED, conclusive. Whole directory swept; Logic & deduction holds 7 games (Stratego, Othello, Cat Sudoku, NYT Pips, Murdle, Drink the Ocean, Pyralinks). 60 games total. Reference af9ac52b-dead-425a-89aa-dcee7c053d6d |
+| DLEDB (dledb.com) | Dxtective | Not yet listed. Not in the 20 most recent of 1,669 on "recently added"; no keyword search available, so not conclusive. Their free tier is ~7 business days, which has now passed. Reference b78e1d13-5bea-4573-a0b7-d4c74041b67c |
 
-Blocked, both need the owner to sign in:
+Read on this, one week in: the three directories that demonstrably published new batches AFTER
+our submissions without including us (dles.aukspot.com, dailydles.com, playlin.io) are not merely
+slow. Nestdle and Listdle are past their own stated windows. The long-queue sites (dles.gg,
+dlehunt, dailydle, indielisted) are behaving exactly as advertised and need no action for months.
+Nothing has been rejected in writing, nothing has gone dead, and no directory has gone paid-only.
+
+Caveat on method: several of this week's checks came from stored copies dated 26 Dec, a day
+stale (dles.aukspot, nestdle, dlecentral, relaydle, listdle, krillionverse, dles.gg, dledb,
+dailies.0x9.ca, indielisted, playlin). A listing that went live on 26–27 Dec could have been
+missed on those.
+
+Blocked, both still need the owner to sign in:
 - DLE Games (dlegames.org) — form filled and kept, then demands Google sign-in to send.
 - Alldle (alldle.net) — the suggestion form is two fields and needs no account, but ticking
   "I made this game" switches it to "Continue as its creator" and demands an account. We do not
   submit our own game without declaring it, so this one waits. Low value anyway: 3,747 games,
   largely scraped.
 
-All the Dles (allthedles.com) — reciprocal link added to /puzzle-friends/ on 20 Dec 2026 ("Where to find us"), which is what they require. Email drafted for the owner to approve and send from maladywise@gmail.com to contact@allthedles.com. Not sent.
+All the Dles (allthedles.com) — reciprocal link added to /puzzle-friends/ on 20 Dec 2026 ("Where
+to find us"), which is what they require. An email to contact@allthedles.com was drafted on 20 Dec
+for the owner to approve and send from maladywise@gmail.com. Not sent, and no email has been
+drafted since (owner's 13 Dec rule).
 
-## New prospects this week (found 20 Dec 2026, nothing submitted)
-
-Puzzle and daily-game directories, best first:
-
-| Site | Submit page | Account? | Paid fast-track | Queue | Best fit |
-|---|---|---|---|---|---|
-| Playlin (playlin.io) | /submit/ | No | None found | Slow through Dec (2026 Awards) | Zebritis → `rarity` tag / "Games Like Krillion" shelf. Then Dxtective → logic & deduction |
-| Listdle (listdle.com) | /submit/ | No | None on submit page (some listings marked Sponsored) | "within a week or so" | Dxtective → `Mystery` (only 10 games there) |
-| DLE Games (dlegames.org) | /submit | Not stated | No submission fee (player ad-removal only) | Not stated | Dxtective → Quiz & Trivia; Arrhythmix/Anatomegaly → Science & Nature |
-| Best Daily Games (bestdaily.games) | /submit/ | No | None | Not stated | Dxtective → Logic & deduction. Only ~60 games: good standards, tiny audience |
-| Alldle (alldle.net) | /submit | No, no email either | None | Not stated | Has an Educational games shelf. Claims 3,742 games, so largely scraped: link value only |
-| DLEDB (dledb.com) | /submit | No | Fast Review $9.90; Featured $19.90; Spotlight $29.90; Homepage Sponsor $39.90 | ~7 business days free | Free tier only. A rankings database, not a place players browse |
-
-Gated on the badge/reciprocal-link decision, both otherwise good:
+Gated on where a badge may go (see the standing rules):
 - DLE.Directory (dle.directory/submit) — 412 games. Requires a "Featured On DLE.Directory"
   badge on our homepage or the game page, verified during review. Dxtective → Trivia;
   Anatomegaly → Science (only 12 games there).
 - All the Dles (allthedles.com/submit/) — email submission, no ads, listing free, but
-  submissions without a link to them are not reviewed. /puzzle-friends/ already exists, so
-  the cost is small if the owner is happy with it.
+  submissions without a link to them are not reviewed. /puzzle-friends/ already satisfies this.
 
-Medical education (the less crowded angle, now started). Nothing contacted:
+## New prospects this week (found 27 Dec 2026, nothing submitted)
 
-- **Adelaide Medical Students' Society — best of the lot.** Education Resources page at
-  amss.org.au/education/education-resources already links Radiopaedia, Geeky Medics,
-  TeachMeAnatomy, Calgary Guide, OSCE Stop, DermNet NZ. Page says content suggestions go to
-  the VP (Education): vpe@amss.org.au, a published role address. Page states an updated
-  version is coming in 2026, so a refresh is open now. Offer /anatomy-quiz/ (and its ~20
-  region children) for Anatomy, /x-ray-quiz/ + /ct-quiz/ for Radiology, /ecg-quiz/ and
-  /arrhythmix/ for cardiology. Reach is one medical school, but AMSS lists get copied between
-  Australian societies, so it is a template for ~20 more.
-- ANZCA Library self-assessment guide (libguides.anzca.edu.au/tools), updated 7 Dec 2026.
-  A real submission form: anzca.libwizard.com/f/feedback, or library@anzca.edu.au.
-  Fit: /arrhythmix/ and /ecg-quiz/. Risk: the page currently lists only paywalled resources.
-- Charles Sturt University FOAMed guide (libguides.csu.edu.au/Medicine/FOAMed), updated
-  28 Oct 2026. Australian .edu.au, and a FOAMed list rather than a product list. Only a
-  generic "Contact the Library" route. It still lists FOAMedstudent, dead since 2016, which
-  is a legitimate non-promotional reason to make contact.
-- Minnesota North College nursing LibGuide, updated 3 Dec 2026, built entirely from free
-  external quiz sites. Librarian rachel.milani@minnesotanorth.edu. Fit:
-  /dosage-calculation-quiz/. Near-certain yes, very small reach.
-- Tufts self-assessment guide (researchguides.library.tufts.edu, Amy LaVertu, tulips@tufts.edu,
-  updated 29 Jun 2026) — has an "Other resources" slot for free third-party material and lists
-  NetAnatomy identification tests. Fit: /anatomegaly/.
-- Lancaster Medical School high-yield guide (lancaster.libguides.com/medicine/highyield,
-  updated 8 Sep 2026, library@lancaster.ac.uk). Everything listed is paid or licensed, so a
-  free anatomy quiz is a gap-filler. Fit: /anatomy-quiz/, /anatomegaly/, /ecg-quiz/.
-- Don't Forget The Bubbles — the one big live FOAMed hub with an open door, but it takes
-  guest ARTICLES, not listings (ClickUp form, hello@dontforgetthebubbles.com). Highest reach,
-  highest effort, paediatric, and the owner is a GP. Park it.
+### Puzzle and daily-game directories, best first
 
-Note: the 81 individual quiz pages live at root (/ecg-quiz/, /dosage-calculation-quiz/,
-/anatomy-quiz/<region>/ …), not under /quizzes/. Librarians index by topic, not by brand, so
-those deep pages are the right thing to offer them.
+| Site | Submit page | Account? | Paid fast-track | Queue | Best fit |
+|---|---|---|---|---|---|
+| Wordleverse (wordleverse.net) | /submit | No (optional account checkbox; email not required) | None. Sponsorship is US$99 for 7 days or US$15/day, 3-day minimum, and the page states it does not affect review or placement | Not stated; curators check the game loads, is not a duplicate and is labelled correctly | BEST FIT ON THE PAGE. It already has **Medical** and **Medicine** topic filters and a **Rare Answers** category, and lists DSMdle. Zebritis → Rare Answers (exact match). Then Wordemic → Word, Dxtective → Trivia + Logic, Anatomegaly → Visual |
+| DleList (dlelist.com) | /submit (robots-disallowed, so the form itself is unread; alternative route hello@dlelist.com) | No, "free and signup-free" | No listing fee. Sells 10 site-wide banner slots at US$129/month; category order is editorial | Reviewed in batches about once a week | 1,370 games, links out, hosts nothing. Wordemic → Words; Arrhythmix/Toxiquest → Science & Nature; Dxtective → Logic or Trivia |
+| IndieRadar (indieradar.games) | /submit | No account, but an email address is required on the form | None, "free submissions are always open" | Advertises guaranteed 24h human review (their claim, not measured) | Dxtective → **Investigations + Puzzle**, near-perfect. General indie-web directory, so submit one flagship, not six. Optional "Spotted on IndieRadar" badge unlocks a dofollow link; placement not specified, so /puzzle-friends/ may satisfy it |
+| Dle Games (dlegames.io) | /submit | Optional site-wide; whether the form itself demands sign-in is UNVERIFIED | Has an /advertise page and a "Promoted (Sponsored)" block; **price could not be loaded** | "Editors review every entry before it goes live" | Already lists DSMdle and Elemingle, so clinical dles are in scope. Wordemic → Word; Anatomegaly/Arrhythmix/Toxiquest → Science & Nature; Dxtective → Logic & Puzzle |
+| Daily List (dailylist.games) | /submit (page itself blocked; details from homepage and FAQ) | None; saves are browser-local | No fee stated. You may ask about homepage placement on the submit page, with no price shown — check before asking in case it is paid | Suggestions reviewed weekly; links and free access re-checked weekly. Directory updated 26 Dec 2026 | Links out, embeds nothing. Tabs are Words / Puzzles / Trivia plus session-length buckets, so each game needs an honest play-time estimate |
+| puzzled.online | /submit.html | No login, free | None. Optional "Certified Independent Puzzler" badge, stated NOT to affect review priority | Verified entries get published; no time stated | Was unreachable the last two weeks and **loads now**. Dxtective. This is the cheapest open door on the list |
+
+Needs the owner himself, or an unanswered question, before it can go anywhere:
+- **PlaySora (playsora.com/submit/)** — requires **Google sign-in**, so the owner would have to do
+  it. Says plainly "We do not sell placements". But step 2 of the form is titled "Review details &
+  badge" and neither /about nor /help explains what badge it expects. Resolve that first: if it
+  wants a home-page badge it is out under the standing rule.
+
+Lead source worth keeping rather than re-searching: github.com/webgamelove/game-submission-directory,
+a README cataloguing ~416 web-game submission channels graded Level 1 (no account) to Level 6, each
+with its fee, account, backlink and embed requirements. It is how Wordleverse was found. Some entries
+are wrong, so verify each. Only about half of it has been read.
+
+### Medical education, best first (nothing contacted)
+
+- **New York Medical College, "Gamification In Education" LibGuide — best find this week, and
+  better than anything in last week's list.** guides.library.nymc.edu/gamification/resources,
+  updated 11 Nov 2026. The page says outright: "Contact Jordan Correia at jcorreia2@nymc.edu to
+  add your project to this libguide" — a published, standing invitation, which nothing else here
+  has. It already lists SkillStat ECG, Purpose Games (Medicine), Kenhub anatomy games, Solve the
+  Outbreak and BoneDoc. This is the one place where **/medical-games/** is the correct offer rather
+  than a compromise, with /arrhythmix/ named alongside SkillStat. Reach is one medical school, but
+  gamification guides get copied between librarians.
+- **RACGP, External Clinical Resources.** racgp.org.au/education/fracgp-exams/exam-resources/external-clinical-resources
+  (duplicated at .../registrars/fracgp-exams/exam-support-program-resources/external-clinical-resources),
+  updated 16 Feb 2026. The page invites additions: "If you believe a source listed here needs to be
+  updated or another source should be added" → racgp@racgp.org.au. It already lists the LITFL ECG
+  library, explicitly flagged as free, so the category precedent exists. Fit: /ecg-quiz/ +
+  /arrhythmix/ under Cardiology. Best Australian audience found (FRACGP candidates) and the owner is
+  a member GP. Against it: a generic college inbox, a list that skews to guidelines and textbooks,
+  and RACGP's preference for its own products. One entry (cancer screening) has the wrong description
+  attached, which is a legitimate non-promotional reason to write. Mention both URLs if he does.
+- **ANMF (Victorian Branch) Library, Study Skills guide.** libguides.anmf.org.au/anmfvic/studyskills,
+  updated **24 Dec 2026** — the most actively maintained page found. library@anmfvic.asn.au (the same
+  inbox behind the Library column in their magazine *On the Record*). It lists free drug-calculation
+  material from Flinders, RMIT and La Trobe and a Khan Academy video, and **no quizzes at all** — a
+  clean gap. Fit: /dosage-calculation-quiz/. Largest nursing reach on this list: Victorian nurses,
+  midwives and students.
+- **University of Southern Queensland, Anatomy & Physiology guide.**
+  usq-qld.libguides.com/anatomy-physiology/websites, updated 21 Dec 2026. Alicia Hawkins, Health
+  Liaison Librarian, healthlibrarian@unisq.edu.au — a role address, so it survives staff turnover.
+  Its existing contents are the closest like-for-like to what we would offer anywhere on this list:
+  Get Body Smart (interactive diagrams and quizzes), eSkeletons, Khan Academy, MedlinePlus Anatomy.
+  Fit: /anatomy-quiz/ plus two or three region children, and /anatomegaly/.
+- **Monash Health Library — a dozen specialty /education guides behind one address.**
+  monashhealth.libguides.com/<specialty>/education for radiology (23 Dec), junior_doctors (22 Dec),
+  cardiology (21 Dec), nursing (21 Dec), plus pharmacology, neurology, perioperative, oncology,
+  urology, aged_care, public_health, IMG and telehealth. library@monashhealth.org. No suggest form,
+  but the highest page-fits-per-contact ratio found, all curated in the last week of December. The
+  gaps are the pitch: cardiology lists podcasts and associations and **no ECG tool at all**; junior
+  doctors' only quizzes are login-gated AccessMedicine.
+- **Tacoma Community College, OER subject guides.** tacomacc.libguides.com/oer_radiology (10 Dec
+  2026) and /oer_nursing/starting_points. Every guide carries an "Add to This Guide" link pointing
+  at oer@tacomacc.edu, asking for "suggestions, additions -- even deletions!" Jennifer Snoek-Brown,
+  OER Librarian. It already keeps a "free to view and link to" tier holding MedPix, the UW Teaching
+  Files Portal and Radiopaedia, which is exactly where we would sit. One email covers the radiology
+  quizzes and /dosage-calculation-quiz/. They may ask about licensing; that tier is the answer.
+- **Red River College Polytechnic, Dosage Calculation guide.** library.rrc.ca/drug_information/dosage_calculation,
+  updated 22 Oct 2026. A real feedback form: rrclibrary.libwizard.com/f/WebFeedback. Lists
+  DosageHelp and the Medscape calculator, the latter flagged "US based" — they care about regional
+  fit, so lead with the maths being universal. Small reach, good odds.
+- **Bond University, Medicine: Multimedia resources.** bond.libguides.com/medicine/multimedia-resources,
+  8 Oct 2026. Emmy Peterson, Faculty Librarian, epeterso@bond.edu.au — the most personally
+  contactable Australian librarian found. Everything quiz-like on the page is paywalled and there is
+  no ECG resource. Fit: /anatomy-quiz/, /anatomegaly/, /ecg-quiz/.
+- Smaller, same shape, all with a named librarian and a real route, worth a batch if the owner wants
+  volume: College of DuPage EKG guide (library.cod.edu/ekg/websites, 20 Nov 2026, Debra Smith,
+  smithkak@cod.edu); Central Michigan electrocardiography (libguides.cmich.edu/med_disciplines/ekg,
+  30 Oct 2026, libref@cmich.edu); Pennsylvania College of Technology radiology cases
+  (pct.libguides.com/radiology/cases-and-images, 28 Oct 2026, glaudens@pct.edu); Henry Ford Sladen
+  Library radiology links (henryford.libguides.com/radiology/links, 15 Sep 2026, sladen@hfhs.org);
+  Georgetown Dahlgren open-access FOAM page (guides.dml.georgetown.edu/openaccess/FOAM, 10 Dec 2026,
+  only three entries, so plenty of room, but no contact route meant for suggestions).
+- **NTU LKCMedicine "Exam Revision – Online Resources"** (blogs.ntu.edu.sg/lkcmedlib/resources-listing/online-quizzes)
+  says plainly: email medlib@ntu.edu.sg to suggest another resource. Its contents are grouped almost
+  exactly like our quiz set, and several entries (FunnelBrain, Cliff Notes) are long dead, which is a
+  non-promotional reason to write. But the metadata says last modified 2016, so it is probably
+  unmaintained. A coin-flip.
+
+**Student Doctor Network rules — now READ, and better than expected.** Organisations must be verified
+before promoting anything (a "Verify your Company" thread in Account Help Desk); promotional threads
+belong only in the Advising Services and Test Prep areas; signature links are for paying sponsors;
+stealth marketing (posing as a student to promote) is explicitly banned and business owners must
+identify themselves. Critically, SDN states that it **encourages free and low-cost student resources
+and invites nonprofits to contact it about partnerships**, and there is no karma or account-age
+minimum anywhere in the rules. There is also a standing compilation thread
+(forums.studentdoctor.net/threads/good-websites-and-apps-for-medical-students.1161969) whose OP asks
+for suggested additions and where members have posted their own sites. So: the declared free-resource
+route is moderate odds; posting as an ordinary member without declaring authorship would breach the
+rules outright.
+
+Note (unchanged, still true): the 81 individual quiz pages live at root (/ecg-quiz/,
+/dosage-calculation-quiz/, /anatomy-quiz/<region>/ …), not under /quizzes/. Librarians index by
+topic, not by brand, so those deep pages are the right thing to offer them, and a hub only where the
+guide is a general list.
 
 ## Calendar hooks in the coming month
 
-- 27 Dec, International Day of Epidemic Preparedness — Wordemic is an on-the-nose fit.
+- **29 Jan, National Puzzle Day — the one real marketing hook of the month.** Daily-game directories
+  and "best free daily puzzles" roundups publish on it. Anything we want listed before then should be
+  submitted in the first half of January, not the last week.
 - 4 Jan, World Braille Day — vision loss and accessibility pages.
 - 11 Jan, first insulin injection — /type-2-diabetes-quiz/, DKA.
+- 24 Jan, International Day of Education — the natural week to approach library guides and student
+  societies, because it gives a reason to write that is not an advert.
 - 24 Jan, Moebius Syndrome Awareness Day — /anatomy-quiz/cranial-nerves/ is an exact fit, and
   rare-disease awareness pages are the kind that link out.
-- 24 Jan, International Day of Education.
+- 26 Jan, Kawasaki Disease Awareness Day — we already have /kawasaki-disease/ and
+  /kawasaki-disease-quiz/, so this needs no new writing, only an approach to the awareness orgs.
+- 30 Jan World NTD Day and 31 Jan World Leprosy Day — Tropical January is already themed and
+  /tropical/ and /leprosy/ exist. Good content, but WHO campaign pages do not link out to sites
+  like ours, so treat it as content rather than outreach.
 
 ## Not done yet
 
-- puzzled.online — submit.html still unverified (Chrome connection reset last week; the fetch
-  was blocked this week). Retry.
-- dailygamehub.com/suggest — homepage verified and our games meet all four of its stated
-  criteria, but the submit page itself could not be loaded. Retry. Email route:
-  hello@dailygamehub.com.
+- dailygamehub.com/suggest — the homepage loads (51 games, we are not among them) and still links
+  /suggest, but the submit page itself was blocked by the fetch gate again this week, twice. Third
+  failure. Email route: hello@dailygamehub.com.
 - Brave Search — no webmaster console; pages are submitted one at a time at
   search.brave.com/submit-url. Free traffic we are not getting.
-- Reddit and Student Doctor Network self-promotion rules are UNREAD. Reddit is blocked from
-  this task's network, so the rules could not be checked, and getting them wrong gets an
-  account banned. Needs reading directly before any posting:
-  r/medicalschool, r/nursing, r/medicalschoolanki, r/ausjdocs, r/MedicalStudentsAU,
-  r/Radiology, r/ECG, forums.studentdoctor.net. Look for outright self-promo bans, karma and
-  account-age minimums, promo megathreads, and mod-permission-first rules.
-  r/MaladyWise already exists and is zero-risk in the meantime.
+- Reddit self-promotion rules are STILL UNREAD. Both routes failed this week: reddit.com itself
+  refuses the fetch, and a third-party front-end was blocked as unauthorised access. The rules for
+  r/medicalschool, r/nursing, r/medicalschoolanki, r/ausjdocs, r/MedicalStudentsAU, r/Radiology,
+  r/ECG and r/FOAMed therefore remain unknown and must be read in a normal browser before anything
+  is posted — getting them wrong gets an account banned. New this week: r/FOAMed exists and shows
+  recent activity. r/MaladyWise already exists and is zero-risk in the meantime.
+  (studentdoctor.net is no longer on this list: its rules were read this week, above.)
+- Two unresolved questions inside otherwise-good prospects: dlegames.io's /advertise pricing, and
+  what badge PlaySora's submit step 2 expects.
+- Four med-ed pages were blocked by the fetch gate and are worth a retry rather than fresh research:
+  radiologyeducation.com (a curated radiology directory that both Monash Health and Henry Ford link
+  to, so its listees get listed), amsameded.org.au/resources/, Centennial College's
+  studyforanatomy/interactiveactivities, and racgp.org.au/suggestion-feedback.
+
+## Two roundups that exist and omit us
+
+- diagnosica.com/blog/medical-wordle, "Medical Wordle games: 10 word, drug, slide and scan puzzles",
+  published 15 Dec 2026 by CC Global Group LLC. A current roundup of exactly our category that does
+  not include us. No submission route found; the author is named (Dr Youssef Mohamed).
+- iatroX (iatrox.com) publishes "Best Free Medical Quiz Games for Medical Students" listicles, but
+  **iatroX is a direct competitor**: it runs iatroX Rounds, a free daily UK diagnosis game, plus a
+  free question bank, and lists its own products first. Useful as competitor intelligence, not as a
+  listing target.
 
 ## Offers declined
 
 - Dles.gg: paid 24-hour review. Dle Hunt: $6.99 Featured, $26.99 Spotlight.
   DleCentral: $9 homepage, $19 pinned. Dailydle: paid promotion.
   Indielisted: $3.99 fast review, $29.99 featured. DLEDB: $9.90 fast review, $19.90 featured,
-  $29.90 spotlight, $39.90 homepage sponsor. None taken.
+  $29.90 spotlight, $39.90 homepage sponsor. Wordleverse: US$99/7-day or US$15/day sponsorship.
+  DleList: US$129/month banner. None taken.
 - Krillionverse offers a "Verified Partner" tick if we put their badge in our footer
   and click verify. Not done; owner has not decided. NOTE 20 Dec 2026: no such badge
   programme could be found anywhere on krillionverse.com. Verify the offer still exists
@@ -156,9 +248,9 @@ those deep pages are the right thing to offer them.
 
 ## Ruled out, do not re-research
 
-Puzzle directories:
-- sportsdle.com — paid only, US$19.99, states it takes no free submissions. Sports only.
-- dlegrid.com — 9 games, email only, and it embeds games in iframes on its own domain.
+Puzzle directories (earlier rounds):
+- sportsdle.com — paid only, US$19.99, no free submissions. Sports only.
+- dlegrid.com — 9 games, email only, embeds games in iframes on its own domain.
 - wordle.today, goldles.com, daily-games.app, puzday.com — scraped or thin indexes, no real
   submit route, self-contradicting game counts, or they embed games on their own domain.
 - sussydle.com — a play hub that bundles 8 games into one round, not a directory.
@@ -170,30 +262,110 @@ Puzzle directories:
   saascity.io, browsergames.top, gamhub.net — SaaS/product launch directories and general
   arcade aggregators. No puzzle audience.
 
-Medical education:
-- LITFL — the obvious first thought and a dead end. Contact page states plainly it does not
-  entertain guest posts or links, and the site is now owned by Medmastery, who sell paid ECG
-  courses, so a free ECG game is a competitor.
+Puzzle directories (added 27 Dec 2026):
+- everdle.com, dlegameshub.com, joystumble.com — all require or default to embedding the game in
+  an iframe on their own domain. everdle's submit route is otherwise clean, so reconsider only if
+  iframing ever becomes acceptable.
+- bestdailygames.org — iframes originals and also ships its own clones of Globle and Krillion.
+- dailyplay.org — not a directory; publishes its own clones and sells a Pro tier.
+- dleindex.com (33 games, no submit page), dlepick.com (no public form), mydles.day (personal
+  list-builder), freegamedirectory.com (hosts its own three games) — no submission route.
+- dailygamesdigest.com — real editorial site that links out, but corrections form only, no
+  submission route.
+- gamesdatahub.com — listed as a daily-games channel in a meta-list; it is actually a Roblox
+  promo-codes wiki. The meta-list was wrong.
+- freeindiegames.org/submit-game — form is broken (unrendered shortcode).
+- guessinggames.io (a game, not a directory), jumpintogaming.pages.dev (action/RPG difficulty
+  grading, no daily category), arcade.gamesight.io (you submit the build as a PR to their private
+  repo and they host it).
+- Poki, CrazyGames, Y8, GameDistribution, Newgrounds, Game Jolt, itch.io — portals, not
+  directories: they host the build and/or require their ad SDK and a revenue share. Wrong model
+  for a site that wants the traffic.
+- dailies.world — free "suggest a game" route exists but requires an account created with a
+  six-digit SMS code to a phone number, and it is really a score-logging app. Not worth a phone
+  number.
+
+Medical education (earlier rounds):
+- LITFL — contact page states plainly it does not entertain guest posts or links, and the site is
+  now owned by Medmastery, who sell paid ECG courses, so a free ECG game is a competitor.
 - FOAMedstudent — dead since Aug 2016. The Resus Room FOAMed list — dead since 2020.
   FOAMeducation.org — a thin search wrapper. medschool.co's ECG list — 2023, and it ranks its
   own subscription app.
 - Wikipedia's FOAMed article — would be reverted as non-notable self-promotion.
-- AI × MedEd newsletter (Dr Andrew O'Malley) — well read and the right audience, but it runs
-  essays on papers, not tool round-ups, and has no tip line.
-- RACGP newsGP "In Practice" — probably the best audience match in Australia, but no published
-  tip line or submission route, and the column skews to RACGP's own products. Low odds without
-  an existing contact.
+- AI × MedEd newsletter — well read and the right audience, but it runs essays on papers, not tool
+  round-ups, and has no tip line.
+- RACGP newsGP "In Practice" — good audience, but no published tip line and the column skews to
+  RACGP's own products. (The RACGP External Clinical Resources page, above, is a different and
+  better route into the same college.)
 
-## Link health on /puzzle-friends/ (checked 20 Dec 2026)
+Medical education (added 27 Dec 2026):
+- The Student Room — community guidelines ban links to products or services, commercial AND
+  non-commercial; advertising without permission is a ban. The only route is asking TSR for
+  advertising permission.
+- AMSA national (amsa.org.au/resources/) — lists no external resources at all, no form, no named
+  officer. Its member societies, as Adelaide showed, are the live route.
+- AMA Victoria "Useful digital clinical resources" — members-only, undated, no submission route,
+  no author contact.
+- ANMJ (Australian Nursing & Midwifery Journal) — takes original articles by nurses and midwives,
+  not resource listings, and the owner is a GP.
+- ANMF Vic "On the Record" — its Library column has not run since Mar 2021 and its only contact is
+  the same library inbox as the Study Skills guide. Treat as part of that approach, not a target.
+- ALiEM's master list of free EM/critical care sites — has a Google form, but the list is
+  explicitly blogs and podcasts; a quiz game does not belong in it.
+- SAEM SOAR FOAMed websites list — biggest audience found (~40 entries), but no date, footer ©
+  2024, and no submission route at all. High value, no mechanism.
+- IFEM PEM SIG FOAMed collection — published May 2022, two PDFs, paediatric only.
+- Stanford Lane "Resource of the Month" (active, 17 Dec 2026) and Ohio State HSL "Study Tools" —
+  both feature their own licensed products and offer no suggestion route.
+- Deakin medicine guides, UCL, SGUL, La Trobe, QUT, TAFE SA, City University of London, UTA free
+  resources, University of Newcastle (AU), Western Sydney MESH, SWSLHD medical exams, Northern
+  Health free-resources-for-nurses — each is either built entirely from purchased products,
+  undated and stale, or publishes no contact at all. Several are the right page with no door;
+  Northern Health's free-nursing page and Western Sydney's maths-for-nursing page are the two
+  worth revisiting only if a contact ever appears.
+- iatroX — a direct competitor (see above), not a listing target.
 
-All 11 outbound links load; none dead, parked or 404. Two carry paid tiers, and the page's own
-wording already says so correctly ("paid study mode optional" for IOHA Daily, "account and paid
-tier for the extra modes" for MediGuess), so no change needed. One to watch: MediGuess's own
-marketing site now tells users to sign in to play the daily word, which would contradict our
-"Daily word free" line if the daily is no longer playable signed-out. Worth an eyeball.
+## Link health on /puzzle-friends/ (checked 27 Dec 2026)
+
+Eleven of the twelve outbound links load and remain free to play. Three things need the owner's
+eye, because the page promises every game was checked by hand:
+
+- **MediGuess — our wording is now wrong, or at least unsupported.** Their marketing site
+  medi-guess.com now says, in its "No iPhone?" section: "Open it, sign in, and play the same daily
+  word as everyone else." Their own FAQ elsewhere still says the daily word is free but says
+  nothing about an account. Whether the daily word loads signed-out could not be settled without a
+  real browser in a clean session. Our line "Daily word free … account and paid tier for the extra
+  modes" should be softened or re-verified before it stays up. This was flagged as "worth an
+  eyeball" last week and is now the one actual inaccuracy on the page.
+- **relaydle's badge image (relaydle.com/badge.svg) could not be checked** — the fetch was blocked.
+  It is hotlinked on our page, so if it ever dies it shows as a broken image. Unverified two weeks
+  running; worth loading once in a browser.
+- **Metazooa and Flora cannot be positively verified as free and account-free** — both load and the
+  daily game is live, but neither page states anywhere that it is free or that no account is
+  needed, and there is a "Profile" link with no explanation. Nothing contradicts our description;
+  it simply cannot be confirmed from the pages.
+
+Smaller notes, no action needed: IOHA Daily is unchanged and our "paid study mode optional" line is
+still accurate — their tier is now named "Study Mode Premium" at $4.99/month, which we could state
+outright. Molecudle now carries a "BETA" label. Anatomle has added a "Shop" link with a coin icon,
+purpose unstated, but the page still says the dailies are free with no account. DleCentral's $9/$19
+prices are for game submitters, not players, so they do not make it "gone paid" for a visitor.
+A third Metazooa sibling now exists, vita.metazooa.com, with its own FAQ — a possible addition.
 
 ## Backlinks
 
-Searched for maladywise.com, "Malady Wise", "Dxtective", "Anatomegaly" on 20 Dec 2026. No new
-inbound links from anyone: every result is one of our own pages, our GitHub repo or our X
-account. Expected, given nothing is listed yet.
+Searched maladywise.com, "Malady Wise", "Dxtective", "Anatomegaly", "Zebritis", "Wordemic",
+"Arrhythmix" and "Toxiquest" on 27 Dec 2026. **No new inbound links, and no third-party mention of
+any kind.** Every result is one of our own pages, our GitHub repo, our X account, or a name
+collision (a compliance product called Dxtective, a sea snail genus, a 2013 Windows Phone word
+game, a musician using Arrhythmix). Expected while nothing is listed anywhere.
+
+Two things found while searching that are not backlinks but matter:
+
+- **A Squarespace preview domain appears to be serving Malady Wise content publicly and is indexed
+  by search engines:** tetra-ellipsoid-3ty7.squarespace.com/health/cadasil and
+  /health/miscarriage-and-ectopic-pregnancy. If that is an old draft of the site, it is duplicate
+  content competing with maladywise.com on our own property and should be unpublished or blocked.
+  Needs the owner to confirm whether it is his.
+- **maladywise.org is a separate, unrelated site also branded "MALADYWISE"** (it has a /cardiology
+  section). A name clash, not a mention. Worth knowing it exists.
