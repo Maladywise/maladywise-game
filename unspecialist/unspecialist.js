@@ -377,33 +377,44 @@
     var cl = clinicDay(), cur = cl.cur;
     if (!cur) return clinic();
     var c = byId(D.cases, cur.id), mins = timeUsed(c, cur.used), left = CLOCK - mins;
-    var clock = '<span class="us-clock' + (left < 0 ? " over" : left <= 3 ? " low" : "") + '">' + (left >= 0 ? left + ":00 left" : -left + " min over") + "</span>";
+    var clock = '<span class="us-mins">' + mins + ' min used</span><span class="us-clock' + (left < 0 ? " over" : left <= 3 ? " low" : "") + '">' + (left >= 0 ? left + ":00 left" : -left + " min over") + "</span>";
     var notes = cur.used.map(function (aid) {
       var a = byId(c.actions, aid);
       if (a.doorknob) return '<div class="us-door"><span>Doorknob moment</span>' + esc(a.doorknob) + "</div>";
       return '<div class="us-note-i"><b>' + esc(a.label) + "</b>" + esc(a.text || "") + "</div>";
     }).join("");
-    var tabs = [["dx", "Diagnosis", cur.dx !== null], ["plan", "Plan", cur.plan.length > 0], ["safety", "Safety-net", cur.safety !== null], ["bill", "Billing", cur.bill !== null]];
-    var tabH = '<div class="us-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" aria-selected="' + (cur.tab === t[0]) + '" class="' + (cur.tab === t[0] ? "on" : "") + (t[2] ? " ok" : "") + '" data-act="tab" data-t="' + t[0] + '">' + (t[2] ? "&#10003; " : "") + t[1] + "</button>"; }).join("") + "</div>";
-    var panel = "";
-    if (cur.tab === "dx") panel = '<p class="us-plabel">Most likely diagnosis (pick one)</p>' + c.dx.options.map(function (o, k) { return opt("dx", k, o, cur.dx === k); }).join("");
-    if (cur.tab === "plan") {
-      var lk = planLinks(c);
-      panel = '<p class="us-plabel">Plan (pick all that apply)</p>' + c.plan.options.map(function (o, k) {
-        var fromConsult = lk[k] && cur.used.indexOf(lk[k]) >= 0;
-        return opt("plan", k, o, cur.plan.indexOf(k) >= 0, true, fromConsult ? "already done" : "");
-      }).join("");
+    // One scrolling sheet rather than four tabs: on a phone, hunting across
+    // tabs hides which decisions are still blank.
+    function dsec(key, title, done, body) {
+      return '<section class="us-dsec' + (done ? " done" : "") + '"><h3 class="us-dh">' +
+        '<span class="us-dtick">' + (done ? "&#10003;" : "") + "</span>" + title + "</h3>" + body + "</section>";
     }
-    if (cur.tab === "safety") panel = '<p class="us-plabel">Safety-net advice (pick one)</p>' + c.safety.options.map(function (o, k) { return opt("safety", k, o, cur.safety === k); }).join("");
-    if (cur.tab === "bill") {
-      var pm = procMins(c, cur.used), ex = extrasOf(c), sel = cur.extra || [];
-      panel = '<p class="us-plabel">Time with the patient so far: <b>' + (mins - pm) + " min</b>" + (pm ? " (plus " + pm + " min of procedure, which doesn't count toward the tier)" : "") + ". Bill the time tier that fits.</p>" +
-        LEVELS.map(function (l, k) { return opt("bill", k, l.n + " (" + l.item + ") · " + l.d, cur.bill === k); }).join("");
-      var exC = ex.map(function (x, k) { return [x, k]; }).filter(function (p) { return p[0].kind !== "order"; }), exO = ex.map(function (x, k) { return [x, k]; }).filter(function (p) { return p[0].kind === "order"; });
-      if (exC.length) panel += '<p class="us-plabel us-also">Also claim? Tick any that are legitimate today; leave the rest.</p>' + exC.map(function (p) { return opt("extra", p[1], p[0].label, sel.indexOf(p[1]) >= 0, true); }).join("");
-      if (exO.length) panel += '<p class="us-plabel us-also">Pathology request: the lab bills these, not you, but what you write decides whether Medicare pays. Tick what\'s right.</p>' + exO.map(function (p) { return opt("extra", p[1], p[0].label, sel.indexOf(p[1]) >= 0, true); }).join("");
-      panel += '<p class="us-billnote">' + billNote() + ' <a href="#cheat">MBS cheat sheet</a></p>';
-    }
+    var lk = planLinks(c);
+    var pm = procMins(c, cur.used), ex = extrasOf(c), sel = cur.extra || [];
+    var billBody = '<p class="us-plabel">Time with the patient so far: <b>' + (mins - pm) + " min</b>" +
+      (pm ? " (plus " + pm + " min of procedure, which doesn't count toward the tier)" : "") + ". Bill the time tier that fits.</p>" +
+      LEVELS.map(function (l, k) { return opt("bill", k, l.n + " (" + l.item + ") · " + l.d, cur.bill === k); }).join("");
+    var exC = ex.map(function (x, k) { return [x, k]; }).filter(function (p) { return p[0].kind !== "order"; }),
+        exO = ex.map(function (x, k) { return [x, k]; }).filter(function (p) { return p[0].kind === "order"; });
+    if (exC.length) billBody += '<p class="us-plabel us-also">Also claim? Tick any that are legitimate today; leave the rest.</p>' + exC.map(function (p) { return opt("extra", p[1], p[0].label, sel.indexOf(p[1]) >= 0, true); }).join("");
+    if (exO.length) billBody += '<p class="us-plabel us-also">Pathology request: the lab bills these, not you, but what you write decides whether Medicare pays. Tick what\'s right.</p>' + exO.map(function (p) { return opt("extra", p[1], p[0].label, sel.indexOf(p[1]) >= 0, true); }).join("");
+    billBody += '<p class="us-billnote">' + billNote() + ' <a href="#cheat">MBS cheat sheet</a></p>';
+
+    var panel =
+      dsec("dx", "Diagnosis", cur.dx !== null,
+        '<p class="us-plabel">Most likely diagnosis (pick one)</p>' +
+        c.dx.options.map(function (o, k) { return opt("dx", k, o, cur.dx === k); }).join("")) +
+      dsec("plan", "Plan", cur.plan.length > 0,
+        '<p class="us-plabel">Pick all that apply</p>' +
+        c.plan.options.map(function (o, k) {
+          var fromConsult = lk[k] && cur.used.indexOf(lk[k]) >= 0;
+          return opt("plan", k, o, cur.plan.indexOf(k) >= 0, true, fromConsult ? "already done" : "");
+        }).join("")) +
+      dsec("safety", "Safety-net", cur.safety !== null,
+        '<p class="us-plabel">What you tell them to watch for (pick one)</p>' +
+        c.safety.options.map(function (o, k) { return opt("safety", k, o, cur.safety === k); }).join("")) +
+      dsec("bill", "Billing", cur.bill !== null, billBody);
+
     var ready = cur.dx !== null && cur.plan.length && cur.safety !== null && cur.bill !== null;
     var fu = c.followup ? esc(c.name) + " may come back. Whatever you decide today follows them." : "Every choice counts, including the ones you skip.";
     return topRow("#clinic", "Waiting room", clock) +
@@ -414,7 +425,7 @@
       "</div>" +
       chipGroup(c, cur, "h", "Ask (each costs time)") + (notes ? '<div class="us-notes">' + notes + "</div>" : "") +
       chipGroup(c, cur, "e", "Examine") + chipGroup(c, cur, "t", "Tests and actions") +
-      '<div class="us-decide">' + tabH + '<div class="us-panel" role="tabpanel">' + panel + "</div></div>" +
+      '<div class="us-decide">' + panel + "</div>" +
       '<button type="button" class="us-btn" data-act="finish"' + (ready ? "" : " disabled") + ">" + (ready ? "Finish consult" : "Choose a diagnosis, plan, safety-net and billing") + "</button>" +
       '<div class="us-scored"><span class="us-kick">Scored on</span><div class="us-five"><span>Safety</span><span>Accuracy</span><span>Time</span><span>Patient</span><span>Billing</span></div><span class="us-fu">' + fu + "</span></div>";
   }
