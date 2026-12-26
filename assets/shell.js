@@ -424,7 +424,7 @@
   // the daily list made the home page longer, not simpler, and three of the five were brand new with
   // no audience. Gridectomy goes back to the daily run where it had always been, and the other four
   // go to Labs, which is where games live when they are not part of the daily habit.
-  var LAB_G = { sudokrine: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
+  var LAB_G = { sudokrine: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1, quantosis: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runOf(id) { return LAB_G[id] ? "labs" : "daily"; }
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];

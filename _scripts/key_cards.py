@@ -575,7 +575,7 @@ CARDS = [
          foot="Free · new ECG every Monday, Wednesday and Friday", extra_urls=archives("arrhythmix")),
     game("anatomegaly", "Anatomegaly", "Anatomy game", "Five body parts. Name every one.", ["mascots/labelosis.svg"], g_anatomegaly(), "anatomegaly", extra_urls=archives("anatomegaly")),
     game("quantosis", "Quantosis", "Guess the number", "One slider. One number. How close can you get?",
-         ["mascots/sensitosis.svg"], g_quantosis(), "quantosis"),
+         ["mascots/quantosis.svg"], g_quantosis(), "quantosis"),
     game("sensitosis", "Sensitosis", "Tests and signs", "How good are real medical tests? Slide your guess.", ["mascots/sensitosis.svg"], g_sensitosis(), "sensitosis", extra_urls=archives("sensitosis")),
     game("cryptoplexy", "Cryptoplexy", "Cryptic crossword", "A medical cryptic, with every clue explained.", ["mascots/cryptogenic.svg"], g_cryptoplexy(), "cryptoplexy",
          foot="Free · new crossword every Saturday", extra_urls=archives("cryptoplexy")),
