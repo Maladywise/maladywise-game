@@ -18,7 +18,12 @@
 .us-head{display:flex;flex-direction:column;gap:2px}
 .us-head h1{margin:0;font-family:var(--title);font-size:26px;line-height:1.2;color:var(--ink)}
 .us-sub{margin:0;font-size:14px;color:var(--us-mute);line-height:1.45}
-.us-who{margin:-6px 0 0;font-size:13px;color:var(--us-mute)}
+/* Patient header: room to breathe under the name, and the spoken line set apart
+   from the background note, which previously looked identical to it. */
+.us-head-pt{gap:0}
+.us-head-pt h1{margin-bottom:10px}
+.us-said{margin:0 0 8px;padding:10px 14px;border-left:3px solid var(--us-soft-ink);background:var(--us-soft);border-radius:0 10px 10px 0;font-size:16px;line-height:1.45;color:var(--ink)}
+.us-who{margin:0;font-size:13px;color:var(--us-mute);line-height:1.45}
 .us-small{font-size:13px;color:var(--muted)}
 .us-top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:36px}
 .us-back{font-size:14px;font-weight:600;text-decoration:none;color:var(--brand)}

@@ -241,8 +241,8 @@
   function topRow(backHref, backLabel, right) {
     return '<div class="us-top"><a class="us-back" href="' + backHref + '">&larr; ' + esc(backLabel) + "</a>" + (right || "") + "</div>";
   }
-  function head(kicker, title, sub) {
-    return '<div class="us-head"><span class="us-kick">' + kicker + "</span><h1>" + esc(title) + "</h1>" + (sub ? '<p class="us-sub">' + sub + "</p>" : "") + "</div>";
+  function head(kicker, title, sub, cls) {
+    return '<div class="us-head' + (cls ? " " + cls : "") + '"><span class="us-kick">' + kicker + "</span><h1>" + esc(title) + "</h1>" + (sub ? '<p class="us-sub">' + sub + "</p>" : "") + "</div>";
   }
 
   function home() {
@@ -401,7 +401,8 @@
     var ready = cur.dx !== null && cur.plan.length && cur.safety !== null && cur.bill !== null;
     var fu = c.followup ? esc(c.name) + " may come back. Whatever you decide today follows them." : "Every choice counts, including the ones you skip.";
     return topRow("#clinic", "Waiting room", clock) +
-      head("Consult · 15-minute clock" + (cl.late ? ' · <span class="us-latei">running ' + cl.late + " min late</span>" : ""), c.name + ", " + c.age, esc(c.opening)) +
+      head("Consult · 15-minute clock" + (cl.late ? ' · <span class="us-latei">running ' + cl.late + " min late</span>" : ""), c.name + ", " + c.age, "", "us-head-pt") +
+      '<p class="us-said">' + esc(c.opening) + "</p>" +
       '<p class="us-who">' + esc(c.who) + "</p>" +
       chipGroup(c, cur, "h", "Ask (each costs time)") + (notes ? '<div class="us-notes">' + notes + "</div>" : "") +
       chipGroup(c, cur, "e", "Examine") + chipGroup(c, cur, "t", "Tests") +
