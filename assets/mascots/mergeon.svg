@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><ellipse cx="66" cy="108" rx="32" ry="6" fill="#000" opacity=".08"/><path d="M58 92q2 10 10 14M76 92q-2 10 4 14" stroke="#E0789A" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#F7A8C0"><circle cx="48" cy="44" r="20"/><circle cx="72" cy="36" r="20"/><circle cx="92" cy="54" r="18"/><circle cx="42" cy="68" r="18"/><circle cx="88" cy="76" r="16"/><circle cx="66" cy="80" r="18"/><circle cx="66" cy="58" r="24"/></g><g stroke="#E0789A" stroke-width="3" fill="none" stroke-linecap="round"><path d="M70 18q-4 10 2 18"/><path d="M38 34q8 2 10 10"/><path d="M98 44q-8 0-10 8"/><path d="M28 70q8-4 12 2"/><path d="M100 80q-8-2-10 4"/><path d="M58 96q4-6 10-4"/><path d="M64 38q4 6 0 12"/><path d="M84 30q-2 6 4 8"/><path d="M48 52q-6 2-6 8" opacity=".0"/></g><path d="M36 40q4-10 14-14" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55"/><g><circle cx="56" cy="62" r="6" fill="#2B2340"/><circle cx="53.9" cy="59.6" r="2.28" fill="#fff"/></g><g><circle cx="80" cy="62" r="6" fill="#2B2340"/><circle cx="77.9" cy="59.6" r="2.28" fill="#fff"/></g><ellipse cx="46" cy="72" rx="5" ry="3" fill="#FF6F9C" opacity=".55"/><ellipse cx="90" cy="72" rx="5" ry="3" fill="#FF6F9C" opacity=".55"/><path d="M62 72q6 6 12 0" stroke="#2B2340" stroke-width="2.4" fill="none" stroke-linecap="round"/><g stroke="#3D9BC8" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M9 86l-5-3M8 96l-6 1M12 105l-4 5M24 107l1 6M33 98l6 4M31 87l5-3M20 80v-6"/></g><circle cx="20" cy="94" r="13" fill="#6EC6F0"/><circle cx="15" cy="88" r="2.5" fill="#A8E0F8"/><circle cx="25" cy="101" r="2" fill="#A8E0F8"/><circle cx="16" cy="94" r="3.4" fill="#2B2340"/><circle cx="14.9" cy="92.7" r="1.3" fill="#fff"/><circle cx="25" cy="94" r="3.4" fill="#2B2340"/><circle cx="23.9" cy="92.7" r="1.3" fill="#fff"/><path d="M18 100q2.5 2.5 5 0" stroke="#2B2340" stroke-width="1.8" fill="none" stroke-linecap="round"/><g transform="translate(18 18)"><path d="M0-10v20M-10 0h20" stroke="#2B2340" stroke-width="9" stroke-linecap="round"/><path d="M0-10v20M-10 0h20" stroke="#FFC21A" stroke-width="5.5" stroke-linecap="round"/></g><path d="M34 10l3-5M38 18l5-1M6 30l-4 3" stroke="#FFC21A" stroke-width="2.4" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Mergeon: two organs merging into one">
+  <!-- 26 Dec 2026 (owner): the old floating cross and sparkles read as a weird star at tile
+       size. The merge is now shown by the shapes themselves - a smaller organ sinking into a
+       bigger lobed one, with the seam still closing - so there is nothing floating to squint at. -->
+  <ellipse cx="60" cy="106" rx="37" ry="6" fill="#000" opacity=".08"/>
+
+  <!-- the bigger, lobed one -->
+  <g fill="#F7A8C0">
+    <circle cx="74" cy="44" r="22"/>
+    <circle cx="92" cy="62" r="20"/>
+    <circle cx="74" cy="80" r="21"/>
+    <circle cx="74" cy="62" r="27"/>
+  </g>
+
+  <!-- the smaller one, half absorbed -->
+  <g fill="#6EC6F0">
+    <circle cx="40" cy="62" r="24"/>
+    <circle cx="34" cy="48" r="10"/>
+    <circle cx="36" cy="78" r="11"/>
+  </g>
+  <circle cx="28" cy="54" r="4" fill="#A8E0F8"/>
+  <circle cx="42" cy="80" r="2.8" fill="#A8E0F8"/>
+
+  <!-- the seam closing between them -->
+  <path d="M52 42q-6 20 0 40" stroke="#4FB3E0" stroke-width="3.2" fill="none" stroke-linecap="round" opacity=".55"/>
+  <path d="M26 46q6-9 15-12" stroke="#fff" stroke-width="4.5" stroke-linecap="round" fill="none" opacity=".5"/>
+  <path d="M60 32q9-8 20-7" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".55"/>
+
+  <!-- the big one's face -->
+  <g>
+    <circle cx="72" cy="60" r="6" fill="#2B2340"/>
+    <circle cx="69.9" cy="57.6" r="2.3" fill="#fff"/>
+  </g>
+  <g>
+    <circle cx="93" cy="60" r="6" fill="#2B2340"/>
+    <circle cx="90.9" cy="57.6" r="2.3" fill="#fff"/>
+  </g>
+  <ellipse cx="64" cy="71" rx="5" ry="3" fill="#FF6F9C" opacity=".5"/>
+  <ellipse cx="101" cy="71" rx="5" ry="3" fill="#FF6F9C" opacity=".5"/>
+  <path d="M77 72q6 6 12 0" stroke="#2B2340" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+
+  <!-- the small one's face, happy to be joining -->
+  <g>
+    <circle cx="32" cy="60" r="3.8" fill="#2B2340"/>
+    <circle cx="30.9" cy="58.7" r="1.4" fill="#fff"/>
+  </g>
+  <g>
+    <circle cx="44" cy="60" r="3.8" fill="#2B2340"/>
+    <circle cx="42.9" cy="58.7" r="1.4" fill="#fff"/>
+  </g>
+  <path d="M34 68q4 4 8 0" stroke="#2B2340" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+</svg>

@@ -2053,9 +2053,13 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       });
       extraList().forEach(function (x) {
         if (x[0] !== "mergeon") return;
-        out += extraTile(x, (get("mw-tdone", {}) || {})[x[0]] === sydToday(), "");
+        // 26 Dec 2026 (owner): Mergeon is an arcade game sitting in this tail, so it says so,
+        // the way the Labs games do.
+        out += extraTile(x, (get("mw-tdone", {}) || {})[x[0]] === sydToday(),
+          '<span class="tl-chip">Arcade</span>');
       });
-      out += '<a class="tl tl-after" href="/gp-school/"><span class="tl-ic">' +
+      // GP School is not a puzzle at all, so it gets its own purple tile rather than a chip.
+      out += '<a class="tl tl-after tl-gp" href="/gp-school/"><span class="tl-ic">' +
         '<img src="/assets/mascots/gpschool.svg" width="34" height="34" alt="" loading="lazy"></span>' +
         '<b>GP School</b><small>Free GP training</small></a>';
       return out;

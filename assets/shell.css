@@ -2194,6 +2194,17 @@ html[data-theme="dark"] .mwx-btns button.mwx-skip,html[data-theme="dark"] .mwx-n
 .tl-lab::after{content:"Labs";position:absolute;top:6px;right:6px;font:600 9.5px Poppins,system-ui,sans-serif;
   letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--bg);
   border:1px solid var(--line);border-radius:999px;padding:1px 5px}
+/* 26 Dec 2026 (owner): a chip on a tile in the tail, same shape as the Labs one but with its
+   own wording, and GP School in purple because it is training rather than a puzzle. */
+.tl-chip{position:absolute;top:6px;right:6px;font:600 9.5px Poppins,system-ui,sans-serif;
+  letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:1px 5px}
+.tl-gp{background:var(--lilac,#F1ECF8);border-color:color-mix(in srgb,var(--brand,#4A3480) 28%,var(--line))}
+.tl-gp b{color:var(--brand,#4A3480)}
+a.tl-gp:hover{border-color:var(--brand,#4A3480)}
+[data-theme=dark] .tl-gp{background:color-mix(in srgb,var(--brand,#4A3480) 26%,var(--card));
+  border-color:color-mix(in srgb,var(--brand,#4A3480) 50%,var(--line))}
+[data-theme=dark] .tl-gp b{color:var(--ink)}
 /* the quiz tagline, under the title on the tile */
 .qz-tl small{display:block;margin-top:2px;font-size:11px;line-height:1.25;color:var(--muted);font-weight:500}
 /* one line per name: the row scales anything still too wide rather than wrapping it */
