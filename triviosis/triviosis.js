@@ -2,7 +2,7 @@
    Quizzes in quizzes.json: [{date: "YYYY-MM-DD", number, difficulty, theme, questions:[{q, a, w:[3 wrong], e}]}] */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "13", PASS = 6;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "15", PASS = 6;
   var root = document.getElementById("trv");
   // Normie mode: everyday quizzes from normie.json, stats under "n-" keys.
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", FILE = NORMIE ? "normie.json" : "quizzes.json";
@@ -12,7 +12,7 @@
   root.innerHTML =
     '<div class="wrap">' +
     ' <div class="head"><span class="eyebrow" id="trv-eyebrow">Triviosis</span><span class="badge" id="trv-badge"></span></div>' +
-    ' <div class="theme"><span>Today\u2019s theme</span><b id="trv-theme"></b></div>' +
+    ' <div class="theme"><span>Today\u2019s theme</span><b id="trv-theme"></b><small id="trv-mix" hidden></small></div>' +
     ' <div class="prog" id="trv-prog"></div>' +
     ' <div class="qcard" id="trv-card"></div>' +
     ' <div class="result" id="trv-result" hidden></div>' +
@@ -182,11 +182,36 @@
     render(o === x.a ? pick(SASS.right) : pick(SASS.wrong));
   });
 
+  // "The week's mix" says nothing about what is in it. The mix takes its
+  // questions from the five days before it, so name those days instead.
+  function mixLine(z) {
+    if (!z || !/mix/i.test(z.theme || "")) return "";
+    var d = new Date(z.date + "T00:00:00"), names = [];
+    for (var i = 5; i >= 1; i--) {
+      var t = new Date(d.getTime() - i * 86400000);
+      var key = t.getFullYear() + "-" + ("0" + (t.getMonth() + 1)).slice(-2) + "-" + ("0" + t.getDate()).slice(-2);
+      var day = all.filter(function (x) { return x.date === key; })[0];
+      if (!day || !day.theme) continue;
+      if (/mix|the week you just played/i.test(day.theme)) continue;
+      // Themes run long ("Salmonella, eggnog and the night before Christmas").
+      // Keep the first clause only, so the line reads as a list of topics.
+      var short = day.theme.split(":")[0].split(",")[0].trim();
+      if (short.length > 24) short = short.slice(0, 24).replace(/\s+\S*$/, "");
+      if (short && names.indexOf(short) < 0) names.push(short);
+    }
+    if (names.length < 2) return "";
+    names = names.slice(0, 4);
+    var last = names.pop();
+    return "Weekly mix: " + (names.length ? names.join(", ") + " and " + last : last);
+  }
+
   // ---------- load ----------
   function show(w) {
     week = w; loadWeek(); Z = all.filter(function (x) { return x.date === w; })[0] || null;
-    if (!Z) { $("theme").textContent = NORMIE ? "No quiz yet" : "Still in the lab"; $("card").hidden = false; $("result").hidden = true; $("card").innerHTML = NORMIE && window.MW_noNormie ? MW_noNormie("quiz") : '<p class="note">Today\u2019s quiz is still being written. Back soon.</p>'; $("prog").innerHTML = ""; renderArchive(); return; }
+    if (!Z) { $("theme").textContent = NORMIE ? "No quiz yet" : "Still in the lab"; if ($("mix")) $("mix").hidden = true; $("card").hidden = false; $("result").hidden = true; $("card").innerHTML = NORMIE && window.MW_noNormie ? MW_noNormie("quiz") : '<p class="note">Today\u2019s quiz is still being written. Back soon.</p>'; $("prog").innerHTML = ""; renderArchive(); return; }
     $("theme").textContent = Z.theme;
+    var mx = mixLine(Z);
+    $("mix").textContent = mx; $("mix").hidden = !mx;
     $("eyebrow").textContent = (isLive() ? "Triviosis" : "Archive") + " \u00b7 #" + Z.number + " \u00b7 " + nice(Z.date); $("badge").textContent = Z.difficulty || ""; $("badge").className = "badge" + (Z.difficulty === "Einstein" ? " ein" : "");
     render(); renderArchive();
   }
