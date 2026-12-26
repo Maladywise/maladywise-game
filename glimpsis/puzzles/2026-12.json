@@ -975,18 +975,12 @@
    "alt": "A man's chest and abdomen covered in small dark-red spots."
   },
   "answer": "Epidemic typhus",
-  "wrong": [
-   "Purpura fulminans (meningococcal)",
-   "Frostbite",
-   "Buerger's disease",
-   "Diabetic foot gangrene",
-   "Ergotism"
-  ],
+  "wrong": ["Typhoid fever", "Measles", "Meningococcal septicaemia", "Secondary syphilis", "Dengue fever"],
   "hints": [
    "A severe rickettsial illness: the rash starts on the trunk and spreads outwards, usually sparing the face.",
    "Body lice spread it; war, crowding and cold are the classic settings."
   ],
-  "why": "Black, dry gangrene of the toes and dark patches along the outer edge of the foot, from small-vessel vasculitis.",
+  "why": "Scattered small dark-red macules over the chest, abdomen and arms, with the face spared: the centrifugal rash of epidemic typhus, which starts on the trunk and spreads outwards.",
   "assoc": [
    "Rickettsia prowazekii",
    "Body lice",

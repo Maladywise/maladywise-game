@@ -1432,15 +1432,15 @@
     "info": "Bradford Hill (1965): signs that a link is causal. Temporality (cause before effect) is the only must-have."
    },
    {
-    "label": "Hidden RAT",
+    "label": "Hormones copied by weight-loss drugs",
     "level": 4,
     "words": [
-     "RESPIRATION",
-     "PERFORATION",
-     "SEPARATION",
-     "MIGRATION"
+     "GLP-1",
+     "GIP",
+     "AMYLIN",
+     "GLUCAGON"
     ],
-    "info": "Each hides RAT: respiRATion, perfoRATion, sepaRATion, migRATion."
+    "info": "Semaglutide copies GLP-1, tirzepatide adds GIP, and cagrilintide (in CagriSema, FDA-approved Dec 2026) copies amylin. Trial drug retatrutide adds glucagon."
    }
   ]
  },

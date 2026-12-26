@@ -2923,6 +2923,32 @@
     "zebritis"
    ],
    "note": "trends-google.json fetched fresh 2026-12-25T08:45Z via workflow dispatch; Christmas Day lists were thin (COVID, salmonella, MERS already used 22-25 Dec). Skipped: Bundibugyo Ebola and Nipah in Telangana (ongoing deaths), celebrity health terms (Bruce Willis, Clint Eastwood), tsunami (no current event; 2004 anniversary is sensitive). Mpox handled factually, no stigma. Also fixed Weekend Triviosis wording copied from weekday quizzes: 26 Dec 'Today is World Meditation Day' -> 'Monday was', Joule 'born on this date' -> 'Christmas Eve 1818'; 27 Dec Ramanujan 'born on this day' -> '22 December 1887'. _scripts/triv_weekend.py copies questions verbatim, so a re-run would bring these back."
+  },
+  {
+   "date": "2026-12-27",
+   "main_theme": "International Day of Epidemic Preparedness (priority 3 world day), already spread by the monthly build across Zebritis (IHR Annex 2, GHS Index, WHO R&D Blueprint), Comorbix (outbreak maths, pandemics, Bradford Hill), Linkase HERD IMMUNITY, Morphemia CONTAGION, Panelysis Andes hantavirus, Glimpsis epidemic typhus, Dxtective encephalitis lethargica and Gridectomy. Louis Pasteur's birthday (priority 4) stays a nod via Anatomegaly rabies and the Gridectomy DOG clue. Weekend Triviosis is the week's mix (owner, 25 Dec) and was left alone.",
+   "source": "world day",
+   "terms_used": [
+    "MERS-CoV in camels, Kazakhstan to Xinjiang (WHO TAG-VE statement 24 Dec 2026, lineage B5): Wordemic Long EPIZOOTIC replaces SEBACEOUS (moved to reserve.json); epizootic added to wordemic/words9.txt",
+    "Ozempic (US Health) and CagriSema/Glemway FDA approval 17 Dec 2026 (AJMC): Comorbix group 'Hormones copied by weight-loss drugs' (GLP-1 GIP AMYLIN GLUCAGON) replaces 'Hidden RAT'",
+    "New COVID variant PJ.2.1 (AU Health 50,000+): Gridectomy ACE clue on ACE2 as SARS-CoV-2's doorway",
+    "Talquetamab bispecific combo FDA approval for myeloma, 10 Dec 2026 (AJMC): Gridectomy CAR clue (CAR-T)",
+    "Fixed Glimpsis 27 Dec: 'why' and wrong options described a gangrene image (frostbite, Buerger's, ergotism) but the image and answer are epidemic typhus; now typhus rash lookalikes (typhoid, measles, meningococcal, secondary syphilis, dengue)",
+    "9am MCQ: already scheduled (rabies, Pasteur), left as is"
+   ],
+   "niche_terms": [
+    "MERS-CoV lineage B5 in Bactrian camels",
+    "cagrilintide (amylin analogue)",
+    "ACE2 receptor",
+    "talquetamab (GPRC5D x CD3 bispecific)"
+   ],
+   "games": [
+    "wordemic-long",
+    "comorbix",
+    "gridectomy",
+    "glimpsis"
+   ],
+   "note": "trends-google.json was fetched 2026-12-25T23:13Z (about 9.5 h old); a fresh workflow run was dispatched but not awaited. Skipped: Bundibugyo Ebola and Nipah (ongoing deaths), yellow fever in the Americas (no natural slot; Zebritis notes are shown as source lines), Home Run Inn pizza recall (metal fragments, not medical enough), Galleri MCED test (no natural slot), Damar Hamlin and other named people, celebrity terms. Avoided any rabies answer because the scheduled 9am MCQ is on rabies."
   }
  ],
  "suggested_days": [
