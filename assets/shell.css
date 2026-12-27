@@ -2058,7 +2058,9 @@ figure.ddfig figcaption{margin-top:10px}
 .hm-r b{display:block;font-size:14px;color:var(--ink)}
 .hm-r small{display:block;font-size:12px;color:var(--mute,#6B5A93)}
 .hm-r-hi{background:var(--soft,#F1ECF8);border-color:transparent}
-.hm-slim{display:block;background:var(--card,#fff);border:1px solid var(--line,#EADFF0);border-radius:12px;padding:12px 14px;margin-top:9px;font-size:13.5px;text-decoration:none;color:var(--mute,#6B5A93);min-height:44px;box-sizing:border-box}
+.hm-ic{flex:0 0 auto;width:30px;height:30px;color:var(--accent,#4A3480);opacity:.9}
+.hm-r>img{flex:0 0 auto}
+.hm-slim{display:flex;align-items:center;gap:11px;background:var(--card,#fff);border:1px solid var(--line,#EADFF0);border-radius:12px;padding:12px 14px;margin-top:9px;font-size:13.5px;text-decoration:none;color:var(--mute,#6B5A93);min-height:44px;box-sizing:border-box}
 .hm-slim b{color:var(--ink)}
 .hm-slim:hover{border-color:var(--accent,#4A3480)}
 @media (min-width:700px){.hm-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hm-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -2281,22 +2281,50 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         '<div class="hm-nums">' + num("conditions", "/conditions/", "Conditions") +
         num("medicines", "/medicines/", "Medicines") + num("bloodtests", "/blood-tests/", "Blood tests") + "</div></section>";
     }
+    // Row icons (27 Dec 2026, owner): a mark beside each heading in "For doctors
+    // and students", so the rows scan at a glance instead of reading as a wall of
+    // text. Inline so they inherit currentColor and work in dark mode, and
+    // aria-hidden because the heading beside them already says what they are.
+    var HM_IC = {
+      deepdives: '<path d="M6 7l6 5 6-5"/><path d="M6 13l6 5 6-5"/>',
+      tools: '<rect x="5" y="3" width="14" height="18" rx="2.2"/><path d="M8.2 7.2h7.6"/>' +
+             '<circle cx="9.2" cy="12" r=".95" fill="currentColor" stroke="none"/>' +
+             '<circle cx="12" cy="12" r=".95" fill="currentColor" stroke="none"/>' +
+             '<circle cx="14.8" cy="12" r=".95" fill="currentColor" stroke="none"/>' +
+             '<circle cx="9.2" cy="16.2" r=".95" fill="currentColor" stroke="none"/>' +
+             '<circle cx="12" cy="16.2" r=".95" fill="currentColor" stroke="none"/>' +
+             '<circle cx="14.8" cy="16.2" r=".95" fill="currentColor" stroke="none"/>',
+      printables: '<path d="M7.5 9.5V4h9v5.5"/><rect x="4" y="9.5" width="16" height="6.5" rx="2"/>' +
+                  '<path d="M7.5 14h9v6h-9z"/>',
+      signs: '<path d="M2.8 12S6.4 6 12 6s9.2 6 9.2 6-3.6 6-9.2 6-9.2-6-9.2-6Z"/><circle cx="12" cy="12" r="2.8"/>',
+      arcade: '<rect x="2.8" y="8.6" width="18.4" height="10.6" rx="3.4"/><path d="M7 13.9h3M8.5 12.4v3"/>' +
+              '<circle cx="15.6" cy="13.2" r="1.05" fill="currentColor" stroke="none"/>' +
+              '<circle cx="17.9" cy="15.5" r="1.05" fill="currentColor" stroke="none"/>',
+      labs: '<path d="M10 3.2v6L4.8 18.4A1.9 1.9 0 0 0 6.5 21.2h11a1.9 1.9 0 0 0 1.7-2.8L14 9.2v-6"/>' +
+            '<path d="M8.8 3.2h6.4"/><path d="M7.6 15.2h8.8"/>'
+    };
+    function hmIcon(k) {
+      if (!HM_IC[k]) return "";
+      return '<svg class="hm-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" ' +
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + HM_IC[k] + "</svg>";
+    }
     function doctorsRow() {
       if (NORMIE) return "";
-      var rows = [["/deep-dives/", "Deep dives", cnt("deepdives") + " topics, twice a week"],
-                  ["/tools/", "Calculators", cnt("tools") + " tools \u00b7 iron, eGFR, CHA\u2082DS\u2082-VASc"],
-                  ["/printables/", "Printables", cnt("printables") + " one-page handouts and criteria"],
-                  ["/signs/", "Clinical signs", cnt("signs") + " eponyms, drawn and explained"]];
+      var rows = [["/deep-dives/", "Deep dives", cnt("deepdives") + " topics, twice a week", "deepdives"],
+                  ["/tools/", "Calculators", cnt("tools") + " tools \u00b7 iron, eGFR, CHA\u2082DS\u2082-VASc", "tools"],
+                  ["/printables/", "Printables", cnt("printables") + " one-page handouts and criteria", "printables"],
+                  ["/signs/", "Clinical signs", cnt("signs") + " eponyms, drawn and explained", "signs"]];
       return '<section class="tls hm-sec" id="h-doc"><div class="t3-head"><h2>For doctors and students</h2>' +
         "<span>Evidence, tools and handouts you can use in a consult.</span></div><div class=\"hm-rows\">" +
         rows.map(function (x) {
-          return '<a class="hm-r" href="' + x[0] + '"><span><b>' + x[1] + "</b><small>" + x[2] + "</small></span></a>";
+          return '<a class="hm-r" href="' + x[0] + '">' + hmIcon(x[3]) + "<span><b>" + x[1] + "</b><small>" + x[2] + "</small></span></a>";
         }).join("") +
         '<a class="hm-r hm-r-hi" href="/gp-school/"><img src="/assets/mascots/gpschool.svg" alt="" width="34" height="34" loading="lazy"><span><b>GP School</b><small>Free, game-style GP training</small></span></a>' +
         "</div></section>";
     }
-    function slimRow(id, href, title, note) {
-      return '<a class="hm-slim" id="' + id + '" href="' + href + '"><span><b>' + title + "</b> " + note + "</span></a>";
+    function slimRow(id, href, title, note, ic) {
+      return '<a class="hm-slim" id="' + id + '" href="' + href + '">' + hmIcon(ic) +
+        "<span><b>" + title + "</b> " + note + "</span></a>";
     }
     function arcadeTiles() {
       var dk = root.getAttribute("data-theme") === "dark";
@@ -2463,8 +2491,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         // 25 Dec 2026 (owner): paired in one wrapper so they can sit side by side on a wide
         // screen. On their own they were full-width bars holding one short line of text.
         '<div class="hm-slims">' +
-        slimRow('g-arcade', '/medical-games/#arcade', 'Arcade', 'Bonus games. Play all day.') +
-        slimRow('g-labs', '/labs/', 'Labs', 'Experiments, outside the daily run.') +
+        slimRow('g-arcade', '/medical-games/#arcade', 'Arcade', 'Bonus games. Play all day.', 'arcade') +
+        slimRow('g-labs', '/labs/', 'Labs', 'Experiments, outside the daily run.', 'labs') +
         '</div>' + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       // measured before the web font arrives, Pharmacology was sized against the fallback
