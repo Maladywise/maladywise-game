@@ -26,7 +26,7 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 ## Daily goal badges: the top two tiers are meant to be out of reach (27 Dec 2026, owner's call)
 
 - The ladder is Bronze 3, Silver 6, Gold 9, Platinum 12, Diamond 15, Obsidian 18, Iridium 21, on the most puzzles finished in a single day. It lives in `BADGE_DEFS` in `assets/shell.js` under the `goal` metric.
-- There are currently 15 non-Labs games, so **Obsidian and Iridium cannot be earned by anyone**. That is deliberate, not a bug, and the owner chose it over retuning the numbers. Both are flagged secret, so they show as `???` and nobody sees a goal they cannot reach. They go live on their own once the daily run grows past 18 and 21 games.
+- **Updated 27 Dec 2026, later the same day:** Quantosis, Sudokrine and Sensitosis moved from Labs into the daily run, so the ceiling is now 18 non-Labs games (22 registered live, less the 4 in `LAB_G`). Diamond 15 is comfortably reachable, Obsidian 18 needs a flawless day with every game finished, and **Iridium 21 still cannot be earned by anyone**. That remains deliberate. Both top tiers stay flagged secret, so they show as `???` and nobody sees a goal they cannot reach; Iridium goes live on its own once the run passes 21 games.
 - So: do NOT "fix" the ladder by lowering 18 and 21 to match the ceiling, and do not report them as broken in a health check. Leave the round numbers alone.
 - Labs games never count toward the goal, the same as the streak and the "left today" count. Weeklies do count, because a weekly puzzle finished today is still a puzzle finished today.
 - The metric is the best day ever, not today's running total: today's count would un-earn every badge overnight.
