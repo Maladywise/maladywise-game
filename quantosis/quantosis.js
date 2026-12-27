@@ -6,7 +6,7 @@
    Because the fade is a fraction of the range, a 0-100 question and a 0-20 one mark the same way. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "4";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "10";
   var N = 1, FADE = 0.35, FADE_EINSTEIN = 0.2;
   var root = document.getElementById("qnt");
   if (!root) return;
@@ -61,6 +61,10 @@
   function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
 
   var DATA = null, DAY = null, S = load();
+
+  function num(v, sc) {
+    return sc.step < 1 ? Math.round(v * 10) / 10 : Math.round(v);
+  }
 
   function fmt(v, sc) {
     var n = sc.step < 1 ? Math.round(v * 10) / 10 : Math.round(v);
@@ -147,7 +151,7 @@
       '  <span class="qnt-cat">' + esc(CATLABEL[q.cat] || q.cat) + (DAY.ids.length > 1 ? " &middot; " + (i + 1) + " of " + DAY.ids.length : "") + "</span>" +
       '  <h2 class="qnt-subj">' + esc(q.subject) + "</h2>" +
       '  <p class="qnt-q">' + esc(q.q) + "</p>" +
-      '  <output class="qnt-val" id="qnt-val">' + fmt(val, sc) + "</output>" +
+      (ans ? "" : '  <output class="qnt-val" id="qnt-val">' + fmt(val, sc) + "</output>") +
       '  <input type="range" class="qnt-range" id="qnt-range" min="' + sc.min + '" max="' + sc.max + '" step="' + sc.step + '" value="' + val + '"' +
       (ans ? " disabled" : "") + ' aria-label="' + esc(q.q) + '">' +
       '  <div class="qnt-ends"><span>' + esc(sc.lab[0]) + "</span><span>" + esc(sc.lab[1]) + "</span><span>" + esc(sc.lab[2]) + "</span></div>";
@@ -158,18 +162,28 @@
       var pts = ans.score, hit = pts === 100;
       body +=
         '  <div class="qnt-reveal' + (hit ? " hit" : pts >= 50 ? " near" : " off") + '">' +
-        '    <p class="qnt-truth"><b>' + fmt(q.v, sc) + "</b>" +
-        (q.lo !== q.hi ? ' <span class="qnt-band">(' + fmt(q.lo, sc) + " to " + fmt(q.hi, sc) + ")</span>" : "") + "</p>" +
-        '    <p class="qnt-pts">' + (hit ? "Inside the band." : "You said " + fmt(ans.guess, sc) + ".") + " <b>" + pts + "/100</b></p>" +
+        '    <div class="qnt-top">' +
+        '      <p class="qnt-truth"><b>' + fmt(q.v, sc) + "</b>" +
+        (q.lo !== q.hi ? ' <span class="qnt-band">(' + num(q.lo, sc) + " to " + fmt(q.hi, sc) + ")</span>" : "") + "</p>" +
+        '      <div class="qnt-gradebox' + (pts >= 90 ? " cheer" : "") + '">' +
+        '        <span class="qnt-grade">' + grade(pts) + "</span>" +
+        '        <span class="qnt-pts">' + pts + "/100</span>" +
+        (hit ? "" : '        <span class="qnt-said">you said ' + fmt(ans.guess, sc) + "</span>") +
+        "      </div>" +
+        "    </div>" +
         '    <p class="qnt-says">' + esc(q.says) + "</p>" +
-        (q.note ? '    <p class="qnt-note">' + esc(q.note) + "</p>" : "") +
-        '    <p class="qnt-src">' + (q.src || []).map(function (s) {
+        // The caveat and the sources matter but do not need to be on screen before
+        // the way onward is: open on demand, so the reveal and the Next / More /
+        // Skip bar fit one phone screen.
+        '    <details class="qnt-more"><summary>Caveats and source</summary>' +
+        (q.note ? '<p class="qnt-note">' + esc(q.note) + "</p>" : "") +
+        '<p class="qnt-src">' + (q.src || []).map(function (s) {
               return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + "</a>";
             }).join(" &middot; ") + (q.checked ? ' <span class="qnt-checked">Checked ' + esc(q.checked) + "</span>" : "") + "</p>" +
+        "    </details>" +
         "  </div>" +
         (DAY.ids.length < 2
-          ? '  <p class="qnt-solo">' + esc(verdict(pts)) + '</p>' +
-            '  <button type="button" class="qnt-btn" id="qnt-share">Share</button>'
+          ? '  <button type="button" class="qnt-btn" id="qnt-share">Share</button>'
           : '  <button type="button" class="qnt-btn" id="qnt-next">' + (i + 1 >= DAY.ids.length ? "See your score" : "Next") + "</button>");
     }
     body += "</div>";
@@ -188,10 +202,18 @@
       S.ans = S.ans || {};
       S.ans[id] = { guess: g, score: scoreOf(g, q, DAY.difficulty === "Einstein") };
       S.live = null; save(S); render();
+      setTimeout(settle, 60);
     });
     var nx = document.getElementById("qnt-next");
     if (nx) nx.addEventListener("click", function () { S.i = i + 1; S.live = null; save(S); render(); });
     if (ans && DAY.ids.length < 2) wireShare(ans.score);
+  }
+
+  // A grade reads faster than a number out of a hundred, and gives the reveal
+  // something to land on. 100 is only ever awarded inside the published band.
+  function grade(p) {
+    return p >= 100 ? "A+" : p >= 90 ? "A" : p >= 80 ? "B+" : p >= 70 ? "B"
+      : p >= 60 ? "C+" : p >= 50 ? "C" : p >= 35 ? "D" : p >= 20 ? "E" : "F";
   }
 
   function verdict(avg) {
@@ -199,6 +221,20 @@
       : avg >= 60 ? "Decent. The band caught you more than the number did."
       : avg >= 35 ? "Ballpark, mostly. Which is the point of the exercise."
       : "The numbers are stranger than they look. That's why we ask.";
+  }
+
+  // After locking in, bring the card up under the header so the reveal and the
+  // Next / More / Skip bar below it land on one screen. The card is kept short
+  // enough for that to work on a 390x844 phone.
+  function settle() {
+    var card = root && root.querySelector(".qnt-card");
+    if (!card || !card.getBoundingClientRect) return;
+    var bar = document.querySelector("header.bar");
+    var pad = (bar && bar.getBoundingClientRect ? bar.getBoundingClientRect().height : 0) + 8;
+    var y = card.getBoundingClientRect().top + (window.pageYOffset || window.scrollY || 0) - pad;
+    if (y < 0) y = 0;
+    try { window.scrollTo({ top: y, behavior: "smooth" }); }
+    catch (e) { window.scrollTo(0, y); }
   }
 
   function wireShare(avg) {
