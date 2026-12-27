@@ -424,7 +424,7 @@
   // the daily list made the home page longer, not simpler, and three of the five were brand new with
   // no audience. Gridectomy goes back to the daily run where it had always been, and the other four
   // go to Labs, which is where games live when they are not part of the daily habit.
-  var LAB_G = { sudokrine: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1, quantosis: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
+  var LAB_G = { fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runOf(id) { return LAB_G[id] ? "labs" : "daily"; }
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
@@ -1592,9 +1592,7 @@
     ["fridaemia", "Fridaemia", "/fridaemia/"], ["bunkemia", "Bunkemia", "/lab/bunkemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
     ["fittula", "Fittula", "/fittula/"], ["cluetaneous", "Cluetaneous", "/cluetaneous/"],
     ["acrostasis", "Acrostasis", "/acrostasis/"], ["cryptogenic", "Cryptoplexy", "/cryptoplexy/"],
-    ["quantosis", "Quantosis", "/quantosis/"],
-    ["sensitosis", "Sensitosis", "/sensitosis/"], ["suturix", "Suturix", "/suturix/"], ["sudokrine", "Sudokrine", "/sudokrine/"],
-    ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
+    ["suturix", "Suturix", "/suturix/"], ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
     ["dactylosis", "Dactylosis", "/dactylosis/"]]; // 10 Dec 2026 (owner): every archived game moved to Labs
   // Labs games built on the daily-game engine already get Next / More / Skip and a Past puzzles list, so no second bar.
   var LABS_OWNBAR = { sensitosis: 1, suturix: 1, sudokrine: 1, cryptogenic: 1, dactylosis: 1 };
@@ -2234,7 +2232,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     // Labs tiles (8 Dec 2026, owner): shown as ordinary puzzle tiles, in their own section below the daily grid.
     var LABS = [
-      ["quantosis", "Quantosis", "quantosis", "/quantosis/", "#B5540C", "#F2A35E", "Guess the number"],
       ["nomulous", "Nomulous", "nomulous", "/nomulous/", "#1F6F8B", "#7FC6DC", "Eponyms"],
       ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"],
       ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "The 5pm inbox"],
@@ -2245,9 +2242,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       ["cluetaneous", "Cluetaneous", "cluetaneous", "/cluetaneous/", "#7A4A80", "#D3A8DC", "One cryptic clue"],
       ["acrostasis", "Acrostasis", "acrostasis", "/acrostasis/", "#8A5A2B", "#E0B183", "Medical acrostic"],
       ["cryptogenic", "Cryptoplexy", "cryptogenic", "/cryptoplexy/", "#4A3480", "#CFC6E3", "Monthly cryptic"],
-      ["sensitosis", "Sensitosis", "sensitosis", "/sensitosis/", "#B5540C", "#F2A35E", "Test accuracy"],
       ["suturix", "Suturix", "suturix", "/suturix/", "#C2553A", "#EE8A6A", "Word search"],
-      ["sudokrine", "Sudokrine", "sudokrine", "/sudokrine/", "#5B7F1F", "#A6CF62", "Medical sudoku"],
       ["dxtective-gauntlet", "Dx Gauntlet", "dx", "/dxtective-gauntlet/", "#4A3480", "#B9A6E8", "10 cases, no slips"],
       ["dactylosis", "Dactylosis", "dactylosis", "/dactylosis/", "#B4452F", "#F59A80", "Fingerspelling"]
     ];
@@ -2536,12 +2531,9 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         tiles([]) + progress() + homeBottom() + quizRow() + lookupRow() + doctorsRow() +
         // 25 Dec 2026 (owner): paired in one wrapper so they can sit side by side on a wide
         // screen. On their own they were full-width bars holding one short line of text.
-        // 27 Dec 2026 (owner): Labs games show on the home page as tiles with a Lab tag,
-        // rather than a slim row that only linked away. They stay out of order(), so they
-        // are still absent from the daily grid, the "left today" count and the streak.
-        labsTiles() +
         '<div class="hm-slims">' +
         slimRow('g-arcade', '/medical-games/#arcade', 'Arcade', 'Bonus games. Play all day.', 'arcade') +
+        slimRow('g-labs', '/labs/', 'Labs', 'Experiments, outside the daily run.', 'labs') +
         '</div>' + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       // measured before the web font arrives, Pharmacology was sized against the fallback

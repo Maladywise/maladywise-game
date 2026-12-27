@@ -81,7 +81,11 @@ def info(path):
         return False, "redirect stub"
     if re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', low):
         return False, "noindex"
-    m = re.search(r'<link[^>]*rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', head)
+    # 27 Dec 2026: the old pattern needed href AFTER rel, so pages written as
+    # <link href="..." rel="canonical"/> read as having no canonical at all and
+    # --fix quietly dropped them from the sitemap. Accept either attribute order.
+    m = (re.search(r'<link[^>]*rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', head)
+         or re.search(r'<link[^>]*href=["\']([^"\']+)["\'][^>]*rel=["\']canonical["\']', head))
     if not m:
         return False, "no canonical"
     if m.group(1) != page_url(path):
@@ -145,7 +149,7 @@ def main():
         cf = re.search(r"<changefreq>\s*([^<]+?)\s*</changefreq>", b)
         entries.append([loc, lm.group(1) if lm else "", cf.group(1) if cf else ""])
 
-    problems, keep, seen = [], [], set()
+    problems, keep, seen, dropped_bad = [], [], set(), []
     for e in entries:
         f = url_file(e[0])
         ok, why = info(f)
@@ -155,6 +159,13 @@ def main():
         seen.add(e[0])
         if not ok:
             problems.append("in sitemap but %s: %s" % (why, e[0]))
+            # 27 Dec 2026: a page that exists on disk and is not deliberately
+            # excluded (noindex / redirect / canonical elsewhere) is a page to
+            # FIX, not an entry to delist. Dropping it silently de-indexes a
+            # live page, which is how 8 fact sheets nearly left the sitemap.
+            if why == "no canonical" and os.path.exists(os.path.join(ROOT, f)):
+                dropped_bad.append(e[0])
+                keep.append(e)
             continue
         keep.append(e)
     in_map = {url_file(e[0]) for e in keep}
@@ -177,6 +188,16 @@ def main():
     for p in problems:
         print("  - " + p)
     print("%d sitemap issue(s)." % len(problems))
+    if dropped_bad:
+        print("  ! kept in the sitemap but MISSING A CANONICAL TAG - fix the pages:")
+        for u in dropped_bad:
+            print("      " + u)
+    kept_urls = {e[0] for e in keep}
+    lost = len([e for e in entries if e[0] not in kept_urls])
+    if fix and lost > 3 and "--force" not in sys.argv:
+        print("REFUSING to rewrite: %d existing URLs would be dropped. "
+              "Check them, then re-run with --force if that is really intended." % lost)
+        return 1
     if fix and problems:
         lines = ['<?xml version="1.0" encoding="UTF-8"?>',
                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
