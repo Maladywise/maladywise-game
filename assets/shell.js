@@ -1566,6 +1566,7 @@
     ["fridaemia", "Fridaemia", "/fridaemia/"], ["bunkemia", "Bunkemia", "/lab/bunkemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
     ["fittula", "Fittula", "/fittula/"], ["cluetaneous", "Cluetaneous", "/cluetaneous/"],
     ["acrostasis", "Acrostasis", "/acrostasis/"], ["cryptogenic", "Cryptoplexy", "/cryptoplexy/"],
+    ["quantosis", "Quantosis", "/quantosis/"],
     ["sensitosis", "Sensitosis", "/sensitosis/"], ["suturix", "Suturix", "/suturix/"], ["sudokrine", "Sudokrine", "/sudokrine/"],
     ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
     ["dactylosis", "Dactylosis", "/dactylosis/"]]; // 10 Dec 2026 (owner): every archived game moved to Labs
@@ -1574,15 +1575,24 @@
   // 9 Dec 2026 (owner): Labs games got a thin bar (next game, all Labs, home) while daily games got Next / More /
   // Skip. Same panel for both now. A Labs page says how it serves past days: window.MW_LABPAST = fn (the game shows
   // its own list, e.g. Bunkemia) or window.MW_LABDATED = true (the game reads ?date=, so the shell lists the dates).
-  function labsPast(name) {
+  // 27 Dec 2026 (owner): a Labs game listed fourteen past days whether or not it
+  // existed then, so a game launched today offered a fortnight of puzzles from
+  // before it was born. Stop at the game's own start date when it has one.
+  function labsPast(name, id) {
     var box = document.getElementById("mw-labspast"); if (!box) return;
     if (box.innerHTML) { box.innerHTML = ""; return; }
-    var n = dayNum(sydToday()), h = "";
-    for (var k = 1; k <= 14; k++) {
-      var d = new Date((n - k) * 864e5).toISOString().slice(0, 10);
+    var g = id ? (window.MW_GAMES || []).filter(function (x) { return x.id === id; })[0] : null;
+    var from = g && g.from ? Date.parse(g.from) : null;
+    var n = dayNum(sydToday()), h = "", k;
+    for (k = 1; k <= 14; k++) {
+      var ms = (n - k) * 864e5;
+      if (from != null && ms < from) break;
+      var d = new Date(ms).toISOString().slice(0, 10);
       h += '<a href="?date=' + d + '">' + nice(d, { weekday: "short", day: "numeric", month: "short" }) + "</a>";
     }
-    box.innerHTML = '<div class="mwx-past"><b>Past ' + esc2(name) + "</b>" + h + "</div>";
+    box.innerHTML = h
+      ? '<div class="mwx-past"><b>Past ' + esc2(name) + "</b>" + h + "</div>"
+      : '<div class="mwx-past"><b>Past ' + esc2(name) + "</b><small>Today is the first one. Come back tomorrow.</small></div>";
   }
   function labsFoot() {
     var here = -1;
@@ -1608,7 +1618,7 @@
     else if ((anchor = main.querySelector("footer.site"))) anchor.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
     var bar = document.getElementById("mw-labsfoot");
     var mb = bar.querySelector(".mwx-more2");
-    if (mb) mb.onclick = function () { track("labs-past/" + me[0], me[1] + " past days"); if (typeof window.MW_LABPAST === "function") window.MW_LABPAST(); else labsPast(me[1]); };
+    if (mb) mb.onclick = function () { track("labs-past/" + me[0], me[1] + " past days"); if (typeof window.MW_LABPAST === "function") window.MW_LABPAST(); else labsPast(me[1], me[0]); };
     var sb = bar.querySelector("button.mwx-skip");
     if (sb) sb.onclick = function () { var l = get(skipK, []) || []; if (l.indexOf(nxt[0]) < 0) l.push(nxt[0]); set(skipK, l); track("labs-skip/" + nxt[0], "skip " + nxt[1]); bar.remove(); labsFoot(); };
   }
@@ -2189,6 +2199,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     // Labs tiles (8 Dec 2026, owner): shown as ordinary puzzle tiles, in their own section below the daily grid.
     var LABS = [
+      ["quantosis", "Quantosis", "quantosis", "/quantosis/", "#B5540C", "#F2A35E", "Guess the number"],
       ["nomulous", "Nomulous", "nomulous", "/nomulous/", "#1F6F8B", "#7FC6DC", "Eponyms"],
       ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"],
       ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "The 5pm inbox"],
@@ -2346,7 +2357,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var dk = root.getAttribute("data-theme") === "dark";
       return '<section class="tls" id="g-labs"><div class="t3-head"><h2>Labs</h2><span>Outside the daily run. No streak, no schedule. <a href="/labs/">About Labs \u203a</a></span></div><div class="tl-grid">' + labsPlayTile() + '' +
         LABS.map(function (x) {
-          return '<a class="tl" data-g="' + x[0] + '" href="' + x[3] + '" style="--accent:' + (dk ? x[5] : x[4]) + '"><span class="tl-ic"><img src="/assets/mascots/' + x[2] + '.svg" alt="" width="46" height="46" data-nolink></span><b>' + x[1] + '</b><small>' + x[6] + "</small></a>";
+          return '<a class="tl tl-lab" data-g="' + x[0] + '" href="' + x[3] + '" style="--accent:' + (dk ? x[5] : x[4]) + '"><span class="tl-ic"><img src="/assets/mascots/' + x[2] + '.svg" alt="" width="46" height="46" data-nolink></span><b>' + x[1] + '</b><small>' + x[6] + '</small><span class="tl-tag">Lab</span></a>';
         }).join("") + "</div></section>";
     }
     function gpsBanner() {
@@ -2490,9 +2501,12 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         tiles([]) + progress() + homeBottom() + quizRow() + lookupRow() + doctorsRow() +
         // 25 Dec 2026 (owner): paired in one wrapper so they can sit side by side on a wide
         // screen. On their own they were full-width bars holding one short line of text.
+        // 27 Dec 2026 (owner): Labs games show on the home page as tiles with a Lab tag,
+        // rather than a slim row that only linked away. They stay out of order(), so they
+        // are still absent from the daily grid, the "left today" count and the streak.
+        labsTiles() +
         '<div class="hm-slims">' +
         slimRow('g-arcade', '/medical-games/#arcade', 'Arcade', 'Bonus games. Play all day.', 'arcade') +
-        slimRow('g-labs', '/labs/', 'Labs', 'Experiments, outside the daily run.', 'labs') +
         '</div>' + modeCta() + nlSlim() +
         '<footer class="site"><p class="ft-base"><span class="ft-note">' + MW_SITE.footer + '</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></span></p></footer>';
       // measured before the web font arrives, Pharmacology was sized against the fallback

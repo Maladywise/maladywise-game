@@ -6,10 +6,15 @@
    Because the fade is a fraction of the range, a 0-100 question and a 0-20 one mark the same way. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "2";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "3";
   var N = 1, FADE = 0.35, FADE_EINSTEIN = 0.2;
   var root = document.getElementById("qnt");
   if (!root) return;
+
+  // The shell builds the Next / More / Skip bar and the past-days list for Labs
+  // pages. MW_LABDATED says this game reads ?date=, so the shell can list past
+  // days itself rather than the game keeping its own archive.
+  window.MW_LABDATED = true;
 
   var SCALES = {
     per100:     { min: 0,  max: 100, step: 1,   unit: " in 100", lab: ["0", "50", "100"] },
