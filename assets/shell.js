@@ -812,6 +812,14 @@
     ["owl", "🦉", "Night Owl", "Finish a puzzle between midnight and 4am."],
     ["both", "☯️", "Both Sides", "Finish puzzles in both modes on the same day.", "global"],
     // progressive tiers: [id, icon, name, how, scope, metric, target]
+    // Daily goals (27 Dec 2026, owner). Obsidian and Iridium stay hidden until earned.
+    ["g3", "🥉", "Bronze", "Finish three puzzles in one day.", "", "goal", 3],
+    ["g6", "🥈", "Silver", "Finish six puzzles in one day.", "", "goal", 6],
+    ["g9", "🥇", "Gold", "Finish nine puzzles in one day.", "", "goal", 9],
+    ["g12", "💠", "Platinum", "Finish twelve puzzles in one day.", "", "goal", 12],
+    ["g15", "💎", "Diamond", "Finish fifteen puzzles in one day.", "", "goal", 15],
+    ["g18", "⬛", "Obsidian", "Finish eighteen puzzles in one day.", "", "goal", 18, true],
+    ["g21", "✨", "Iridium", "Finish twenty-one puzzles in one day.", "", "goal", 21, true],
     ["s3", "🔥", "Three in a Row", "Play three days in a row.", "", "streak", 3],
     ["s14", "🗓️", "Fortnight Fanatic", "Play 14 days in a row.", "", "streak", 14],
     ["s60", "🧳", "Two-Month Locum", "Play 60 days in a row.", "", "streak", 60],
@@ -986,6 +994,24 @@
     var wardN = daily.length ? Object.keys(dayG).filter(function (d) { return daily.every(function (id) { return (dfrom[id] && d < dfrom[id]) || (rec[id] && rec[id][d]); }); }).length : 0;
     var od = get("mw-organdrop-stats", {}) || {}; // Organ Drop: { games, lines (most in one game), quad (four-line clears), best, daily (scored dailies finished) }
     var M = {
+      // Daily goal ladder. The most puzzles finished in one day, counting the daily
+      // run only: Labs sits outside the daily run and outside the streak, so it is
+      // outside this too. Best-ever rather than today's count, or every badge would
+      // un-earn itself overnight.
+      goal: (function () {
+        var b = 0, known = {};
+        games.forEach(function (g) { if (g.live) known[g.id] = 1; });
+        Object.keys(dayG).forEach(function (d) {
+          var n = Object.keys(dayG[d]).filter(function (id) {
+            // Weeklies count: Grand Rounds on a Sunday is a puzzle you finished that
+            // day, and leaving them out would put the top tier out of reach on the
+            // days that carry the most puzzles.
+            return !LAB_G[id] && known[id];
+          }).length;
+          if (n > b) b = n;
+        });
+        return b;
+      })(),
       streak: Math.max(best, cur), solved: solved, days: dl.length, einstein: einN, fullward: Math.max(wardN, get(P + "mw-wrc", "") ? 1 : 0),
       perfect: cnt("triviosis", function (v) { return v.score === 10; }),
       gr20: cnt("grandrounds", function (v) { return (v.sa || 0) >= 20; }),
