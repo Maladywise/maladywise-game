@@ -1461,15 +1461,15 @@
     "info": "Wolverine, Storm, Cyclops, Rogue."
    },
    {
-    "label": "Types of gene mutation",
+    "label": "Heart valves",
     "level": 2,
     "words": [
-     "DELETION",
-     "INSERTION",
-     "SUBSTITUTION",
-     "FRAMESHIFT"
+     "MITRAL",
+     "AORTIC",
+     "TRICUSPID",
+     "PULMONARY"
     ],
-    "info": "A frameshift is an insertion or deletion not in multiples of three, which scrambles the rest of the gene."
+    "info": "Tricuspid and pulmonary guard the right side of the heart, mitral and aortic the left. All four keep blood moving one way."
    },
    {
     "label": "Real biology, superhero vibes",

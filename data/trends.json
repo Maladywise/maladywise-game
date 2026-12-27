@@ -2949,6 +2949,37 @@
     "glimpsis"
    ],
    "note": "trends-google.json was fetched 2026-12-25T23:13Z (about 9.5 h old); a fresh workflow run was dispatched but not awaited. Skipped: Bundibugyo Ebola and Nipah (ongoing deaths), yellow fever in the Americas (no natural slot; Zebritis notes are shown as source lines), Home Run Inn pizza recall (metal fragments, not medical enough), Galleri MCED test (no natural slot), Damar Hamlin and other named people, celebrity terms. Avoided any rabies answer because the scheduled 9am MCQ is on rabies."
+  },
+  {
+   "date": "2026-12-28",
+   "main_theme": "Heart health and cardiovascular disease (US Health 'heart health' 10,000+, GB 'cardiovascular disease'; Christmas cardiac-death peak in the news). Stan Lee's birthday (priority 5) stays a nod via Triviosis Q1, Comorbix X-Men and ___ man, Gridectomy, Linkase and Zebritis.",
+   "source": "trend",
+   "terms_used": [
+    "heart health / cardiovascular disease (US, GB): Triviosis re-themed 'Heart health, and real-life superpowers' (7 new questions; removed 4 that gave away the Comorbix 'superhero vibes' group and the Wadlow one that gave away Zebritis)",
+    "Christmas Day cardiac death peak (Phillips et al, Circulation 2004): Triviosis Q2",
+    "lorundrostat (Lohypto) FDA approval Dec 2026, aldosterone synthase inhibitor (TCTMD): Triviosis Q8",
+    "AHA Life's Essential 8: Zebritis prompt (sleep unicorn) replaces 'original X-Men' (clashed with Comorbix X-Men)",
+    "Comorbix 'Heart valves' replaces 'Types of gene mutation'",
+    "Wordemic LIPID replaces GENES",
+    "Gridectomy DIP clue: nocturnal blood pressure dipping",
+    "diphtheria (GB Health; Gulf of Carpentaria outbreak, ABC 17 Dec 2026, 9 cases): Wordemic Long DIPHTHERIA replaces INFLUENZA (moved to reserve.json)",
+    "statins in young adults (Annals, Hong Kong, Dec 2026) / statin myopathy: 9am MCQ (simvastatin + clarithromycin), scheduled in Typefully"
+   ],
+   "niche_terms": [
+    "lorundrostat / aldosterone synthase inhibitors",
+    "Gulf of Carpentaria diphtheria outbreak",
+    "nocturnal BP dipping",
+    "denervated transplanted heart"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "wordemic",
+    "wordemic-long",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-27T08:46Z via workflow dispatch. Skipped: Damar Hamlin, Terry Crews and other named people; Bundibugyo Ebola (ongoing deaths); MERS and COVID (used 22-27 Dec); Zika in Taiwan, sodium dichloroacetate for PDC deficiency and Galleri (no natural slot). Diphtheria handled factually (case count and vaccination drive only), no blame. Zebritis 2027-01-24 (coronary arteries) and 2027-01-31 (antihypertensive classes) were avoided as prompts."
   }
  ],
  "suggested_days": [

@@ -7675,7 +7675,7 @@
   "date": "2026-12-28",
   "number": 72,
   "difficulty": "Easy",
-  "theme": "Real-life superpowers",
+  "theme": "Heart health, and real-life superpowers",
   "questions": [
    {
     "q": "Today is Stan Lee’s birthday. In Marvel comics, Bruce Banner became the Hulk after exposure to?",
@@ -7688,44 +7688,74 @@
     "e": "In reality, radiation causes burns and cancer risk, not green muscle. Please don’t try."
    },
    {
-    "q": "Highly superior autobiographical memory, or hyperthymesia, was first described in 2006 in?",
-    "a": "Jill Price",
+    "q": "A large US study of death certificates found more cardiac deaths happen on which day than any other?",
+    "a": "25 December",
     "w": [
-     "Clive Wearing",
-     "Temple Grandin",
-     "Solomon Shereshevsky"
+     "1 January",
+     "14 February",
+     "4 July"
     ],
-    "e": "She can recall almost every day of her life since she was a teenager. It isn’t always a gift, she says."
+    "e": "Christmas Day came first, then Boxing Day, then New Year's Day (Phillips et al, Circulation 2004). Delayed help-seeking over the holidays is one suspected reason."
    },
    {
-    "q": "A person who sees letters and numbers in particular colours has a form of?",
-    "a": "Synaesthesia",
+    "q": "In women having a heart attack, what is the most common symptom?",
+    "a": "Chest pain or discomfort",
     "w": [
-     "Achromatopsia",
-     "Prosopagnosia",
-     "Dyslexia"
+     "Nausea or vomiting",
+     "Jaw or back pain",
+     "Unusual tiredness"
     ],
-    "e": "Grapheme-colour is the most common kind. Your 7 is yellow? Theirs may be blue, and they’re quite sure."
+    "e": "Chest pain leads in women as in men (American Heart Association). Women more often have extra symptoms too, which is no reason to wave the chest pain away."
    },
    {
-    "q": "Which gene, when inactive, gives Belgian Blue cattle and one rare German boy unusually big muscles?",
-    "a": "Myostatin",
+    "q": "Measuring blood pressure with a cuff that is too small for the arm tends to make the reading?",
+    "a": "Falsely high",
     "w": [
-     "Dystrophin",
-     "Titin",
-     "Collagen"
+     "Falsely low",
+     "Accurate but painful",
+     "Lower for diastolic only"
     ],
-    "e": "Myostatin normally limits muscle growth. A boy described in 2004 had very large muscles from birth."
+    "e": "In a 2023 study of 165 adults, a too-small cuff gave higher readings in 39% of people. Size the cuff to the arm, every time."
    },
    {
-    "q": "Robert Wadlow, the tallest person in recorded history, grew to about 2.72 m because of?",
-    "a": "Too much growth hormone from his pituitary",
+    "q": "A transplanted heart beats faster at rest than most hearts, often 90 or more a minute, because it has lost its?",
+    "a": "Nerve supply",
     "w": [
-     "An extra chromosome",
-     "Too much thyroid hormone",
-     "Extra vitamin D"
+     "Sinoatrial node",
+     "Pericardium",
+     "Coronary blood flow"
     ],
-    "e": "Before growth plates close, too much growth hormone means gigantism. He was known for his kindness, too."
+    "e": "Cutting the nerves removes the vagal brake, so the donor's own pacemaker runs free. Exercise still speeds it up, just more slowly, via adrenaline in the blood."
+   },
+   {
+    "q": "WHO recommends that adults eat less than how much salt a day?",
+    "a": "5 g",
+    "w": [
+     "2 g",
+     "8 g",
+     "10 g"
+    ],
+    "e": "Under 5 g of salt, which is 2 g of sodium, or just under a teaspoon. The world average is about 11 g (WHO)."
+   },
+   {
+    "q": "For adult CPR, Australian (ANZCOR) guidelines recommend chest compressions at a rate of?",
+    "a": "100 to 120 a minute",
+    "w": [
+     "60 to 80 a minute",
+     "80 to 100 a minute",
+     "120 to 140 a minute"
+    ],
+    "e": "Push hard, about a third of the chest's depth, at 100 to 120 a minute, and let the chest fully recoil between pushes."
+   },
+   {
+    "q": "Lorundrostat, approved by the US FDA in December 2026 for hard-to-control blood pressure, stops the body making which hormone?",
+    "a": "Aldosterone",
+    "w": [
+     "Cortisol",
+     "Renin",
+     "Angiotensin II"
+    ],
+    "e": "It blocks aldosterone synthase, the last enzyme in aldosterone production. High potassium and low sodium are its warning-label side effects (Launch-HTN trial; TCTMD, Dec 2026)."
    },
    {
     "q": "The Bajau ‘sea nomads’ of South-East Asia, who are renowned for long free dives, have been found to have larger?",
@@ -7746,36 +7776,6 @@
      "NO-OW"
     ],
     "e": "Yes, that’s the real name. She only learned how unusual she was in her sixties, and scientists hope it can lead to new pain treatments."
-   },
-   {
-    "q": "Daniel Kish, who has been blind from infancy, is famous for navigating by?",
-    "a": "Clicking his tongue and using echoes",
-    "w": [
-     "Smell alone",
-     "Feeling air pressure on his face",
-     "Sensing magnetic fields"
-    ],
-    "e": "‘Human echolocation’, which he teaches. Daredevil had to be hit by radioactive waste to do it."
-   },
-   {
-    "q": "Having four types of colour-sensing cone, instead of the usual three, is called tetrachromacy and has been found in?",
-    "a": "Some women",
-    "w": [
-     "Some men",
-     "Young children",
-     "Pilots only"
-    ],
-    "e": "Linked to the X chromosome, so women get two chances. They may see colours most of us just can’t."
-   },
-   {
-    "q": "Which human organ can regrow after large parts of it are removed, like Wolverine?",
-    "a": "The liver",
-    "w": [
-     "The heart",
-     "The pancreas",
-     "The kidney"
-    ],
-    "e": "Living donors can give part of it, and it grows back within months. The Greeks seem to have noticed in the story of Prometheus."
    }
   ]
  },
