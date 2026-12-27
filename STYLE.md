@@ -23,6 +23,14 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 - Grand Rounds is LIVE again (6 Dec 2026, owner). It was archived on 4 Dec in the ARCH/MW_ARCHIVED lists in games.js, but it was the second best performing game on the site by search the whole time it was off: 78 clicks and 1,114 impressions over 16 months across /grand-rounds/ and the old /grandrounds/ URL, behind only Zebritis. It runs Sundays, at /grand-rounds/; the folder on disk is grandrounds/. Quizzes run to 7 Feb 2027 (#17, written 7 Dec 2026); it needs writing like any live game, and the weekly runway task still excludes it.
 - TOXIQUEST is a daily game (from 1 Dec 2026), Medical only, built like Dxtective: toxiquest/puzzles/YYYY-MM.json = [{date, number, difficulty, case}] (difficulty by weekday like the other daily games) and toxiquest/bank.json {cases: {id: case}} — read its "_about". Each monthly build writes one NEW case per day through the end of next month: a mascot patient (default female), 6 clues hardest first as [label, text] (Symptoms, Exam, Course, Tests, History, Evidence), 8 suspects [{n, name, src, toxin}] with exactly one culprit "ans", answer/toxin, "win" explanation + pearl, "plan" = the treating team's treatment plan (antidote and supportive care, Australian practice, verified against reputable sources), "recov", a safety "tip", and "why" for each wrong suspect. Reuse an existing case's drawings with "art_from": "<case id>". Educational only: never methods, doses for harm or "how to poison". Global audience; about 1 in 4 cases may be Australian (snakes, spiders, jellyfish, plants). Test with ?date= in Playwright.
 
+## Daily goal badges: the top two tiers are meant to be out of reach (27 Dec 2026, owner's call)
+
+- The ladder is Bronze 3, Silver 6, Gold 9, Platinum 12, Diamond 15, Obsidian 18, Iridium 21, on the most puzzles finished in a single day. It lives in `BADGE_DEFS` in `assets/shell.js` under the `goal` metric.
+- There are currently 15 non-Labs games, so **Obsidian and Iridium cannot be earned by anyone**. That is deliberate, not a bug, and the owner chose it over retuning the numbers. Both are flagged secret, so they show as `???` and nobody sees a goal they cannot reach. They go live on their own once the daily run grows past 18 and 21 games.
+- So: do NOT "fix" the ladder by lowering 18 and 21 to match the ceiling, and do not report them as broken in a health check. Leave the round numbers alone.
+- Labs games never count toward the goal, the same as the streak and the "left today" count. Weeklies do count, because a weekly puzzle finished today is still a puzzle finished today.
+- The metric is the best day ever, not today's running total: today's count would un-earn every badge overnight.
+
 ## New games launch in Labs (27 Dec 2026, owner's rule; applies to EVERY new game from now on)
 
 - A new game goes to Labs first, never straight into the daily run. Labs is where it proves itself.
