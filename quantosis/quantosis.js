@@ -6,7 +6,7 @@
    Because the fade is a fraction of the range, a 0-100 question and a 0-20 one mark the same way. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "3";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "4";
   var N = 1, FADE = 0.35, FADE_EINSTEIN = 0.2;
   var root = document.getElementById("qnt");
   if (!root) return;
@@ -75,18 +75,58 @@
     return Math.round(100 * (1 - off / fade));
   }
 
+  // Fallback for any day with no entry in puzzles/YYYY-MM.json: before the game
+  // started, and after the generated files run out. It has to make the same kind of
+  // day the generator would, or the game quietly degrades the moment the files end.
+  //
+  // The first version took "one from each category, rarest first", which balances a
+  // five-question day but, with one slot, served the smallest category every single
+  // time: every unscheduled date was a kidney fact. Same weighted, capped rotation
+  // as quantosis/gen.py: category share follows how many questions it holds, with
+  // no category taking more than CAP of days, so test accuracy cannot swallow the run.
   function pickDay() {
     var ids = Object.keys(DATA.questions).sort();
-    var r = rng("quantosis|" + TODAY);
-    // Spread categories: take the non-test questions first when the day's draw hits them,
-    // so a day is rarely five sensitivity questions in a row.
-    var byCat = {}; ids.forEach(function (id) { var c = DATA.questions[id].cat; (byCat[c] = byCat[c] || []).push(id); });
-    var cats = Object.keys(byCat).sort();
-    var out = [], used = {};
-    cats.forEach(function (c) { if (c !== "tests" && out.length < N) { var p = shuffle(byCat[c], r)[0]; if (p && !used[p]) { used[p] = 1; out.push(p); } } });
-    var rest = shuffle(ids.filter(function (i) { return !used[i]; }), r);
-    while (out.length < N && rest.length) out.push(rest.shift());
-    return { date: TODAY, number: Math.floor((Date.parse(TODAY) - Date.parse("2026-12-27")) / 86400000) + 1, difficulty: "", ids: shuffle(out, r) };
+    var byCat = {}, cats = [];
+    ids.forEach(function (id) {
+      var c = DATA.questions[id].cat;
+      if (!byCat[c]) { byCat[c] = []; cats.push(c); }
+      byCat[c].push(id);
+    });
+    cats.sort();
+    var CAP = 0.30, w = {}, i, c, total;
+    for (i = 0; i < cats.length; i++) w[cats[i]] = byCat[cats[i]].length;
+    for (var pass = 0; pass < 20; pass++) {
+      total = 0; for (i = 0; i < cats.length; i++) total += w[cats[i]];
+      var over = cats.filter(function (x) { return w[x] > CAP * total + 1e-9; });
+      if (!over.length) break;
+      var rest = 0;
+      for (i = 0; i < cats.length; i++) if (over.indexOf(cats[i]) < 0) rest += w[cats[i]];
+      for (i = 0; i < over.length; i++) w[over[i]] = CAP * rest / (1 - CAP) / over.length;
+    }
+    total = 0; for (i = 0; i < cats.length; i++) total += w[cats[i]];
+    var L = Math.max(ids.length, 12), cycle = [], acc = {};
+    for (i = 0; i < cats.length; i++) acc[cats[i]] = 0;
+    for (i = 0; i < L; i++) {
+      var lead = cats[0];
+      for (var k = 0; k < cats.length; k++) {
+        acc[cats[k]] += w[cats[k]] / total;
+        if (acc[cats[k]] > acc[lead]) lead = cats[k];
+      }
+      cycle.push(lead); acc[lead] -= 1;
+    }
+    var day = Math.floor(Date.parse(TODAY) / 864e5);
+    var out = [], used = {}, r = rng("quantosis|" + TODAY);
+    for (var n = 0; n < N; n++) {
+      var cat = cycle[((day + n) % cycle.length + cycle.length) % cycle.length];
+      var pool = byCat[cat].filter(function (x) { return !used[x]; });
+      if (!pool.length) pool = ids.filter(function (x) { return !used[x]; });
+      if (!pool.length) break;
+      // step through the category by day, so consecutive days differ
+      var pick = pool[((day + n) % pool.length + pool.length) % pool.length];
+      used[pick] = 1; out.push(pick);
+    }
+    return { date: TODAY, number: Math.floor((Date.parse(TODAY) - Date.parse("2026-12-27")) / 86400000) + 1,
+             difficulty: "", ids: shuffle(out, r) };
   }
 
   function render() {
