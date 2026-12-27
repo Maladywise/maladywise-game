@@ -75,9 +75,30 @@
       };
     });
   }
+  // 27 Dec 2026 (owner): Nomulous is a daily game like the rest, so it saves today's result
+  // in the shared store the shell reads (SKEY / DKEY) as well as its own key. The shell needs
+  // { done, win } under "nom-day-<date>" to tick the tile, count the day and hold the streak.
+  var SKEY = "nom-stats", DKEY = "nom-day-";
+  function dayNum(d) { var p = d.split("-").map(Number); return Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5); }
   function record() {
-    var first = !G.get(KEY, null);
+    var first = !G.get(KEY, null), win = score > 0;
     G.set(KEY, { score: score, marks: marks.join("") });
+    // The shell looks today's result up under the Sydney date, like every other daily game,
+    // so the live day is stored under that even for a player in another time zone.
+    var sd = DAY === TODAY && window.MW_sydToday ? window.MW_sydToday() : DAY;
+    G.set(DKEY + sd, { done: true, win: win, score: score, of: Q.length, marks: marks.join("") });
+    // Stats and the streak only move on the live day, and only the first time: a ?date= replay
+    // of an older day must not inflate them, and neither must Play again.
+    if (DAY === TODAY) {
+      var st = G.get(SKEY, null) || { played: 0, wins: 0, streak: 0, best: 0, last: null, dist: [0, 0] };
+      if (st.last !== DAY) {
+        var yest = st.last && dayNum(DAY) - dayNum(st.last) === 1;
+        st.played++; if (win) st.wins++;
+        st.streak = win ? (yest ? st.streak + 1 : 1) : 0;
+        st.best = Math.max(st.best, st.streak);
+        st.dist[win ? 0 : 1]++; st.last = DAY; G.set(SKEY, st);
+      }
+    }
     if (first && window.MW_liveDone) window.MW_liveDone("nomulous"); // counts towards "popular today" on the home page (first finish of the day only)
   }
   function shareIt() { G.share("Nomulous " + DAY + " 🏛️ " + score + "/" + Q.length + "\n" + marks.join("") + "\nName the sign. maladywise.com/nomulous/"); }

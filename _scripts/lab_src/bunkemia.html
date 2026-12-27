@@ -127,7 +127,7 @@ function answer(a){
  document.getElementById("sh").onclick=function(){share(ok)};
  document.getElementById("pz").onclick=pastList;
 }
-function share(ok){var g=ok?"\ud83d\udfe9":"\ud83d\udfe5",t="Bunkemia: myth or medicine?\n"+g+" "+(ok?"Called it":"Bunked")+"\nmaladywise.com/lab/bunkemia/";
+function share(ok){var g=ok?"\ud83d\udfe9":"\ud83d\udfe5",t="Bunkemia: myth or medicine?\n"+g+" "+(ok?"Called it":"Bunked")+"\nmaladywise.com/bunkemia/";
  function toast(m){var d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
  if(navigator.share){navigator.share({text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){toast("Copied")},function(){toast("Couldn\u2019t copy")})}}
 // The last 14 days' claims, so there is always something to go back to.

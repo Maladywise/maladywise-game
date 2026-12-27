@@ -87,7 +87,7 @@
   }
   window.MW_setMode = function (m) { if (NORMIE_FROZEN && m === "normie") return; setMode(m); };
   // arcade games (no daily puzzles): [path, name, mascot, tag line, accent, dark accent]. Home cards + "More games" box.
-  var ARCADE = [["basil-clover", "Basil + Clover", "basil", "Basil kicks. Clover eats. Nothing is safe.", "#2B5E80", "#8EB8E8"], ["mergeon", "Mergeon", "mergeon", "Merge microbes all the way up to a brain.", "#5E7A2E", "#A8C77A"]];
+  var ARCADE = [["basil-clover", "Basil + Clover", "basil", "Basil kicks. Clover eats. Nothing is safe.", "#2B5E80", "#8EB8E8"], ["triagic", "Triagic", "triagic", "Run the ED triage desk before the chaos runs you.", "#B3261E", "#FF8A80"], ["mergeon", "Mergeon", "mergeon", "Merge microbes all the way up to a brain.", "#5E7A2E", "#A8C77A"]];
   // Mascot image: in Normie mode, games with normieMascot use the "day off" outfit (falls back to the normal one if missing).
   // Mascot emotions (assets/mascots/poses/<id>-<pose>.svg, made by _scripts/mascot_poses/poses.py) and signature moves (shell.css .mm-*).
   var POSED = ["allergy","arrhythmix","basil","comorbix","cryptogenic","dactylosis","deepdives","dental","dx","emergency","exercises","glimpsis","gphub","gpschool","grandrounds","gridectomy","immunisation","labelosis","layla","linkase","medicines","menshealth","mentalhealth","mergeon","morphemia","mythbusting","neurology","normie/comorbix","normie/cryptogenic","normie/dactylosis","normie/dx","normie/grandrounds","normie/gridectomy","normie/linkase","normie/morphemia","normie/norm","normie/suturix","normie/triviosis","normie/wordemic","normie/zebritis","nutrition","opacitis","ortho","panelysis","patients","pregnancy","research","satire","sensitosis","specialists","stackulus","stats","sudokrine","suturix","travel","triviosis","wordemic","zebritis"], MOVES = {"dx":"sleuth","wordemic":"multiply","comorbix":"sort","morphemia":"waggle","linkase":"slither","gridectomy":"slowmo","suturix":"abseil","triviosis":"headbang","zebritis":"prance","cryptogenic":"pounce","grandrounds":"flip","panelysis":"cape","arrhythmix":"drum","sudokrine":"owl","glimpsis":"camo","opacitis":"float","labelosis":"swim","sensitosis":"lookout","stackulus":"stomp","mergeon":"think","deepdives":"dive","dactylosis":"wiggle"}, PROPS = {"dx":"🔍","wordemic":"🔤","comorbix":"🗂️","morphemia":"🍯","linkase":"🔗","gridectomy":"☕","suturix":"🧵","triviosis":"💬","zebritis":"✨","cryptogenic":"🖊️","grandrounds":"🦇","panelysis":"🩸","arrhythmix":"🎵","sudokrine":"🌙","glimpsis":"👀","opacitis":"🫧","labelosis":"🏷️","sensitosis":"🔭","stackulus":"🧱","mergeon":"💡","deepdives":"🪨","dactylosis":"✋"}; // 26 Nov 2026: every mascot gets its own move and a little prop burst
@@ -424,7 +424,7 @@
   // the daily list made the home page longer, not simpler, and three of the five were brand new with
   // no audience. Gridectomy goes back to the daily run where it had always been, and the other four
   // go to Labs, which is where games live when they are not part of the daily habit.
-  var LAB_G = { fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 }; // daily games moved to Labs (Beta): listed there, not in the game tiles
+  var LAB_G = { sudokrine: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 }; // 27 Dec 2026 (owner): Sudokrine is out of the daily run again // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runOf(id) { return LAB_G[id] ? "labs" : "daily"; }
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
@@ -1588,8 +1588,7 @@
   // Labs games aren't in MW_GAMES and have no archive strip, so the daily Next bar never built for them.
   // Keep in step with /labs/. Lunicorn left this list on 9 Dec 2026: it is a daily game now (full moons only), so
   // sending people there as "another Labs game" led to a locked page, and it made the count say six against five.
-  var LABS_PAGES = [["nomulous", "Nomulous", "/nomulous/"], ["triagic", "Triagic", "/triagic/"],
-    ["fridaemia", "Fridaemia", "/fridaemia/"], ["bunkemia", "Bunkemia", "/lab/bunkemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
+  var LABS_PAGES = [["sudokrine", "Sudokrine", "/sudokrine/"], ["fridaemia", "Fridaemia", "/fridaemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
     ["fittula", "Fittula", "/fittula/"], ["cluetaneous", "Cluetaneous", "/cluetaneous/"],
     ["acrostasis", "Acrostasis", "/acrostasis/"], ["cryptogenic", "Cryptoplexy", "/cryptoplexy/"],
     ["suturix", "Suturix", "/suturix/"], ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
@@ -2095,9 +2094,12 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
           "<b>" + esc2(lp[1]) + "</b><small>" + (LABBLURB[id] || "Outside the daily run") + "</small></a>";
       });
       extraList().forEach(function (x) {
-        if (x[0] !== "mergeon") return;
         // 26 Dec 2026 (owner): Mergeon is an arcade game sitting in this tail, so it says so,
         // the way the Labs games do.
+        // 27 Dec 2026 (owner): Triagic joins it. It is a real-time shift with a random deck and a
+        // personal best, not a daily puzzle, so it belongs here with Mergeon rather than in the
+        // daily grid: it is on the home page and reachable, but out of the streak and the count.
+        if (x[0] !== "mergeon" && x[0] !== "triagic") return;
         out += extraTile(x, (get("mw-tdone", {}) || {})[x[0]] === sydToday(),
           '<span class="tl-chip">Arcade</span>');
       });
@@ -2154,7 +2156,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         }).join("") + hiddenTiles(false) + afterRun() + "</div></section>"; // closed timed games sit at the end with their HIDDEN stamp (24 Nov 2026)
     }
     // Daily games that aren't in MW_GAMES yet (Medical only). Shown at the end of the grid; can be hidden like the rest.
-    var EXTRA = [["mergeon", "Mergeon", "mergeon", "Organ merge game", "#5E7A2E", "#A8C77A", "all", "Sea creature merge game"], ["basil-clover", "Basil + Clover", "basil", "Cat chaos", "#2B5E80", "#8EB8E8", "all"]]; // 29 Nov 2026: arcade games are normal tiles now (Nomulous moved to Labs 26 Nov)
+    var EXTRA = [["mergeon", "Mergeon", "mergeon", "Organ merge game", "#5E7A2E", "#A8C77A", "all", "Sea creature merge game"], ["triagic", "Triagic", "triagic", "ED triage game", "#B3261E", "#FF8A80", "all"], ["basil-clover", "Basil + Clover", "basil", "Cat chaos", "#2B5E80", "#8EB8E8", "all"]]; // 29 Nov 2026: arcade games are normal tiles now (Nomulous moved to Labs 26 Nov)
     function extraList() { return EXTRA.filter(function (x) { return !(NORMIE && x[6] !== "all"); }); }
     function extraTile(x, done, chip) {
       var dk = root.getAttribute("data-theme") === "dark";
@@ -2232,10 +2234,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
     // Labs tiles (8 Dec 2026, owner): shown as ordinary puzzle tiles, in their own section below the daily grid.
     var LABS = [
-      ["nomulous", "Nomulous", "nomulous", "/nomulous/", "#1F6F8B", "#7FC6DC", "Eponyms"],
-      ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"],
+      ["sudokrine", "Sudokrine", "sudokrine", "/sudokrine/", "#5B7F1F", "#A6CF62", "Medical sudoku"],
       ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "The 5pm inbox"],
-      ["bunkemia", "Bunkemia", "bunkemia", "/lab/bunkemia/", "#2E6B3A", "#8FD18A", "Myth or medicine"],
       ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"],
       // 10 Dec 2026 (owner): the archived games moved to Labs
       ["fittula", "Fittula", "fittula", "/fittula/", "#2E6B7D", "#8FC6D8", "Fill-in, no clues"],
@@ -2249,7 +2249,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var ARCADE_T = [
       ["basil-clover", "Basil + Clover", "basil", "/basil-clover/", "#2B5E80", "#8EB8E8", "Cat chaos"],
       ["mergeon", "Mergeon", "mergeon", "/mergeon/", "#5E7A2E", "#A8C77A", "Organ merge"],
-      ["stackulus", "Stackulus", "stackulus", "/stackulus/", "#4A3480", "#B9A6E8", "Block stacker"]
+      ["stackulus", "Stackulus", "stackulus", "/stackulus/", "#4A3480", "#B9A6E8", "Block stacker"],
+      ["triagic", "Triagic", "triagic", "/triagic/", "#B3261E", "#FF8A80", "ED triage"]
     ];
     // 22 Dec 2026 (owner): Crosswords, its own section with its own play button, above Arcade.
     // 24 Dec 2026 (owner): the home page now shows the whole site, not only the games.
