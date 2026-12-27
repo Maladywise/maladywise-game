@@ -1613,7 +1613,16 @@
       '</div><div id="mw-labspast"></div></div>';
     // 10 Dec 2026 (owner): straight under the game, not down past the share card and puzzles list
     var anchor = main.querySelector("p.how") || main.querySelector(".lb-vote") || main.querySelector(".mg-foot"), mgEnd = main.querySelector(".mg-end");
+    // 27 Dec 2026 (owner): "the traffic lights are at the bottom of the screen".
+    // A page with none of the anchors above fell all the way through to the footer,
+    // so on Quantosis, Fittula, Cluetaneous and Acrostasis the way onward sat below
+    // the share card and the page furniture, a scroll away from the answer. Every one
+    // of those wraps its game in #game, so put the bar at the end of it. Inside
+    // rather than after, so it is hidden along with the game while the splash is up
+    // and does not offer a way out before you have started.
+    var gameBox = main.querySelector("#game");
     if (anchor) anchor.insertAdjacentHTML("beforebegin", html);
+    else if (gameBox) gameBox.insertAdjacentHTML("beforeend", html); // inside, so it is hidden with the game until you start
     else if (mgEnd) mgEnd.insertAdjacentHTML("afterend", html); // e.g. Dx Gauntlet: straight under the game
     else if ((anchor = main.querySelector("footer.site"))) anchor.insertAdjacentHTML("beforebegin", html); else main.insertAdjacentHTML("beforeend", html);
     var bar = document.getElementById("mw-labsfoot");
