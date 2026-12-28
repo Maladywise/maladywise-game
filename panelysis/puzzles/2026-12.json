@@ -3461,39 +3461,46 @@
   "date": "2026-12-29",
   "number": 65,
   "difficulty": "Easy",
-  "patient": "Sunita, 36, female",
-  "story": "A theatre nurse with years of itchy hands and a runny nose at work, and a recent itchy mouth after eating banana. Five minutes after pulling on a fresh pair of gloves she's wheezy, covered in hives, and her blood pressure is 78/40.",
-  "theme": "Charles Goodyear's birthday",
+  "patient": "Leanne, 47, female",
+  "story": "A bush regeneration volunteer on Sydney's northern beaches who has pulled off several ticks this year. She woke at 2am with hives everywhere, cramps and vomiting, then fainted. Dinner at 8pm was roast lamb, nothing new. In ED her blood pressure is 82/50.",
+  "theme": "Ticks in the news",
   "panels": [
    {
     "name": "Allergy tests",
     "rows": [
      [
-      "Tryptase, 1 hour after",
-      "64",
+      "Tryptase, on arrival",
+      "38",
       "µg/L",
       "<11.4",
       "H"
      ],
      [
       "Tryptase, next day",
-      "6.8",
+      "5.2",
       "µg/L",
       "<11.4",
       ""
      ],
      [
-      "Latex-specific IgE",
-      "18.6",
+      "Alpha-gal-specific IgE",
+      "24.5",
       "kUA/L",
       "<0.35",
       "H"
      ],
      [
-      "Complement C4",
-      "0.28",
-      "g/L",
-      "0.10–0.40",
+      "Beef-specific IgE",
+      "3.1",
+      "kUA/L",
+      "<0.35",
+      "H"
+     ],
+     [
+      "Latex-specific IgE",
+      "<0.10",
+      "kUA/L",
+      "<0.35",
       ""
      ]
     ]
@@ -3503,65 +3510,65 @@
     "rows": [
      [
       "hs-Troponin T (0 h)",
-      "8",
+      "6",
       "ng/L",
       "<14",
       ""
      ],
      [
-      "D-dimer",
-      "0.3",
-      "mg/L FEU",
-      "<0.5",
-      ""
-     ],
-     [
       "White cells",
-      "10.2",
+      "11.8",
       "×10⁹/L",
       "4.0–11.0",
-      ""
+      "H"
      ],
      [
       "Glucose (random)",
-      "6.4",
+      "6.1",
       "mmol/L",
       "3.0–7.7",
       ""
+     ],
+     [
+      "Lactate",
+      "2.9",
+      "mmol/L",
+      "0.5–2.2",
+      "H"
      ]
     ]
    }
   ],
-  "answer": "Anaphylaxis to latex",
+  "answer": "Mammalian meat allergy (alpha-gal)",
   "wrong": [
-   "Fainting (vasovagal episode)",
-   "Heart attack",
-   "Pulmonary embolism",
-   "Hereditary angioedema",
-   "Asthma attack"
+   "Anaphylaxis to latex",
+   "Scombroid poisoning",
+   "Systemic mastocytosis",
+   "Gastroenteritis",
+   "Fainting (vasovagal episode)"
   ],
   "hints": [
    [
-    "Tryptase pours out of mast cells. It's sky high just after, normal the next day.",
+    "Tryptase shot up, then came back to normal: a burst of mast cell release, not a mast cell disease.",
     [
-     "Tryptase, 1 hour after",
+     "Tryptase, on arrival",
      "Tryptase, next day"
     ]
    ],
    [
-    "Gloves, hives and banana, and one IgE test names the allergen.",
+    "One IgE targets a sugar found in most mammals, but not in humans.",
     [
-     "Latex-specific IgE"
+     "Alpha-gal-specific IgE"
     ]
    ]
   ],
   "key": [
-   "Tryptase, 1 hour after",
+   "Tryptase, on arrival",
    "Tryptase, next day",
-   "Latex-specific IgE"
+   "Alpha-gal-specific IgE"
   ],
-  "why": "Sudden wheeze, hives and low blood pressure minutes after contact with gloves. Tryptase high then normal the next day shows a burst of mast cell release, and latex-specific IgE names the cause. It's anaphylaxis to latex. Banana itch fits 'latex-fruit syndrome', since these foods have cross-reacting proteins. Normal C4 argues against hereditary angioedema, which also doesn't cause hives.",
-  "pearl": "Surgical rubber gloves date back to 1890, when surgeon William Halsted asked Goodyear Rubber to make them for head nurse Caroline Hampton, whose hands were being damaged by antiseptics. Moving hospitals to powder-free or non-latex gloves has greatly lowered latex allergy in healthcare workers."
+  "why": "Hives, vomiting and low blood pressure hours after red meat, with a tryptase spike and a raised alpha-gal IgE, is mammalian meat allergy. In Australia it follows bites from the paralysis tick, Ixodes holocyclus. Normal latex IgE and a normal next-day tryptase argue against latex allergy and mastocytosis.",
+  "pearl": "Reactions usually start 4 to 6 hours after eating mammalian meat (ASCIA), long after the meal, which is why the link is so often missed. In the US the lone star tick is to blame, and a second US death from this allergy was reported in December 2026."
  },
  {
   "date": "2026-12-30",

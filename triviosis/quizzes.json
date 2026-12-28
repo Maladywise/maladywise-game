@@ -7783,8 +7783,88 @@
   "date": "2026-12-29",
   "number": 73,
   "difficulty": "Easy",
-  "theme": "Bounce back: rubber in medicine",
+  "theme": "Ticks and what they carry, with a nod to Goodyear",
   "questions": [
+   {
+    "q": "A death from Powassan virus in Illinois made headlines this week. Powassan belongs to the same virus family as?",
+    "a": "Dengue and West Nile",
+    "w": [
+     "Measles and mumps",
+     "Influenza and RSV",
+     "Rabies and Ebola"
+    ],
+    "e": "It's a flavivirus, spread mainly by deer and woodchuck ticks. About 1 in 10 people with brain infection die, and about half of survivors have lasting problems (CDC)."
+   },
+   {
+    "q": "The expanding, often bullseye-like rash of early Lyme disease is called?",
+    "a": "Erythema migrans",
+    "w": [
+     "Erythema marginatum",
+     "Erythema multiforme",
+     "Erythema nodosum"
+    ],
+    "e": "It appears in about 7 to 8 in 10 people with Lyme disease, and it's rarely itchy or painful (CDC)."
+   },
+   {
+    "q": "CDC says a tick carrying Lyme bacteria usually has to stay attached for how long before it passes them on?",
+    "a": "More than 24 hours",
+    "w": [
+     "About 10 minutes",
+     "About 2 hours",
+     "About a week"
+    ],
+    "e": "That's why a daily tick check works for Lyme. Some tick viruses, Powassan among them, can pass on far faster."
+   },
+   {
+    "q": "Queensland tick typhus, found along Australia's east coast, is treated first line with?",
+    "a": "Doxycycline",
+    "w": [
+     "Amoxicillin",
+     "Cefalexin",
+     "Flucloxacillin"
+    ],
+    "e": "It's caused by Rickettsia australis. Look for a small black scab, an eschar, where the tick bit (AJGP 2018)."
+   },
+   {
+    "q": "Babesia, a parasite spread by the same ticks as Lyme disease in the US, lives inside?",
+    "a": "Red blood cells",
+    "w": [
+     "White blood cells",
+     "Liver cells",
+     "Nerve cells"
+    ],
+    "e": "It causes a malaria-like illness that breaks down red cells. People without a working spleen get the most severe disease."
+   },
+   {
+    "q": "The rash of Rocky Mountain spotted fever usually starts on the?",
+    "a": "Wrists and ankles",
+    "w": [
+     "Chest and back",
+     "Face and neck",
+     "Groin and armpits"
+    ],
+    "e": "It shows up 2 to 4 days after the fever, then spreads to the trunk. Fewer than half have a rash in the first 3 days, so no rash early doesn't rule it out (CDC)."
+   },
+   {
+    "q": "How many legs does a newly hatched tick larva have?",
+    "a": "Six",
+    "w": [
+     "Four",
+     "Eight",
+     "Ten"
+    ],
+    "e": "It grows its fourth pair at the first moult (CDC). Ticks are arachnids, cousins of spiders and mites, not insects."
+   },
+   {
+    "q": "Lyme disease was first recognised after an unusual 1975 cluster of what in Lyme, Connecticut?",
+    "a": "Arthritis",
+    "w": [
+     "Meningitis",
+     "Facial palsy",
+     "Heart block"
+    ],
+    "e": "Children and adults had unexplained arthritis. The tick-borne bacterium behind it was identified in 1982."
+   },
    {
     "q": "Today is Charles Goodyear’s birthday. Vulcanisation, the process he found, involves heating rubber with?",
     "a": "Sulfur",
@@ -7796,46 +7876,6 @@
     "e": "A lucky spill on a hot stove, according to the legend. He died in debt."
    },
    {
-    "q": "Natural latex comes from which tree?",
-    "a": "Hevea brasiliensis",
-    "w": [
-     "Eucalyptus globulus",
-     "Ficus benjamina",
-     "Acacia senegal"
-    ],
-    "e": "From the Amazon, famously smuggled to Asian plantations in the 1870s."
-   },
-   {
-    "q": "Caroline Hampton, the nurse who became William Halsted’s wife, is the reason surgical rubber gloves exist. Why?",
-    "a": "Antiseptics were harming her hands",
-    "w": [
-     "She was allergic to soap",
-     "She wanted warmer hands",
-     "She needed a better grip on instruments"
-    ],
-    "e": "Goodyear made her some thin ones. The romance wrote itself, and everyone else followed later."
-   },
-   {
-    "q": "People with latex allergy may also react to which fruits?",
-    "a": "Banana, avocado and kiwi",
-    "w": [
-     "Apple, pear and peach",
-     "Orange, lemon and lime",
-     "Strawberry, raspberry and grape"
-    ],
-    "e": "Latex-fruit syndrome. The proteins look similar, and the immune system isn’t fussy."
-   },
-   {
-    "q": "Which group has historically had an especially high rate of latex allergy, because of repeated surgery and catheter use?",
-    "a": "People with spina bifida",
-    "w": [
-     "People with asthma",
-     "Older women",
-     "People with diabetes"
-    ],
-    "e": "Many hospitals now go latex-free in their care, which has made a real difference."
-   },
-   {
     "q": "What keeps a Foley catheter in the bladder?",
     "a": "A small inflated balloon",
     "w": [
@@ -7844,46 +7884,6 @@
      "Sticky gel"
     ],
     "e": "Boston surgeon Frederic Foley gave his name to it in the 1930s, and his name now comes up every day on a ward somewhere."
-   },
-   {
-    "q": "Before rubber arrived, condoms in Europe were often made from?",
-    "a": "Animal intestines",
-    "w": [
-     "Oiled paper",
-     "Woven silk",
-     "Thin leather"
-    ],
-    "e": "Goodyear’s process led to rubber condoms in the 1850s. They were reusable. Please let that sink in."
-   },
-   {
-    "q": "Which device, invented by British anaesthetist Archie Brain in the 1980s, sits over the larynx to keep the airway open?",
-    "a": "Laryngeal mask airway",
-    "w": [
-     "Nasal cannula",
-     "Guedel airway",
-     "Macintosh laryngoscope"
-    ],
-    "e": "He made the early prototypes himself. A rare modern invention that changed anaesthesia everywhere."
-   },
-   {
-    "q": "The contraceptive diaphragm, made from rubber or silicone, is designed to cover?",
-    "a": "The cervix",
-    "w": [
-     "The urethra",
-     "The ovaries",
-     "The clitoris"
-    ],
-    "e": "A big step forward for women’s choice in the late 1800s and early 1900s."
-   },
-   {
-    "q": "Tight rubber bands placed by a doctor are a common treatment for?",
-    "a": "Haemorrhoids",
-    "w": [
-     "Warts",
-     "Ingrown toenails",
-     "Gallstones"
-    ],
-    "e": "The tissue withers and falls off within a week or so. Not quite how you’d want to use your office supplies."
    }
   ]
  },

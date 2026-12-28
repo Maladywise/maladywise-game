@@ -1512,15 +1512,15 @@
     "info": "No folk cure works. Water, food and time do."
    },
    {
-    "label": "Oesophageal eponyms and disorders",
+    "label": "Animals that feed on blood",
     "level": 2,
     "words": [
-     "BOERHAAVE",
-     "MALLORY-WEISS",
-     "ACHALASIA",
-     "BARRETT"
+     "LEECH",
+     "BEDBUG",
+     "MOSQUITO",
+     "VAMPIRE BAT"
     ],
-    "info": "Boerhaave: full oesophageal tear. Mallory-Weiss: mucosal tear from vomiting. Barrett: acid changes the lining."
+    "info": "All four drink blood. Medicinal leeches are still used after some reattachment surgery to drain congested veins."
    },
    {
     "label": "Alcohol withdrawal signs",
@@ -1534,15 +1534,15 @@
     "info": "Withdrawal starts 6–24 hours after the last drink. Seizures peak at 24–48 hours."
    },
    {
-    "label": "Hidden EVE",
+    "label": "Drugs that found a second job",
     "level": 4,
     "words": [
-     "SLEEVE",
-     "BEVERAGE",
-     "SEVERITY",
-     "ELEVEN"
+     "SILDENAFIL",
+     "MINOXIDIL",
+     "THALIDOMIDE",
+     "BUPROPION"
     ],
-    "info": "Each hides EVE: sleEVE, bEVErage, sEVErity, elEVEn."
+    "info": "Angina to erections, blood pressure to hair, morning sickness to myeloma, depression to quitting smoking."
    }
   ]
  },

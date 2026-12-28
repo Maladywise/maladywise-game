@@ -2980,6 +2980,37 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-27T08:46Z via workflow dispatch. Skipped: Damar Hamlin, Terry Crews and other named people; Bundibugyo Ebola (ongoing deaths); MERS and COVID (used 22-27 Dec); Zika in Taiwan, sodium dichloroacetate for PDC deficiency and Galleri (no natural slot). Diphtheria handled factually (case count and vaccination drive only), no blame. Zebritis 2027-01-24 (coronary arteries) and 2027-01-31 (antihypertensive classes) were avoided as prompts."
+  },
+  {
+   "date": "2026-12-29",
+   "main_theme": "Ticks and tick-borne disease (US Health 'illinois man dies from tick bite' 10,000+: Powassan virus death reported 26 Dec 2026; second US alpha-gal death in NEJM, reported 6 Dec). Charles Goodyear's birthday (priority 4) and Tick Tock Day (priority 5) stay nods: the monthly build had themed the whole day on rubber, so Triviosis keeps 2 rubber questions and Gridectomy, Suturix, Anatomegaly, Zebritis and Dxtective keep their rubber items.",
+   "source": "trend",
+   "terms_used": [
+    "Powassan virus (US): Triviosis Q1 (flavivirus family) and MCQ penguin pebble",
+    "Lyme disease, erythema migrans, Babesia, Rocky Mountain spotted fever, Queensland tick typhus: Triviosis re-themed 'Ticks and what they carry, with a nod to Goodyear' (8 new questions; kept sulfur/vulcanisation and Foley balloon)",
+    "alpha-gal / mammalian meat allergy (NEJM death report Dec 2026): Panelysis replaces latex anaphylaxis (latex was given away by Suturix LATEXALLERGY and Gridectomy LATEX)",
+    "Wordemic NYMPH replaces GLOVE (GLOVE duplicated Gridectomy's answer and Linkase's hidden word)",
+    "Linkase DEER-SKIN-CARE-FREE-HAND-SHAKE replaces RUBBER-GLOVE chain",
+    "Comorbix 'Animals that feed on blood' replaces oesophageal eponyms",
+    "sildenafil (GB Health 5,000): Comorbix 'Drugs that found a second job' (SILDENAFIL MINOXIDIL THALIDOMIDE BUPROPION) replaces 'Hidden EVE'",
+    "9am MCQ: tick paralysis, scheduled in Typefully (draft 13041996)"
+   ],
+   "niche_terms": [
+    "Powassan virus",
+    "alpha-gal syndrome",
+    "Babesia",
+    "Queensland tick typhus (Rickettsia australis)",
+    "tick paralysis / Ixodes holocyclus",
+    "sildenafil repurposing"
+   ],
+   "games": [
+    "triviosis",
+    "panelysis",
+    "wordemic",
+    "linkase",
+    "comorbix"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-28T08:45Z via workflow dispatch. Skipped: Bundibugyo Ebola (ongoing deaths), MERS Xinjiang and Zika Taiwan (no natural slot, MERS used 27 Dec), COVID variant (used 27 Dec), Terry Crews, Scarlette Douglas and the 105-year-old NHS sildenafil story (named people). The Illinois death was handled without naming him. Zebritis left alone: a US tick-borne disease prompt ran on 15 Dec."
   }
  ],
  "suggested_days": [
