@@ -1,1 +1,543 @@
-{"id":"phys-bowel","extra":[{"q":"The low FODMAP diet is mainly used for?","a":"Irritable bowel syndrome","w":["Coeliac disease","Gallstones","Reflux"],"e":"Developed at Monash University.","d":"2026-10-30","src":"Triviosis #13"},{"q":"Cholera’s ‘rice-water’ stools happen because its toxin makes the gut?","a":"Pour out salt and water","w":["Bleed into the bowel","Stop moving","Absorb too much water"],"e":"The toxin jams a chloride channel open and water follows. Oral rehydration solution, just sugar, salt and water, has saved millions of lives.","d":"2026-11-19","src":"Triviosis #33"},{"q":"On 24 Nov 2026 the FDA approved bezuclastinib with sunitinib for GIST. These gut tumours arise from?","a":"Interstitial cells of Cajal","w":["Enterochromaffin-like cells","Paneth cells in the crypts","Brunner's glands of the duodenum"],"e":"The gut's own pacemaker cells. Approved for advanced GIST after imatinib, on the PEAK trial: progression-free survival 16.5 v 9.2 months.","d":"2026-12-02","src":"Triviosis #46"},{"q":"The vascular type of Ehlers-Danlos syndrome is the most serious because it can cause?","a":"Artery or bowel rupture","w":["Early cataracts","Kidney stones","Sudden deafness"],"e":"It affects type III collagen (the COL3A1 gene). Easy bruising is common, and pregnancy carries a risk of uterine rupture, so specialist care matters.","d":"2026-12-07","src":"Triviosis #51"},{"q":"Which worm latches onto the gut wall with its mouth, feeds on blood and is a major cause of iron-deficiency anaemia worldwide?","a":"Hookworm","w":["Tapeworm","Threadworm","Roundworm"],"e":"Its larvae burrow in through bare feet on contaminated soil, then the adults cause slow, chronic blood loss from the intestine (WHO). Shoes: an underrated public health tool.","d":"2026-12-09","src":"Triviosis #53"},{"q":"Swallowed gum stays in your gut for seven years?","a":"Myth","w":["Fact","Only for two years","Only in children"],"e":"It passes through like other indigestible things.","d":"2027-01-15","src":"Triviosis #90"},{"q":"Vitamin D mainly helps by…","a":"Increasing calcium absorption from the gut","w":["Building cartilage","Lowering calcium","Making bone cells divide"],"e":"Severe deficiency causes rickets in children and osteomalacia in adults.","d":"2026-01-01","src":"Bone Physiology Quiz","href":"/physiology-quiz/bone/"},{"q":"Which gut hormone boosts insulin after meals and is the basis of Ozempic?","a":"GLP-1","w":["Gastrin","Secretin","Ghrelin"],"e":"GLP-1 also slows stomach emptying and reduces appetite.","d":"2026-01-01","src":"Pancreas Physiology Quiz","href":"/physiology-quiz/pancreas/"}]}
+{
+ "id": "phys-bowel",
+ "extra": [
+  {
+   "q": "The low FODMAP diet is mainly used for?",
+   "a": "Irritable bowel syndrome",
+   "w": [
+    "Coeliac disease",
+    "Gallstones",
+    "Reflux"
+   ],
+   "e": "Developed at Monash University.",
+   "d": "2026-10-30",
+   "src": "Triviosis #13"
+  },
+  {
+   "q": "Cholera’s ‘rice-water’ stools happen because its toxin makes the gut?",
+   "a": "Pour out salt and water",
+   "w": [
+    "Bleed into the bowel",
+    "Stop moving",
+    "Absorb too much water"
+   ],
+   "e": "The toxin jams a chloride channel open and water follows. Oral rehydration solution, just sugar, salt and water, has saved millions of lives.",
+   "d": "2026-11-19",
+   "src": "Triviosis #33"
+  },
+  {
+   "q": "On 24 Nov 2026 the FDA approved bezuclastinib with sunitinib for GIST. These gut tumours arise from?",
+   "a": "Interstitial cells of Cajal",
+   "w": [
+    "Enterochromaffin-like cells",
+    "Paneth cells in the crypts",
+    "Brunner's glands of the duodenum"
+   ],
+   "e": "The gut's own pacemaker cells. Approved for advanced GIST after imatinib, on the PEAK trial: progression-free survival 16.5 v 9.2 months.",
+   "d": "2026-12-02",
+   "src": "Triviosis #46"
+  },
+  {
+   "q": "The vascular type of Ehlers-Danlos syndrome is the most serious because it can cause?",
+   "a": "Artery or bowel rupture",
+   "w": [
+    "Early cataracts",
+    "Kidney stones",
+    "Sudden deafness"
+   ],
+   "e": "It affects type III collagen (the COL3A1 gene). Easy bruising is common, and pregnancy carries a risk of uterine rupture, so specialist care matters.",
+   "d": "2026-12-07",
+   "src": "Triviosis #51"
+  },
+  {
+   "q": "Which worm latches onto the gut wall with its mouth, feeds on blood and is a major cause of iron-deficiency anaemia worldwide?",
+   "a": "Hookworm",
+   "w": [
+    "Tapeworm",
+    "Threadworm",
+    "Roundworm"
+   ],
+   "e": "Its larvae burrow in through bare feet on contaminated soil, then the adults cause slow, chronic blood loss from the intestine (WHO). Shoes: an underrated public health tool.",
+   "d": "2026-12-09",
+   "src": "Triviosis #53"
+  },
+  {
+   "q": "Swallowed gum stays in your gut for seven years?",
+   "a": "Myth",
+   "w": [
+    "Fact",
+    "Only for two years",
+    "Only in children"
+   ],
+   "e": "It passes through like other indigestible things.",
+   "d": "2027-01-15",
+   "src": "Triviosis #90"
+  },
+  {
+   "q": "Vitamin D mainly helps by…",
+   "a": "Increasing calcium absorption from the gut",
+   "w": [
+    "Building cartilage",
+    "Lowering calcium",
+    "Making bone cells divide"
+   ],
+   "e": "Severe deficiency causes rickets in children and osteomalacia in adults.",
+   "d": "2026-01-01",
+   "src": "Bone Physiology Quiz",
+   "href": "/physiology-quiz/bone/"
+  },
+  {
+   "q": "Which gut hormone boosts insulin after meals and is the basis of Ozempic?",
+   "a": "GLP-1",
+   "w": [
+    "Gastrin",
+    "Secretin",
+    "Ghrelin"
+   ],
+   "e": "GLP-1 also slows stomach emptying and reduces appetite.",
+   "d": "2026-01-01",
+   "src": "Pancreas Physiology Quiz",
+   "href": "/physiology-quiz/pancreas/"
+  },
+  {
+   "q": "Where is most of the water from food and drink absorbed?",
+   "a": "The small intestine",
+   "w": [
+    "The stomach",
+    "The large intestine",
+    "The oesophagus"
+   ],
+   "e": "The small bowel takes most of it; the colon reclaims the last litre or so and firms the stool.",
+   "lv": 1
+  },
+  {
+   "q": "What is the main job of the large intestine?",
+   "a": "Absorbing water and forming stool",
+   "w": [
+    "Digesting protein",
+    "Absorbing most nutrients",
+    "Making bile"
+   ],
+   "e": "Most digestion is finished before food arrives. The colon concentrates what is left.",
+   "lv": 1
+  },
+  {
+   "q": "Roughly how long is the small intestine in an adult?",
+   "a": "About six metres",
+   "w": [
+    "About one metre",
+    "About twelve metres",
+    "About twenty metres"
+   ],
+   "e": "Coiled into the abdomen, with a surface area enormously enlarged by folds, villi and microvilli.",
+   "lv": 1
+  },
+  {
+   "q": "Which part of the small intestine comes first, straight after the stomach?",
+   "a": "The duodenum",
+   "w": [
+    "The jejunum",
+    "The ileum",
+    "The caecum"
+   ],
+   "e": "Duodenum, jejunum, ileum. Bile and pancreatic juice enter at the duodenum.",
+   "lv": 1
+  },
+  {
+   "q": "Vitamin B12 is absorbed mainly in?",
+   "a": "The terminal ileum",
+   "w": [
+    "The stomach",
+    "The duodenum",
+    "The colon"
+   ],
+   "e": "Which is why ileal disease or resection, and some bariatric surgery, cause B12 deficiency.",
+   "lv": 1
+  },
+  {
+   "q": "What does the appendix hang off?",
+   "a": "The caecum",
+   "w": [
+    "The sigmoid colon",
+    "The ileum",
+    "The rectum"
+   ],
+   "e": "At the start of the large bowel, in the right lower abdomen.",
+   "lv": 1
+  },
+  {
+   "q": "Peristalsis is?",
+   "a": "Waves of muscle contraction moving contents along",
+   "w": [
+    "Churning in the stomach only",
+    "Absorption of water",
+    "The urge to open the bowels"
+   ],
+   "e": "A ring of contraction behind and relaxation ahead, pushing contents onward.",
+   "lv": 1
+  },
+  {
+   "q": "Which part of the bowel is most commonly affected by diverticula?",
+   "a": "The sigmoid colon",
+   "w": [
+    "The caecum",
+    "The duodenum",
+    "The rectum"
+   ],
+   "e": "Small pouches pushing through the wall where vessels pierce it, most often in the sigmoid.",
+   "lv": 1
+  },
+  {
+   "q": "The Bristol stool chart describes?",
+   "a": "The form of stool, from hard lumps to liquid",
+   "w": [
+    "The colour of stool",
+    "The smell of stool",
+    "How often people go"
+   ],
+   "e": "Types 1 to 7. Types 3 and 4 are the comfortable middle.",
+   "lv": 1
+  },
+  {
+   "q": "What is the normal range for how often people open their bowels?",
+   "a": "From three times a day to three times a week",
+   "w": [
+    "Once a day exactly",
+    "At least twice a day",
+    "Only once every few days"
+   ],
+   "e": "Wide and still normal. What matters more is a change from a person's own pattern.",
+   "lv": 1
+  },
+  {
+   "q": "Bile is made by the liver and stored where?",
+   "a": "The gallbladder",
+   "w": [
+    "The pancreas",
+    "The duodenum",
+    "The spleen"
+   ],
+   "e": "Released after a fatty meal to emulsify fat so enzymes can work on it.",
+   "lv": 2
+  },
+  {
+   "q": "Which bowel bacteria product is a main fuel for the cells lining the colon?",
+   "a": "Butyrate",
+   "w": [
+    "Lactic acid",
+    "Ammonia",
+    "Methane"
+   ],
+   "e": "A short-chain fatty acid from fermented fibre. The colon lining feeds on it directly.",
+   "lv": 2
+  },
+  {
+   "q": "Soluble fibre differs from insoluble fibre because it?",
+   "a": "Dissolves and forms a gel",
+   "w": [
+    "Passes through unchanged",
+    "Is absorbed into the blood",
+    "Is only found in meat"
+   ],
+   "e": "Oats and psyllium soften stool; insoluble fibre such as wheat bran adds bulk.",
+   "lv": 2
+  },
+  {
+   "q": "Lactose intolerance is caused by?",
+   "a": "Too little lactase enzyme in the small bowel",
+   "w": [
+    "An allergy to milk protein",
+    "Bacteria in the stomach",
+    "Gallbladder disease"
+   ],
+   "e": "Undigested lactose is fermented by colonic bacteria, giving wind, bloating and loose stool.",
+   "lv": 2
+  },
+  {
+   "q": "Coeliac disease damages which part of the bowel?",
+   "a": "The lining of the small intestine",
+   "w": [
+    "The colon",
+    "The stomach",
+    "The rectum"
+   ],
+   "e": "Villous atrophy flattens the absorbing surface. Testing must happen while still eating gluten.",
+   "lv": 2
+  },
+  {
+   "q": "The migrating motor complex is?",
+   "a": "A housekeeping wave between meals",
+   "w": [
+    "The reflex to open the bowels",
+    "A type of diarrhoea",
+    "Absorption of water overnight"
+   ],
+   "e": "It sweeps residue onward during fasting. Those rumbles are it, not hunger as such.",
+   "lv": 2
+  },
+  {
+   "q": "The gastrocolic reflex explains why?",
+   "a": "Eating often prompts the urge to go",
+   "w": [
+    "Stress causes constipation",
+    "Fibre softens stool",
+    "Bowels are quieter at night"
+   ],
+   "e": "Food in the stomach stimulates colonic activity, which is why the urge often follows breakfast.",
+   "lv": 2
+  },
+  {
+   "q": "Which electrolyte disturbance commonly causes constipation?",
+   "a": "High calcium",
+   "w": [
+    "Low sodium",
+    "High potassium",
+    "Low chloride"
+   ],
+   "e": "Hypercalcaemia slows the gut. Low potassium and low thyroid do the same.",
+   "lv": 2
+  },
+  {
+   "q": "Steatorrhoea is?",
+   "a": "Pale, greasy, hard-to-flush stool from unabsorbed fat",
+   "w": [
+    "Black tarry stool",
+    "Blood mixed through stool",
+    "Watery stool with mucus"
+   ],
+   "e": "It points to fat malabsorption: pancreatic insufficiency, coeliac disease or bile problems.",
+   "lv": 2
+  },
+  {
+   "q": "Melaena, black tarry stool, usually means bleeding from?",
+   "a": "The upper gastrointestinal tract",
+   "w": [
+    "The anus",
+    "The sigmoid colon",
+    "The small bowel only"
+   ],
+   "e": "Blood digested on its way through turns black and smells distinctive. It needs urgent assessment.",
+   "lv": 2
+  },
+  {
+   "q": "Bowel sounds that are high-pitched and tinkling suggest?",
+   "a": "Obstruction",
+   "w": [
+    "Normal digestion",
+    "Constipation only",
+    "Gastroenteritis"
+   ],
+   "e": "The bowel is straining against a blockage. Absent sounds can mean ileus or a late obstruction.",
+   "lv": 2
+  },
+  {
+   "q": "The ileocaecal valve exists mainly to?",
+   "a": "Stop colonic contents refluxing into the small bowel",
+   "w": [
+    "Speed up digestion",
+    "Absorb vitamin B12",
+    "Store stool"
+   ],
+   "e": "It also slows transit, giving the ileum time to finish absorbing.",
+   "lv": 2
+  },
+  {
+   "q": "Which blood supply problem causes pain out of proportion to examination findings?",
+   "a": "Acute mesenteric ischaemia",
+   "w": [
+    "Diverticulitis",
+    "Appendicitis",
+    "Constipation"
+   ],
+   "e": "Severe pain with a soft abdomen early on. It is easy to miss and carries high mortality.",
+   "lv": 2
+  },
+  {
+   "q": "Short-term diarrhoea after a course of antibiotics is often caused by?",
+   "a": "Disturbance of the normal bowel bacteria",
+   "w": [
+    "An allergy to the antibiotic",
+    "The antibiotic burning the lining",
+    "Dehydration"
+   ],
+   "e": "Most settles. Severe or bloody diarrhoea raises the question of Clostridioides difficile.",
+   "lv": 2
+  },
+  {
+   "q": "Why does the colon's ability to absorb water matter in cholera?",
+   "a": "The toxin drives secretion that overwhelms absorption",
+   "w": [
+    "The colon stops moving",
+    "Water is absorbed too fast",
+    "Bile is not released"
+   ],
+   "e": "Litres an hour can be lost. Oral rehydration works because glucose-linked sodium uptake keeps working.",
+   "lv": 3
+  },
+  {
+   "q": "Oral rehydration solution works because glucose helps absorb?",
+   "a": "Sodium, and water follows",
+   "w": [
+    "Potassium only",
+    "Bicarbonate only",
+    "Protein"
+   ],
+   "e": "Sodium-glucose cotransport is unaffected by the toxin. It is one of the great cheap interventions.",
+   "lv": 3
+  },
+  {
+   "q": "Bile acid diarrhoea typically follows?",
+   "a": "Ileal disease, resection or gallbladder removal",
+   "w": [
+    "Gastric surgery",
+    "Colon polyps",
+    "Pancreatitis"
+   ],
+   "e": "Unabsorbed bile acids reach the colon and drive secretion. It responds to a bile acid sequestrant.",
+   "lv": 3
+  },
+  {
+   "q": "Small intestinal bacterial overgrowth is more likely when?",
+   "a": "Motility is slowed or anatomy is altered",
+   "w": [
+    "Fibre intake is high",
+    "Stomach acid is high",
+    "Transit is fast"
+   ],
+   "e": "Stasis lets colonic-type bacteria colonise the small bowel. Diagnosis remains contested.",
+   "lv": 3
+  },
+  {
+   "q": "In irritable bowel syndrome, which description is most accurate?",
+   "a": "A disorder of gut-brain interaction with real, measurable changes",
+   "w": [
+    "A psychological problem with no physical basis",
+    "An autoimmune disease of the colon",
+    "A condition caused only by poor diet"
+   ],
+   "e": "Visceral hypersensitivity, altered motility and immune signalling are documented. It is a positive diagnosis, not a dustbin.",
+   "lv": 3
+  },
+  {
+   "q": "Which features alongside bowel symptoms should prompt further investigation?",
+   "a": "Weight loss, bleeding, anaemia or a new change over 50",
+   "w": [
+    "Bloating after meals",
+    "Wind in the evenings",
+    "Symptoms worse with stress"
+   ],
+   "e": "These are the ones that shift the odds towards something structural.",
+   "lv": 3
+  },
+  {
+   "q": "Faecal calprotectin is used to?",
+   "a": "Distinguish inflammatory bowel disease from functional symptoms",
+   "w": [
+    "Diagnose coeliac disease",
+    "Measure fat absorption",
+    "Detect bowel cancer definitively"
+   ],
+   "e": "A protein from neutrophils in the stool. Low makes inflammation unlikely; it is not a cancer test.",
+   "lv": 3
+  },
+  {
+   "q": "Toxic megacolon is a dangerous complication of?",
+   "a": "Severe colitis",
+   "w": [
+    "Irritable bowel syndrome",
+    "Lactose intolerance",
+    "Haemorrhoids"
+   ],
+   "e": "The colon dilates and can perforate. It complicates ulcerative colitis and severe C. difficile infection.",
+   "lv": 3
+  },
+  {
+   "q": "Which part of the colon absorbs the most water?",
+   "a": "The ascending colon",
+   "w": [
+    "The descending colon",
+    "The rectum",
+    "The sigmoid colon"
+   ],
+   "e": "Most reclamation happens early, which is why right-sided disease often presents with anaemia rather than obstruction.",
+   "lv": 3
+  },
+  {
+   "q": "Why does right-sided colon cancer often present late with anaemia rather than obstruction?",
+   "a": "The contents are liquid there and the lumen is wide",
+   "w": [
+    "Right-sided tumours grow slower",
+    "The right colon has no nerves",
+    "Blood is absorbed on the right"
+   ],
+   "e": "Left-sided tumours meet formed stool in a narrower tube, so they obstruct and change the stool's calibre sooner.",
+   "lv": 3
+  },
+  {
+   "q": "The enteric nervous system is sometimes called the second brain because it?",
+   "a": "Contains hundreds of millions of neurons and can act independently",
+   "w": [
+    "Is connected directly to the cerebral cortex",
+    "Produces thought",
+    "Replaces vagal control entirely"
+   ],
+   "e": "It runs reflexes without the brain, which is why bowel still works after spinal cord injury.",
+   "lv": 4
+  },
+  {
+   "q": "Most of the body's serotonin is found?",
+   "a": "In the gut",
+   "w": [
+    "In the brain",
+    "In platelets only",
+    "In the adrenal glands"
+   ],
+   "e": "Around 90 per cent, made by enterochromaffin cells, where it drives motility and secretion rather than mood.",
+   "lv": 4
+  },
+  {
+   "q": "Faecal microbiota transplant has its strongest evidence in?",
+   "a": "Recurrent Clostridioides difficile infection",
+   "w": [
+    "Irritable bowel syndrome",
+    "Obesity",
+    "Crohn's disease"
+   ],
+   "e": "Cure rates well above antibiotics for recurrent cases. Evidence elsewhere is far weaker, despite the marketing.",
+   "lv": 4
+  },
+  {
+   "q": "Why can a long-standing bowel obstruction cause hypovolaemia without visible fluid loss?",
+   "a": "Fluid is sequestered into the bowel lumen and wall",
+   "w": [
+    "The kidneys stop working first",
+    "Blood is lost into the stool",
+    "Water evaporates from the abdomen"
+   ],
+   "e": "Third-space losses can be litres. The patient looks dry with no history of vomiting or diarrhoea.",
+   "lv": 4
+  },
+  {
+   "q": "Gastrointestinal involvement is a feature of which connective tissue disease, causing dysmotility?",
+   "a": "Systemic sclerosis",
+   "w": [
+    "Rheumatoid arthritis",
+    "Gout",
+    "Ankylosing spondylitis"
+   ],
+   "e": "Smooth muscle is replaced by fibrous tissue, giving reflux, pseudo-obstruction and overgrowth.",
+   "lv": 4
+  },
+  {
+   "q": "Ogilvie's syndrome is?",
+   "a": "Acute colonic pseudo-obstruction with no mechanical blockage",
+   "w": [
+    "A volvulus of the sigmoid",
+    "A hernia obstructing the bowel",
+    "Obstruction from a tumour"
+   ],
+   "e": "Massive dilatation without a lesion, often in unwell inpatients. Neostigmine can decompress it.",
+   "lv": 4
+  }
+ ]
+}

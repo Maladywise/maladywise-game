@@ -1,1 +1,560 @@
-{"id":"anat-skull","extra":[{"q":"Bruising behind the ear (Battle’s sign) suggests?","a":"Basal skull fracture","w":["Parotitis","Otitis externa","Mandible fracture"],"e":"Often appears a day or more after the injury.","d":"2026-10-18","src":"Triviosis #1"},{"q":"The adult skull is made of how many bones, not counting the ear ossicles?","a":"22","w":["8","14","32"],"e":"Eight cranial and fourteen facial.","d":"2026-10-31","src":"Triviosis #14"},{"q":"Rising pressure inside the skull classically causes Cushing’s reflex: high blood pressure, irregular breathing and?","a":"A slow heart rate","w":["A fast heart rate","A fever","A rash"],"e":"The body pushes blood pressure up to keep blood reaching the brain. A slowing pulse is a late, worrying sign.","d":"2027-01-06","src":"Triviosis #81"},{"q":"From the skull inwards, what order are the meninges in?","a":"Dura, arachnoid, pia","w":["Dura, pia, arachnoid","Pia, arachnoid, dura","Arachnoid, dura, pia"],"e":"Tough dura mater on the outside, cobwebby arachnoid in the middle, delicate pia stuck to the brain. Cerebrospinal fluid flows under the arachnoid.","d":"2026-01-01","src":"Brain Anatomy Quiz","href":"/anatomy-quiz/brain/"}]}
+{
+ "id": "anat-skull",
+ "extra": [
+  {
+   "q": "Bruising behind the ear (Battle’s sign) suggests?",
+   "a": "Basal skull fracture",
+   "w": [
+    "Parotitis",
+    "Otitis externa",
+    "Mandible fracture"
+   ],
+   "e": "Often appears a day or more after the injury.",
+   "d": "2026-10-18",
+   "src": "Triviosis #1"
+  },
+  {
+   "q": "The adult skull is made of how many bones, not counting the ear ossicles?",
+   "a": "22",
+   "w": [
+    "8",
+    "14",
+    "32"
+   ],
+   "e": "Eight cranial and fourteen facial.",
+   "d": "2026-10-31",
+   "src": "Triviosis #14"
+  },
+  {
+   "q": "Rising pressure inside the skull classically causes Cushing’s reflex: high blood pressure, irregular breathing and?",
+   "a": "A slow heart rate",
+   "w": [
+    "A fast heart rate",
+    "A fever",
+    "A rash"
+   ],
+   "e": "The body pushes blood pressure up to keep blood reaching the brain. A slowing pulse is a late, worrying sign.",
+   "d": "2027-01-06",
+   "src": "Triviosis #81"
+  },
+  {
+   "q": "From the skull inwards, what order are the meninges in?",
+   "a": "Dura, arachnoid, pia",
+   "w": [
+    "Dura, pia, arachnoid",
+    "Pia, arachnoid, dura",
+    "Arachnoid, dura, pia"
+   ],
+   "e": "Tough dura mater on the outside, cobwebby arachnoid in the middle, delicate pia stuck to the brain. Cerebrospinal fluid flows under the arachnoid.",
+   "d": "2026-01-01",
+   "src": "Brain Anatomy Quiz",
+   "href": "/anatomy-quiz/brain/"
+  },
+  {
+   "q": "How many bones does an adult skull have, counting the mandible?",
+   "a": "22",
+   "w": [
+    "12",
+    "16",
+    "30"
+   ],
+   "e": "Eight cranial and fourteen facial. The hyoid sits below and is not counted.",
+   "lv": 1
+  },
+  {
+   "q": "Which bone forms the forehead?",
+   "a": "The frontal bone",
+   "w": [
+    "The parietal bone",
+    "The occipital bone",
+    "The temporal bone"
+   ],
+   "e": "One frontal bone in adults, though it starts as two halves joined by the metopic suture.",
+   "lv": 1
+  },
+  {
+   "q": "Which bone forms the back of the skull, around the foramen magnum?",
+   "a": "The occipital bone",
+   "w": [
+    "The frontal bone",
+    "The sphenoid",
+    "The ethmoid"
+   ],
+   "e": "The occipital bone carries the foramen magnum, where the brainstem becomes the spinal cord.",
+   "lv": 1
+  },
+  {
+   "q": "What passes through the foramen magnum?",
+   "a": "The brainstem becoming the spinal cord",
+   "w": [
+    "The optic nerve",
+    "The internal carotid artery only",
+    "The facial nerve"
+   ],
+   "e": "Along with the vertebral arteries and the spinal accessory nerve.",
+   "lv": 1
+  },
+  {
+   "q": "Which bone holds the middle and inner ear?",
+   "a": "The temporal bone",
+   "w": [
+    "The parietal bone",
+    "The occipital bone",
+    "The zygomatic bone"
+   ],
+   "e": "Its petrous part is the densest bone in the body and houses the hearing and balance organs.",
+   "lv": 1
+  },
+  {
+   "q": "What is the cheekbone properly called?",
+   "a": "The zygomatic bone",
+   "w": [
+    "The maxilla",
+    "The vomer",
+    "The palatine bone"
+   ],
+   "e": "It forms the cheek prominence and part of the orbit.",
+   "lv": 1
+  },
+  {
+   "q": "Which is the only skull bone that moves freely?",
+   "a": "The mandible",
+   "w": [
+    "The maxilla",
+    "The vomer",
+    "The nasal bone"
+   ],
+   "e": "It hinges and slides at the temporomandibular joint.",
+   "lv": 1
+  },
+  {
+   "q": "The soft spot on a newborn's head is called?",
+   "a": "A fontanelle",
+   "w": [
+    "A suture",
+    "A foramen",
+    "A sinus"
+   ],
+   "e": "Membrane between the growing bones. It lets the head mould during birth and the brain grow after.",
+   "lv": 1
+  },
+  {
+   "q": "Which fontanelle is the last to close?",
+   "a": "The anterior fontanelle",
+   "w": [
+    "The posterior fontanelle",
+    "The sphenoidal fontanelle",
+    "The mastoid fontanelle"
+   ],
+   "e": "Usually by 18 to 24 months. The posterior one closes within a couple of months.",
+   "lv": 1
+  },
+  {
+   "q": "What is a suture in the skull?",
+   "a": "A fibrous joint between two skull bones",
+   "w": [
+    "A hole for a nerve",
+    "An air-filled cavity",
+    "A muscle attachment"
+   ],
+   "e": "Almost immovable in adults, and the line along which the skull grows in children.",
+   "lv": 1
+  },
+  {
+   "q": "Which suture runs across the top of the head, between the two parietal bones?",
+   "a": "The sagittal suture",
+   "w": [
+    "The coronal suture",
+    "The lambdoid suture",
+    "The squamous suture"
+   ],
+   "e": "Front to back along the midline. The coronal runs side to side in front of it.",
+   "lv": 1
+  },
+  {
+   "q": "The paranasal sinuses are?",
+   "a": "Air-filled spaces in the skull bones that open into the nose",
+   "w": [
+    "Solid areas of dense bone",
+    "Fluid-filled sacs behind the eye",
+    "Parts of the inner ear"
+   ],
+   "e": "Frontal, maxillary, ethmoid and sphenoid. They lighten the skull and warm the air.",
+   "lv": 1
+  },
+  {
+   "q": "Which is the largest paranasal sinus?",
+   "a": "The maxillary sinus",
+   "w": [
+    "The frontal sinus",
+    "The sphenoid sinus",
+    "The ethmoid air cells"
+   ],
+   "e": "It sits in the cheek, and because it drains from near its roof it empties poorly when upright.",
+   "lv": 2
+  },
+  {
+   "q": "The pterion is clinically important because beneath it runs?",
+   "a": "The middle meningeal artery",
+   "w": [
+    "The internal carotid artery",
+    "The facial nerve",
+    "The superior sagittal sinus"
+   ],
+   "e": "Four bones meet there and the bone is thin. A blow can tear the artery and cause an extradural haematoma.",
+   "lv": 2
+  },
+  {
+   "q": "Which four bones meet at the pterion?",
+   "a": "Frontal, parietal, temporal and sphenoid",
+   "w": [
+    "Frontal, nasal, maxilla and vomer",
+    "Parietal, occipital, temporal and ethmoid",
+    "Frontal, ethmoid, lacrimal and maxilla"
+   ],
+   "e": "The greater wing of the sphenoid completes the H-shaped junction.",
+   "lv": 2
+  },
+  {
+   "q": "The cribriform plate belongs to which bone?",
+   "a": "The ethmoid",
+   "w": [
+    "The sphenoid",
+    "The frontal bone",
+    "The vomer"
+   ],
+   "e": "The olfactory nerve filaments pass through its holes, which is why a fracture there can cause loss of smell.",
+   "lv": 2
+  },
+  {
+   "q": "A fracture of the cribriform plate can cause clear fluid to drip from the nose. That fluid is?",
+   "a": "Cerebrospinal fluid",
+   "w": [
+    "Mucus only",
+    "Lymph",
+    "Vitreous humour"
+   ],
+   "e": "CSF rhinorrhoea. It marks a breach between nose and skull base, with a meningitis risk.",
+   "lv": 2
+  },
+  {
+   "q": "Bruising behind the ear after a head injury, over the mastoid, is called?",
+   "a": "Battle's sign",
+   "w": [
+    "Cullen's sign",
+    "Grey Turner's sign",
+    "Hutchinson's sign"
+   ],
+   "e": "A sign of a base of skull fracture, and it takes hours to a day or two to appear.",
+   "lv": 2
+  },
+  {
+   "q": "Bruising around both eyes after a head injury, with no direct blow there, is called?",
+   "a": "Raccoon eyes, or periorbital ecchymosis",
+   "w": [
+    "A black eye",
+    "Battle's sign",
+    "Subconjunctival haemorrhage"
+   ],
+   "e": "Another base of skull sign, from blood tracking forward along the floor of the anterior fossa.",
+   "lv": 2
+  },
+  {
+   "q": "The pituitary gland sits in a hollow of which bone?",
+   "a": "The sphenoid",
+   "w": [
+    "The ethmoid",
+    "The occipital bone",
+    "The temporal bone"
+   ],
+   "e": "The sella turcica, or Turkish saddle. Surgeons can reach it through the nose and sphenoid sinus.",
+   "lv": 2
+  },
+  {
+   "q": "Which bone forms most of the upper jaw and holds the upper teeth?",
+   "a": "The maxilla",
+   "w": [
+    "The mandible",
+    "The palatine bone",
+    "The zygomatic bone"
+   ],
+   "e": "Two maxillae fuse in the midline; failure of that fusion gives a cleft palate.",
+   "lv": 2
+  },
+  {
+   "q": "The optic nerve leaves the orbit through?",
+   "a": "The optic canal",
+   "w": [
+    "The superior orbital fissure",
+    "The foramen rotundum",
+    "The foramen ovale"
+   ],
+   "e": "In the lesser wing of the sphenoid, alongside the ophthalmic artery.",
+   "lv": 2
+  },
+  {
+   "q": "Which cranial fossa holds the cerebellum and brainstem?",
+   "a": "The posterior fossa",
+   "w": [
+    "The anterior fossa",
+    "The middle fossa",
+    "The orbital fossa"
+   ],
+   "e": "A tight space, so swelling there threatens the brainstem early.",
+   "lv": 2
+  },
+  {
+   "q": "A blow to the eye can fracture the thin orbital floor. What is this called?",
+   "a": "A blowout fracture",
+   "w": [
+    "A Le Fort fracture",
+    "A pterional fracture",
+    "A basilar fracture"
+   ],
+   "e": "The eye contents can herniate into the maxillary sinus, trapping muscle and causing double vision on looking up.",
+   "lv": 2
+  },
+  {
+   "q": "Which bone is the thinnest wall of the orbit, between eye and ethmoid sinus?",
+   "a": "The lamina papyracea",
+   "w": [
+    "The zygomatic arch",
+    "The sella turcica",
+    "The crista galli"
+   ],
+   "e": "Paper-thin, which is how sinus infection can spread to the orbit in children.",
+   "lv": 2
+  },
+  {
+   "q": "A newborn's head is long and narrow after a vaginal birth because?",
+   "a": "The skull bones overlapped to pass through",
+   "w": [
+    "The brain is still growing",
+    "The sutures have fused",
+    "The fontanelles are closed"
+   ],
+   "e": "Moulding. It settles over days, and the fontanelles are what allow it.",
+   "lv": 2
+  },
+  {
+   "q": "A sunken anterior fontanelle in an unwell infant suggests?",
+   "a": "Dehydration",
+   "w": [
+    "Raised intracranial pressure",
+    "A skull fracture",
+    "Normal growth"
+   ],
+   "e": "A bulging, tense fontanelle is the opposite and suggests raised pressure or meningitis.",
+   "lv": 2
+  },
+  {
+   "q": "Which bone forms the bony part of the nasal septum, below and behind?",
+   "a": "The vomer",
+   "w": [
+    "The nasal bone",
+    "The lacrimal bone",
+    "The palatine bone"
+   ],
+   "e": "The vomer below and the perpendicular plate of the ethmoid above, with cartilage in front.",
+   "lv": 2
+  },
+  {
+   "q": "Mastoiditis is infection spreading into which bone?",
+   "a": "The temporal bone",
+   "w": [
+    "The occipital bone",
+    "The sphenoid",
+    "The parietal bone"
+   ],
+   "e": "Into the air cells of the mastoid process, usually from an untreated middle ear infection.",
+   "lv": 2
+  },
+  {
+   "q": "Early fusion of a skull suture, so the head grows into an abnormal shape, is called?",
+   "a": "Craniosynostosis",
+   "w": [
+    "Hydrocephalus",
+    "Plagiocephaly from position",
+    "Macrocephaly"
+   ],
+   "e": "The head grows along the sutures still open. Positional plagiocephaly, from lying one way, is different and does not need surgery.",
+   "lv": 3
+  },
+  {
+   "q": "Which cranial nerve passes through the foramen ovale?",
+   "a": "The mandibular division of the trigeminal",
+   "w": [
+    "The optic nerve",
+    "The facial nerve",
+    "The vagus nerve"
+   ],
+   "e": "Standard mnemonic: rotundum takes V2, ovale takes V3.",
+   "lv": 3
+  },
+  {
+   "q": "The facial nerve leaves the skull through?",
+   "a": "The stylomastoid foramen",
+   "w": [
+    "The foramen ovale",
+    "The jugular foramen",
+    "The optic canal"
+   ],
+   "e": "Which is why a swelling or surgery near the parotid can threaten it.",
+   "lv": 3
+  },
+  {
+   "q": "The jugular foramen transmits the internal jugular vein and which nerves?",
+   "a": "Glossopharyngeal, vagus and accessory",
+   "w": [
+    "Optic, oculomotor and trochlear",
+    "Facial and vestibulocochlear",
+    "Trigeminal and abducens"
+   ],
+   "e": "Cranial nerves IX, X and XI. A lesion there gives a hoarse voice and swallowing trouble.",
+   "lv": 3
+  },
+  {
+   "q": "Why is an extradural haematoma often biconvex, or lens-shaped, on a CT?",
+   "a": "Blood is held in by the sutures where the dura is tightly attached",
+   "w": [
+    "Blood clots in a circle",
+    "The skull is curved there",
+    "It follows the ventricles"
+   ],
+   "e": "A subdural bleed is not bound by sutures, so it spreads as a crescent.",
+   "lv": 3
+  },
+  {
+   "q": "The classic history of an extradural haematoma includes?",
+   "a": "A knock out, then a lucid interval, then deterioration",
+   "w": [
+    "Gradual headache over weeks",
+    "Sudden thunderclap headache with no injury",
+    "Fever and neck stiffness"
+   ],
+   "e": "The lucid interval is the trap: the patient looks fine while arterial blood collects.",
+   "lv": 3
+  },
+  {
+   "q": "Chronic subdural haematoma is more common in older people because?",
+   "a": "Brain shrinkage stretches the bridging veins",
+   "w": [
+    "The skull thins with age",
+    "Sutures reopen with age",
+    "CSF pressure rises with age"
+   ],
+   "e": "Stretched veins tear with trivial knocks, and the bleed can present weeks later as confusion or a fall.",
+   "lv": 3
+  },
+  {
+   "q": "Which skull bone is absent at birth as a single structure and forms from two halves?",
+   "a": "The frontal bone",
+   "w": [
+    "The occipital bone",
+    "The vomer",
+    "The sphenoid"
+   ],
+   "e": "The metopic suture between them usually closes in the first couple of years.",
+   "lv": 3
+  },
+  {
+   "q": "A Le Fort fracture classification describes fractures of?",
+   "a": "The midface",
+   "w": [
+    "The skull vault",
+    "The mandible only",
+    "The orbit only"
+   ],
+   "e": "Le Fort I, II and III describe increasingly high separations of the midface from the skull base.",
+   "lv": 3
+  },
+  {
+   "q": "The crista galli is a ridge that anchors?",
+   "a": "The falx cerebri",
+   "w": [
+    "The tentorium cerebelli",
+    "The optic chiasm",
+    "The pituitary stalk"
+   ],
+   "e": "A bony cockscomb on the ethmoid, holding the front of the midline dural fold.",
+   "lv": 3
+  },
+  {
+   "q": "Which imaging is preferred first for a suspected skull fracture with head injury?",
+   "a": "A non-contrast CT head",
+   "w": [
+    "A plain skull X-ray",
+    "An MRI",
+    "An ultrasound"
+   ],
+   "e": "CT shows bone and acute blood quickly. Plain skull films are largely obsolete for this.",
+   "lv": 3
+  },
+  {
+   "q": "Why does a base of skull fracture risk meningitis?",
+   "a": "It can open a path between the nose or ear and the subarachnoid space",
+   "w": [
+    "It always tears an artery",
+    "It stops CSF being made",
+    "It fuses the sutures"
+   ],
+   "e": "Organisms track in along the breach. Prophylactic antibiotics are not routine; the evidence does not support them.",
+   "lv": 4
+  },
+  {
+   "q": "Fluid from the nose after head injury is more likely CSF than mucus if?",
+   "a": "It tests positive for beta-2 transferrin",
+   "w": [
+    "It is sticky",
+    "It is yellow",
+    "It stops when lying down"
+   ],
+   "e": "Beta-2 transferrin is nearly specific to CSF. The halo or ring sign on tissue is unreliable.",
+   "lv": 4
+  },
+  {
+   "q": "Why can a middle meningeal artery bleed deteriorate so fast?",
+   "a": "It is arterial, so blood collects under pressure in a closed box",
+   "w": [
+    "The skull absorbs blood slowly",
+    "Veins clot faster than arteries",
+    "The dura expands to compensate"
+   ],
+   "e": "The cranium cannot expand, so pressure rises steeply once compensation is used up.",
+   "lv": 4
+  },
+  {
+   "q": "The Monro-Kellie doctrine states that inside the skull?",
+   "a": "Brain, blood and CSF share a fixed volume, so one can only grow if another shrinks",
+   "w": [
+    "Pressure is the same at all points",
+    "CSF is made at a constant rate",
+    "Blood flow does not change with pressure"
+   ],
+   "e": "It explains why a bleed is silent for a while, then decompensates suddenly.",
+   "lv": 4
+  },
+  {
+   "q": "Cushing's triad, a late sign of raised intracranial pressure, is?",
+   "a": "Rising blood pressure, slow pulse and irregular breathing",
+   "w": [
+    "Fever, fast pulse and low blood pressure",
+    "Low blood pressure, slow pulse and fast breathing",
+    "Fever, neck stiffness and rash"
+   ],
+   "e": "A late and ominous combination, meaning the brainstem is already under pressure.",
+   "lv": 4
+  },
+  {
+   "q": "Which fracture pattern most often injures the facial nerve?",
+   "a": "A transverse temporal bone fracture",
+   "w": [
+    "A longitudinal temporal bone fracture",
+    "A frontal sinus fracture",
+    "A nasal bone fracture"
+   ],
+   "e": "Transverse fractures cross the nerve's canal and are likelier to cause palsy and sensorineural loss; longitudinal ones more often cause conductive loss.",
+   "lv": 4
+  }
+ ]
+}
