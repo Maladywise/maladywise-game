@@ -2286,6 +2286,14 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     // leaves a gap. Six are rendered and the last is hidden on wide screens, so the count
     // stays a CSS decision rather than a guess at the screen width in JS. The window moves on
     // by six a day, so a phone gets a wholly fresh set and a desktop never repeats one.
+    // A fixed spread of accents for the quiz tiles, light and dark. Chosen to sit beside the
+    // game tiles without repeating any one of them too closely.
+    var QZ_HUE = [["#7A2E5C", "#EBA0C5"], ["#1F6F8B", "#7FC6DC"], ["#2E6B3A", "#8FD18A"],
+                  ["#B5540C", "#F0A86A"], ["#4A3480", "#B9A6E8"], ["#8A5A00", "#F2C46B"],
+                  ["#2B5E80", "#8EB8E8"], ["#5E7A2E", "#A8C77A"]];
+    function hash32(t) { var h = 0, i; t = String(t || ""); for (i = 0; i < t.length; i++) { h = (h * 31 + t.charCodeAt(i)) >>> 0; } return h; }
+    function dark() { try { return matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) { return false; } }
+
     function quizRow() {
       if (NORMIE) return "";
       var all = window.MW_QUIZZES || [], n = cnt("quizzes");
@@ -2306,11 +2314,22 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }
       return '<section class="tls hm-sec" id="h-quiz"><div class="t3-head"><h2><a href="/quizzes/">Medical quizzes</a></h2><span>' +
         (n ? n + " quizzes" : "Quizzes") + ', untimed, with every answer explained.</span></div>' +
-        '<div class="tl-grid qz-grid">' + pick.map(function (q, i) {
-          return '<a class="tl qz-tl' + (i >= 5 ? " qz-phone" : "") + '" href="' + q.u + '">' +
-            '<img src="' + q.i + '" width="40" height="40" alt="" loading="lazy">' +
+        '<div class="tl-grid qz-grid">' + (function () { var lastHue = -1; return pick.map(function (q, i) {
+          // 28 Dec 2026 (owner): "put each organ on the quiz button within a square like the
+          // daily puzzles". The icon sat bare; it now goes in the same .tl-ic rounded square the
+          // game tiles use, tinted with an accent picked from the quiz's own name so a given
+          // quiz always wears the same colour.
+          // Step on if the hash lands on the colour the tile before it already took: two
+          // identical squares side by side read as a mistake.
+          var hi = hash32(q.u || q.n) % QZ_HUE.length;
+          if (i && hi === lastHue) hi = (hi + 1) % QZ_HUE.length;
+          lastHue = hi;
+          var ac = QZ_HUE[hi];
+          return '<a class="tl qz-tl' + (i >= 5 ? " qz-phone" : "") + '" href="' + q.u +
+            '" style="--accent:' + (dark() ? ac[1] : ac[0]) + '">' +
+            '<span class="tl-ic"><img src="' + q.i + '" width="40" height="40" alt="" loading="lazy"></span>' +
             "<b>" + esc2(q.n) + "</b>" + (q.t ? "<small>" + esc2(q.t) + "</small>" : "") + "</a>";
-        }).join("") + "</div>" +
+        }).join(""); })() + "</div>" +
         '<a class="hm-all" href="/quizzes/">All ' + (n || "the") + " quizzes \u203a</a></section>";
     }
     // 25 Dec 2026 (owner): "make all the quiz names fit one line". Dropping "Quiz" and
