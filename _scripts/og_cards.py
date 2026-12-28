@@ -154,6 +154,43 @@ QUIZ_MASCOTS = [
 ]
 
 
+# 28 Dec 2026 (owner): every quiz page already shows the right art at the top of the page
+# (the qk-hero image: a brain on the brain quiz, a joint on the gout quiz). The share card used
+# to ignore it and fall back to quiz_mascot's regex, which sent almost everything to one generic
+# character, so a search result for the brain quiz showed no brain. The hero is the source of
+# truth now; quiz_mascot is only the fallback for a page that has no hero.
+# Nineteen quiz pages show no hero at the top of the page, so there is nothing to read off them.
+# Their URL still names the topic (/physiology-quiz/kidney/), and the site already owns a drawing
+# of most of those topics, so the slug picks the art. These are the ones the slug can't match on
+# its own: scans don't have an organ, and a few organs are filed under another word.
+HERO_ALIAS = {
+    "x-ray": "mascots/quiz/xray-film.svg", "ct": "mascots/quiz/scanner.svg",
+    "mri": "mascots/quiz/scanner.svg", "nuclear-medicine": "organs/scan.svg",
+    "ultrasound": "mascots/quiz/probe.svg", "bowel": "organs/gut.svg",
+    "mouth": "organs/tongue.svg", "teeth": "organs/tooth.svg",
+}
+
+
+def hero_by_name(u):
+    seg = u.strip("/").split("/")[-1].replace("-quiz", "")
+    if seg in HERO_ALIAS:
+        return HERO_ALIAS[seg]
+    for name in (seg, seg.rstrip("s"), seg + "s"):
+        for d in ("mascots/quiz", "organs"):
+            if name and os.path.isfile(os.path.join(ROOT, "assets", d, name + ".svg")):
+                return "%s/%s.svg" % (d, name)
+    return None
+
+
+def quiz_hero(u):
+    try:
+        h = open(os.path.join(ROOT, u.strip("/"), "index.html"), encoding="utf-8").read()
+    except OSError:
+        h = ""
+    m = re.search(r'class="qk-hero" src="/assets/([^"?]+)', h)
+    return m.group(1) if m else hero_by_name(u)
+
+
 def quiz_mascot(u):
     for pat, m in QUIZ_MASCOTS:
         if re.search(pat, u):
@@ -188,7 +225,10 @@ def spec_for(u, p, pages=None):
             pass
     # 21 Dec 2026 (owner): quizkit quizzes used to fall through to the generic Tools card. Each one
     # now gets its own: the subject, how many questions, and the quiz mascot.
-    if u.endswith("-quiz/") and u.count("/") == 3 - 1:
+    # A sub-topic quiz (/anatomy-quiz/brain/) is as much its own quiz as a top-level one, so it
+    # gets its own card rather than its hub's. Without this the 18 anatomy sub-quizzes shared two
+    # generic cards between them.
+    if re.search(r"-quiz/([^/]+/)?$", u) and u.count("/") in (2, 3):
         try:
             h = open(os.path.join(ROOT, u.strip("/"), "index.html"), encoding="utf-8").read()
         except OSError:
@@ -197,7 +237,8 @@ def spec_for(u, p, pages=None):
         if n:
             title = re.sub(r"\s+Quiz$", "", p["label"], flags=re.I)
             return ("Practice quiz", title,
-                    "%d questions, every answer explained" % n, "mascots/%s.svg" % quiz_mascot(u))
+                    "%d questions, every answer explained" % n,
+                    quiz_hero(u) or "mascots/%s.svg" % quiz_mascot(u))
     if p["sec"] not in SECTIONS or u in static_nav.HUBS:
         return None
     label, icon = SECTIONS[p["sec"]]

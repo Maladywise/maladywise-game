@@ -19,6 +19,7 @@ Skipped: /mental-health-check/ (private self-checks) and /<game>/archive/ pages 
 are removed); /specialists/ gets the JSON-LD image only, no visible block.
 Page generators run this via static_nav.postbuild().
 """
+import copy
 import html
 import json
 import os
@@ -30,6 +31,7 @@ import static_nav
 
 BASE = "https://maladywise.com"
 W, H = 1200, 630
+SQ = 1200
 START, END = "<!-- share-card -->", "<!-- /share-card -->"
 BLOCK_RE = re.compile(r"\n?" + re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.S)
 LD_RE = re.compile(r'(<script type="application/ld\+json"([^>]*)>)(.*?)(</script>)', re.S)
@@ -67,8 +69,34 @@ def dump(j, raw):
     return txt.replace("</", "<\\/")
 
 
+def square_for(u):
+    """The page's 1:1 card, if square_cards.py has drawn one.
+
+    28 Dec 2026 (owner): Google Search Console's "Your content" panel and several mobile search
+    surfaces crop to a square, and a centre crop of the wide card cuts the title in half on one
+    side and the mascot in half on the other. Offering both shapes in the JSON-LD "image" array
+    is how Google asks to be given a choice of aspect ratio; og:image stays on the wide card,
+    which is the shape X and Facebook want.
+    """
+    try:
+        import square_cards
+        e = square_cards.load_manifest().get(square_cards.og_cards.slug(u))
+        return square_cards.url_for(u, e) if e else None
+    except Exception:
+        return None
+
+
+def images_for(u, img):
+    """The page's card(s) as JSON-LD: the wide one, plus the square when there is one."""
+    wide = {"@type": "ImageObject", "url": img, "width": W, "height": H}
+    sq = square_for(u)
+    if not sq:
+        return wide
+    return [wide, {"@type": "ImageObject", "url": sq, "width": SQ, "height": SQ}]
+
+
 def fix_ld(src, u, img):
-    obj = {"@type": "ImageObject", "url": img, "width": W, "height": H}
+    obj = images_for(u, img)
     blocks = []   # (match, parsed)
     for m in LD_RE.finditer(src):
         if 'id="mw-share-ld"' in m.group(2):
@@ -93,9 +121,9 @@ def fix_ld(src, u, img):
     if main:
         bi, n = main
         before = json.dumps(blocks[bi][1], sort_keys=True)
-        n["image"] = dict(obj)
+        n["image"] = copy.deepcopy(obj)
         if page_node:
-            n["primaryImageOfPage"] = dict(obj)
+            n["primaryImageOfPage"] = copy.deepcopy(obj)
         if json.dumps(blocks[bi][1], sort_keys=True) != before:
             edits[bi] = True
     out, last = [], 0
@@ -114,7 +142,7 @@ def fix_ld(src, u, img):
         canon = re.search(r'<link rel="canonical" href="([^"]+)"', src)
         url = canon.group(1) if canon else BASE + u
         ld = {"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title,
-              "image": dict(obj), "primaryImageOfPage": dict(obj)}
+              "image": copy.deepcopy(obj), "primaryImageOfPage": copy.deepcopy(obj)}
         tag = '<script type="application/ld+json" id="mw-share-ld">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
         i = src.find("</head>")
         src = src[:i] + tag + "\n" + src[i:]

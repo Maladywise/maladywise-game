@@ -704,3 +704,35 @@ Swept the rest of `_scripts/` on 28 Dec for the same shape and hardened four mor
 **Do not re-run `criteria_pages.py` or `funny_scales.py` just to test them.** They strip og:image from the template head, and the OG tags are put back by a later step, so a bare run leaves 17 pages without their share images.
 
 When writing any check of the form "does this page already have X?", match the tag whatever order its attributes are in (`<meta[^>]*\sname=["']robots["']`), and prefer a guard that cannot append twice. These pages get their heads rewritten by a formatter that sorts attributes alphabetically, so the order is not stable and never should be relied on.
+
+## Share cards: every page shows its own subject (28 Dec 2026, owner)
+
+Two faults made search results look generic, both fixed in `og_cards.py`:
+
+- **Sub-topic quizzes took their hub's card.** `/anatomy-quiz/brain/` and the other 17 anatomy
+  sub-quizzes shared two cards between them, because the match only caught top-level `-quiz/`
+  URLs and eight of them were listed as `extra_urls` on the hand-designed hub card in
+  `key_cards.py`. A sub-topic quiz is its own quiz and gets its own card.
+- **The art came from a regex, not the page.** `quiz_mascot()` mapped almost every quiz to one
+  generic character, so the gout quiz and the POTS quiz looked the same. Every quiz page already
+  shows the right drawing at the top (`class="qk-hero"`), so `quiz_hero()` reads that instead.
+  Nineteen pages have no hero; for those `hero_by_name()` picks the art from the URL slug
+  (`/physiology-quiz/kidney/` → `mascots/quiz/kidney.svg`), with `HERO_ALIAS` covering the ones
+  the slug can't match (scans have no organ).
+
+**Adding a quiz page:** give it a `qk-hero` image and the card follows. Nothing else to do.
+
+## Square share cards (28 Dec 2026, owner)
+
+The wide 1200x630 card is right for X, Facebook and a desktop search result, but Search Console's
+"Your content" panel and several mobile surfaces **crop to a square**. A centre crop of the wide
+card takes the middle 630px, which slices the title on the left and the mascot on the right.
+
+`_scripts/square_cards.py` draws a second 1200x1200 card per page into `assets/og/sq/`, with the
+mascot dead centre so it survives any crop and still reads at about 100px. `share_block.py`
+publishes both shapes as a JSON-LD `image` array, which is how Google asks to be offered a choice
+of aspect ratio. **`og:image` stays on the wide card** — that is the shape the social networks want.
+
+Run order after changing a card: `og_cards.py` → `square_cards.py` → `share_block.py`.
+Hubs and the home page draw a collage on the wide card; a collage turns to mush small, so
+`KEY_ART` gives them one mascot each (the home page gets a trio, so it isn't mistaken for Zebritis).

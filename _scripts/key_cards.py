@@ -549,8 +549,9 @@ CARDS = [
         "Items, fees and rules for Australian general practice.",
         ["svg:T_RECEIPT", "days/stethoscope.svg", "svg:T_CALC", "mascots/sensitosis.svg"], cols=2),
     game("anatomy-quiz", "Anatomy quiz", "Practice quiz", "Brain, bones, muscles and more, with diagrams.",
-         ["days/tess-bone.svg"], g_anatomyquiz(), "anatomy-quiz", file="assets/og/key/anatomy-quiz.png", foot="Free · answers explained",
-         extra_urls=["/anatomy-quiz/%s/" % s for s in ("bones", "brain", "head-and-neck", "heart", "lower-limb", "muscles", "skull", "upper-limb")]),
+         ["days/tess-bone.svg"], g_anatomyquiz(), "anatomy-quiz", file="assets/og/key/anatomy-quiz.png", foot="Free · answers explained"),
+    # 28 Dec 2026 (owner): the anatomy sub-quizzes used to be listed here as extra_urls, so eight of
+    # them shared this hub's generic card. Each one draws its own card from its own hero art instead.
     game("ecg-quiz", "ECG quiz", "Practice quiz", "Rhythm strips and a 12-lead, from SVT to STEMI.",
          ["mascots/arrhythmix.svg"], g_ecgquiz(), "ecg-quiz", file="assets/og/key/ecg-quiz.png", foot="Free · answers explained"),
     game("x-ray-quiz", "X-ray quiz", "Practice quiz", "Chest, abdominal and bone X-rays, easy to hard.",

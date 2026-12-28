@@ -92,8 +92,8 @@
 },
 "addisons-disease-quiz": {
 "url": "/addisons-disease-quiz/",
-"key": "60b2f667970f",
-"v": "ca08f855",
+"key": "c7fa4f0bef16",
+"v": "e295bfc2",
 "label": "Practice quiz",
 "title": "Addison’s Disease"
 },
@@ -120,8 +120,8 @@
 },
 "adhd-quiz": {
 "url": "/adhd-quiz/",
-"key": "574dc209bdb4",
-"v": "1b31877d",
+"key": "52fb95db2ff5",
+"v": "b3301366",
 "label": "Practice quiz",
 "title": "ADHD"
 },
@@ -197,8 +197,8 @@
 },
 "anaemia-quiz": {
 "url": "/anaemia-quiz/",
-"key": "ca9932ede2a6",
-"v": "5c1a91de",
+"key": "c1b6a9d1f0df",
+"v": "76bccf92",
 "label": "Practice quiz",
 "title": "Anaemia"
 },
@@ -215,6 +215,125 @@
 "v": "03f7b8d2",
 "label": "Condition",
 "title": "Anaphylaxis"
+},
+"anatomy-quiz-bones": {
+"url": "/anatomy-quiz/bones/",
+"key": "69d62bcf557a",
+"v": "377c187d",
+"label": "Practice quiz",
+"title": "Bones"
+},
+"anatomy-quiz-brain": {
+"url": "/anatomy-quiz/brain/",
+"key": "3920fdf5b82a",
+"v": "45c641ca",
+"label": "Practice quiz",
+"title": "Brain Anatomy"
+},
+"anatomy-quiz-circle-of-willis": {
+"url": "/anatomy-quiz/circle-of-willis/",
+"key": "e6dca2653580",
+"v": "d6d325de",
+"label": "Practice quiz",
+"title": "Circle of Willis"
+},
+"anatomy-quiz-coronary-arteries": {
+"url": "/anatomy-quiz/coronary-arteries/",
+"key": "d237a3231b0f",
+"v": "6494773d",
+"label": "Practice quiz",
+"title": "Coronary Arteries"
+},
+"anatomy-quiz-cranial-nerves": {
+"url": "/anatomy-quiz/cranial-nerves/",
+"key": "a842f5443516",
+"v": "5c28be82",
+"label": "Practice quiz",
+"title": "Cranial Nerves"
+},
+"anatomy-quiz-dermatomes": {
+"url": "/anatomy-quiz/dermatomes/",
+"key": "ed80d93e4c6d",
+"v": "73601777",
+"label": "Practice quiz",
+"title": "Dermatomes"
+},
+"anatomy-quiz-digestive-system": {
+"url": "/anatomy-quiz/digestive-system/",
+"key": "484a53c4aee9",
+"v": "0399815c",
+"label": "Practice quiz",
+"title": "Digestive System Anatomy"
+},
+"anatomy-quiz-ear": {
+"url": "/anatomy-quiz/ear/",
+"key": "606c65c18998",
+"v": "89c4247d",
+"label": "Practice quiz",
+"title": "Ear Anatomy"
+},
+"anatomy-quiz-eye": {
+"url": "/anatomy-quiz/eye/",
+"key": "48b2797d7d31",
+"v": "d6806858",
+"label": "Practice quiz",
+"title": "Eye Anatomy"
+},
+"anatomy-quiz-head-and-neck": {
+"url": "/anatomy-quiz/head-and-neck/",
+"key": "c02ef8ec2bbb",
+"v": "6f772ff3",
+"label": "Practice quiz",
+"title": "Head and Neck Anatomy"
+},
+"anatomy-quiz-heart": {
+"url": "/anatomy-quiz/heart/",
+"key": "1efcda7b20c2",
+"v": "673ab2ee",
+"label": "Practice quiz",
+"title": "Heart Anatomy"
+},
+"anatomy-quiz-lower-limb": {
+"url": "/anatomy-quiz/lower-limb/",
+"key": "bd86f36a9828",
+"v": "c25e2cf2",
+"label": "Practice quiz",
+"title": "Lower Limb Anatomy"
+},
+"anatomy-quiz-lungs": {
+"url": "/anatomy-quiz/lungs/",
+"key": "10d762301da2",
+"v": "4889ad67",
+"label": "Practice quiz",
+"title": "Lungs and Respiratory System"
+},
+"anatomy-quiz-muscles": {
+"url": "/anatomy-quiz/muscles/",
+"key": "0360d557167f",
+"v": "e5efd6fd",
+"label": "Practice quiz",
+"title": "Muscle Anatomy"
+},
+"anatomy-quiz-skull": {
+"url": "/anatomy-quiz/skull/",
+"key": "8a06fcbaf493",
+"v": "4b58ad89",
+"label": "Practice quiz",
+"title": "Skull Anatomy"
+},
+"anatomy-quiz-spine": {
+"url": "/anatomy-quiz/spine/",
+"key": "5d8d2d8388b2",
+"v": "c7a9b663",
+"label": "Practice quiz",
+"title": "Spine and Vertebrae"
+},
+"anatomy-quiz-upper-limb": {
+"url": "/anatomy-quiz/upper-limb/",
+"key": "f4771bdf1c8f",
+"v": "b26b9c12",
+"label": "Practice quiz",
+"title": "Upper Limb Anatomy"
 },
 "ankle-sprain": {
 "url": "/ankle-sprain/",
@@ -295,8 +414,8 @@
 },
 "asthma-quiz": {
 "url": "/asthma-quiz/",
-"key": "ea3e3ecf5b06",
-"v": "ca69e911",
+"key": "6e65cdb5ab37",
+"v": "e7fce353",
 "label": "Practice quiz",
 "title": "Asthma"
 },
@@ -309,8 +428,8 @@
 },
 "atrial-fibrillation-quiz": {
 "url": "/atrial-fibrillation-quiz/",
-"key": "16bcf345bd0f",
-"v": "443afe9a",
+"key": "152e534eabeb",
+"v": "2e89ac78",
 "label": "Practice quiz",
 "title": "Atrial Fibrillation"
 },
@@ -323,8 +442,8 @@
 },
 "atypical-presentations-quiz": {
 "url": "/atypical-presentations-quiz/",
-"key": "2b8e9ea2befc",
-"v": "089b0918",
+"key": "2ba24a1443f4",
+"v": "f38e83ca",
 "label": "Practice quiz",
 "title": "Atypical Presentations"
 },
@@ -876,8 +995,8 @@
 },
 "clinical-cases-quiz": {
 "url": "/clinical-cases-quiz/",
-"key": "1b8f04e45b62",
-"v": "951b10b7",
+"key": "236b3fa23e62",
+"v": "cc6f8f51",
 "label": "Practice quiz",
 "title": "Clinical Case"
 },
@@ -911,8 +1030,8 @@
 },
 "coeliac-disease-quiz": {
 "url": "/coeliac-disease-quiz/",
-"key": "6bbc21bb802e",
-"v": "92e4c5a3",
+"key": "d141ed9f080d",
+"v": "33286db8",
 "label": "Practice quiz",
 "title": "Coeliac Disease"
 },
@@ -974,8 +1093,8 @@
 },
 "concussion-quiz": {
 "url": "/concussion-quiz/",
-"key": "2c9631078217",
-"v": "896e24bc",
+"key": "5c8efc577c3e",
+"v": "d233ff5c",
 "label": "Practice quiz",
 "title": "Concussion"
 },
@@ -1023,8 +1142,8 @@
 },
 "copd-quiz": {
 "url": "/copd-quiz/",
-"key": "7177b219886d",
-"v": "cc597887",
+"key": "acbdebd0ec5b",
+"v": "294c97be",
 "label": "Practice quiz",
 "title": "COPD"
 },
@@ -1205,8 +1324,8 @@
 },
 "ct-quiz": {
 "url": "/ct-quiz/",
-"key": "ffc985ff44d4",
-"v": "2868be60",
+"key": "590f51832fb0",
+"v": "727b70ad",
 "label": "Practice quiz",
 "title": "CT Scan"
 },
@@ -1233,8 +1352,8 @@
 },
 "cushings-syndrome-quiz": {
 "url": "/cushings-syndrome-quiz/",
-"key": "7f1e0cb4c236",
-"v": "848d7b62",
+"key": "47965aef9d37",
+"v": "197fc3c1",
 "label": "Practice quiz",
 "title": "Cushing’s Syndrome"
 },
@@ -1464,8 +1583,8 @@
 },
 "dementia-quiz": {
 "url": "/dementia-quiz/",
-"key": "ee439f3c69bf",
-"v": "d6a567f7",
+"key": "db19e50cfd00",
+"v": "02c9a1e1",
 "label": "Practice quiz",
 "title": "Dementia"
 },
@@ -1534,8 +1653,8 @@
 },
 "dosage-calculation-quiz": {
 "url": "/dosage-calculation-quiz/",
-"key": "80255188a9fb",
-"v": "ddc07695",
+"key": "74a9299cdaa7",
+"v": "fdb6226b",
 "label": "Practice quiz",
 "title": "Dosage Calculation"
 },
@@ -1604,8 +1723,8 @@
 },
 "eczema-quiz": {
 "url": "/eczema-quiz/",
-"key": "15b522ceaef2",
-"v": "48c14400",
+"key": "39f51e9d0341",
+"v": "b2565675",
 "label": "Practice quiz",
 "title": "Eczema"
 },
@@ -1618,8 +1737,8 @@
 },
 "ehlers-danlos-syndrome-quiz": {
 "url": "/ehlers-danlos-syndrome-quiz/",
-"key": "3f12df388da4",
-"v": "df9efa2d",
+"key": "d6036b626ddc",
+"v": "489cd0a4",
 "label": "Practice quiz",
 "title": "Ehlers-Danlos Syndrome"
 },
@@ -1639,8 +1758,8 @@
 },
 "endometriosis-quiz": {
 "url": "/endometriosis-quiz/",
-"key": "f02092d31498",
-"v": "35c1101d",
+"key": "227c0976511e",
+"v": "55673943",
 "label": "Practice quiz",
 "title": "Endometriosis"
 },
@@ -1674,8 +1793,8 @@
 },
 "epilepsy-quiz": {
 "url": "/epilepsy-quiz/",
-"key": "8ce54ae92583",
-"v": "625f4b79",
+"key": "b1d70465f8e0",
+"v": "5dbf44cb",
 "label": "Practice quiz",
 "title": "Epilepsy"
 },
@@ -1856,8 +1975,8 @@
 },
 "fatty-liver-quiz": {
 "url": "/fatty-liver-quiz/",
-"key": "441188307fd7",
-"v": "559a5e62",
+"key": "02e3020776e8",
+"v": "4110aa99",
 "label": "Practice quiz",
 "title": "Fatty Liver"
 },
@@ -1898,8 +2017,8 @@
 },
 "first-aid-quiz": {
 "url": "/first-aid-quiz/",
-"key": "5830fd7f4123",
-"v": "2a5b29b9",
+"key": "5bf293c4af0c",
+"v": "b2ae9e71",
 "label": "Practice quiz",
 "title": "CPR and First Aid"
 },
@@ -2087,8 +2206,8 @@
 },
 "gout-quiz": {
 "url": "/gout-quiz/",
-"key": "92f5390f5a4f",
-"v": "a40d5ae2",
+"key": "60925656c2e9",
+"v": "6bc37202",
 "label": "Practice quiz",
 "title": "Gout"
 },
@@ -2115,8 +2234,8 @@
 },
 "guillain-barre-syndrome-quiz": {
 "url": "/guillain-barre-syndrome-quiz/",
-"key": "2ef3fcd4cf28",
-"v": "ff30a984",
+"key": "563db6e6c3ea",
+"v": "56caafac",
 "label": "Practice quiz",
 "title": "Guillain–Barré Syndrome"
 },
@@ -2143,8 +2262,8 @@
 },
 "haemochromatosis-quiz": {
 "url": "/haemochromatosis-quiz/",
-"key": "90c790d582b6",
-"v": "5609df47",
+"key": "e633be27f753",
+"v": "41b4e68d",
 "label": "Practice quiz",
 "title": "Haemochromatosis"
 },
@@ -2220,8 +2339,8 @@
 },
 "heart-attack-quiz": {
 "url": "/heart-attack-quiz/",
-"key": "d3e680a9a1ab",
-"v": "64cd4fd0",
+"key": "1503178ab373",
+"v": "a1978db9",
 "label": "Practice quiz",
 "title": "Heart Attack"
 },
@@ -2234,8 +2353,8 @@
 },
 "heart-failure-quiz": {
 "url": "/heart-failure-quiz/",
-"key": "c0c341d933b0",
-"v": "db6c19d4",
+"key": "b12bb6016743",
+"v": "70b04f21",
 "label": "Practice quiz",
 "title": "Heart Failure"
 },
@@ -2311,36 +2430,36 @@
 },
 "high-alt-quiz": {
 "url": "/high-alt-quiz/",
-"key": "4dddc1fd2fea",
-"v": "f2a8b81f",
+"key": "7a69e071375c",
+"v": "8d0a5a26",
 "label": "Practice quiz",
 "title": "High ALT"
 },
 "high-blood-pressure-quiz": {
 "url": "/high-blood-pressure-quiz/",
-"key": "c833b9c94499",
-"v": "6957cb71",
+"key": "fd9c1b849d5a",
+"v": "0c2a45b0",
 "label": "Practice quiz",
 "title": "High Blood Pressure"
 },
 "high-cholesterol-quiz": {
 "url": "/high-cholesterol-quiz/",
-"key": "64bdb813fffa",
-"v": "d7a0e6e8",
+"key": "9fe821798ead",
+"v": "b8973012",
 "label": "Practice quiz",
 "title": "High Cholesterol"
 },
 "high-potassium-quiz": {
 "url": "/high-potassium-quiz/",
-"key": "ff7fb452b9bd",
-"v": "a5716504",
+"key": "7e97e6faf26d",
+"v": "ad408b5d",
 "label": "Practice quiz",
 "title": "High Potassium"
 },
 "high-tsh-quiz": {
 "url": "/high-tsh-quiz/",
-"key": "f0ed17f02a5e",
-"v": "64ffa860",
+"key": "3d5e64d48d0f",
+"v": "a0243431",
 "label": "Practice quiz",
 "title": "High TSH"
 },
@@ -2409,15 +2528,15 @@
 },
 "huntingtons-disease-quiz": {
 "url": "/huntingtons-disease-quiz/",
-"key": "48927aec8d44",
-"v": "10fbe613",
+"key": "157ece7f84a3",
+"v": "252699bb",
 "label": "Practice quiz",
 "title": "Huntington’s Disease"
 },
 "hyperthyroidism-quiz": {
 "url": "/hyperthyroidism-quiz/",
-"key": "2557d4ee0b04",
-"v": "f44d474b",
+"key": "f6a103ae233f",
+"v": "6cc83a38",
 "label": "Practice quiz",
 "title": "Hyperthyroidism"
 },
@@ -2437,8 +2556,8 @@
 },
 "hypothyroidism-quiz": {
 "url": "/hypothyroidism-quiz/",
-"key": "d9f028ce8dad",
-"v": "3b7b46f2",
+"key": "f913c56aac74",
+"v": "870273a0",
 "label": "Practice quiz",
 "title": "Hypothyroidism"
 },
@@ -2451,8 +2570,8 @@
 },
 "ibs-quiz": {
 "url": "/ibs-quiz/",
-"key": "f6c45cd992d3",
-"v": "3dff5936",
+"key": "7a4abe8f527d",
+"v": "0a4bc75e",
 "label": "Practice quiz",
 "title": "IBS"
 },
@@ -2472,8 +2591,8 @@
 },
 "infectious-diseases-quiz": {
 "url": "/infectious-diseases-quiz/",
-"key": "a9e0f8ca52a9",
-"v": "24070a1d",
+"key": "03dcdd7782d2",
+"v": "23c914ef",
 "label": "Practice quiz",
 "title": "Infectious Diseases"
 },
@@ -2563,8 +2682,8 @@
 },
 "kawasaki-disease-quiz": {
 "url": "/kawasaki-disease-quiz/",
-"key": "8e8ecafe0eae",
-"v": "6fd4247a",
+"key": "e3fecb44d14a",
+"v": "6520af0a",
 "label": "Practice quiz",
 "title": "Kawasaki Disease"
 },
@@ -2591,8 +2710,8 @@
 },
 "kidney-function-quiz": {
 "url": "/kidney-function-quiz/",
-"key": "c5342cc516b4",
-"v": "8e76fa7f",
+"key": "aa1bf78ce01d",
+"v": "b550c3b1",
 "label": "Practice quiz",
 "title": "Kidney Function (eGFR)"
 },
@@ -2605,8 +2724,8 @@
 },
 "kidney-stones-quiz": {
 "url": "/kidney-stones-quiz/",
-"key": "dc6710a55dcb",
-"v": "ca150839",
+"key": "590bf7776262",
+"v": "e7a08a82",
 "label": "Practice quiz",
 "title": "Kidney Stones"
 },
@@ -2717,15 +2836,15 @@
 },
 "low-b12-quiz": {
 "url": "/low-b12-quiz/",
-"key": "6740da4949d4",
-"v": "ca24f53b",
+"key": "9a7f982c88af",
+"v": "5de153af",
 "label": "Practice quiz",
 "title": "Low B12"
 },
 "low-ferritin-quiz": {
 "url": "/low-ferritin-quiz/",
-"key": "f25d95433f62",
-"v": "558496a6",
+"key": "2ef7aa2abc38",
+"v": "fdf9c341",
 "label": "Practice quiz",
 "title": "Low Ferritin"
 },
@@ -2773,8 +2892,8 @@
 },
 "lupus-quiz": {
 "url": "/lupus-quiz/",
-"key": "ed8a6e681604",
-"v": "48aed826",
+"key": "07bcdb6d034d",
+"v": "fe96f065",
 "label": "Practice quiz",
 "title": "Lupus"
 },
@@ -2829,8 +2948,8 @@
 },
 "marfan-syndrome-quiz": {
 "url": "/marfan-syndrome-quiz/",
-"key": "6cf4c0f98add",
-"v": "d26b65b9",
+"key": "2d2cd9db3969",
+"v": "ccdd6e27",
 "label": "Practice quiz",
 "title": "Marfan Syndrome"
 },
@@ -2913,8 +3032,8 @@
 },
 "medical-abbreviations-quiz": {
 "url": "/medical-abbreviations-quiz/",
-"key": "ed7c63e58711",
-"v": "8ddc7789",
+"key": "2b5d116b90b1",
+"v": "c211a8ca",
 "label": "Practice quiz",
 "title": "Medical Abbreviations"
 },
@@ -3879,8 +3998,8 @@
 },
 "menopause-quiz": {
 "url": "/menopause-quiz/",
-"key": "ae683bd90c55",
-"v": "ea6ed9d6",
+"key": "6cf9028928e6",
+"v": "87d7545a",
 "label": "Practice quiz",
 "title": "Menopause"
 },
@@ -3935,8 +4054,8 @@
 },
 "migraine-quiz": {
 "url": "/migraine-quiz/",
-"key": "bc726d87d54e",
-"v": "cac69ea4",
+"key": "7eac1ae22527",
+"v": "a133c4ef",
 "label": "Practice quiz",
 "title": "Migraine"
 },
@@ -3977,8 +4096,8 @@
 },
 "mri-quiz": {
 "url": "/mri-quiz/",
-"key": "bb33e38571d3",
-"v": "c1407dfc",
+"key": "d76e65972b28",
+"v": "621b8de8",
 "label": "Practice quiz",
 "title": "MRI"
 },
@@ -3991,8 +4110,8 @@
 },
 "multiple-sclerosis-quiz": {
 "url": "/multiple-sclerosis-quiz/",
-"key": "2438aa0678ad",
-"v": "f4a9918f",
+"key": "ed23755fdf1e",
+"v": "3fcba124",
 "label": "Practice quiz",
 "title": "Multiple Sclerosis"
 },
@@ -4026,8 +4145,8 @@
 },
 "myasthenia-gravis-quiz": {
 "url": "/myasthenia-gravis-quiz/",
-"key": "e46f0f9a6c10",
-"v": "e207300f",
+"key": "61938edab210",
+"v": "74c20e57",
 "label": "Practice quiz",
 "title": "Myasthenia Gravis"
 },
@@ -4124,8 +4243,8 @@
 },
 "nuclear-medicine-quiz": {
 "url": "/nuclear-medicine-quiz/",
-"key": "473eabbb5ecc",
-"v": "0f15546e",
+"key": "b82127daf750",
+"v": "3825b5af",
 "label": "Practice quiz",
 "title": "Nuclear Medicine"
 },
@@ -4138,8 +4257,8 @@
 },
 "off-label-medicines-quiz": {
 "url": "/off-label-medicines-quiz/",
-"key": "cdf8c49a30ee",
-"v": "f1aab2b6",
+"key": "ff49ea191167",
+"v": "1320d0bd",
 "label": "Practice quiz",
 "title": "Off-Label Medicines"
 },
@@ -4166,8 +4285,8 @@
 },
 "osteoarthritis-quiz": {
 "url": "/osteoarthritis-quiz/",
-"key": "4b0a0ecc49c4",
-"v": "bc532849",
+"key": "2f9d55f23dce",
+"v": "27bc00d3",
 "label": "Practice quiz",
 "title": "Osteoarthritis"
 },
@@ -4187,8 +4306,8 @@
 },
 "osteoporosis-quiz": {
 "url": "/osteoporosis-quiz/",
-"key": "85a44bc6851d",
-"v": "0b193c68",
+"key": "d37b0088f4e5",
+"v": "18f15871",
 "label": "Practice quiz",
 "title": "Osteoporosis"
 },
@@ -4299,8 +4418,8 @@
 },
 "pcos-quiz": {
 "url": "/pcos-quiz/",
-"key": "ef116420687f",
-"v": "75663a41",
+"key": "66cf0ad1f037",
+"v": "051c0de9",
 "label": "Practice quiz",
 "title": "PCOS"
 },
@@ -4320,8 +4439,8 @@
 },
 "perimenopause-quiz": {
 "url": "/perimenopause-quiz/",
-"key": "5b1fbe7eb433",
-"v": "9489720f",
+"key": "e8eb06b5b952",
+"v": "c03d6887",
 "label": "Practice quiz",
 "title": "Perimenopause"
 },
@@ -4369,8 +4488,8 @@
 },
 "pharmacology-quiz": {
 "url": "/pharmacology-quiz/",
-"key": "7189a55012a3",
-"v": "b3f36656",
+"key": "103b353664e8",
+"v": "2ed94ea1",
 "label": "Practice quiz",
 "title": "Pharmacology"
 },
@@ -4383,108 +4502,108 @@
 },
 "physiology-quiz": {
 "url": "/physiology-quiz/",
-"key": "9e2678618c8c",
-"v": "1953db16",
+"key": "a291759bf05a",
+"v": "cd01c7e8",
 "label": "Practice quiz",
 "title": "Physiology"
 },
 "physiology-quiz-bone": {
 "url": "/physiology-quiz/bone/",
-"key": "831a8da6490a",
-"v": "38894863",
+"key": "20d654fc5de4",
+"v": "ad3c3ba3",
 "label": "Practice quiz",
-"title": "Bone Physiology Quiz"
+"title": "Bone Physiology"
 },
 "physiology-quiz-bowel": {
 "url": "/physiology-quiz/bowel/",
-"key": "1c45622f497c",
-"v": "85770599",
+"key": "91304601ecc4",
+"v": "8f5b3c4d",
 "label": "Practice quiz",
-"title": "Bowel Physiology Quiz"
+"title": "Bowel Physiology"
 },
 "physiology-quiz-brain": {
 "url": "/physiology-quiz/brain/",
-"key": "52633f801deb",
-"v": "c9a73945",
+"key": "48a1fd6da120",
+"v": "9ef1c26b",
 "label": "Practice quiz",
-"title": "Brain Physiology Quiz"
+"title": "Brain Physiology"
 },
 "physiology-quiz-ear": {
 "url": "/physiology-quiz/ear/",
-"key": "710b44ecf5c8",
-"v": "5779c932",
+"key": "4011e9b4be4c",
+"v": "eed8e7d3",
 "label": "Practice quiz",
-"title": "Ear Physiology Quiz"
+"title": "Ear Physiology"
 },
 "physiology-quiz-eye": {
 "url": "/physiology-quiz/eye/",
-"key": "f0450e450b6e",
-"v": "bd32f428",
+"key": "a87f3fe85460",
+"v": "e544a5a1",
 "label": "Practice quiz",
-"title": "Eye Physiology Quiz"
+"title": "Eye Physiology"
 },
 "physiology-quiz-heart": {
 "url": "/physiology-quiz/heart/",
-"key": "fc68561019a3",
-"v": "3c5569a7",
+"key": "a6cf78baf54d",
+"v": "694f89e2",
 "label": "Practice quiz",
-"title": "Heart Physiology Quiz"
+"title": "Heart Physiology"
 },
 "physiology-quiz-kidney": {
 "url": "/physiology-quiz/kidney/",
-"key": "63bbdcf02e77",
-"v": "57d9db7d",
+"key": "acb80b640acc",
+"v": "727727b4",
 "label": "Practice quiz",
-"title": "Kidney Physiology Quiz"
+"title": "Kidney Physiology"
 },
 "physiology-quiz-liver": {
 "url": "/physiology-quiz/liver/",
-"key": "15651575abf2",
-"v": "e04466d3",
+"key": "daffcc890bf7",
+"v": "f8d79f28",
 "label": "Practice quiz",
-"title": "Liver Physiology Quiz"
+"title": "Liver Physiology"
 },
 "physiology-quiz-lung": {
 "url": "/physiology-quiz/lung/",
-"key": "7389a3b3b9c9",
-"v": "4984d532",
+"key": "ef159139f1da",
+"v": "738add72",
 "label": "Practice quiz",
-"title": "Lung Physiology Quiz"
+"title": "Lung Physiology"
 },
 "physiology-quiz-mouth": {
 "url": "/physiology-quiz/mouth/",
-"key": "54545bc7bedd",
-"v": "a2197e6b",
+"key": "4ce8a1df1468",
+"v": "b9a185b6",
 "label": "Practice quiz",
-"title": "Mouth Physiology Quiz"
+"title": "Mouth Physiology"
 },
 "physiology-quiz-nose": {
 "url": "/physiology-quiz/nose/",
-"key": "a222beee3eb0",
-"v": "c1ce053d",
+"key": "21517cb0063c",
+"v": "6dc6843d",
 "label": "Practice quiz",
-"title": "Nose Physiology Quiz"
+"title": "Nose Physiology"
 },
 "physiology-quiz-pancreas": {
 "url": "/physiology-quiz/pancreas/",
-"key": "798fac7f10a2",
-"v": "81289489",
+"key": "56a0965c9858",
+"v": "3eda9271",
 "label": "Practice quiz",
-"title": "Pancreas Physiology Quiz"
+"title": "Pancreas Physiology"
 },
 "physiology-quiz-skin": {
 "url": "/physiology-quiz/skin/",
-"key": "6419d08fec83",
-"v": "a0b9789f",
+"key": "4cce18667981",
+"v": "ad76a40e",
 "label": "Practice quiz",
-"title": "Skin Physiology Quiz"
+"title": "Skin Physiology"
 },
 "physiology-quiz-teeth": {
 "url": "/physiology-quiz/teeth/",
-"key": "e59acbfbe325",
-"v": "3e010f62",
+"key": "51cc582e6294",
+"v": "bf36356d",
 "label": "Practice quiz",
-"title": "Teeth Physiology Quiz"
+"title": "Teeth Physiology"
 },
 "pilonidal-sinus": {
 "url": "/pilonidal-sinus/",
@@ -4537,8 +4656,8 @@
 },
 "pneumonia-quiz": {
 "url": "/pneumonia-quiz/",
-"key": "ba8b689fb5e9",
-"v": "867db07c",
+"key": "ae4eaab06d66",
+"v": "d897dbde",
 "label": "Practice quiz",
 "title": "Pneumonia"
 },
@@ -4586,8 +4705,8 @@
 },
 "pots-quiz": {
 "url": "/pots-quiz/",
-"key": "bb85349b124a",
-"v": "5969fd8c",
+"key": "537d22f2c4f1",
+"v": "5d76e60e",
 "label": "Practice quiz",
 "title": "POTS"
 },
@@ -4838,8 +4957,8 @@
 },
 "psoriasis-quiz": {
 "url": "/psoriasis-quiz/",
-"key": "cda0a061b066",
-"v": "ceef7136",
+"key": "6e90fbbea544",
+"v": "b5c2e354",
 "label": "Practice quiz",
 "title": "Psoriasis"
 },
@@ -4957,8 +5076,8 @@
 },
 "rheumatoid-arthritis-quiz": {
 "url": "/rheumatoid-arthritis-quiz/",
-"key": "bd0ea9e5c2ec",
-"v": "bba4745d",
+"key": "30b9a65bac59",
+"v": "a3fc78ec",
 "label": "Practice quiz",
 "title": "Rheumatoid Arthritis"
 },
@@ -5069,8 +5188,8 @@
 },
 "sarcoidosis-quiz": {
 "url": "/sarcoidosis-quiz/",
-"key": "8fdaaa27d7bb",
-"v": "6a741cf2",
+"key": "9a8f42707a92",
+"v": "d5f67756",
 "label": "Practice quiz",
 "title": "Sarcoidosis"
 },
@@ -5174,8 +5293,8 @@
 },
 "sepsis-quiz": {
 "url": "/sepsis-quiz/",
-"key": "f7e902c384a4",
-"v": "a66c2b34",
+"key": "d73a7b98028c",
+"v": "ac8183b3",
 "label": "Practice quiz",
 "title": "Sepsis"
 },
@@ -5216,8 +5335,8 @@
 },
 "shingles-quiz": {
 "url": "/shingles-quiz/",
-"key": "1fb4b1aa5d9c",
-"v": "1de038d3",
+"key": "b9170d70711d",
+"v": "31dac64b",
 "label": "Practice quiz",
 "title": "Shingles"
 },
@@ -5349,8 +5468,8 @@
 },
 "sleep-apnoea-quiz": {
 "url": "/sleep-apnoea-quiz/",
-"key": "20b820d04b20",
-"v": "b2e97266",
+"key": "88779264ff05",
+"v": "8321d21b",
 "label": "Practice quiz",
 "title": "Sleep Apnoea"
 },
@@ -5965,8 +6084,8 @@
 },
 "stroke-quiz": {
 "url": "/stroke-quiz/",
-"key": "68dd54db586a",
-"v": "30ee539f",
+"key": "8d09037a5e57",
+"v": "ad6e6d33",
 "label": "Practice quiz",
 "title": "Stroke"
 },
@@ -6273,8 +6392,8 @@
 },
 "tropical-medicine-quiz": {
 "url": "/tropical-medicine-quiz/",
-"key": "1343c89547b7",
-"v": "948d5262",
+"key": "5d7246429d69",
+"v": "24a71a0a",
 "label": "Practice quiz",
 "title": "Tropical Medicine"
 },
@@ -6294,8 +6413,8 @@
 },
 "type-1-diabetes-quiz": {
 "url": "/type-1-diabetes-quiz/",
-"key": "8f3c055ac171",
-"v": "c7016e32",
+"key": "5f5a08f23683",
+"v": "89a2f117",
 "label": "Practice quiz",
 "title": "Type 1 Diabetes"
 },
@@ -6308,8 +6427,8 @@
 },
 "type-2-diabetes-quiz": {
 "url": "/type-2-diabetes-quiz/",
-"key": "ff943a42c128",
-"v": "8889e674",
+"key": "4539821cb065",
+"v": "009a2df8",
 "label": "Practice quiz",
 "title": "Type 2 Diabetes"
 },
@@ -6329,8 +6448,8 @@
 },
 "ultrasound-quiz": {
 "url": "/ultrasound-quiz/",
-"key": "e880ce38f2eb",
-"v": "d6c10b14",
+"key": "b2f725c29855",
+"v": "033d24b2",
 "label": "Practice quiz",
 "title": "Ultrasound"
 },
@@ -6357,8 +6476,8 @@
 },
 "uti-quiz": {
 "url": "/uti-quiz/",
-"key": "138dc82fb21b",
-"v": "da16c321",
+"key": "8c14b9b90c6d",
+"v": "8ea1b0ed",
 "label": "Practice quiz",
 "title": "UTI"
 },
@@ -6385,8 +6504,8 @@
 },
 "vertigo-quiz": {
 "url": "/vertigo-quiz/",
-"key": "26bc1d4def27",
-"v": "f35cd397",
+"key": "255afcec3eb4",
+"v": "21cde2e2",
 "label": "Practice quiz",
 "title": "Vertigo"
 },
@@ -6434,8 +6553,8 @@
 },
 "vitamin-d-quiz": {
 "url": "/vitamin-d-quiz/",
-"key": "cd27d2a08fd9",
-"v": "199da72f",
+"key": "7446cb268183",
+"v": "51d0c49d",
 "label": "Practice quiz",
 "title": "Vitamin D"
 },
@@ -6504,8 +6623,8 @@
 },
 "wilson-disease-quiz": {
 "url": "/wilson-disease-quiz/",
-"key": "d96e68396878",
-"v": "1cd33a38",
+"key": "be7c5474e73f",
+"v": "22ef548b",
 "label": "Practice quiz",
 "title": "Wilson Disease"
 },
