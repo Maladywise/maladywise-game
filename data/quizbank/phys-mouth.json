@@ -1,1 +1,568 @@
-{"id":"phys-mouth","extra":[{"q":"Crohn’s disease can affect?","a":"Anywhere from mouth to anus","w":["Only the colon","Only the small bowel","Only the rectum"],"e":"Ulcerative colitis sticks to the colon.","d":"2026-10-30","src":"Triviosis #13"},{"q":"In lab tests reported in November 2026, a chewing gum made from which plant cut HPV levels in patients’ saliva samples by about 93%?","a":"Lablab beans","w":["Peppermint","Liquorice root","Spruce resin"],"e":"A University of Pennsylvania team used FRIL, a natural antiviral bean protein (Scientific Reports, 2026). Lab samples only: no evidence yet that chewing it prevents cancer.","d":"2026-11-17","src":"Triviosis #31"},{"q":"Which mouth finding is a classic clue to Loeys–Dietz syndrome?","a":"A split uvula","w":["A furry black tongue","A map-like tongue","A bony palate lump"],"e":"A bifid uvula. With widely spaced eyes and twisty arteries, it makes up the classic triad. Easy to spot, easy to miss.","d":"2026-11-28","src":"Triviosis #42"},{"q":"Being able to touch the tip of your nose with your tongue is called?","a":"Gorlin sign","w":["Romberg sign","Kernig sign","Battle sign"],"e":"About 1 in 10 people can do it, but around half of people with Ehlers-Danlos syndrome can. Named after the pathologist Robert Gorlin.","d":"2026-12-07","src":"Triviosis #51"},{"q":"Which worm latches onto the gut wall with its mouth, feeds on blood and is a major cause of iron-deficiency anaemia worldwide?","a":"Hookworm","w":["Tapeworm","Threadworm","Roundworm"],"e":"Its larvae burrow in through bare feet on contaminated soil, then the adults cause slow, chronic blood loss from the intestine (WHO). Shoes: an underrated public health tool.","d":"2026-12-09","src":"Triviosis #53"},{"q":"Rabies was long called ‘hydrophobia’ because?","a":"Swallowing triggers painful throat spasms, so patients dread drinking","w":["Patients sweat out their body water so fast","The virus survives only in fresh running water","Infected animals keep well away from rivers"],"e":"It isn’t a fear of water itself but of the agony of swallowing, even when desperately thirsty. Early doctors used the word as a synonym for rabies.","d":"2026-12-09","src":"Triviosis #53"},{"q":"The diabetes drug exenatide comes from a hormone first found in the saliva of which animal?","a":"The Gila monster","w":["The komodo dragon","The bearded dragon","The cane toad"],"e":"A lizard that goes months between meals. Nature’s GLP-1 was there long before the headlines. Its newest relative, retatrutide, hits three hormone receptors (GLP-1, GIP and glucagon); in December 2026 it beat tirzepatide head to head, 25.7% v 20.3% average weight loss (TRIUMPH-5). Not yet approved anywhere.","d":"2026-12-09","src":"Triviosis #53"},{"q":"Rotavirus lab reports in England are running about 36% above the five-season average this winter. UK babies are given the rotavirus vaccine?","a":"As drops by mouth","w":["As a nasal spray","As a thigh injection","As a skin patch"],"e":"Two doses, at 8 and 12 weeks. After the vaccine arrived in July 2013, infant infections fell 77% in the first season (UKHSA, December 2026).","d":"2026-12-15","src":"Triviosis #59"},{"q":"Insulin is usually injected, not swallowed, because?","a":"Stomach acid and enzymes digest it","w":["It tastes too unpleasant to swallow","The tablet would be too large to swallow","It is mildly radioactive and unsafe to eat"],"e":"It’s a protein.","d":"2027-01-11","src":"Triviosis #86"},{"q":"Puss in Boots is a cat. Cats can’t taste?","a":"Sweet things","w":["Salt","Sour","Bitter"],"e":"They lack a working sweet-taste gene.","d":"2027-01-12","src":"Triviosis #87"},{"q":"Swallowed gum stays in your gut for seven years?","a":"Myth","w":["Fact","Only for two years","Only in children"],"e":"It passes through like other indigestible things.","d":"2027-01-15","src":"Triviosis #90"},{"q":"Gut transit time (mouth to bottom) is usually about…","a":"1 to 3 days","w":["1 to 3 weeks","12 minutes","1 to 3 hours"],"e":"Most of that time is spent in the colon.","d":"2026-01-01","src":"Bowel Physiology Quiz","href":"/physiology-quiz/bowel/"}]}
+{
+ "id": "phys-mouth",
+ "extra": [
+  {
+   "q": "Crohn’s disease can affect?",
+   "a": "Anywhere from mouth to anus",
+   "w": [
+    "Only the colon",
+    "Only the small bowel",
+    "Only the rectum"
+   ],
+   "e": "Ulcerative colitis sticks to the colon.",
+   "d": "2026-10-30",
+   "src": "Triviosis #13"
+  },
+  {
+   "q": "In lab tests reported in November 2026, a chewing gum made from which plant cut HPV levels in patients’ saliva samples by about 93%?",
+   "a": "Lablab beans",
+   "w": [
+    "Peppermint",
+    "Liquorice root",
+    "Spruce resin"
+   ],
+   "e": "A University of Pennsylvania team used FRIL, a natural antiviral bean protein (Scientific Reports, 2026). Lab samples only: no evidence yet that chewing it prevents cancer.",
+   "d": "2026-11-17",
+   "src": "Triviosis #31"
+  },
+  {
+   "q": "Which mouth finding is a classic clue to Loeys–Dietz syndrome?",
+   "a": "A split uvula",
+   "w": [
+    "A furry black tongue",
+    "A map-like tongue",
+    "A bony palate lump"
+   ],
+   "e": "A bifid uvula. With widely spaced eyes and twisty arteries, it makes up the classic triad. Easy to spot, easy to miss.",
+   "d": "2026-11-28",
+   "src": "Triviosis #42"
+  },
+  {
+   "q": "Being able to touch the tip of your nose with your tongue is called?",
+   "a": "Gorlin sign",
+   "w": [
+    "Romberg sign",
+    "Kernig sign",
+    "Battle sign"
+   ],
+   "e": "About 1 in 10 people can do it, but around half of people with Ehlers-Danlos syndrome can. Named after the pathologist Robert Gorlin.",
+   "d": "2026-12-07",
+   "src": "Triviosis #51"
+  },
+  {
+   "q": "Which worm latches onto the gut wall with its mouth, feeds on blood and is a major cause of iron-deficiency anaemia worldwide?",
+   "a": "Hookworm",
+   "w": [
+    "Tapeworm",
+    "Threadworm",
+    "Roundworm"
+   ],
+   "e": "Its larvae burrow in through bare feet on contaminated soil, then the adults cause slow, chronic blood loss from the intestine (WHO). Shoes: an underrated public health tool.",
+   "d": "2026-12-09",
+   "src": "Triviosis #53"
+  },
+  {
+   "q": "Rabies was long called ‘hydrophobia’ because?",
+   "a": "Swallowing triggers painful throat spasms, so patients dread drinking",
+   "w": [
+    "Patients sweat out their body water so fast",
+    "The virus survives only in fresh running water",
+    "Infected animals keep well away from rivers"
+   ],
+   "e": "It isn’t a fear of water itself but of the agony of swallowing, even when desperately thirsty. Early doctors used the word as a synonym for rabies.",
+   "d": "2026-12-09",
+   "src": "Triviosis #53"
+  },
+  {
+   "q": "The diabetes drug exenatide comes from a hormone first found in the saliva of which animal?",
+   "a": "The Gila monster",
+   "w": [
+    "The komodo dragon",
+    "The bearded dragon",
+    "The cane toad"
+   ],
+   "e": "A lizard that goes months between meals. Nature’s GLP-1 was there long before the headlines. Its newest relative, retatrutide, hits three hormone receptors (GLP-1, GIP and glucagon); in December 2026 it beat tirzepatide head to head, 25.7% v 20.3% average weight loss (TRIUMPH-5). Not yet approved anywhere.",
+   "d": "2026-12-09",
+   "src": "Triviosis #53"
+  },
+  {
+   "q": "Rotavirus lab reports in England are running about 36% above the five-season average this winter. UK babies are given the rotavirus vaccine?",
+   "a": "As drops by mouth",
+   "w": [
+    "As a nasal spray",
+    "As a thigh injection",
+    "As a skin patch"
+   ],
+   "e": "Two doses, at 8 and 12 weeks. After the vaccine arrived in July 2013, infant infections fell 77% in the first season (UKHSA, December 2026).",
+   "d": "2026-12-15",
+   "src": "Triviosis #59"
+  },
+  {
+   "q": "Insulin is usually injected, not swallowed, because?",
+   "a": "Stomach acid and enzymes digest it",
+   "w": [
+    "It tastes too unpleasant to swallow",
+    "The tablet would be too large to swallow",
+    "It is mildly radioactive and unsafe to eat"
+   ],
+   "e": "It’s a protein.",
+   "d": "2027-01-11",
+   "src": "Triviosis #86"
+  },
+  {
+   "q": "Puss in Boots is a cat. Cats can’t taste?",
+   "a": "Sweet things",
+   "w": [
+    "Salt",
+    "Sour",
+    "Bitter"
+   ],
+   "e": "They lack a working sweet-taste gene.",
+   "d": "2027-01-12",
+   "src": "Triviosis #87"
+  },
+  {
+   "q": "Swallowed gum stays in your gut for seven years?",
+   "a": "Myth",
+   "w": [
+    "Fact",
+    "Only for two years",
+    "Only in children"
+   ],
+   "e": "It passes through like other indigestible things.",
+   "d": "2027-01-15",
+   "src": "Triviosis #90"
+  },
+  {
+   "q": "Gut transit time (mouth to bottom) is usually about…",
+   "a": "1 to 3 days",
+   "w": [
+    "1 to 3 weeks",
+    "12 minutes",
+    "1 to 3 hours"
+   ],
+   "e": "Most of that time is spent in the colon.",
+   "d": "2026-01-01",
+   "src": "Bowel Physiology Quiz",
+   "href": "/physiology-quiz/bowel/"
+  },
+  {
+   "q": "How many teeth does a typical adult have?",
+   "a": "Thirty-two",
+   "w": [
+    "Twenty-four",
+    "Twenty-eight",
+    "Thirty-six"
+   ],
+   "e": "Including the wisdom teeth, which many people never grow or have removed.",
+   "lv": 1
+  },
+  {
+   "q": "How many teeth are in a full set of baby teeth?",
+   "a": "Twenty",
+   "w": [
+    "Sixteen",
+    "Twenty-four",
+    "Thirty-two"
+   ],
+   "e": "They start appearing around six months and are usually all through by three years.",
+   "lv": 1
+  },
+  {
+   "q": "The hardest substance in the human body is?",
+   "a": "Tooth enamel",
+   "w": [
+    "Bone cortex",
+    "Tendon fibre",
+    "Nail keratin"
+   ],
+   "e": "Harder than bone, but with no living cells, so it cannot repair itself once lost.",
+   "lv": 1
+  },
+  {
+   "q": "Which enzyme in saliva begins digesting starch?",
+   "a": "Amylase",
+   "w": [
+    "Pepsin",
+    "Lipase",
+    "Trypsin"
+   ],
+   "e": "Which is why bread starts tasting sweet if you hold it in your mouth.",
+   "lv": 1
+  },
+  {
+   "q": "Roughly how much saliva does an adult make each day?",
+   "a": "About a litre",
+   "w": [
+    "About a teaspoon",
+    "About 100 mL",
+    "About five litres"
+   ],
+   "e": "Production drops during sleep, which is one reason morning breath exists.",
+   "lv": 1
+  },
+  {
+   "q": "The roof of the mouth is divided into a hard palate and a?",
+   "a": "Soft palate",
+   "w": [
+    "Firm palate",
+    "Middle palate",
+    "Lower palate"
+   ],
+   "e": "The soft palate lifts during swallowing to close off the nose.",
+   "lv": 1
+  },
+  {
+   "q": "Which part of the tongue has no taste buds?",
+   "a": "The centre of the top",
+   "w": [
+    "The very tip in front",
+    "The sides along the edge",
+    "The back near the throat"
+   ],
+   "e": "The famous tongue taste map is wrong: all areas with buds detect all tastes.",
+   "lv": 1
+  },
+  {
+   "q": "The fifth basic taste, alongside sweet, salty, sour and bitter, is?",
+   "a": "Umami",
+   "w": [
+    "Spicy",
+    "Metallic",
+    "Fatty"
+   ],
+   "e": "Savoury, from glutamate. Chilli heat is a pain sensation, not a taste.",
+   "lv": 1
+  },
+  {
+   "q": "Chilli feels hot because capsaicin triggers?",
+   "a": "Heat and pain receptors",
+   "w": [
+    "Sweet taste receptors only",
+    "Cold and touch receptors",
+    "Smell receptors in the nose"
+   ],
+   "e": "It binds TRPV1, the same receptor that responds to actual heat, so the brain reads burning.",
+   "lv": 1
+  },
+  {
+   "q": "The mouth is the start of which body system?",
+   "a": "Digestive",
+   "w": [
+    "Respiratory",
+    "Circulatory",
+    "Urinary"
+   ],
+   "e": "Though it is shared with the airway, which is why swallowing and breathing must be carefully coordinated.",
+   "lv": 1
+  },
+  {
+   "q": "Tooth decay is caused mainly by?",
+   "a": "Acid from mouth bacteria",
+   "w": [
+    "Sugar touching enamel",
+    "Hard foods wearing it",
+    "Cold drinks cracking it"
+   ],
+   "e": "Bacteria ferment sugar and produce acid. Frequency of sugar matters more than the amount.",
+   "lv": 2
+  },
+  {
+   "q": "Fluoride protects teeth mainly by?",
+   "a": "Making enamel acid-resistant",
+   "w": [
+    "Killing all mouth bacteria",
+    "Sealing the tooth surface",
+    "Neutralising stomach acid"
+   ],
+   "e": "It forms fluorapatite, which dissolves at a lower pH than normal enamel.",
+   "lv": 2
+  },
+  {
+   "q": "Which gland produces most saliva at rest?",
+   "a": "Submandibular",
+   "w": [
+    "Parotid",
+    "Sublingual",
+    "Lacrimal"
+   ],
+   "e": "The parotid takes over during a meal, producing a thinner, more watery saliva.",
+   "lv": 2
+  },
+  {
+   "q": "Swallowing is triggered once food reaches the?",
+   "a": "Pharynx",
+   "w": [
+    "Lips",
+    "Front teeth",
+    "Oesophagus"
+   ],
+   "e": "From then on it is involuntary: the airway closes, the larynx rises, and the bolus is driven down.",
+   "lv": 2
+  },
+  {
+   "q": "Dry mouth increases the risk of?",
+   "a": "Tooth decay",
+   "w": [
+    "Tooth staining",
+    "Gum recession alone",
+    "Jaw joint pain"
+   ],
+   "e": "Saliva buffers acid and washes away debris. Many common medicines reduce it.",
+   "lv": 2
+  },
+  {
+   "q": "Gingivitis differs from periodontitis in that gingivitis?",
+   "a": "Does not destroy bone",
+   "w": [
+    "Affects only young children",
+    "Is always painful to touch",
+    "Cannot be reversed at all"
+   ],
+   "e": "Gingivitis is reversible with good cleaning. Once bone is lost in periodontitis, it does not come back.",
+   "lv": 2
+  },
+  {
+   "q": "Bad breath most often originates from?",
+   "a": "The back of the tongue",
+   "w": [
+    "The contents of the stomach",
+    "The lungs and lower airway",
+    "The sinuses behind the nose"
+   ],
+   "e": "Bacteria on the tongue coating produce sulphur compounds. Only a small minority of cases come from elsewhere.",
+   "lv": 2
+  },
+  {
+   "q": "Oral thrush is caused by?",
+   "a": "A yeast",
+   "w": [
+    "A bacterium",
+    "A virus",
+    "A parasite"
+   ],
+   "e": "Candida. Common after inhaled steroids, which is why rinsing the mouth after a puffer matters.",
+   "lv": 2
+  },
+  {
+   "q": "Aphthous ulcers are commonly linked to?",
+   "a": "Iron, B12 or folate lack",
+   "w": [
+    "Taking too much vitamin C",
+    "Excess fluoride in the water",
+    "A high calcium intake"
+   ],
+   "e": "Worth checking if they are frequent, alongside coeliac disease and inflammatory bowel disease.",
+   "lv": 2
+  },
+  {
+   "q": "A geographic tongue is?",
+   "a": "A harmless map-like pattern",
+   "w": [
+    "An early sign of cancer",
+    "A fungal infection",
+    "A vitamin D deficiency"
+   ],
+   "e": "Smooth red patches with pale borders that move about. It needs reassurance, not treatment.",
+   "lv": 2
+  },
+  {
+   "q": "Which deficiency classically causes bleeding, spongy gums?",
+   "a": "Vitamin C",
+   "w": [
+    "Vitamin A",
+    "Vitamin K",
+    "Vitamin E"
+   ],
+   "e": "Scurvy. Collagen cannot be made properly, so the gums and blood vessels fail.",
+   "lv": 3
+  },
+  {
+   "q": "Angular cheilitis, cracking at the corners of the mouth, often indicates?",
+   "a": "Iron or B vitamin lack",
+   "w": [
+    "Too much vitamin A intake",
+    "Too much sugar in the diet",
+    "Dehydration on its own"
+   ],
+   "e": "Often with candida or staph on top. Ill-fitting dentures and dribbling contribute.",
+   "lv": 3
+  },
+  {
+   "q": "Which drug class classically causes gum overgrowth?",
+   "a": "Phenytoin and ciclosporin",
+   "w": [
+    "Penicillins and macrolides",
+    "Statins and fibrates",
+    "Inhaled corticosteroids"
+   ],
+   "e": "Calcium channel blockers do it too. Good oral hygiene reduces but does not prevent it.",
+   "lv": 3
+  },
+  {
+   "q": "A white patch in the mouth that cannot be rubbed off is?",
+   "a": "Leukoplakia",
+   "w": [
+    "Oral thrush",
+    "Lichen planus",
+    "A geographic tongue"
+   ],
+   "e": "Potentially premalignant and needs review. Thrush, by contrast, wipes away leaving a red base.",
+   "lv": 3
+  },
+  {
+   "q": "The commonest site for oral cancer is?",
+   "a": "The side of the tongue",
+   "w": [
+    "The hard palate",
+    "The upper lip",
+    "The gum behind the teeth"
+   ],
+   "e": "Along with the floor of the mouth. Any ulcer lasting over three weeks needs assessment.",
+   "lv": 3
+  },
+  {
+   "q": "Which virus is increasingly linked to oropharyngeal cancer?",
+   "a": "HPV",
+   "w": [
+    "Epstein-Barr virus",
+    "Herpes simplex virus",
+    "Hepatitis C virus"
+   ],
+   "e": "HPV-related cancers behave differently and affect younger, often non-smoking patients.",
+   "lv": 3
+  },
+  {
+   "q": "Burning mouth syndrome is best described as?",
+   "a": "Pain with a normal exam",
+   "w": [
+    "An obvious fungal infection inside",
+    "A clear-cut injury to a nerve",
+    "An allergic reaction to contact"
+   ],
+   "e": "A real and often debilitating neuropathic pain. It deserves proper assessment, not dismissal.",
+   "lv": 3
+  },
+  {
+   "q": "Sjogren's syndrome affects the mouth by?",
+   "a": "Damaging salivary glands",
+   "w": [
+    "Thinning the tooth enamel",
+    "Swelling the whole tongue",
+    "Narrowing the upper throat"
+   ],
+   "e": "Autoimmune, with dry eyes too. The rampant decay that follows is often the first thing noticed.",
+   "lv": 3
+  },
+  {
+   "q": "Trismus plus a deviated uvula suggests?",
+   "a": "A peritonsillar abscess",
+   "w": [
+    "Straightforward tonsillitis",
+    "Oral candida infection",
+    "A simple dental cavity"
+   ],
+   "e": "Quinsy. It needs drainage, and the voice often sounds as though the mouth is full.",
+   "lv": 3
+  },
+  {
+   "q": "Koplik spots, seen inside the cheek, are an early sign of?",
+   "a": "Measles",
+   "w": [
+    "Scarlet fever",
+    "Mumps",
+    "Rubella"
+   ],
+   "e": "Tiny white spots on a red base, appearing a day or two before the rash.",
+   "lv": 4
+  },
+  {
+   "q": "A strawberry tongue is classically seen in?",
+   "a": "Scarlet fever and Kawasaki",
+   "w": [
+    "Measles and also mumps",
+    "Glandular fever in teens",
+    "Hand, foot and mouth disease"
+   ],
+   "e": "A red, swollen tongue with prominent papillae. In a febrile child it should prompt careful thought.",
+   "lv": 4
+  },
+  {
+   "q": "Which salivary gland most often develops tumours, usually benign?",
+   "a": "Parotid",
+   "w": [
+    "Submandibular",
+    "Sublingual",
+    "Minor palatal"
+   ],
+   "e": "The smaller the gland, the more likely a tumour in it is malignant.",
+   "lv": 4
+  },
+  {
+   "q": "Dental erosion on the inner surfaces of upper front teeth suggests?",
+   "a": "Acid reaching the mouth",
+   "w": [
+    "Brushing the teeth too hard",
+    "Grinding them during sleep",
+    "Too little fluoride exposure"
+   ],
+   "e": "Reflux is the common cause. If the pattern raises other concerns, ask gently and openly.",
+   "lv": 4
+  },
+  {
+   "q": "Oral lichen planus carries a small risk of?",
+   "a": "Malignant change",
+   "w": [
+    "Spreading to the gut",
+    "Becoming infectious",
+    "Causing tooth loss"
+   ],
+   "e": "Around one per cent. The erosive form warrants regular review.",
+   "lv": 4
+  },
+  {
+   "q": "Which nerve carries general sensation from the front of the tongue?",
+   "a": "The lingual nerve",
+   "w": [
+    "The facial nerve",
+    "The vagus nerve",
+    "The hypoglossal nerve"
+   ],
+   "e": "Touch travels with the trigeminal's lingual branch; taste hitches a ride with the facial nerve.",
+   "lv": 4
+  },
+  {
+   "q": "Ranula is a swelling in the floor of the mouth arising from the?",
+   "a": "Sublingual gland",
+   "w": [
+    "Parotid gland",
+    "Submandibular gland",
+    "Palatine tonsil"
+   ],
+   "e": "A mucus retention cyst, named for its resemblance to a frog's belly.",
+   "lv": 4
+  },
+  {
+   "q": "Nikolsky's sign in the mouth suggests?",
+   "a": "Pemphigus",
+   "w": [
+    "Lichen planus",
+    "Candidiasis",
+    "Leukoplakia"
+   ],
+   "e": "Gentle rubbing shears the mucosa. Oral lesions often come months before the skin blisters.",
+   "lv": 4
+  },
+  {
+   "q": "Why can a dental infection threaten the airway?",
+   "a": "It spreads under the tongue",
+   "w": [
+    "It swells both the tonsils",
+    "It blocks the nose completely",
+    "It paralyses the throat muscles"
+   ],
+   "e": "Lower molar roots sit below the mylohyoid, so pus tracks into the submandibular space and lifts the tongue.",
+   "lv": 4
+  }
+ ]
+}
