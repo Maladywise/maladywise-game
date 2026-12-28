@@ -437,6 +437,138 @@
    ],
    "e": "Geniculate ganglion reactivation: facial palsy with a painful vesicular rash in the ear, and a worse outlook than Bell's palsy.",
    "lv": 4
+  },
+  {
+   "q": "Which cranial nerve carries hearing?",
+   "a": "Vestibulocochlear",
+   "w": [
+    "Facial nerve",
+    "Trigeminal nerve",
+    "Glossopharyngeal"
+   ],
+   "e": "The eighth, with a cochlear division for hearing and a vestibular division for balance.",
+   "lv": 1
+  },
+  {
+   "q": "The optic nerves partly cross over at the?",
+   "a": "Optic chiasm",
+   "w": [
+    "Optic radiation",
+    "Lateral geniculate",
+    "Superior colliculus"
+   ],
+   "e": "Only the nasal fibres cross, which is what makes visual field defects so useful for localising a lesion.",
+   "lv": 1
+  },
+  {
+   "q": "Which cranial nerve closes the eye?",
+   "a": "Facial",
+   "w": [
+    "Oculomotor",
+    "Trigeminal",
+    "Abducens"
+   ],
+   "e": "The oculomotor nerve opens the lid; the facial nerve shuts it. Bell's palsy therefore risks the cornea drying out.",
+   "lv": 2
+  },
+  {
+   "q": "Which cranial nerve supplies the parasympathetic fibres to the pupil?",
+   "a": "Oculomotor",
+   "w": [
+    "Optic",
+    "Facial",
+    "Trigeminal"
+   ],
+   "e": "Constriction travels with the third nerve. Sympathetic dilation takes an entirely different route through the neck.",
+   "lv": 2
+  },
+  {
+   "q": "Nystagmus on looking to one side most often points to the?",
+   "a": "Vestibular system",
+   "w": [
+    "Optic nerve",
+    "Facial nerve",
+    "Olfactory bulb"
+   ],
+   "e": "Either the inner ear or its central connections in the brainstem and cerebellum.",
+   "lv": 2
+  },
+  {
+   "q": "Which cranial nerve carries baroreceptor signals from the carotid sinus?",
+   "a": "Glossopharyngeal",
+   "w": [
+    "Vagus nerve",
+    "Accessory nerve",
+    "Trigeminal nerve"
+   ],
+   "e": "Which is why pressing on a hypersensitive carotid sinus can drop the heart rate sharply.",
+   "lv": 3
+  },
+  {
+   "q": "A patient cannot smell but insists food tastes fine. The likely explanation is?",
+   "a": "They mean texture",
+   "w": [
+    "Taste nerves regrow",
+    "Smell is unrelated",
+    "The tongue compensates"
+   ],
+   "e": "Most of what we call flavour is smell. People who lose it often describe food as texture and little else.",
+   "lv": 3
+  },
+  {
+   "q": "Which cranial nerve is tested by the caloric reflex?",
+   "a": "Vestibulocochlear",
+   "w": [
+    "Facial nerve",
+    "Trigeminal nerve",
+    "Oculomotor nerve"
+   ],
+   "e": "Warm or cold water in the ear canal drives the vestibulo-ocular reflex. Absent responses in a comatose patient are an ominous brainstem sign.",
+   "lv": 3
+  },
+  {
+   "q": "Trigeminal neuralgia pain most often involves which divisions?",
+   "a": "Maxillary and mandibular",
+   "w": [
+    "Ophthalmic alone",
+    "Ophthalmic and maxillary",
+    "All three equally"
+   ],
+   "e": "V2 and V3 together account for the large majority. Isolated V1 is uncommon and should prompt a closer look.",
+   "lv": 3
+  },
+  {
+   "q": "An absent jaw jerk with a brisk everything else suggests a lesion?",
+   "a": "Below the pons",
+   "w": [
+    "Above the midbrain",
+    "In the cerebellum",
+    "In the spinal cord"
+   ],
+   "e": "The jaw jerk is the highest reflex arc, through the fifth nerve and pons, so it separates a high lesion from a lower one.",
+   "lv": 4
+  },
+  {
+   "q": "Bilateral facial palsy should raise the possibility of?",
+   "a": "Lyme or sarcoidosis",
+   "w": [
+    "Bell's palsy alone",
+    "Simple otitis media",
+    "Migraine with aura"
+   ],
+   "e": "Two sides at once is rarely idiopathic. Also consider Guillain-Barre and HIV seroconversion.",
+   "lv": 4
+  },
+  {
+   "q": "Internuclear ophthalmoplegia is caused by a lesion of the?",
+   "a": "Medial longitudinal fasciculus",
+   "w": [
+    "Dorsal longitudinal fasciculus",
+    "Superior cerebellar peduncle",
+    "Paramedian pontine formation"
+   ],
+   "e": "The bundle linking the sixth nerve nucleus to the opposite third: the adducting eye lags while the other nystagmuses. In a young adult, think multiple sclerosis.",
+   "lv": 4
   }
  ]
 }
