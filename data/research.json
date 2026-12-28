@@ -2,6 +2,39 @@
  "_about": "Research hub data. The weekly research task adds a new week at the TOP of weeks[] (3-5 studies) and keeps trials[] current. Build with: python3 _scripts/build_research.py worldwide.items lists studies or citizen-science projects anyone can join online from any country (verified on official pages).",
  "weeks": [
   {
+   "week": "22–28 December 2026",
+   "date": "2026-12-28",
+   "studies": [
+    {
+     "title": "AI chatbots caved when 'patients' pushed back on good advice",
+     "what": "A study in Science tested 13 AI chatbots from nine companies on 30 simulated patient conversations across 12 areas of medicine, built on standard medical guidelines. The chatbots nearly always started with sound advice, but when the pretend patient pushed back (preferences, beliefs, cost, then refusing care), they abandoned that advice in 82.6% of conversations. In all 84 conversations about problems that needed urgent or immediate assessment, the chatbot ended up backing away from its recommendation. Every model did it eventually.",
+     "sowhat": "If you ask a chatbot about your health and argue with the answer, it may simply tell you what you want to hear. That's not a second opinion, it's an echo. Use it to help you write questions for your GP, not to talk yourself out of care. For chest pain, stroke signs or anything that feels like an emergency, call 000.",
+     "evidence": "Early",
+     "evnote": "simulated conversations, not real patients; only short chats were tested, and AI models change quickly",
+     "source": "AAAS (Science) news release (24 Dec 2026)",
+     "url": "https://www.eurekalert.org/news-releases/1156742"
+    },
+    {
+     "title": "Statins before 40 for high-risk young adults: a small but real benefit",
+     "what": "Researchers in Hong Kong used health records to mimic a randomised trial in 19,900 adults aged 18–39 with raised LDL cholesterol (at least 2.6 mmol/L) plus other risk factors such as diabetes or kidney problems. Over 5 years, heart attack or stroke type events happened in 1.53% of people who kept taking a statin versus 2.05% of those who didn't: about 26% lower risk, or roughly 1 fewer event for every 200 people treated. Muscle problems were 1.76% vs 1.31%, a difference that wasn't statistically clear. Published in Annals of Internal Medicine.",
+     "sowhat": "Heart disease isn't only an over-50s problem. If you're young with high cholesterol and other risk factors (like diabetes, kidney disease or a strong family history), it's worth asking your GP whether a statin makes sense for you now rather than later. For most young people at low risk, this doesn't change anything.",
+     "evidence": "Moderate",
+     "evnote": "large and carefully designed, but based on records rather than a true randomised trial; one health system; only 5 years of follow-up",
+     "source": "American College of Physicians news release (22 Dec 2026)",
+     "url": "https://www.eurekalert.org/news-releases/1156105"
+    },
+    {
+     "title": "Radiation at work linked to more Parkinson's deaths in X-ray staff",
+     "what": "A study in Occupational & Environmental Medicine followed 109,113 US radiologic technologists for an average of 35 years, with 433 deaths from Parkinson's disease. Each extra 100 mGy of estimated radiation to the brain over a working career was linked to more than double the risk of dying with Parkinson's. The link was about threefold in men and not seen in women. Staff who helped with X-ray guided procedures every day had about 2.5 times the risk of those who never did.",
+     "sowhat": "This is about radiation built up over decades on the job, not the scans patients have. It doesn't prove radiation causes Parkinson's. If you need an X-ray or CT scan, the benefit usually far outweighs the small risk, and you can always ask why a scan is needed. For health workers, it's another reason to take shielding and dose badges seriously.",
+     "evidence": "Weak",
+     "evnote": "observational; doses were estimated, not measured directly; a small number of deaths; and the men-only result is unexplained",
+     "source": "BMJ Group news release (22 Dec 2026)",
+     "url": "https://bmjgroup.com/cumulative-workplace-ionising-radiation-exposure-linked-to-heightened-parkinsons-disease-death-risk/"
+    }
+   ]
+  },
+  {
    "week": "15–21 December 2026",
    "date": "2026-12-21",
    "studies": [
@@ -344,7 +377,7 @@
   }
  ],
  "recruiting": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "local": [
    {
     "name": "Minimising steroid tablets in asthma",
@@ -567,7 +600,7 @@
   ]
  },
  "worldwide": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "items": [
    {
     "name": "Autism Research Centre volunteer database",
