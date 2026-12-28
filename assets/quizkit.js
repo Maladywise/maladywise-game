@@ -14,6 +14,48 @@
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+
+  // 28 Dec 2026 (owner): "a traffic light system for quizzes, ie allow to go to next topic".
+  // The games get a green Next / amber More / red Skip bar under the answer; quizzes had nothing
+  // but a Try again button, so a finished quiz was a dead end. Same three buttons, same colours,
+  // built from data/quiz-list.json so every quiz gets one without touching 79 pages. The next
+  // topic is the one after this in the list, skip is the one after that, and both wrap round.
+  var QLIST = null;
+  function quizList() {
+    if (QLIST) return Promise.resolve(QLIST);
+    return fetch("/data/quiz-list.json").then(function (r) { return r.json(); }).then(function (j) {
+      QLIST = Array.isArray(j) ? j : []; return QLIST;
+    }).catch(function () { QLIST = []; return QLIST; });
+  }
+  function hereIs(list) {
+    var here = location.pathname.replace(/\/+$/, "/") || "/";
+    for (var i = 0; i < list.length; i++) if (list[i][0] === here) return i;
+    return -1;
+  }
+  function trafficBar(box, pool, served) {
+    quizList().then(function (list) {
+      if (!list.length || box.querySelector(".qk-lights")) return;
+      var i = hereIs(list);
+      var nxt = list.length > 1 ? list[(i + 1 + list.length) % list.length] : null;
+      var skp = list.length > 2 ? list[(i + 2 + list.length) % list.length] : null;
+      if (i < 0) { nxt = list[0]; skp = list[1] || null; }
+      var more = pool > served;
+      var h2 = '<div class="qk-lights">';
+      if (nxt) h2 += '<a class="qkl go" href="' + nxt[0] + '"><b>Next: ' + esc(nxt[1]) + "</b><small>another topic</small></a>";
+      h2 += '<button type="button" class="qkl mid"' + (more ? "" : " disabled") + '><b>More of this</b><small>' +
+        (more ? "another " + served + " questions" : "no more written yet") + "</small></button>";
+      if (skp) h2 += '<a class="qkl skip" href="' + skp[0] + '"><b>Skip to</b><small>' + esc(skp[1]) + "</small></a>";
+      h2 += "</div>";
+      // Sit the lights directly under the score buttons. Pages that already carry a long
+      // "Try another quiz" list keep it below as the full index; the lights are the quick way on.
+      var mr = box.querySelector(".qk-mr");
+      if (mr) mr.insertAdjacentHTML("beforebegin", h2);
+      else box.insertAdjacentHTML("beforeend", h2);
+      var mid = box.querySelector(".qkl.mid");
+      if (mid && more) mid.onclick = function () { location.hash = ""; location.reload(); };
+    });
+  }
+
   function h(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   var YES = ["Correct.", "Spot on.", "Nailed it.", "Textbook.", "Yes. Smug is allowed.", "Right first time.", "Correct. The examiners nod."];
   var NO = ["Not quite.", "Close, but no.", "Nope. Happens to the best of us.", "Not this time.", "Wrong, but now you know.", "Not quite. Rematch later."];
@@ -124,6 +166,7 @@
       };
       box.querySelector(".again").onclick = function () { location.hash = sec.id || ""; location.reload(); };
       box.querySelector(".rv").onclick = function () { sec.classList.add("rev"); this.hidden = true; };
+      trafficBar(box, pool, qs.length);
       // 13 Dec 2026 (owner): block:"start" put the score under the sticky site header, so the panel
       // opened half cut off. Scroll by hand, allowing for whatever is pinned to the top.
       scrollTo_(box);
