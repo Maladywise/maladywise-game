@@ -88,12 +88,6 @@
 @media (prefers-reduced-motion:reduce){#lb-game{--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 {--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 #lb-game .timer i{transition:none}}
-#lb-game .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}
-#lb-game .lb-vote b{display:block;font-size:16px}
-#lb-game .lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}
-#lb-game .lb-vote div{display:flex;gap:8px;justify-content:center}
-#lb-game .lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}
-#lb-game .lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}
 .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}.mg-intro .mg-tag{display:block;background:none;border:0;padding:0;margin:0 auto 12px;text-align:center;font:700 15px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92}.mg-warn{margin:14px auto 0;max-width:520px;border:2px solid var(--mg-hi,#FFE08A);border-radius:16px;padding:14px 16px;text-align:left;background:rgba(0,0,0,.18)}.mg-warn > b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}.mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}.mg-warn details{margin-top:6px}.mg-warn summary{cursor:pointer;font:700 13px Poppins,system-ui,sans-serif;color:var(--mg-hi,#FFE08A)}.mg-warn details[open] summary{margin-bottom:8px}</style>
 <script defer src="/assets/games.js?v=192"></script>
 <script defer src="/assets/shell.js?v=552"></script>
@@ -101,30 +95,26 @@
 </head>
 <body>
 <main class="wrap mg-page">
-  <section class="mg-intro" id="lb-intro">
-    <img class="mg-masc" src="/assets/mascots/bunkemia.svg" alt="Ivo the sceptical owl, who wants to see the evidence" width="104" height="104">
-    <p class="mg-kick">🧪 Labs beta · Myth or medicine?</p>
-    <h1>Bunkemia</h1>
-    <p class="mg-lede">Five clinical claims. Ten seconds each. True or bunk? Every answer shows the trial evidence.</p>
-    <button class="big" type="button" id="lb-play">Start</button>
-    <p class="mg-small"><i>Ivo trusts randomised trials, not vibes.</i></p>
-  </section>
-  <section class="lb-game" id="lb-game" hidden>
+  <section class="splash" id="splash"><h1>Bunkemia</h1></section>
+  <section id="game" hidden>
+  <section class="lb-game" id="lb-game">
 <div id="app"></div>
 <p class="how"><b>How to play:</b> tap <b>True</b> or <b>False</b> before the bar runs out. Each answer shows the evidence and a source. Each round has a historical claim, an interaction or herbal claim, a viral claim, a piece of clinical dogma and a wildcard. Education only, not clinical guidance for an individual patient.</p>
 </div>
   </section>
-  <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span><div><button type="button" data-v="up" aria-label="Thumbs up">👍 Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">👎 Not for me</button></div></section>
+  <!-- Past days. The shell reads this panel as the page loads to decide where its Next bar goes. -->
+  <details class="archive" id="bk-archive"><summary>Past days</summary><div class="alist" id="bk-alist"></div></details>
+  </section>
   <p class="mg-foot"><a href="/">&larr; Back to the puzzles</a> · <a href="/contact/">Send feedback</a></p>
-  <footer class="site"><p class="ft-base"><span class="ft-note">A Labs beta teaching game. Education only, not advice for an individual patient.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>
+  <footer class="site"><p class="ft-base"><span class="ft-note">A teaching game. Education only, not advice for an individual patient.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>
 </main>
-<script defer src="/assets/boot.js?v=1" data-mw="page"></script>
+<script defer src="/assets/boot.js?v=1" data-mw="game" data-g="bunkemia"></script>
 <script>
-document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();};/* 25 Dec 2026 (owner): no scroll on Play. The game replaces the intro in place, and scrolling put the claim under the sticky bar. */
-(function(){var k="mw-labvote-bunkemia",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
+/* 25 Dec 2026 (owner): no scroll on Play. The game replaces the intro in place, and scrolling put the claim under the sticky bar. */
 
-document.getElementById("lb-play").onclick=function(){document.getElementById("lb-intro").hidden=true;var g=document.getElementById("lb-game");g.hidden=false;if(window.LB_start)LB_start();};
-(function(){var k="mw-labvote-bunkemia",box=document.getElementById("lb-vote");if(!box)return;var v=null;try{v=localStorage.getItem(k)}catch(e){}function show(){box.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===v)});if(v)box.querySelector("span").textContent="Thanks. Vote counted.";}box.querySelectorAll("button").forEach(function(b){b.onclick=function(){v=b.getAttribute("data-v");try{localStorage.setItem(k,v)}catch(e){}if(window.MW_track)MW_track("labs-vote/"+k.slice(11)+"/"+v,"Labs vote "+k.slice(11)+" "+v);show();}});show();})();
+
+
+
 
 (function(){
 // [kind, claim, true?, verdict line, explanation, source label, url]
@@ -186,12 +176,12 @@ function ask(){
 }
 function answer(a){
  clearInterval(timer);var c=S.c,ok=a===c[2];S.res=ok;
- recordDay(ok);
+ recordDay(ok);fillArchive();setTimeout(settle,60);
  document.getElementById("bt").disabled=document.getElementById("bf").disabled=true;
  // 9 Dec 2026 (owner): the verdict used to end on a "See result" button that only opened a second screen with the same
  // outcome on it. The fact, the share and what to play next are all on the verdict now, so answering ends the turn.
  var facts=F[S.g]||[],fact=facts[S.ix%facts.length]||"";
- document.getElementById("v").innerHTML='<div class="verdict '+(c[2]?"t":"f")+'"><div class="you'+(ok?"":" no")+'">'+(a===null?"\u23f1\ufe0f Too slow":ok?"\u2705 You got it!":"\u274c Not this time")+'</div><b>'+esc(c[3])+'</b><p>'+esc(c[4])+'</p><a href="'+c[6]+'" target="_blank" rel="noopener">Source: '+esc(c[5])+'</a></div>'+
+ document.getElementById("v").innerHTML='<div id="bk-result" class="result verdict '+(c[2]?"t":"f")+'"><div class="you'+(ok?"":" no")+'">'+(a===null?"\u23f1\ufe0f Too slow":ok?"\u2705 You got it!":"\u274c Not this time")+'</div><b>'+esc(c[3])+'</b><p>'+esc(c[4])+'</p><a href="'+c[6]+'" target="_blank" rel="noopener">Source: '+esc(c[5])+'</a></div>'+
   (fact?'<div class="bk-dyk"><h3>Did you know?</h3><p>'+esc(fact)+'</p></div>':'')+
   '<div class="bk-acts"><button class="go" id="nr">Another claim</button><button class="go bk-2" id="pz">Past claims</button><button class="go bk-2" id="sh">Share</button></div><div id="past"></div>';
  var nr=document.getElementById("nr");nr.focus();
@@ -234,6 +224,36 @@ function recordDay(ok){try{
 }catch(e){}}
 window.MW_LABPAST=pastList; // the shared Labs panel’s "More Bunkemia" opens the same list
 window.LB_start=function(){if(!S)start(todayIdx(),false)};
+/* 28 Dec 2026 (owner): Bunkemia uses the standard splash and #game sections now, like the rest of
+   the daily run, so the shell shows and hides them and calls MW_onPlay when Play is pressed. */
+window.MW_onPlay=function(){if(window.LB_start)LB_start()};
+/* Past days: the previous 14 claims. A past claim is played as an extra, so it never moves the
+   streak - only the day's own claim counts. */
+function fillArchive(){
+  var l=document.getElementById("bk-alist");if(!l)return;
+  var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),h="";
+  var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  for(var k=0;k<=13;k++){
+    var ix=((n-k)%FLAT.length+FLAT.length)%FLAT.length,dt=new Date((n-k)*864e5);
+    var lab=dt.getUTCDate()+" "+M[dt.getUTCMonth()];
+    var key="bnk-day-"+dt.toISOString().slice(0,10),rec=null;
+    try{rec=JSON.parse(localStorage.getItem(key))}catch(e){}
+    h+='<button type="button" class="arow'+(k===0?" on":"")+'" data-d="'+dt.toISOString().slice(0,10)+'" data-i="'+ix+'">'+
+       "<span>"+(k===0?"Today":lab)+"</span><span class=\"badge"+(rec&&rec.done?" done":"")+"\">"+
+       (rec&&rec.done?(rec.win?"\u2713":"\u2715"):"\u2013")+"</span></button>";
+  }
+  l.innerHTML=h;
+  Array.prototype.forEach.call(l.querySelectorAll(".arow"),function(b){
+    b.onclick=function(){var i=+b.getAttribute("data-i");start(i,i!==todayIdx());settle()};
+  });
+}
+function settle(){
+  var c=document.getElementById("app");if(!c||!c.getBoundingClientRect)return;
+  var hb=document.querySelector("header.bar"),pad=(hb&&hb.getBoundingClientRect?hb.getBoundingClientRect().height:0)+8;
+  var y=c.getBoundingClientRect().top+(window.pageYOffset||window.scrollY||0)-pad;if(y<0)y=0;
+  try{window.scrollTo({top:y,behavior:"smooth"})}catch(e){window.scrollTo(0,y)}
+}
+fillArchive();
 })();
 
 </script>

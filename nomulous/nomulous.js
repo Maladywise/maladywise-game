@@ -37,7 +37,7 @@
   var KIND = { sign: "Sign", test: "Test", triad: "Triad", syndrome: "Syndrome" };
   function same(it) { return it[1] === "triad" || it[1] === "syndrome" ? ["triad", "syndrome"] : ["sign", "test"]; }
   function toTop() { // after Next, bring the new question (or result) back into view, below the sticky header
-    var el = $("nm-game"); if (!el) return;
+    var el = document.getElementById("game"); if (!el) return;
     var y = el.getBoundingClientRect().top + window.pageYOffset - 90;
     if (window.pageYOffset > y) window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
   }
@@ -130,11 +130,27 @@
     }
     if (first && window.MW_liveDone) window.MW_liveDone("nomulous"); // counts towards "popular today" on the home page (first finish of the day only)
     fillArchive();
+    // 28 Dec 2026 (owner): scroll the answer up under the header so the Next / More / Skip bar
+    // the shell puts beneath it is on screen, rather than a scroll below the fold.
+    setTimeout(settle, 60);
+  }
+
+  function settle() {
+    var card = document.getElementById("nm-result") || document.getElementById("nm-q");
+    if (!card || !card.getBoundingClientRect) return;
+    var hb = document.querySelector("header.bar");
+    var pad = (hb && hb.getBoundingClientRect ? hb.getBoundingClientRect().height : 0) + 8;
+    var y = card.getBoundingClientRect().top + (window.pageYOffset || window.scrollY || 0) - pad;
+    if (y < 0) y = 0;
+    try { window.scrollTo({ top: y, behavior: "smooth" }); }
+    catch (e) { window.scrollTo(0, y); }
   }
   function shareIt() { G.share("Nomulous " + DAY + " 🏛️ " + score + "/" + Q.length + "\n" + marks.join("") + "\nName the sign. maladywise.com/nomulous/"); }
-  function start() { idx = 0; score = 0; marks = []; LOG = []; r = G.rng("nomulous-" + DAY); $("nm-s").textContent = 0; $("nm-intro").hidden = true; $("nm-game").hidden = false; card(); }
+  // 28 Dec 2026 (owner): Nomulous uses the standard splash and #game sections now, like the rest
+  // of the daily run, so the shell shows and hides them and runs MW_onPlay when Play is pressed.
+  function start() { idx = 0; score = 0; marks = []; LOG = []; r = G.rng("nomulous-" + DAY); $("nm-s").textContent = 0; card(); }
+  window.MW_onPlay = start;
   var done = G.get(KEY, null);
-  if (done) { $("nm-play").textContent = "Play again"; $("nm-best").innerHTML = "Today: <b>" + done.score + "/" + Q.length + "</b> " + (done.marks || ""); }
-  $("nm-play").onclick = start;
+
   fillArchive();
 })();

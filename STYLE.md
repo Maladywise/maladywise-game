@@ -674,3 +674,17 @@ was. It isn't.
 - **Triagic is not.** It is a real-time shift: a randomised deck (`Math.random()` in `reset()`), a running score, a personal best in `mw-triagic-best`, no day key, no `?date=`, and it can be replayed end to end as often as you like. Putting that in the daily grid would let the streak be farmed and would break the one-puzzle-a-day contract the other games keep.
 - So it sits with Mergeon and Basil + Clover: in `EXTRA` and `ARCADE_T`, on the home page with an "Arcade" chip, reachable and promoted, but out of the streak and out of the "left today" count. Its finish marker stays `mw-tdone` via `MW_timedDone`.
 - Do NOT "finish the job" by giving it a `store` and a day key unless the game itself is rebuilt around a fixed daily deck.
+
+## What makes a page a daily game (28 Dec 2026, learned the hard way)
+
+A game only gets the shell's treatment - the splash, the "Or try another" strip and the Next / More / Skip bar under the answer - if ALL of these are true. Miss one and the game still plays, but silently loses the bar, the tile tick and the streak.
+
+1. **The boot script says it is a game.** `<script defer src="/assets/boot.js" data-mw="game" data-g="<id>"></script>`. With `data-mw="page"` the shell never looks the game up at all. This was the real reason Nomulous and Bunkemia had nothing.
+2. **A `#splash` section and a `#game` section.** Both are required. The splash is just `<section class="splash" id="splash"><h1>Name</h1></section>`; the shell fills in the mascot, tagline, Play button and help from the games.js entry.
+3. **A `details.archive` panel inside `#game`, present when the page loads.** The shell reads it once, on load, to decide where the bar goes. A panel built later by JS (after a fetch, say) is too late - this is what caught Quantosis.
+4. **Something the shell recognises as the answer.** It will not build the bar unless it finds a `.mw-sharerow`, a `-share` `<pre>` or a `.result`; only then does it use an id ending in `-result` to place the bar. Quantosis, Nomulous and Bunkemia each carry both a `result` class and a `<pfx>-result` id on their answer block.
+5. **The game writes `{done:true, win:bool}`** to `<store.day><Sydney date>` and keeps `<store.stats>`. The shell watches for that write. Only the live Sydney day may move the stats: guard `?date=` replays, Play again and "Another claim".
+
+The game's own Play handler goes; `window.MW_onPlay` is what the shell calls.
+
+Arcade games (Mergeon, Triagic) are the opposite: `data-mw="page"`, no splash, no banner of any kind.

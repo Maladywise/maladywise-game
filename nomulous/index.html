@@ -41,23 +41,13 @@
 </head>
 <body>
 <main class="wrap mg-page">
-  <p class="mw-archived">🧪 <b>Labs.</b> Not part of the daily run, and it won’t touch your streak. Plays any time. <a href="/labs/">More Labs games ›</a> <a href="/">Today’s games ›</a></p>
-  <section class="mg-intro" id="nm-intro">
-    <img class="mg-masc" src="/assets/mascots/nomulous.svg" alt="Shelby the hermit crab, who lives in borrowed shells and borrowed names" width="104" height="104">
-    <p class="mg-kick">&#127963;&#65039; Name the sign</p>
-    <h1>Nomulous</h1>
-    <p class="mg-lede">Medicine loves naming things after people. One a day: name the sign, test, triad or syndrome, or say what it points to. Every answer comes with the story behind the name.</p>
-    <button class="big" type="button" id="nm-play">Start</button>
-    <p class="mg-best" id="nm-best"></p>
-    <p class="mg-small"><i>Murphy, McBurney, Charcot. Mostly men, with a few overdue exceptions.</i> <a href="/signs/" style="color:inherit">Revise the signs</a></p>
-  </section>
-  <section class="mg-game" id="nm-game" hidden>
+  <section class="splash" id="splash"><h1>Nomulous</h1></section>
+  <section id="game" hidden>
     <div class="mg-hud"><span class="mg-grow"><small>Nomulous</small><b>Eponyms</b></span><span><small>Question</small><b id="nm-n">1/1</b></span><span><small>Named</small><b id="nm-s">0</b></span></div>
     <div class="mg-card" id="nm-q"></div>
+    <!-- Past days. The shell reads this panel as the page loads to decide where its Next bar goes. -->
+    <details class="archive" id="nm-archive"><summary>Past days</summary><div class="alist" id="nm-alist"></div></details>
   </section>
-  <!-- 28 Dec 2026 (owner): past days. The shell reads this panel as the page loads to decide where
-       to put its Next / More bar, so it is in the markup rather than built later in JS. -->
-  <details class="archive" id="nm-archive"><summary>Past days</summary><div class="alist" id="nm-alist"></div></details>
   <p class="mg-foot"><a href="/">&larr; Back to the puzzles</a></p>
 <!-- share-card -->
 <aside class="mw-sharecard" aria-label="Share this page"><p class="mw-sc-h">Share this page</p><img src="/assets/og/nomulous.png?v=57631157" width="1200" height="630" loading="lazy" decoding="async" alt="Share card: Nomulous – Name the medical eponym. Five a day, with the history"><p class="mw-sc-row"><button type="button" class="mw-sc-btn" data-mw-share>Share link</button></p></aside>
@@ -66,10 +56,10 @@
 <!-- static-nav --><nav class="static-nav" aria-label="Site sections"><a href="/medical-games/">Puzzles</a> <a href="/conditions/" class="sn-med">Conditions</a> <a href="/medicines/" class="sn-med">Medicines</a> <a href="/blood-tests/" class="sn-med">Blood tests</a> <a href="/exercises/" class="sn-med">Exercises</a> <a href="/tools/" class="sn-med">Tools</a> <a href="/quizzes/">Quizzes</a> <a href="/specialists/" class="sn-med">Specialists</a> <a href="/days/">Health days</a></nav><!-- /static-nav -->
 <p class="ft-base"><span class="ft-note">A teaching game. Signs are clues, not diagnoses on their own.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>
 </main>
-<script defer src="/assets/boot.js?v=1" data-mw="page"></script>
+<script defer src="/assets/boot.js?v=1" data-mw="game" data-g="nomulous"></script>
 <script defer src="/assets/mg.js?v=3"></script>
 <script defer src="signs.js?v=2"></script>
 <script defer src="facts.js?v=1"></script>
-<script defer src="nomulous.js?v=15"></script>
+<script defer src="nomulous.js?v=17"></script>
 </body>
 </html>
