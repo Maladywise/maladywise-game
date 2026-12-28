@@ -357,7 +357,11 @@
     var share = a ? ANAME + " #" + SP.A.number + (SP.A.date < REAL ? " (archive)" : "") + " 🔎 " + sc + "/" + n + "\n" + grid.slice(0, 10) + "\n" + grid.slice(10) + "\n⏱ " + mmss(secs) + "\nmaladywise.com/glimpsis/" : "";
     var verdict = sc === n ? "Perfect run" : sc >= n * 0.8 ? "Sharp eyes" : sc >= n / 2 ? "Solid spotting" : "Tough set";
     el.innerHTML = spHead() +
-      '<div class="result"><p class="verdict ' + (sc >= n / 2 ? "ok" : "no") + '">' + verdict + (a ? "" : " · Practice: doesn’t count") + "</p>" +
+      // 29 Dec 2026 (owner): the Next / More / Skip bar sat ABOVE the results on Glimpsathon, unlike
+      // every other game. The shell puts the bar after an element whose id ends "-result", and falls
+      // back to inserting it BEFORE a bare ".result" -- and this card had no id, while the daily
+      // game's #glm-result is hidden during a Glimpsathon, so the fallback won.
+      '<div class="result" id="glm-sp-result"><p class="verdict ' + (sc >= n / 2 ? "ok" : "no") + '">' + verdict + (a ? "" : " · Practice: doesn’t count") + "</p>" +
       "<h2>" + sc + "/" + n + (a ? ' <small class="tm">in ' + mmss(secs) + "</small>" : "") + "</h2>" +
       (SP.note ? '<p class="yours">' + esc(SP.note) + "</p>" : "") +
       '<ol class="splist">' + rows + "</ol>" +

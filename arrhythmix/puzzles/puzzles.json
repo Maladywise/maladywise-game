@@ -8147,5 +8147,259 @@
   ],
   "pearl": "AIVR after reperfusion is usually benign and self-limiting. Don't shock it or suppress it with antiarrhythmics; the ventricles may be all that's keeping the rate up.",
   "seed": "x-aivr"
+ },
+ {
+  "date": "2027-08-25",
+  "number": 127,
+  "difficulty": "Medium",
+  "vignette": "A 19-year-old woman took her father's propranolol about two hours ago. BP 82/48, HR 42, glucose 3.1 mmol/L.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 42
+   },
+   "tweaks": {
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       7
+      ],
+      [
+       46,
+       0.95,
+       13
+      ],
+      [
+       96,
+       -0.5,
+       17
+      ]
+     ],
+     "qd": 130
+    }
+   },
+   "qtc": 0.44
+  },
+  "highlight": {
+   "marks": [
+    "rr",
+    "qrs"
+   ]
+  },
+  "answer": "Beta blocker toxicity",
+  "options": [
+   "Beta blocker toxicity",
+   "Calcium channel blocker toxicity",
+   "Complete heart block",
+   "Hypothermia (Osborn J waves)",
+   "Sinus bradycardia",
+   "Hyperkalaemia"
+  ],
+  "hints": [
+   "Slow, with a broader QRS than it should be. Now read the glucose.",
+   "Her father takes it for migraine, not for his heart."
+  ],
+  "explanation": "Sinus bradycardia at about 42/min with a QRS of roughly 130 ms, in a hypotensive patient with a LOW glucose. Propranolol is lipophilic and blocks sodium channels as well as beta receptors, so it slows the heart, widens the QRS and drops the sugar.",
+  "features": [
+   "Sinus bradycardia",
+   "QRS over 120 ms",
+   "Shock with hypoglycaemia"
+  ],
+  "pearl": "Glucose splits the two great bradycardia overdoses: LOW or normal in beta blocker toxicity, HIGH in calcium channel blocker toxicity, which blocks insulin release. Propranolol and sotalol are the dangerous beta blockers: propranolol for sodium channel blockade and seizures, sotalol for QT prolongation and torsades. High-dose insulin with glucose works in both; glucagon is the traditional beta blocker answer. Call your poisons centre.",
+  "seed": "x-bb"
+ },
+ {
+  "date": "2027-08-27",
+  "number": 128,
+  "difficulty": "Hard",
+  "vignette": "A 31-year-old man with epilepsy is drowsy and agitated after taking a large amount of his own tablets. HR 118, pupils dilated, mouth dry, bladder palpable.",
+  "ecg": {
+   "layout": "12",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 118
+   },
+   "tweaks": {
+    "I": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       7
+      ],
+      [
+       46,
+       0.65,
+       13
+      ],
+      [
+       96,
+       -0.55,
+       17
+      ]
+     ],
+     "qd": 132
+    },
+    "II": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       7
+      ],
+      [
+       46,
+       0.85,
+       13
+      ],
+      [
+       96,
+       -0.5,
+       17
+      ]
+     ],
+     "qd": 132
+    },
+    "V1": {
+     "qrs": [
+      [
+       20,
+       0.2,
+       8
+      ],
+      [
+       60,
+       -1.05,
+       16
+      ],
+      [
+       108,
+       0.22,
+       12
+      ]
+     ],
+     "qd": 132
+    },
+    "V5": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       7
+      ],
+      [
+       46,
+       1.25,
+       13
+      ],
+      [
+       96,
+       -0.45,
+       16
+      ]
+     ],
+     "qd": 132
+    },
+    "V6": {
+     "qrs": [
+      [
+       14,
+       -0.06,
+       7
+      ],
+      [
+       46,
+       1.0,
+       13
+      ],
+      [
+       96,
+       -0.4,
+       16
+      ]
+     ],
+     "qd": 132
+    }
+   },
+   "qtc": 0.47
+  },
+  "highlight": {
+   "boxes": [
+    {
+     "leads": [
+      "aVR"
+     ],
+     "label": "terminal R",
+     "tone": 2
+    }
+   ],
+   "marks": [
+    "qrs"
+   ]
+  },
+  "answer": "Carbamazepine toxicity",
+  "options": [
+   "Carbamazepine toxicity",
+   "Tricyclic antidepressant toxicity",
+   "Brugada pattern (type 1)",
+   "Right bundle branch block",
+   "Hyperkalaemia",
+   "Sinus tachycardia"
+  ],
+  "hints": [
+   "Wide QRS, tall terminal R in aVR, and an anticholinergic patient. The ECG alone will not name the drug.",
+   "His own tablets. What does a 31-year-old with epilepsy take?"
+  ],
+  "explanation": "Sinus tachycardia with a QRS around 130 ms and a tall terminal R in aVR: sodium channel blockade. The ECG is indistinguishable from tricyclic overdose, and carbamazepine is structurally a tricyclic, with the same anticholinergic picture. Only the drug history separates them.",
+  "features": [
+   "Sinus tachycardia",
+   "QRS over 100 ms",
+   "Terminal R wave in aVR"
+  ],
+  "pearl": "Carbamazepine is a tricyclic in everything but its indication, so it blocks sodium channels and gives the same ECG. Treat the widening the same way, with IV sodium bicarbonate. Unlike the antidepressants it also forms pharmacobezoars, so levels can keep climbing for a day or more and repeat charcoal has a role. Call your poisons centre.",
+  "seed": "x-cbz"
+ },
+ {
+  "date": "2027-08-30",
+  "number": 129,
+  "difficulty": "Medium",
+  "vignette": "A 24-year-old woman is sedated and tachycardic after an overdose of a sleeping tablet she was prescribed for insomnia. HR 122, BP 96/58, QRS normal.",
+  "ecg": {
+   "layout": "strip",
+   "rhythm": {
+    "type": "sinus",
+    "rate": 122
+   },
+   "qtc": 0.56
+  },
+  "highlight": {
+   "marks": [
+    "qt"
+   ]
+  },
+  "answer": "Quetiapine toxicity",
+  "options": [
+   "Quetiapine toxicity",
+   "Tricyclic antidepressant toxicity",
+   "Hypokalaemia",
+   "Hypocalcaemia (long QT)",
+   "Congenital long QT syndrome",
+   "Sinus tachycardia"
+  ],
+  "hints": [
+   "The rate is up and the QRS is normal. Measure the QT.",
+   "Prescribed off-label for sleep far more often than for its licensed use."
+  ],
+  "explanation": "Sinus tachycardia at about 120/min with a markedly prolonged QT and a normal QRS. Quetiapine blocks potassium channels and is strongly anticholinergic, giving sedation, tachycardia and QT prolongation without the QRS widening of a tricyclic.",
+  "features": [
+   "Sinus tachycardia",
+   "Prolonged QT",
+   "Normal QRS width"
+  ],
+  "pearl": "The normal QRS is the point: quetiapine prolongs QT without sodium channel blockade, so bicarbonate is not the answer here. Correct potassium and magnesium, and keep an eye out for torsades. Quetiapine is widely prescribed off-label for insomnia, which is why it turns up in overdose so often. Call your poisons centre.",
+  "seed": "x-quet"
  }
 ]
