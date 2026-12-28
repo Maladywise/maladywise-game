@@ -399,9 +399,90 @@ def r_morphemia(x, ctx):
     return "".join(h)
 
 
+# ---------- 28 Dec 2026 (owner): six games in the daily run had no archive page ----------
+
+def r_wordemic_long(x, ctx):
+    """Same shape as Wordemic: a word and its definition, just a longer word."""
+    return r_wordemic(x, ctx)
+
+
+SCALE_UNIT = {"per100": " in 100", "pct": "%", "gapyears": " years", "delayyears": " years",
+              "lifeexp": " years", "yearsgained": " years", "nnt": "", "litres": " L",
+              "millions": " million", "year": ""}
+
+
+def r_quantosis(x, ctx):
+    out = []
+    for qid in x.get("ids", []):
+        q = ctx["questions"].get(qid)
+        if not q:
+            continue
+        unit = SCALE_UNIT.get(q.get("scale"), "")
+        v = q.get("v")
+        val = ("%g" % v) + unit if isinstance(v, (int, float)) else ""
+        out.append(p(esc(q.get("subject", "")), "ar-sub")
+                   + p(esc(q.get("q", "")), "ar-q")
+                   + ('<p class="ar-ans"><b>Answer:</b> %s</p>' % esc(val) if val else "")
+                   + labelled("", q.get("says"))
+                   + labelled("Caveats:", q.get("note")))
+    return "".join(out)
+
+
+def r_toxiquest(x, ctx):
+    c = ctx["cases"].get(x.get("case"))
+    if not c:
+        return ""
+    return (p(esc(c.get("who", "")) + (" \u00b7 " + esc(c.get("scene", "")) if c.get("scene") else ""), "ar-sub")
+            + p(esc(c.get("note", "")), "ar-q")
+            + ('<p class="ar-ans"><b>Answer:</b> %s</p>' % esc(c.get("answer") or c.get("toxin") or ""))
+            + labelled("", c.get("win"))
+            + labelled("Treatment:", c.get("plan"))
+            + labelled("Pearl:", c.get("tip")))
+
+
+def r_sudokrine(x, ctx):
+    """The grid itself is the game, so the archive carries the hidden word and the fact.
+    "word" is a dict: the medical word sits under m (n is the Normie one, which is not
+    published here), each with w = the word and d = its meaning."""
+    w = x.get("word")
+    med = (w or {}).get("m") if isinstance(w, dict) else None
+    word = (med or {}).get("w", "") if isinstance(med, dict) else (w if isinstance(w, str) else "")
+    tech = ", ".join(str(t) for t in (x.get("techniques") or []))
+    return (('<p class="ar-ans"><b>Hidden word:</b> %s</p>' % esc(str(word).upper()) if word else "")
+            + labelled("", (med or {}).get("d") if isinstance(med, dict) else None)
+            + labelled("", x.get("fact"))
+            + labelled("Technique:", tech))
+
+
 # ---------- game list (ids match MW_GAMES in assets/games.js) ----------
 
 GAMES = [
+    {"id": "wordemic-long", "folder": "wordemic-long", "name": "Wordemic Long",
+     "load": lambda: load_months("wordemic-long/puzzles"), "render": r_wordemic_long,
+     "title": "Long Medical Word Game Archive: Past Wordemic Long Answers",
+     "h1": "Wordemic Long archive: past long medical words",
+     "desc": "Every past Wordemic Long answer: the longer daily medical word and what it means. Catch up on missed days or revise medical vocabulary.",
+     "lede": "Every past long medical word, with its definition. Newest first."},
+    {"id": "quantosis", "folder": "quantosis", "name": "Quantosis",
+     "load": lambda: load_months("quantosis/puzzles"), "render": r_quantosis,
+     "ctx": lambda: {"questions": load_json(os.path.join(ROOT, "quantosis", "questions.json")).get("questions", {})},
+     "title": "Medical Numbers Quiz Archive: Past Quantosis Answers",
+     "h1": "Quantosis archive: past guess-the-number rounds",
+     "desc": "Every past Quantosis round: the real published figure behind each question, what it means and where it comes from.",
+     "lede": "Every past question, with the real number, what it means and the caveats. Newest first."},
+    {"id": "toxiquest", "folder": "toxiquest", "name": "Toxiquest",
+     "load": lambda: load_months("toxiquest/puzzles"), "render": r_toxiquest,
+     "ctx": lambda: {"cases": load_json(os.path.join(ROOT, "toxiquest", "bank.json")).get("cases", {})},
+     "title": "Toxicology Case Archive: Past Toxiquest Mysteries",
+     "h1": "Toxiquest archive: past toxicology mysteries",
+     "desc": "Every past Toxiquest case: what the patient took, how it was treated and the antidote. Free toxicology teaching cases.",
+     "lede": "Every past case, with the toxin, the treatment and a pearl. Newest first."},
+    {"id": "sudokrine", "folder": "sudokrine", "name": "Sudokrine",
+     "load": lambda: load_months("sudokrine/puzzles"), "render": r_sudokrine,
+     "title": "Medical Sudoku Archive: Past Sudokrine Hidden Words",
+     "h1": "Sudokrine archive: past medical sudoku words",
+     "desc": "Every past Sudokrine medical sudoku: the hidden word, the technique the grid needed and the fact behind it.",
+     "lede": "Every past grid, with its hidden word and the fact behind it. Newest first."},
     {"id": "dx", "folder": "dxtective", "name": "Dxtective",
      "load": lambda: load_months("cases"), "render": r_dx,
      "title": "Diagnosis Game Archive: Past Dxtective Cases", "h1": "Dxtective archive: past diagnosis game cases",
