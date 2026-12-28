@@ -26,7 +26,7 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 ## Daily goal badges: the top two tiers are meant to be out of reach (27 Dec 2026, owner's call)
 
 - The ladder is Bronze 3, Silver 6, Gold 9, Platinum 12, Diamond 15, Obsidian 18, Iridium 21, on the most puzzles finished in a single day. It lives in `BADGE_DEFS` in `assets/shell.js` under the `goal` metric.
-- **Updated 27 Dec 2026, later the same day:** Quantosis, Sensitosis, Nomulous and Bunkemia moved from Labs into the daily run; the owner then confirmed Sudokrine, Suturix, Triagic, Mergeon and GP School all stay **out of** it. The ceiling is now 18 counted games. Diamond 15 is comfortably reachable, Obsidian 18 needs a flawless day with every single game finished, and **Iridium 21 still cannot be earned by anyone**. That remains deliberate. Both top tiers stay flagged secret, so they show as `???` and nobody sees a goal they cannot reach; Iridium goes live on its own once the run passes 21 games.
+- **Updated 27 Dec 2026, later the same day:** Quantosis, Sensitosis, Nomulous and Bunkemia moved from Labs into the daily run; the owner then confirmed Sudokrine, Suturix, Triagic, Mergeon and GP School all stay **out of** it. The ceiling is now 18 counted games. With 20 counted games (28 Dec), Diamond 15 and Obsidian 18 are both reachable, and **Iridium 21 still cannot be earned by anyone**. That remains deliberate. Both top tiers stay flagged secret, so they show as `???` and nobody sees a goal they cannot reach; Iridium goes live on its own once the run passes 21 games.
 - So: do NOT "fix" the ladder by lowering 18 and 21 to match the ceiling, and do not report them as broken in a health check. Leave the round numbers alone.
 - Labs games never count toward the goal, the same as the streak and the "left today" count. Weeklies do count, because a weekly puzzle finished today is still a puzzle finished today.
 - The metric is the best day ever, not today's running total: today's count would un-earn every badge overnight.
@@ -663,10 +663,10 @@ was. It isn't.
 
 ## What is in the daily run, and what is not (27 Dec 2026, owner's call)
 
-- **In the run, counted, in the streak:** Quantosis, Sensitosis, Nomulous, Bunkemia, and the rest of the registered dailies.
+- **In the run, counted, in the streak:** Quantosis, Nomulous, Bunkemia, Sudokrine, Suturix, and the rest of the registered dailies. 20 counted games.
 - **Out of the run, on the home page, not counted:** Triagic, Mergeon (both in `EXTRA` with an Arcade chip) and GP School (its own purple tile).
-- **Out of the run and in Labs:** Sudokrine (in `LAB_G`), Suturix (archived), Fittula, Cluetaneous, Acrostasis, Cryptogenic.
-- Do not promote any of these into the run again without the owner saying so. Sudokrine was promoted on 27 Dec and taken straight back out the same day.
+- **Out of the run and in Labs:** Sensitosis (in `LAB_G`), Fittula, Cluetaneous, Acrostasis, Cryptogenic.
+- This list moved three times on 27-28 Dec. Do not promote or demote anything here without the owner saying so, and change `LAB_G`, `ARCH`, `MW_ARCHIVED`, `LABS`, `LABS_PAGES`, the Labs cards and the games index together or the game ends up listed in two places at once.
 
 ## Triagic is an Arcade game, not a daily one (27 Dec 2026, after checking the code)
 

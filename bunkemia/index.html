@@ -89,8 +89,8 @@
 {--true:#0F6B4F;--false:#A3302A;--gold:#F2B544;--dot:#F2B544;--plum:#7A2E5C;--teal:#0F5C4A;--on:#fff;--bad:#B3261E;--display:var(--title,Georgia,serif);--paper:var(--card)}
 #lb-game .timer i{transition:none}}
 .lb-vote{margin:18px auto 0;max-width:520px;text-align:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}.lb-vote b{display:block;font-size:16px}.lb-vote span{display:block;font-size:13px;color:var(--muted);margin:2px 0 10px}.lb-vote div{display:flex;gap:8px;justify-content:center}.lb-vote button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}.lb-vote button.on{border-color:var(--brand,#4A3480);background:color-mix(in srgb,var(--brand,#4A3480) 14%,transparent)}.mg-intro .mg-tag{display:block;background:none;border:0;padding:0;margin:0 auto 12px;text-align:center;font:700 15px Poppins,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.92}.mg-warn{margin:14px auto 0;max-width:520px;border:2px solid var(--mg-hi,#FFE08A);border-radius:16px;padding:14px 16px;text-align:left;background:rgba(0,0,0,.18)}.mg-warn > b{display:block;font:800 15px Poppins,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--mg-hi,#FFE08A)}.mg-warn p{margin:0 0 8px;font-size:14px;line-height:1.55}.mg-warn p:last-child{margin:0}.mg-warn details{margin-top:6px}.mg-warn summary{cursor:pointer;font:700 13px Poppins,system-ui,sans-serif;color:var(--mg-hi,#FFE08A)}.mg-warn details[open] summary{margin-bottom:8px}</style>
-<script defer src="/assets/games.js?v=192"></script>
-<script defer src="/assets/shell.js?v=552"></script>
+<script defer src="/assets/games.js?v=193"></script>
+<script defer src="/assets/shell.js?v=553"></script>
 <script type="application/ld+json" id="mw-share-ld">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://maladywise.com/bunkemia/#webpage", "url": "https://maladywise.com/bunkemia/", "name": "Bunkemia: Myth or Medicine | Malady Wise", "image": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/bunkemia.png?v=1", "width": 1200, "height": 630}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://maladywise.com/assets/og/bunkemia.png?v=1", "width": 1200, "height": 630}}</script>
 </head>
 <body>
@@ -106,6 +106,9 @@
   <details class="archive" id="bk-archive"><summary>Past days</summary><div class="alist" id="bk-alist"></div></details>
   </section>
   <p class="mg-foot"><a href="/">&larr; Back to the puzzles</a> · <a href="/contact/">Send feedback</a></p>
+<!-- share-card -->
+<aside class="mw-sharecard" aria-label="Share this page"><p class="mw-sc-h">Share this page</p><img src="/assets/og/bunkemia.png?v=1" width="1200" height="630" loading="lazy" decoding="async" alt="Share card: Bunkemia – Myth or medicine? One clinical claim a day, judged on the evidence"><p class="mw-sc-row"><button type="button" class="mw-sc-btn" data-mw-share>Share link</button></p></aside>
+<!-- /share-card -->
   <footer class="site"><p class="ft-base"><span class="ft-note">A teaching game. Education only, not advice for an individual patient.</span> <span class="ft-links"><a href="/about/">About</a> <a href="/disclaimer/">Disclaimer</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a> <a href="/puzzle-friends/">Puzzle friends</a></span></p></footer>
 </main>
 <script defer src="/assets/boot.js?v=1" data-mw="game" data-g="bunkemia"></script>
@@ -183,11 +186,11 @@ function answer(a){
  var facts=F[S.g]||[],fact=facts[S.ix%facts.length]||"";
  document.getElementById("v").innerHTML='<div id="bk-result" class="result verdict '+(c[2]?"t":"f")+'"><div class="you'+(ok?"":" no")+'">'+(a===null?"\u23f1\ufe0f Too slow":ok?"\u2705 You got it!":"\u274c Not this time")+'</div><b>'+esc(c[3])+'</b><p>'+esc(c[4])+'</p><a href="'+c[6]+'" target="_blank" rel="noopener">Source: '+esc(c[5])+'</a></div>'+
   (fact?'<div class="bk-dyk"><h3>Did you know?</h3><p>'+esc(fact)+'</p></div>':'')+
-  '<div class="bk-acts"><button class="go" id="nr">Another claim</button><button class="go bk-2" id="pz">Past claims</button><button class="go bk-2" id="sh">Share</button></div><div id="past"></div>';
+  '<div class="bk-acts"><button class="go" id="nr">Another claim</button><button class="go bk-2" id="bk-share">Share</button></div><div id="past"></div>';
  var nr=document.getElementById("nr");nr.focus();
  nr.onclick=function(){var n=S.ix;while(FLAT.length>1&&n===S.ix)n=Math.floor(Math.random()*FLAT.length);start(n,true)};
- document.getElementById("sh").onclick=function(){share(ok)};
- document.getElementById("pz").onclick=pastList;
+ document.getElementById("bk-share").onclick=function(){share(ok)};
+ 
 }
 function share(ok){var g=ok?"\ud83d\udfe9":"\ud83d\udfe5",t="Bunkemia: myth or medicine?\n"+g+" "+(ok?"Called it":"Bunked")+"\nmaladywise.com/bunkemia/";
  function toast(m){var d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
@@ -233,7 +236,9 @@ function fillArchive(){
   var l=document.getElementById("bk-alist");if(!l)return;
   var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),h="";
   var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  for(var k=0;k<=13;k++){
+  // back to launch, like every other game's panel, rather than a fixed fortnight
+  var FIRST=Date.parse("2026-12-10"),days=Math.round((n*864e5-FIRST)/864e5);
+  for(var k=0;k<=days;k++){
     var ix=((n-k)%FLAT.length+FLAT.length)%FLAT.length,dt=new Date((n-k)*864e5);
     var lab=dt.getUTCDate()+" "+M[dt.getUTCMonth()];
     var key="bnk-day-"+dt.toISOString().slice(0,10),rec=null;

@@ -424,7 +424,7 @@
   // the daily list made the home page longer, not simpler, and three of the five were brand new with
   // no audience. Gridectomy goes back to the daily run where it had always been, and the other four
   // go to Labs, which is where games live when they are not part of the daily habit.
-  var LAB_G = { sudokrine: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 }; // 27 Dec 2026 (owner): Sudokrine is out of the daily run again // daily games moved to Labs (Beta): listed there, not in the game tiles
+  var LAB_G = { sensitosis: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 }; // 28 Dec 2026 (owner): Sensitosis to Labs; Sudokrine and Suturix to the daily run // 27 Dec 2026 (owner): Sudokrine is out of the daily run again // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runOf(id) { return LAB_G[id] ? "labs" : "daily"; }
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
@@ -1588,10 +1588,10 @@
   // Labs games aren't in MW_GAMES and have no archive strip, so the daily Next bar never built for them.
   // Keep in step with /labs/. Lunicorn left this list on 9 Dec 2026: it is a daily game now (full moons only), so
   // sending people there as "another Labs game" led to a locked page, and it made the count say six against five.
-  var LABS_PAGES = [["sudokrine", "Sudokrine", "/sudokrine/"], ["fridaemia", "Fridaemia", "/fridaemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
+  var LABS_PAGES = [["sensitosis", "Sensitosis", "/sensitosis/"], ["fridaemia", "Fridaemia", "/fridaemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
     ["fittula", "Fittula", "/fittula/"], ["cluetaneous", "Cluetaneous", "/cluetaneous/"],
     ["acrostasis", "Acrostasis", "/acrostasis/"], ["cryptogenic", "Cryptoplexy", "/cryptoplexy/"],
-    ["suturix", "Suturix", "/suturix/"], ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
+    ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
     ["dactylosis", "Dactylosis", "/dactylosis/"]]; // 10 Dec 2026 (owner): every archived game moved to Labs
   // Labs games built on the daily-game engine already get Next / More / Skip and a Past puzzles list, so no second bar.
   var LABS_OWNBAR = { sensitosis: 1, suturix: 1, sudokrine: 1, cryptogenic: 1, dactylosis: 1 };
@@ -2233,8 +2233,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       box.hidden = false;
     }
     // Labs tiles (8 Dec 2026, owner): shown as ordinary puzzle tiles, in their own section below the daily grid.
-    var LABS = [
-      ["sudokrine", "Sudokrine", "sudokrine", "/sudokrine/", "#5B7F1F", "#A6CF62", "Medical sudoku"],
+    var LABS = [["sensitosis", "Sensitosis", "sensitosis", "/sensitosis/", "#7A2E5C", "#EBA0C5", "Test accuracy"], 
       ["fridaemia", "Fridaemia", "layla", "/fridaemia/", "#8A5A00", "#F2C46B", "The 5pm inbox"],
       ["gaslitis", "Gaslitis", "gaslitis", "/lab/gaslitis-r8q/", "#9A3B6B", "#EBA0C5", "Role reversal"],
       // 10 Dec 2026 (owner): the archived games moved to Labs
@@ -2242,7 +2241,6 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       ["cluetaneous", "Cluetaneous", "cluetaneous", "/cluetaneous/", "#7A4A80", "#D3A8DC", "One cryptic clue"],
       ["acrostasis", "Acrostasis", "acrostasis", "/acrostasis/", "#8A5A2B", "#E0B183", "Medical acrostic"],
       ["cryptogenic", "Cryptoplexy", "cryptogenic", "/cryptoplexy/", "#4A3480", "#CFC6E3", "Monthly cryptic"],
-      ["suturix", "Suturix", "suturix", "/suturix/", "#C2553A", "#EE8A6A", "Word search"],
       ["dxtective-gauntlet", "Dx Gauntlet", "dx", "/dxtective-gauntlet/", "#4A3480", "#B9A6E8", "10 cases, no slips"],
       ["dactylosis", "Dactylosis", "dactylosis", "/dactylosis/", "#B4452F", "#F59A80", "Fingerspelling"]
     ];
