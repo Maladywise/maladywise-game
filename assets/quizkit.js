@@ -35,9 +35,18 @@
   function trafficBar(box, pool, served) {
     quizList().then(function (list) {
       if (!list.length || box.querySelector(".qk-lights")) return;
+      // 28 Dec 2026: the list began as top-level quizzes only, so the 31 sub-topic pages
+      // (/anatomy-quiz/eye/ and friends) matched nothing and were sent to the top of the list,
+      // out of the set the player was working through. Entries now carry their family, and a
+      // sub-topic cycles within its own family before anything else.
       var i = hereIs(list);
-      var nxt = list.length > 1 ? list[(i + 1 + list.length) % list.length] : null;
-      var skp = list.length > 2 ? list[(i + 2 + list.length) % list.length] : null;
+      var fam = i >= 0 ? list[i][2] : "";
+      var ring = fam ? list.filter(function (x) { return x[2] === fam; }) : list;
+      if (ring.length < 2) ring = list;                 // a family of one: fall back to everything
+      var j = -1, k;
+      for (k = 0; k < ring.length; k++) if (i >= 0 && ring[k][0] === list[i][0]) j = k;
+      var nxt = ring.length > 1 ? ring[(j + 1 + ring.length) % ring.length] : null;
+      var skp = ring.length > 2 ? ring[(j + 2 + ring.length) % ring.length] : null;
       if (i < 0) { nxt = list[0]; skp = list[1] || null; }
       var more = pool > served;
       var h2 = '<div class="qk-lights">';

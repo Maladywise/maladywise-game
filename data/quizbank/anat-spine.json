@@ -1,1 +1,569 @@
-{"id":"anat-spine","extra":[{"q":"Lhermitte’s sign (an electric shock down the spine on bending the neck) is linked with?","a":"Multiple sclerosis","w":["Parkinson’s disease","Motor neurone disease","Huntington’s disease"],"e":"Lhermitte’s sign comes from damaged nerve coverings in the neck part of the spinal cord, classically in MS.","d":"2026-10-23","src":"Triviosis #6"},{"q":"‘Cauda equina’, the bundle of nerve roots at the bottom of the spinal canal, literally means?","a":"Horse’s tail","w":["Horse’s mane","Horse’s hoof","Horse’s back"],"e":"Below the end of the spinal cord the nerve roots fan out like a horse’s tail.","d":"2026-11-03","src":"Triviosis #17"},{"q":"A lap belt and a flexion-distraction injury through the vertebral body and posterior elements. This is a?","a":"Chance fracture","w":["Jefferson fracture","Hangman’s fracture","Clay-shoveller’s fracture"],"e":"Look for a ‘seatbelt sign’ on the abdomen. Bowel injury often comes with it.","d":"2026-11-15","src":"Triviosis #29"},{"q":"Saturday’s Anatomegaly asked: Which deep back muscle, in short bundles over a few vertebrae, often shrinks after low back pain?","a":"Multifidus","w":["Quadratus lumborum","Erector spinae","Semispinalis"],"e":"Scans often show it smaller and fattier in people with long-term back pain.","d":"2027-01-29","src":"Triviosis #104"},{"q":"Which vertebra is called the atlas?","a":"C1","w":["C2","C7","T1"],"e":"C1 holds up the skull, like Atlas holding up the sky. C2 is the axis, the pivot that lets you shake your head ‘no’.","d":"2026-01-01","src":"Bones Quiz: The Human Skeleton","href":"/anatomy-quiz/bones/"},{"q":"In adults, where is most blood made?","a":"Red marrow in the pelvis, spine, sternum and ribs","w":["Yellow marrow in the long bones","The liver","The spleen"],"e":"In adults, red marrow is mostly in flat bones and vertebrae. The liver and spleen make blood before birth.","d":"2026-01-01","src":"Bones Quiz: The Human Skeleton","href":"/anatomy-quiz/bones/"},{"q":"Which bone contains the foramen magnum, where the spinal cord leaves the skull?","a":"Occipital","w":["Temporal","Parietal","Sphenoid"],"e":"The occipital bone, at the back and base of the skull. ‘Foramen magnum’ simply means ‘big hole’.","d":"2026-01-01","src":"Skull Anatomy Quiz","href":"/anatomy-quiz/skull/"},{"q":"The spinal cord leaves the skull through which opening?","a":"Foramen magnum","w":["Foramen ovale","Jugular foramen","Optic canal"],"e":"The ‘great hole’ in the occipital bone. Raised pressure can push the lowest part of the cerebellum down through it (coning).","d":"2026-01-01","src":"Skull Anatomy Quiz","href":"/anatomy-quiz/skull/"},{"q":"Which spinal nerve roots form the brachial plexus?","a":"C5 to T1","w":["C3 to C7","T1 to T5","C1 to C4"],"e":"C5, C6, C7, C8 and T1. The plexus divides into the nerves of the whole arm.","d":"2026-01-01","src":"Upper Limb Anatomy Quiz","href":"/anatomy-quiz/upper-limb/"}]}
+{
+ "id": "anat-spine",
+ "extra": [
+  {
+   "q": "Lhermitte’s sign (an electric shock down the spine on bending the neck) is linked with?",
+   "a": "Multiple sclerosis",
+   "w": [
+    "Parkinson’s disease",
+    "Motor neurone disease",
+    "Huntington’s disease"
+   ],
+   "e": "Lhermitte’s sign comes from damaged nerve coverings in the neck part of the spinal cord, classically in MS.",
+   "d": "2026-10-23",
+   "src": "Triviosis #6"
+  },
+  {
+   "q": "‘Cauda equina’, the bundle of nerve roots at the bottom of the spinal canal, literally means?",
+   "a": "Horse’s tail",
+   "w": [
+    "Horse’s mane",
+    "Horse’s hoof",
+    "Horse’s back"
+   ],
+   "e": "Below the end of the spinal cord the nerve roots fan out like a horse’s tail.",
+   "d": "2026-11-03",
+   "src": "Triviosis #17"
+  },
+  {
+   "q": "A lap belt and a flexion-distraction injury through the vertebral body and posterior elements. This is a?",
+   "a": "Chance fracture",
+   "w": [
+    "Jefferson fracture",
+    "Hangman’s fracture",
+    "Clay-shoveller’s fracture"
+   ],
+   "e": "Look for a ‘seatbelt sign’ on the abdomen. Bowel injury often comes with it.",
+   "d": "2026-11-15",
+   "src": "Triviosis #29"
+  },
+  {
+   "q": "Saturday’s Anatomegaly asked: Which deep back muscle, in short bundles over a few vertebrae, often shrinks after low back pain?",
+   "a": "Multifidus",
+   "w": [
+    "Quadratus lumborum",
+    "Erector spinae",
+    "Semispinalis"
+   ],
+   "e": "Scans often show it smaller and fattier in people with long-term back pain.",
+   "d": "2027-01-29",
+   "src": "Triviosis #104"
+  },
+  {
+   "q": "Which vertebra is called the atlas?",
+   "a": "C1",
+   "w": [
+    "C2",
+    "C7",
+    "T1"
+   ],
+   "e": "C1 holds up the skull, like Atlas holding up the sky. C2 is the axis, the pivot that lets you shake your head ‘no’.",
+   "d": "2026-01-01",
+   "src": "Bones Quiz: The Human Skeleton",
+   "href": "/anatomy-quiz/bones/"
+  },
+  {
+   "q": "In adults, where is most blood made?",
+   "a": "Red marrow in the pelvis, spine, sternum and ribs",
+   "w": [
+    "Yellow marrow in the long bones",
+    "The liver",
+    "The spleen"
+   ],
+   "e": "In adults, red marrow is mostly in flat bones and vertebrae. The liver and spleen make blood before birth.",
+   "d": "2026-01-01",
+   "src": "Bones Quiz: The Human Skeleton",
+   "href": "/anatomy-quiz/bones/"
+  },
+  {
+   "q": "Which bone contains the foramen magnum, where the spinal cord leaves the skull?",
+   "a": "Occipital",
+   "w": [
+    "Temporal",
+    "Parietal",
+    "Sphenoid"
+   ],
+   "e": "The occipital bone, at the back and base of the skull. ‘Foramen magnum’ simply means ‘big hole’.",
+   "d": "2026-01-01",
+   "src": "Skull Anatomy Quiz",
+   "href": "/anatomy-quiz/skull/"
+  },
+  {
+   "q": "The spinal cord leaves the skull through which opening?",
+   "a": "Foramen magnum",
+   "w": [
+    "Foramen ovale",
+    "Jugular foramen",
+    "Optic canal"
+   ],
+   "e": "The ‘great hole’ in the occipital bone. Raised pressure can push the lowest part of the cerebellum down through it (coning).",
+   "d": "2026-01-01",
+   "src": "Skull Anatomy Quiz",
+   "href": "/anatomy-quiz/skull/"
+  },
+  {
+   "q": "Which spinal nerve roots form the brachial plexus?",
+   "a": "C5 to T1",
+   "w": [
+    "C3 to C7",
+    "T1 to T5",
+    "C1 to C4"
+   ],
+   "e": "C5, C6, C7, C8 and T1. The plexus divides into the nerves of the whole arm.",
+   "d": "2026-01-01",
+   "src": "Upper Limb Anatomy Quiz",
+   "href": "/anatomy-quiz/upper-limb/"
+  },
+  {
+   "q": "How many vertebrae does a typical adult spine have, not counting fused ones?",
+   "a": "24",
+   "w": [
+    "12",
+    "33",
+    "26"
+   ],
+   "e": "Seven cervical, twelve thoracic, five lumbar, then the fused sacrum and coccyx.",
+   "lv": 1
+  },
+  {
+   "q": "How many cervical vertebrae are there?",
+   "a": "7",
+   "w": [
+    "5",
+    "12",
+    "9"
+   ],
+   "e": "Seven in almost every mammal, giraffes included.",
+   "lv": 1
+  },
+  {
+   "q": "How many thoracic vertebrae are there?",
+   "a": "12",
+   "w": [
+    "7",
+    "5",
+    "10"
+   ],
+   "e": "One for each pair of ribs.",
+   "lv": 1
+  },
+  {
+   "q": "How many lumbar vertebrae are there?",
+   "a": "5",
+   "w": [
+    "7",
+    "12",
+    "3"
+   ],
+   "e": "The largest and strongest, carrying the most load.",
+   "lv": 1
+  },
+  {
+   "q": "What is the first cervical vertebra called?",
+   "a": "The atlas",
+   "w": [
+    "The axis",
+    "The dens",
+    "The sacrum"
+   ],
+   "e": "Named for the titan holding up the sky. It carries the skull.",
+   "lv": 1
+  },
+  {
+   "q": "What is the second cervical vertebra called?",
+   "a": "The axis",
+   "w": [
+    "The atlas",
+    "The coccyx",
+    "The sacrum"
+   ],
+   "e": "Its peg, the dens, is the pivot the atlas turns on when you shake your head.",
+   "lv": 1
+  },
+  {
+   "q": "What sits between the vertebral bodies?",
+   "a": "An intervertebral disc",
+   "w": [
+    "A ligament only",
+    "A bursa",
+    "Cartilage plates only"
+   ],
+   "e": "A tough outer ring around a softer centre, acting as a shock absorber and a joint.",
+   "lv": 1
+  },
+  {
+   "q": "What runs through the vertebral canal?",
+   "a": "The spinal cord and then nerve roots",
+   "w": [
+    "The aorta",
+    "The oesophagus",
+    "The thoracic duct"
+   ],
+   "e": "The cord ends around L1-L2 in adults; below that it is the cauda equina.",
+   "lv": 1
+  },
+  {
+   "q": "The tailbone is properly called?",
+   "a": "The coccyx",
+   "w": [
+    "The sacrum",
+    "The ilium",
+    "The axis"
+   ],
+   "e": "Three to five fused vertebrae, a remnant of a tail.",
+   "lv": 1
+  },
+  {
+   "q": "Which spinal curves are present at birth?",
+   "a": "The thoracic and sacral curves",
+   "w": [
+    "The cervical and lumbar curves",
+    "All four",
+    "None"
+   ],
+   "e": "The primary curves. The cervical curve comes with head control and the lumbar with walking.",
+   "lv": 1
+  },
+  {
+   "q": "Most low back pain is best described as?",
+   "a": "Non-specific, with no single identifiable structure to blame",
+   "w": [
+    "Always a slipped disc",
+    "Always from arthritis",
+    "Usually from a serious disease"
+   ],
+   "e": "Around nine in ten. Reassurance, movement and time do most of the work.",
+   "lv": 1
+  },
+  {
+   "q": "A 'slipped disc' actually involves?",
+   "a": "The soft centre bulging through the outer ring",
+   "w": [
+    "The whole disc moving sideways",
+    "A vertebra sliding forward",
+    "The disc dissolving"
+   ],
+   "e": "Nothing slips. Herniation of the nucleus pulposus through the annulus fibrosus.",
+   "lv": 2
+  },
+  {
+   "q": "Which lumbar disc levels herniate most often?",
+   "a": "L4-L5 and L5-S1",
+   "w": [
+    "L1-L2 and L2-L3",
+    "T12-L1",
+    "L2-L3 and L3-L4"
+   ],
+   "e": "The lowest levels take the most load and movement.",
+   "lv": 2
+  },
+  {
+   "q": "Sciatica means?",
+   "a": "Pain radiating down the leg along the sciatic nerve distribution",
+   "w": [
+    "Any low back pain",
+    "Pain across both hips",
+    "Pain in the buttock only"
+   ],
+   "e": "A symptom, not a diagnosis. Most settles without surgery.",
+   "lv": 2
+  },
+  {
+   "q": "Spondylolisthesis is?",
+   "a": "One vertebra slipping forward on the one below",
+   "w": [
+    "Fusion of two vertebrae",
+    "A fractured spinous process",
+    "Narrowing of the disc space"
+   ],
+   "e": "Often at L5-S1. It may be congenital, degenerative or from a stress fracture.",
+   "lv": 2
+  },
+  {
+   "q": "Lumbar spinal stenosis classically causes?",
+   "a": "Leg pain on walking that eases on leaning forward",
+   "w": [
+    "Pain worse when sitting",
+    "Sudden severe back pain at rest",
+    "Pain relieved by standing straight"
+   ],
+   "e": "Neurogenic claudication. Flexion opens the canal, which is why a shopping trolley helps.",
+   "lv": 2
+  },
+  {
+   "q": "How does neurogenic claudication differ from vascular claudication?",
+   "a": "It eases with flexion, not just with stopping",
+   "w": [
+    "It only affects one leg",
+    "It improves with exercise",
+    "Pulses are always absent"
+   ],
+   "e": "Vascular claudication eases with rest in any position; neurogenic prefers bending forward.",
+   "lv": 2
+  },
+  {
+   "q": "Scoliosis is?",
+   "a": "A sideways curve with rotation of the spine",
+   "w": [
+    "An exaggerated forward hunch",
+    "An exaggerated inward curve",
+    "Fusion of the vertebrae"
+   ],
+   "e": "Kyphosis is the forward hunch, lordosis the inward curve.",
+   "lv": 2
+  },
+  {
+   "q": "An exaggerated outward curve of the upper back is called?",
+   "a": "Kyphosis",
+   "w": [
+    "Lordosis",
+    "Scoliosis",
+    "Spondylosis"
+   ],
+   "e": "Often from osteoporotic wedge fractures in older people.",
+   "lv": 2
+  },
+  {
+   "q": "Ankylosing spondylitis typically causes back pain that is?",
+   "a": "Worse in the morning and better with exercise",
+   "w": [
+    "Worse with activity and better with rest",
+    "Sudden and severe after lifting",
+    "Only present at night"
+   ],
+   "e": "Inflammatory pattern: morning stiffness over 30 minutes, improving as the day goes on.",
+   "lv": 2
+  },
+  {
+   "q": "Which imaging is most useful for suspected disc herniation with nerve symptoms?",
+   "a": "MRI",
+   "w": [
+    "Plain X-ray",
+    "Ultrasound",
+    "Bone scan"
+   ],
+   "e": "X-rays show bone, not discs or nerves. Imaging is only needed if it will change management.",
+   "lv": 2
+  },
+  {
+   "q": "Why are X-rays discouraged for ordinary low back pain?",
+   "a": "They rarely change management and show age-related findings that worry people",
+   "w": [
+    "They are too expensive",
+    "They miss fractures",
+    "They take too long"
+   ],
+   "e": "Degenerative changes are near-universal with age and correlate poorly with pain.",
+   "lv": 2
+  },
+  {
+   "q": "The spinal cord in an adult usually ends at about which level?",
+   "a": "L1-L2",
+   "w": [
+    "T12",
+    "L3-L4",
+    "S1"
+   ],
+   "e": "Which is why a lumbar puncture below that level is safe.",
+   "lv": 2
+  },
+  {
+   "q": "A lumbar puncture is usually done at which level?",
+   "a": "Below L3",
+   "w": [
+    "T10",
+    "L1",
+    "S2"
+   ],
+   "e": "Commonly L3-L4 or L4-L5, below the end of the cord.",
+   "lv": 2
+  },
+  {
+   "q": "Which ligament runs down the back of the vertebral bodies inside the canal?",
+   "a": "The posterior longitudinal ligament",
+   "w": [
+    "The ligamentum flavum",
+    "The anterior longitudinal ligament",
+    "The supraspinous ligament"
+   ],
+   "e": "It is narrower lower down, which helps explain why discs tend to herniate posterolaterally.",
+   "lv": 2
+  },
+  {
+   "q": "Which red flag in back pain most strongly suggests cauda equina syndrome?",
+   "a": "New urinary retention or incontinence with saddle numbness",
+   "w": [
+    "Pain worse on bending",
+    "Pain for more than six weeks",
+    "Pain radiating to one knee"
+   ],
+   "e": "It needs same-day imaging and surgical assessment. Delay costs bladder, bowel and sexual function.",
+   "lv": 3
+  },
+  {
+   "q": "Back pain with fever and a history of intravenous drug use raises suspicion of?",
+   "a": "Spinal epidural abscess or discitis",
+   "w": [
+    "Simple muscular strain",
+    "Ankylosing spondylitis",
+    "Scoliosis"
+   ],
+   "e": "Often with raised inflammatory markers. MRI, not reassurance.",
+   "lv": 3
+  },
+  {
+   "q": "Back pain that is worse at night, with weight loss and a history of cancer, suggests?",
+   "a": "Spinal metastasis",
+   "w": [
+    "Mechanical back pain",
+    "Disc herniation",
+    "Facet joint pain"
+   ],
+   "e": "Metastatic cord compression is an emergency: steroids and urgent MRI of the whole spine.",
+   "lv": 3
+  },
+  {
+   "q": "Which cancers most commonly spread to the spine?",
+   "a": "Breast, prostate, lung, kidney and thyroid",
+   "w": [
+    "Skin and brain",
+    "Pancreas and liver only",
+    "Ovary and testis only"
+   ],
+   "e": "The classic five. Prostate deposits are typically sclerotic.",
+   "lv": 3
+  },
+  {
+   "q": "Why can a thoracic disc or cord lesion cause upper motor neurone signs in the legs?",
+   "a": "The cord itself is compressed above the nerve roots",
+   "w": [
+    "The roots are stretched",
+    "The lumbar discs degenerate too",
+    "Reflexes are always brisk in the legs"
+   ],
+   "e": "Brisk reflexes, upgoing plantars and a sensory level point to cord, not root, and change the urgency.",
+   "lv": 3
+  },
+  {
+   "q": "A straight leg raise that reproduces leg pain between 30 and 70 degrees suggests?",
+   "a": "Lumbar nerve root irritation",
+   "w": [
+    "Hip arthritis",
+    "A hamstring tear",
+    "Sacroiliac joint pain"
+   ],
+   "e": "Sensitive but not very specific. Crossed straight leg raise is more specific.",
+   "lv": 3
+  },
+  {
+   "q": "Osteoporotic vertebral fractures most often occur where?",
+   "a": "The thoracolumbar junction",
+   "w": [
+    "The cervical spine",
+    "The sacrum",
+    "The coccyx"
+   ],
+   "e": "Around T12-L1, where a stiff thoracic spine meets a mobile lumbar one. Many are silent.",
+   "lv": 3
+  },
+  {
+   "q": "Why does height loss matter in an older patient?",
+   "a": "It can be the only sign of vertebral fractures",
+   "w": [
+    "It always means scoliosis",
+    "It is a normal finding to ignore",
+    "It indicates disc hydration"
+   ],
+   "e": "Significant loss warrants thinking about osteoporosis and imaging.",
+   "lv": 3
+  },
+  {
+   "q": "The ligamentum flavum contributes to spinal stenosis because it?",
+   "a": "Thickens and buckles inward with age",
+   "w": [
+    "Calcifies into bone",
+    "Detaches from the lamina",
+    "Stretches and lengthens"
+   ],
+   "e": "Along with disc bulging and facet hypertrophy, it narrows the canal from behind.",
+   "lv": 3
+  },
+  {
+   "q": "Which nerve root is most often affected by an L4-L5 disc herniation?",
+   "a": "L5",
+   "w": [
+    "L4",
+    "S1",
+    "L3"
+   ],
+   "e": "A posterolateral herniation usually spares the exiting root and hits the traversing one below.",
+   "lv": 3
+  },
+  {
+   "q": "Why is atlanto-axial instability a concern in Down syndrome and rheumatoid arthritis?",
+   "a": "Laxity or erosion of the transverse ligament lets the dens move",
+   "w": [
+    "The atlas fuses to the skull",
+    "The cord is shorter",
+    "The vertebral arteries are absent"
+   ],
+   "e": "It risks cord compression with neck flexion, which matters before anaesthesia or contact sport.",
+   "lv": 4
+  },
+  {
+   "q": "Spinal shock, in the first days after cord injury, is characterised by?",
+   "a": "Flaccid paralysis with absent reflexes",
+   "w": [
+    "Spasticity and brisk reflexes",
+    "Normal power with numbness",
+    "Pain only"
+   ],
+   "e": "Reflexes return over days to weeks, and upper motor neurone signs appear later. It is distinct from neurogenic shock.",
+   "lv": 4
+  },
+  {
+   "q": "Neurogenic shock after a high cord injury causes?",
+   "a": "Low blood pressure with a slow pulse",
+   "w": [
+    "Low blood pressure with a fast pulse",
+    "High blood pressure with a slow pulse",
+    "Normal blood pressure"
+   ],
+   "e": "Sympathetic outflow is lost while vagal tone is unopposed, so the usual tachycardia of shock is absent.",
+   "lv": 4
+  },
+  {
+   "q": "Autonomic dysreflexia in a patient with a cord lesion above T6 is usually triggered by?",
+   "a": "A blocked catheter or a distended bladder",
+   "w": [
+    "Exercise",
+    "A warm room",
+    "Low blood sugar"
+   ],
+   "e": "Severe hypertension with a pounding headache. Sit them up and find the trigger: it can be fatal.",
+   "lv": 4
+  },
+  {
+   "q": "Cauda equina syndrome is a lower motor neurone problem, so the expected findings are?",
+   "a": "Reduced reflexes and flaccid weakness",
+   "w": [
+    "Brisk reflexes and upgoing plantars",
+    "Normal reflexes and spasticity",
+    "Clonus and brisk reflexes"
+   ],
+   "e": "Roots, not cord. Brisk reflexes with a sensory level should make you think conus or cord instead.",
+   "lv": 4
+  },
+  {
+   "q": "Why is MRI of the whole spine advised in suspected metastatic cord compression?",
+   "a": "Deposits are often at more than one level",
+   "w": [
+    "The lumbar spine images poorly",
+    "Contrast is needed throughout",
+    "It is faster than targeted imaging"
+   ],
+   "e": "Treating one level while missing another above it is a known and costly error.",
+   "lv": 4
+  }
+ ]
+}
