@@ -2,6 +2,11 @@
 """Build /llms.txt (and /llms-full.txt index) from sitemap.xml: a plain-text map of the site for AI assistants.
 See https://llmstxt.org. Run after adding pages; the daily days-soon workflow also runs it."""
 import os, re, html
+
+# 28 Dec 2026: the old pattern needed name= before content=. Ten pages have their head
+# written with attributes in alphabetical order, so their description read as empty and
+# they went into this output with no description at all. Order-agnostic now.
+DESC_RE = r'<meta(?=[^>]*\sname=["\']description["\'])[^>]*\scontent="([^"]*)"'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SM = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
 urls = re.findall(r"<loc>https://maladywise\.com(/[^<]*)</loc>", SM)
@@ -29,7 +34,7 @@ def meta(p):
         return None, None
     s = open(f, encoding="utf-8", errors="ignore").read()
     t = re.search(r"<title>(.*?)</title>", s, re.S)
-    d = re.search(r'<meta name="description" content="([^"]*)"', s)
+    d = re.search(DESC_RE, s)
     title = html.unescape(t.group(1)).replace(" | Malady Wise", "").strip() if t else p
     return title, html.unescape(d.group(1)).strip() if d else ""
 

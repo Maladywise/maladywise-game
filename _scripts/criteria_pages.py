@@ -3,6 +3,18 @@
 14 Dec 2026 (owner): a printable list of diagnostic criteria for clinic. Data in criteria_data.py.
 Run: python3 _scripts/criteria_pages.py"""
 import os, re, sys, html, json
+
+# 28 Dec 2026: this used to be a plain re.sub that needed rel= before href=. If the template's
+# head is ever reformatted with attributes in another order the sub matches nothing and every
+# generated page silently keeps the TEMPLATE's canonical, which would be far worse than a crash.
+# Match either order, and refuse to carry on if the swap did not happen.
+_CANON_RE = re.compile(r'<link(?=[^>]*\srel=["\']canonical["\'])[^>]*>', re.I)
+def _sub_canonical(head, url):
+    out, n = _CANON_RE.subn('<link rel="canonical" href="%s">' % url, head)
+    if n != 1:
+        raise SystemExit("canonical: expected 1 link in the template head, found %d" % n)
+    return out
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from criteria_data import CRITERIA
@@ -39,7 +51,7 @@ html[data-theme="dark"] .cr-kind{background:#2E2448;color:#C9B8F2}html[data-them
 
 def page(path, title, desc, main, crumb):
     url = "https://maladywise.com/" + path
-    h = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, HEAD)
+    h = _sub_canonical(HEAD, url)
     h = re.sub(r'<title>.*?</title>', "<title>%s</title>" % E(title), h)
     for a in ('<meta name="description" content="', '<meta property="og:description" content="'):
         h = re.sub(r'(%s)[^"]*' % re.escape(a), lambda m: m.group(1) + E(desc), h)

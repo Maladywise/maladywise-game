@@ -696,4 +696,11 @@ Twice in one day a script looked for a tag with a regex that assumed which attri
 - `check_sitemap.py` wanted `rel` before `href` on the canonical link. Eight pages are written the other way round, so they read as having no canonical and `--fix` quietly dropped them from the sitemap.
 - `headkit.py` wanted `name` first on the robots meta. The same eight pages have `<meta content="..." name="robots"/>`, so every run appended another copy. They had reached 48 each before anyone noticed; Deep dives feeds the Research hub's head, so the Research page inherited them weekly.
 
-Both are fixed. When writing any check of the form "does this page already have X?", match the tag whatever order its attributes are in (`<meta[^>]*\sname=["']robots["']`), and prefer a guard that cannot append twice. These pages get their heads rewritten by a formatter that sorts attributes alphabetically, so the order is not stable and never should be relied on.
+Swept the rest of `_scripts/` on 28 Dec for the same shape and hardened four more, none of which were misbehaving yet:
+
+- `build_home_reads.py`, `build_llms.py`, `build_search.py` read the description with `name=` first. Ten pages are written the other way, so the read came back empty; the fallback text covered it, which is why nothing looked wrong.
+- `criteria_pages.py` and `funny_scales.py` swap the canonical with a `re.sub` that needed `rel` before `href`. Their template is not alphabetised so it works today, but a silent miss would leave every generated page carrying the TEMPLATE's canonical. They now refuse to run rather than write a wrong one.
+
+**Do not re-run `criteria_pages.py` or `funny_scales.py` just to test them.** They strip og:image from the template head, and the OG tags are put back by a later step, so a bare run leaves 17 pages without their share images.
+
+When writing any check of the form "does this page already have X?", match the tag whatever order its attributes are in (`<meta[^>]*\sname=["']robots["']`), and prefer a guard that cannot append twice. These pages get their heads rewritten by a formatter that sorts attributes alphabetically, so the order is not stable and never should be relied on.

@@ -4,6 +4,11 @@ One entry per sitemap page: [url, title, kind, description]. Run after adding pa
     python3 _scripts/build_search.py
 """
 import html, json, os, re
+
+# 28 Dec 2026: the old pattern needed name= before content=. Ten pages have their head
+# written with attributes in alphabetical order, so their description read as empty and
+# they went into this output with no description at all. Order-agnostic now.
+DESC_RE = r'<meta(?=[^>]*\sname=["\']description["\'])[^>]*\scontent="([^"]*)"'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = re.compile(r"^/(specialists/(?!$)|mental-health-check/|nightshift/|[a-z-]+/archive/)")
 
@@ -39,7 +44,7 @@ def main():
         s = open(f, encoding="utf-8").read()
         if 'http-equiv="refresh"' in s[:3000] or "noindex" in s[:3000]: continue
         t = re.search(r"<title>(.*?)</title>", s, re.S)
-        d = re.search(r'<meta name="description" content="([^"]*)"', s)
+        d = re.search(DESC_RE, s)
         title = html.unescape(t.group(1)).replace(" | Malady Wise", "").strip() if t else u
         desc = html.unescape(d.group(1)).strip() if d else ""
         k = kind(u)

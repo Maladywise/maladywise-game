@@ -2,6 +2,11 @@
 """Write data/home-reads.json: the newest deep dive, research week and Weekly Dose for the home page "Read this week" row.
 Run from the repo root. Called by build_llms.py, so it refreshes whenever the site pipeline runs."""
 import json, os, re, glob, html
+
+# 28 Dec 2026: the old pattern needed name= before content=. Ten pages have their head
+# written with attributes in alphabetical order, so their description read as empty and
+# they went into this output with no description at all. Order-agnostic now.
+DESC_RE = r'<meta(?=[^>]*\sname=["\']description["\'])[^>]*\scontent="([^"]*)"'
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 def deep_dive():
@@ -26,7 +31,7 @@ def dose():
     ds = sorted(p for p in glob.glob("zebra-mail/20??-??-??/") if os.path.exists(p + "index.html"))
     if not ds: return None
     p = ds[-1]; s = open(p + "index.html", encoding="utf-8").read()
-    m = re.search(r'<meta name="description" content="([^"]*)"', s)
+    m = re.search(DESC_RE, s)
     t = html.unescape(m.group(1)) if m else ""
     t = re.sub(r"^The Weekly Dose, [^:]*:\s*", "", t).split(". Plus")[0].rstrip(".") + "."
     from datetime import date
@@ -67,7 +72,7 @@ def guide():
     if not pick:
         y, w, _ = date.today().isocalendar(); pick = facts[(y * 53 + w) * 7919 % len(facts)]
     h = open("." + pick + "index.html", encoding="utf-8").read()
-    d = re.search(r'<meta name="description" content="([^"]*)"', h); t = html.unescape(d.group(1)) if d else ""
+    d = re.search(DESC_RE, h); t = html.unescape(d.group(1)) if d else ""
     t = t.split(":", 1)[1].strip() if ":" in t[:60] else t
     t = t[0].upper() + t[1:] if t else t
     t = t if len(t) <= 95 else t[:t.rfind(" ", 0, 92)].rstrip(",;:") + "…"

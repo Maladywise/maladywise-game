@@ -2,6 +2,18 @@
 """/funny-scales/: tongue-in-cheek medical scales, each beside the real one.
 Jokes are about situations, never about patients. Run: python3 _scripts/funny_scales.py"""
 import os, re, html
+
+# 28 Dec 2026: this used to be a plain re.sub that needed rel= before href=. If the template's
+# head is ever reformatted with attributes in another order the sub matches nothing and every
+# generated page silently keeps the TEMPLATE's canonical, which would be far worse than a crash.
+# Match either order, and refuse to carry on if the swap did not happen.
+_CANON_RE = re.compile(r'<link(?=[^>]*\srel=["\']canonical["\'])[^>]*>', re.I)
+def _sub_canonical(head, url):
+    out, n = _CANON_RE.subn('<link rel="canonical" href="%s">' % url, head)
+    if n != 1:
+        raise SystemExit("canonical: expected 1 link in the template head, found %d" % n)
+    return out
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
 E = html.escape
 TODAY = "24 November 2026"
@@ -68,7 +80,7 @@ main = ('<p class="meta"><a href="/tools/">Tools</a> · Just for fun</p>\n<h1>Fu
 title = "Funny Medical Scales: Pain, Bristol Stool, ADHD and More"
 desc = "Tongue-in-cheek versions of the pain scale, Bristol stool chart, Beighton score and more, each beside the real scale and what it actually means."
 url = "https://maladywise.com/funny-scales/"
-h = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, HEAD)
+h = _sub_canonical(HEAD, url)
 h = re.sub(r"<title>.*?</title>", "<title>%s</title>" % E(title), h)
 for a in ('<meta name="description" content="', '<meta property="og:description" content="'):
     h = re.sub(r"(%s)[^\"]*" % re.escape(a), lambda m: m.group(1) + E(desc), h)
