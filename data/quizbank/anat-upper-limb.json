@@ -1,1 +1,598 @@
-{"id":"anat-upper-limb","extra":[{"q":"Carpal spasm when a BP cuff is inflated (Trousseau’s sign) suggests?","a":"Hypocalcaemia","w":["Hypokalaemia","Hypernatraemia","Hyperkalaemia"],"e":"Chvostek’s sign, a facial twitch when tapping the cheek, is its partner.","d":"2026-10-18","src":"Triviosis #1"},{"q":"Which nerve is the “funny bone”?","a":"Ulnar nerve","w":["Radial nerve","Median nerve","Axillary nerve"],"e":"It runs behind the medial epicondyle of the elbow with little padding.","d":"2026-10-20","src":"Triviosis #3"},{"q":"Which carpal bone is most commonly fractured?","a":"Scaphoid","w":["Lunate","Hamate","Trapezium"],"e":"Tenderness in the anatomical snuffbox is the clue. X-rays can miss it early.","d":"2026-10-20","src":"Triviosis #3"},{"q":"Movement of the left hand is controlled mainly by?","a":"The right side of the brain","w":["The left side of the brain","The cerebellum alone","The spinal cord alone"],"e":"The wiring crosses over.","d":"2026-10-26","src":"Triviosis #9"},{"q":"Carpal tunnel syndrome squashes which nerve?","a":"The median nerve","w":["The ulnar nerve","The radial nerve","The axillary nerve"],"e":"Night-time tingling in the thumb, index and middle fingers is classic.","d":"2026-10-27","src":"Triviosis #10"},{"q":"The first famous X-ray photograph showed?","a":"His wife’s hand","w":["His own skull","A frog","A coin in a purse"],"e":"Anna Bertha’s hand, ring and all. She reportedly said, ‘I have seen my death.’","d":"2026-11-08","src":"Triviosis #22"},{"q":"In 1987, who challenged stigma by shaking the hand of a man with AIDS in a London hospital, without gloves?","a":"Princess Diana","w":["Queen Elizabeth II","Margaret Thatcher","Audrey Hepburn"],"e":"One handshake, photographed around the world, that helped knock down the myth of casual spread.","d":"2026-12-01","src":"Triviosis #45"},{"q":"Alcohol hand gel is weak against norovirus mainly because the virus?","a":"Has no fatty outer envelope","w":["Hides inside gut cells","Forms tough spores","Mutates every few hours"],"e":"Its hard protein shell shrugs off alcohol. Soap, running water and a good scrub do the job.","d":"2026-12-10","src":"Triviosis #54"},{"q":"Why does alcohol hand rub cope poorly with norovirus?","a":"It has no lipid envelope","w":["It forms hardy spores","It hides inside skin cells","It is coated in bile salts"],"e":"Alcohol works mainly by breaking up a virus's fatty outer layer. Norovirus has only a protein shell, so on a gastro ward wash hands with soap and water.","d":"2026-12-23","src":"Triviosis #67"},{"q":"Golfer’s elbow is pain at the?","a":"Medial epicondyle","w":["Lateral epicondyle","Olecranon","Radial head"],"e":"Tennis elbow gets the outside. Most sufferers have played neither, which rather spoils the naming.","d":"2026-12-30","src":"Triviosis #74"},{"q":"Which surgery, first done on a baseball pitcher in 1974, reconstructs the elbow’s ulnar collateral ligament?","a":"Tommy John surgery","w":["Bankart repair","Whipple procedure","Latarjet procedure"],"e":"Frank Jobe was the surgeon. Pitcher John played another 14 seasons, and now it’s practically a rite of passage.","d":"2026-12-30","src":"Triviosis #74"},{"q":"The ‘split hand’ in MND means wasting of?","a":"Thumb-side muscles more than little-finger side","w":["Little-finger side more than thumb side","The whole hand equally","Only the fingertips"],"e":"A clue doctors look for.","d":"2027-01-08","src":"Triviosis #83"},{"q":"Saturday’s Opacitis: A 72-year-old woman has a hard lump in the pad of her thumb. What was the diagnosis?","a":"Calcinosis cutis","w":["Gouty tophus","Subungual exostosis","Retained foreign body"],"e":"Calcium deposits in the skin are a hallmark of limited cutaneous systemic sclerosis (the C in CREST: calcinosis, Raynaud's, oesophageal dysmotility, sclerodactyly, telangiectasia). Systemic sclerosis is several times…","d":"2027-01-29","src":"Triviosis #104"},{"q":"Shrugging the shoulders tests which nerve?","a":"Accessory nerve (XI)","w":["Facial nerve (VII)","Vagus nerve (X)","Hypoglossal nerve (XII)"],"e":"It supplies trapezius and sternocleidomastoid. It can be injured in neck lymph node surgery.","d":"2026-01-01","src":"Cranial Nerves Quiz","href":"/anatomy-quiz/cranial-nerves/"},{"q":"Which of these is NOT a rotator cuff muscle?","a":"Teres major","w":["Teres minor","Supraspinatus","Infraspinatus"],"e":"The rotator cuff is SITS: supraspinatus, infraspinatus, teres minor and subscapularis. Teres major is a neighbour, not a member.","d":"2026-01-01","src":"Anatomy Quiz: Free Human Anatomy Quizzes","href":"/anatomy-quiz/"},{"q":"Which muscle bends the elbow and turns the palm up?","a":"Biceps brachii","w":["Triceps brachii","Pronator teres","Brachioradialis"],"e":"Biceps flexes the elbow and is the strongest supinator of the forearm: the ‘turning a screwdriver’ muscle.","d":"2026-01-01","src":"Muscle Anatomy Quiz","href":"/anatomy-quiz/muscles/"},{"q":"Damage to which muscle’s nerve makes the shoulder blade stick out (‘winging’)?","a":"Serratus anterior","w":["Trapezius","Latissimus dorsi","Rhomboid major"],"e":"Serratus anterior, supplied by the long thoracic nerve, holds the shoulder blade flat against the ribs.","d":"2026-01-01","src":"Muscle Anatomy Quiz","href":"/anatomy-quiz/muscles/"}]}
+{
+ "id": "anat-upper-limb",
+ "extra": [
+  {
+   "q": "Carpal spasm when a BP cuff is inflated (Trousseau’s sign) suggests?",
+   "a": "Hypocalcaemia",
+   "w": [
+    "Hypokalaemia",
+    "Hypernatraemia",
+    "Hyperkalaemia"
+   ],
+   "e": "Chvostek’s sign, a facial twitch when tapping the cheek, is its partner.",
+   "d": "2026-10-18",
+   "src": "Triviosis #1"
+  },
+  {
+   "q": "Which nerve is the “funny bone”?",
+   "a": "Ulnar nerve",
+   "w": [
+    "Radial nerve",
+    "Median nerve",
+    "Axillary nerve"
+   ],
+   "e": "It runs behind the medial epicondyle of the elbow with little padding.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "Which carpal bone is most commonly fractured?",
+   "a": "Scaphoid",
+   "w": [
+    "Lunate",
+    "Hamate",
+    "Trapezium"
+   ],
+   "e": "Tenderness in the anatomical snuffbox is the clue. X-rays can miss it early.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "Movement of the left hand is controlled mainly by?",
+   "a": "The right side of the brain",
+   "w": [
+    "The left side of the brain",
+    "The cerebellum alone",
+    "The spinal cord alone"
+   ],
+   "e": "The wiring crosses over.",
+   "d": "2026-10-26",
+   "src": "Triviosis #9"
+  },
+  {
+   "q": "Carpal tunnel syndrome squashes which nerve?",
+   "a": "The median nerve",
+   "w": [
+    "The ulnar nerve",
+    "The radial nerve",
+    "The axillary nerve"
+   ],
+   "e": "Night-time tingling in the thumb, index and middle fingers is classic.",
+   "d": "2026-10-27",
+   "src": "Triviosis #10"
+  },
+  {
+   "q": "The first famous X-ray photograph showed?",
+   "a": "His wife’s hand",
+   "w": [
+    "His own skull",
+    "A frog",
+    "A coin in a purse"
+   ],
+   "e": "Anna Bertha’s hand, ring and all. She reportedly said, ‘I have seen my death.’",
+   "d": "2026-11-08",
+   "src": "Triviosis #22"
+  },
+  {
+   "q": "In 1987, who challenged stigma by shaking the hand of a man with AIDS in a London hospital, without gloves?",
+   "a": "Princess Diana",
+   "w": [
+    "Queen Elizabeth II",
+    "Margaret Thatcher",
+    "Audrey Hepburn"
+   ],
+   "e": "One handshake, photographed around the world, that helped knock down the myth of casual spread.",
+   "d": "2026-12-01",
+   "src": "Triviosis #45"
+  },
+  {
+   "q": "Alcohol hand gel is weak against norovirus mainly because the virus?",
+   "a": "Has no fatty outer envelope",
+   "w": [
+    "Hides inside gut cells",
+    "Forms tough spores",
+    "Mutates every few hours"
+   ],
+   "e": "Its hard protein shell shrugs off alcohol. Soap, running water and a good scrub do the job.",
+   "d": "2026-12-10",
+   "src": "Triviosis #54"
+  },
+  {
+   "q": "Why does alcohol hand rub cope poorly with norovirus?",
+   "a": "It has no lipid envelope",
+   "w": [
+    "It forms hardy spores",
+    "It hides inside skin cells",
+    "It is coated in bile salts"
+   ],
+   "e": "Alcohol works mainly by breaking up a virus's fatty outer layer. Norovirus has only a protein shell, so on a gastro ward wash hands with soap and water.",
+   "d": "2026-12-23",
+   "src": "Triviosis #67"
+  },
+  {
+   "q": "Golfer’s elbow is pain at the?",
+   "a": "Medial epicondyle",
+   "w": [
+    "Lateral epicondyle",
+    "Olecranon",
+    "Radial head"
+   ],
+   "e": "Tennis elbow gets the outside. Most sufferers have played neither, which rather spoils the naming.",
+   "d": "2026-12-30",
+   "src": "Triviosis #74"
+  },
+  {
+   "q": "Which surgery, first done on a baseball pitcher in 1974, reconstructs the elbow’s ulnar collateral ligament?",
+   "a": "Tommy John surgery",
+   "w": [
+    "Bankart repair",
+    "Whipple procedure",
+    "Latarjet procedure"
+   ],
+   "e": "Frank Jobe was the surgeon. Pitcher John played another 14 seasons, and now it’s practically a rite of passage.",
+   "d": "2026-12-30",
+   "src": "Triviosis #74"
+  },
+  {
+   "q": "The ‘split hand’ in MND means wasting of?",
+   "a": "Thumb-side muscles more than little-finger side",
+   "w": [
+    "Little-finger side more than thumb side",
+    "The whole hand equally",
+    "Only the fingertips"
+   ],
+   "e": "A clue doctors look for.",
+   "d": "2027-01-08",
+   "src": "Triviosis #83"
+  },
+  {
+   "q": "Saturday’s Opacitis: A 72-year-old woman has a hard lump in the pad of her thumb. What was the diagnosis?",
+   "a": "Calcinosis cutis",
+   "w": [
+    "Gouty tophus",
+    "Subungual exostosis",
+    "Retained foreign body"
+   ],
+   "e": "Calcium deposits in the skin are a hallmark of limited cutaneous systemic sclerosis (the C in CREST: calcinosis, Raynaud's, oesophageal dysmotility, sclerodactyly, telangiectasia). Systemic sclerosis is several times…",
+   "d": "2027-01-29",
+   "src": "Triviosis #104"
+  },
+  {
+   "q": "Shrugging the shoulders tests which nerve?",
+   "a": "Accessory nerve (XI)",
+   "w": [
+    "Facial nerve (VII)",
+    "Vagus nerve (X)",
+    "Hypoglossal nerve (XII)"
+   ],
+   "e": "It supplies trapezius and sternocleidomastoid. It can be injured in neck lymph node surgery.",
+   "d": "2026-01-01",
+   "src": "Cranial Nerves Quiz",
+   "href": "/anatomy-quiz/cranial-nerves/"
+  },
+  {
+   "q": "Which of these is NOT a rotator cuff muscle?",
+   "a": "Teres major",
+   "w": [
+    "Teres minor",
+    "Supraspinatus",
+    "Infraspinatus"
+   ],
+   "e": "The rotator cuff is SITS: supraspinatus, infraspinatus, teres minor and subscapularis. Teres major is a neighbour, not a member.",
+   "d": "2026-01-01",
+   "src": "Anatomy Quiz: Free Human Anatomy Quizzes",
+   "href": "/anatomy-quiz/"
+  },
+  {
+   "q": "Which muscle bends the elbow and turns the palm up?",
+   "a": "Biceps brachii",
+   "w": [
+    "Triceps brachii",
+    "Pronator teres",
+    "Brachioradialis"
+   ],
+   "e": "Biceps flexes the elbow and is the strongest supinator of the forearm: the ‘turning a screwdriver’ muscle.",
+   "d": "2026-01-01",
+   "src": "Muscle Anatomy Quiz",
+   "href": "/anatomy-quiz/muscles/"
+  },
+  {
+   "q": "Damage to which muscle’s nerve makes the shoulder blade stick out (‘winging’)?",
+   "a": "Serratus anterior",
+   "w": [
+    "Trapezius",
+    "Latissimus dorsi",
+    "Rhomboid major"
+   ],
+   "e": "Serratus anterior, supplied by the long thoracic nerve, holds the shoulder blade flat against the ribs.",
+   "d": "2026-01-01",
+   "src": "Muscle Anatomy Quiz",
+   "href": "/anatomy-quiz/muscles/"
+  },
+  {
+   "q": "How many bones are in the human hand and wrist?",
+   "a": "Twenty-seven",
+   "w": [
+    "Nineteen",
+    "Twenty-three",
+    "Thirty-one"
+   ],
+   "e": "Eight carpals, five metacarpals and fourteen phalanges. A quarter of the body's bones are in the hands.",
+   "lv": 1
+  },
+  {
+   "q": "The long bone of the upper arm is the?",
+   "a": "Humerus",
+   "w": [
+    "Radius",
+    "Ulna",
+    "Clavicle"
+   ],
+   "e": "From shoulder to elbow. The radius and ulna are forearm bones.",
+   "lv": 1
+  },
+  {
+   "q": "On the thumb side of the forearm lies the?",
+   "a": "Radius",
+   "w": [
+    "Ulna",
+    "Humerus",
+    "Scaphoid"
+   ],
+   "e": "Which is why the radial pulse is felt on the thumb side of the wrist.",
+   "lv": 1
+  },
+  {
+   "q": "The collarbone is also called the?",
+   "a": "Clavicle",
+   "w": [
+    "Scapula",
+    "Sternum",
+    "Acromion"
+   ],
+   "e": "The most commonly fractured bone in childhood, usually from a fall onto the shoulder.",
+   "lv": 1
+  },
+  {
+   "q": "The shoulder blade is the?",
+   "a": "Scapula",
+   "w": [
+    "Clavicle",
+    "Humerus",
+    "Sternum"
+   ],
+   "e": "It glides on the chest wall rather than forming a true joint with it.",
+   "lv": 1
+  },
+  {
+   "q": "How many rotator cuff muscles are there?",
+   "a": "Four",
+   "w": [
+    "Three",
+    "Five",
+    "Six"
+   ],
+   "e": "Supraspinatus, infraspinatus, teres minor and subscapularis.",
+   "lv": 1
+  },
+  {
+   "q": "The main muscle that straightens the elbow is the?",
+   "a": "Triceps",
+   "w": [
+    "Biceps",
+    "Deltoid",
+    "Brachialis"
+   ],
+   "e": "Three heads, and the only significant extensor at the elbow.",
+   "lv": 1
+  },
+  {
+   "q": "The bony point of the elbow is the?",
+   "a": "Olecranon",
+   "w": [
+    "Acromion",
+    "Coracoid",
+    "Styloid"
+   ],
+   "e": "The upper end of the ulna, and what you land on when you knock your elbow.",
+   "lv": 1
+  },
+  {
+   "q": "Which nerve supplies sensation to the little finger?",
+   "a": "Ulnar",
+   "w": [
+    "Median",
+    "Radial",
+    "Axillary"
+   ],
+   "e": "The little finger and half the ring finger. The median takes the thumb side of the palm.",
+   "lv": 2
+  },
+  {
+   "q": "A wrist drop suggests injury to which nerve?",
+   "a": "Radial",
+   "w": [
+    "Median",
+    "Ulnar",
+    "Axillary"
+   ],
+   "e": "It winds around the humerus, so a mid-shaft fracture or a night asleep over a chair back can injure it.",
+   "lv": 2
+  },
+  {
+   "q": "Which muscle is the main abductor of the shoulder beyond 15 degrees?",
+   "a": "Deltoid",
+   "w": [
+    "Supraspinatus",
+    "Trapezius",
+    "Pectoralis major"
+   ],
+   "e": "Supraspinatus starts the movement; the deltoid carries it on.",
+   "lv": 2
+  },
+  {
+   "q": "The anatomical snuffbox overlies which bone?",
+   "a": "Scaphoid",
+   "w": [
+    "Lunate",
+    "Trapezium",
+    "Capitate"
+   ],
+   "e": "Tenderness there after a fall on an outstretched hand means a scaphoid fracture until proven otherwise.",
+   "lv": 2
+  },
+  {
+   "q": "Which nerve is injured in a shoulder dislocation, numbing the badge area?",
+   "a": "Axillary",
+   "w": [
+    "Radial",
+    "Median",
+    "Musculocutaneous"
+   ],
+   "e": "Test sensation over the deltoid before and after reduction, and document it.",
+   "lv": 2
+  },
+  {
+   "q": "Tennis elbow is pain at the?",
+   "a": "Lateral epicondyle",
+   "w": [
+    "Medial epicondyle",
+    "Olecranon tip",
+    "Radial head"
+   ],
+   "e": "Where the wrist extensors originate. Golfer's elbow is the medial side.",
+   "lv": 2
+  },
+  {
+   "q": "Which artery is felt at the wrist on the thumb side?",
+   "a": "Radial",
+   "w": [
+    "Ulnar",
+    "Brachial",
+    "Axillary"
+   ],
+   "e": "The brachial is felt at the elbow, and is the one used for blood pressure.",
+   "lv": 2
+  },
+  {
+   "q": "De Quervain's tenosynovitis affects tendons at the?",
+   "a": "Base of the thumb",
+   "w": [
+    "Base of the little finger",
+    "Back of the wrist",
+    "Front of the elbow"
+   ],
+   "e": "Classically in new parents lifting a baby. Finkelstein's test reproduces the pain.",
+   "lv": 2
+  },
+  {
+   "q": "Which movement is lost with a supraspinatus tear?",
+   "a": "Starting abduction",
+   "w": [
+    "Finishing abduction",
+    "Elbow flexion",
+    "Wrist extension"
+   ],
+   "e": "The painful arc and a weak empty-can test point to it.",
+   "lv": 2
+  },
+  {
+   "q": "Carpal tunnel syndrome spares sensation over the thenar eminence because?",
+   "a": "That branch leaves early",
+   "w": [
+    "The nerve is motor only",
+    "The skin is thicker there",
+    "The ulnar nerve supplies it"
+   ],
+   "e": "The palmar cutaneous branch comes off before the tunnel, so it escapes compression. Numbness there suggests a lesion higher up.",
+   "lv": 3
+  },
+  {
+   "q": "A claw hand from ulnar palsy is worse with a lesion at the?",
+   "a": "Wrist",
+   "w": [
+    "Elbow",
+    "Shoulder",
+    "Neck"
+   ],
+   "e": "The ulnar paradox: a wrist lesion spares the long flexors, so they pull the fingers into a tighter claw.",
+   "lv": 3
+  },
+  {
+   "q": "Winging of the scapula follows injury to which nerve?",
+   "a": "Long thoracic",
+   "w": [
+    "The axillary nerve",
+    "The radial nerve",
+    "The musculocutaneous nerve"
+   ],
+   "e": "It supplies serratus anterior. Classically after axillary surgery or carrying a heavy pack.",
+   "lv": 3
+  },
+  {
+   "q": "A fall on an outstretched hand with a dinner fork deformity is a?",
+   "a": "Colles fracture",
+   "w": [
+    "Smith fracture",
+    "Bennett fracture",
+    "Galeazzi fracture"
+   ],
+   "e": "Distal radius with dorsal displacement. A Smith's is the volar mirror image.",
+   "lv": 3
+  },
+  {
+   "q": "Scaphoid fractures risk avascular necrosis because the blood supply enters?",
+   "a": "Distally",
+   "w": [
+    "Proximally",
+    "Centrally",
+    "From the joint"
+   ],
+   "e": "So a proximal pole fracture cuts off the supply to the fragment. Early films are often normal.",
+   "lv": 3
+  },
+  {
+   "q": "Dupuytren's contracture is thickening of the?",
+   "a": "Palmar fascia",
+   "w": [
+    "Flexor tendons",
+    "Joint capsule",
+    "Median nerve sheath"
+   ],
+   "e": "Pulling the ring and little fingers into the palm. It runs in families and is commoner in men.",
+   "lv": 3
+  },
+  {
+   "q": "Erb's palsy affects which nerve roots?",
+   "a": "C5 and C6",
+   "w": [
+    "C8 and T1",
+    "C7 alone",
+    "T1 and T2"
+   ],
+   "e": "The waiter's tip posture. Klumpke's is the lower roots, with a claw hand.",
+   "lv": 3
+  },
+  {
+   "q": "Which test is used for thoracic outlet syndrome?",
+   "a": "Adson's test",
+   "w": [
+    "Finkelstein's test",
+    "Phalen's test",
+    "Tinel's test"
+   ],
+   "e": "Though all these tests are imperfect; the history and the vascular or neurological findings matter more.",
+   "lv": 3
+  },
+  {
+   "q": "A positive Froment's sign indicates weakness of?",
+   "a": "Adductor pollicis",
+   "w": [
+    "Abductor pollicis brevis",
+    "Opponens pollicis",
+    "Flexor pollicis brevis"
+   ],
+   "e": "The thumb flexes to grip paper because the ulnar-supplied adductor has failed.",
+   "lv": 3
+  },
+  {
+   "q": "Which fracture classically injures the axillary nerve?",
+   "a": "Surgical neck of humerus",
+   "w": [
+    "Mid-shaft of the humerus",
+    "Distal end of the radius",
+    "Olecranon of the ulna"
+   ],
+   "e": "The nerve wraps the surgical neck. A mid-shaft fracture threatens the radial nerve instead.",
+   "lv": 4
+  },
+  {
+   "q": "A Monteggia fracture combines an ulnar fracture with?",
+   "a": "Radial head dislocation",
+   "w": [
+    "Distal radius fracture",
+    "Scaphoid fracture",
+    "Elbow joint fusion"
+   ],
+   "e": "A Galeazzi is the opposite pairing. Always image the joint above and below a forearm fracture.",
+   "lv": 4
+  },
+  {
+   "q": "Which structure is at risk in a supracondylar fracture in a child?",
+   "a": "Brachial artery",
+   "w": [
+    "Radial artery",
+    "Ulnar artery",
+    "Axillary artery"
+   ],
+   "e": "Check the pulse and the pink hand. The anterior interosseous nerve is the other classic casualty.",
+   "lv": 4
+  },
+  {
+   "q": "A Bennett fracture involves the base of the?",
+   "a": "Thumb metacarpal",
+   "w": [
+    "Index metacarpal",
+    "Little metacarpal",
+    "Scaphoid bone"
+   ],
+   "e": "An unstable intra-articular fracture-dislocation, usually from a punch or a fall onto a flexed thumb.",
+   "lv": 4
+  },
+  {
+   "q": "Which carpal bone most often dislocates?",
+   "a": "Lunate",
+   "w": [
+    "Scaphoid",
+    "Capitate",
+    "Trapezium"
+   ],
+   "e": "A spilled teacup sign on the lateral film, and it can compress the median nerve acutely.",
+   "lv": 4
+  },
+  {
+   "q": "Adhesive capsulitis is most strongly associated with?",
+   "a": "Diabetes",
+   "w": [
+    "Hypertension",
+    "Asthma",
+    "Coeliac disease"
+   ],
+   "e": "Frozen shoulder is markedly more common in diabetes, and tends to run a longer course there.",
+   "lv": 4
+  },
+  {
+   "q": "Which nerve supplies the first dorsal interosseous, wasted early in motor neurone disease?",
+   "a": "Ulnar",
+   "w": [
+    "Median",
+    "Radial",
+    "Axillary"
+   ],
+   "e": "The split hand: thumb-side wasting out of proportion to the little finger side.",
+   "lv": 4
+  },
+  {
+   "q": "A hook of hamate fracture is classically caused by?",
+   "a": "A golf or bat swing",
+   "w": [
+    "A fall on the thumb",
+    "A punch to a wall",
+    "A twisting wrist injury"
+   ],
+   "e": "It is easily missed on standard views and can injure the ulnar nerve in Guyon's canal.",
+   "lv": 4
+  },
+  {
+   "q": "Which test raises suspicion of a scapholunate ligament injury?",
+   "a": "Watson's shift test",
+   "w": [
+    "The Finkelstein test",
+    "The Froment sign",
+    "The Adson test"
+   ],
+   "e": "A scapholunate gap on the film is sometimes called the Terry Thomas sign.",
+   "lv": 4
+  }
+ ]
+}

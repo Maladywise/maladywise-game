@@ -1,1 +1,574 @@
-{"id":"anat-head-and-neck","extra":[{"q":"Low blood pressure, raised neck veins and muffled heart sounds make up which triad?","a":"Beck’s triad","w":["Virchow’s triad","Cushing’s triad","Charcot’s triad"],"e":"Points to cardiac tamponade.","d":"2026-10-18","src":"Triviosis #1"},{"q":"Lhermitte’s sign (an electric shock down the spine on bending the neck) is linked with?","a":"Multiple sclerosis","w":["Parkinson’s disease","Motor neurone disease","Huntington’s disease"],"e":"Lhermitte’s sign comes from damaged nerve coverings in the neck part of the spinal cord, classically in MS.","d":"2026-10-23","src":"Triviosis #6"},{"q":"Graves’ disease causes?","a":"An overactive thyroid","w":["An underactive thyroid","Adrenal failure","Diabetes insipidus"],"e":"Often with bulging eyes.","d":"2026-10-28","src":"Triviosis #11"},{"q":"Iodine deficiency can cause a swollen thyroid called a?","a":"Goitre","w":["Nodule","Thyroiditis","Thymoma"],"e":"Without enough iodine the thyroid can’t make its hormones, so it enlarges trying to keep up. Iodised salt has made goitre far rarer.","d":"2026-10-28","src":"Triviosis #11"},{"q":"Microtia can come with an under-developed jaw and cheek on the same side. This is called?","a":"Hemifacial microsomia","w":["Bell’s palsy","Torticollis","Cleft palate"],"e":"Also called craniofacial microsomia, it’s one of the conditions most often found alongside microtia.","d":"2026-11-09","src":"Triviosis #23"},{"q":"Your thyroid needs which element to make its hormones?","a":"Iodine","w":["Iron","Selenium","Fluorine"],"e":"Thyroxine (T4) carries four iodine atoms. Iodised salt and fortified bread exist for a reason.","d":"2026-11-24","src":"Triviosis #38"},{"q":"In heatstroke, which first-aid cooling method has the best evidence?","a":"Cold-water immersion to the neck","w":["Paracetamol, then fanning","Ice packs to neck and armpits","Iced drinks in the shade"],"e":"International first-aid guidance (ILCOR) backs immersion in water of 1–26 °C until core temperature is under 39 °C. Paracetamol doesn't help: heatstroke isn't a fever, so the brain's thermostat hasn't been turned up.","d":"2026-12-14","src":"Triviosis #58"},{"q":"Little Red Riding Hood’s grandmother had big eyes. Bulging eyes can be a sign of an overactive?","a":"Thyroid","w":["Liver","Bladder","Pancreas"],"e":"Graves’ disease.","d":"2027-01-12","src":"Triviosis #87"},{"q":"Winterbottom's sign, swollen glands at the back of the neck, is a clue to?","a":"West African sleeping sickness","w":["Visceral leishmaniasis","Lymphatic filariasis","Scrub typhus"],"e":"Described by Thomas Winterbottom in 1803 in Sierra Leone. Slave traders used it to spot sick captives.","d":"2027-01-14","src":"Triviosis #89"},{"q":"Why can a central line placed in the neck cause a pneumothorax?","a":"The lung’s top sits just behind the vein","w":["The needle pops the heart","Air in the drip","The patient coughs"],"e":"Ultrasound guidance makes this rarer.","d":"2027-01-27","src":"Triviosis #102"},{"q":"Fever, neck stiffness and a non-blanching rash in a teenager means?","a":"Meningococcal disease until proven otherwise","w":["Measles, which also causes fever and rash","An allergic reaction to a new medicine","Severe sunburn with fever and chills"],"e":"Give antibiotics immediately.","d":"2027-02-03","src":"Triviosis #109"},{"q":"A hoarse voice after thyroid surgery suggests injury to a branch of which nerve?","a":"Vagus nerve (X)","w":["Hypoglossal nerve (XII)","Glossopharyngeal nerve (IX)","Accessory nerve (XI)"],"e":"The recurrent laryngeal nerve, a vagus branch, runs close to the thyroid and supplies most voice-box muscles.","d":"2026-01-01","src":"Cranial Nerves Quiz","href":"/anatomy-quiz/cranial-nerves/"},{"q":"Which chewing muscle can you feel bulge at the angle of your jaw when you clench?","a":"Masseter","w":["Buccinator","Platysma","Temporalis"],"e":"The masseter, one of the most powerful muscles for its size. Temporalis bulges at the temple instead.","d":"2026-01-01","src":"Muscle Anatomy Quiz","href":"/anatomy-quiz/muscles/"},{"q":"The jaw joint (TMJ) is between the mandible and which bone?","a":"Temporal bone","w":["Zygomatic bone","Maxilla","Sphenoid"],"e":"The temporomandibular joint: the mandible’s condyle sits in a hollow of the temporal bone, just in front of the ear.","d":"2026-01-01","src":"Skull Anatomy Quiz","href":"/anatomy-quiz/skull/"},{"q":"Which spinal regions normally curve forwards (lordosis)?","a":"Neck and lower back","w":["Upper back and sacrum","None: the spine is straight","Upper back only"],"e":"The neck and lower back curve forwards; the upper back and sacrum curve backwards (kyphosis). The S shape works like a spring.","d":"2026-01-01","src":"Spine and Vertebrae Quiz","href":"/anatomy-quiz/spine/"}]}
+{
+ "id": "anat-head-and-neck",
+ "extra": [
+  {
+   "q": "Low blood pressure, raised neck veins and muffled heart sounds make up which triad?",
+   "a": "Beck’s triad",
+   "w": [
+    "Virchow’s triad",
+    "Cushing’s triad",
+    "Charcot’s triad"
+   ],
+   "e": "Points to cardiac tamponade.",
+   "d": "2026-10-18",
+   "src": "Triviosis #1"
+  },
+  {
+   "q": "Lhermitte’s sign (an electric shock down the spine on bending the neck) is linked with?",
+   "a": "Multiple sclerosis",
+   "w": [
+    "Parkinson’s disease",
+    "Motor neurone disease",
+    "Huntington’s disease"
+   ],
+   "e": "Lhermitte’s sign comes from damaged nerve coverings in the neck part of the spinal cord, classically in MS.",
+   "d": "2026-10-23",
+   "src": "Triviosis #6"
+  },
+  {
+   "q": "Graves’ disease causes?",
+   "a": "An overactive thyroid",
+   "w": [
+    "An underactive thyroid",
+    "Adrenal failure",
+    "Diabetes insipidus"
+   ],
+   "e": "Often with bulging eyes.",
+   "d": "2026-10-28",
+   "src": "Triviosis #11"
+  },
+  {
+   "q": "Iodine deficiency can cause a swollen thyroid called a?",
+   "a": "Goitre",
+   "w": [
+    "Nodule",
+    "Thyroiditis",
+    "Thymoma"
+   ],
+   "e": "Without enough iodine the thyroid can’t make its hormones, so it enlarges trying to keep up. Iodised salt has made goitre far rarer.",
+   "d": "2026-10-28",
+   "src": "Triviosis #11"
+  },
+  {
+   "q": "Microtia can come with an under-developed jaw and cheek on the same side. This is called?",
+   "a": "Hemifacial microsomia",
+   "w": [
+    "Bell’s palsy",
+    "Torticollis",
+    "Cleft palate"
+   ],
+   "e": "Also called craniofacial microsomia, it’s one of the conditions most often found alongside microtia.",
+   "d": "2026-11-09",
+   "src": "Triviosis #23"
+  },
+  {
+   "q": "Your thyroid needs which element to make its hormones?",
+   "a": "Iodine",
+   "w": [
+    "Iron",
+    "Selenium",
+    "Fluorine"
+   ],
+   "e": "Thyroxine (T4) carries four iodine atoms. Iodised salt and fortified bread exist for a reason.",
+   "d": "2026-11-24",
+   "src": "Triviosis #38"
+  },
+  {
+   "q": "In heatstroke, which first-aid cooling method has the best evidence?",
+   "a": "Cold-water immersion to the neck",
+   "w": [
+    "Paracetamol, then fanning",
+    "Ice packs to neck and armpits",
+    "Iced drinks in the shade"
+   ],
+   "e": "International first-aid guidance (ILCOR) backs immersion in water of 1–26 °C until core temperature is under 39 °C. Paracetamol doesn't help: heatstroke isn't a fever, so the brain's thermostat hasn't been turned up.",
+   "d": "2026-12-14",
+   "src": "Triviosis #58"
+  },
+  {
+   "q": "Little Red Riding Hood’s grandmother had big eyes. Bulging eyes can be a sign of an overactive?",
+   "a": "Thyroid",
+   "w": [
+    "Liver",
+    "Bladder",
+    "Pancreas"
+   ],
+   "e": "Graves’ disease.",
+   "d": "2027-01-12",
+   "src": "Triviosis #87"
+  },
+  {
+   "q": "Winterbottom's sign, swollen glands at the back of the neck, is a clue to?",
+   "a": "West African sleeping sickness",
+   "w": [
+    "Visceral leishmaniasis",
+    "Lymphatic filariasis",
+    "Scrub typhus"
+   ],
+   "e": "Described by Thomas Winterbottom in 1803 in Sierra Leone. Slave traders used it to spot sick captives.",
+   "d": "2027-01-14",
+   "src": "Triviosis #89"
+  },
+  {
+   "q": "Why can a central line placed in the neck cause a pneumothorax?",
+   "a": "The lung’s top sits just behind the vein",
+   "w": [
+    "The needle pops the heart",
+    "Air in the drip",
+    "The patient coughs"
+   ],
+   "e": "Ultrasound guidance makes this rarer.",
+   "d": "2027-01-27",
+   "src": "Triviosis #102"
+  },
+  {
+   "q": "Fever, neck stiffness and a non-blanching rash in a teenager means?",
+   "a": "Meningococcal disease until proven otherwise",
+   "w": [
+    "Measles, which also causes fever and rash",
+    "An allergic reaction to a new medicine",
+    "Severe sunburn with fever and chills"
+   ],
+   "e": "Give antibiotics immediately.",
+   "d": "2027-02-03",
+   "src": "Triviosis #109"
+  },
+  {
+   "q": "A hoarse voice after thyroid surgery suggests injury to a branch of which nerve?",
+   "a": "Vagus nerve (X)",
+   "w": [
+    "Hypoglossal nerve (XII)",
+    "Glossopharyngeal nerve (IX)",
+    "Accessory nerve (XI)"
+   ],
+   "e": "The recurrent laryngeal nerve, a vagus branch, runs close to the thyroid and supplies most voice-box muscles.",
+   "d": "2026-01-01",
+   "src": "Cranial Nerves Quiz",
+   "href": "/anatomy-quiz/cranial-nerves/"
+  },
+  {
+   "q": "Which chewing muscle can you feel bulge at the angle of your jaw when you clench?",
+   "a": "Masseter",
+   "w": [
+    "Buccinator",
+    "Platysma",
+    "Temporalis"
+   ],
+   "e": "The masseter, one of the most powerful muscles for its size. Temporalis bulges at the temple instead.",
+   "d": "2026-01-01",
+   "src": "Muscle Anatomy Quiz",
+   "href": "/anatomy-quiz/muscles/"
+  },
+  {
+   "q": "The jaw joint (TMJ) is between the mandible and which bone?",
+   "a": "Temporal bone",
+   "w": [
+    "Zygomatic bone",
+    "Maxilla",
+    "Sphenoid"
+   ],
+   "e": "The temporomandibular joint: the mandible’s condyle sits in a hollow of the temporal bone, just in front of the ear.",
+   "d": "2026-01-01",
+   "src": "Skull Anatomy Quiz",
+   "href": "/anatomy-quiz/skull/"
+  },
+  {
+   "q": "Which spinal regions normally curve forwards (lordosis)?",
+   "a": "Neck and lower back",
+   "w": [
+    "Upper back and sacrum",
+    "None: the spine is straight",
+    "Upper back only"
+   ],
+   "e": "The neck and lower back curve forwards; the upper back and sacrum curve backwards (kyphosis). The S shape works like a spring.",
+   "d": "2026-01-01",
+   "src": "Spine and Vertebrae Quiz",
+   "href": "/anatomy-quiz/spine/"
+  },
+  {
+   "q": "How many cervical vertebrae do humans have?",
+   "a": "Seven",
+   "w": [
+    "Five",
+    "Nine",
+    "Twelve"
+   ],
+   "e": "Seven in almost every mammal, giraffes and mice included. Only the length differs.",
+   "lv": 1
+  },
+  {
+   "q": "The Adam's apple is part of which structure?",
+   "a": "The thyroid cartilage",
+   "w": [
+    "The hyoid bone",
+    "The cricoid cartilage",
+    "The first tracheal ring"
+   ],
+   "e": "It grows under the influence of testosterone, which is why it is usually more obvious in men.",
+   "lv": 1
+  },
+  {
+   "q": "Which gland sits in front of the trachea, shaped like a butterfly?",
+   "a": "Thyroid",
+   "w": [
+    "Parotid",
+    "Thymus",
+    "Pituitary"
+   ],
+   "e": "Two lobes joined by an isthmus, moving up when you swallow.",
+   "lv": 1
+  },
+  {
+   "q": "The largest salivary gland is the?",
+   "a": "Parotid",
+   "w": [
+    "Submandibular",
+    "Sublingual",
+    "Lacrimal"
+   ],
+   "e": "In front of and below the ear, which is why mumps makes the face swell there.",
+   "lv": 1
+  },
+  {
+   "q": "Which bone in the neck is not attached to any other bone?",
+   "a": "Hyoid",
+   "w": [
+    "Mandible",
+    "Atlas",
+    "Axis"
+   ],
+   "e": "Suspended by muscles and ligaments alone, and a classic finding at autopsy in strangulation.",
+   "lv": 1
+  },
+  {
+   "q": "The first cervical vertebra is called the?",
+   "a": "Atlas",
+   "w": [
+    "Axis",
+    "Dens",
+    "Sacrum"
+   ],
+   "e": "Named for the titan holding up the world, because it carries the skull.",
+   "lv": 1
+  },
+  {
+   "q": "The large muscle running from behind the ear to the collarbone is the?",
+   "a": "Sternocleidomastoid",
+   "w": [
+    "Trapezius",
+    "Scalene muscle",
+    "Platysma muscle"
+   ],
+   "e": "Turning the head against resistance makes it stand out. It is supplied by the accessory nerve.",
+   "lv": 1
+  },
+  {
+   "q": "The space at the front of the neck where a tracheostomy is placed is below the?",
+   "a": "Cricoid cartilage",
+   "w": [
+    "Hyoid bone",
+    "Thyroid gland",
+    "Mandible angle"
+   ],
+   "e": "Through the second to fourth tracheal rings in a planned procedure.",
+   "lv": 1
+  },
+  {
+   "q": "Which gland sits behind the thyroid and controls calcium?",
+   "a": "Parathyroid",
+   "w": [
+    "Pituitary",
+    "Thymus",
+    "Adrenal"
+   ],
+   "e": "Usually four of them, and easily injured in thyroid surgery, which is why calcium is checked afterwards.",
+   "lv": 2
+  },
+  {
+   "q": "The carotid artery divides at roughly which vertebral level?",
+   "a": "C4",
+   "w": [
+    "C1",
+    "C7",
+    "T1"
+   ],
+   "e": "At the upper border of the thyroid cartilage, into internal and external branches.",
+   "lv": 2
+  },
+  {
+   "q": "Which artery supplies the brain and does not branch in the neck?",
+   "a": "Internal carotid",
+   "w": [
+    "External carotid",
+    "Vertebral artery",
+    "Subclavian artery"
+   ],
+   "e": "It gives off nothing until inside the skull, which is one way to tell the two carotids apart at surgery.",
+   "lv": 2
+  },
+  {
+   "q": "Lymph from the head and neck mostly drains first into nodes?",
+   "a": "Along the jugular vein",
+   "w": [
+    "Under the axillary fold",
+    "Behind the upper sternum",
+    "Deep in the groin crease"
+   ],
+   "e": "The deep cervical chain. A persistent hard node in an adult smoker is cancer until proven otherwise.",
+   "lv": 2
+  },
+  {
+   "q": "Virchow's node, in the left supraclavicular fossa, classically suggests?",
+   "a": "Abdominal malignancy",
+   "w": [
+    "Throat infection",
+    "Thyroid overactivity",
+    "Dental abscess"
+   ],
+   "e": "The thoracic duct empties there, so gastric and other abdominal cancers can seed it.",
+   "lv": 2
+  },
+  {
+   "q": "The muscles of mastication are supplied by which nerve?",
+   "a": "Trigeminal",
+   "w": [
+    "Facial",
+    "Glossopharyngeal",
+    "Hypoglossal"
+   ],
+   "e": "Masseter, temporalis and the pterygoids, all by the mandibular division.",
+   "lv": 2
+  },
+  {
+   "q": "Which muscle lets you shrug your shoulders?",
+   "a": "Trapezius",
+   "w": [
+    "Deltoid",
+    "Rhomboid major",
+    "Levator scapulae"
+   ],
+   "e": "Tested with the accessory nerve, alongside turning the head.",
+   "lv": 2
+  },
+  {
+   "q": "The thyroid takes up iodine to make?",
+   "a": "Thyroxine",
+   "w": [
+    "Insulin",
+    "Cortisol",
+    "Calcitonin"
+   ],
+   "e": "T4 and T3. Calcitonin comes from the thyroid too, but from different cells and without iodine.",
+   "lv": 2
+  },
+  {
+   "q": "Which triangle of the neck contains the carotid pulse?",
+   "a": "Anterior",
+   "w": [
+    "Posterior",
+    "Occipital",
+    "Supraclavicular"
+   ],
+   "e": "Bounded by the midline, the mandible and the sternocleidomastoid.",
+   "lv": 2
+  },
+  {
+   "q": "A branchial cyst typically presents as a lump?",
+   "a": "In front of sternocleidomastoid",
+   "w": [
+    "In the midline above the hyoid",
+    "Just behind the ear lobe",
+    "Deep below the clavicle"
+   ],
+   "e": "Usually in a young adult, often first noticed after an upper respiratory infection.",
+   "lv": 3
+  },
+  {
+   "q": "A thyroglossal cyst characteristically moves when the patient?",
+   "a": "Pokes out the tongue",
+   "w": [
+    "Turns the head sideways",
+    "Shrugs both shoulders hard",
+    "Holds the breath in"
+   ],
+   "e": "It stays tethered to the tongue base along the duct's old path. It is the commonest midline neck lump in a child.",
+   "lv": 3
+  },
+  {
+   "q": "Horner syndrome with arm pain suggests a tumour at the?",
+   "a": "Lung apex",
+   "w": [
+    "Thyroid gland",
+    "Parotid gland",
+    "Carotid body"
+   ],
+   "e": "A Pancoast tumour invading the sympathetic chain and lower brachial plexus. The eye signs are the giveaway.",
+   "lv": 3
+  },
+  {
+   "q": "Stridor differs from stertor in that stridor comes from?",
+   "a": "The larynx or below",
+   "w": [
+    "The nose or nasopharynx",
+    "The mouth and soft palate",
+    "The upper oesophagus"
+   ],
+   "e": "Stertor is noisy snoring-type sound from above the larynx. Stridor is the one that needs airway attention.",
+   "lv": 3
+  },
+  {
+   "q": "A quinsy is an abscess?",
+   "a": "Beside the tonsil",
+   "w": [
+    "Behind the pharynx",
+    "Under the tongue",
+    "In the parotid"
+   ],
+   "e": "Peritonsillar: trismus, a hot potato voice and the uvula pushed across. It needs drainage, not just antibiotics.",
+   "lv": 3
+  },
+  {
+   "q": "Ludwig's angina is an infection of the?",
+   "a": "Floor of the mouth",
+   "w": [
+    "The tonsillar fossa",
+    "The middle ear space",
+    "The parotid gland bed"
+   ],
+   "e": "Usually dental in origin, and the tongue can be pushed up and back. It is an airway emergency.",
+   "lv": 3
+  },
+  {
+   "q": "Which nerve is at risk in carotid endarterectomy, causing tongue deviation?",
+   "a": "Hypoglossal",
+   "w": [
+    "Facial",
+    "Vagus",
+    "Accessory"
+   ],
+   "e": "It crosses the carotid bifurcation. The tongue deviates towards the weak side on protrusion.",
+   "lv": 3
+  },
+  {
+   "q": "A thyroid lump that is hard, fixed and growing fast suggests?",
+   "a": "Anaplastic carcinoma",
+   "w": [
+    "A simple colloid cyst",
+    "Graves' disease",
+    "Hashimoto's thyroiditis"
+   ],
+   "e": "Especially in an older patient with hoarseness. Most thyroid cancers behave far better than this one.",
+   "lv": 3
+  },
+  {
+   "q": "Trismus means difficulty?",
+   "a": "Opening the mouth",
+   "w": [
+    "Swallowing fluids",
+    "Turning the neck",
+    "Protruding the tongue"
+   ],
+   "e": "From the Greek for grinding. It accompanies quinsy, dental infection and tetanus.",
+   "lv": 3
+  },
+  {
+   "q": "Which fascial plane allows neck infection to spread to the mediastinum?",
+   "a": "The retropharyngeal space",
+   "w": [
+    "The investing layer",
+    "The carotid sheath wall",
+    "The platysma plane"
+   ],
+   "e": "Sometimes called the danger space. Descending mediastinitis carries a high mortality.",
+   "lv": 4
+  },
+  {
+   "q": "A carotid body tumour classically moves?",
+   "a": "Side to side but not up",
+   "w": [
+    "Up and down but not side",
+    "Freely in all directions",
+    "Not at all in any plane"
+   ],
+   "e": "Tethered to the bifurcation. It is a chemodectoma, and may be pulsatile with a bruit.",
+   "lv": 4
+  },
+  {
+   "q": "Frey syndrome after parotid surgery causes?",
+   "a": "Sweating while eating",
+   "w": [
+    "Drooping of the eyelid",
+    "Loss of taste on the tongue",
+    "Ringing in the ear"
+   ],
+   "e": "Regrowing parasympathetic fibres misconnect with sweat glands, so the cheek sweats instead of the gland salivating.",
+   "lv": 4
+  },
+  {
+   "q": "Which nerve injury causes a weak shoulder and a drooping scapula after neck node biopsy?",
+   "a": "Accessory",
+   "w": [
+    "Long thoracic",
+    "Suprascapular",
+    "Axillary nerve"
+   ],
+   "e": "It runs superficially in the posterior triangle and is easily cut in what looks like a minor procedure.",
+   "lv": 4
+  },
+  {
+   "q": "The recurrent laryngeal nerve loops under the aortic arch on which side?",
+   "a": "Left",
+   "w": [
+    "Right",
+    "Both sides",
+    "Neither side"
+   ],
+   "e": "On the right it hooks under the subclavian. The left's longer course makes it more vulnerable to chest pathology.",
+   "lv": 4
+  },
+  {
+   "q": "Bilateral recurrent laryngeal nerve palsy causes?",
+   "a": "Stridor",
+   "w": [
+    "A silent voice",
+    "A nasal voice",
+    "Loss of swallow"
+   ],
+   "e": "Both cords sit close to the midline, so the airway narrows. It may need an emergency airway after thyroid surgery.",
+   "lv": 4
+  },
+  {
+   "q": "A cystic hygroma is a malformation of?",
+   "a": "Lymphatic vessels",
+   "w": [
+    "Blood vessels",
+    "Salivary tissue",
+    "Thyroid remnant"
+   ],
+   "e": "Soft, transilluminating and usually in the posterior triangle of an infant.",
+   "lv": 4
+  },
+  {
+   "q": "Which space does a dental infection of the lower molars most often spread into?",
+   "a": "The submandibular space",
+   "w": [
+    "The parotid space",
+    "The retropharyngeal space",
+    "The pterygopalatine fossa"
+   ],
+   "e": "The roots sit below the mylohyoid line, which is the anatomical reason Ludwig's angina starts there.",
+   "lv": 4
+  },
+  {
+   "q": "Sialolithiasis most often affects which gland?",
+   "a": "Submandibular",
+   "w": [
+    "Parotid",
+    "Sublingual",
+    "Lacrimal"
+   ],
+   "e": "Its saliva is thicker and the duct runs uphill. Pain and swelling come on at mealtimes.",
+   "lv": 4
+  }
+ ]
+}
