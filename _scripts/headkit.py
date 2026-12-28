@@ -174,7 +174,11 @@ def fix_robots(src):
     if hi < 0:
         return src
     head = src[:hi]
-    if re.search(r'<meta\s+name=["\']robots["\']', head, re.I) or re.search(r'http-equiv=["\']?refresh', head, re.I):
+    # 28 Dec 2026: this needed name= to be the FIRST attribute. Pages whose head had been
+    # rewritten with attributes in alphabetical order (<meta content="..." name="robots"/>)
+    # never matched, so every run appended another copy - eight pages had reached 48 of them.
+    # Match the tag whatever order its attributes are in.
+    if re.search(r'<meta[^>]*\sname=["\']robots["\']', head, re.I) or re.search(r'http-equiv=["\']?refresh', head, re.I):
         return src
     m = re.search(r'[^\n]*<meta name="viewport"[^>]*>[^\n]*\n', head)
     if m and m.group(0).strip().startswith("<meta") and m.group(0).strip().endswith(">"):

@@ -688,3 +688,12 @@ A game only gets the shell's treatment - the splash, the "Or try another" strip 
 The game's own Play handler goes; `window.MW_onPlay` is what the shell calls.
 
 Arcade games (Mergeon, Triagic) are the opposite: `data-mw="page"`, no splash, no banner of any kind.
+
+## Attribute order breaks "is this tag already here?" checks (28 Dec 2026)
+
+Twice in one day a script looked for a tag with a regex that assumed which attribute came first, missed it, and acted as though the tag were absent.
+
+- `check_sitemap.py` wanted `rel` before `href` on the canonical link. Eight pages are written the other way round, so they read as having no canonical and `--fix` quietly dropped them from the sitemap.
+- `headkit.py` wanted `name` first on the robots meta. The same eight pages have `<meta content="..." name="robots"/>`, so every run appended another copy. They had reached 48 each before anyone noticed; Deep dives feeds the Research hub's head, so the Research page inherited them weekly.
+
+Both are fixed. When writing any check of the form "does this page already have X?", match the tag whatever order its attributes are in (`<meta[^>]*\sname=["']robots["']`), and prefer a guard that cannot append twice. These pages get their heads rewritten by a formatter that sorts attributes alphabetically, so the order is not stable and never should be relied on.
