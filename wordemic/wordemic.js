@@ -6,7 +6,7 @@
    Puzzles in puzzles/YYYY-MM.json (date, number, difficulty, word, definition). */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "23";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "24";
   var ROWS = 6, LEN = 5, NUMW = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
   // Normie mode: everyday words from puzzles/normie/, stats under "n-" keys.
   // A second page (Wordemic Long) runs this same engine from its own puzzle folder and its own stats, by
@@ -26,6 +26,7 @@
     ' <div class="msg" id="wde-msg" aria-live="polite"></div>' +
     ' <div class="mw-hints" id="wde-hints" aria-live="polite" hidden></div>' +
     ' <div class="board" id="wde-board"></div>' +
+    ' <p class="wde-clock" id="wde-clock" hidden><span id="wde-timer">0:00</span><span class="wde-bt" id="wde-bt"></span></p>' +
     ' <div class="pk" id="wde-pk" hidden><button class="pk-tog" type="button" id="wde-pktog" aria-pressed="false" aria-label="Use phone keyboard">\u2328\ufe0f Phone keyboard</button>' +
     '  <form class="pk-form" id="wde-pkform" hidden><input id="wde-pkin" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="5" aria-label="Type your guess with your phone keyboard, Enter to submit"></form></div>' +
     ' <div class="kb" id="wde-kb"></div>' +
@@ -58,7 +59,30 @@
   function isLong() { return LEN !== 5; }
   function longLabel(d) { return LEN + " letters \u00b7 " + ROWS + " tries"; }
   var KEY, st, P = null, WORDS = null;
-  function loadDay() { KEY = PFX + "wde-day-" + today; st = load(KEY, { guesses: [], done: false, win: false }); }
+  function loadDay() { KEY = PFX + "wde-day-" + today; st = load(KEY, { guesses: [], done: false, win: false }); if (typeof st.t !== "number") st.t = 0; }
+
+  // ---------- timer (28 Dec 2026, owner) ----------
+  // Counts up while you play, pauses when the tab is hidden or the game isn't open, stops on finish and
+  // survives a reload. Best time is kept per game (Wordemic and Wordemic Long have their own) for live wins only.
+  // No goal time: nothing is lost by being slow.
+  var BKEY = PFX + "wde-best-time", ticking = null;
+  function mmss(n) { n = Math.max(0, Math.round(n || 0)); return Math.floor(n / 60) + ":" + ("0" + (n % 60)).slice(-2); }
+  function clockVisible() { var g = document.getElementById("game"); return !(g && g.hidden) && !document.hidden; }
+  function paintClock() {
+    var c = $("clock"); if (!c) return;
+    if (!P) { c.hidden = true; return; }
+    c.hidden = false; $("timer").textContent = "\u23f1\ufe0f " + mmss(st.t);
+    var b = load(BKEY, 0); $("bt").textContent = b ? " \u00b7 best " + mmss(b) : "";
+  }
+  function startClock() {
+    if (ticking) clearInterval(ticking);
+    ticking = setInterval(function () {
+      if (!P || !st || st.done || !clockVisible()) return;
+      st.t = (st.t || 0) + 1; paintClock();
+      if (st.t % 5 === 0) put(KEY, st);
+    }, 1000);
+  }
+  function stopClock() { if (ticking) { clearInterval(ticking); ticking = null; } }
   loadDay();
 
   // ---------- sass ----------
@@ -143,7 +167,7 @@
     var word = P.word.toLowerCase();
     var grid = st.guesses.map(function (g) { return score(g, word).map(function (s) { return s === "hit" ? "\ud83d\udfe9" : s === "near" ? "\ud83d\udfe8" : "\u2b1c"; }).join(""); }).join("\n");
     var long = isLong(), title = (long && SPLIT) ? NAME.replace("Wordemic", "Wordemic Long") : NAME;
-    var share = title + " #" + P.number + (isLive() ? "" : " (archive)") + " \u00b7 " + P.difficulty + " " + ICON[P.difficulty] + "  " + (st.win ? st.guesses.length : "X") + "/" + ROWS + ((st.hints || []).length ? " \u00b7 \ud83d\udca1" + st.hints.length : "") + "\n" + grid + "\nmaladywise.com";
+    var share = title + " #" + P.number + (isLive() ? "" : " (archive)") + " \u00b7 " + P.difficulty + " " + ICON[P.difficulty] + "  " + (st.win ? st.guesses.length : "X") + "/" + ROWS + ((st.hints || []).length ? " \u00b7 \ud83d\udca1" + st.hints.length : "") + (st.win && st.t ? " \u00b7 \u23f1\ufe0f" + mmss(st.t) : "") + "\n" + grid + "\nmaladywise.com";
     var S = (long && SPLIT) ? lstats : stats, dist = S.dist, pct = S.played ? Math.round(S.wins / S.played * 100) : 0, max = Math.max.apply(null, dist.concat([1])), mine = st.win ? st.guesses.length - 1 : ROWS;
     r.hidden = false;
     r.innerHTML = "<h2>" + P.word + '</h2><p class="def">' + P.definition + "</p>" +
@@ -168,7 +192,9 @@
   // ---------- input ----------
   function shake() { var row = $("board").children[st.guesses.length]; row.classList.remove("shake"); void row.offsetWidth; row.classList.add("shake"); }
   function finish(win) {
+    stopClock();
     st.done = true; st.win = win; put(KEY, st);
+    if (win && isLive() && !st.gaveUp) { var bt = load(BKEY, 0); if (!bt || st.t < bt) { put(BKEY, st.t); st.pb = true; put(KEY, st); } }
     if (isLive() && stats.last !== today) {
       var yest = stats.last && dayNum(today) - dayNum(stats.last) === 1;
       stats.played++; if (win) stats.wins++;
@@ -185,6 +211,8 @@
       say(win ? "\u269b\ufe0f Einstein solved. Roughly a once-in-50-days puzzle, and you nailed it. Screenshot this." : "It was " + P.word + ". Even Einstein needed a few goes. Respect for taking on the rare one.");
       if (win && isLive() && !(st.hints || []).length) { var tro = load(PFX + "mw-einstein", []); if (!tro.some(function (t) { return t.g === "wordemic" && t.d === today; })) { tro.push({ g: "wordemic", d: today }); put(PFX + "mw-einstein", tro); } }
     } else say(win ? pick(st.guesses.length === ROWS ? SASS.last : SASS.win[Math.min(st.guesses.length, 6) - 1]) : "It was " + P.word + ". " + pick(SASS.lose));
+    if (win) say($("msg").textContent + " \u23f1\ufe0f " + mmss(st.t) + (st.pb ? ", a personal best." : "."));
+    paintClock();
   }
   function press(k) {
     if (!P || st.done) return;
@@ -252,7 +280,7 @@
   }
   function prevMonth(m) { var p = m.split("-").map(Number); p[1]--; if (!p[1]) { p[1] = 12; p[0]--; } return p[0] + "-" + ("0" + p[1]).slice(-2); }
   function show(date) {
-    today = date; loadDay(); cur = ""; P = null; say("");
+    stopClock(); today = date; loadDay(); cur = ""; P = null; say(""); paintClock();
     return month(date.slice(0, 7)).then(function (list) {
       P = list.filter(function (x) { return x.date === date; })[0] || null;
       if (!P) {
@@ -271,6 +299,7 @@
       if (!isLive()) say(st.done ? "Archive puzzle. Already done." : "Archive puzzle. Doesn't count towards your streak.");
       else if (st.done) say(st.win ? "Solved. Come back tomorrow." : "You've had your go. Back tomorrow.");
       paint(); renderArchive();
+      paintClock(); if (st.done) stopClock(); else startClock();
     });
   }
   function renderArchive() {

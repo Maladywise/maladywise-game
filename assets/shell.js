@@ -342,16 +342,18 @@
           var prev = this.getItem(k);
           if (!prev || !/"done":true/.test(prev)) {
             var win = /"win":true/.test(v);
+            // 28 Dec 2026 (owner): a give-up does not count towards the streak, daily medals, badges, 3 for 3 or the ward round.
+            var gave = /"gaveUp":true/.test(v);
             track("finished/" + g.id, g.name + " finished");
             window.MW_justDone = Date.now();
             if (!g.store.weekly ? k === pre + sydToday() : true) liveDone(NORMIE ? g.id + "-n" : g.id, win); // Normie results counted separately (different puzzles)
             if (!g.store.weekly && k === pre + sydToday()) crowdRate(g, win);
             if (win) track("won/" + g.id, g.name + " won");
-            if (!g.store.weekly && k === pre + sydToday()) markDay();
-            logFinish(g, k, v);
+            if (!gave && !g.store.weekly && k === pre + sydToday()) markDay();
+            if (!gave) logFinish(g, k, v);
             setTimeout(checkBadges, 1500);
             setTimeout(nlPrompt, 2600);
-            (function (val, live) { setTimeout(function () { try { celebrate(g.id, JSON.parse(val)); if (live) afterLive(g, JSON.parse(val)); wardSweep(); } catch (x) {} }, 450); })(v, !g.store.weekly && k === pre + sydToday());
+            (function (val, live) { setTimeout(function () { try { celebrate(g.id, JSON.parse(val)); if (live) afterLive(g, JSON.parse(val)); if (!gave) wardSweep(); } catch (x) {} }, 450); })(v, !gave && !g.store.weekly && k === pre + sydToday());
           }
         }
       } catch (e) {}
@@ -483,7 +485,7 @@
     (window.MW_GAMES || []).forEach(function (g) {
       if (!g.live || !g.store || g.store.weekly || !inMode(g)) return;
       var s = get(g.store.stats, null), t = get(g.store.day + sydToday(), null);
-      if (t && t.done) seen[sydToday()] = 1;
+      if (t && t.done && !t.gaveUp) seen[sydToday()] = 1;
       if (s && s.last && s.streak) for (var i = 0; i < s.streak; i++) seen[new Date((dayNum(s.last) - i) * 864e5).toISOString().slice(0, 10)] = 1;
     });
     return seen;
@@ -700,7 +702,7 @@
       queue({ cls: "cb-badge", ms: 2400, html: '<div class="cb-medal">' + b[1] + '</div><p class="cb-cap">\ud83d\udd25 ' + sk + "-day streak. Promoted to " + b[0] + ".</p>" });
     }
     // "3 for 3" (24 Nov 2026): all of today's 3 done. Logged in mw-3for3 (days) so the home page can show a run.
-    var t3 = startIds(), t3done = t3.length === 3 && t3.every(function (o) { var r = readStats(o.g); return r && r.done; }), ff = get(mk("mw-3for3"), []) || [];
+    var t3 = startIds(), t3done = t3.length === 3 && t3.every(function (o) { var r = readStats(o.g); return r && r.done && !r.gave; }), ff = get(mk("mw-3for3"), []) || [];
     if (t3done && ff.indexOf(t) < 0) {
       ff.push(t); set(mk("mw-3for3"), ff.slice(-400)); var run = threeRun();
       queue({ cls: "cb-wrc", ms: 2600, html: confetti(["#F59E0B", "#EA580C", "#DC2626", "#4A3480"], 40) + '<div class="cb-big">3 for 3 \ud83d\udd25</div><p class="cb-cap">' + (run > 1 ? run + " days running. Keep the fire going." : "Today\u2019s 3, done. Same again tomorrow?") + "</p>" });
@@ -712,7 +714,7 @@
   // never triggered it. It is its own check now and runs after any finish, weekly included. mw-wrc keeps it to once a day.
   function wardSweep() {
     var t = sydToday(), daily = todayList();
-    var all = daily.length > 1 && daily.every(function (x) { var r2 = readStats(x); return r2 && r2.done; });
+    var all = daily.length > 1 && daily.every(function (x) { var r2 = readStats(x); return r2 && r2.done && !r2.gave; });
     if (!all || get(mk("mw-wrc"), "") === t) return;
     set(mk("mw-wrc"), t);
     queue({ cls: "cb-wrc", ms: 2600, html: confetti(["#4A3480", "#2E7D6B", "#B23A6F", "#B07A0C", "#2F5DA8", "#C2553A", "#1F7A8C"], 60) + '<div class="cb-big">' + (NORMIE ? "Clean<br>sweep" : "Ward round<br>complete") + '</div><p class="cb-cap">All ' + daily.length + " done. Go home. Hydrate.</p>" });
@@ -784,6 +786,7 @@
     L.push({ g: g.id, d: k.slice(g.store.day.length), at: sydToday(), h: new Date().getHours(), w: /"win":true/.test(v) ? 1 : 0 });
     set(mk("mw-log"), L.slice(-600));
   }
+  // 28 Dec 2026 (owner): no My stats badges for Labs games (Cryptic Crusader for Cryptoplexy, the five Stackulus badges).
   var BADGE_DEFS = [
     ["first", "🩸", "First Blood", "Solve your first puzzle."],
     ["hattrick", "🎩", "Hat-trick", "Finish three different games in one day."],
@@ -795,7 +798,6 @@
     ["unicorn", "🦄", "Unicorn Hunter", "Find a Zebritis unicorn: the single rarest answer."],
     ["superzeb", "🦓", "Five Prompts", "Finish a five-prompt Zebritis round."],
     ["sunday", "🦇", "Sunday Scholar", "Score 18 or more in Grand Rounds."],
-    ["cryptic", "🕵️", "Cryptic Crusader", "Finish a Cryptoplexy without giving up."],
     ["clean", "🧼", "Clean Sheet", "Solve Comorbix with zero mistakes."],
     ["hole", "⛳", "Hole in One", "Solve Wordemic in one or two guesses."],
     ["firstclue", "🔎", "First-clue Wonder", "Solve Dxtective on the first clue."],
@@ -849,11 +851,6 @@
     ["long10", "🦒", "Long Legs", "Solve ten Wordemic Longs.", "", "long", 10],
     ["cat1", "🐈", "Blanket Biter", "Score 10,000 in Basil + Clover.", "global", "basil", 10000],
     ["cat2", "🛋️", "Bench Legend", "Beat all ten rounds of Basil + Clover.", "global", "basilwon", 1],
-    ["od1", "🧤", "Scrubbed In", "Play a game of Stackulus.", "global", "odgames", 1],
-    ["od2", "🥼", "Chief Surgeon", "Clear 50 lines in one game of Stackulus.", "global", "odlines", 50],
-    ["od3", "🫀", "Transplant Team", "Clear four lines at once in Stackulus.", "global", "odquad", 1],
-    ["od4", "🎭", "Theatre Legend", "Score 20,000 in Stackulus.", "global", "odbest", 20000],
-    ["od5", "📋", "Daily Rounds", "Finish a Stackulus daily challenge.", "global", "oddaily", 1],
     // fun, weird and hard (added Nov 2026)
     ["lunch", "🥪", "Lunch Break Locum", "Finish a puzzle between 12 and 1pm."],
     ["rooster", "🐓", "Rooster Round", "Finish a puzzle between 4 and 6am. Go back to bed."],
@@ -922,7 +919,7 @@
     log.forEach(function (x) { logged[x.g + "|" + x.d] = 1; hit(x.at, x.g); });
     var rows = games.map(function (g) {
       var base = g.medStore || g.store, sk = (N ? "n-" : "") + base.stats, dk = (N ? "n-" : "") + base.day, R = rec[g.id] = {};
-      keys.forEach(function (k) { if (k && k.indexOf(dk) === 0 && /^\d{4}-\d\d-\d\d$/.test(k.slice(dk.length))) { var v = J(k); if (v && v.done) R[k.slice(dk.length)] = v; } });
+      keys.forEach(function (k) { if (k && k.indexOf(dk) === 0 && /^\d{4}-\d\d-\d\d$/.test(k.slice(dk.length))) { var v = J(k); if (v && v.done && !v.gaveUp) R[k.slice(dk.length)] = v; } });
       Object.keys(R).forEach(function (d) { if (!base.weekly && !logged[g.id + "|" + d] && d <= today) hit(d, g.id); });
       var s = J(sk) || {}, ds = Object.keys(R), wins = ds.filter(function (d) { return R[d].win; }).length;
       var played = Math.max(s.played || 0, 0), sw = s.wins || 0, cur = s.streak || 0;
@@ -1466,7 +1463,7 @@
     var s = get(g.store.stats, null) || { played: 0, wins: 0, streak: 0, best: 0, dist: L.map(function () { return 0; }) };
     var key = sydToday(); if (g.store.weekly) { var n = dayNum(key); key = new Date((n - relBack(n, g.store.weekStart)) * 864e5).toISOString().slice(0, 10); }
     var today = get(g.store.day + key, null);
-    return { s: s, done: !!(today && today.done), win: !!(today && today.win), labels: L };
+    return { s: s, done: !!(today && today.done), win: !!(today && today.win), gave: !!(today && today.gaveUp), labels: L };
   }
   function statsModal(g) {
     var r = readStats(g);

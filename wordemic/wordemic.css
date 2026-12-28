@@ -88,3 +88,7 @@ html[data-theme="dark"] #wde .key[data-k="enter"]{background:#7E68C8}
 #wde.long .tile{--ts:max(26px,min(var(--t),var(--th)));width:var(--ts);height:var(--ts);font-size:max(11px,calc(var(--ts) * .56))} /* 30 Nov 2026: letters scale with the tile, so short desktop windows don't clip them */
 #wde.long{--wde-over:548px}
 @media (max-width:600px){#wde.long{--wde-over:520px}}
+
+/* 28 Dec 2026 (owner): timer under the board. */
+#wde .wde-clock{margin:6px 0 0;font:600 14px var(--body);color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
+#wde .wde-clock .wde-bt{font-weight:400;opacity:.85}
