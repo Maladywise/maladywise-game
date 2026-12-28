@@ -6,9 +6,18 @@
    Because the fade is a fraction of the range, a 0-100 question and a 0-20 one mark the same way. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "10";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "14";
   var N = 1, FADE = 0.35, FADE_EINSTEIN = 0.2;
   var root = document.getElementById("qnt");
+  // 28 Dec 2026 (owner): the shell reads details.archive once, as the page loads, to decide where
+  // its Next / More bar goes. Quantosis builds its screen only after fetching the bank, so a panel
+  // created in render() arrived too late and the bar never appeared. Put the empty panel in the
+  // DOM now, beside the game rather than inside it (render() replaces root wholesale), and fill
+  // the rows in later.
+  if (root && !document.getElementById("qnt-archive")) {
+    root.insertAdjacentHTML("afterend",
+      '<details class="archive" id="qnt-archive"><summary>Past days</summary><div class="alist" id="qnt-alist"></div></details>');
+  }
   if (!root) return;
 
   // The shell builds the Next / More / Skip bar and the past-days list for Labs
@@ -55,16 +64,14 @@
   }
   var qs = new URLSearchParams(location.search);
   var TODAY = qs.get("date") || iso(sydney(new Date()));
+  // The real Sydney day, whatever ?date= says: only this one moves the stats and the streak.
+  var LIVE_DAY = iso(sydney(new Date()));
   var KEY = "qnt-" + TODAY;
 
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
 
   var DATA = null, DAY = null, S = load();
-
-  function num(v, sc) {
-    return sc.step < 1 ? Math.round(v * 10) / 10 : Math.round(v);
-  }
 
   function fmt(v, sc) {
     var n = sc.step < 1 ? Math.round(v * 10) / 10 : Math.round(v);
@@ -133,6 +140,45 @@
              difficulty: "", ids: shuffle(out, r) };
   }
 
+  // 28 Dec 2026 (owner): the past-days panel every daily game has. The shell hangs the
+  // Next / More / Skip bar off this (it looks for details.archive and its .arow rows), so
+  // without it Quantosis had no way onward under the answer once it left Labs.
+  var FIRST = "2026-12-27";
+  function nice(d) {
+    var p = d.split("-").map(Number), M = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    return p[2] + " " + M[p[1] - 1];
+  }
+  function archiveHtml() {
+    var rows = "", d = Date.parse(FIRST), end = Date.parse(LIVE_DAY), n = 0, list = [];
+    for (var t = d; t <= end; t += 864e5) { list.push(iso(new Date(t))); }
+    list.reverse();
+    list.forEach(function (dt) {
+      var num = Math.round((Date.parse(dt) - d) / 864e5) + 1, rec = null;
+      try { rec = JSON.parse(localStorage.getItem("qnt-" + dt)); } catch (e) {}
+      var got = rec && rec.done;
+      rows += '<button type="button" class="arow' + (dt === TODAY ? " on" : "") + '" data-d="' + dt + '">' +
+        "<span>#" + num + " &middot; " + nice(dt) + "</span>" +
+        '<span class="badge' + (got ? " done" : "") + '">' + (got ? grade(rec.score || 0) : "\u2013") + "</span></button>";
+      n++;
+    });
+    return rows;
+  }
+  function fillArchive() {
+    var l = document.getElementById("qnt-alist");
+    if (!l) return;
+    l.innerHTML = archiveHtml();
+    Array.prototype.forEach.call(l.querySelectorAll(".arow"), function (b) {
+      b.onclick = function () {
+        var d = b.getAttribute("data-d");
+        location.href = d === LIVE_DAY ? BASE : BASE + "?date=" + d;
+      };
+    });
+  }
+  window.MW_openArchive = function () {
+    var d = document.getElementById("qnt-archive");
+    if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  };
+
   function render() {
     var i = S.i || 0;
     if (i >= DAY.ids.length) return done();
@@ -161,13 +207,20 @@
     } else {
       var pts = ans.score, hit = pts === 100;
       body +=
-        '  <div class="qnt-reveal' + (hit ? " hit" : pts >= 50 ? " near" : " off") + '">' +
+        // 28 Dec 2026 (owner): id ends in "-result" so the shell anchors the Next / More bar
+        // straight after the answer. Quantosis had no anchor the shell recognised, so when it
+        // left Labs it lost that bar entirely and there was no way onward under the answer.
+        // The shell will not build its Next bar unless it first finds a .mw-sharerow, a -share
+        // <pre> or a .result on the page; only then does it use the -result id to place the bar.
+        // Quantosis has none of those, so it carries both: "result" to pass that check and
+        // #qnt-result so the bar lands directly under the answer. .result is unstyled site-wide.
+        '  <div id="qnt-result" class="result qnt-reveal' + (hit ? " hit" : pts >= 50 ? " near" : " off") + '">' +
         '    <div class="qnt-top">' +
-        '      <p class="qnt-truth"><b>' + fmt(q.v, sc) + "</b>" +
-        (q.lo !== q.hi ? ' <span class="qnt-band">(' + num(q.lo, sc) + " to " + fmt(q.hi, sc) + ")</span>" : "") + "</p>" +
+        // 28 Dec 2026 (owner): the published range and the points out of 100 both came off the
+        // card. The number and the letter grade carry it; the band is still what scoring uses.
+        '      <p class="qnt-truth"><b>' + fmt(q.v, sc) + "</b></p>" +
         '      <div class="qnt-gradebox' + (pts >= 90 ? " cheer" : "") + '">' +
         '        <span class="qnt-grade">' + grade(pts) + "</span>" +
-        '        <span class="qnt-pts">' + pts + "/100</span>" +
         (hit ? "" : '        <span class="qnt-said">you said ' + fmt(ans.guess, sc) + "</span>") +
         "      </div>" +
         "    </div>" +
@@ -188,6 +241,7 @@
     }
     body += "</div>";
     root.innerHTML = body;
+    fillArchive();
 
     var range = document.getElementById("qnt-range"), out = document.getElementById("qnt-val");
     if (range && !ans) {
@@ -201,7 +255,7 @@
       var g = parseFloat(range.value);
       S.ans = S.ans || {};
       S.ans[id] = { guess: g, score: scoreOf(g, q, DAY.difficulty === "Einstein") };
-      S.live = null; save(S); render();
+      S.live = null; finish(); save(S); render();
       setTimeout(settle, 60);
     });
     var nx = document.getElementById("qnt-next");
@@ -251,6 +305,36 @@
     });
   }
 
+  // 28 Dec 2026 (owner): Quantosis never told the shell it was finished. done() only runs when you
+  // step past the last question, and on a one-question day the reveal offers Share instead of Next,
+  // so it was never reached: no done flag, no stats, and therefore no Next / More bar under the
+  // answer, no tick on the home tile and no streak. Mark the day the moment every question is
+  // answered, which is what the rest of the daily games do.
+  var SKEY = "qnt-stats";
+  function dayNum(d) { var p = d.split("-").map(Number); return Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5); }
+  function finish() {
+    if (!DAY || !DAY.ids.every(function (id) { return (S.ans || {})[id]; })) return;
+    var tot = 0;
+    DAY.ids.forEach(function (id) { tot += S.ans[id].score; });
+    var avg = Math.round(tot / DAY.ids.length), win = avg >= 50;
+    S.done = true; S.score = avg; S.win = win;
+    // Only the live day moves the stats, and only once: a ?date= replay of an older day must not.
+    if (TODAY !== LIVE_DAY) return;
+    try {
+      var st = JSON.parse(localStorage.getItem(SKEY)) || null;
+    } catch (e) { st = null; }
+    st = st || { played: 0, wins: 0, streak: 0, best: 0, last: null, dist: [0, 0, 0, 0] };
+    if (st.last === TODAY) return;
+    var yest = st.last && dayNum(TODAY) - dayNum(st.last) === 1;
+    st.played++; if (win) st.wins++;
+    st.streak = win ? (yest ? st.streak + 1 : 1) : 0;
+    st.best = Math.max(st.best, st.streak);
+    st.dist[avg >= 90 ? 0 : avg >= 70 ? 1 : avg >= 50 ? 2 : 3]++;
+    st.last = TODAY;
+    try { localStorage.setItem(SKEY, JSON.stringify(st)); } catch (e) {}
+    if (window.MW_liveDone) window.MW_liveDone("quantosis", win);
+  }
+
   function done() {
     var tot = 0, rows = DAY.ids.map(function (id) {
       var q = DATA.questions[id], a = (S.ans || {})[id] || { score: 0 }, sc = SCALES[q.scale];
@@ -269,6 +353,7 @@
       '  <button type="button" class="qnt-btn" id="qnt-share">Share</button>' +
       '  <p class="qnt-foot">Figures are rounded from published sources, linked on every reveal. Studies vary, so treat them as ballpark. General education, not personal medical advice.</p>' +
       "</div>";
+    fillArchive();
     wireShare(avg);
   }
 

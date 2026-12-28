@@ -67,7 +67,7 @@
         // and the last question has no Finish button: the result is saved on answering and Share sits right here,
         // so the Next / More / Skip bar (shell.js, placed just under the game) is the next thing on screen.
         var last = idx + 1 >= Q.length;
-        $("nm-why").innerHTML = '<div class="mg-why nm-one"><p><b>' + (ok ? "Named it." : "Not quite.") + " " + G.esc(it[0]) + ":</b> " + G.esc(it[3]) + "." + (q.type === "mean" ? " " + G.esc(it[2]) : "") + '</p><p class="nm-ln"><span class="nm-ic">&#128220;</span><span>' + hist(it[4]) + "</span></p>" + (fact ? '<p class="nm-ln"><span class="nm-ic">&#128161;</span><span>' + G.esc(fact) + "</span></p>" : "") + acc(it) + "</div>" +
+        $("nm-why").innerHTML = '<div id="nm-result" class="result mg-why nm-one"><p><b>' + (ok ? "Named it." : "Not quite.") + " " + G.esc(it[0]) + ":</b> " + G.esc(it[3]) + "." + (q.type === "mean" ? " " + G.esc(it[2]) : "") + '</p><p class="nm-ln"><span class="nm-ic">&#128220;</span><span>' + hist(it[4]) + "</span></p>" + (fact ? '<p class="nm-ln"><span class="nm-ic">&#128161;</span><span>' + G.esc(fact) + "</span></p>" : "") + acc(it) + "</div>" +
           (last ? '<div class="nm-done"><span>Today: <b>' + score + "/" + Q.length + "</b> " + marks.join("") + '</span><button class="mg-sbtn" type="button" id="nm-share">Share</button></div>'
             : '<p style="text-align:right;margin-top:10px"><button class="big mg-next" type="button" id="nm-next">Next</button></p>');
         if (last) { record(); $("nm-share").onclick = shareIt; }
@@ -80,6 +80,35 @@
   // { done, win } under "nom-day-<date>" to tick the tile, count the day and hold the streak.
   var SKEY = "nom-stats", DKEY = "nom-day-";
   function dayNum(d) { var p = d.split("-").map(Number); return Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5); }
+  // 28 Dec 2026 (owner): fill the past-days panel. Clicking a day replays it with ?date=,
+  // which Nomulous already supports; a replayed day never touches the stats or the streak.
+  var FIRST = "2026-12-08";
+  function nice(d) {
+    var p = d.split("-").map(Number), M = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    return p[2] + " " + M[p[1] - 1];
+  }
+  function fillArchive() {
+    var l = document.getElementById("nm-alist");
+    if (!l) return;
+    var first = Date.parse(FIRST), end = Date.parse(TODAY), list = [];
+    for (var t = first; t <= end; t += 864e5) list.push(G.localDay(new Date(t)));
+    list.reverse();
+    l.innerHTML = list.map(function (dt) {
+      var num = Math.round((Date.parse(dt) - first) / 864e5) + 1;
+      var rec = G.get(DKEY + dt, null) || G.get("mw-nomulous-" + dt, null);
+      var got = rec && (rec.done || rec.score != null);
+      return '<button type="button" class="arow' + (dt === DAY ? " on" : "") + '" data-d="' + dt + '">' +
+        "<span>#" + num + " \u00b7 " + nice(dt) + "</span>" +
+        '<span class="badge' + (got ? " done" : "") + '">' + (got ? (rec.score > 0 ? "\u2713" : "\u2715") : "\u2013") + "</span></button>";
+    }).join("");
+    Array.prototype.forEach.call(l.querySelectorAll(".arow"), function (b) {
+      b.onclick = function () {
+        var d = b.getAttribute("data-d");
+        location.href = d === TODAY ? location.pathname : location.pathname + "?date=" + d;
+      };
+    });
+  }
+
   function record() {
     var first = !G.get(KEY, null), win = score > 0;
     G.set(KEY, { score: score, marks: marks.join("") });
@@ -100,10 +129,12 @@
       }
     }
     if (first && window.MW_liveDone) window.MW_liveDone("nomulous"); // counts towards "popular today" on the home page (first finish of the day only)
+    fillArchive();
   }
   function shareIt() { G.share("Nomulous " + DAY + " 🏛️ " + score + "/" + Q.length + "\n" + marks.join("") + "\nName the sign. maladywise.com/nomulous/"); }
   function start() { idx = 0; score = 0; marks = []; LOG = []; r = G.rng("nomulous-" + DAY); $("nm-s").textContent = 0; $("nm-intro").hidden = true; $("nm-game").hidden = false; card(); }
   var done = G.get(KEY, null);
   if (done) { $("nm-play").textContent = "Play again"; $("nm-best").innerHTML = "Today: <b>" + done.score + "/" + Q.length + "</b> " + (done.marks || ""); }
   $("nm-play").onclick = start;
+  fillArchive();
 })();
