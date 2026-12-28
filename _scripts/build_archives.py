@@ -24,7 +24,7 @@ import json
 import os
 import re
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import static_nav  # plain footer links (run again at the end of main)
@@ -454,6 +454,116 @@ def r_sudokrine(x, ctx):
             + labelled("Technique:", tech))
 
 
+# ---------- Nomulous and Bunkemia: banks in JavaScript, not dated puzzle files ----------
+# Both pick the day's item from a bank held in JS, so the archive has to work out what each past
+# date served rather than read it. Verified against the live games in the browser on 28 Dec 2026.
+
+_M32 = 0xFFFFFFFF
+
+
+def _imul(a, b):
+    """JavaScript Math.imul: 32-bit signed multiply."""
+    r = (a & _M32) * (b & _M32) & _M32
+    return r - 0x100000000 if r > 0x7FFFFFFF else r
+
+
+def _mg_rng(seed):
+    """assets/mg.js rng(): FNV-1a over the seed, then mulberry32."""
+    h = 2166136261
+    for ch in seed:
+        h = (h ^ ord(ch)) & _M32
+        h = _imul(h, 16777619) & _M32
+    state = [h & _M32]
+
+    def nxt():
+        state[0] = (state[0] + 0x6D2B79F5) & _M32
+        t = state[0]
+        t = _imul(t ^ (t >> 15), t | 1) & _M32
+        t = (t ^ (t + _imul(t ^ (t >> 7), t | 61))) & _M32
+        return ((t ^ (t >> 14)) & _M32) / 4294967296
+    return nxt
+
+
+def _mg_shuffle(a, r):
+    """assets/mg.js shuffle(): Fisher-Yates, same direction and same rounding as the JS."""
+    a = list(a)
+    for i in range(len(a) - 1, 0, -1):
+        j = int(r() * (i + 1))
+        a[i], a[j] = a[j], a[i]
+    return a
+
+
+def _js_array(path, marker):
+    """Pull one array literal out of a JS file. These two are plain JSON once isolated."""
+    with open(os.path.join(ROOT, path), encoding="utf-8") as fh:
+        s = fh.read()
+    i = s.index(marker)
+    j = s.index("[", i)
+    depth = 0
+    for k in range(j, len(s)):
+        if s[k] == "[":
+            depth += 1
+        elif s[k] == "]":
+            depth -= 1
+            if depth == 0:
+                break
+    return json.loads(s[j:k + 1])
+
+
+def _days_from(first):
+    """Every date from first up to yesterday. Archives never show today or later."""
+    d0 = date(*[int(x) for x in first.split("-")])
+    end = date.today() - timedelta(days=1)
+    out, d = [], d0
+    while d <= end:
+        out.append(d)
+        d += timedelta(days=1)
+    return out
+
+
+def load_nomulous():
+    """ORDER = shuffle(bank, rng("nomulous-order-v1")), then ORDER[dayNumber % len]."""
+    bank = _js_array("nomulous/signs.js", "window.NOMULOUS")
+    order = _mg_shuffle(bank, _mg_rng("nomulous-order-v1"))
+    out = []
+    for n, d in enumerate(_days_from("2026-12-08"), start=1):
+        it = order[(d - date(1970, 1, 1)).days % len(order)]
+        out.append({"date": d.isoformat(), "number": n, "item": it})
+    return out
+
+
+def r_nomulous(x, ctx):
+    it = x.get("item") or []
+    name, kind, seen, means, hist = (list(it) + ["", "", "", "", ""])[:5]
+    return ('<p class="ar-ans"><b>Answer:</b> %s</p>' % esc(name)
+            + labelled("", means)
+            + labelled("What you see:", seen)
+            + labelled("Named after:", hist)
+            + (p(esc(kind.title()), "ar-sub") if kind else ""))
+
+
+def load_bunkemia():
+    """FLAT = every claim in order; todayIdx() = dayNumber % len(FLAT)."""
+    groups = _js_array("bunkemia/index.html", "var R=")
+    flat = [c for g in groups for c in g]
+    out = []
+    for n, d in enumerate(_days_from("2026-12-10"), start=1):
+        c = flat[(d - date(1970, 1, 1)).days % len(flat)]
+        out.append({"date": d.isoformat(), "number": n, "claim": c})
+    return out
+
+
+def r_bunkemia(x, ctx):
+    c = list(x.get("claim") or [])
+    cat, text, _flag, verdict, why = (c + ["", "", "", "", ""])[:5]
+    src = c[5] if len(c) > 5 else ""
+    return ((p(esc(cat), "ar-sub") if cat else "")
+            + p(esc(text), "ar-q")
+            + ('<p class="ar-ans"><b>Verdict:</b> %s</p>' % esc(verdict) if verdict else "")
+            + labelled("", why)
+            + labelled("Source:", src))
+
+
 # ---------- game list (ids match MW_GAMES in assets/games.js) ----------
 
 GAMES = [
@@ -483,6 +593,18 @@ GAMES = [
      "h1": "Sudokrine archive: past medical sudoku words",
      "desc": "Every past Sudokrine medical sudoku: the hidden word, the technique the grid needed and the fact behind it.",
      "lede": "Every past grid, with its hidden word and the fact behind it. Newest first."},
+    {"id": "nomulous", "folder": "nomulous", "name": "Nomulous",
+     "load": load_nomulous, "render": r_nomulous,
+     "title": "Medical Eponym Archive: Past Nomulous Answers",
+     "h1": "Nomulous archive: past medical eponyms",
+     "desc": "Every past Nomulous eponym: the sign, test, triad or syndrome, what it means and who it is named after.",
+     "lede": "Every past eponym, with what it means and the person behind the name. Newest first."},
+    {"id": "bunkemia", "folder": "bunkemia", "name": "Bunkemia",
+     "load": load_bunkemia, "render": r_bunkemia,
+     "title": "Medical Myths Archive: Past Bunkemia Claims",
+     "h1": "Bunkemia archive: past myth or medicine claims",
+     "desc": "Every past Bunkemia claim: whether it is real medicine or bunk, what the evidence shows and the study behind it.",
+     "lede": "Every past claim, with the verdict and the evidence behind it. Newest first."},
     {"id": "dx", "folder": "dxtective", "name": "Dxtective",
      "load": lambda: load_months("cases"), "render": r_dx,
      "title": "Diagnosis Game Archive: Past Dxtective Cases", "h1": "Dxtective archive: past diagnosis game cases",
