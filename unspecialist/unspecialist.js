@@ -399,6 +399,8 @@
       return '<section class="us-dsec' + (done ? " done" : "") + '"><h3 class="us-dh">' +
         '<span class="us-dtick">' + (done ? "&#10003;" : "") + "</span>" + title + "</h3>" + body + "</section>";
     }
+    var decideOpen = !!cur.decide || cur.dx !== null || (cur.plan && cur.plan.length) ||
+      cur.safety !== null || cur.bill !== null;
     var lk = planLinks(c);
     var pm = procMins(c, cur.used), ex = extrasOf(c), sel = cur.extra || [];
     var billBody = '<p class="us-plabel">Time with the patient so far: <b>' + (mins - pm) + " min</b>" +
@@ -435,7 +437,14 @@
       "</div>" +
       chipGroup(c, cur, "h", "Ask (each costs time)") + (notes ? '<div class="us-notes">' + notes + "</div>" : "") +
       chipGroup(c, cur, "e", "Examine") + chipGroup(c, cur, "t", "Tests and actions") +
-      '<div class="us-decide">' + panel + "</div>" +
+      // 28 Dec 2026 (owner): the diagnosis list sat open from the first second, so the
+      // differential was handed over before a single question had been asked. It now waits
+      // behind a tap. Anything already chosen keeps it open, so a part-finished consult is
+      // never hidden, and nothing is lost by opening it early: it is a prompt, not a lock.
+      (decideOpen
+        ? '<div class="us-decide">' + panel + "</div>"
+        : '<button type="button" class="us-btn us-ready" data-act="decide">Ready to decide</button>' +
+          '<p class="us-readynote">The diagnosis list opens when you are. Ask, examine and test first.</p>') +
       '<button type="button" class="us-btn" data-act="finish"' + (ready ? "" : " disabled") + ">" + (ready ? "Finish consult" : "Choose a diagnosis, plan, safety-net and billing") + "</button>" +
       '<div class="us-scored"><span class="us-kick">Scored on</span><div class="us-five"><span>Safety</span><span>Accuracy</span><span>Time</span><span>Patient</span><span>Billing</span></div><span class="us-fu">' + fu + "</span></div>";
   }
@@ -788,6 +797,7 @@
       else { cur[kind] = k; var order = ["dx", "plan", "safety", "bill"], nx = order[order.indexOf(kind) + 1]; if (nx && (nx === "plan" ? !cur.plan.length : cur[nx] === null)) cur.tab = nx; }
       save(); render(true); return;
     }
+    if (act === "decide" && cur) { cur.decide = true; save(); return render(true); }
     if (act === "finish") return finishConsult();
     if (act === "istart") { var ib = inboxDay(); if (!ib.start) { ib.start = Date.now(); save(); } return render(); }
     if (act === "iact") { var ib2 = inboxDay(); if (ib2.done) return; ib2.ans[b.getAttribute("data-id")] = b.getAttribute("data-v"); save(); render(true); return; }
