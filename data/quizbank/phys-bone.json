@@ -1,1 +1,574 @@
-{"id":"phys-bone","extra":[{"q":"What is the smallest bone in the body?","a":"Stapes","w":["Incus","Malleus","Pisiform"],"e":"About 3 mm long, in the middle ear.","d":"2026-10-20","src":"Triviosis #3"},{"q":"What is the longest bone in the body?","a":"Femur","w":["Tibia","Humerus","Fibula"],"e":"Roughly a quarter of your height.","d":"2026-10-20","src":"Triviosis #3"},{"q":"Which nerve is the “funny bone”?","a":"Ulnar nerve","w":["Radial nerve","Median nerve","Axillary nerve"],"e":"It runs behind the medial epicondyle of the elbow with little padding.","d":"2026-10-20","src":"Triviosis #3"},{"q":"Which carpal bone is most commonly fractured?","a":"Scaphoid","w":["Lunate","Hamate","Trapezium"],"e":"Tenderness in the anatomical snuffbox is the clue. X-rays can miss it early.","d":"2026-10-20","src":"Triviosis #3"},{"q":"What is the most common type of kidney stone?","a":"Calcium oxalate","w":["Uric acid","Struvite","Cystine"],"e":"About three-quarters of kidney stones are calcium-based, mostly calcium oxalate. Drinking plenty of water is the best prevention.","d":"2026-11-04","src":"Triviosis #18"},{"q":"The thymus and inferior parathyroid glands develop from which pharyngeal pouch?","a":"The third","w":["The first","The second","The fourth"],"e":"Which explains the immune and calcium problems. Inferior glands, third pouch: embryology enjoys being confusing.","d":"2026-11-22","src":"Triviosis #36"},{"q":"In 1974, Shirley Nolan, searching for a match for her son Anthony, founded the world’s first?","a":"Bone marrow donor register","w":["Cord blood bank","Children’s hospice","Blood bank for rare groups"],"e":"Anthony died in 1979. The register she started has saved thousands of lives.","d":"2026-12-05","src":"Triviosis #49"},{"q":"Which vitamin deficiency causes night blindness?","a":"Vitamin A","w":["Vitamin C","Vitamin D","Vitamin K"],"e":"It’s needed to make the light-sensing pigment in rods.","d":"2027-01-04","src":"Triviosis #79"},{"q":"Astronauts on long missions lose bone density at roughly what rate?","a":"About 1% a month","w":["About 1% a year","About 10% a month","None, if they exercise"],"e":"Weight-bearing matters: bones need load to stay strong.","d":"2027-01-07","src":"Triviosis #82"},{"q":"Which tiny bone sits against the oval window of the cochlea?","a":"Stapes","w":["Hyoid","Incus","Malleus"],"e":"The stapes (stirrup) is the smallest bone in the body, about 3 mm long.","d":"2026-01-01","src":"Ear Physiology Quiz","href":"/physiology-quiz/ear/"},{"q":"Which hormone made by the kidneys tells the bone marrow to make red cells?","a":"Erythropoietin (EPO)","w":["Insulin","Calcitriol","Renin"],"e":"Kidney disease causes anaemia partly through low EPO.","d":"2026-01-01","src":"Kidney Physiology Quiz","href":"/physiology-quiz/kidney/"},{"q":"The kidneys activate vitamin D into…","a":"Calcitriol","w":["Calcitonin","Retinol","Cholecalciferol"],"e":"That’s why kidney failure affects calcium and bones.","d":"2026-01-01","src":"Kidney Physiology Quiz","href":"/physiology-quiz/kidney/"},{"q":"Skin makes vitamin D when exposed to…","a":"UVB light","w":["UVA light","Infrared light","Blue light"],"e":"UVB converts 7-dehydrocholesterol to vitamin D3.","d":"2026-01-01","src":"Skin Physiology Quiz","href":"/physiology-quiz/skin/"},{"q":"Which tooth is attached to the jaw by a ligament, not fused to bone?","a":"All teeth","w":["Only molars","Only incisors","Only wisdom teeth"],"e":"The periodontal ligament lets teeth move slightly. That’s how braces work.","d":"2026-01-01","src":"Teeth Physiology Quiz","href":"/physiology-quiz/teeth/"}]}
+{
+ "id": "phys-bone",
+ "extra": [
+  {
+   "q": "What is the smallest bone in the body?",
+   "a": "Stapes",
+   "w": [
+    "Incus",
+    "Malleus",
+    "Pisiform"
+   ],
+   "e": "About 3 mm long, in the middle ear.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "What is the longest bone in the body?",
+   "a": "Femur",
+   "w": [
+    "Tibia",
+    "Humerus",
+    "Fibula"
+   ],
+   "e": "Roughly a quarter of your height.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "Which nerve is the “funny bone”?",
+   "a": "Ulnar nerve",
+   "w": [
+    "Radial nerve",
+    "Median nerve",
+    "Axillary nerve"
+   ],
+   "e": "It runs behind the medial epicondyle of the elbow with little padding.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "Which carpal bone is most commonly fractured?",
+   "a": "Scaphoid",
+   "w": [
+    "Lunate",
+    "Hamate",
+    "Trapezium"
+   ],
+   "e": "Tenderness in the anatomical snuffbox is the clue. X-rays can miss it early.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "What is the most common type of kidney stone?",
+   "a": "Calcium oxalate",
+   "w": [
+    "Uric acid",
+    "Struvite",
+    "Cystine"
+   ],
+   "e": "About three-quarters of kidney stones are calcium-based, mostly calcium oxalate. Drinking plenty of water is the best prevention.",
+   "d": "2026-11-04",
+   "src": "Triviosis #18"
+  },
+  {
+   "q": "The thymus and inferior parathyroid glands develop from which pharyngeal pouch?",
+   "a": "The third",
+   "w": [
+    "The first",
+    "The second",
+    "The fourth"
+   ],
+   "e": "Which explains the immune and calcium problems. Inferior glands, third pouch: embryology enjoys being confusing.",
+   "d": "2026-11-22",
+   "src": "Triviosis #36"
+  },
+  {
+   "q": "In 1974, Shirley Nolan, searching for a match for her son Anthony, founded the world’s first?",
+   "a": "Bone marrow donor register",
+   "w": [
+    "Cord blood bank",
+    "Children’s hospice",
+    "Blood bank for rare groups"
+   ],
+   "e": "Anthony died in 1979. The register she started has saved thousands of lives.",
+   "d": "2026-12-05",
+   "src": "Triviosis #49"
+  },
+  {
+   "q": "Which vitamin deficiency causes night blindness?",
+   "a": "Vitamin A",
+   "w": [
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "e": "It’s needed to make the light-sensing pigment in rods.",
+   "d": "2027-01-04",
+   "src": "Triviosis #79"
+  },
+  {
+   "q": "Astronauts on long missions lose bone density at roughly what rate?",
+   "a": "About 1% a month",
+   "w": [
+    "About 1% a year",
+    "About 10% a month",
+    "None, if they exercise"
+   ],
+   "e": "Weight-bearing matters: bones need load to stay strong.",
+   "d": "2027-01-07",
+   "src": "Triviosis #82"
+  },
+  {
+   "q": "Which tiny bone sits against the oval window of the cochlea?",
+   "a": "Stapes",
+   "w": [
+    "Hyoid",
+    "Incus",
+    "Malleus"
+   ],
+   "e": "The stapes (stirrup) is the smallest bone in the body, about 3 mm long.",
+   "d": "2026-01-01",
+   "src": "Ear Physiology Quiz",
+   "href": "/physiology-quiz/ear/"
+  },
+  {
+   "q": "Which hormone made by the kidneys tells the bone marrow to make red cells?",
+   "a": "Erythropoietin (EPO)",
+   "w": [
+    "Insulin",
+    "Calcitriol",
+    "Renin"
+   ],
+   "e": "Kidney disease causes anaemia partly through low EPO.",
+   "d": "2026-01-01",
+   "src": "Kidney Physiology Quiz",
+   "href": "/physiology-quiz/kidney/"
+  },
+  {
+   "q": "The kidneys activate vitamin D into…",
+   "a": "Calcitriol",
+   "w": [
+    "Calcitonin",
+    "Retinol",
+    "Cholecalciferol"
+   ],
+   "e": "That’s why kidney failure affects calcium and bones.",
+   "d": "2026-01-01",
+   "src": "Kidney Physiology Quiz",
+   "href": "/physiology-quiz/kidney/"
+  },
+  {
+   "q": "Skin makes vitamin D when exposed to…",
+   "a": "UVB light",
+   "w": [
+    "UVA light",
+    "Infrared light",
+    "Blue light"
+   ],
+   "e": "UVB converts 7-dehydrocholesterol to vitamin D3.",
+   "d": "2026-01-01",
+   "src": "Skin Physiology Quiz",
+   "href": "/physiology-quiz/skin/"
+  },
+  {
+   "q": "Which tooth is attached to the jaw by a ligament, not fused to bone?",
+   "a": "All teeth",
+   "w": [
+    "Only molars",
+    "Only incisors",
+    "Only wisdom teeth"
+   ],
+   "e": "The periodontal ligament lets teeth move slightly. That’s how braces work.",
+   "d": "2026-01-01",
+   "src": "Teeth Physiology Quiz",
+   "href": "/physiology-quiz/teeth/"
+  },
+  {
+   "q": "Which cells build new bone?",
+   "a": "Osteoblasts",
+   "w": [
+    "Osteoclasts",
+    "Chondrocytes",
+    "Fibroblasts"
+   ],
+   "e": "Blasts build, clasts carve. Osteocytes are retired osteoblasts trapped in the matrix.",
+   "lv": 1
+  },
+  {
+   "q": "Which cells break bone down?",
+   "a": "Osteoclasts",
+   "w": [
+    "Osteoblasts",
+    "Osteocytes",
+    "Chondroblasts"
+   ],
+   "e": "Large multinucleate cells that dissolve mineral and digest collagen.",
+   "lv": 1
+  },
+  {
+   "q": "The mineral that makes bone hard is mainly?",
+   "a": "Calcium phosphate",
+   "w": [
+    "Calcium chloride",
+    "Sodium carbonate",
+    "Magnesium sulfate"
+   ],
+   "e": "As hydroxyapatite crystals laid down along collagen fibres.",
+   "lv": 1
+  },
+  {
+   "q": "Which protein gives bone its flexibility?",
+   "a": "Collagen",
+   "w": [
+    "Keratin",
+    "Elastin",
+    "Albumin"
+   ],
+   "e": "Mineral gives stiffness, collagen gives toughness. Lose the collagen and bone shatters like chalk.",
+   "lv": 1
+  },
+  {
+   "q": "Red bone marrow mainly produces?",
+   "a": "Blood cells",
+   "w": [
+    "Fat stores",
+    "Cartilage",
+    "Joint fluid"
+   ],
+   "e": "Yellow marrow is mostly fat, and red marrow retreats to the axial skeleton with age.",
+   "lv": 1
+  },
+  {
+   "q": "How many bones are in an adult human skeleton?",
+   "a": "206",
+   "w": [
+    "187",
+    "226",
+    "256"
+   ],
+   "e": "Babies have around 270; many fuse during growth, particularly in the skull and pelvis.",
+   "lv": 1
+  },
+  {
+   "q": "The growth plate in a child's bone is called the?",
+   "a": "Epiphyseal plate",
+   "w": [
+    "Periosteal plate",
+    "Diaphyseal plate",
+    "Metaphyseal plate"
+   ],
+   "e": "Cartilage that lengthens the bone and then closes once growth finishes.",
+   "lv": 1
+  },
+  {
+   "q": "The tough membrane covering the outside of bone is the?",
+   "a": "Periosteum",
+   "w": [
+    "Endosteum",
+    "Perichondrium",
+    "Synovium"
+   ],
+   "e": "Richly supplied with nerves, which is why a knock to the shin hurts so much.",
+   "lv": 1
+  },
+  {
+   "q": "Which vitamin is needed to absorb calcium from the gut?",
+   "a": "Vitamin D",
+   "w": [
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12"
+   ],
+   "e": "Without it, dietary calcium largely passes through.",
+   "lv": 1
+  },
+  {
+   "q": "Which hormone raises blood calcium?",
+   "a": "Parathyroid hormone",
+   "w": [
+    "Calcitonin from the thyroid",
+    "Insulin from the pancreas",
+    "Thyroxine from the thyroid"
+   ],
+   "e": "It pulls calcium from bone, holds it back at the kidney and activates vitamin D. Calcitonin does the reverse.",
+   "lv": 2
+  },
+  {
+   "q": "Bone is constantly remodelled, replacing about what share each year?",
+   "a": "Around 10%",
+   "w": [
+    "Around 1%",
+    "Around 30%",
+    "Around 60%"
+   ],
+   "e": "The whole adult skeleton turns over roughly every ten years.",
+   "lv": 2
+  },
+  {
+   "q": "Bones get stronger with weight-bearing exercise because?",
+   "a": "Loading stimulates building",
+   "w": [
+    "Muscles pad the bone",
+    "Blood flow adds mineral",
+    "Cartilage thickens over it"
+   ],
+   "e": "Wolff's law: bone adapts to the loads placed on it. This is why astronauts lose it so fast.",
+   "lv": 2
+  },
+  {
+   "q": "Which vitamin deficiency causes rickets in children?",
+   "a": "Vitamin D",
+   "w": [
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin K"
+   ],
+   "e": "Soft, under-mineralised bone that bows under weight. The adult version is osteomalacia.",
+   "lv": 2
+  },
+  {
+   "q": "Which vitamin deficiency causes scurvy, with poor bone and wound healing?",
+   "a": "Vitamin C",
+   "w": [
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin B6"
+   ],
+   "e": "Collagen cannot be cross-linked properly without it.",
+   "lv": 2
+  },
+  {
+   "q": "Peak bone mass is usually reached by about age?",
+   "a": "Thirty",
+   "w": [
+    "Fifteen",
+    "Fifty",
+    "Sixty-five"
+   ],
+   "e": "Everything after that is managing the decline, which is why adolescence matters so much for later fracture risk.",
+   "lv": 2
+  },
+  {
+   "q": "Osteoporosis is defined by?",
+   "a": "Low bone density",
+   "w": [
+    "Soft under-mineralised bone",
+    "Inflamed joint linings",
+    "Abnormal bone shape"
+   ],
+   "e": "Normal mineralisation but less bone. Osteomalacia is the one where the mineral is missing.",
+   "lv": 2
+  },
+  {
+   "q": "Which bone cell senses mechanical strain?",
+   "a": "Osteocytes",
+   "w": [
+    "Osteoblasts",
+    "Osteoclasts",
+    "Chondrocytes"
+   ],
+   "e": "Sitting in tiny lacunae, networked by fine processes, they tell the other cells where bone is needed.",
+   "lv": 2
+  },
+  {
+   "q": "Compact bone differs from spongy bone in being?",
+   "a": "Dense and solid",
+   "w": [
+    "Light and porous",
+    "Soft and flexible",
+    "Fluid filled"
+   ],
+   "e": "Compact bone forms the shaft; spongy bone fills the ends and houses marrow.",
+   "lv": 2
+  },
+  {
+   "q": "Which hormone's loss at menopause speeds bone loss?",
+   "a": "Oestrogen",
+   "w": [
+    "Progesterone",
+    "Prolactin",
+    "Cortisol"
+   ],
+   "e": "It restrains osteoclasts, so losing it lets bone resorption run ahead of formation.",
+   "lv": 2
+  },
+  {
+   "q": "Long-term steroid use weakens bone mainly by?",
+   "a": "Suppressing bone formation",
+   "w": [
+    "Blocking calcium absorption",
+    "Increasing vitamin D use",
+    "Thinning the periosteum"
+   ],
+   "e": "Osteoblasts are suppressed and apoptose. It also raises fracture risk at a higher density than usual.",
+   "lv": 3
+  },
+  {
+   "q": "A stress fracture differs from a traumatic fracture in that it follows?",
+   "a": "Repeated loading",
+   "w": [
+    "A single heavy blow",
+    "A twisting injury",
+    "A fall from height"
+   ],
+   "e": "Often missed on early films. A bone scan or MRI shows it well before an X-ray does.",
+   "lv": 3
+  },
+  {
+   "q": "Which fracture is classically seen with osteoporosis in the spine?",
+   "a": "Vertebral compression",
+   "w": [
+    "Spiral fracture",
+    "Greenstick fracture",
+    "Avulsion fracture"
+   ],
+   "e": "Often painless and found by chance, with loss of height and a stoop over time.",
+   "lv": 3
+  },
+  {
+   "q": "A greenstick fracture occurs in children because their bone is?",
+   "a": "More flexible",
+   "w": [
+    "More brittle",
+    "More mineralised",
+    "Thinner overall"
+   ],
+   "e": "It bends and cracks on one side like a green twig rather than snapping through.",
+   "lv": 3
+  },
+  {
+   "q": "Avascular necrosis is most feared in which hip structure?",
+   "a": "The femoral head",
+   "w": [
+    "The greater trochanter",
+    "The femoral shaft",
+    "The acetabulum"
+   ],
+   "e": "Its blood supply runs up the neck, so a displaced neck fracture can cut it off.",
+   "lv": 3
+  },
+  {
+   "q": "Paget's disease of bone produces bone that is?",
+   "a": "Larger but weaker",
+   "w": [
+    "Smaller and denser",
+    "Normal but softer",
+    "Thin and brittle"
+   ],
+   "e": "Chaotic, rapid turnover. Alkaline phosphatase is typically high with normal calcium.",
+   "lv": 3
+  },
+  {
+   "q": "A raised alkaline phosphatase with normal calcium suggests?",
+   "a": "Increased bone turnover",
+   "w": [
+    "Parathyroid overactivity",
+    "Vitamin D toxicity",
+    "Multiple myeloma"
+   ],
+   "e": "Paget's, healing fracture, or bone metastases. Liver disease is the other source to exclude.",
+   "lv": 3
+  },
+  {
+   "q": "Which cancers most often spread to bone?",
+   "a": "Breast and prostate",
+   "w": [
+    "Brain and spinal cord",
+    "Skin and lip",
+    "Testis and ovary"
+   ],
+   "e": "Along with lung, kidney and thyroid. Prostate deposits are typically sclerotic rather than lytic.",
+   "lv": 3
+  },
+  {
+   "q": "Bone pain that is worse at night and relieved by aspirin suggests?",
+   "a": "Osteoid osteoma",
+   "w": [
+    "A stress fracture",
+    "Osteomyelitis",
+    "A simple bone cyst"
+   ],
+   "e": "A small benign tumour producing prostaglandins, most often in a young adult.",
+   "lv": 3
+  },
+  {
+   "q": "Hypercalcaemia of malignancy most often works by?",
+   "a": "Releasing a PTH-like protein",
+   "w": [
+    "Blocking the action of vitamin D",
+    "Raising calcitonin from the thyroid",
+    "Damaging the kidneys directly"
+   ],
+   "e": "PTHrP. Bony metastases are the other mechanism. Thirst, confusion and constipation are the clues.",
+   "lv": 3
+  },
+  {
+   "q": "Osteogenesis imperfecta is usually a defect in?",
+   "a": "Type I collagen",
+   "w": [
+    "Type II collagen",
+    "Hydroxyapatite",
+    "Alkaline phosphatase"
+   ],
+   "e": "Brittle bones, often with blue sclerae and early hearing loss. Severity varies enormously.",
+   "lv": 4
+  },
+  {
+   "q": "Osteopetrosis causes dense but fragile bone because?",
+   "a": "Osteoclasts fail",
+   "w": [
+    "Osteoblasts fail",
+    "Collagen is absent",
+    "Calcium is excessive"
+   ],
+   "e": "Without resorption the bone cannot be remodelled, so it piles up and marrow space is squeezed out.",
+   "lv": 4
+  },
+  {
+   "q": "Which drug class works by inhibiting osteoclasts and binding to bone?",
+   "a": "Bisphosphonates",
+   "w": [
+    "Loop diuretics",
+    "Proton pump inhibitors",
+    "Beta blockers"
+   ],
+   "e": "They sit in the mineral for years. Rare jaw necrosis and atypical femoral fractures are why drug holidays exist.",
+   "lv": 4
+  },
+  {
+   "q": "Renal osteodystrophy arises because failing kidneys cannot?",
+   "a": "Activate vitamin D",
+   "w": [
+    "Absorb dietary calcium",
+    "Produce parathyroid hormone",
+    "Excrete calcium at all"
+   ],
+   "e": "Phosphate also climbs, driving secondary hyperparathyroidism and a mix of bone disease.",
+   "lv": 4
+  },
+  {
+   "q": "Which bone tumour classically shows a sunburst pattern in a teenager?",
+   "a": "Osteosarcoma",
+   "w": [
+    "Ewing sarcoma",
+    "Osteochondroma",
+    "Giant cell tumour"
+   ],
+   "e": "Around the knee most often. Ewing's gives an onion-skin periosteal reaction instead.",
+   "lv": 4
+  },
+  {
+   "q": "Fracture healing passes through haematoma, soft callus, hard callus and?",
+   "a": "Remodelling",
+   "w": [
+    "Resorption",
+    "Ossification",
+    "Calcification"
+   ],
+   "e": "The last stage runs for months to years, reshaping the bone along the lines of stress.",
+   "lv": 4
+  },
+  {
+   "q": "Which joint type allows the widest range of movement?",
+   "a": "Ball and socket",
+   "w": [
+    "A simple hinge joint",
+    "A rotating pivot joint",
+    "A curved saddle joint"
+   ],
+   "e": "The shoulder and hip. The shoulder trades stability for range, which is why it dislocates so readily.",
+   "lv": 1
+  }
+ ]
+}

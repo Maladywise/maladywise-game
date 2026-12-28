@@ -1,1 +1,555 @@
-{"id":"dosage-calculation","extra":[{"q":"How many micrograms are in 1 gram?","a":"1,000,000","w":["1,000","100,000","10,000,000"],"e":"Gram to milligram to microgram, each a factor of a thousand.","lv":1},{"q":"Ordered: 500 mg. Stock: 250 mg tablets. How many tablets?","a":"2","w":["1","3","4"],"e":"Dose wanted divided by dose per tablet.","lv":1},{"q":"How many millilitres are in 1 litre?","a":"1,000","w":["100","10","10,000"],"e":"The commonest unit slip in fluid prescribing, and the easiest to avoid.","lv":1},{"q":"Ordered: furosemide 60 mg. Stock: 40 mg tablets. How many tablets?","a":"1.5","w":["1","2","3"],"e":"Sixty divided by forty. A scored tablet can be halved; a modified-release one cannot.","lv":2},{"q":"Ordered: 1.2 g of a drug. Stock: 600 mg vials. How many vials?","a":"2","w":["1","3","12"],"e":"Convert to the same unit first: 1.2 g is 1,200 mg.","lv":2},{"q":"A child weighs 15 kg and needs 10 mg/kg. What is the dose?","a":"150 mg","w":["15 mg","1.5 mg","1,500 mg"],"e":"Weight multiplied by dose per kilogram. Always check against the stated maximum adult dose.","lv":2},{"q":"Ordered: 1,500 mL over 12 hours. What is the pump rate?","a":"125 mL/h","w":["150 mL/h","100 mL/h","12.5 mL/h"],"e":"Volume divided by hours.","lv":2},{"q":"How many milligrams of adrenaline are in 1 mL of a 1:10,000 solution?","a":"0.1 mg","w":["1 mg","0.01 mg","10 mg"],"e":"1:10,000 means 1 g in 10,000 mL, so 0.1 mg per mL. This is the arrest strength; 1:1,000 is ten times stronger.","lv":3},{"q":"How many grams of sodium chloride are in 1 litre of 0.9% saline?","a":"9 g","w":["0.9 g","90 g","0.09 g"],"e":"A percentage solution is grams per 100 mL, so 0.9 g per 100 mL is 9 g per litre.","lv":3},{"q":"A 2% lidocaine solution contains how many mg per mL?","a":"20 mg","w":["2 mg","200 mg","0.2 mg"],"e":"Percentage times ten gives mg per mL. Useful for staying under the maximum safe dose.","lv":3},{"q":"Ordered: 1,000 mL over 6 hours with a 15 drops/mL giving set. Roughly how many drops a minute?","a":"About 42","w":["About 21","About 60","About 125"],"e":"Volume times drop factor, divided by total minutes: 1,000 x 15 / 360.","lv":3},{"q":"An infusion runs at 2 mg/min. How many mg in 4 hours?","a":"480 mg","w":["120 mg","240 mg","960 mg"],"e":"Two milligrams times 240 minutes.","lv":3},{"q":"Ordered: dopamine 5 microgram/kg/min for an 80 kg patient. Stock: 400 mg in 250 mL. What is the rate?","a":"15 mL/h","w":["1.5 mL/h","24 mL/h","150 mL/h"],"e":"Needs 400 microgram/min, which is 24 mg/h. The bag holds 1.6 mg/mL, so 24 divided by 1.6 is 15 mL/h.","lv":4},{"q":"Why is a trailing zero such as \"5.0 mg\" never written on a chart?","a":"A missed decimal point reads as 50 mg","w":["It is harder to read","It wastes ink","It is not standard English"],"e":"A tenfold overdose from one faint mark. The matching rule is to always write a leading zero: 0.5, never .5.","lv":4}]}
+{
+ "id": "dosage-calculation",
+ "extra": [
+  {
+   "q": "How many micrograms are in 1 gram?",
+   "a": "1,000,000",
+   "w": [
+    "1,000",
+    "100,000",
+    "10,000,000"
+   ],
+   "e": "Gram to milligram to microgram, each a factor of a thousand.",
+   "lv": 1
+  },
+  {
+   "q": "Ordered: 500 mg. Stock: 250 mg tablets. How many tablets?",
+   "a": "2",
+   "w": [
+    "1",
+    "3",
+    "4"
+   ],
+   "e": "Dose wanted divided by dose per tablet.",
+   "lv": 1
+  },
+  {
+   "q": "How many millilitres are in 1 litre?",
+   "a": "1,000",
+   "w": [
+    "100",
+    "10",
+    "10,000"
+   ],
+   "e": "The commonest unit slip in fluid prescribing, and the easiest to avoid.",
+   "lv": 1
+  },
+  {
+   "q": "Ordered: furosemide 60 mg. Stock: 40 mg tablets. How many tablets?",
+   "a": "1.5",
+   "w": [
+    "1",
+    "2",
+    "3"
+   ],
+   "e": "Sixty divided by forty. A scored tablet can be halved; a modified-release one cannot.",
+   "lv": 2
+  },
+  {
+   "q": "Ordered: 1.2 g of a drug. Stock: 600 mg vials. How many vials?",
+   "a": "2",
+   "w": [
+    "1",
+    "3",
+    "12"
+   ],
+   "e": "Convert to the same unit first: 1.2 g is 1,200 mg.",
+   "lv": 2
+  },
+  {
+   "q": "A child weighs 15 kg and needs 10 mg/kg. What is the dose?",
+   "a": "150 mg",
+   "w": [
+    "15 mg",
+    "1.5 mg",
+    "1,500 mg"
+   ],
+   "e": "Weight multiplied by dose per kilogram. Always check against the stated maximum adult dose.",
+   "lv": 2
+  },
+  {
+   "q": "Ordered: 1,500 mL over 12 hours. What is the pump rate?",
+   "a": "125 mL/h",
+   "w": [
+    "150 mL/h",
+    "100 mL/h",
+    "12.5 mL/h"
+   ],
+   "e": "Volume divided by hours.",
+   "lv": 2
+  },
+  {
+   "q": "How many milligrams of adrenaline are in 1 mL of a 1:10,000 solution?",
+   "a": "0.1 mg",
+   "w": [
+    "1 mg",
+    "0.01 mg",
+    "10 mg"
+   ],
+   "e": "1:10,000 means 1 g in 10,000 mL, so 0.1 mg per mL. This is the arrest strength; 1:1,000 is ten times stronger.",
+   "lv": 3
+  },
+  {
+   "q": "How many grams of sodium chloride are in 1 litre of 0.9% saline?",
+   "a": "9 g",
+   "w": [
+    "0.9 g",
+    "90 g",
+    "0.09 g"
+   ],
+   "e": "A percentage solution is grams per 100 mL, so 0.9 g per 100 mL is 9 g per litre.",
+   "lv": 3
+  },
+  {
+   "q": "A 2% lidocaine solution contains how many mg per mL?",
+   "a": "20 mg",
+   "w": [
+    "2 mg",
+    "200 mg",
+    "0.2 mg"
+   ],
+   "e": "Percentage times ten gives mg per mL. Useful for staying under the maximum safe dose.",
+   "lv": 3
+  },
+  {
+   "q": "Ordered: 1,000 mL over 6 hours with a 15 drops/mL giving set. Roughly how many drops a minute?",
+   "a": "About 42",
+   "w": [
+    "About 21",
+    "About 60",
+    "About 125"
+   ],
+   "e": "Volume times drop factor, divided by total minutes: 1,000 x 15 / 360.",
+   "lv": 3
+  },
+  {
+   "q": "An infusion runs at 2 mg/min. How many mg in 4 hours?",
+   "a": "480 mg",
+   "w": [
+    "120 mg",
+    "240 mg",
+    "960 mg"
+   ],
+   "e": "Two milligrams times 240 minutes.",
+   "lv": 3
+  },
+  {
+   "q": "Ordered: dopamine 5 microgram/kg/min for an 80 kg patient. Stock: 400 mg in 250 mL. What is the rate?",
+   "a": "15 mL/h",
+   "w": [
+    "1.5 mL/h",
+    "24 mL/h",
+    "150 mL/h"
+   ],
+   "e": "Needs 400 microgram/min, which is 24 mg/h. The bag holds 1.6 mg/mL, so 24 divided by 1.6 is 15 mL/h.",
+   "lv": 4
+  },
+  {
+   "q": "Why is a trailing zero such as \"5.0 mg\" never written on a chart?",
+   "a": "A missed decimal point reads as 50 mg",
+   "w": [
+    "It is harder to read",
+    "It wastes ink",
+    "It is not standard English"
+   ],
+   "e": "A tenfold overdose from one faint mark. The matching rule is to always write a leading zero: 0.5, never .5.",
+   "lv": 4
+  },
+  {
+   "q": "How many milligrams are in 1 gram?",
+   "a": "1,000",
+   "w": [
+    "100",
+    "10,000",
+    "1,000,000"
+   ],
+   "e": "Three steps of a thousand: gram, milligram, microgram, nanogram.",
+   "lv": 1
+  },
+  {
+   "q": "How many micrograms are in 1 milligram?",
+   "a": "1,000",
+   "w": [
+    "10",
+    "100",
+    "10,000"
+   ],
+   "e": "Mixing these up by a factor of a thousand is one of the classic medication errors.",
+   "lv": 1
+  },
+  {
+   "q": "Ordered: 750 mg. Stock: 250 mg tablets. How many tablets?",
+   "a": "3",
+   "w": [
+    "2",
+    "4",
+    "1.5"
+   ],
+   "e": "750 divided by 250.",
+   "lv": 1
+  },
+  {
+   "q": "Ordered: 125 micrograms. Stock: 62.5 microgram tablets. How many?",
+   "a": "2",
+   "w": [
+    "1",
+    "3",
+    "0.5"
+   ],
+   "e": "A common digoxin sum.",
+   "lv": 1
+  },
+  {
+   "q": "Ordered: 20 mg. Stock: 10 mg in 2 mL. What volume?",
+   "a": "4 mL",
+   "w": [
+    "2 mL",
+    "1 mL",
+    "10 mL"
+   ],
+   "e": "Wanted over held, times the volume it is in: 20 over 10, times 2.",
+   "lv": 1
+  },
+  {
+   "q": "A child weighs 22 kg and needs 15 mg/kg. What is the dose?",
+   "a": "330 mg",
+   "w": [
+    "150 mg",
+    "220 mg",
+    "370 mg"
+   ],
+   "e": "22 times 15.",
+   "lv": 1
+  },
+  {
+   "q": "Ordered: 1,000 mL over 8 hours. What is the pump rate?",
+   "a": "125 mL/h",
+   "w": [
+    "80 mL/h",
+    "100 mL/h",
+    "133 mL/h"
+   ],
+   "e": "1,000 divided by 8.",
+   "lv": 1
+  },
+  {
+   "q": "Ordered: 500 mL over 4 hours. What is the pump rate?",
+   "a": "125 mL/h",
+   "w": [
+    "100 mL/h",
+    "150 mL/h",
+    "200 mL/h"
+   ],
+   "e": "500 divided by 4.",
+   "lv": 1
+  },
+  {
+   "q": "How many grams of glucose are in 1 litre of 5% dextrose?",
+   "a": "50 g",
+   "w": [
+    "5 g",
+    "500 g",
+    "0.5 g"
+   ],
+   "e": "A percentage solution is grams per 100 mL, so 5% is 50 g per litre.",
+   "lv": 2
+  },
+  {
+   "q": "A 1% solution contains how many mg per mL?",
+   "a": "10 mg",
+   "w": [
+    "1 mg",
+    "100 mg",
+    "1,000 mg"
+   ],
+   "e": "1 g per 100 mL is 1,000 mg per 100 mL, so 10 mg in each millilitre.",
+   "lv": 2
+  },
+  {
+   "q": "How many mg of adrenaline are in 1 mL of 1:1,000?",
+   "a": "1 mg",
+   "w": [
+    "0.1 mg",
+    "10 mg",
+    "0.01 mg"
+   ],
+   "e": "1:1,000 means 1 g in 1,000 mL. This is the strength used intramuscularly in anaphylaxis.",
+   "lv": 2
+  },
+  {
+   "q": "How much adrenaline is in a standard adult 1:1,000 ampoule of 1 mL?",
+   "a": "1 mg",
+   "w": [
+    "0.5 mg",
+    "0.3 mg",
+    "0.1 mg"
+   ],
+   "e": "The usual adult anaphylaxis dose is 0.5 mg, so half the ampoule.",
+   "lv": 2
+  },
+  {
+   "q": "Ordered: 1,200 mL over 10 hours with a 20 drops/mL set. Drops per minute?",
+   "a": "40",
+   "w": [
+    "20",
+    "60",
+    "80"
+   ],
+   "e": "1,200 times 20, divided by 600 minutes.",
+   "lv": 2
+  },
+  {
+   "q": "Ordered: heparin 25,000 units in 500 mL at 1,000 units/h. Rate?",
+   "a": "20 mL/h",
+   "w": [
+    "10 mL/h",
+    "25 mL/h",
+    "40 mL/h"
+   ],
+   "e": "The bag holds 50 units per mL, so 1,000 units an hour needs 20 mL.",
+   "lv": 2
+  },
+  {
+   "q": "A patient needs 0.5 mg. Stock: 250 micrograms per mL. What volume?",
+   "a": "2 mL",
+   "w": [
+    "0.5 mL",
+    "1 mL",
+    "5 mL"
+   ],
+   "e": "0.5 mg is 500 micrograms, so two millilitres. Convert before you divide.",
+   "lv": 2
+  },
+  {
+   "q": "How many mmol of sodium are in a litre of 0.9% saline?",
+   "a": "About 154",
+   "w": [
+    "About 50",
+    "About 100",
+    "About 300"
+   ],
+   "e": "Which is why it is called normal saline, though it is not quite physiological.",
+   "lv": 2
+  },
+  {
+   "q": "Ordered: 60 mg/kg/day in 3 divided doses for a 20 kg child. Each dose?",
+   "a": "400 mg",
+   "w": [
+    "200 mg",
+    "600 mg",
+    "1,200 mg"
+   ],
+   "e": "1,200 mg a day, divided by three.",
+   "lv": 2
+  },
+  {
+   "q": "A drug is 2 g in 500 mL. How many mg per mL?",
+   "a": "4 mg",
+   "w": [
+    "2 mg",
+    "8 mg",
+    "40 mg"
+   ],
+   "e": "2,000 mg divided by 500 mL.",
+   "lv": 2
+  },
+  {
+   "q": "Ordered: 4 mg/h of a drug at 1 mg/mL. What pump rate?",
+   "a": "4 mL/h",
+   "w": [
+    "1 mL/h",
+    "2 mL/h",
+    "8 mL/h"
+   ],
+   "e": "At 1 mg per mL the numbers match, which is exactly why that concentration is often chosen.",
+   "lv": 2
+  },
+  {
+   "q": "A 50 kg woman needs 1.5 mg/kg. The dose is?",
+   "a": "75 mg",
+   "w": [
+    "50 mg",
+    "100 mg",
+    "150 mg"
+   ],
+   "e": "50 times 1.5.",
+   "lv": 2
+  },
+  {
+   "q": "Why should doses under 1 be written as 0.5 mg rather than .5 mg?",
+   "a": "It prevents tenfold errors",
+   "w": [
+    "It is faster to write down",
+    "It matches the ampoule label",
+    "It avoids confusing the units"
+   ],
+   "e": "A missed decimal point turns .5 into 5. Leading zeros in, trailing zeros out.",
+   "lv": 3
+  },
+  {
+   "q": "A dopamine infusion runs at 3 microgram/kg/min for a 70 kg patient. Dose per minute?",
+   "a": "210 micrograms",
+   "w": [
+    "21 micrograms",
+    "2,100 micrograms",
+    "70 micrograms"
+   ],
+   "e": "70 times 3. Weight-based infusion sums are where most errors creep in.",
+   "lv": 3
+  },
+  {
+   "q": "An infusion of 800 mg in 500 mL runs at 15 mL/h. Dose per hour?",
+   "a": "24 mg",
+   "w": [
+    "12 mg",
+    "1.6 mg",
+    "48 mg"
+   ],
+   "e": "1.6 mg per mL, times 15.",
+   "lv": 3
+  },
+  {
+   "q": "Paracetamol 15 mg/kg six-hourly for a 12 kg child. Each dose?",
+   "a": "180 mg",
+   "w": [
+    "120 mg",
+    "240 mg",
+    "360 mg"
+   ],
+   "e": "12 times 15. Always check against the maximum daily dose as well.",
+   "lv": 3
+  },
+  {
+   "q": "Why is 'units' written in full rather than abbreviated to U?",
+   "a": "U can look like zero",
+   "w": [
+    "It is a legal requirement",
+    "It takes less chart space",
+    "It matches the syringe markings"
+   ],
+   "e": "10U has been read as 100. Insulin errors of this kind have killed people.",
+   "lv": 3
+  },
+  {
+   "q": "A 70 kg patient needs 4 mg/kg over 24 hours as an infusion. Hourly dose?",
+   "a": "About 11.7 mg",
+   "w": [
+    "About 4 mg",
+    "About 28 mg",
+    "About 280 mg"
+   ],
+   "e": "280 mg over 24 hours.",
+   "lv": 3
+  },
+  {
+   "q": "Gentamicin 5 mg/kg for an 80 kg patient, stock 80 mg in 2 mL. Volume?",
+   "a": "10 mL",
+   "w": [
+    "4 mL",
+    "5 mL",
+    "8 mL"
+   ],
+   "e": "400 mg needed, at 40 mg per mL.",
+   "lv": 3
+  },
+  {
+   "q": "A burns patient needs 4 mL/kg per %TBSA over 24 h. For 70 kg and 20% burns?",
+   "a": "5,600 mL",
+   "w": [
+    "1,400 mL",
+    "2,800 mL",
+    "11,200 mL"
+   ],
+   "e": "4 times 70 times 20. Half is given in the first eight hours.",
+   "lv": 3
+  },
+  {
+   "q": "Why are microgram and nanogram written in full on Australian charts?",
+   "a": "The symbols are easily misread",
+   "w": [
+    "They are not SI units",
+    "They take up less space",
+    "The words are more precise"
+   ],
+   "e": "Handwritten mcg and mg have been confused, and the Greek mu even more so.",
+   "lv": 3
+  },
+  {
+   "q": "A 2.5 mL dose of a 40 mg/mL suspension gives?",
+   "a": "100 mg",
+   "w": [
+    "25 mg",
+    "40 mg",
+    "160 mg"
+   ],
+   "e": "2.5 times 40.",
+   "lv": 3
+  },
+  {
+   "q": "Ordered: noradrenaline 6 mg in 100 mL at 0.1 microgram/kg/min for 60 kg. Rate?",
+   "a": "6 mL/h",
+   "w": [
+    "0.6 mL/h",
+    "10 mL/h",
+    "36 mL/h"
+   ],
+   "e": "6 micrograms a minute, which is 360 an hour, from a bag holding 60 micrograms per mL.",
+   "lv": 4
+  },
+  {
+   "q": "An insulin infusion of 50 units in 50 mL runs at 3 mL/h. Units per hour?",
+   "a": "3",
+   "w": [
+    "1.5",
+    "6",
+    "30"
+   ],
+   "e": "One unit per mL, which is why that dilution is standard.",
+   "lv": 4
+  },
+  {
+   "q": "A drug with a half-life of 6 hours reaches steady state after about?",
+   "a": "24 to 30 hours",
+   "w": [
+    "6 to 12 hours",
+    "2 to 3 days",
+    "1 week"
+   ],
+   "e": "Four to five half-lives, whatever the dose. Loading doses exist to shortcut this.",
+   "lv": 4
+  },
+  {
+   "q": "Creatinine clearance matters for dosing because many drugs are?",
+   "a": "Cleared by the kidneys",
+   "w": [
+    "Bound to plasma protein",
+    "Metabolised in the gut",
+    "Absorbed through the skin"
+   ],
+   "e": "Gentamicin, digoxin and many others need the dose or the interval adjusted.",
+   "lv": 4
+  },
+  {
+   "q": "A 10 kg child needs adrenaline 0.01 mg/kg of 1:1,000. What volume?",
+   "a": "0.1 mL",
+   "w": [
+    "0.01 mL",
+    "1 mL",
+    "0.5 mL"
+   ],
+   "e": "0.1 mg at 1 mg per mL. Paediatric adrenaline sums deserve a second checker.",
+   "lv": 4
+  },
+  {
+   "q": "Why is a double-check required for high-risk medicines?",
+   "a": "It catches calculation errors",
+   "w": [
+    "It is faster in daily practice",
+    "It shares out the legal risk",
+    "It satisfies the hospital pharmacy"
+   ],
+   "e": "Two people calculating separately, not one watching the other. Insulin, heparin and opioids head the list.",
+   "lv": 4
+  }
+ ]
+}

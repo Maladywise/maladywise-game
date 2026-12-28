@@ -1,1 +1,569 @@
-{"id":"phys-skin","extra":[{"q":"Mycobacterium ulcerans causes which skin ulcer?","a":"Buruli ulcer","w":["Marjolin ulcer","Curling ulcer","Cushing ulcer"],"e":"Also known in Australia as the Bairnsdale or Daintree ulcer. Possums and mosquitoes are implicated in spread.","d":"2026-10-19","src":"Triviosis #2"},{"q":"What is the largest organ of the body?","a":"Skin","w":["Liver","Lungs","Brain"],"e":"The liver is the largest internal organ.","d":"2026-10-20","src":"Triviosis #3"},{"q":"Who developed spray-on skin for burns?","a":"Fiona Wood","w":["Graeme Clark","Ian Frazer","Barry Marshall"],"e":"Used widely after the 2002 Bali bombings.","d":"2026-10-24","src":"Triviosis #7"},{"q":"Drinking far more than you sweat out during a long event can cause?","a":"Exercise-associated hyponatraemia","w":["Heat stroke from a rising core temperature","Hyperkalaemia from muscle breakdown","Rhabdomyolysis from prolonged exertion"],"e":"Low blood sodium can cause confusion, seizures and collapse. Advice now is to drink to thirst.","d":"2026-11-06","src":"Triviosis #20"},{"q":"Testosterone gel rubbed on the skin can rub off onto other people. Who is the main worry?","a":"Young children","w":["Older men","Pet cats","Nobody: it can't transfer"],"e":"Children exposed by touch have developed signs of early puberty, hence the advice to wash hands and cover the area with clothing.","d":"2026-11-24","src":"Triviosis #38"},{"q":"A giraffe’s blood pressure is roughly double ours, yet its lower legs don’t swell up. What helps?","a":"Tight, thick skin acting like a compression stocking","w":["A small pump in each knee","Very thin, watery blood","Kidneys that switch off when standing"],"e":"Researchers compared it to a pilot’s anti-gravity suit. Support stockings, savanna edition.","d":"2026-12-04","src":"Triviosis #48"},{"q":"Black fungi growing at Chernobyl may harvest energy from radiation using which pigment?","a":"Melanin","w":["Chlorophyll","Carotene","Haemoglobin"],"e":"In 2007 Ekaterina Dadachova, Arturo Casadevall and colleagues found melanised fungi such as Cladosporium sphaerospermum grew faster with radiation. Strains without melanin generally didn't. Your skin's tan uses the same pigment.","d":"2026-12-07","src":"Triviosis #51"},{"q":"Interferon-gamma release assays are often used to screen new arrivals for latent TB because, unlike skin tests, they?","a":"Aren’t confused by past BCG vaccination","w":["Treat the infection at the same time","Detect drug resistance","Need no blood sample"],"e":"Many people from high-TB countries have had BCG. Blood test, one visit.","d":"2026-12-18","src":"Triviosis #62"},{"q":"Which drug, given for ventricular arrhythmias, can turn skin blue-grey with long use?","a":"Amiodarone","w":["Adenosine","Lignocaine","Digoxin"],"e":"It also affects the thyroid, lungs and liver.","d":"2027-01-13","src":"Triviosis #88"},{"q":"Hair and nails keep growing after death?","a":"Myth: the skin shrinks back","w":["Fact","Only hair","Only nails"],"e":"Drying skin retracts, making them look longer.","d":"2027-01-15","src":"Triviosis #90"},{"q":"‘Kangaroo care’ for newborns means?","a":"Skin-to-skin contact on a parent’s chest","w":["Carrying in a pouch-like sling only","Feeding with formula","Sleeping on their tummy"],"e":"It helps regulate temperature, breathing and feeding.","d":"2027-01-21","src":"Triviosis #96"},{"q":"Which part of the skin has the highest density of touch receptors?","a":"Fingertips and lips","w":["Back","Thighs","Upper arm"],"e":"The two-point test shows the difference.","d":"2027-01-21","src":"Triviosis #96"},{"q":"Sunday’s Toxiquest: Bea, volunteering at a village clinic in Maharashtra, India, arrived on the back of a motorbike at dawn, soaked in sweat and gasping. Which was it?","a":"Red scorpion","w":["Yellow oleander","Giant centipede","Widow spider"],"e":"In scorpion country, shake out shoes, bedding and clothes, use a torch at night, and wear closed footwear. Any child who is stung needs a hospital, fast.","d":"2027-01-29","src":"Triviosis #104"},{"q":"‘Derma’ refers to the?","a":"Skin","w":["Blood","Teeth","Stomach"],"e":"Dermatologists are skin doctors.","d":"2027-02-02","src":"Triviosis #108"}]}
+{
+ "id": "phys-skin",
+ "extra": [
+  {
+   "q": "Mycobacterium ulcerans causes which skin ulcer?",
+   "a": "Buruli ulcer",
+   "w": [
+    "Marjolin ulcer",
+    "Curling ulcer",
+    "Cushing ulcer"
+   ],
+   "e": "Also known in Australia as the Bairnsdale or Daintree ulcer. Possums and mosquitoes are implicated in spread.",
+   "d": "2026-10-19",
+   "src": "Triviosis #2"
+  },
+  {
+   "q": "What is the largest organ of the body?",
+   "a": "Skin",
+   "w": [
+    "Liver",
+    "Lungs",
+    "Brain"
+   ],
+   "e": "The liver is the largest internal organ.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "Who developed spray-on skin for burns?",
+   "a": "Fiona Wood",
+   "w": [
+    "Graeme Clark",
+    "Ian Frazer",
+    "Barry Marshall"
+   ],
+   "e": "Used widely after the 2002 Bali bombings.",
+   "d": "2026-10-24",
+   "src": "Triviosis #7"
+  },
+  {
+   "q": "Drinking far more than you sweat out during a long event can cause?",
+   "a": "Exercise-associated hyponatraemia",
+   "w": [
+    "Heat stroke from a rising core temperature",
+    "Hyperkalaemia from muscle breakdown",
+    "Rhabdomyolysis from prolonged exertion"
+   ],
+   "e": "Low blood sodium can cause confusion, seizures and collapse. Advice now is to drink to thirst.",
+   "d": "2026-11-06",
+   "src": "Triviosis #20"
+  },
+  {
+   "q": "Testosterone gel rubbed on the skin can rub off onto other people. Who is the main worry?",
+   "a": "Young children",
+   "w": [
+    "Older men",
+    "Pet cats",
+    "Nobody: it can't transfer"
+   ],
+   "e": "Children exposed by touch have developed signs of early puberty, hence the advice to wash hands and cover the area with clothing.",
+   "d": "2026-11-24",
+   "src": "Triviosis #38"
+  },
+  {
+   "q": "A giraffe’s blood pressure is roughly double ours, yet its lower legs don’t swell up. What helps?",
+   "a": "Tight, thick skin acting like a compression stocking",
+   "w": [
+    "A small pump in each knee",
+    "Very thin, watery blood",
+    "Kidneys that switch off when standing"
+   ],
+   "e": "Researchers compared it to a pilot’s anti-gravity suit. Support stockings, savanna edition.",
+   "d": "2026-12-04",
+   "src": "Triviosis #48"
+  },
+  {
+   "q": "Black fungi growing at Chernobyl may harvest energy from radiation using which pigment?",
+   "a": "Melanin",
+   "w": [
+    "Chlorophyll",
+    "Carotene",
+    "Haemoglobin"
+   ],
+   "e": "In 2007 Ekaterina Dadachova, Arturo Casadevall and colleagues found melanised fungi such as Cladosporium sphaerospermum grew faster with radiation. Strains without melanin generally didn't. Your skin's tan uses the same pigment.",
+   "d": "2026-12-07",
+   "src": "Triviosis #51"
+  },
+  {
+   "q": "Interferon-gamma release assays are often used to screen new arrivals for latent TB because, unlike skin tests, they?",
+   "a": "Aren’t confused by past BCG vaccination",
+   "w": [
+    "Treat the infection at the same time",
+    "Detect drug resistance",
+    "Need no blood sample"
+   ],
+   "e": "Many people from high-TB countries have had BCG. Blood test, one visit.",
+   "d": "2026-12-18",
+   "src": "Triviosis #62"
+  },
+  {
+   "q": "Which drug, given for ventricular arrhythmias, can turn skin blue-grey with long use?",
+   "a": "Amiodarone",
+   "w": [
+    "Adenosine",
+    "Lignocaine",
+    "Digoxin"
+   ],
+   "e": "It also affects the thyroid, lungs and liver.",
+   "d": "2027-01-13",
+   "src": "Triviosis #88"
+  },
+  {
+   "q": "Hair and nails keep growing after death?",
+   "a": "Myth: the skin shrinks back",
+   "w": [
+    "Fact",
+    "Only hair",
+    "Only nails"
+   ],
+   "e": "Drying skin retracts, making them look longer.",
+   "d": "2027-01-15",
+   "src": "Triviosis #90"
+  },
+  {
+   "q": "‘Kangaroo care’ for newborns means?",
+   "a": "Skin-to-skin contact on a parent’s chest",
+   "w": [
+    "Carrying in a pouch-like sling only",
+    "Feeding with formula",
+    "Sleeping on their tummy"
+   ],
+   "e": "It helps regulate temperature, breathing and feeding.",
+   "d": "2027-01-21",
+   "src": "Triviosis #96"
+  },
+  {
+   "q": "Which part of the skin has the highest density of touch receptors?",
+   "a": "Fingertips and lips",
+   "w": [
+    "Back",
+    "Thighs",
+    "Upper arm"
+   ],
+   "e": "The two-point test shows the difference.",
+   "d": "2027-01-21",
+   "src": "Triviosis #96"
+  },
+  {
+   "q": "Sunday’s Toxiquest: Bea, volunteering at a village clinic in Maharashtra, India, arrived on the back of a motorbike at dawn, soaked in sweat and gasping. Which was it?",
+   "a": "Red scorpion",
+   "w": [
+    "Yellow oleander",
+    "Giant centipede",
+    "Widow spider"
+   ],
+   "e": "In scorpion country, shake out shoes, bedding and clothes, use a torch at night, and wear closed footwear. Any child who is stung needs a hospital, fast.",
+   "d": "2027-01-29",
+   "src": "Triviosis #104"
+  },
+  {
+   "q": "‘Derma’ refers to the?",
+   "a": "Skin",
+   "w": [
+    "Blood",
+    "Teeth",
+    "Stomach"
+   ],
+   "e": "Dermatologists are skin doctors.",
+   "d": "2027-02-02",
+   "src": "Triviosis #108"
+  },
+  {
+   "q": "The outermost layer of the skin is the?",
+   "a": "Epidermis",
+   "w": [
+    "Dermis",
+    "Hypodermis",
+    "Fascia"
+   ],
+   "e": "Mostly dead, flattened keratinocytes at the surface, replaced from below about every month.",
+   "lv": 1
+  },
+  {
+   "q": "Which pigment gives skin its colour?",
+   "a": "Melanin",
+   "w": [
+    "Keratin",
+    "Carotene",
+    "Haemoglobin"
+   ],
+   "e": "Made by melanocytes. Everyone has roughly the same number; the difference is how much they make.",
+   "lv": 1
+  },
+  {
+   "q": "Sweat glands that cool the body are?",
+   "a": "Eccrine",
+   "w": [
+    "Apocrine",
+    "Sebaceous",
+    "Ceruminous"
+   ],
+   "e": "All over the body. Apocrine glands open into hair follicles and are the ones linked to body odour.",
+   "lv": 1
+  },
+  {
+   "q": "Sebaceous glands produce?",
+   "a": "Sebum",
+   "w": [
+    "Sweat",
+    "Wax",
+    "Mucus"
+   ],
+   "e": "An oily film that waterproofs skin and hair. Overactive in acne, underactive in dry skin.",
+   "lv": 1
+  },
+  {
+   "q": "Goosebumps are produced by which muscle?",
+   "a": "Arrector pili",
+   "w": [
+    "Platysma",
+    "Dartos muscle",
+    "Orbicularis oculi"
+   ],
+   "e": "A leftover from fluffing up fur for warmth or threat.",
+   "lv": 1
+  },
+  {
+   "q": "Which skin layer contains blood vessels and nerves?",
+   "a": "The dermis",
+   "w": [
+    "The epidermis",
+    "The stratum corneum",
+    "The basal lamina"
+   ],
+   "e": "Which is why a superficial graze weeps and hurts, while the very top layer has no supply of its own.",
+   "lv": 1
+  },
+  {
+   "q": "The skin makes vitamin D using which part of sunlight?",
+   "a": "UVB",
+   "w": [
+    "UVA",
+    "Infrared",
+    "Visible light"
+   ],
+   "e": "UVA ages skin and UVB burns it; only UVB makes vitamin D, and glass blocks it.",
+   "lv": 1
+  },
+  {
+   "q": "Nails and hair are made mainly of?",
+   "a": "Keratin",
+   "w": [
+    "Collagen",
+    "Melanin",
+    "Elastin"
+   ],
+   "e": "The same tough protein that armours the skin surface.",
+   "lv": 1
+  },
+  {
+   "q": "Roughly how long does the epidermis take to renew itself?",
+   "a": "About a month",
+   "w": [
+    "About a day",
+    "About six months",
+    "About two years"
+   ],
+   "e": "Faster in psoriasis, where the turnover is a matter of days and the scale piles up.",
+   "lv": 1
+  },
+  {
+   "q": "The fatty layer below the dermis is the?",
+   "a": "Hypodermis",
+   "w": [
+    "Epidermis",
+    "Stratum corneum",
+    "Basement membrane"
+   ],
+   "e": "Also called subcutaneous tissue. It insulates, cushions and stores energy.",
+   "lv": 1
+  },
+  {
+   "q": "Which cells of the skin are part of the immune system?",
+   "a": "Langerhans cells",
+   "w": [
+    "Merkel cells",
+    "Melanocytes",
+    "Keratinocytes"
+   ],
+   "e": "They sample what gets through and present it to T cells. Merkel cells sense light touch instead.",
+   "lv": 2
+  },
+  {
+   "q": "Elastin in the dermis is responsible for?",
+   "a": "Skin springing back",
+   "w": [
+    "Skin tensile strength",
+    "Skin colour",
+    "Skin waterproofing"
+   ],
+   "e": "Collagen gives strength, elastin gives recoil. UV damages elastin, which is why sun-aged skin sags.",
+   "lv": 2
+  },
+  {
+   "q": "A partial-thickness burn differs from a superficial burn in that it?",
+   "a": "Blisters",
+   "w": [
+    "Only reddens",
+    "Is painless",
+    "Heals in a day"
+   ],
+   "e": "Superficial burns redden and hurt; partial-thickness ones blister and weep. Full thickness may be painless.",
+   "lv": 2
+  },
+  {
+   "q": "The rule of nines estimates?",
+   "a": "Burn surface area",
+   "w": [
+    "Burn depth",
+    "Fluid given so far",
+    "Healing time"
+   ],
+   "e": "In adults the head is 9%, each arm 9%, each leg 18%, and the trunk 18% front and back.",
+   "lv": 2
+  },
+  {
+   "q": "Skin turgor is a rough guide to?",
+   "a": "Hydration",
+   "w": [
+    "Nutrition",
+    "Infection",
+    "Circulation"
+   ],
+   "e": "Unreliable in older people, whose skin has lost elasticity anyway.",
+   "lv": 2
+  },
+  {
+   "q": "Which skin cancer is the most common?",
+   "a": "Basal cell carcinoma",
+   "w": [
+    "Squamous cell carcinoma",
+    "Melanoma",
+    "Merkel cell carcinoma"
+   ],
+   "e": "Slow growing and rarely spreading, but locally destructive if ignored.",
+   "lv": 2
+  },
+  {
+   "q": "Which skin cancer is most likely to spread and kill?",
+   "a": "Melanoma",
+   "w": [
+    "Basal cell carcinoma",
+    "Squamous cell carcinoma",
+    "Actinic keratosis"
+   ],
+   "e": "It accounts for a small minority of skin cancers and the large majority of skin cancer deaths.",
+   "lv": 2
+  },
+  {
+   "q": "The ABCDE rule for melanoma stands for asymmetry, border, colour, diameter and?",
+   "a": "Evolving",
+   "w": [
+    "Elevation",
+    "Erythema",
+    "Exudate"
+   ],
+   "e": "Change over time is often the most useful sign of all, which is why the ugly duckling rule helps too.",
+   "lv": 2
+  },
+  {
+   "q": "SPF 30 sunscreen filters roughly what share of UVB?",
+   "a": "About 97%",
+   "w": [
+    "About 30%",
+    "About 50%",
+    "About 99.9%"
+   ],
+   "e": "SPF 50 gets to about 98%. The gap between them is far smaller than the numbers suggest.",
+   "lv": 2
+  },
+  {
+   "q": "Cellulitis is infection of the?",
+   "a": "Dermis and fat below",
+   "w": [
+    "The epidermis only",
+    "The muscle layer beneath",
+    "The lining of the joint"
+   ],
+   "e": "Usually streptococcal, hot, red and tender with an ill-defined edge. Bilateral cellulitis is rare, so think again.",
+   "lv": 2
+  },
+  {
+   "q": "Which skin sign suggests necrotising fasciitis rather than cellulitis?",
+   "a": "Pain beyond the findings",
+   "w": [
+    "A well-defined edge",
+    "Slow spread over days",
+    "Itching at the margin"
+   ],
+   "e": "With rapid progression, systemic illness and sometimes crepitus. It is a surgical emergency.",
+   "lv": 3
+  },
+  {
+   "q": "Pressure injuries develop fastest over?",
+   "a": "Bony prominences",
+   "w": [
+    "Fatty areas",
+    "Muscular areas",
+    "Hairy areas"
+   ],
+   "e": "Sacrum, heels and hips. Capillaries close under sustained pressure and tissue dies from the inside out.",
+   "lv": 3
+  },
+  {
+   "q": "A non-blanching rash with fever should prompt concern about?",
+   "a": "Meningococcal disease",
+   "w": [
+    "Simple viral exanthem",
+    "Contact dermatitis",
+    "Heat rash"
+   ],
+   "e": "Press a glass against it. Do not wait for it to spread before acting.",
+   "lv": 3
+  },
+  {
+   "q": "Erythema nodosum presents as?",
+   "a": "Tender red shin lumps",
+   "w": [
+    "Itchy plaques on the scalp",
+    "Painless nodules in the neck",
+    "Scaly patches on the elbows"
+   ],
+   "e": "Linked to streptococcal infection, sarcoidosis, inflammatory bowel disease and drugs.",
+   "lv": 3
+  },
+  {
+   "q": "Which drug reaction involves skin peeling and mucosal ulceration?",
+   "a": "Stevens-Johnson syndrome",
+   "w": [
+    "A fixed drug eruption",
+    "Simple urticarial weals",
+    "An acneiform eruption"
+   ],
+   "e": "A dermatological emergency. Lamotrigine, allopurinol and sulfonamides are common culprits.",
+   "lv": 3
+  },
+  {
+   "q": "Nikolsky's sign, where skin shears with gentle pressure, is seen in?",
+   "a": "Pemphigus",
+   "w": [
+    "Psoriasis",
+    "Eczema",
+    "Lichen planus"
+   ],
+   "e": "Also in toxic epidermal necrolysis and staphylococcal scalded skin syndrome.",
+   "lv": 3
+  },
+  {
+   "q": "Acanthosis nigricans, dark velvety skin in the folds, suggests?",
+   "a": "Insulin resistance",
+   "w": [
+    "Iron deficiency",
+    "Vitamin C lack",
+    "Thyroid overactivity"
+   ],
+   "e": "Occasionally it signals internal malignancy, particularly if it appears quickly in an older adult.",
+   "lv": 3
+  },
+  {
+   "q": "Pyoderma gangrenosum is most associated with?",
+   "a": "Inflammatory bowel disease",
+   "w": [
+    "Diabetes mellitus",
+    "Thyroid disease",
+    "Chronic kidney disease"
+   ],
+   "e": "A rapidly enlarging ulcer with a violaceous undermined edge. Debriding it makes it worse.",
+   "lv": 3
+  },
+  {
+   "q": "Which skin finding suggests dermatomyositis?",
+   "a": "Violet eyelids",
+   "w": [
+    "Butterfly cheek rash",
+    "Silvery elbow scale",
+    "Bullseye target lesions"
+   ],
+   "e": "With Gottron's papules over the knuckles. In an adult, look for an underlying cancer.",
+   "lv": 3
+  },
+  {
+   "q": "Chronic venous ulcers typically sit?",
+   "a": "Above the inner ankle",
+   "w": [
+    "On the toe tips",
+    "Over the heel",
+    "On the shin front"
+   ],
+   "e": "The gaiter area. Arterial ulcers are punched out, painful and found more distally.",
+   "lv": 3
+  },
+  {
+   "q": "Which layer must survive for skin to regenerate without grafting?",
+   "a": "The basal layer",
+   "w": [
+    "The stratum corneum",
+    "The hypodermis",
+    "The superficial dermis"
+   ],
+   "e": "Keratinocyte stem cells there, plus those lining hair follicles and glands, repopulate the surface.",
+   "lv": 4
+  },
+  {
+   "q": "Toxic epidermal necrolysis is distinguished from Stevens-Johnson by?",
+   "a": "More than 30% detached",
+   "w": [
+    "Involvement of the mucosa",
+    "Fever at the onset",
+    "The presence of a drug trigger"
+   ],
+   "e": "Under 10% is SJS, over 30% is TEN, and in between is overlap. Mortality climbs steeply with area.",
+   "lv": 4
+  },
+  {
+   "q": "Which skin cancer arises from Merkel cells and is highly aggressive?",
+   "a": "Merkel cell carcinoma",
+   "w": [
+    "Basal cell carcinoma",
+    "Keratoacanthoma",
+    "Dermatofibroma"
+   ],
+   "e": "Often linked to a polyomavirus, and typically on sun-exposed skin in older people.",
+   "lv": 4
+  },
+  {
+   "q": "Hidradenitis suppurativa affects which glands?",
+   "a": "Apocrine-bearing skin",
+   "w": [
+    "Eccrine sweat glands",
+    "Sebaceous glands only",
+    "Ceruminous glands"
+   ],
+   "e": "Axillae, groin and under the breasts. It is painful, scarring and often dismissed for years as boils.",
+   "lv": 4
+  },
+  {
+   "q": "Which test confirms scabies at the bedside?",
+   "a": "A scraping under the microscope",
+   "w": [
+    "A blood test for antibodies",
+    "A swab sent off for culture",
+    "A patch test on the back"
+   ],
+   "e": "Burrows between the fingers are the classic site. Itch worse at night, and household contacts need treating too.",
+   "lv": 4
+  },
+  {
+   "q": "Why does the skin of a newborn lose heat so readily?",
+   "a": "High surface area to weight",
+   "w": [
+    "Thicker fat layer under it",
+    "More sweat glands per area",
+    "Darker pigment in the skin"
+   ],
+   "e": "Along with thin skin and little subcutaneous fat, which is why skin-to-skin contact works so well.",
+   "lv": 4
+  }
+ ]
+}
