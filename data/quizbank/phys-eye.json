@@ -1,1 +1,563 @@
-{"id":"phys-eye","extra":[{"q":"Auer rods on a blood film are seen in?","a":"Acute myeloid leukaemia","w":["Chronic lymphocytic leukaemia","Acute lymphoblastic leukaemia","Hodgkin lymphoma"],"e":"Auer rods are needle-shaped clumps inside leukaemic blast cells and point to acute myeloid leukaemia.","d":"2026-10-25","src":"Triviosis #8"},{"q":"The light-detecting rods and cones sit in which part of the eye?","a":"The retina","w":["The cornea","The lens","The iris"],"e":"Their pigment, rhodopsin, is a distant cousin of the Nobel protein.","d":"2026-10-26","src":"Triviosis #9"},{"q":"A stroke in the back of the brain (posterior circulation) classically causes?","a":"Vertigo, double vision and unsteadiness","w":["Persistent hiccups with no other symptom","Sudden hair loss on one side of the scalp","Intense itching down one side of the body"],"e":"Easily mistaken for an inner ear problem.","d":"2026-10-29","src":"Triviosis #12"},{"q":"Medicine’s proper symbol is the rod of Asclepius: one snake, one staff. The winged, two-snake caduceus belongs to?","a":"Hermes, messenger of the gods","w":["Apollo, father of Asclepius","Hygieia, goddess of health","Panacea, goddess of cures"],"e":"The caduceus is Hermes’ herald’s staff, tied to trade, travel and messages rather than healing. Two snakes, zero medical credentials.","d":"2026-11-13","src":"Triviosis #27"},{"q":"In November 2026 the US FDA required a warning across GLP-1 medicines (used for diabetes and weight loss) about NAION, a rare cause of sudden, painless vision loss. What does NAION damage?","a":"The optic nerve","w":["The macula","The lens","The cornea"],"e":"Non-arteritic anterior ischaemic optic neuropathy: a drop in blood flow to the front of the optic nerve. Very rare, but sudden vision change in one eye needs same-day review.","d":"2026-11-14","src":"Triviosis #28"},{"q":"People with severe vision loss who see vivid silent hallucinations while knowing they aren’t real have?","a":"Charles Bonnet syndrome","w":["Anton syndrome","Capgras syndrome","Balint syndrome"],"e":"Bonnet described his own grandfather in 1760. It’s common and not a sign of mental illness, which many people are relieved to hear.","d":"2026-12-15","src":"Triviosis #59"},{"q":"The light-sensing layer at the back of the eye is the?","a":"Retina","w":["Cornea","Choroid","Conjunctiva"],"e":"It’s actually part of the brain, grown outwards in the embryo.","d":"2027-01-04","src":"Triviosis #79"},{"q":"Spaceflight-associated neuro-ocular syndrome mainly affects?","a":"Vision","w":["Hearing","Smell","Balance only"],"e":"Swelling at the back of the eye can blur sight for months.","d":"2027-01-07","src":"Triviosis #82"}]}
+{
+ "id": "phys-eye",
+ "extra": [
+  {
+   "q": "Auer rods on a blood film are seen in?",
+   "a": "Acute myeloid leukaemia",
+   "w": [
+    "Chronic lymphocytic leukaemia",
+    "Acute lymphoblastic leukaemia",
+    "Hodgkin lymphoma"
+   ],
+   "e": "Auer rods are needle-shaped clumps inside leukaemic blast cells and point to acute myeloid leukaemia.",
+   "d": "2026-10-25",
+   "src": "Triviosis #8"
+  },
+  {
+   "q": "The light-detecting rods and cones sit in which part of the eye?",
+   "a": "The retina",
+   "w": [
+    "The cornea",
+    "The lens",
+    "The iris"
+   ],
+   "e": "Their pigment, rhodopsin, is a distant cousin of the Nobel protein.",
+   "d": "2026-10-26",
+   "src": "Triviosis #9"
+  },
+  {
+   "q": "A stroke in the back of the brain (posterior circulation) classically causes?",
+   "a": "Vertigo, double vision and unsteadiness",
+   "w": [
+    "Persistent hiccups with no other symptom",
+    "Sudden hair loss on one side of the scalp",
+    "Intense itching down one side of the body"
+   ],
+   "e": "Easily mistaken for an inner ear problem.",
+   "d": "2026-10-29",
+   "src": "Triviosis #12"
+  },
+  {
+   "q": "Medicine’s proper symbol is the rod of Asclepius: one snake, one staff. The winged, two-snake caduceus belongs to?",
+   "a": "Hermes, messenger of the gods",
+   "w": [
+    "Apollo, father of Asclepius",
+    "Hygieia, goddess of health",
+    "Panacea, goddess of cures"
+   ],
+   "e": "The caduceus is Hermes’ herald’s staff, tied to trade, travel and messages rather than healing. Two snakes, zero medical credentials.",
+   "d": "2026-11-13",
+   "src": "Triviosis #27"
+  },
+  {
+   "q": "In November 2026 the US FDA required a warning across GLP-1 medicines (used for diabetes and weight loss) about NAION, a rare cause of sudden, painless vision loss. What does NAION damage?",
+   "a": "The optic nerve",
+   "w": [
+    "The macula",
+    "The lens",
+    "The cornea"
+   ],
+   "e": "Non-arteritic anterior ischaemic optic neuropathy: a drop in blood flow to the front of the optic nerve. Very rare, but sudden vision change in one eye needs same-day review.",
+   "d": "2026-11-14",
+   "src": "Triviosis #28"
+  },
+  {
+   "q": "People with severe vision loss who see vivid silent hallucinations while knowing they aren’t real have?",
+   "a": "Charles Bonnet syndrome",
+   "w": [
+    "Anton syndrome",
+    "Capgras syndrome",
+    "Balint syndrome"
+   ],
+   "e": "Bonnet described his own grandfather in 1760. It’s common and not a sign of mental illness, which many people are relieved to hear.",
+   "d": "2026-12-15",
+   "src": "Triviosis #59"
+  },
+  {
+   "q": "The light-sensing layer at the back of the eye is the?",
+   "a": "Retina",
+   "w": [
+    "Cornea",
+    "Choroid",
+    "Conjunctiva"
+   ],
+   "e": "It’s actually part of the brain, grown outwards in the embryo.",
+   "d": "2027-01-04",
+   "src": "Triviosis #79"
+  },
+  {
+   "q": "Spaceflight-associated neuro-ocular syndrome mainly affects?",
+   "a": "Vision",
+   "w": [
+    "Hearing",
+    "Smell",
+    "Balance only"
+   ],
+   "e": "Swelling at the back of the eye can blur sight for months.",
+   "d": "2027-01-07",
+   "src": "Triviosis #82"
+  },
+  {
+   "q": "Which part of the eye bends light the most?",
+   "a": "The cornea",
+   "w": [
+    "The lens",
+    "The iris",
+    "The retina"
+   ],
+   "e": "The cornea does roughly two thirds of the focusing. The lens fine-tunes it.",
+   "lv": 1
+  },
+  {
+   "q": "What controls how much light enters the eye?",
+   "a": "The iris, by changing the pupil size",
+   "w": [
+    "The lens",
+    "The cornea",
+    "The retina"
+   ],
+   "e": "Constricting in bright light, widening in dim.",
+   "lv": 1
+  },
+  {
+   "q": "Which cells in the retina work best in dim light?",
+   "a": "Rods",
+   "w": [
+    "Cones",
+    "Ganglion cells",
+    "Bipolar cells"
+   ],
+   "e": "Rods are sensitive but colour-blind, which is why colours fade at night.",
+   "lv": 1
+  },
+  {
+   "q": "Which cells give colour vision?",
+   "a": "Cones",
+   "w": [
+    "Rods",
+    "Pigment cells",
+    "Muller cells"
+   ],
+   "e": "Three types, roughly red, green and blue sensitive, packed at the macula.",
+   "lv": 1
+  },
+  {
+   "q": "The sharpest vision comes from which part of the retina?",
+   "a": "The fovea, at the centre of the macula",
+   "w": [
+    "The optic disc",
+    "The peripheral retina",
+    "The ora serrata"
+   ],
+   "e": "Densely packed cones and almost no overlying layers.",
+   "lv": 1
+  },
+  {
+   "q": "Why is there a blind spot in each eye?",
+   "a": "The optic disc has no light-sensitive cells",
+   "w": [
+    "The lens blocks light there",
+    "The macula is too thick",
+    "Blood vessels cover the fovea"
+   ],
+   "e": "Where the nerve leaves the eye. The brain fills in, so it goes unnoticed.",
+   "lv": 1
+  },
+  {
+   "q": "What is the clear jelly filling the back of the eye?",
+   "a": "The vitreous humour",
+   "w": [
+    "The aqueous humour",
+    "The lens",
+    "The choroid"
+   ],
+   "e": "Aqueous is the watery fluid at the front, between cornea and lens.",
+   "lv": 1
+  },
+  {
+   "q": "Short-sightedness, where distant things blur, is called?",
+   "a": "Myopia",
+   "w": [
+    "Hyperopia",
+    "Presbyopia",
+    "Astigmatism"
+   ],
+   "e": "The eye is too long or focuses too strongly, so the image lands in front of the retina.",
+   "lv": 1
+  },
+  {
+   "q": "Difficulty focusing on near objects with age is called?",
+   "a": "Presbyopia",
+   "w": [
+    "Myopia",
+    "Cataract",
+    "Glaucoma"
+   ],
+   "e": "The lens stiffens from the forties onward. It is ageing, not disease.",
+   "lv": 1
+  },
+  {
+   "q": "A cataract is?",
+   "a": "Clouding of the lens",
+   "w": [
+    "Raised pressure in the eye",
+    "Clouding of the cornea",
+    "Damage to the retina"
+   ],
+   "e": "The commonest cause of reversible blindness worldwide, and surgery is highly effective.",
+   "lv": 1
+  },
+  {
+   "q": "Tears drain from the eye into?",
+   "a": "The nose",
+   "w": [
+    "The mouth",
+    "The ear",
+    "The sinuses only"
+   ],
+   "e": "Through the nasolacrimal duct, which is why crying makes the nose run.",
+   "lv": 1
+  },
+  {
+   "q": "Which nerve carries visual information to the brain?",
+   "a": "The optic nerve",
+   "w": [
+    "The oculomotor nerve",
+    "The trigeminal nerve",
+    "The facial nerve"
+   ],
+   "e": "Cranial nerve II, strictly a tract of the brain rather than a true peripheral nerve.",
+   "lv": 2
+  },
+  {
+   "q": "Which nerve supplies most of the muscles that move the eye?",
+   "a": "The oculomotor nerve",
+   "w": [
+    "The optic nerve",
+    "The facial nerve",
+    "The trigeminal nerve"
+   ],
+   "e": "Cranial nerve III. The lateral rectus is VI and the superior oblique is IV: LR6 SO4.",
+   "lv": 2
+  },
+  {
+   "q": "Which muscle does the trochlear nerve supply?",
+   "a": "Superior oblique",
+   "w": [
+    "Lateral rectus",
+    "Medial rectus",
+    "Inferior rectus"
+   ],
+   "e": "The longest and thinnest cranial nerve, and the only one leaving the back of the brainstem.",
+   "lv": 2
+  },
+  {
+   "q": "A sixth nerve palsy causes?",
+   "a": "Failure to abduct the eye, with horizontal double vision",
+   "w": [
+    "A drooping lid and dilated pupil",
+    "Vertical double vision on reading",
+    "Loss of colour vision"
+   ],
+   "e": "The lateral rectus is out. It can be a false localising sign in raised intracranial pressure.",
+   "lv": 2
+  },
+  {
+   "q": "A third nerve palsy with a dilated pupil is worrying because it suggests?",
+   "a": "A compressive lesion such as an aneurysm",
+   "w": [
+    "Simple fatigue",
+    "Diabetes only",
+    "A refractive error"
+   ],
+   "e": "Pupil fibres run on the outside and are hit first by compression. A pupil-sparing palsy is more often microvascular.",
+   "lv": 2
+  },
+  {
+   "q": "Glaucoma damages?",
+   "a": "The optic nerve",
+   "w": [
+    "The lens",
+    "The cornea",
+    "The macula"
+   ],
+   "e": "Usually with raised intraocular pressure, though not always. The loss starts peripherally and is painless.",
+   "lv": 2
+  },
+  {
+   "q": "Why is open-angle glaucoma often found late?",
+   "a": "It takes peripheral vision first, painlessly",
+   "w": [
+    "It causes sudden blindness",
+    "It is always painful",
+    "It affects reading first"
+   ],
+   "e": "People compensate without noticing until a large field is gone. Hence screening.",
+   "lv": 2
+  },
+  {
+   "q": "Acute angle-closure glaucoma typically presents with?",
+   "a": "A painful red eye, blurred vision and haloes, often with vomiting",
+   "w": [
+    "A gritty eye with discharge",
+    "Painless gradual blurring",
+    "Itchy watery eyes both sides"
+   ],
+   "e": "A hard, red eye with a fixed mid-dilated pupil. It is an emergency.",
+   "lv": 2
+  },
+  {
+   "q": "Age-related macular degeneration affects?",
+   "a": "Central vision",
+   "w": [
+    "Peripheral vision",
+    "Colour vision only",
+    "Night vision only"
+   ],
+   "e": "Reading and faces go first while the periphery is spared, the mirror image of glaucoma.",
+   "lv": 2
+  },
+  {
+   "q": "Which type of macular degeneration can progress quickly and may be treated with injections?",
+   "a": "Wet",
+   "w": [
+    "Dry",
+    "Both equally",
+    "Neither"
+   ],
+   "e": "Abnormal vessels leak; anti-VEGF injections can preserve vision. Sudden distortion needs urgent referral.",
+   "lv": 2
+  },
+  {
+   "q": "Straight lines appearing wavy is called?",
+   "a": "Metamorphopsia",
+   "w": [
+    "Diplopia",
+    "Photopsia",
+    "Scotoma"
+   ],
+   "e": "A macular symptom, classically tested with an Amsler grid.",
+   "lv": 2
+  },
+  {
+   "q": "Diabetic retinopathy damages the retina mainly by?",
+   "a": "Damaging small blood vessels",
+   "w": [
+    "Clouding the lens",
+    "Raising eye pressure",
+    "Thinning the cornea"
+   ],
+   "e": "Leakage, closure and then new fragile vessels. It is why annual eye checks matter.",
+   "lv": 2
+  },
+  {
+   "q": "A painless curtain coming down over vision with flashes and floaters suggests?",
+   "a": "Retinal detachment",
+   "w": [
+    "Conjunctivitis",
+    "Cataract",
+    "Dry eye"
+   ],
+   "e": "A same-day emergency. Flashes and a shower of new floaters are the warning.",
+   "lv": 2
+  },
+  {
+   "q": "Sudden painless loss of vision in one eye, like a shutter, that recovers in minutes is?",
+   "a": "Amaurosis fugax",
+   "w": [
+    "Migraine aura",
+    "Dry eye",
+    "Vitreous floater"
+   ],
+   "e": "A transient ischaemic event in the eye. It needs urgent assessment for stroke risk.",
+   "lv": 2
+  },
+  {
+   "q": "Which red eye feature most suggests a serious cause rather than conjunctivitis?",
+   "a": "Pain with reduced vision",
+   "w": [
+    "Itch",
+    "Watery discharge",
+    "Both eyes affected"
+   ],
+   "e": "Pain, photophobia and reduced acuity point away from simple conjunctivitis.",
+   "lv": 2
+  },
+  {
+   "q": "The pupil light reflex: shining light in one eye constricts both. The other eye's response is called?",
+   "a": "The consensual response",
+   "w": [
+    "The accommodation reflex",
+    "The corneal reflex",
+    "The vestibulo-ocular reflex"
+   ],
+   "e": "Afferent through the optic nerve, efferent through both oculomotor nerves.",
+   "lv": 3
+  },
+  {
+   "q": "A relative afferent pupillary defect indicates?",
+   "a": "A problem with the optic nerve or severe retinal disease",
+   "w": [
+    "A problem with the iris muscle",
+    "Cataract",
+    "A corneal scar"
+   ],
+   "e": "The swinging light test. A dense cataract does not cause one, which is a useful discriminator.",
+   "lv": 3
+  },
+  {
+   "q": "A lesion at the optic chiasm classically causes?",
+   "a": "Bitemporal hemianopia",
+   "w": [
+    "Homonymous hemianopia",
+    "Central scotoma",
+    "Tunnel vision"
+   ],
+   "e": "Crossing nasal fibres are hit, so the outer half of each field goes. A pituitary tumour is the classic cause.",
+   "lv": 3
+  },
+  {
+   "q": "A homonymous hemianopia means the lesion is?",
+   "a": "Behind the chiasm",
+   "w": [
+    "In front of the chiasm",
+    "At the chiasm",
+    "In the retina"
+   ],
+   "e": "The same side of the field lost in both eyes, from an optic tract, radiation or occipital lesion.",
+   "lv": 3
+  },
+  {
+   "q": "Why does the eye have an immune privilege?",
+   "a": "It limits inflammation that would scar and blind it",
+   "w": [
+    "It has no blood supply",
+    "It has no nerves",
+    "Tears sterilise it"
+   ],
+   "e": "A tolerant environment protects vision, but it also lets some infections run further before being noticed.",
+   "lv": 3
+  },
+  {
+   "q": "Sympathetic ophthalmia is?",
+   "a": "Inflammation in the uninjured eye after injury to the other",
+   "w": [
+    "Inflammation from contact lenses",
+    "Glaucoma in both eyes",
+    "Infection spreading through tears"
+   ],
+   "e": "A rare autoimmune response to exposed ocular antigens. It is why a badly damaged eye is sometimes removed.",
+   "lv": 3
+  },
+  {
+   "q": "Horner's syndrome consists of?",
+   "a": "Small pupil, drooping lid and reduced sweating on one side",
+   "w": [
+    "Large pupil, drooping lid and double vision",
+    "Small pupil, bulging eye and headache",
+    "Large pupil, red eye and pain"
+   ],
+   "e": "Miosis, ptosis and anhidrosis. In a painful neck it raises carotid dissection.",
+   "lv": 3
+  },
+  {
+   "q": "Papilloedema means?",
+   "a": "Swelling of the optic disc from raised intracranial pressure",
+   "w": [
+    "Inflammation of the iris",
+    "Swelling of the macula",
+    "A detached retina"
+   ],
+   "e": "Bilateral, and vision is often preserved early. Optic neuritis is usually unilateral with early visual loss and pain on movement.",
+   "lv": 3
+  },
+  {
+   "q": "Optic neuritis classically causes?",
+   "a": "Painful loss of vision in one eye with reduced colour vision",
+   "w": [
+    "Painless gradual loss in both eyes",
+    "Sudden flashes and floaters",
+    "Double vision on looking sideways"
+   ],
+   "e": "Pain on eye movement and a washed-out red. It has an association with multiple sclerosis.",
+   "lv": 3
+  },
+  {
+   "q": "Why does the retina's blood supply matter so much in central retinal artery occlusion?",
+   "a": "The inner retina has essentially one supply with no collateral",
+   "w": [
+    "The retina can survive days without blood",
+    "The choroid takes over fully",
+    "The vitreous supplies oxygen"
+   ],
+   "e": "Sudden painless severe loss, a cherry-red spot at the macula. It is a stroke of the eye.",
+   "lv": 3
+  },
+  {
+   "q": "Why do the colours of a sunset look different to someone who is colour blind?",
+   "a": "A cone type is missing or shifted, so some hues cannot be told apart",
+   "w": [
+    "The rods are damaged",
+    "The lens yellows",
+    "The optic nerve is thinner"
+   ],
+   "e": "Most commonly red-green, X-linked, affecting about one in twelve men.",
+   "lv": 4
+  },
+  {
+   "q": "Retinitis pigmentosa typically takes which vision first?",
+   "a": "Night vision and the periphery",
+   "w": [
+    "Central reading vision",
+    "Colour vision only",
+    "Near vision only"
+   ],
+   "e": "Rods go first, leaving tunnel vision. It is a family of inherited conditions, not one disease.",
+   "lv": 4
+  },
+  {
+   "q": "Why can giant cell arteritis blind someone, and why is treatment urgent?",
+   "a": "It can occlude the posterior ciliary arteries, and the second eye follows quickly",
+   "w": [
+    "It raises eye pressure slowly",
+    "It clouds the lens",
+    "It detaches the retina"
+   ],
+   "e": "Start steroids on suspicion rather than waiting for the biopsy. Loss is usually irreversible.",
+   "lv": 4
+  },
+  {
+   "q": "The aqueous humour is produced by the ciliary body and drains mainly through?",
+   "a": "The trabecular meshwork into Schlemm's canal",
+   "w": [
+    "The optic nerve sheath",
+    "The retinal veins",
+    "The lacrimal duct"
+   ],
+   "e": "Blockage there raises pressure in open-angle glaucoma; in angle closure the iris physically blocks the angle.",
+   "lv": 4
+  },
+  {
+   "q": "Why does a child's squint need assessing rather than watching?",
+   "a": "The brain can suppress one eye and that vision may not develop",
+   "w": [
+    "It always resolves by school age",
+    "It is only cosmetic",
+    "Glasses never help"
+   ],
+   "e": "Amblyopia. Treatment works in early childhood and much less well later.",
+   "lv": 4
+  },
+  {
+   "q": "Contact lens wearers with a painful red eye are treated urgently because of the risk of?",
+   "a": "Microbial keratitis",
+   "w": [
+    "Dry eye",
+    "Allergic conjunctivitis",
+    "A stye"
+   ],
+   "e": "Including Pseudomonas and Acanthamoeba. A corneal ulcer can scar centrally within days.",
+   "lv": 4
+  }
+ ]
+}

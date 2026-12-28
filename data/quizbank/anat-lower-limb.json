@@ -1,1 +1,545 @@
-{"id":"anat-lower-limb","extra":[{"q":"What is the longest bone in the body?","a":"Femur","w":["Tibia","Humerus","Fibula"],"e":"Roughly a quarter of your height.","d":"2026-10-20","src":"Triviosis #3"},{"q":"Jumper’s knee, common in basketball and volleyball, is tendinopathy of the?","a":"Patellar tendon","w":["Quadriceps tendon","Hamstring tendons","Iliotibial band"],"e":"Pain sits just below the kneecap and builds with jumping and landing.","d":"2026-11-06","src":"Triviosis #20"},{"q":"In a rolled ankle (inversion sprain), which ligament is injured most often?","a":"Anterior talofibular ligament","w":["Calcaneofibular ligament","Deltoid ligament","Posterior talofibular ligament"],"e":"The ATFL is the weakest of the lateral ankle ligaments and gives way first.","d":"2026-11-06","src":"Triviosis #20"},{"q":"A patient lies face down and you squeeze their calf. The foot doesn’t move. This suggests a ruptured?","a":"Achilles tendon","w":["Plantar fascia","Tibialis posterior tendon","Peroneal tendon"],"e":"The Simmonds–Thompson test. A normal calf squeeze points the foot.","d":"2026-11-06","src":"Triviosis #20"},{"q":"Introduced in 1916, the Thomas splint cut deaths from which injury from about 80% to about 20%?","a":"Fractured femur","w":["Skull fracture","Gas gangrene of the arm","Chest wounds"],"e":"Traction stopped bleeding and bone ends grinding. Welsh surgeon Hugh Owen Thomas had designed it decades earlier.","d":"2026-11-11","src":"Triviosis #25"},{"q":"The Ottawa ankle rules help decide?","a":"Whether an ankle injury needs an X-ray","w":["How long to rest","Whether to strap the ankle","When to return to sport"],"e":"Cut needless X-rays while missing almost no fractures. A small victory for common sense.","d":"2026-12-30","src":"Triviosis #74"},{"q":"Which is the longest bone in the body?","a":"Femur","w":["Fibula","Tibia","Humerus"],"e":"The femur, around a quarter of your height. The tibia comes second.","d":"2026-01-01","src":"Bones Quiz: The Human Skeleton","href":"/anatomy-quiz/bones/"},{"q":"The two main calf muscles join to form which tendon?","a":"Achilles tendon","w":["Patellar tendon","Plantar fascia","Tibialis posterior tendon"],"e":"Gastrocnemius and soleus join to form the Achilles (calcaneal) tendon, the thickest and strongest tendon in the body.","d":"2026-01-01","src":"Muscle Anatomy Quiz","href":"/anatomy-quiz/muscles/"},{"q":"Which of these is NOT part of the quadriceps?","a":"Biceps femoris","w":["Vastus lateralis","Vastus intermedius","Rectus femoris"],"e":"Biceps femoris is a hamstring. The quads are rectus femoris and vastus lateralis, medialis and intermedius.","d":"2026-01-01","src":"Muscle Anatomy Quiz","href":"/anatomy-quiz/muscles/"}]}
+{
+ "id": "anat-lower-limb",
+ "extra": [
+  {
+   "q": "What is the longest bone in the body?",
+   "a": "Femur",
+   "w": [
+    "Tibia",
+    "Humerus",
+    "Fibula"
+   ],
+   "e": "Roughly a quarter of your height.",
+   "d": "2026-10-20",
+   "src": "Triviosis #3"
+  },
+  {
+   "q": "Jumper’s knee, common in basketball and volleyball, is tendinopathy of the?",
+   "a": "Patellar tendon",
+   "w": [
+    "Quadriceps tendon",
+    "Hamstring tendons",
+    "Iliotibial band"
+   ],
+   "e": "Pain sits just below the kneecap and builds with jumping and landing.",
+   "d": "2026-11-06",
+   "src": "Triviosis #20"
+  },
+  {
+   "q": "In a rolled ankle (inversion sprain), which ligament is injured most often?",
+   "a": "Anterior talofibular ligament",
+   "w": [
+    "Calcaneofibular ligament",
+    "Deltoid ligament",
+    "Posterior talofibular ligament"
+   ],
+   "e": "The ATFL is the weakest of the lateral ankle ligaments and gives way first.",
+   "d": "2026-11-06",
+   "src": "Triviosis #20"
+  },
+  {
+   "q": "A patient lies face down and you squeeze their calf. The foot doesn’t move. This suggests a ruptured?",
+   "a": "Achilles tendon",
+   "w": [
+    "Plantar fascia",
+    "Tibialis posterior tendon",
+    "Peroneal tendon"
+   ],
+   "e": "The Simmonds–Thompson test. A normal calf squeeze points the foot.",
+   "d": "2026-11-06",
+   "src": "Triviosis #20"
+  },
+  {
+   "q": "Introduced in 1916, the Thomas splint cut deaths from which injury from about 80% to about 20%?",
+   "a": "Fractured femur",
+   "w": [
+    "Skull fracture",
+    "Gas gangrene of the arm",
+    "Chest wounds"
+   ],
+   "e": "Traction stopped bleeding and bone ends grinding. Welsh surgeon Hugh Owen Thomas had designed it decades earlier.",
+   "d": "2026-11-11",
+   "src": "Triviosis #25"
+  },
+  {
+   "q": "The Ottawa ankle rules help decide?",
+   "a": "Whether an ankle injury needs an X-ray",
+   "w": [
+    "How long to rest",
+    "Whether to strap the ankle",
+    "When to return to sport"
+   ],
+   "e": "Cut needless X-rays while missing almost no fractures. A small victory for common sense.",
+   "d": "2026-12-30",
+   "src": "Triviosis #74"
+  },
+  {
+   "q": "Which is the longest bone in the body?",
+   "a": "Femur",
+   "w": [
+    "Fibula",
+    "Tibia",
+    "Humerus"
+   ],
+   "e": "The femur, around a quarter of your height. The tibia comes second.",
+   "d": "2026-01-01",
+   "src": "Bones Quiz: The Human Skeleton",
+   "href": "/anatomy-quiz/bones/"
+  },
+  {
+   "q": "The two main calf muscles join to form which tendon?",
+   "a": "Achilles tendon",
+   "w": [
+    "Patellar tendon",
+    "Plantar fascia",
+    "Tibialis posterior tendon"
+   ],
+   "e": "Gastrocnemius and soleus join to form the Achilles (calcaneal) tendon, the thickest and strongest tendon in the body.",
+   "d": "2026-01-01",
+   "src": "Muscle Anatomy Quiz",
+   "href": "/anatomy-quiz/muscles/"
+  },
+  {
+   "q": "Which of these is NOT part of the quadriceps?",
+   "a": "Biceps femoris",
+   "w": [
+    "Vastus lateralis",
+    "Vastus intermedius",
+    "Rectus femoris"
+   ],
+   "e": "Biceps femoris is a hamstring. The quads are rectus femoris and vastus lateralis, medialis and intermedius.",
+   "d": "2026-01-01",
+   "src": "Muscle Anatomy Quiz",
+   "href": "/anatomy-quiz/muscles/"
+  },
+  {
+   "q": "Which bone bears most of the weight in the lower leg?",
+   "a": "The tibia",
+   "w": [
+    "The fibula",
+    "The patella",
+    "The talus"
+   ],
+   "e": "The fibula carries little weight; it mainly anchors muscle and stabilises the ankle.",
+   "lv": 1
+  },
+  {
+   "q": "What is the kneecap properly called?",
+   "a": "The patella",
+   "w": [
+    "The talus",
+    "The calcaneus",
+    "The condyle"
+   ],
+   "e": "The largest sesamoid bone, sitting in the quadriceps tendon.",
+   "lv": 1
+  },
+  {
+   "q": "Which bone forms the heel?",
+   "a": "The calcaneus",
+   "w": [
+    "The talus",
+    "The navicular",
+    "The cuboid"
+   ],
+   "e": "The largest tarsal bone, and where the Achilles tendon inserts.",
+   "lv": 1
+  },
+  {
+   "q": "The hip joint is what type of joint?",
+   "a": "Ball and socket",
+   "w": [
+    "Hinge",
+    "Pivot",
+    "Saddle"
+   ],
+   "e": "Deep and stable, trading some movement for a great deal of security.",
+   "lv": 1
+  },
+  {
+   "q": "The knee is mainly what type of joint?",
+   "a": "A hinge",
+   "w": [
+    "Ball and socket",
+    "Pivot",
+    "Saddle"
+   ],
+   "e": "A modified hinge: it also rotates slightly, which is how it locks straight.",
+   "lv": 1
+  },
+  {
+   "q": "Which muscle group straightens the knee?",
+   "a": "The quadriceps",
+   "w": [
+    "The hamstrings",
+    "The calf muscles",
+    "The hip adductors"
+   ],
+   "e": "Four muscles at the front of the thigh, inserting through the patella.",
+   "lv": 1
+  },
+  {
+   "q": "Which muscle group bends the knee?",
+   "a": "The hamstrings",
+   "w": [
+    "The quadriceps",
+    "Tibialis anterior",
+    "The glutes"
+   ],
+   "e": "At the back of the thigh, and they also extend the hip.",
+   "lv": 1
+  },
+  {
+   "q": "Which tendon connects the calf muscles to the heel?",
+   "a": "The Achilles tendon",
+   "w": [
+    "The patellar tendon",
+    "The plantar fascia",
+    "The iliotibial band"
+   ],
+   "e": "The thickest and strongest tendon in the body.",
+   "lv": 1
+  },
+  {
+   "q": "How many bones are in each foot?",
+   "a": "26",
+   "w": [
+    "14",
+    "19",
+    "33"
+   ],
+   "e": "Seven tarsals, five metatarsals and fourteen phalanges.",
+   "lv": 1
+  },
+  {
+   "q": "The largest muscle in the body, by mass, is?",
+   "a": "Gluteus maximus",
+   "w": [
+    "Quadriceps femoris",
+    "Latissimus dorsi",
+    "Soleus"
+   ],
+   "e": "It extends the hip and is central to standing up and climbing stairs.",
+   "lv": 1
+  },
+  {
+   "q": "Which nerve supplies the quadriceps?",
+   "a": "The femoral nerve",
+   "w": [
+    "The sciatic nerve",
+    "The obturator nerve",
+    "The tibial nerve"
+   ],
+   "e": "L2-L4. Femoral nerve damage makes the knee give way.",
+   "lv": 2
+  },
+  {
+   "q": "The sciatic nerve divides into which two nerves?",
+   "a": "Tibial and common peroneal",
+   "w": [
+    "Femoral and obturator",
+    "Sural and saphenous",
+    "Superior and inferior gluteal"
+   ],
+   "e": "Usually above the knee. The common peroneal is the one injured at the fibular neck.",
+   "lv": 2
+  },
+  {
+   "q": "Foot drop most often follows injury to which nerve?",
+   "a": "The common peroneal nerve",
+   "w": [
+    "The tibial nerve",
+    "The femoral nerve",
+    "The obturator nerve"
+   ],
+   "e": "It winds round the fibular neck, where a plaster cast or prolonged crossing of the legs can compress it.",
+   "lv": 2
+  },
+  {
+   "q": "Which artery is felt behind the medial malleolus?",
+   "a": "The posterior tibial artery",
+   "w": [
+    "The dorsalis pedis",
+    "The femoral artery",
+    "The popliteal artery"
+   ],
+   "e": "Dorsalis pedis is felt on the top of the foot. Both are checked in diabetes and vascular disease.",
+   "lv": 2
+  },
+  {
+   "q": "Which ligament is most commonly injured in an ankle sprain?",
+   "a": "The anterior talofibular ligament",
+   "w": [
+    "The deltoid ligament",
+    "The calcaneofibular ligament",
+    "The posterior talofibular ligament"
+   ],
+   "e": "An inversion injury on the outside. The medial deltoid ligament is much stronger.",
+   "lv": 2
+  },
+  {
+   "q": "The anterior cruciate ligament stops the tibia from?",
+   "a": "Sliding forward on the femur",
+   "w": [
+    "Sliding backwards",
+    "Rotating outwards only",
+    "Separating from the fibula"
+   ],
+   "e": "Hence the anterior drawer and Lachman tests.",
+   "lv": 2
+  },
+  {
+   "q": "A twisting knee injury with a pop, immediate swelling and giving way suggests?",
+   "a": "An anterior cruciate ligament tear",
+   "w": [
+    "A hamstring strain",
+    "Patellar tendinopathy",
+    "A simple bruise"
+   ],
+   "e": "Rapid swelling means blood in the joint. A meniscal tear usually swells more slowly.",
+   "lv": 2
+  },
+  {
+   "q": "Locking of the knee, where it will not fully straighten, suggests?",
+   "a": "A meniscal tear",
+   "w": [
+    "Patellofemoral pain",
+    "Iliotibial band syndrome",
+    "Hamstring strain"
+   ],
+   "e": "A torn flap jamming in the joint. True locking is mechanical, not just stiffness.",
+   "lv": 2
+  },
+  {
+   "q": "Which muscles make up the calf's superficial group?",
+   "a": "Gastrocnemius and soleus",
+   "w": [
+    "Tibialis anterior and peroneus longus",
+    "Popliteus and plantaris only",
+    "Flexor hallucis longus and tibialis posterior"
+   ],
+   "e": "Together the triceps surae, inserting through the Achilles.",
+   "lv": 2
+  },
+  {
+   "q": "The plantar fascia runs from the heel to?",
+   "a": "The bases of the toes",
+   "w": [
+    "The ankle joint",
+    "The knee",
+    "The Achilles tendon"
+   ],
+   "e": "It supports the arch. Plantar fasciitis hurts most on the first steps of the day.",
+   "lv": 2
+  },
+  {
+   "q": "Which test is used for a suspected Achilles tendon rupture?",
+   "a": "Simmonds-Thompson calf squeeze",
+   "w": [
+    "Lachman test",
+    "McMurray test",
+    "Trendelenburg test"
+   ],
+   "e": "Squeeze the calf with the patient prone: no plantarflexion means a rupture. People often still walk, which is how it gets missed.",
+   "lv": 2
+  },
+  {
+   "q": "A positive Trendelenburg sign, where the pelvis drops on the unsupported side, indicates weakness of?",
+   "a": "The hip abductors",
+   "w": [
+    "The quadriceps",
+    "The hamstrings",
+    "The calf"
+   ],
+   "e": "Gluteus medius and minimus, supplied by the superior gluteal nerve.",
+   "lv": 2
+  },
+  {
+   "q": "Which bone is most commonly fractured in an older person after a fall?",
+   "a": "The neck of femur",
+   "w": [
+    "The patella",
+    "The fibula",
+    "The talus"
+   ],
+   "e": "A shortened, externally rotated leg is the classic look. It is a marker of frailty as much as an injury.",
+   "lv": 2
+  },
+  {
+   "q": "Why is the blood supply to the femoral head vulnerable after a hip fracture?",
+   "a": "It largely runs up the neck from below",
+   "w": [
+    "It comes only from the ligament",
+    "It comes from the knee",
+    "It has no artery"
+   ],
+   "e": "Displace the neck and the retinacular vessels tear, risking avascular necrosis, which is why some fractures are replaced rather than fixed.",
+   "lv": 2
+  },
+  {
+   "q": "The femoral triangle contains, from lateral to medial?",
+   "a": "Nerve, artery, vein",
+   "w": [
+    "Vein, artery, nerve",
+    "Artery, nerve, vein",
+    "Nerve, vein, artery"
+   ],
+   "e": "NAVY: nerve, artery, vein, Y-fronts. It matters when finding the artery for access.",
+   "lv": 3
+  },
+  {
+   "q": "Compartment syndrome of the leg classically causes?",
+   "a": "Pain out of proportion, worse on passive stretch",
+   "w": [
+    "Loss of pulses as the first sign",
+    "Numbness only",
+    "Immediate paralysis"
+   ],
+   "e": "Pulses are often present until late, so waiting for them to go costs the limb.",
+   "lv": 3
+  },
+  {
+   "q": "Which compartment of the leg is most often affected by compartment syndrome?",
+   "a": "The anterior compartment",
+   "w": [
+    "The superficial posterior",
+    "The lateral",
+    "The deep posterior"
+   ],
+   "e": "It is tight and poorly compliant. Loss of sensation in the first web space is an early clue.",
+   "lv": 3
+  },
+  {
+   "q": "The unhappy triad of knee injury involves?",
+   "a": "ACL, medial collateral ligament and medial meniscus",
+   "w": [
+    "ACL, PCL and lateral meniscus",
+    "MCL, LCL and patella",
+    "PCL, medial meniscus and ACL"
+   ],
+   "e": "From a lateral blow to a planted leg. The classic teaching is debated but still useful shorthand.",
+   "lv": 3
+  },
+  {
+   "q": "Why does a limp with knee pain in a child need the hip examined?",
+   "a": "Hip pathology commonly refers pain to the knee",
+   "w": [
+    "The knee is never the problem in children",
+    "Children cannot localise pain",
+    "Knee pain is always growing pains"
+   ],
+   "e": "Both are supplied by the obturator nerve. Perthes and slipped upper femoral epiphysis are missed this way.",
+   "lv": 3
+  },
+  {
+   "q": "Slipped upper femoral epiphysis typically affects?",
+   "a": "An adolescent, often around the growth spurt",
+   "w": [
+    "A toddler",
+    "An adult over 50",
+    "A newborn"
+   ],
+   "e": "Often presenting with a limp and knee or groin pain, and more common with higher weight. It needs urgent orthopaedic referral.",
+   "lv": 3
+  },
+  {
+   "q": "Why is a calf deep vein thrombosis sometimes mistaken for a muscle tear?",
+   "a": "Both give calf pain, swelling and tenderness",
+   "w": [
+    "Both cause fever",
+    "Both cause foot drop",
+    "Both cause a positive Trendelenburg"
+   ],
+   "e": "History helps, but clinical signs are unreliable: a Wells score and D-dimer or ultrasound decide.",
+   "lv": 3
+  },
+  {
+   "q": "A ruptured Baker's cyst can mimic?",
+   "a": "A deep vein thrombosis",
+   "w": [
+    "A hip fracture",
+    "Compartment syndrome",
+    "Sciatica"
+   ],
+   "e": "Sudden calf pain and swelling, sometimes with bruising at the ankle. Ultrasound distinguishes them.",
+   "lv": 3
+  },
+  {
+   "q": "Which nerve is at risk in a posterior hip dislocation?",
+   "a": "The sciatic nerve",
+   "w": [
+    "The femoral nerve",
+    "The obturator nerve",
+    "The saphenous nerve"
+   ],
+   "e": "It runs just behind the joint. Check foot movement and sensation before and after reduction.",
+   "lv": 3
+  },
+  {
+   "q": "Why does avascular necrosis of the femoral head develop after some fractures but not others?",
+   "a": "Displacement tears the retinacular vessels running up the neck",
+   "w": [
+    "The bone dies from the impact",
+    "The joint fluid is lost",
+    "The ligament supply is enough in adults"
+   ],
+   "e": "The ligamentum teres contributes little in adults, so the neck's supply is effectively everything.",
+   "lv": 4
+  },
+  {
+   "q": "Fat embolism syndrome is most associated with?",
+   "a": "Long bone fractures",
+   "w": [
+    "Ankle sprains",
+    "Meniscal tears",
+    "Plantar fasciitis"
+   ],
+   "e": "Breathlessness, confusion and a petechial rash a day or two after a femoral shaft fracture.",
+   "lv": 4
+  },
+  {
+   "q": "Why is the saphenous nerve relevant in knee surgery and vein harvesting?",
+   "a": "It supplies sensation to the medial lower leg and can be injured",
+   "w": [
+    "It supplies the quadriceps",
+    "It controls the ankle",
+    "It is purely motor"
+   ],
+   "e": "A branch of the femoral nerve, purely sensory, and numbness along the medial shin is a recognised complication.",
+   "lv": 4
+  },
+  {
+   "q": "Charcot foot in diabetes develops because?",
+   "a": "Loss of protective sensation allows repeated unnoticed injury",
+   "w": [
+    "Blood supply is excessive",
+    "Bones soften from calcium loss alone",
+    "Infection always precedes it"
+   ],
+   "e": "A hot, swollen, often painless foot that deforms. It is frequently mistaken for infection.",
+   "lv": 4
+  },
+  {
+   "q": "Why does a tourniquet time matter in lower limb surgery?",
+   "a": "Prolonged ischaemia risks muscle and nerve injury",
+   "w": [
+    "It raises blood pressure",
+    "It cools the limb too much",
+    "It prevents anaesthesia working"
+   ],
+   "e": "Beyond roughly two hours the risk climbs, and reperfusion itself can cause problems.",
+   "lv": 4
+  },
+  {
+   "q": "Popliteal artery injury is a particular concern with which knee injury?",
+   "a": "Knee dislocation",
+   "w": [
+    "Patellar dislocation",
+    "Meniscal tear",
+    "Patellar tendinopathy"
+   ],
+   "e": "The artery is tethered at the knee. Pulses can be normal initially, so the threshold for imaging is low.",
+   "lv": 4
+  }
+ ]
+}
