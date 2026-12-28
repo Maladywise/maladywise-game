@@ -736,3 +736,33 @@ of aspect ratio. **`og:image` stays on the wide card** — that is the shape the
 Run order after changing a card: `og_cards.py` → `square_cards.py` → `share_block.py`.
 Hubs and the home page draw a collage on the wide card; a collage turns to mush small, so
 `KEY_ART` gives them one mascot each (the home page gets a trio, so it isn't mistaken for Zebritis).
+
+## The option rule is now ratcheted (29 Dec 2026, owner)
+
+The rule from 26 Nov 2026 — the right answer must never be the longest or most detailed option —
+was being broken on over a thousand questions. An audit of all 4,040 multiple-choice questions on
+the site found **1,113** where the answer is two or more words, or fifteen or more characters,
+longer than every wrong option. Some ran 68 characters longer. A player can score on those without
+reading the question at all.
+
+Fixing them is weeks of judgement work, so `_scripts/giveaway_guard.py` makes it a **ratchet**
+rather than a pass/fail. `site_check.py` check 9 compares the live count against the recorded
+baseline in `data/quizbank/_giveaway.json`:
+
+- the count **rises** → site_check fails
+- the count **falls** → site_check prints a note to re-record
+
+After a fixing run: `python3 _scripts/giveaway_guard.py --record`.
+
+It covers the quiz banks and GP School (cases, huddle and billing all use
+`{"options": [...], "answer": <index>}`).
+
+**Fix them the way the rule intends: trim the ANSWER and move the detail into the explanation.**
+Padding the wrong options clears the check but leaves the question worse — three bloated
+distractors nobody reads. The explanation is where the detail belongs, and moving it there usually
+improves the explanation too.
+
+**Not every repeated stem is a duplicate.** Banks like x-ray, ct, eczema and anaemia carry many
+questions reading "What's the diagnosis?" or "What's the sign?". Those have an `img` key: the
+picture is the question. Eighty-five of them were once deleted as duplicates. Check for `img`
+before touching anything that looks repeated.

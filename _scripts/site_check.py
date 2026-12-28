@@ -132,7 +132,7 @@ def url_to_file(loc):
 
 def main():
     pages = list(walk((".html",)))
-    issues = {k: [] for k in ("links", "drift", "meta", "bigimg", "alt", "sitemap", "json", "long", "banks")}
+    issues = {k: [] for k in ("links", "drift", "meta", "bigimg", "alt", "sitemap", "json", "long", "banks", "giveaway")}
     versions = {}      # asset -> {page: [versions]}
     parsed = {}
     for p in pages:
@@ -239,6 +239,26 @@ def main():
         pass
     except Exception as e:
         issues["banks"].append(f"guard check failed: {e}")
+    # 29 Dec 2026 (owner): STYLE.md says the right answer must never be the longest or most
+    # detailed option, and an audit found it broken on over a thousand questions. Fixing them all
+    # is weeks of work, so this is a ratchet rather than a pass/fail: the recorded count may fall
+    # but must never rise. Re-record with _scripts/giveaway_guard.py --record after a fixing run.
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import giveaway_guard
+        gtotal, ghits = giveaway_guard.scan()
+        gbase = giveaway_guard.load_baseline()
+        gnow = len(ghits)
+        if gbase is not None and gnow > gbase:
+            issues["giveaway"].append(
+                "%d questions give the answer away by length, up from %d. "
+                "Trim the answer and move the detail into the explanation." % (gnow, gbase))
+        elif gbase is not None and gnow < gbase:
+            print("\nGiveaway answers down to %d from %d of %d questions "
+                  "- re-record with _scripts/giveaway_guard.py --record" % (gnow, gbase, gtotal))
+    except Exception as e:
+        issues["giveaway"].append("giveaway check failed: %s" % e)
+
     # a page pointing at a bank that is not there plays only its own questions, quietly
     for p in pages:
         try:
@@ -259,6 +279,7 @@ def main():
         "json": "6. JSON parse failures",
         "long": "7. Comorbix answer blurbs over 160 characters",
         "banks": "8. Quiz banks that lost hand-written questions",
+        "giveaway": "9. Answers that give themselves away by length",
     }
     total = 0
     print(f"Checked {len(pages)} HTML pages.")
