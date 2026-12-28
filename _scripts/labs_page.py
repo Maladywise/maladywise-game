@@ -48,8 +48,6 @@ GAMES = [
      "Replays its own bank of themed grids.", "#3C7D4F"),
     ("sudokrine", "Sudokrine", "Sudoku with a medical twist.",
      "Replays its own bank of puzzles.", "#6A4FB0"),
-    ("cryptoplexy", "Cryptoplexy", "A cryptic crossword where every answer is medical. New one every Saturday.",
-     "Replays its own bank of cryptics.", "#8A3B5C"),
     ("dxtective-gauntlet", "Dx Gauntlet", "Ten past Dxtective cases in a row. One wrong answer ends the run.",
      "Built from past Dxtective cases, so it never runs dry.", "#C46A1E"),
     ("dactylosis", "Dactylosis", "A medical word, fingerspelled. Read the hands, guess the word.",

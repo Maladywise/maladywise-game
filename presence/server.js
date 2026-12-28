@@ -4,6 +4,8 @@
 // - Basil + Clover and Organ Drop leaderboards: all-time and today's daily challenge. Stores a chosen name, score, round and a random
 //   per-browser game ID (so a player's best replaces their old score). Top 200 kept per board.
 // - Sudokrine daily (sdaily): today's fastest solve times in whole seconds. Lower is better (an ascending board).
+// - Site leaderboard (28 Dec 2026): pall = all-time medal points (a medal a day: Bronze 1 ... Iridium 7), r = puzzles solved;
+//   pdaily = puzzles finished today, r = medal points today. Opt-in: only browsers that chose a name post.
 // - Feedback: visitors report puzzle errors, image licence problems and bugs (POST /fb); owner reads them with the admin key.
 // - Specialists tags: visitors suggest tags from a fixed list; shown only after 3 visitors agree and the owner approves.
 // - Page attention (Sydney day): each ping adds 1 to that day's count for the page's first path segment
@@ -254,19 +256,19 @@ async function addDone(g, w) {
 // ---------- Basil + Clover leaderboards ----------
 const BAD = /(fuck|fuk|shit|cunt|nigg|fag|bitch|whore|slut|rape|nazi|hitler|dick|cock|puss|wank|twat|retard|kike|spic|chink|paki|porn|penis|vagina|anal|cum|tits|boob|sex)/i;
 const memLB = {};
-function lbAnon(b) { return b && b.charAt(0) === "o" ? "Anonymous surgeon" : b && b.charAt(0) === "s" ? "Anonymous owl" : b && b.charAt(0) === "m" ? "Anonymous medic" : "Anonymous cat"; }
+function lbAnon(b) { return b && b.charAt(0) === "p" ? "Anonymous doctor" : b && b.charAt(0) === "o" ? "Anonymous surgeon" : b && b.charAt(0) === "s" ? "Anonymous owl" : b && b.charAt(0) === "m" ? "Anonymous medic" : "Anonymous cat"; }
 function lbName(s, b) { let n = String(s || "").replace(/[^A-Za-z0-9 '\-\.]/g, "").replace(/\s+/g, " ").trim().slice(0, 14); if (!n || BAD.test(n.replace(/[^a-z]/gi, ""))) n = lbAnon(b); return n; }
 // boards: all, daily (Kitchen), vall, vdaily (Stage 2: the Vet), oall, odaily (Organ Drop: endless and the daily challenge),
 // sdaily (Sudokrine: today's fastest times; s = seconds, r = 1 Medical or 2 Normie),
 // mdaily, mall (Mergeon: today's daily run and best daily run of all time; r = top piece level 0-10)
 // Basil + Clover stages 4-10 (Beach, Ward, Hell, Bath Time, Christmas, Easter, Halloween): s4all/s4daily ... s10all/s10daily (Nov 2026)
 const STAGE_BOARDS = [4, 5, 6, 7, 8, 9, 10].reduce((a, n) => a.concat(["s" + n + "all", "s" + n + "daily"]), []);
-const BOARDS = ["all", "daily", "vall", "vdaily", "fall", "fdaily", "oall", "odaily", "sdaily", "mdaily", "mall", "ndaily", "nall"].concat(STAGE_BOARDS);
-const DAILY_BOARDS = ["daily", "vdaily", "fdaily", "odaily", "sdaily", "mdaily", "ndaily"].concat(STAGE_BOARDS.filter(b => /daily$/.test(b)));
+const BOARDS = ["all", "daily", "vall", "vdaily", "fall", "fdaily", "oall", "odaily", "sdaily", "mdaily", "mall", "ndaily", "nall", "pall", "pdaily"].concat(STAGE_BOARDS);
+const DAILY_BOARDS = ["daily", "vdaily", "fdaily", "odaily", "sdaily", "mdaily", "ndaily", "pdaily"].concat(STAGE_BOARDS.filter(b => /daily$/.test(b)));
 const ASC_BOARDS = ["sdaily"]; // lower score is better
 function lbAsc(b) { return ASC_BOARDS.indexOf(b) >= 0; }
 function lbBoard(x) { return BOARDS.indexOf(x) >= 0 ? x : "all"; }
-function lbKey(b) { return DAILY_BOARDS.indexOf(b) >= 0 ? "lb:" + b + ":" + sydDay() : /^s\d+all$/.test(b) ? "lb:" + b : b === "vall" ? "lb:vall" : b === "fall" ? "lb:fall" : b === "oall" ? "lb:oall" : b === "mall" ? "lb:mall" : b === "nall" ? "lb:nall" : "lb:all"; }
+function lbKey(b) { return DAILY_BOARDS.indexOf(b) >= 0 ? "lb:" + b + ":" + sydDay() : /^s\d+all$/.test(b) ? "lb:" + b : b === "vall" ? "lb:vall" : b === "fall" ? "lb:fall" : b === "oall" ? "lb:oall" : b === "mall" ? "lb:mall" : b === "nall" ? "lb:nall" : b === "pall" ? "lb:pall" : "lb:all"; }
 // score sanity caps. Basil + Clover: r = round. Organ Drop: r = level (a level is 10 lines; a four-line clear is 800 x level, plus drop points)
 // Hard per-board ceilings on top of the shape checks below (score s, round/level r). The live boards couldn't be read
 // when these were set, so they come from each game's scoring rules with generous headroom; rejected posts are logged
@@ -276,6 +278,7 @@ const SCORE_MAX = Object.assign({
   oall: [10000000, 300], odaily: [5000000, 300],                                              // Stackulus
   mdaily: [2000000, 10], mall: [2000000, 10], ndaily: [2000000, 10], nall: [2000000, 10],     // Mergeon (n = Normie)
   sdaily: [7200, 2],                                                                            // Sudokrine (seconds)
+  pall: [20000, 100000], pdaily: [60, 420],                                                   // Site leaderboard (medal points / puzzles)
 }, STAGE_BOARDS.reduce((o, b) => (o[b] = /daily$/.test(b) ? [5000000, 500] : [10000000, 500], o), {}), (() => { try { return JSON.parse(process.env.SCORE_MAX || "{}"); } catch (e) { console.error("SCORE_MAX is not valid JSON; ignoring it"); return {}; } })());
 const scoreHits = new Map();     // per-IP-hash timestamps of recent /score posts (memory only)
 const SCORE_PER_MIN = 10;
@@ -290,23 +293,31 @@ setInterval(() => { const now = Date.now(); for (const [k, L] of scoreHits) if (
 function lbPlausible(b, s, r) { const m = SCORE_MAX[b]; return !m || (s <= m[0] && r <= m[1]); }
 function lbValid(b, s, r, raw) {
   if (!Number.isFinite(s) || !Number.isFinite(r) || !lbPlausible(b, s, r)) return false;
+  if (b === "pall" || b === "pdaily") return /^\d{1,5}$/.test(String(raw || "")) && s >= 1 && r >= 0; // site leaderboard: whole numbers, caps in SCORE_MAX
   if (b === "sdaily") return /^\d{1,5}$/.test(String(raw || "")) && s >= 20 && s <= 7200 && (r === 1 || r === 2); // 20 s to 2 h, whole seconds
   if (b === "mdaily" || b === "mall" || b === "ndaily" || b === "nall") return /^\d{1,7}$/.test(String(raw || "")) && s > 0 && s <= 2000000 && r >= 0 && r <= 10; // Mergeon: r = top piece level
   if (b.charAt(0) === "o") return s > 0 && r >= 1 && r <= 999 && s <= 4000 * r * r && s <= 50000000;
   return s > 0 && r >= 1 && r <= 500 && s <= 6000 * r * r && s <= 50000000;
 }
 async function lbTop(b, me) {
-  const key = lbKey(b);
+  const key = lbKey(b), top = b.charAt(0) === "p" ? 24 : 9; // site leaderboard shows the top 25
   if (kv && kv.isReady) {
     try {
-      const rows = lbAsc(b) ? await kv.zRangeWithScores(key, 0, 9) : await kv.zRangeWithScores(key, 0, 9, { REV: true });
+      const rows = lbAsc(b) ? await kv.zRangeWithScores(key, 0, top) : await kv.zRangeWithScores(key, 0, top, { REV: true });
       if (!rows.length) return [];
       const meta = await kv.hmGet(key + ":m", rows.map((r) => r.value));
       return rows.map((r, i) => { let m = {}; try { m = JSON.parse(meta[i] || "{}"); } catch (e) {} return { n: m.n || lbAnon(b), s: r.score, r: m.r != null ? m.r : 1, me: !!me && r.value === me }; });
     } catch (e) { console.error("lbTop", e.message); }
   }
   const m = memLB[key] || {};
-  return Object.entries(m).sort((a, b2) => lbAsc(b) ? a[1].s - b2[1].s : b2[1].s - a[1].s).slice(0, 10).map(([id, v]) => ({ n: v.n, s: v.s, r: v.r, me: id === me }));
+  return Object.entries(m).sort((a, b2) => lbAsc(b) ? a[1].s - b2[1].s : b2[1].s - a[1].s).slice(0, top + 1).map(([id, v]) => ({ n: v.n, s: v.s, r: v.r, me: id === me }));
+}
+async function lbRank(b, me) { // 1-based position of this browser on a board, or 0
+  if (!me) return 0;
+  const key = lbKey(b);
+  if (kv && kv.isReady) { try { const k = lbAsc(b) ? await kv.zRank(key, me) : await kv.zRevRank(key, me); const n = await kv.zCard(key); return k == null ? { rank: 0, of: n } : { rank: k + 1, of: n }; } catch (e) { return 0; } }
+  const m = memLB[key] || {}; if (!m[me]) return { rank: 0, of: Object.keys(m).length };
+  const ids = Object.keys(m).sort((a, b2) => lbAsc(b) ? m[a].s - m[b2].s : m[b2].s - m[a].s); return { rank: ids.indexOf(me) + 1, of: ids.length };
 }
 async function lbAdd(b, id, n, s, r) {
   const key = lbKey(b), ttl = DAILY_BOARDS.indexOf(b) >= 0 ? 60 * 60 * 24 * 3 : 0, asc = lbAsc(b);
@@ -570,7 +581,8 @@ const server = http.createServer(async (req, res) => {
     if (url.pathname === "/top") {
       const b = lbBoard(url.searchParams.get("b"));
       res.writeHead(200, { "Content-Type": "application/json" });
-      return res.end(JSON.stringify({ rows: await lbTop(b, clean(url.searchParams.get("id"), 16)), day: sydDay(), board: b }));
+      const me = clean(url.searchParams.get("id"), 16);
+      return res.end(JSON.stringify({ rows: await lbTop(b, me), day: sydDay(), board: b, me: b.charAt(0) === "p" ? await lbRank(b, me) : undefined }));
     }
     if (url.pathname === "/score" && req.method === "POST") {
       const q = url.searchParams, b = lbBoard(q.get("b")), id = clean(q.get("id"), 16);
@@ -579,7 +591,7 @@ const server = http.createServer(async (req, res) => {
       if (!ok && id.length >= 6) console.warn("score rejected", JSON.stringify({ b, s: q.get("s"), r: q.get("r") }));
       if (ok && scoreRateOk(ip) && !limited("lb" + ip, 40)) await lbAdd(b, id, lbName(q.get("n"), b), s, r);
       res.writeHead(200, { "Content-Type": "application/json" });
-      return res.end(JSON.stringify({ ok, rows: await lbTop(b, id), day: sydDay(), board: b }));
+      return res.end(JSON.stringify({ ok, rows: await lbTop(b, id), day: sydDay(), board: b, me: b.charAt(0) === "p" ? await lbRank(b, id) : undefined }));
     }
     if (url.pathname === "/tags") {
       res.writeHead(200, { "Content-Type": "application/json" });

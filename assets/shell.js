@@ -352,6 +352,7 @@
             if (!gave && !g.store.weekly && k === pre + sydToday()) markDay();
             if (!gave) logFinish(g, k, v);
             setTimeout(checkBadges, 1500);
+            if (!gave) setTimeout(function () { lbSync(false); }, 2500);
             setTimeout(nlPrompt, 2600);
             (function (val, live) { setTimeout(function () { try { celebrate(g.id, JSON.parse(val)); if (live) afterLive(g, JSON.parse(val)); if (!gave) wardSweep(); } catch (x) {} }, 450); })(v, !gave && !g.store.weekly && k === pre + sydToday());
           }
@@ -374,6 +375,7 @@
     // 8 Dec 2026 (owner): Lunicorn is a normal daily game, but only on the day of a full moon where the player is.
     if (g.moon) return !!(window.MW_FULLMOON && MW_FULLMOON(new Date()));
     var wk = g.weekly || (g.store && g.store.weekly); if (!wk) return true;
+    if (g.allWeek) return true; // 28 Dec 2026 (owner): Cryptoplexy is weekly but sits in the run every day of its week
     var dn = Math.floor(Date.UTC(+t.slice(0, 4), +t.slice(5, 7) - 1, +t.slice(8, 10)) / 864e5);
     return relDays(g.store && g.store.weekStart, dn).indexOf(new Date(dn * 864e5).getUTCDay()) >= 0;
   }
@@ -426,7 +428,7 @@
   // the daily list made the home page longer, not simpler, and three of the five were brand new with
   // no audience. Gridectomy goes back to the daily run where it had always been, and the other four
   // go to Labs, which is where games live when they are not part of the daily habit.
-  var LAB_G = { sensitosis: 1, fittula: 1, cluetaneous: 1, acrostasis: 1, cryptogenic: 1 }; // 28 Dec 2026 (owner): Sensitosis to Labs; Sudokrine and Suturix to the daily run // 27 Dec 2026 (owner): Sudokrine is out of the daily run again // daily games moved to Labs (Beta): listed there, not in the game tiles
+  var LAB_G = { sensitosis: 1, fittula: 1, cluetaneous: 1, acrostasis: 1 }; // 28 Dec 2026 (owner): Cryptoplexy back in the daily run, weekly, after Sudokrine // 28 Dec 2026 (owner): Sensitosis to Labs; Sudokrine and Suturix to the daily run // 27 Dec 2026 (owner): Sudokrine is out of the daily run again // daily games moved to Labs (Beta): listed there, not in the game tiles
   function runOf(id) { return LAB_G[id] ? "labs" : "daily"; }
   function runGames() {
     var G = window.MW_GAMES || [], by = function (id) { return G.filter(function (x) { return x.id === id; })[0]; }, out = [];
@@ -814,14 +816,7 @@
     ["owl", "🦉", "Night Owl", "Finish a puzzle between midnight and 4am."],
     ["both", "☯️", "Both Sides", "Finish puzzles in both modes on the same day.", "global"],
     // progressive tiers: [id, icon, name, how, scope, metric, target]
-    // Daily goals (27 Dec 2026, owner). Obsidian and Iridium stay hidden until earned.
-    ["g3", "🥉", "Bronze", "Finish three puzzles in one day.", "", "goal", 3],
-    ["g6", "🥈", "Silver", "Finish six puzzles in one day.", "", "goal", 6],
-    ["g9", "🥇", "Gold", "Finish nine puzzles in one day.", "", "goal", 9],
-    ["g12", "💠", "Platinum", "Finish twelve puzzles in one day.", "", "goal", 12],
-    ["g15", "💎", "Diamond", "Finish fifteen puzzles in one day.", "", "goal", 15],
-    ["g18", "⬛", "Obsidian", "Finish eighteen puzzles in one day.", "", "goal", 18, true],
-    ["g21", "✨", "Iridium", "Finish twenty-one puzzles in one day.", "", "goal", 21, true],
+    // Daily medals moved out of badges into their own My stats section (28 Dec 2026, owner): see MEDAL_T.
     ["s3", "🔥", "Three in a Row", "Play three days in a row.", "", "streak", 3],
     ["s14", "🗓️", "Fortnight Fanatic", "Play 14 days in a row.", "", "streak", 14],
     ["s60", "🧳", "Two-Month Locum", "Play 60 days in a row.", "", "streak", 60],
@@ -906,6 +901,13 @@
     ["tq20", "🧪", "Poison Pro", "Closed 20 Toxiquest cases.", "global", "toxiq", 20],
     ["tq30", "🏆", "Toxicologist", "Closed all 30 Toxiquest cases.", "global", "toxiq", 30]
   ];
+  // Daily medals (27 Dec 2026, owner; own section on My stats from 28 Dec 2026). Each day earns the highest
+  // medal its count of finished daily-run puzzles reaches. Labs games and give-ups don't count.
+  // [puzzles, icon, name, points, hidden until earned]
+  var MEDAL_T = [[3, "\ud83e\udd49", "Bronze", 1], [6, "\ud83e\udd48", "Silver", 2], [9, "\ud83e\udd47", "Gold", 3], [12, "\ud83d\udca0", "Platinum", 4],
+    [15, "\ud83d\udc8e", "Diamond", 5], [18, "\u2b1b", "Obsidian", 6, 1], [21, "\u2728", "Iridium", 7, 1]];
+  window.MW_MEDALS = MEDAL_T;
+  function medalOf(n) { var k = -1; for (var i = 0; i < MEDAL_T.length; i++) if (n >= MEDAL_T[i][0]) k = i; return k; }
   var QZ_ANAT = "bones brain cranial-nerves digestive-system head-and-neck heart lower-limb lungs muscles skull upper-limb eye ear dermatomes spine coronary-arteries circle-of-willis".split(" ");
   function myStats(mode) {
     var N = mode === "normie", P = N ? "n-" : "", today = sydToday(), tn = dayNum(today);
@@ -989,26 +991,22 @@
     function cnt(id, f) { var R = rec[id] || {}; return Object.keys(R).filter(function (d) { return f(R[d], d); }).length; }
     var einN = get(P + "mw-einstein", []).length; Object.keys(EINS).forEach(function (id) { (EINS[id] || []).forEach(function (d) { if (rec[id] && rec[id][d] && rec[id][d].win) einN++; }); });
     var wardN = daily.length ? Object.keys(dayG).filter(function (d) { return daily.every(function (id) { return (dfrom[id] && d < dfrom[id]) || (rec[id] && rec[id][d]); }); }).length : 0;
+    // Puzzles finished per day for the medals: the daily run only (Labs and unknown games out). Weeklies count:
+    // Cryptoplexy on a Saturday is a puzzle you finished that day.
+    var perDay = {}, knownG = {};
+    games.forEach(function (g) { if (g.live) knownG[g.id] = 1; });
+    Object.keys(dayG).forEach(function (d) { if (d > today) return; var n = Object.keys(dayG[d]).filter(function (id) { return !LAB_G[id] && knownG[id]; }).length; if (n) perDay[d] = n; });
+    var tally = MEDAL_T.map(function () { return 0; }), mpts = 0;
+    Object.keys(perDay).forEach(function (d) { var k = medalOf(perDay[d]); if (k >= 0) { tally[k]++; mpts += MEDAL_T[k][3]; } });
+    var tN = perDay[today] || 0, tK = medalOf(tN), nxt = MEDAL_T[tK + 1];
+    var medals = { perDay: perDay, tally: tally, points: mpts, today: { n: tN, k: tK, next: nxt ? { name: nxt[2], icon: nxt[1], need: nxt[0] - tN } : null } };
     var od = get("mw-organdrop-stats", {}) || {}; // Organ Drop: { games, lines (most in one game), quad (four-line clears), best, daily (scored dailies finished) }
     var M = {
       // Daily goal ladder. The most puzzles finished in one day, counting the daily
       // run only: Labs sits outside the daily run and outside the streak, so it is
       // outside this too. Best-ever rather than today's count, or every badge would
       // un-earn itself overnight.
-      goal: (function () {
-        var b = 0, known = {};
-        games.forEach(function (g) { if (g.live) known[g.id] = 1; });
-        Object.keys(dayG).forEach(function (d) {
-          var n = Object.keys(dayG[d]).filter(function (id) {
-            // Weeklies count: Grand Rounds on a Sunday is a puzzle you finished that
-            // day, and leaving them out would put the top tier out of reach on the
-            // days that carry the most puzzles.
-            return !LAB_G[id] && known[id];
-          }).length;
-          if (n > b) b = n;
-        });
-        return b;
-      })(),
+      goal: (function () { var b = 0; Object.keys(perDay).forEach(function (d) { if (perDay[d] > b) b = perDay[d]; }); return b; })(),
       streak: Math.max(best, cur), solved: solved, days: dl.length, einstein: einN, fullward: Math.max(wardN, get(P + "mw-wrc", "") ? 1 : 0),
       perfect: cnt("triviosis", function (v) { return v.score === 10; }),
       gr20: cnt("grandrounds", function (v) { return (v.sa || 0) >= 20; }),
@@ -1043,7 +1041,7 @@
       return { id: b[0], icon: nb ? nb[0] : b[1], name: nb ? nb[1] : b[2], how: b[3], global: b[4] === "global", got: got, prog: prog, metric: b[5] || "" };
     });
     var nextShown = {}; badges.forEach(function (b) { if (!b.metric || b.got) return; if (nextShown[b.metric]) b.later = true; else nextShown[b.metric] = 1; }); // only the next tier of each ladder shows
-    return { mode: N ? "normie" : "medical", rows: rows, days: days, solved: solved, cur: cur, best: Math.max(best, cur), today: playedToday, badges: badges };
+    return { mode: N ? "normie" : "medical", rows: rows, days: days, solved: solved, cur: cur, best: Math.max(best, cur), today: playedToday, badges: badges, medals: medals };
   }
   window.MW_myStats = myStats;
   function seenKey(b, mode) { return (b.global || mode !== "normie" ? "" : "n-") + "mw-badges-seen"; }
@@ -1067,6 +1065,25 @@
     } catch (e) {}
   }
   window.MW_checkBadges = checkBadges;
+
+  // ---------- site leaderboard (28 Dec 2026, owner) ----------
+  // Opt-in: nothing is sent until the player picks a name on My stats (mw-lb-name). pall = all-time medal points
+  // (r = puzzles solved); pdaily = puzzles finished today (r = medal points today). A random browser ID keeps one row each.
+  var LB_URL = "https://mw-presence.onrender.com";
+  function lbId() { var id = get("mw-lb-id", ""); if (!/^[a-z0-9]{12,16}$/.test(id || "")) { id = ""; for (var i = 0; i < 14; i++) id += "abcdefghijklmnopqrstuvwxyz0123456789".charAt(Math.floor(Math.random() * 36)); set("mw-lb-id", id); } return id; }
+  function lbSync(force) {
+    var name = get("mw-lb-name", ""); if (!name) return Promise.resolve(null);
+    var last = get("mw-lb-sent", 0) || 0, wait = 4 * 60 * 1000 - (Date.now() - last);
+    if (!force && wait > 0) { if (!lbSync.t) lbSync.t = setTimeout(function () { lbSync.t = null; lbSync(false); }, wait + 500); return Promise.resolve(null); } // throttled: send once the window passes
+    set("mw-lb-sent", Date.now());
+    var st; try { st = myStats("medical"); } catch (e) { return Promise.resolve(null); }
+    var m = st.medals, id = lbId(), posts = [];
+    function post(b, sc, r) { return fetch(LB_URL + "/score?b=" + b + "&id=" + id + "&n=" + encodeURIComponent(name) + "&s=" + sc + "&r=" + r, { method: "POST", mode: "cors" }).then(function (x) { return x.json(); }).catch(function () { return null; }); }
+    if (m.points > 0) posts.push(post("pall", m.points, st.solved));
+    if (m.today.n > 0) posts.push(post("pdaily", m.today.n, m.today.k >= 0 ? MEDAL_T[m.today.k][3] : 0));
+    return Promise.all(posts);
+  }
+  window.MW_lb = { url: LB_URL, id: lbId, sync: lbSync };
 
   // ---------- Zebra Mail nudge after finishing a game ----------
   function nlPrompt() {
@@ -1587,7 +1604,7 @@
   // sending people there as "another Labs game" led to a locked page, and it made the count say six against five.
   var LABS_PAGES = [["sensitosis", "Sensitosis", "/sensitosis/"], ["fridaemia", "Fridaemia", "/fridaemia/"], ["gaslitis", "Gaslitis", "/lab/gaslitis-r8q/"],
     ["fittula", "Fittula", "/fittula/"], ["cluetaneous", "Cluetaneous", "/cluetaneous/"],
-    ["acrostasis", "Acrostasis", "/acrostasis/"], ["cryptogenic", "Cryptoplexy", "/cryptoplexy/"],
+    ["acrostasis", "Acrostasis", "/acrostasis/"],
     ["dxtective-gauntlet", "Dx Gauntlet", "/dxtective-gauntlet/"],
     ["dactylosis", "Dactylosis", "/dactylosis/"]]; // 10 Dec 2026 (owner): every archived game moved to Labs
   // Labs games built on the daily-game engine already get Next / More / Skip and a Past puzzles list, so no second bar.

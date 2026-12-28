@@ -299,16 +299,16 @@ window.MW_GAMES = [
     ],
     accent: "#3C4A57", accentDark: "#A7B8C8",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M9 13c6 3 10 3 15 0s9-3 15 0"/><path d="M9 24c6 3 10 3 15 0s9-3 15 0"/><path d="M9 35c6 3 10 3 15 0s9-3 15 0"/></svg>' },
-  { id: "cryptogenic", normieMascot: true, kind: "Cryptic crossword", name: "Cryptoplexy", path: "cryptoplexy/", live: true, from: "2026-10-24", monthlyLine: "A new cryptic on the first Saturday of each month, up all month. Twenty-eight clues, every answer medical.", store: { stats: "cry-stats", day: "cry-day-", labels: ["Unaided", "1-3", "4-9", "10+"], distTitle: " (hints used)" },
-    normie: { kind: "Cryptic crossword", tagline: "Cryptic crossword. No medicine needed.", monthlyLine: "A new cryptic on the first Saturday of each month. Every answer is everyday English, no medicine.", quip: "Every clue is fair. Most of them are rude about it.", helpQuip: "Stuck? Solve the easy anagrams first. They open up the grid.", help: [
+  { id: "cryptogenic", normieMascot: true, kind: "Cryptic crossword", name: "Cryptoplexy", path: "cryptoplexy/", live: true, from: "2026-10-24", weekly: true, allWeek: true, relday: "Saturdays", weeklyLine: "A new cryptic every Saturday, up all week. Mostly medical answers.", store: { stats: "cry-stats", day: "cry-day-", weekly: true, weekStart: 6, labels: ["Unaided", "1-3", "4-9", "10+"], distTitle: " (hints used)" },
+    normie: { kind: "Cryptic crossword", tagline: "Cryptic crossword. No medicine needed.", weeklyLine: "A new cryptic every Saturday. Every answer is everyday English, no medicine.", quip: "Every clue is fair. Most of them are rude about it.", helpQuip: "Stuck? Solve the easy anagrams first. They open up the grid.", help: [
       "Every answer is everyday English, no medicine.",
       "Each clue has a straight definition at one end, plus wordplay that builds the same answer.",
       "Wordplay includes anagrams, hidden words, sound-alikes and words built from parts. The number in brackets is the answer length.",
       "Tap a square to choose it, tap again to switch across or down. Use \u2039 \u203a to move between clues.",
       "Check word and Reveal letter help if you\u2019re stuck. Solve a clue, then tap it in the list to see how it works.",
-      "Progress saves automatically. A new cryptic on the first Saturday of each month, and it stays up all month."
+      "Progress saves automatically. A new cryptic every Saturday, and it stays up all week."
     ] },
-    tagline: "Cryptic crossword. All answers medical.",
+    tagline: "Weekly cryptic crossword. Mostly medical.",
     quip: "Every clue is fair. Most of them are rude about it.",
     helpQuip: "Stuck? Solve the easy anagrams first. They\u2019re the gateway drug.",
     help: [
@@ -316,7 +316,7 @@ window.MW_GAMES = [
       "Wordplay includes anagrams, hidden words, sound-alikes and words built from parts. The number in brackets is the answer length.",
       "Tap a square to choose it, tap again to switch across or down. Use \u2039 \u203a to move between clues.",
       "Check word and Reveal letter help if you\u2019re stuck. Solve a clue, then tap it in the list to see how it works.",
-      "Progress saves automatically. A new cryptic on the first Saturday of each month, and it stays up all month."
+      "Progress saves automatically. A new cryptic every Saturday, and it stays up all week."
     ],
     accent: "#7A3E8C", accentDark: "#D59BE6",
     icon: '<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="26" height="26" rx="2"/><path d="M17 8v26M25 8v26M8 17h26M8 25h26"/><path d="M30 40l10-10 3 3-10 10h-3z" fill="#fff"/></svg>' },
@@ -489,7 +489,7 @@ window.MW_XGAMES = [
   // 28 Dec 2026 (owner): Sudokrine goes last in the daily run - the final game before the Arcade
   // ones. The run order above is by popularity, so it has to be pulled out and put back on the end,
   // and this runs after both paths (the computed order and the FALLBACK) so it holds either way.
-  window.MW_LAST = ["sudokrine"];
+  window.MW_LAST = ["sudokrine", "cryptogenic"]; // 28 Dec 2026 (owner): Cryptoplexy always straight after Sudokrine
   window.MW_ORDER = (function (o, last) {
     var keep = o.filter(function (id) { return last.indexOf(id) < 0; });
     return keep.concat(last.filter(function (id) { return o.indexOf(id) > -1; }));

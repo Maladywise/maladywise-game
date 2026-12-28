@@ -153,6 +153,67 @@
     return card("Fun facts", "About you", '<ul class="mx-list">' + li.map(function (x) { return "<li><b>" + x[0] + '</b><span class="mx-v">' + x[1] + "</span></li>"; }).join("") + "</ul>");
   }
 
+  // ---------- medals (28 Dec 2026, owner): a medal a day, plus the overall tally ----------
+  function medals(st) {
+    var M = st.medals, T = window.MW_MEDALS || [];
+    if (!M || !T.length) return "";
+    var tn = dn(today()), strip = "";
+    for (var i = 13; i >= 0; i--) {
+      var d = ds(tn - i), n = M.perDay[d] || 0, k = -1;
+      for (var j = 0; j < T.length; j++) if (n >= T[j][0]) k = j;
+      strip += '<li class="md-d' + (k < 0 ? " none" : "") + (i === 0 ? " now" : "") + '" title="' + esc(nice(d, { weekday: "short", day: "numeric", month: "short" })) + ": " + n + " puzzle" + (n === 1 ? "" : "s") + '"><span class="md-i" aria-hidden="true">' + (k >= 0 ? T[k][1] : "\u00b7") + "</span><small>" + nice(d, { weekday: "narrow" }) + "</small></li>";
+    }
+    var total = M.tally.reduce(function (a, b) { return a + b; }, 0);
+    var tally = T.map(function (t, k) {
+      if (t[4] && !M.tally[k]) return "";
+      return '<li class="md-t' + (M.tally[k] ? " got" : "") + '"><span class="md-i" aria-hidden="true">' + t[1] + "</span><b>" + M.tally[k] + "</b><small>" + t[2] + " \u00b7 " + t[0] + "+</small></li>";
+    }).join("");
+    var td = M.today, line = td.k >= 0 ? "Today: " + T[td.k][1] + " <b>" + T[td.k][2] + "</b> with " + td.n + " puzzles." : "Today: " + td.n + " puzzle" + (td.n === 1 ? "" : "s") + " so far.";
+    if (td.next) line += " " + td.next.need + " more for " + td.next.icon + " " + td.next.name + ".";
+    else if (td.k >= 0) line += " Top medal. Go and lie down.";
+    return '<section class="me-card" id="medals"><div class="me-h"><h2>Medals</h2><span>' + total + " won \u00b7 " + M.points + ' points</span></div>' +
+      '<p class="md-now">' + line + "</p>" +
+      '<ul class="md-strip" aria-label="Your medal for each of the last 14 days">' + strip + "</ul>" +
+      '<ul class="md-tally">' + tally + "</ul>" +
+      '<p class="md-key">Finish puzzles in the daily run to earn a medal for the day: 3 for Bronze, 6 Silver, 9 Gold, 12 Platinum, 15 Diamond, and two more hidden above that. Give-ups and Labs games don\u2019t count. Points: Bronze 1 up to 7 for the top medal.</p></section>';
+  }
+
+  // ---------- leaderboard (28 Dec 2026, owner): opt-in, by chosen name ----------
+  var lbTab = "pall";
+  function leaderboard() {
+    var name = J("mw-lb-name", "");
+    var join = name
+      ? '<p class="lb-me">Playing as <b>' + esc(name) + '</b> \u00b7 <button type="button" class="lb-link" id="lb-rename">Change name</button> \u00b7 <button type="button" class="lb-link" id="lb-leave">Stop sharing</button></p>'
+      : '<form class="lb-join" id="lb-join"><label for="lb-name">Pick a name to join the leaderboard</label><span class="lb-row"><input id="lb-name" maxlength="14" autocomplete="nickname" placeholder="e.g. Dr Zebra" required><button type="submit" class="me-btn">Join</button></span><small>Only the name and your medal points are shared. No email, no account.</small></form>';
+    return '<section class="me-card" id="leaderboard"><div class="me-h"><h2>Leaderboard</h2><span>Everyone, live</span></div>' +
+      '<div class="lb-tabs" role="tablist"><button type="button" role="tab" data-b="pall" aria-selected="' + (lbTab === "pall") + '">All time</button><button type="button" role="tab" data-b="pdaily" aria-selected="' + (lbTab === "pdaily") + '">Today</button></div>' +
+      '<ol class="lb-list" id="lb-list"><li class="lb-wait">Loading\u2026</li></ol><p class="lb-rank" id="lb-rank"></p>' + join + "</section>";
+  }
+  function lbLoad() {
+    var L = window.MW_lb, el = document.getElementById("lb-list"); if (!L || !el) return;
+    var b = lbTab;
+    fetch(L.url + "/top?b=" + b + "&id=" + L.id(), { mode: "cors" }).then(function (x) { return x.json(); }).then(function (d) {
+      if (b !== lbTab) return;
+      var rows = d.rows || [], unit = b === "pall" ? "pts" : "today";
+      el.innerHTML = rows.length ? rows.map(function (r, i) {
+        var sub = b === "pall" ? r.r + " solved" : r.r + " pts";
+        return '<li class="' + (r.me ? "me" : "") + '"><span class="lb-n">' + (i < 3 ? ["\ud83e\udd47", "\ud83e\udd48", "\ud83e\udd49"][i] : i + 1) + '</span><b>' + esc(r.n) + (r.me ? " <em>(you)</em>" : "") + '</b><span class="lb-s">' + r.s + " " + unit + "<small>" + sub + "</small></span></li>";
+      }).join("") : '<li class="lb-wait">' + (b === "pall" ? "Nobody on the board yet. Pick a name and be first." : "Nobody on today\u2019s board yet.") + "</li>";
+      var me = d.me, rk = document.getElementById("lb-rank");
+      if (rk) rk.textContent = me && me.rank ? "You\u2019re " + me.rank + " of " + me.of + "." : "";
+    }).catch(function () { el.innerHTML = '<li class="lb-wait">Couldn\u2019t reach the leaderboard. Try again later.</li>'; });
+  }
+  function lbWire() {
+    var sec = document.getElementById("leaderboard"); if (!sec) return;
+    Array.prototype.forEach.call(sec.querySelectorAll(".lb-tabs button"), function (b) { b.onclick = function () { lbTab = b.getAttribute("data-b"); Array.prototype.forEach.call(sec.querySelectorAll(".lb-tabs button"), function (x) { x.setAttribute("aria-selected", x === b); }); lbLoad(); }; });
+    var f = document.getElementById("lb-join");
+    if (f) f.onsubmit = function (e) { e.preventDefault(); var v = String(document.getElementById("lb-name").value || "").replace(/[^A-Za-z0-9 '\-\.]/g, "").replace(/\s+/g, " ").trim().slice(0, 14); if (!v) return; try { localStorage.setItem("mw-lb-name", JSON.stringify(v)); } catch (x) {} if (window.MW_track) MW_track("lb/join", "Leaderboard joined"); render(); };
+    var rn = document.getElementById("lb-rename"); if (rn) rn.onclick = function () { try { localStorage.removeItem("mw-lb-name"); } catch (x) {} render(); setTimeout(function () { var i = document.getElementById("lb-name"); if (i) i.focus(); }, 50); };
+    var lv = document.getElementById("lb-leave"); if (lv) lv.onclick = function () { try { localStorage.removeItem("mw-lb-name"); } catch (x) {} msg2("Stopped. Nothing more is sent. Your old entry drops off as others pass it."); render(); };
+    if (window.MW_lb && J("mw-lb-name", "")) MW_lb.sync(true).then(lbLoad, lbLoad); else lbLoad();
+  }
+  function msg2(t) { setTimeout(function () { var r = document.getElementById("lb-rank"); if (r) r.textContent = t; }, 400); }
+
   function render() {
     var st = MW_myStats(view), N = view === "normie";
     if (window.MW_markBadges) MW_markBadges(st);
@@ -161,6 +222,7 @@
     var h = ""; // Normie mode frozen (24 Nov 2026): no Medical/Normie stats switch
     h += '<section class="me-top"><div><b>' + st.solved + "</b><span>Puzzles solved</span></div><div><b>🔥 " + st.cur + "</b><span>Current streak</span></div><div><b>" + st.best + "</b><span>Best streak</span></div><div><b>" + st.today + "</b><span>Played today</span></div></section>";
     h += '<p class="me-quip">' + quip + "</p>";
+    h += medals(st) + leaderboard();
     if (window.MW_ward) { var wd = MW_ward(st); h += '<section class="me-card"><div class="me-h"><h2>' + (N ? "Your crew" : "Your ward") + "</h2><span>" + wd.have + " of " + wd.total + ' on shift</span></div><p class="me-wnext">' + wd.next + " Finish a game for the first time to bring its host on board.</p>" + wd.html + "</section>"; }
     h += vsEveryone(st);
     h += heat(st.days);
@@ -180,6 +242,7 @@
     box.innerHTML = h;
     var mm = box.querySelector(".me-mode"); if (mm) mm.onclick = function (e) { var b = e.target.closest("button"); if (!b || b.getAttribute("data-v") === view) return; view = b.getAttribute("data-v"); render(); };
     document.getElementById("me-exp").onclick = exportStats;
+    lbWire();
     document.getElementById("me-imp").onchange = importStats;
   }
 
