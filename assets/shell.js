@@ -999,6 +999,9 @@
     var tally = MEDAL_T.map(function () { return 0; }), mpts = 0;
     Object.keys(perDay).forEach(function (d) { var k = medalOf(perDay[d]); if (k >= 0) { tally[k]++; mpts += MEDAL_T[k][3]; } });
     var tN = perDay[today] || 0, tK = medalOf(tN), nxt = MEDAL_T[tK + 1];
+    // 28 Dec 2026 (owner): never name a hidden tier (MEDAL_T[4] = 1) before it has been earned.
+    // "2 more for Obsidian" gave the game away, so the nudge stops at the last open tier.
+    if (nxt && nxt[4] && !tally[tK + 1]) nxt = null;
     var medals = { perDay: perDay, tally: tally, points: mpts, today: { n: tN, k: tK, next: nxt ? { name: nxt[2], icon: nxt[1], need: nxt[0] - tN } : null } };
     var od = get("mw-organdrop-stats", {}) || {}; // Organ Drop: { games, lines (most in one game), quad (four-line clears), best, daily (scored dailies finished) }
     var M = {

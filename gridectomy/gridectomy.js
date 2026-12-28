@@ -2,7 +2,7 @@
    Puzzles in puzzles/YYYY-MM.json: {date, number, difficulty, rows[5] ('#' = block); Sundays: rows[7] = Big Gridectomy (7x7), across/down:[{n,r,c,len,clue}]} */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "11";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "12";
   // Normie mode: everyday clues from puzzles/normie/, stats under "n-" keys.
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", NAME = NORMIE ? "Gridectomy (Normie)" : "Gridectomy";
   var root = document.getElementById("grx");
@@ -13,7 +13,7 @@
     '<div class="wrap">' +
     ' <div class="head"><span class="eyebrow" id="grx-eyebrow">Gridectomy</span><span class="badge" id="grx-badge" hidden></span></div>' +
     ' <div class="grx-theme" id="grx-theme" hidden><span class="nm"></span><span class="dots"></span></div>' +
-    ' <div class="bar"><span class="timer" id="grx-timer">0:00</span><span class="tools" id="grx-tools"><button class="btn sm" type="button" id="grx-check">Check</button><button class="btn sm" type="button" id="grx-reveal">Reveal square</button><button class="btn sm" type="button" id="grx-giveup">Give up</button></span></div>' +
+    ' <div class="bar"><span class="timer" id="grx-timer">0:00</span><span class="goal" id="grx-goal"></span><span class="tools" id="grx-tools"><button class="btn sm" type="button" id="grx-check">Check</button><button class="btn sm" type="button" id="grx-reveal">Reveal square</button><button class="btn sm" type="button" id="grx-giveup">Give up</button></span></div>' +
     ' <div class="grid" id="grx-grid" role="grid" aria-label="Crossword grid"></div>' +
     ' <div class="dock" id="grx-dock"><div class="cluebar" id="grx-cluebar"><button type="button" class="arr" id="grx-prev" aria-label="Previous clue">\u2039</button><div class="ctext" id="grx-ctext"></div><button type="button" class="arr" id="grx-nxt" aria-label="Next clue">\u203a</button></div>' +
     ' <div class="msg" id="grx-msg" aria-live="polite"></div>' +
@@ -145,13 +145,30 @@
     }).join("");
   }
 
+  // ---------- goal time (28 Dec 2026, owner) ----------
+  // Same for everyone on a given day: 4 seconds an open square, stretched by difficulty. A 5x5 with
+  // 21 open squares is about 1:25 on Easy; a 7x7 Genius comes out near 4:45. Untested against real
+  // solve times - no play data yet - so these are a starting point, not a measured par.
+  var PACE = 4, HARDER = { Easy: 1, Medium: 1.2, Hard: 1.45, Genius: 1.8, Einstein: 1.8 };
+  function openCells() {
+    var n = 0;
+    for (var r = 0; r < N(); r++) for (var c = 0; c < N(); c++) if (!blk(r, c)) n++;
+    return n;
+  }
+  function goalSecs() { return P ? Math.round(PACE * openCells() * (HARDER[P.difficulty] || 1)) : 0; }
+  function paintGoal() {
+    var g = $("goal"); if (!g || !P) return;
+    g.textContent = " / goal " + fmt(goalSecs());
+    g.classList.toggle("over", (st.t || 0) > goalSecs());
+  }
+
   // ---------- timer ----------
   function visible() { var g = document.getElementById("game"); return !(g && g.hidden) && !document.hidden; }
   function startClock() {
     if (ticking) clearInterval(ticking);
     ticking = setInterval(function () {
       if (!P || st.done || !visible()) return;
-      st.t += 1; $("timer").textContent = fmt(st.t); if (st.t % 5 === 0) put(KEY, st);
+      st.t += 1; $("timer").textContent = fmt(st.t); paintGoal(); if (st.t % 5 === 0) put(KEY, st);
     }, 1000);
   }
 
@@ -167,10 +184,21 @@
       var b = !win ? 6 : st.t < 60 ? 0 : st.t < 120 ? 1 : st.t < 180 ? 2 : st.t < 300 ? 3 : st.t < 600 ? 4 : 5;
       if (!big()) stats.dist[b]++; stats.last = today; put(SKEY, stats);
     }
+    paintGoal();
+    if (win) {
+      var gsec = goalSecs(), bk = PFX + "grx-best", best = load(bk, {}), tag = big() ? "big" : "std";
+      if (!best[tag] || st.t < best[tag]) { best[tag] = st.t; put(bk, best); }
+      st.beat = st.t <= gsec; put(KEY, st);
+    }
     if (P.difficulty === "Einstein") {
       say(win ? "\u269b\ufe0f Einstein solved in " + fmt(st.t) + ". A once-in-50-days grid. Screenshot this." : "Even Einstein needed a few goes. Respect for taking on the rare one.");
       if (win && isLive()) { var tro = load(PFX + "mw-einstein", []); if (!tro.some(function (t) { return t.g === "gridectomy" && t.d === today; })) { tro.push({ g: "gridectomy", d: today }); put(PFX + "mw-einstein", tro); } }
     } else say(win ? SASS.win(st.t) : st.reveals && correct0 ? "Finished, with a peek or two. Doesn't count as a clean solve." : pick(SASS.giveup));
+    if (win) {
+      var gg = goalSecs();
+      say(($("msg") ? $("msg").textContent : "") + " \u23f1\ufe0f " + fmt(st.t) +
+        (st.t <= gg ? ", inside the " + fmt(gg) + " goal." : ", just over the " + fmt(gg) + " goal."));
+    }
   }
   function nextCell(back) {
     var e = entryAt(sel.r, sel.c, sel.dir); if (!e) return;

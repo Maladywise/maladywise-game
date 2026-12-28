@@ -11,7 +11,7 @@
    Normie mode: same puzzles, fruit symbols or everyday words, fun facts, "n-" storage keys. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "5", HINTS = 3, GUESSES = 3, LAUNCH = "2026-10-26";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "6", HINTS = 3, GUESSES = 3, LAUNCH = "2026-10-26";
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", NAME = NORMIE ? "Sudokrine (Normie)" : "Sudokrine";
   var root = document.getElementById("skr");
   if (!document.querySelector("link[data-skr]")) {
@@ -50,7 +50,7 @@
   root.innerHTML =
     '<div class="wrap">' +
     ' <div class="head"><span class="eyebrow" id="skr-eyebrow">Sudokrine</span><span class="badge" id="skr-badge" hidden></span></div>' +
-    ' <div class="sbar" id="skr-bar"><span class="timer" id="skr-timer" aria-label="Time">0:00</span><span class="iris" id="skr-iris"></span><span class="hintsleft" id="skr-hl"></span></div>' +
+    ' <div class="sbar" id="skr-bar"><span class="timer" id="skr-timer" aria-label="Time">0:00</span><span class="goal" id="skr-goal"></span><span class="iris" id="skr-iris"></span><span class="hintsleft" id="skr-hl"></span></div>' +
     ' <div class="board" id="skr-board" role="grid" aria-label="Sudokrine grid"></div>' +
     ' <div class="msg" id="skr-msg" aria-live="polite"></div>' +
     ' <div class="ctl" id="skr-play">' +
@@ -302,6 +302,22 @@
     $("next").textContent = t;
   }
 
+  // ---------- goal time (28 Dec 2026, owner) ----------
+  // Same for everyone on a given day: 7 seconds an empty square, stretched by difficulty. A 6x6
+  // Easy with 14 clues comes out near 2:35; a 9x9 Genius is a good deal longer, as it should be.
+  // Untested against real solve times - no play data yet - so a starting point, not a measured par.
+  var PACE = 7, HARDER = { Easy: 1, Medium: 1.2, Hard: 1.45, Genius: 1.8, Einstein: 1.8 };
+  function goalSecs() {
+    if (!P) return 0;
+    var cells = (P.size || 6) * (P.size || 6), clues = P.clues || Math.round(cells * 0.4);
+    return Math.round(PACE * Math.max(1, cells - clues) * (HARDER[P.difficulty] || 1));
+  }
+  function paintGoal() {
+    var g = $("goal"); if (!g || !P) return;
+    g.textContent = " / goal " + fmt(goalSecs());
+    g.classList.toggle("over", (st.t || 0) > goalSecs());
+  }
+
   // ---------- timer ----------
   var ticking = null;
   function visible() { var g = document.getElementById("game"); return !(g && g.hidden) && !document.hidden && !document.querySelector(".scrim"); }
@@ -309,7 +325,7 @@
     if (ticking) clearInterval(ticking);
     ticking = setInterval(function () {
       if (!P || !st || st.done || !visible()) return;
-      st.t += 1; $("timer").textContent = fmt(st.t); if (st.t % 5 === 0) put(KEY, st); paintIris();
+      st.t += 1; $("timer").textContent = fmt(st.t); paintGoal(); if (st.t % 5 === 0) put(KEY, st); paintIris();
     }, 1000);
   }
 
@@ -366,6 +382,12 @@
   }
   function finish(win) {
     st.done = true; st.win = win; st.d = P.difficulty; st.undo = [];
+    paintGoal();
+    if (win) {
+      var gsec = goalSecs(), bk = PFX + "skr-best", best = load(bk, {}), tag = String(P.size || 6);
+      if (!best[tag] || st.t < best[tag]) { best[tag] = st.t; put(bk, best); }
+      st.beat = st.t <= gsec;
+    }
     if (W) st.w = W.w;
     if (win && isLive()) { // world board: only the day's first completed solve (either mode), clean, 20 s to 2 h
       if (lget(FIRSTKEY) !== today) { lset(FIRSTKEY, today); if (!st.hints && st.t >= 20 && st.t <= 7200) st.lbq = 1; }

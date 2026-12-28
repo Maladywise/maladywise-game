@@ -175,7 +175,7 @@
       '<p class="md-now">' + line + "</p>" +
       '<ul class="md-strip" aria-label="Your medal for each of the last 14 days">' + strip + "</ul>" +
       '<ul class="md-tally">' + tally + "</ul>" +
-      '<p class="md-key">Finish puzzles in the daily run to earn a medal for the day: 3 for Bronze, 6 Silver, 9 Gold, 12 Platinum, 15 Diamond, and two more hidden above that. Give-ups and Labs games don\u2019t count. Points: Bronze 1 up to 7 for the top medal.</p></section>';
+      '<p class="md-key">Finish puzzles in the daily run to earn a medal for the day: 3 for Bronze, 6 Silver, 9 Gold, 12 Platinum, 15 Diamond. Give-ups and Labs games don\u2019t count. Points: Bronze 1 up to 7 for the top medal.</p></section>';
   }
 
   // ---------- leaderboard (28 Dec 2026, owner): opt-in, by chosen name ----------

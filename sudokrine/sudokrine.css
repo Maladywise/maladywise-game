@@ -177,3 +177,8 @@ html[data-theme="dark"] #skr .dist i.me{color:#16121F}
 #skr .msg:empty{display:none}
 #skr .tbox{margin-top:6px}
 }
+
+/* 28 Dec 2026 (owner): the goal time to beat, beside the clock. */
+#skr .goal{font-weight:400;opacity:.85;font-variant-numeric:tabular-nums}
+#skr .goal.over{color:#B3261E;opacity:1}
+@media (prefers-color-scheme:dark){#skr .goal.over{color:#FF8A80}}
