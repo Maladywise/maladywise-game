@@ -486,12 +486,23 @@ window.MW_XGAMES = [
       return out;
     } catch (e) { return FALLBACK.slice(); }
   })();
+  // 28 Dec 2026 (owner): Sudokrine goes last in the daily run - the final game before the Arcade
+  // ones. The run order above is by popularity, so it has to be pulled out and put back on the end,
+  // and this runs after both paths (the computed order and the FALLBACK) so it holds either way.
+  window.MW_LAST = ["sudokrine"];
+  window.MW_ORDER = (function (o, last) {
+    var keep = o.filter(function (id) { return last.indexOf(id) < 0; });
+    return keep.concat(last.filter(function (id) { return o.indexOf(id) > -1; }));
+  })(window.MW_ORDER, window.MW_LAST);
+
   // 5 Dec 2026: Mergeon and Basil + Clover sit in the one list with the rest, but always last, and they never take a heat badge.
   // 25 Dec 2026 (owner): "Move GP school and Mergeon to the end of the daily games list but
   // don't include in the daily run. Move nomulous, triagic and bunkemia to this section too."
   // Everything here sits after the chequered flag that closes the run. The three Labs games
   // carry a Labs tag; they were already outside the run, just mixed into the grid.
   window.MW_PINNED = ["mergeon", "basil-clover"];
-  window.MW_LABSTAG = ["nomulous", "triagic", "bunkemia"];
+  // 28 Dec 2026: emptied. Nomulous and Bunkemia are counted daily games now and Triagic is in the
+  // Arcade, so none of them are Labs pages any more and this list matched nothing.
+  window.MW_LABSTAG = [];
   window.MW_START = { medical: [["dx", 3], ["wordemic", 3], ["glimpsis", 3]], normie: MW_START.normie };
 })();
