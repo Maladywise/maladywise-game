@@ -1394,8 +1394,8 @@
 },
 "deep-dives": {
 "url": "/deep-dives/",
-"key": "e5e657160edc",
-"v": "cf1f8741",
+"key": "e23e63b49a24",
+"v": "7c8cbd73",
 "label": "Deep dives for clinicians",
 "title": "Evidence-dense topic reviews"
 },
@@ -1440,6 +1440,13 @@
 "v": "e0d72653",
 "label": "Deep dive for clinicians · #2",
 "title": "Coeliac disease"
+},
+"deep-dives-crohns-disease": {
+"url": "/deep-dives/crohns-disease/",
+"key": "939c6b3531ab",
+"v": "b461ef57",
+"label": "Deep dive for clinicians · #24",
+"title": "Crohn's disease: deep dive"
 },
 "deep-dives-crps": {
 "url": "/deep-dives/crps/",

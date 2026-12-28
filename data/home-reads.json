@@ -1,23 +1,23 @@
 {
  "deep": {
-  "href": "/deep-dives/wilson-disease/",
-  "title": "Wilson's disease",
-  "text": "ATP7B, the Leipzig score, chelation vs zinc, and prime editing in patients."
+  "href": "/deep-dives/crohns-disease/",
+  "title": "Crohn's disease",
+  "text": "Top-down therapy, IL-23 blockade, anti-TL1A, and surgery as first line."
  },
  "guide": {
-  "href": "/agricultural-poisons/",
-  "title": "Farm and garden poisons",
-  "text": "Paraquat and 1080. Why paraquat has no antidote, why oxygen is withheld, and why decanting…"
+  "href": "/22q11-deletion-syndrome/",
+  "title": "22q11.2 Deletion Syndrome",
+  "text": "Heart, palate, calcium, immunity, learning and mental health, how it’s diagnosed, check-ups…"
  },
  "zebra": {
-  "href": "/rare-conditions/?q=Achromatopsia",
-  "title": "Achromatopsia",
-  "text": "About 1 in 37,000 people. One of 4,832 rare conditions, ranked by rarity."
+  "href": "/rare-conditions/?q=Idiopathic%20achalasia",
+  "title": "Idiopathic achalasia",
+  "text": "About 1 in 12,000 people. One of 4,832 rare conditions, ranked by rarity."
  },
  "research": {
   "href": "/research/",
-  "title": "Tamiflu didn't save lives in intensive care for severe flu",
-  "text": "Plus 3 more studies and the trials to watch."
+  "title": "AI chatbots caved when 'patients' pushed back on good advice",
+  "text": "Plus 2 more studies and the trials to watch."
  },
  "dose": {
   "href": "/zebra-mail/2026-12-25/",

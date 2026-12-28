@@ -128,6 +128,7 @@ EXERCISES = {
 
 # deep dive folder -> (file name, alt / short caption)
 DEEP_DIVES = {
+    "crohns-disease": ("crohns-disease-pathophysiology-mechanism-diagram", "Crohn's disease diagram: genes and environment, leaking barrier, microbiota, innate and T cell arms, transmural inflammation"),
     "wilson-disease": ("wilson-disease-copper-atp7b-pathway-diagram", "Wilson's disease copper pathway: ATP7B loads caeruloplasmin and bile, both fail, copper builds up and spills"),
     "mast-cell-disorders": ("mast-cell-disorders-mcas-diagnosis-tryptase-flowchart", "Mast cell disorders flowchart: symptoms, paired tryptase, the 20% plus 2 rule, MCAS criteria and clonal clues"),
     "smell-disorders": ("smell-disorders-anosmia-pathway-diagram", "Smell disorders diagram: nasal airway, olfactory epithelium, cribriform plate, bulb and brain, and where causes act"),
