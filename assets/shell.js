@@ -2720,6 +2720,24 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }
       if (tb.getAttribute("data-h") === th) return;
       tb.innerHTML = th; tb.setAttribute("data-h", th); tb.classList.toggle("mwx-lead", !!ng);
+      // 28 Dec 2026 (owner): on a long answer the Next / More / Skip bar can land just below the
+      // fold, so it reads as missing. Once, on the puzzle the player has only just finished, bring
+      // it into view. Guarded by data-mwscrolled so revisiting a solved puzzle never yanks the page,
+      // and it does nothing when the bar is already on screen or the player has scrolled off it.
+      try {
+        if (window.MW_justDone && !tb.hasAttribute("data-mwscrolled")) {
+          tb.setAttribute("data-mwscrolled", "1");
+          // The game scrolls its own result panel into view first, smoothly, and that scroll
+          // lands well after this code runs, so an early nudge just gets overridden. One late
+          // attempt, after everything has settled, and only if the bar is still off the bottom.
+          setTimeout(function () {
+            var r = tb.getBoundingClientRect(), vh = window.innerHeight || 0;
+            if (r.bottom <= vh) return;
+            var y = r.bottom + (window.pageYOffset || window.scrollY || 0) - vh + 12;
+            try { window.scrollTo({ top: y, behavior: "smooth" }); } catch (e) { window.scrollTo(0, y); }
+          }, 1800);
+        }
+      } catch (e) {}
       if (window.MW_justDone && Date.now() - MW_justDone < 20000 && !tb.getAttribute("data-scrolled")) { tb.setAttribute("data-scrolled", "1"); setTimeout(function () { nudge(); }, 3400); } // no hunting for the Next button
       var mb = tb.querySelector(".mwx-more2"); if (mb) mb.onclick = function () { track("next-unsolved/" + g.id, g.name + " next unsolved"); tb.remove(); r0.click(); window.scrollTo({ top: 0, behavior: "smooth" }); };
       var tl = tb.querySelector(".mwx-today"); if (tl) tl.onclick = function () { track("next-today/" + g.id, g.name + " next today"); };

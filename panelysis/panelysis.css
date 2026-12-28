@@ -113,4 +113,4 @@ html[data-motion="reduce"] #pnl *{animation:none!important;scroll-behavior:auto!
 #pnl .hints:empty{display:none}
 #pnl .tries{margin-bottom:2px}
 /* and room before the Keep playing strip, which was hard up against the last answer */
-#pnl .pzl,#pnl .result{margin-bottom:26px}
+#pnl .pzl,#pnl .result{margin-bottom:14px}
