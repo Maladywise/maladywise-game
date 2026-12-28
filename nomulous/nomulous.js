@@ -150,7 +150,9 @@
   // of the daily run, so the shell shows and hides them and runs MW_onPlay when Play is pressed.
   function start() { idx = 0; score = 0; marks = []; LOG = []; r = G.rng("nomulous-" + DAY); $("nm-s").textContent = 0; card(); }
   window.MW_onPlay = start;
-  var done = G.get(KEY, null);
-
   fillArchive();
+  // 28 Dec 2026 (owner): opened from a Next button or a past day (?play / ?date=), the shell shows #game
+  // straight away, before this script has loaded and set MW_onPlay, so the card stayed blank. Start it here.
+  var gbox = document.getElementById("game");
+  if (gbox && !gbox.hidden && !$("nm-q").innerHTML) start();
 })();

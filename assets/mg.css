@@ -55,3 +55,13 @@ html[data-theme=dark] .tr-pt{background:#1E1830;color:#F1ECF8}
 html[data-theme=dark] .tr-pt.bad{animation:none;background:#4A1E12}
 html[data-theme=dark] .lu-stripe i{border-color:#463A66}
 .mg-page .mw-today{display:none}
+
+/* 28 Dec 2026 (owner): Nomulous past-days list, styled like the other daily games' archives. */
+#nm-archive{width:100%;border-top:1px dashed var(--line);padding-top:10px;margin-top:14px}
+#nm-archive summary{cursor:pointer;text-align:center;font-weight:600;color:var(--accent);font-size:14px;list-style:none}
+#nm-archive summary::-webkit-details-marker{display:none}
+#nm-archive .alist{display:grid;gap:6px;margin-top:10px}
+#nm-archive .arow{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;font:500 14px var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;text-align:left}
+#nm-archive .arow.on{border-color:var(--accent)}
+#nm-archive .arow .badge{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--soft,#F1ECF8);color:var(--muted)}
+#nm-archive .arow .badge.done{color:var(--accent);font-weight:600}
