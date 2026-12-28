@@ -278,8 +278,10 @@ const SCORE_MAX = Object.assign({
   oall: [10000000, 300], odaily: [5000000, 300],                                              // Stackulus
   mdaily: [2000000, 10], mall: [2000000, 10], ndaily: [2000000, 10], nall: [2000000, 10],     // Mergeon (n = Normie)
   sdaily: [7200, 2],                                                                            // Sudokrine (seconds)
-  pall: [20000, 100000], pdaily: [60, 420],                                                   // Site leaderboard (medal points / puzzles)
+  pall: [20000, 100000], pdaily: [24, 7],                                                     // Site leaderboard. pdaily: at most one puzzle per game in the run, and 7 is the top medal.
+  //                                                                                          pall is capped dynamically in lbValid by days elapsed, which a fixed number cannot do.
 }, STAGE_BOARDS.reduce((o, b) => (o[b] = /daily$/.test(b) ? [5000000, 500] : [10000000, 500], o), {}), (() => { try { return JSON.parse(process.env.SCORE_MAX || "{}"); } catch (e) { console.error("SCORE_MAX is not valid JSON; ignoring it"); return {}; } })());
+const LB_EPOCH = "2026-09-01"; // first daily puzzles; the ceiling for all-time medal points grows from here
 const scoreHits = new Map();     // per-IP-hash timestamps of recent /score posts (memory only)
 const SCORE_PER_MIN = 10;
 const RATE_SALT = crypto.randomBytes(16).toString("hex"); // per-process; rate limiting works even without TAG_SALT
@@ -293,7 +295,15 @@ setInterval(() => { const now = Date.now(); for (const [k, L] of scoreHits) if (
 function lbPlausible(b, s, r) { const m = SCORE_MAX[b]; return !m || (s <= m[0] && r <= m[1]); }
 function lbValid(b, s, r, raw) {
   if (!Number.isFinite(s) || !Number.isFinite(r) || !lbPlausible(b, s, r)) return false;
-  if (b === "pall" || b === "pdaily") return /^\d{1,5}$/.test(String(raw || "")) && s >= 1 && r >= 0; // site leaderboard: whole numbers, caps in SCORE_MAX
+  // 28 Dec 2026 (owner): anti-cheat for the site leaderboard. The browser posts its own numbers,
+  // so the only real defence is refusing anything that could not have happened. A medal is worth at
+  // most 7 points and you can win one a day, so all-time points cannot beat 7 a day since the first
+  // puzzles went up; the daily board cannot beat one puzzle per game in the run.
+  if (b === "pall") {
+    const days = Math.max(1, Math.floor((Date.now() - Date.parse(LB_EPOCH)) / 864e5) + 1);
+    return /^\d{1,5}$/.test(String(raw || "")) && s >= 1 && r >= 0 && s <= days * 7 && r <= days * 24;
+  }
+  if (b === "pdaily") return /^\d{1,5}$/.test(String(raw || "")) && s >= 1 && r >= 0; // caps in SCORE_MAX
   if (b === "sdaily") return /^\d{1,5}$/.test(String(raw || "")) && s >= 20 && s <= 7200 && (r === 1 || r === 2); // 20 s to 2 h, whole seconds
   if (b === "mdaily" || b === "mall" || b === "ndaily" || b === "nall") return /^\d{1,7}$/.test(String(raw || "")) && s > 0 && s <= 2000000 && r >= 0 && r <= 10; // Mergeon: r = top piece level
   if (b.charAt(0) === "o") return s > 0 && r >= 1 && r <= 999 && s <= 4000 * r * r && s <= 50000000;
@@ -319,13 +329,33 @@ async function lbRank(b, me) { // 1-based position of this browser on a board, o
   const m = memLB[key] || {}; if (!m[me]) return { rank: 0, of: Object.keys(m).length };
   const ids = Object.keys(m).sort((a, b2) => lbAsc(b) ? m[a].s - m[b2].s : m[b2].s - m[a].s); return { rank: ids.indexOf(me) + 1, of: ids.length };
 }
+// 28 Dec 2026 (owner): the second half of the leaderboard anti-cheat. Ceilings stop an absurd
+// score; this stops a plausible one appearing out of nowhere. All-time points can only grow by
+// 7 a day, so compare against what this browser last posted and how long ago. Fails open: if the
+// store is unreachable the post is allowed, because a working board matters more than a tight one.
+async function lbGrowthOk(b, id, s) {
+  if (b !== "pall") return true;
+  try {
+    if (!(kv && kv.isReady)) return true;
+    const key = lbKey(b);
+    const cur = await kv.zScore(key, id);
+    if (cur == null) return true;                       // first post from this browser: ceilings cover it
+    if (s <= cur) return true;                          // not a climb
+    const raw = await kv.hGet(key + ":m", id);
+    let m = {}; try { m = JSON.parse(raw || "{}"); } catch (e) {}
+    const since = m.t ? (Date.now() - m.t) / 864e5 : null;
+    if (since == null) return true;                     // no timestamp yet: allow, and one gets written below
+    return (s - cur) <= Math.ceil(since) * 7 + 7;       // 7 points a day, plus a day's grace
+  } catch (e) { return true; }
+}
+
 async function lbAdd(b, id, n, s, r) {
   const key = lbKey(b), ttl = DAILY_BOARDS.indexOf(b) >= 0 ? 60 * 60 * 24 * 3 : 0, asc = lbAsc(b);
   const better = (cur) => cur == null || (asc ? s < cur : s > cur);
   if (kv && kv.isReady) {
     try {
       const cur = await kv.zScore(key, id);
-      if (better(cur)) { await kv.zAdd(key, { score: s, value: id }); await kv.hSet(key + ":m", id, JSON.stringify({ n, r })); }
+      if (better(cur)) { await kv.zAdd(key, { score: s, value: id }); await kv.hSet(key + ":m", id, JSON.stringify({ n, r, t: Date.now() })); }
       else { const old = await kv.hGet(key + ":m", id); let m = {}; try { m = JSON.parse(old || "{}"); } catch (e) {} m.n = n; await kv.hSet(key + ":m", id, JSON.stringify(m)); }
       const extra = asc ? await kv.zRange(key, 200, -1) : await kv.zRange(key, 0, -201); // drop the worst beyond the top 200
       if (extra.length) { await kv.zRem(key, extra); await kv.hDel(key + ":m", extra); }
@@ -589,7 +619,9 @@ const server = http.createServer(async (req, res) => {
       const s = Math.floor(Number(q.get("s"))), r = Math.floor(Number(q.get("r")));
       const ok = id.length >= 6 && lbValid(b, s, r, q.get("s"));
       if (!ok && id.length >= 6) console.warn("score rejected", JSON.stringify({ b, s: q.get("s"), r: q.get("r") }));
-      if (ok && scoreRateOk(ip) && !limited("lb" + ip, 40)) await lbAdd(b, id, lbName(q.get("n"), b), s, r);
+      const grew = ok ? await lbGrowthOk(b, id, s) : true;
+      if (!grew) console.warn("score rejected (jump)", JSON.stringify({ b, id: id.slice(0, 6), s }));
+      if (ok && grew && scoreRateOk(ip) && !limited("lb" + ip, 40)) await lbAdd(b, id, lbName(q.get("n"), b), s, r);
       res.writeHead(200, { "Content-Type": "application/json" });
       return res.end(JSON.stringify({ ok, rows: await lbTop(b, id), day: sydDay(), board: b, me: b.charAt(0) === "p" ? await lbRank(b, id) : undefined }));
     }
