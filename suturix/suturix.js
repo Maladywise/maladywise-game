@@ -220,8 +220,12 @@
 
   // ---------- load ----------
   var cache = {};
-  // 10 Dec 2026 (owner): a Labs game now, so no new puzzles get written. Months after 2026-12 replay the existing
-  // bank in order (same puzzle for everyone each day, numbering carries on), so it never runs dry.
+  // 10 Dec 2026: written when Suturix was a Labs game and no new puzzles were being made. Months after
+  // 2026-12 replay the existing bank in order (same puzzle for everyone each day, numbering carries on),
+  // so it never runs dry.
+  // 28 Dec 2026 (owner): Suturix is back in the daily run and counted. The replay still holds, and the
+  // bank is four months deep, so from 1 Jan it serves September's puzzles onward - old enough that almost
+  // nobody will have seen them. Fresh puzzles are wanted before that lap comes round again, about May 2027.
   var LASTM = "2026-12", BANKM = ["2026-09", "2026-10", "2026-11", "2026-12"];
   function month(m) {
     if (m > LASTM) {
