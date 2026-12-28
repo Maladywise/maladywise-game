@@ -1,1 +1,555 @@
-{"id":"terms-prefixes","extra":[{"q":"What does the prefix peri- mean?","a":"Around","w":["Through","Before","Under"],"e":"Pericardium, perianal, perioperative.","lv":1},{"q":"What does the prefix sub- mean?","a":"Below or under","w":["Above","Within","Beside"],"e":"Subcutaneous, sublingual, subdural.","lv":1},{"q":"What does the prefix pre- mean?","a":"Before","w":["After","Around","Against"],"e":"Preoperative, prenatal. Post- is its opposite.","lv":1},{"q":"What does the prefix dys- mean, as in dysphagia?","a":"Difficult or painful","w":["Absent","Excessive","Double"],"e":"Worth distinguishing from a- or an-, meaning absent: aphagia versus dysphagia.","lv":2},{"q":"Which prefix means slow, as in a slow heart rate?","a":"Brady-","w":["Tachy-","Hypo-","Oligo-"],"e":"Bradycardia. From the Greek for slow, as in bradykinin.","lv":2},{"q":"What does the prefix inter- mean?","a":"Between","w":["Within","Around","Beyond"],"e":"Intercostal, between the ribs. Intra- means within, which is an easy and consequential mix-up.","lv":2},{"q":"What does the prefix oligo- mean?","a":"Few or scanty","w":["Many","Large","Absent"],"e":"Oliguria is passing little urine; oligomenorrhoea is infrequent periods.","lv":2},{"q":"What does the prefix ortho- mean?","a":"Straight or upright","w":["Bent","Backwards","Together"],"e":"Orthopaedics originally meant straightening children. Orthopnoea is breathlessness unless upright.","lv":3},{"q":"What does the prefix ante- mean, as in antenatal?","a":"Before","w":["Against","Around","Forward only"],"e":"Easily confused with anti-, which means against. Antenatal care versus antibiotic.","lv":3},{"q":"What does the prefix para- mean in paraesthesia?","a":"Beside or abnormal","w":["Below","Double","Without"],"e":"Paraesthesia is an abnormal sensation. The same prefix gives paramedical and paraumbilical.","lv":3},{"q":"What does the prefix xen/o- mean, as in xenograft?","a":"Foreign or from another species","w":["Dry","Yellow","Hollow"],"e":"A xenograft comes from another species, such as a porcine heart valve. Xer/o means dry, as in xerostomia.","lv":4}]}
+{
+ "id": "terms-prefixes",
+ "extra": [
+  {
+   "q": "What does the prefix peri- mean?",
+   "a": "Around",
+   "w": [
+    "Through",
+    "Before",
+    "Under"
+   ],
+   "e": "Pericardium, perianal, perioperative.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix sub- mean?",
+   "a": "Below or under",
+   "w": [
+    "Above",
+    "Within",
+    "Beside"
+   ],
+   "e": "Subcutaneous, sublingual, subdural.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix pre- mean?",
+   "a": "Before",
+   "w": [
+    "After",
+    "Around",
+    "Against"
+   ],
+   "e": "Preoperative, prenatal. Post- is its opposite.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix dys- mean, as in dysphagia?",
+   "a": "Difficult or painful",
+   "w": [
+    "Absent",
+    "Excessive",
+    "Double"
+   ],
+   "e": "Worth distinguishing from a- or an-, meaning absent: aphagia versus dysphagia.",
+   "lv": 2
+  },
+  {
+   "q": "Which prefix means slow, as in a slow heart rate?",
+   "a": "Brady-",
+   "w": [
+    "Tachy-",
+    "Hypo-",
+    "Oligo-"
+   ],
+   "e": "Bradycardia. From the Greek for slow, as in bradykinin.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix inter- mean?",
+   "a": "Between",
+   "w": [
+    "Within",
+    "Around",
+    "Beyond"
+   ],
+   "e": "Intercostal, between the ribs. Intra- means within, which is an easy and consequential mix-up.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix oligo- mean?",
+   "a": "Few or scanty",
+   "w": [
+    "Many",
+    "Large",
+    "Absent"
+   ],
+   "e": "Oliguria is passing little urine; oligomenorrhoea is infrequent periods.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix ortho- mean?",
+   "a": "Straight or upright",
+   "w": [
+    "Bent",
+    "Backwards",
+    "Together"
+   ],
+   "e": "Orthopaedics originally meant straightening children. Orthopnoea is breathlessness unless upright.",
+   "lv": 3
+  },
+  {
+   "q": "What does the prefix ante- mean, as in antenatal?",
+   "a": "Before",
+   "w": [
+    "Against",
+    "Around",
+    "Forward only"
+   ],
+   "e": "Easily confused with anti-, which means against. Antenatal care versus antibiotic.",
+   "lv": 3
+  },
+  {
+   "q": "What does the prefix para- mean in paraesthesia?",
+   "a": "Beside or abnormal",
+   "w": [
+    "Below",
+    "Double",
+    "Without"
+   ],
+   "e": "Paraesthesia is an abnormal sensation. The same prefix gives paramedical and paraumbilical.",
+   "lv": 3
+  },
+  {
+   "q": "What does the prefix xen/o- mean, as in xenograft?",
+   "a": "Foreign or from another species",
+   "w": [
+    "Dry",
+    "Yellow",
+    "Hollow"
+   ],
+   "e": "A xenograft comes from another species, such as a porcine heart valve. Xer/o means dry, as in xerostomia.",
+   "lv": 4
+  },
+  {
+   "q": "What does the prefix tachy- mean?",
+   "a": "Fast",
+   "w": [
+    "Slow",
+    "Irregular",
+    "Absent"
+   ],
+   "e": "As in tachycardia, a fast heart rate. Its opposite, brady-, means slow.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix hyper- mean?",
+   "a": "Above or excessive",
+   "w": [
+    "Below or deficient",
+    "Beside or near",
+    "Within or inside"
+   ],
+   "e": "As in hypertension. Its mirror, hypo-, means below.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix hypo- mean?",
+   "a": "Below or deficient",
+   "w": [
+    "Above or excessive",
+    "Around or about",
+    "Across or through"
+   ],
+   "e": "As in hypoglycaemia. One letter separates it from hyper-, and the two mean opposite things.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix anti- mean?",
+   "a": "Against",
+   "w": [
+    "Alongside",
+    "Before",
+    "After"
+   ],
+   "e": "As in antibiotic, antiemetic, anticoagulant.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix post- mean?",
+   "a": "After",
+   "w": [
+    "Before",
+    "During",
+    "Instead of"
+   ],
+   "e": "As in postoperative and postpartum.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix intra- mean?",
+   "a": "Within",
+   "w": [
+    "Between",
+    "Around",
+    "Beneath"
+   ],
+   "e": "Intravenous is within the vein; intramuscular within the muscle. Inter- means between.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix extra- mean?",
+   "a": "Outside",
+   "w": [
+    "Inside",
+    "Beneath",
+    "Behind"
+   ],
+   "e": "As in extracellular fluid, the water outside the cells.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix poly- mean?",
+   "a": "Many",
+   "w": [
+    "Few",
+    "None",
+    "Half"
+   ],
+   "e": "As in polyuria, polydipsia and polypharmacy.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix mono- mean?",
+   "a": "One",
+   "w": [
+    "Two",
+    "Many",
+    "Half"
+   ],
+   "e": "As in mononeuropathy, affecting a single nerve.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix bi- mean?",
+   "a": "Two",
+   "w": [
+    "One",
+    "Three",
+    "Half"
+   ],
+   "e": "As in bilateral and biceps, the two-headed muscle.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix hemi- mean?",
+   "a": "Half",
+   "w": [
+    "Whole",
+    "Double",
+    "Quarter"
+   ],
+   "e": "As in hemiplegia, weakness of one side. Semi- also means half, but tends to mean partly.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix micro- mean?",
+   "a": "Small",
+   "w": [
+    "Large",
+    "Middle",
+    "Equal"
+   ],
+   "e": "As in microcytic, describing small red cells.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix macro- mean?",
+   "a": "Large",
+   "w": [
+    "Small",
+    "Narrow",
+    "Flat"
+   ],
+   "e": "As in macrocytic anaemia, where red cells are too big.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix neo- mean?",
+   "a": "New",
+   "w": [
+    "Old",
+    "False",
+    "Dead"
+   ],
+   "e": "As in neonate and neoplasm, a new growth.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix a- or an- mean?",
+   "a": "Without",
+   "w": [
+    "Within",
+    "Around",
+    "Before"
+   ],
+   "e": "As in anaemia, without blood, and apnoea, without breathing.",
+   "lv": 1
+  },
+  {
+   "q": "What does the prefix pan- mean?",
+   "a": "All",
+   "w": [
+    "Some",
+    "None",
+    "Half"
+   ],
+   "e": "As in pancytopenia, where all three blood cell lines are low.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix retro- mean?",
+   "a": "Behind or backward",
+   "w": [
+    "In front or forward",
+    "Above or over",
+    "Through or across"
+   ],
+   "e": "As in retrosternal pain and retrograde amnesia.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix trans- mean?",
+   "a": "Across or through",
+   "w": [
+    "Around or about",
+    "Behind or back",
+    "Under or below"
+   ],
+   "e": "As in transdermal patches and transurethral surgery.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix supra- mean?",
+   "a": "Above",
+   "w": [
+    "Below",
+    "Beside",
+    "Behind"
+   ],
+   "e": "As in supraclavicular, above the collarbone. Infra- is the opposite.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix infra- mean?",
+   "a": "Below",
+   "w": [
+    "Above",
+    "Within",
+    "Around"
+   ],
+   "e": "As in infraorbital, below the eye socket.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix epi- mean?",
+   "a": "Upon or over",
+   "w": [
+    "Under or below",
+    "Inside or within",
+    "Beside or near"
+   ],
+   "e": "As in epidermis, the layer over the dermis, and epidural, over the dura.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix endo- mean?",
+   "a": "Within",
+   "w": [
+    "Outside",
+    "Around",
+    "Against"
+   ],
+   "e": "As in endoscopy and endocarditis, infection within the heart's lining.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix ecto- mean?",
+   "a": "Outside",
+   "w": [
+    "Inside",
+    "Below",
+    "Behind"
+   ],
+   "e": "As in ectopic, out of place, and ectoparasite, one living on the surface.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix circum- mean?",
+   "a": "Around",
+   "w": [
+    "Through",
+    "Behind",
+    "Beneath"
+   ],
+   "e": "As in circumcision and circumoral. Latin's version of the Greek peri-.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix contra- mean?",
+   "a": "Against or opposite",
+   "w": [
+    "Alongside or with",
+    "Before or ahead",
+    "Within or inside"
+   ],
+   "e": "As in contraindication and contralateral, the opposite side.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix ipsi- mean?",
+   "a": "Same",
+   "w": [
+    "Opposite",
+    "Both",
+    "Neither"
+   ],
+   "e": "As in ipsilateral, on the same side. Contralateral is the other.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix eu- mean?",
+   "a": "Normal or good",
+   "w": [
+    "Bad or faulty",
+    "Absent or missing",
+    "Excessive or high"
+   ],
+   "e": "As in euthyroid and eupnoea, normal breathing.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix mal- mean?",
+   "a": "Bad or faulty",
+   "w": [
+    "Good or normal",
+    "Many or several",
+    "Across or through"
+   ],
+   "e": "As in malabsorption, malunion and malaise.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix pseudo- mean?",
+   "a": "False",
+   "w": [
+    "True",
+    "Partial",
+    "Double"
+   ],
+   "e": "As in pseudoseizure and pseudogout, conditions that mimic another.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix auto- mean?",
+   "a": "Self",
+   "w": [
+    "Other",
+    "Both",
+    "None"
+   ],
+   "e": "As in autoimmune and autograft, tissue moved within one person.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix hetero- mean?",
+   "a": "Different",
+   "w": [
+    "The same",
+    "Many",
+    "Few"
+   ],
+   "e": "As in heterogeneous. Homo- means the same.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix iso- mean?",
+   "a": "Equal",
+   "w": [
+    "Unequal",
+    "Above",
+    "Below"
+   ],
+   "e": "As in isotonic and isometric, where the muscle length stays equal.",
+   "lv": 2
+  },
+  {
+   "q": "What does the prefix meta- mean, as in metastasis?",
+   "a": "Change or beyond",
+   "w": [
+    "Within or inside",
+    "Before or ahead",
+    "Below or under"
+   ],
+   "e": "Metastasis is literally a change of place.",
+   "lv": 3
+  },
+  {
+   "q": "What does the prefix dia- mean, as in diarrhoea?",
+   "a": "Through",
+   "w": [
+    "Against",
+    "Around",
+    "Below"
+   ],
+   "e": "A flowing through. Diaphragm is a partition across.",
+   "lv": 3
+  },
+  {
+   "q": "What does the prefix ana- mean, as in anaphylaxis?",
+   "a": "Up or again",
+   "w": [
+    "Down or under",
+    "Beside or near",
+    "Across or through"
+   ],
+   "e": "Literally against protection: the opposite of the immunity that was expected.",
+   "lv": 3
+  },
+  {
+   "q": "What does the prefix cata- mean, as in catabolism?",
+   "a": "Down",
+   "w": [
+    "Up",
+    "Across",
+    "Around"
+   ],
+   "e": "Breaking down, the opposite of anabolism.",
+   "lv": 3
+  },
+  {
+   "q": "What does the prefix amphi- or ampho- mean?",
+   "a": "Both",
+   "w": [
+    "Neither",
+    "Half",
+    "Beyond"
+   ],
+   "e": "As in amphiarthrosis, a slightly movable joint, and amphoteric, acting as both acid and base.",
+   "lv": 4
+  },
+  {
+   "q": "What does the prefix allo- mean, as in allograft?",
+   "a": "From another person",
+   "w": [
+    "From the same person",
+    "From another species",
+    "From an artificial source"
+   ],
+   "e": "An autograft is from the same person; a xenograft from another species.",
+   "lv": 4
+  },
+  {
+   "q": "What does the prefix syn- or sym- mean?",
+   "a": "Together",
+   "w": [
+    "Apart",
+    "Against",
+    "Before"
+   ],
+   "e": "As in syndrome, signs running together, and symphysis, a joining.",
+   "lv": 4
+  }
+ ]
+}
