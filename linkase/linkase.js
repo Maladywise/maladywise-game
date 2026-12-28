@@ -158,7 +158,12 @@
     var last = pkOn ? $("pk") : $("kb"); if (!last || last.hidden) return;
     var t0 = gm.querySelector(".link:not(.end) .tl"), th0 = t0 ? t0.getBoundingClientRect().height : 0;
     for (var pass = 0; pass < 4; pass++) {
-      var over = last.getBoundingClientRect().bottom + window.scrollY - window.innerHeight + 6;
+      // 29 Dec 2026 (owner): Linkase scrolled down after the reveal on a chain that already fitted.
+      // getBoundingClientRect().bottom is ALREADY relative to the viewport, so adding scrollY turned
+      // it into a document coordinate and then compared it against the viewport height. Any player
+      // who had scrolled even slightly while solving measured as overflowing, so fit() shrank the
+      // tiles it could and scrolled the page when it could not. Pure viewport test now.
+      var over = last.getBoundingClientRect().bottom - window.innerHeight + 6;
       if (over <= 0) break;
       var t = gm.querySelector(".link:not(.end) .tl"); if (!t) return;
       var th = t.getBoundingClientRect().height, n = LAST() + 1;

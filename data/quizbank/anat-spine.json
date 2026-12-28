@@ -347,13 +347,13 @@
   },
   {
    "q": "Why are X-rays discouraged for ordinary low back pain?",
-   "a": "They rarely change management and show age-related findings that worry people",
+   "a": "They rarely change management",
    "w": [
-    "They are too expensive",
-    "They miss fractures",
-    "They take too long"
+    "They are far too expensive",
+    "They miss most fractures",
+    "They take far too long"
    ],
-   "e": "Degenerative changes are near-universal with age and correlate poorly with pain.",
+   "e": "They rarely change management and show age-related findings that worry people. Degenerative changes are near-universal with age and correlate poorly with pain.",
    "lv": 2
   },
   {

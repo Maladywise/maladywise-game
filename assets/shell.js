@@ -2752,7 +2752,15 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
         // can mark its reveal with data-mwreveal and that wins.
         var t = document.querySelector('[data-mwreveal]') || document.querySelector('[id$="-result"]:not([hidden])') || document.getElementById("mw-next-top");
         if (!t) return;
-        window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 76, behavior: "smooth" });
+        // 29 Dec 2026 (owner, Linkase): this scrolled every time, including on games whose whole
+        // result already sat on screen, so finishing a short puzzle yanked the page down for no
+        // reason. Scroll only when something that matters is actually off screen: the reveal
+        // itself, or the Next bar under it. If the player can already see both, leave them alone.
+        var vh = window.innerHeight || 0, r = t.getBoundingClientRect();
+        var bar = document.getElementById("mw-next-top"), rb = bar ? bar.getBoundingClientRect() : null;
+        var below = rb ? rb.bottom : r.bottom;
+        if (r.top >= 0 && below <= vh) return;
+        window.scrollTo({ top: r.top + window.scrollY - 76, behavior: "smooth" });
       }
       if (tb.getAttribute("data-h") === th) return;
       tb.innerHTML = th; tb.setAttribute("data-h", th); tb.classList.toggle("mwx-lead", !!ng);

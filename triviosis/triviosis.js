@@ -69,7 +69,19 @@
   // 24 Dec 2026 (owner): the post-answer countdown is gone; moving on is a tap.
   var view = null, autoI = null, lastMsg = "";
   function stopAuto() { if (autoI) { clearInterval(autoI); autoI = null; } }
-  function goNext() { stopAuto(); st.pending = false; if (st.ans.length >= Z.questions.length) finish(); put(KEY, st); render(); var qc = root.querySelector(".qcard") || root, qt = qc.getBoundingClientRect().top; if (qt < 70 || qt > innerHeight * 0.5) window.scrollTo({ top: qt + scrollY - 76, behavior: "smooth" }); }
+  function goNext() {
+    stopAuto(); st.pending = false;
+    var done = st.ans.length >= Z.questions.length;
+    if (done) finish();
+    put(KEY, st); render();
+    // 29 Dec 2026 (owner): this scroll exists to bring the NEXT question up under the header. After
+    // the last answer there is no next question, so it was scrolling the finished result card into
+    // the same slot and dragging the page down on a result that already fitted. The shell handles
+    // the end screen; this only has a job while questions remain.
+    if (done) return;
+    var qc = root.querySelector(".qcard") || root, qt = qc.getBoundingClientRect().top;
+    if (qt < 70 || qt > innerHeight * 0.5) window.scrollTo({ top: qt + scrollY - 76, behavior: "smooth" });
+  }
   function reviewCard(i) {
     var x = Z.questions[i], opts = options(i), chosen = st.ans[i], cur = st.pending ? st.ans.length - 1 : st.ans.length;
     return '<p class="qn">Question ' + (i + 1) + ' <span class="rv">Looking back</span></p><h2 class="qt">' + esc(x.q) + '</h2><div class="opts">' +

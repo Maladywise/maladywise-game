@@ -492,13 +492,13 @@
   },
   {
    "q": "Why does a base of skull fracture risk meningitis?",
-   "a": "It can open a path between the nose or ear and the subarachnoid space",
+   "a": "It opens a path inward",
    "w": [
-    "It always tears an artery",
+    "It always tears a major artery",
     "It stops CSF being made",
-    "It fuses the sutures"
+    "It fuses the skull sutures"
    ],
-   "e": "Organisms track in along the breach. Prophylactic antibiotics are not routine; the evidence does not support them.",
+   "e": "A breach between the nose or ear and the subarachnoid space lets organisms track in. Prophylactic antibiotics are not routine; the evidence does not support them.",
    "lv": 4
   },
   {

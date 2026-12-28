@@ -517,13 +517,13 @@
   },
   {
    "q": "Why can giant cell arteritis blind someone, and why is treatment urgent?",
-   "a": "It can occlude the posterior ciliary arteries, and the second eye follows quickly",
+   "a": "It occludes eye arteries",
    "w": [
     "It raises eye pressure slowly",
-    "It clouds the lens",
-    "It detaches the retina"
+    "It clouds the lens over",
+    "It detaches the whole retina"
    ],
-   "e": "Start steroids on suspicion rather than waiting for the biopsy. Loss is usually irreversible.",
+   "e": "It can occlude the posterior ciliary arteries, and the second eye follows quickly. Start steroids on suspicion rather than waiting for the biopsy, because loss is usually irreversible.",
    "lv": 4
   },
   {
