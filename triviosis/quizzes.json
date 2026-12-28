@@ -8734,14 +8734,14 @@
     "e": "On room air it's about 80 to 100 mmHg. More oxygen in, much more in the blood, up to a point."
    },
    {
-    "q": "Decompression sickness (the bends) is treated in a hyperbaric chamber because high pressure?",
-    "a": "Shrinks the gas bubbles",
+    "q": "Days after heart surgery, a patient keeps failing to come off the ventilator. One side of the diaphragm sits high on the X-ray, and on a fluoroscopic sniff test that side moves up instead of down. The likely cause?",
+    "a": "Phrenic nerve injury during the operation",
     "w": [
-     "Warms the blood",
-     "Kills bacteria",
-     "Slows the heart"
+     "Collapse of the lower lobe from a mucus plug",
+     "Fluid trapped under the lung (subpulmonic effusion)",
+     "An abscess under the diaphragm"
     ],
-    "e": "Higher pressure shrinks the bubbles and pushes nitrogen back into solution, then it's breathed off slowly."
+    "e": "A known risk of cardiac surgery: the nerve can be stretched, or chilled by the ice slush used to cool the heart. A sharp sniff pulls a working diaphragm down; a paralysed one gets sucked up (paradoxical movement). Most recover over months, but it can prolong ventilation."
    },
    {
     "q": "Which electrolyte, when too high, gives tall ‘peaked’ T waves on the ECG?",
