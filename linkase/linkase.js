@@ -4,7 +4,7 @@
    Long Linkase (every Saturday): chain[9] with 7 hidden words, 7 strikes, flagged "long": true. */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "12", MAXM = 5;
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "13", MAXM = 5;
   function LAST() { return P ? P.chain.length - 1 : 5; }
   function HID() { var a = []; for (var k = 1; k < LAST(); k++) a.push(k); return a; }
   // Normie mode: everyday chains from puzzles/normie/, stats under "n-" keys.
@@ -20,6 +20,7 @@
     ' <div class="chain" id="lnk-chain"></div>' +
     ' <div class="msg" id="lnk-msg" aria-live="polite"></div>' +
     ' <div class="mist" id="lnk-mist"></div>' +
+    ' <p class="lnk-clock" id="lnk-clock" hidden><span id="lnk-timer">0:00</span><span class="lnk-goal" id="lnk-goal"></span></p>' +
     ' <div class="pk" id="lnk-pk" hidden><button class="pk-tog" type="button" id="lnk-pktog" aria-pressed="false" aria-label="Use phone keyboard">\u2328\ufe0f Phone keyboard</button>' +
     '  <form class="pk-form" id="lnk-pkform" hidden><input id="lnk-pkin" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Type the rest of the highlighted word with your phone keyboard, Enter to submit"></form></div>' +
     ' <div class="kb" id="lnk-kb"></div>' +
@@ -42,7 +43,43 @@
   var SKEY = PFX + "lnk-stats", stats = load(SKEY, { played: 0, wins: 0, streak: 0, best: 0, last: null, dist: [0, 0, 0, 0, 0, 0] });
   var KEY, st, P = null, cur = "";
   // st.w[i] for i=1..4: {rev: letters shown, s: 0 open | 1 solved | 2 given}
-  function loadDay() { KEY = PFX + "lnk-day-" + today; st = load(KEY, null); if (!st) st = { w: [null, { rev: 1, s: 0 }, { rev: 1, s: 0 }, { rev: 1, s: 0 }, { rev: 1, s: 0 }], mistakes: 0, act: 1, done: false, win: false }; }
+  // 28 Dec 2026 (owner): a timer, and a goal time to beat. The goal is the same for everyone on a
+  // given day: 25 seconds a hidden word, stretched by how hard the chain is. A six-word Easy chain
+  // has four hidden words, so 1:40; the Saturday long chain hides seven, so 2:55.
+  var PACE = 25, HARDER = { Easy: 1, Medium: 1.2, Hard: 1.45, Einstein: 1.8 };
+  function goalSecs() {
+    if (!P) return 0;
+    return Math.round(PACE * (P.chain.length - 2) * (HARDER[P.difficulty] || 1));
+  }
+  function mmss(n) {
+    n = Math.max(0, Math.round(n));
+    return Math.floor(n / 60) + ":" + ("0" + (n % 60)).slice(-2);
+  }
+  var ticking = null;
+  function clockVisible() {
+    var g = document.getElementById("game");
+    return !(g && g.hidden) && !document.hidden;
+  }
+  function paintClock() {
+    var c = $("clock");
+    if (!c || !P) return;
+    c.hidden = false;
+    $("timer").textContent = mmss(st.t || 0);
+    var goal = goalSecs();
+    $("goal").textContent = " / goal " + mmss(goal);
+    c.classList.toggle("over", (st.t || 0) > goal);
+  }
+  function startClock() {
+    if (ticking) clearInterval(ticking);
+    ticking = setInterval(function () {
+      if (!P || !st || st.done || !clockVisible()) return;
+      st.t = (st.t || 0) + 1;
+      paintClock();
+      if (st.t % 5 === 0) put(KEY, st);
+    }, 1000);
+  }
+
+  function loadDay() { KEY = PFX + "lnk-day-" + today; st = load(KEY, null); if (!st) st = { w: [null, { rev: 1, s: 0 }, { rev: 1, s: 0 }, { rev: 1, s: 0 }, { rev: 1, s: 0 }], mistakes: 0, act: 1, done: false, win: false }; if (typeof st.t !== "number") st.t = 0; }
   loadDay();
 
   // ---------- sass ----------
@@ -182,10 +219,25 @@
       stats.streak = win ? (yest ? stats.streak + 1 : 1) : 0; stats.best = Math.max(stats.best, stats.streak);
       stats.dist[win ? Math.min(st.mistakes, 4) : 5]++; stats.last = today; put(SKEY, stats);
     }
+    if (ticking) { clearInterval(ticking); ticking = null; }
+    paintClock();
+    if (win) {
+      var g = goalSecs(), bk = PFX + "lnk-best";
+      var best = load(bk, {});
+      var tag = P.long ? "long" : "std";
+      if (!best[tag] || st.t < best[tag]) { best[tag] = st.t; put(bk, best); }
+      st.beat = st.t <= g; put(KEY, st);
+    }
     if (P.difficulty === "Einstein") {
       say(win ? "\u269b\ufe0f Einstein solved. Roughly a once-in-50-days chain, and you held it. Screenshot this." : "Even Einstein needed a few goes. Respect for taking on the rare one.");
       if (win && isLive() && !st.hints) { var tro = load(PFX + "mw-einstein", []); if (!tro.some(function (t) { return t.g === "linkase" && t.d === today; })) { tro.push({ g: "linkase", d: today }); put(PFX + "mw-einstein", tro); } }
     } else say(win ? pick(SASS.win[Math.min(st.mistakes, 4)]) : pick(SASS.lose));
+    if (win) {
+      var gs = goalSecs();
+      say(($("msg").textContent || "") + " " + (st.t <= gs
+        ? "\u23f1\ufe0f " + mmss(st.t) + ", inside the " + mmss(gs) + " goal."
+        : "\u23f1\ufe0f " + mmss(st.t) + ", just over the " + mmss(gs) + " goal."));
+    }
   }
   function submit() {
     if (!P || st.done || !st.act) return;
@@ -300,6 +352,8 @@
       if (!isLive()) say(st.done ? "Archive chain. Already done." : "Archive chain. Doesn't count towards your streak.");
       else if (st.done) say(st.win ? "Linked. Come back tomorrow." : "You've had your go. Back tomorrow.");
       render(); renderArchive();
+      paintClock();
+      if (!st.done) startClock();
     });
   }
   function renderArchive() {

@@ -92,3 +92,9 @@ html[data-theme="dark"] #lnk .key[data-k="enter"]{background:#7E68C8}
 #lnk.fit .link.end .full{font-size:min(18px,calc(var(--lt) * .6));padding:1px 12px}
 #lnk.fit .msg:empty{min-height:0;margin-top:-7px}
 #lnk.fit .mist .tip{display:none}
+
+/* 28 Dec 2026 (owner): timer and the goal time to beat. */
+#lnk .lnk-clock{margin:4px 0 0;font:600 14px var(--body);color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
+#lnk .lnk-clock .lnk-goal{font-weight:400;opacity:.85}
+#lnk .lnk-clock.over{color:#B3261E}
+@media (prefers-color-scheme:dark){#lnk .lnk-clock.over{color:#FF8A80}}
