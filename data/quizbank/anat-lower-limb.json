@@ -63,13 +63,13 @@
   },
   {
    "q": "The Ottawa ankle rules help decide?",
-   "a": "Whether an ankle injury needs an X-ray",
+   "a": "Whether an X-ray is needed",
    "w": [
-    "How long to rest",
+    "How long to rest the ankle",
     "Whether to strap the ankle",
     "When to return to sport"
    ],
-   "e": "Cut needless X-rays while missing almost no fractures. A small victory for common sense.",
+   "e": "Bony tenderness at either malleolus, at the navicular or fifth metatarsal base, or an inability to weight bear four steps. They safely cut a lot of unnecessary films.",
    "d": "2026-12-30",
    "src": "Triviosis #74"
   },
@@ -149,11 +149,11 @@
    "q": "The hip joint is what type of joint?",
    "a": "Ball and socket",
    "w": [
-    "Hinge",
-    "Pivot",
-    "Saddle"
+    "A simple hinge joint",
+    "A rotating pivot joint",
+    "A curved saddle joint"
    ],
-   "e": "Deep and stable, trading some movement for a great deal of security.",
+   "e": "Deep and inherently stable, unlike the shoulder, which trades that stability for range and dislocates far more readily.",
    "lv": 1
   },
   {
@@ -290,13 +290,13 @@
   },
   {
    "q": "A twisting knee injury with a pop, immediate swelling and giving way suggests?",
-   "a": "An anterior cruciate ligament tear",
+   "a": "An anterior cruciate tear",
    "w": [
-    "A hamstring strain",
+    "A hamstring muscle strain",
     "Patellar tendinopathy",
-    "A simple bruise"
+    "A simple deep bruise"
    ],
-   "e": "Rapid swelling means blood in the joint. A meniscal tear usually swells more slowly.",
+   "e": "Pop, immediate swelling from haemarthrosis, and the knee giving way. Swelling within an hour points to blood rather than effusion.",
    "lv": 2
   },
   {
@@ -325,11 +325,11 @@
    "q": "The plantar fascia runs from the heel to?",
    "a": "The bases of the toes",
    "w": [
-    "The ankle joint",
-    "The knee",
+    "The ankle joint above",
+    "The knee joint itself",
     "The Achilles tendon"
    ],
-   "e": "It supports the arch. Plantar fasciitis hurts most on the first steps of the day.",
+   "e": "From the calcaneus to the base of the toes, which is why the first steps of the morning hurt most: the fascia has tightened overnight.",
    "lv": 2
   },
   {
@@ -358,22 +358,22 @@
    "q": "Which bone is most commonly fractured in an older person after a fall?",
    "a": "The neck of femur",
    "w": [
-    "The patella",
-    "The fibula",
-    "The talus"
+    "The patella in front",
+    "The fibula on the side",
+    "The talus in the ankle"
    ],
-   "e": "A shortened, externally rotated leg is the classic look. It is a marker of frailty as much as an injury.",
+   "e": "Osteoporotic bone and a sideways fall. It is a sentinel event: the one-year mortality is substantial and the fracture itself is often the lesser problem.",
    "lv": 2
   },
   {
    "q": "Why is the blood supply to the femoral head vulnerable after a hip fracture?",
-   "a": "It largely runs up the neck from below",
+   "a": "It runs up the neck",
    "w": [
     "It comes only from the ligament",
-    "It comes from the knee",
-    "It has no artery"
+    "It comes down from the knee",
+    "It has no artery at all"
    ],
-   "e": "Displace the neck and the retinacular vessels tear, risking avascular necrosis, which is why some fractures are replaced rather than fixed.",
+   "e": "The retinacular vessels run up the femoral neck, so a displaced fracture can cut off the head's supply. That is why displacement decides fixation against replacement.",
    "lv": 2
   },
   {
@@ -389,13 +389,13 @@
   },
   {
    "q": "Compartment syndrome of the leg classically causes?",
-   "a": "Pain out of proportion, worse on passive stretch",
+   "a": "Pain out of proportion",
    "w": [
     "Loss of pulses as the first sign",
-    "Numbness only",
-    "Immediate paralysis"
+    "Numbness and nothing more",
+    "Immediate complete paralysis"
    ],
-   "e": "Pulses are often present until late, so waiting for them to go costs the limb.",
+   "e": "Pulses stay present until very late, so never wait for them to disappear. Pain on passive stretch of the compartment is the early sign that matters.",
    "lv": 3
   },
   {
@@ -411,13 +411,13 @@
   },
   {
    "q": "The unhappy triad of knee injury involves?",
-   "a": "ACL, medial collateral ligament and medial meniscus",
+   "a": "ACL, MCL and medial meniscus",
    "w": [
     "ACL, PCL and lateral meniscus",
-    "MCL, LCL and patella",
+    "MCL, LCL and the patella",
     "PCL, medial meniscus and ACL"
    ],
-   "e": "From a lateral blow to a planted leg. The classic teaching is debated but still useful shorthand.",
+   "e": "From a lateral blow to a planted leg. The medial meniscus is caught because it is attached to the medial collateral ligament.",
    "lv": 3
   },
   {
@@ -433,24 +433,24 @@
   },
   {
    "q": "Slipped upper femoral epiphysis typically affects?",
-   "a": "An adolescent, often around the growth spurt",
+   "a": "An adolescent",
    "w": [
-    "A toddler",
-    "An adult over 50",
-    "A newborn"
+    "A toddler just walking",
+    "An adult over fifty",
+    "A newborn baby"
    ],
-   "e": "Often presenting with a limp and knee or groin pain, and more common with higher weight. It needs urgent orthopaedic referral.",
+   "e": "Often presenting as knee or thigh pain rather than hip pain, which is how it gets missed. Examine the hip of any child complaining of a sore knee.",
    "lv": 3
   },
   {
    "q": "Why is a calf deep vein thrombosis sometimes mistaken for a muscle tear?",
-   "a": "Both give calf pain, swelling and tenderness",
+   "a": "Both give pain and swelling",
    "w": [
-    "Both cause fever",
-    "Both cause foot drop",
-    "Both cause a positive Trendelenburg"
+    "Both cause a high fever",
+    "Both cause a foot drop",
+    "Both give a positive Trendelenburg"
    ],
-   "e": "History helps, but clinical signs are unreliable: a Wells score and D-dimer or ultrasound decide.",
+   "e": "The examination cannot separate them, so the history and a risk score decide. A ruptured Baker's cyst mimics both.",
    "lv": 3
   },
   {
@@ -477,13 +477,13 @@
   },
   {
    "q": "Why does avascular necrosis of the femoral head develop after some fractures but not others?",
-   "a": "Displacement tears the retinacular vessels running up the neck",
+   "a": "Displacement tears the vessels",
    "w": [
     "The bone dies from the impact",
-    "The joint fluid is lost",
-    "The ligament supply is enough in adults"
+    "The joint fluid is all lost",
+    "The ligament supply suffices in adults"
    ],
-   "e": "The ligamentum teres contributes little in adults, so the neck's supply is effectively everything.",
+   "e": "Undisplaced fractures usually keep their supply; displaced ones often do not. The ligamentum teres artery contributes little in adults.",
    "lv": 4
   },
   {
@@ -499,35 +499,35 @@
   },
   {
    "q": "Why is the saphenous nerve relevant in knee surgery and vein harvesting?",
-   "a": "It supplies sensation to the medial lower leg and can be injured",
+   "a": "It supplies the medial lower leg",
    "w": [
     "It supplies the quadriceps",
-    "It controls the ankle",
-    "It is purely motor"
+    "It controls the ankle joint",
+    "It is a purely motor nerve"
    ],
-   "e": "A branch of the femoral nerve, purely sensory, and numbness along the medial shin is a recognised complication.",
+   "e": "A sensory branch of the femoral nerve. Injury leaves a numb patch and sometimes a painful neuroma, which patients are rarely warned about.",
    "lv": 4
   },
   {
    "q": "Charcot foot in diabetes develops because?",
-   "a": "Loss of protective sensation allows repeated unnoticed injury",
+   "a": "Unnoticed repeated injury",
    "w": [
-    "Blood supply is excessive",
-    "Bones soften from calcium loss alone",
+    "The blood supply is excessive",
+    "Bones soften from calcium loss",
     "Infection always precedes it"
    ],
-   "e": "A hot, swollen, often painless foot that deforms. It is frequently mistaken for infection.",
+   "e": "Neuropathy removes the pain that would make someone stop walking on it, so the joint is destroyed from within. A hot swollen foot with intact pulses is Charcot until proven otherwise.",
    "lv": 4
   },
   {
    "q": "Why does a tourniquet time matter in lower limb surgery?",
-   "a": "Prolonged ischaemia risks muscle and nerve injury",
+   "a": "Ischaemia risks muscle and nerve",
    "w": [
-    "It raises blood pressure",
+    "It raises the blood pressure",
     "It cools the limb too much",
     "It prevents anaesthesia working"
    ],
-   "e": "Beyond roughly two hours the risk climbs, and reperfusion itself can cause problems.",
+   "e": "Beyond about two hours the risk of nerve palsy and muscle damage climbs steeply, and reperfusion injury follows release.",
    "lv": 4
   },
   {

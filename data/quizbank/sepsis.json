@@ -3,24 +3,24 @@
  "extra": [
   {
    "q": "Sepsis is best described as…",
-   "a": "The body’s response to infection damaging its own organs",
+   "a": "The body's own response harming it",
    "w": [
     "An infection of the blood only",
-    "A type of bacteria",
-    "An allergic reaction"
+    "A particular type of bacteria",
+    "A severe allergic reaction"
    ],
-   "e": "The organ dysfunction is what makes it sepsis, not the presence of bacteria in the blood.",
+   "e": "Sepsis is organ dysfunction caused by a dysregulated host response to infection. The damage is done by the response, not only by the organism.",
    "lv": 1
   },
   {
    "q": "Which symptom in a child should prompt urgent assessment for sepsis?",
-   "a": "A rash that does not fade when pressed",
+   "a": "A rash that does not fade",
    "w": [
-    "A runny nose",
-    "One episode of vomiting",
-    "Mild cough"
+    "A runny nose and sneezing",
+    "One single episode of vomiting",
+    "A mild and occasional cough"
    ],
-   "e": "Along with mottled skin, cold hands and feet, floppiness, and not passing urine.",
+   "e": "Press a glass against it. A non-blanching rash with fever is meningococcal disease until proven otherwise, and waiting for it to spread costs lives.",
    "lv": 2
   },
   {
@@ -36,13 +36,13 @@
   },
   {
    "q": "Why does sepsis cause confusion in older people?",
-   "a": "Reduced brain perfusion and inflammation affect thinking early",
+   "a": "Perfusion and inflammation",
    "w": [
-    "Because of dehydration only",
-    "Because of fever only",
-    "It does not"
+    "Because of dehydration alone",
+    "Because of the fever alone",
+    "It does not cause confusion"
    ],
-   "e": "New confusion in a frail older person is often the only presenting sign of serious infection.",
+   "e": "The brain is often the first organ to show dysfunction, which is why new confusion in an older person is a sepsis sign rather than an incidental finding.",
    "lv": 2
   },
   {
@@ -58,35 +58,35 @@
   },
   {
    "q": "Why are blood cultures taken before antibiotics where possible?",
-   "a": "Antibiotics can make the cultures negative within minutes",
+   "a": "Cultures go negative quickly",
    "w": [
-    "It is cheaper",
+    "It is a good deal cheaper",
     "Cultures take longer afterwards",
     "Antibiotics damage the sample tube"
    ],
-   "e": "Culture yield falls quickly. That said, antibiotics are never delayed meaningfully to obtain them.",
+   "e": "Sterilisation can happen within minutes, costing you the organism and its sensitivities. But never delay antibiotics beyond a few minutes to get them.",
    "lv": 3
   },
   {
    "q": "Qsofa uses which three bedside criteria?",
-   "a": "Respiratory rate, blood pressure and mental state",
+   "a": "Rate, pressure, mental state",
    "w": [
     "Temperature, pulse and oxygen",
     "Lactate, urine and creatinine",
-    "Age, sex and weight"
+    "Age, sex and body weight"
    ],
-   "e": "A rate of 22 or more, systolic 100 or below, and any altered mentation. It flags risk rather than diagnosing sepsis.",
+   "e": "No blood tests needed, which is the point: it can be done at the bedside or the front door in under a minute.",
    "lv": 3
   },
   {
    "q": "Why does lactate rise in sepsis even when oxygen delivery looks adequate?",
-   "a": "Cells cannot use oxygen properly and adrenaline drives glycolysis",
+   "a": "Cells cannot use the oxygen",
    "w": [
     "The liver stops working first",
     "It is always from low oxygen",
-    "It is a lab artefact"
+    "It is simply a lab artefact"
    ],
-   "e": "Which is why a rising lactate matters even with a normal blood pressure and good saturations.",
+   "e": "Mitochondrial dysfunction and adrenaline-driven glycolysis both raise lactate even when delivery looks fine, so a normal blood pressure does not reassure.",
    "lv": 3
   },
   {
@@ -113,68 +113,68 @@
   },
   {
    "q": "What are the three qSOFA criteria?",
-   "a": "Altered mentation, respiratory rate 22 or more, systolic BP 100 or less",
+   "a": "Mentation, rate 22, BP 100",
    "w": [
     "Fever, tachycardia, raised white cells",
     "Lactate, urine output, temperature",
     "Heart rate, oxygen saturation, glucose"
    ],
-   "e": "A bedside screen requiring no bloods, though it is a prompt rather than a diagnosis.",
+   "e": "Two or more suggests a worse outcome. It is a prompt to escalate, not a diagnostic test, and it misses people early on.",
    "lv": 3
   },
   {
    "q": "What does the sepsis six refer to?",
-   "a": "Three treatments given and three measurements taken within the first hour",
+   "a": "Three given, three measured",
    "w": [
-    "Six antibiotics",
-    "Six organ systems",
+    "Six different antibiotics at once",
+    "Six organ systems to assess",
     "A six-hour observation period"
    ],
-   "e": "Oxygen, fluids and antibiotics given; cultures, lactate and urine output measured.",
+   "e": "Oxygen, fluids and antibiotics given; cultures, lactate and urine output measured, all inside the first hour.",
    "lv": 2
   },
   {
    "q": "How did Sepsis-3 define septic shock?",
-   "a": "Vasopressor requirement plus lactate above 2 despite fluid resuscitation",
+   "a": "Vasopressors plus lactate over 2",
    "w": [
     "Any low blood pressure with infection",
-    "Fever above 39 with infection",
-    "Positive blood cultures"
+    "A fever above 39 with infection",
+    "Positive blood cultures taken"
    ],
-   "e": "The definition identifies a group with substantially higher mortality.",
+   "e": "Despite adequate fluid resuscitation. The definition narrowed deliberately, to identify the group with much higher mortality.",
    "lv": 4
   },
   {
    "q": "Which symptom in a child should prompt urgent sepsis assessment?",
-   "a": "Mottled skin with cold hands and feet",
+   "a": "Mottled skin, cold extremities",
    "w": [
-    "A runny nose",
-    "One episode of vomiting",
-    "Mild cough"
+    "A runny nose and sneezing",
+    "One single episode of vomiting",
+    "A mild and occasional cough"
    ],
-   "e": "Mottling, abnormal behaviour, not passing urine and a non-blanching rash are all red flags.",
+   "e": "Mottling and cold peripheries with a warm trunk means poor perfusion. In children, capillary refill and the parent's level of worry both matter.",
    "lv": 2
   },
   {
    "q": "Which infection is the usual sepsis source in a frail older person with no cough?",
-   "a": "Urinary tract infection",
+   "a": "A urinary tract infection",
    "w": [
-    "Meningitis",
-    "Endocarditis",
-    "Osteomyelitis"
+    "Acute bacterial meningitis",
+    "Subacute infective endocarditis",
+    "Chronic bone osteomyelitis"
    ],
-   "e": "Urinary and chest sources dominate. Asymptomatic bacteriuria should not be over-treated, but genuine urosepsis is common.",
+   "e": "Urine and chest account for most. But remember the reverse trap: a positive dipstick in a confused older person does not prove the source.",
    "lv": 2
   },
   {
    "q": "Can someone have sepsis with a normal temperature?",
-   "a": "Yes, and a low temperature is a worse sign",
+   "a": "Yes; a low temperature is worse",
    "w": [
-    "No, fever is required",
-    "Only in children",
+    "No, fever is always required",
+    "Only in young children",
     "Only with antibiotics on board"
    ],
-   "e": "Hypothermia in sepsis carries higher mortality than fever.",
+   "e": "Hypothermia in sepsis carries a worse outlook than fever. Older and immunosuppressed people may never mount a temperature at all.",
    "lv": 2
   },
   {
@@ -201,13 +201,13 @@
   },
   {
    "q": "What is the biggest practical barrier to treating sepsis early?",
-   "a": "Recognising it, because early sepsis looks like ordinary infection",
+   "a": "Recognising it in the first place",
    "w": [
-    "Antibiotic supply",
-    "Cost of fluids",
-    "Lack of intensive care beds"
+    "The supply of antibiotics",
+    "The cost of intravenous fluids",
+    "A lack of intensive care beds"
    ],
-   "e": "Which is why screening tools and a low threshold matter more than any individual treatment.",
+   "e": "The treatments are cheap and available. Recognition is the bottleneck, which is why screening tools sit at triage rather than in the lab.",
    "lv": 2
   }
  ]
