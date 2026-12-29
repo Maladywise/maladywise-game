@@ -5,11 +5,11 @@
    "q": "Rheumatoid arthritis typically affects joints…",
    "a": "On both sides of the body",
    "w": [
-    "On one side only",
+    "On one single side only",
     "Randomly, never symmetrically",
-    "Only in the spine"
+    "Only within the spine"
    ],
-   "e": "Symmetry is one of the features that distinguishes it from psoriatic and reactive arthritis.",
+   "e": "Symmetrical small joint involvement, typically MCPs, PIPs and wrists, with morning stiffness lasting over an hour.",
    "lv": 1
   },
   {
@@ -69,13 +69,13 @@
   },
   {
    "q": "Which monitoring is required on methotrexate?",
-   "a": "Regular full blood count and liver function tests",
+   "a": "Blood count and liver tests",
    "w": [
-    "Annual eye checks only",
-    "Bone density scans",
-    "No monitoring is needed"
+    "Annual eye examinations only",
+    "Scans of the bone density",
+    "No monitoring at all is needed"
    ],
-   "e": "Marrow suppression and hepatotoxicity are the concerns, so bloods are checked regularly and lifelong.",
+   "e": "Plus renal function, every few months once stable. Folic acid reduces side effects, and the weekly dosing must never become daily.",
    "lv": 3
   },
   {
@@ -102,13 +102,13 @@
   },
   {
    "q": "Felty syndrome is rheumatoid arthritis with which two additional features?",
-   "a": "An enlarged spleen and a low neutrophil count",
+   "a": "A big spleen, low neutrophils",
    "w": [
     "Lung fibrosis and clubbing",
     "Nodules and scleritis",
     "Anaemia and weight loss"
    ],
-   "e": "Rare, seen in long-standing seropositive disease, and it brings a serious risk of infection.",
+   "e": "The neutropenia brings a serious infection risk, which is the reason it matters clinically.",
    "lv": 4
   },
   {
@@ -135,13 +135,13 @@
   },
   {
    "q": "What is Felty syndrome?",
-   "a": "Rheumatoid arthritis with splenomegaly and neutropenia",
+   "a": "With splenomegaly and neutropenia",
    "w": [
-    "Arthritis with psoriasis",
-    "Arthritis with uveitis",
+    "Arthritis alongside psoriasis",
+    "Arthritis alongside uveitis",
     "Arthritis with nodules only"
    ],
-   "e": "Rare, and carries a significant infection risk from the neutropenia.",
+   "e": "Rare, and usually in long-standing seropositive disease. Recurrent infection is the main hazard.",
    "lv": 4
   },
   {
@@ -157,24 +157,24 @@
   },
   {
    "q": "Which joints does rheumatoid arthritis classically spare?",
-   "a": "The distal interphalangeal joints",
+   "a": "The end finger joints",
    "w": [
-    "The wrists",
-    "The knees",
-    "The ankles"
+    "The wrists on both sides",
+    "The knees on both sides",
+    "The ankles on both sides"
    ],
-   "e": "Distal joint involvement suggests osteoarthritis or psoriatic arthritis instead.",
+   "e": "DIP involvement points to psoriatic arthritis or osteoarthritis instead. It is one of the most useful distinguishing signs at the bedside.",
    "lv": 3
   },
   {
    "q": "Why does early treatment matter so much in rheumatoid arthritis?",
-   "a": "Joint damage occurs early and is irreversible",
+   "a": "Early damage cannot be undone",
    "w": [
-    "It is cheaper",
-    "Medicines stop working later",
-    "It reduces the dose needed"
+    "Because it is a good deal cheaper",
+    "The medicines stop working later",
+    "It reduces the dose needed later"
    ],
-   "e": "The window of opportunity is in the first months, which is why urgent rheumatology referral is standard.",
+   "e": "Erosions appear within the first two years, which is why treat-to-target within a window of weeks, not months, changed the outlook for this disease.",
    "lv": 2
   },
   {

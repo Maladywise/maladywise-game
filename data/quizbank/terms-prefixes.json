@@ -14,13 +14,13 @@
   },
   {
    "q": "What does the prefix sub- mean?",
-   "a": "Below or under",
+   "a": "Below or underneath",
    "w": [
-    "Above",
-    "Within",
-    "Beside"
+    "Above or over",
+    "Within or inside",
+    "Beside or alongside"
    ],
-   "e": "Subcutaneous, sublingual, subdural.",
+   "e": "Subcutaneous, sublingual, subdural. Its Greek equivalent is hypo-, and the two are used in parallel vocabularies.",
    "lv": 1
   },
   {
@@ -38,11 +38,11 @@
    "q": "What does the prefix dys- mean, as in dysphagia?",
    "a": "Difficult or painful",
    "w": [
-    "Absent",
-    "Excessive",
-    "Double"
+    "Absent or missing",
+    "Excessive or too much",
+    "Double or twofold"
    ],
-   "e": "Worth distinguishing from a- or an-, meaning absent: aphagia versus dysphagia.",
+   "e": "Dysphagia, dyspnoea, dysuria. Compare a- for absent, as in aphagia, and hyper- for excessive.",
    "lv": 2
   },
   {
@@ -71,22 +71,22 @@
    "q": "What does the prefix oligo- mean?",
    "a": "Few or scanty",
    "w": [
-    "Many",
-    "Large",
-    "Absent"
+    "Many or numerous",
+    "Large or enlarged",
+    "Absent or missing"
    ],
-   "e": "Oliguria is passing little urine; oligomenorrhoea is infrequent periods.",
+   "e": "Oliguria, oligomenorrhoea, oligodendrocyte. Its opposite is poly-, and its absolute form is an-, as in anuria.",
    "lv": 2
   },
   {
    "q": "What does the prefix ortho- mean?",
    "a": "Straight or upright",
    "w": [
-    "Bent",
-    "Backwards",
-    "Together"
+    "Bent or crooked",
+    "Backwards or behind",
+    "Together or joined"
    ],
-   "e": "Orthopaedics originally meant straightening children. Orthopnoea is breathlessness unless upright.",
+   "e": "Orthopaedic, orthodontic, orthopnoea. The last means breathless when lying flat, so needing to be upright.",
    "lv": 3
   },
   {
@@ -102,24 +102,24 @@
   },
   {
    "q": "What does the prefix para- mean in paraesthesia?",
-   "a": "Beside or abnormal",
+   "a": "Beside, or abnormal",
    "w": [
-    "Below",
-    "Double",
-    "Without"
+    "Below or underneath",
+    "Double or twofold",
+    "Without or lacking"
    ],
-   "e": "Paraesthesia is an abnormal sensation. The same prefix gives paramedical and paraumbilical.",
+   "e": "Paraesthesia is abnormal sensation; parathyroid is beside the thyroid. The same prefix carries both senses, which is a recurring source of confusion.",
    "lv": 3
   },
   {
    "q": "What does the prefix xen/o- mean, as in xenograft?",
-   "a": "Foreign or from another species",
+   "a": "Foreign, or another species",
    "w": [
-    "Dry",
-    "Yellow",
-    "Hollow"
+    "Dry or lacking moisture",
+    "Yellow in colour",
+    "Hollow or having a cavity"
    ],
-   "e": "A xenograft comes from another species, such as a porcine heart valve. Xer/o means dry, as in xerostomia.",
+   "e": "Xenograft, xenobiotic, xenotransplantation. Not to be confused with xero-, meaning dry, as in xerostomia.",
    "lv": 4
   },
   {
