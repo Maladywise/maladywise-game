@@ -35,24 +35,24 @@
   },
   {
    "q": "Which foods and supplements interfere with thyroxine absorption?",
-   "a": "Calcium, iron and soy, taken close to the dose",
+   "a": "Calcium, iron and soy",
    "w": [
-    "Green vegetables",
+    "Green leafy vegetables",
     "Dairy at any time of day",
-    "Red meat"
+    "Red meat of any kind"
    ],
-   "e": "Separate them by about four hours. Coffee straight after the tablet also reduces absorption.",
+   "e": "Also coffee, proton pump inhibitors and high-fibre supplements. Separate them by about four hours rather than avoiding them altogether.",
    "lv": 2
   },
   {
    "q": "Why is thyroid function checked in unexplained high cholesterol?",
-   "a": "Hypothyroidism raises LDL and is reversible",
+   "a": "It raises LDL, and reverses",
    "w": [
-    "It interacts with statins",
-    "It causes false readings",
-    "Cholesterol lowers TSH"
+    "It interacts with the statins",
+    "It causes false lab readings",
+    "Cholesterol itself lowers TSH"
    ],
-   "e": "Treating the thyroid can correct the lipids without a statin, and untreated hypothyroidism also raises the risk of statin myopathy.",
+   "e": "Treating the thyroid can bring the lipids back without a statin, so a TSH belongs in the work-up before reaching for one.",
    "lv": 3
   },
   {
@@ -95,37 +95,37 @@
    "q": "Which other condition can raise cholesterol and should be checked?",
    "a": "An underactive thyroid",
    "w": [
-    "Eczema",
-    "Migraine",
-    "Asthma"
+    "Eczema of the skin",
+    "Migraine with aura",
+    "Asthma in adulthood"
    ],
-   "e": "A high TSH can push LDL up. Kidney disease, some medicines and pregnancy can too.",
+   "e": "Also kidney disease, liver disease and certain medications. Correct the cause before treating the number.",
    "d": "2026-01-01",
    "src": "High Cholesterol Quiz",
    "href": "/high-cholesterol-quiz/"
   },
   {
    "q": "Where is TSH made?",
-   "a": "The pituitary gland in the brain",
+   "a": "The pituitary gland",
    "w": [
-    "The kidneys",
-    "The thyroid gland",
-    "The liver"
+    "The kidneys, in the abdomen",
+    "The thyroid gland, in the neck",
+    "The liver, in the abdomen"
    ],
-   "e": "TSH tells the thyroid to work. When the thyroid slows, the pituitary ‘shouts louder’ and TSH rises.",
+   "e": "The pituitary senses low thyroid hormone and pushes TSH up, which is why a high TSH means an underactive thyroid rather than an overactive one.",
    "d": "2026-01-01",
    "src": "High TSH Quiz",
    "href": "/high-tsh-quiz/"
   },
   {
    "q": "A high TSH with a low free T4 means…",
-   "a": "An underactive thyroid (hypothyroidism)",
+   "a": "An underactive thyroid",
    "w": [
-    "A normal thyroid",
-    "Thyroid cancer",
-    "An overactive thyroid"
+    "A normally functioning thyroid",
+    "A cancer of the thyroid",
+    "An overactive thyroid gland"
    ],
-   "e": "High TSH with a normal free T4 is subclinical, and often watched first.",
+   "e": "The pituitary is shouting at a gland that cannot deliver. A high TSH with a normal T4 is subclinical and handled differently.",
    "d": "2026-01-01",
    "src": "High TSH Quiz",
    "href": "/high-tsh-quiz/"
@@ -145,52 +145,52 @@
   },
   {
    "q": "A mildly high TSH with normal free T4 is usually…",
-   "a": "Repeated in about 3 months, as many settle",
+   "a": "Repeated in about 3 months",
    "w": [
-    "Ignored completely",
-    "Sent for thyroid surgery",
-    "Treated straight away for life"
+    "Ignored completely and dropped",
+    "Sent straight for thyroid surgery",
+    "Treated straight away, for life"
    ],
-   "e": "Recent illness can raise TSH for a while. Retest when well.",
+   "e": "Transient rises are common after illness, and many normalise. Thyroid antibodies help predict which will progress.",
    "d": "2026-01-01",
    "src": "High TSH Quiz",
    "href": "/high-tsh-quiz/"
   },
   {
    "q": "Treatment is generally recommended in non-pregnant adults when TSH is…",
-   "a": "10 or more on two tests",
+   "a": "10 or more, twice",
    "w": [
-    "Below 0.4",
-    "Any number with tiredness",
-    "Just above 4.0 once"
+    "Anything below 0.4 at all",
+    "Any number at all with tiredness",
+    "Just above 4.0 on one test"
    ],
-   "e": "Between about 4 and 10, it depends on symptoms, age, antibodies and plans for pregnancy.",
+   "e": "Below 10, treatment is individualised by symptoms, antibodies, age and pregnancy plans. The threshold is lower in pregnancy.",
    "d": "2026-01-01",
    "src": "High TSH Quiz",
    "href": "/high-tsh-quiz/"
   },
   {
    "q": "How should levothyroxine be taken?",
-   "a": "On an empty stomach, apart from coffee, iron and calcium",
+   "a": "Empty stomach, away from coffee",
    "w": [
-    "Only when tired",
+    "Only on the days you feel tired",
     "With breakfast and a coffee",
-    "With iron tablets to help absorption"
+    "With iron tablets, to help it"
    ],
-   "e": "Same time daily, usually 30–60 minutes before breakfast, or at bedtime. Consistency matters most.",
+   "e": "Thirty to sixty minutes before food, or at bedtime well after eating. Consistency matters more than which of those you choose.",
    "d": "2026-01-01",
    "src": "High TSH Quiz",
    "href": "/high-tsh-quiz/"
   },
   {
    "q": "Why does pregnancy change the TSH targets?",
-   "a": "The baby relies on the mother’s thyroid hormone early on",
+   "a": "The baby relies on the mother",
    "w": [
     "Pregnancy cures hypothyroidism",
     "Thyroxine is unsafe in pregnancy",
-    "TSH can’t be measured in pregnancy"
+    "TSH cannot be measured then"
    ],
-   "e": "Women on thyroxine usually need a dose increase as soon as pregnancy is confirmed. Check with your GP.",
+   "e": "The fetal thyroid does not function until about 12 weeks, and the dose usually needs increasing by 25 to 30% as soon as pregnancy is confirmed.",
    "d": "2026-01-01",
    "src": "High TSH Quiz",
    "href": "/high-tsh-quiz/"
@@ -223,13 +223,13 @@
   },
   {
    "q": "Can a high TSH raise cholesterol?",
-   "a": "Yes, LDL often rises when the thyroid is underactive",
+   "a": "Yes, LDL often rises",
    "w": [
-    "Only in children",
-    "It always lowers cholesterol",
-    "No, they’re unrelated"
+    "Only in children, not adults",
+    "It always lowers the cholesterol",
+    "No, the two are unrelated"
    ],
-   "e": "That’s why thyroid tests are checked in new high cholesterol.",
+   "e": "Reduced LDL receptor activity is the mechanism. It is reversible, which is why the TSH comes before the statin.",
    "d": "2026-01-01",
    "src": "High TSH Quiz",
    "href": "/high-tsh-quiz/"
