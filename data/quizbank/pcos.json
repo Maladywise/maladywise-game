@@ -1,1 +1,236 @@
-{"id":"pcos","extra":[{"q":"PCOS affects which body system most directly?","a":"Hormones and metabolism","w":["The immune system","The nervous system","The liver only"],"e":"A hormonal and metabolic condition, which is part of the argument for the proposed name change.","lv":1},{"q":"Despite the name, the \"cysts\" on ultrasound are actually…","a":"Follicles that stopped developing","w":["True cysts","Tumours","Scar tissue"],"e":"They are arrested follicles, not pathological cysts, which is why the name has long been considered misleading.","lv":2},{"q":"Which skin sign suggests insulin resistance in PCOS?","a":"Acanthosis nigricans","w":["Vitiligo","Psoriasis","Rosacea"],"e":"Velvety dark thickening in the neck folds, armpits and groin.","lv":2},{"q":"Which lifestyle change has the clearest benefit in PCOS?","a":"Modest weight loss and regular exercise","w":["Cutting all carbohydrate","Fasting for 48 hours","Avoiding dairy"],"e":"Even 5 to 10 per cent can restore ovulation. No specific diet has outperformed others.","lv":2},{"q":"Which hormonal pattern is often seen on blood tests in PCOS?","a":"A raised LH to FSH ratio","w":["High TSH","Low cortisol","High prolactin"],"e":"Supportive rather than diagnostic, and absent in many people who clearly have the condition.","lv":3},{"q":"Why must other conditions be excluded before diagnosing PCOS?","a":"Thyroid disease, high prolactin and adrenal conditions can mimic it","w":["Because PCOS is rare","Because the test is unreliable","Because it has no treatment"],"e":"Non-classical congenital adrenal hyperplasia in particular can look identical and needs different treatment.","lv":3},{"q":"Which pregnancy complication is more common in PCOS?","a":"Gestational diabetes","w":["Placenta praevia","Hyperemesis","Breech presentation"],"e":"Along with pre-eclampsia and preterm birth, which is why early glucose screening is recommended.","lv":3},{"q":"Which hair-growth pattern in PCOS is described as hirsutism?","a":"Coarse dark hair in a male pattern","w":["Hair loss at the crown","Fine hair on the arms","Eyebrow thinning"],"e":"Face, chest and abdomen. Scalp hair thinning can happen at the same time, from the same androgen excess.","lv":3},{"q":"The 2026 renaming of PCOS was contested partly because critics argued the condition is…","a":"At least two genetically distinct subtypes","w":["Not a real condition","Too rare to name","Purely cosmetic"],"e":"Critics argued a metabolic and a reproductive subtype may need separating rather than one new umbrella name.","lv":4},{"q":"Which hormone is often measured to exclude a different cause of irregular periods?","a":"Prolactin","w":["Cortisol","Calcitonin","Parathyroid hormone"],"e":"Prolactin, thyroid function and, where indicated, 17-hydroxyprogesterone exclude the mimics before PCOS is diagnosed.","lv":2},{"q":"Which condition must be excluded because it can look exactly like PCOS?","a":"Non-classical congenital adrenal hyperplasia","w":["Coeliac disease","Haemochromatosis","Sarcoidosis"],"e":"It causes the same androgen excess and irregular cycles, and is identified by a raised 17-hydroxyprogesterone.","lv":4},{"q":"Why is an ovarian ultrasound avoided for diagnosis within 8 years of the first period?","a":"Multifollicular ovaries are normal at that age","w":["Ultrasound is unreliable in teenagers","It is too expensive","Radiation exposure"],"e":"Many healthy adolescents have the ovarian appearance, so it would overdiagnose. Irregular cycles plus androgen excess are used instead.","lv":3},{"q":"Which sleep condition is more common in PCOS, independent of weight?","a":"Obstructive sleep apnoea","w":["Narcolepsy","Restless legs syndrome","REM behaviour disorder"],"e":"It is markedly more common and frequently unlooked for, and treating it improves insulin sensitivity.","lv":3},{"q":"How often should someone with PCOS and very infrequent periods have endometrial protection?","a":"At least every few months","w":["Only when trying to conceive","Only after age 40","It is never needed"],"e":"Prolonged unopposed oestrogen raises endometrial hyperplasia risk. A withdrawal bleed every few months, or continuous progestogen, protects the lining.","lv":2},{"q":"Which hair pattern is scored by the Ferriman-Gallwey system?","a":"Terminal hair in androgen-dependent areas","w":["Scalp hair thickness","Eyebrow density","Eyelash length"],"e":"It scores nine androgen-sensitive sites, though thresholds differ between ethnic groups, which the score is often criticised for ignoring.","lv":3},{"q":"Which metabolic screening is recommended at diagnosis in PCOS?","a":"An oral glucose tolerance test","w":["A fasting cortisol","A thyroid ultrasound","A bone density scan"],"e":"Impaired glucose tolerance is common and often missed by a fasting glucose or HbA1c alone.","lv":3},{"q":"Which medicine used for weight and metabolic effects is also linked to improved ovulation in PCOS?","a":"Metformin","w":["Spironolactone","Finasteride","Propranolol"],"e":"Metformin improves insulin sensitivity and menstrual regularity, though letrozole outperforms it for fertility.","lv":2},{"q":"Why is spironolactone combined with reliable contraception?","a":"It can affect development of a male fetus","w":["It causes infertility","It stops periods permanently","It interacts with folate"],"e":"Anti-androgens risk feminising a male fetus, so effective contraception is required alongside.","lv":3},{"q":"Which long-term cancer risk is increased in PCOS?","a":"Endometrial cancer","w":["Ovarian cancer","Cervical cancer","Breast cancer"],"e":"The risk comes from years of unopposed oestrogen with infrequent ovulation, which is why endometrial protection matters.","lv":3},{"q":"What effect does even modest weight loss have in PCOS with a higher BMI?","a":"It can restore ovulation","w":["It has no hormonal effect","It only helps acne","It worsens insulin resistance"],"e":"A 5 to 10% reduction can restore ovulatory cycles, though framing PCOS as simply a weight problem is both inaccurate and unhelpful.","lv":2},{"q":"Which feature of PCOS is most often missed in women with a normal BMI?","a":"The diagnosis itself","w":["Hirsutism","Acne","Hair loss"],"e":"Lean PCOS is common and frequently undiagnosed, because the stereotype of the condition is built around higher weight.","lv":3}]}
+{
+ "id": "pcos",
+ "extra": [
+  {
+   "q": "PCOS affects which body system most directly?",
+   "a": "Hormones and metabolism",
+   "w": [
+    "The immune system",
+    "The nervous system",
+    "The liver only"
+   ],
+   "e": "A hormonal and metabolic condition, which is part of the argument for the proposed name change.",
+   "lv": 1
+  },
+  {
+   "q": "Despite the name, the \"cysts\" on ultrasound are actually…",
+   "a": "Follicles that stalled",
+   "w": [
+    "They are true fluid cysts",
+    "They are benign tumours",
+    "They are areas of scar tissue"
+   ],
+   "e": "Immature follicles arrested part-way, not cysts at all. The misleading name is one reason the 2026 renaming was proposed.",
+   "lv": 2
+  },
+  {
+   "q": "Which skin sign suggests insulin resistance in PCOS?",
+   "a": "Acanthosis nigricans",
+   "w": [
+    "Vitiligo",
+    "Psoriasis",
+    "Rosacea"
+   ],
+   "e": "Velvety dark thickening in the neck folds, armpits and groin.",
+   "lv": 2
+  },
+  {
+   "q": "Which lifestyle change has the clearest benefit in PCOS?",
+   "a": "Modest weight loss, exercise",
+   "w": [
+    "Cutting out all carbohydrate",
+    "Fasting for a full 48 hours",
+    "Avoiding all dairy products"
+   ],
+   "e": "Five to ten per cent can restore ovulation. No particular diet composition beats another, so the sustainable one wins.",
+   "lv": 2
+  },
+  {
+   "q": "Which hormonal pattern is often seen on blood tests in PCOS?",
+   "a": "A raised LH to FSH ratio",
+   "w": [
+    "A high TSH level on testing",
+    "A low morning cortisol level",
+    "A high prolactin level"
+   ],
+   "e": "Supportive rather than diagnostic, and absent in many women with PCOS. The other three are the conditions to exclude.",
+   "lv": 3
+  },
+  {
+   "q": "Why must other conditions be excluded before diagnosing PCOS?",
+   "a": "Several conditions mimic it",
+   "w": [
+    "Because PCOS is a rare condition",
+    "Because the test is unreliable",
+    "Because it has no real treatment"
+   ],
+   "e": "Thyroid disease, hyperprolactinaemia, non-classical congenital adrenal hyperplasia and, rarely, Cushing's or an androgen-secreting tumour. PCOS is a diagnosis of exclusion.",
+   "lv": 3
+  },
+  {
+   "q": "Which pregnancy complication is more common in PCOS?",
+   "a": "Gestational diabetes",
+   "w": [
+    "Placenta praevia",
+    "Hyperemesis",
+    "Breech presentation"
+   ],
+   "e": "Along with pre-eclampsia and preterm birth, which is why early glucose screening is recommended.",
+   "lv": 3
+  },
+  {
+   "q": "Which hair-growth pattern in PCOS is described as hirsutism?",
+   "a": "Coarse hair, male pattern",
+   "w": [
+    "Loss of hair at the crown",
+    "Fine hair along the arms",
+    "Thinning of the eyebrows"
+   ],
+   "e": "Face, chest, abdomen and back. Severity varies by ethnicity, so the scoring thresholds should be interpreted with that in mind.",
+   "lv": 3
+  },
+  {
+   "q": "The 2026 renaming of PCOS was contested partly because critics argued the condition is…",
+   "a": "Two or more genetic subtypes",
+   "w": [
+    "Not a real condition at all",
+    "Far too rare to be named",
+    "A purely cosmetic problem"
+   ],
+   "e": "Reproductive and metabolic subtypes with different genetic signatures. Critics argued a single new name papers over a real distinction.",
+   "lv": 4
+  },
+  {
+   "q": "Which hormone is often measured to exclude a different cause of irregular periods?",
+   "a": "Prolactin",
+   "w": [
+    "Cortisol",
+    "Calcitonin",
+    "Parathyroid hormone"
+   ],
+   "e": "Prolactin, thyroid function and, where indicated, 17-hydroxyprogesterone exclude the mimics before PCOS is diagnosed.",
+   "lv": 2
+  },
+  {
+   "q": "Which condition must be excluded because it can look exactly like PCOS?",
+   "a": "Non-classical adrenal hyperplasia",
+   "w": [
+    "Coeliac disease of the gut",
+    "Haemochromatosis of the liver",
+    "Sarcoidosis of the lungs"
+   ],
+   "e": "A 17-hydroxyprogesterone level in the early follicular phase sorts it out. The treatment differs, and so does the genetic counselling.",
+   "lv": 4
+  },
+  {
+   "q": "Why is an ovarian ultrasound avoided for diagnosis within 8 years of the first period?",
+   "a": "Normal at that age",
+   "w": [
+    "Ultrasound is unreliable in teens",
+    "It costs a great deal of money",
+    "Because of radiation exposure"
+   ],
+   "e": "Multifollicular ovaries are a normal finding in adolescence, so scanning risks labelling healthy girls. Irregular cycles alone are also normal in the first couple of years.",
+   "lv": 3
+  },
+  {
+   "q": "Which sleep condition is more common in PCOS, independent of weight?",
+   "a": "Obstructive sleep apnoea",
+   "w": [
+    "Narcolepsy",
+    "Restless legs syndrome",
+    "REM behaviour disorder"
+   ],
+   "e": "It is markedly more common and frequently unlooked for, and treating it improves insulin sensitivity.",
+   "lv": 3
+  },
+  {
+   "q": "How often should someone with PCOS and very infrequent periods have endometrial protection?",
+   "a": "At least every few months",
+   "w": [
+    "Only when trying to conceive",
+    "Only after age 40",
+    "It is never needed"
+   ],
+   "e": "Prolonged unopposed oestrogen raises endometrial hyperplasia risk. A withdrawal bleed every few months, or continuous progestogen, protects the lining.",
+   "lv": 2
+  },
+  {
+   "q": "Which hair pattern is scored by the Ferriman-Gallwey system?",
+   "a": "Terminal hair, androgenic areas",
+   "w": [
+    "The thickness of scalp hair",
+    "The density of the eyebrows",
+    "The length of the eyelashes"
+   ],
+   "e": "Nine body areas scored 0 to 4. The threshold varies with ethnicity, and self-treatment with waxing or laser hides the picture.",
+   "lv": 3
+  },
+  {
+   "q": "Which metabolic screening is recommended at diagnosis in PCOS?",
+   "a": "An oral glucose tolerance test",
+   "w": [
+    "A fasting cortisol",
+    "A thyroid ultrasound",
+    "A bone density scan"
+   ],
+   "e": "Impaired glucose tolerance is common and often missed by a fasting glucose or HbA1c alone.",
+   "lv": 3
+  },
+  {
+   "q": "Which medicine used for weight and metabolic effects is also linked to improved ovulation in PCOS?",
+   "a": "Metformin",
+   "w": [
+    "Spironolactone",
+    "Finasteride",
+    "Propranolol"
+   ],
+   "e": "Metformin improves insulin sensitivity and menstrual regularity, though letrozole outperforms it for fertility.",
+   "lv": 2
+  },
+  {
+   "q": "Why is spironolactone combined with reliable contraception?",
+   "a": "It can affect a male fetus",
+   "w": [
+    "It causes permanent infertility",
+    "It stops the periods permanently",
+    "It interacts with folate"
+   ],
+   "e": "Anti-androgen effects risk undervirilisation of a male fetus. It is not itself a contraceptive, which is a common misunderstanding.",
+   "lv": 3
+  },
+  {
+   "q": "Which long-term cancer risk is increased in PCOS?",
+   "a": "Endometrial cancer",
+   "w": [
+    "Ovarian cancer",
+    "Cervical cancer",
+    "Breast cancer"
+   ],
+   "e": "The risk comes from years of unopposed oestrogen with infrequent ovulation, which is why endometrial protection matters.",
+   "lv": 3
+  },
+  {
+   "q": "What effect does even modest weight loss have in PCOS with a higher BMI?",
+   "a": "It can restore ovulation",
+   "w": [
+    "It has no hormonal effect",
+    "It only helps acne",
+    "It worsens insulin resistance"
+   ],
+   "e": "A 5 to 10% reduction can restore ovulatory cycles, though framing PCOS as simply a weight problem is both inaccurate and unhelpful.",
+   "lv": 2
+  },
+  {
+   "q": "Which feature of PCOS is most often missed in women with a normal BMI?",
+   "a": "The diagnosis itself",
+   "w": [
+    "Hirsutism",
+    "Acne",
+    "Hair loss"
+   ],
+   "e": "Lean PCOS is common and frequently undiagnosed, because the stereotype of the condition is built around higher weight.",
+   "lv": 3
+  }
+ ]
+}
