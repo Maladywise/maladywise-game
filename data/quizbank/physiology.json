@@ -180,6 +180,160 @@
    "e": "With her husband Carl, for how the body handles glucose. She had spent years in junior posts despite doing equal work.",
    "d": "2026-11-27",
    "src": "Triviosis #41"
+  },
+  {
+   "q": "What does the Frank-Starling law describe?",
+   "a": "More stretch gives a stronger beat",
+   "w": [
+    "A faster rate gives more output",
+    "Pressure rises as volume falls",
+    "Flow is independent of pressure"
+   ],
+   "e": "Within limits, the more the ventricle fills, the harder it contracts. Past that point the curve falls away, which is the failing heart.",
+   "lv": 3
+  },
+  {
+   "q": "Why does the body store energy as glycogen rather than glucose?",
+   "a": "Free glucose would pull in water",
+   "w": [
+    "Glucose cannot be stored at all",
+    "Glycogen holds more energy per gram",
+    "Glucose is toxic to the liver"
+   ],
+   "e": "Thousands of free glucose molecules would be osmotically ruinous. Polymerising them into glycogen keeps the osmotic load almost nil.",
+   "lv": 3
+  },
+  {
+   "q": "What triggers the release of antidiuretic hormone?",
+   "a": "Rising plasma osmolality",
+   "w": [
+    "Falling plasma potassium",
+    "Rising blood glucose",
+    "Falling body temperature"
+   ],
+   "e": "Osmoreceptors in the hypothalamus, and severe volume loss overrides them. It acts on the collecting duct through aquaporins.",
+   "lv": 2
+  },
+  {
+   "q": "Why can a patient lose a litre of blood and keep a normal blood pressure?",
+   "a": "Vasoconstriction holds it up",
+   "w": [
+    "The heart enlarges to compensate",
+    "The kidneys make blood quickly",
+    "Blood pressure is not affected"
+   ],
+   "e": "Tachycardia and vasoconstriction maintain pressure until roughly 30% is lost, which is why a normal blood pressure is poor reassurance in trauma.",
+   "lv": 3
+  },
+  {
+   "q": "What is the role of myelin?",
+   "a": "It speeds conduction along the axon",
+   "w": [
+    "It nourishes the nerve cell",
+    "It carries the signal itself",
+    "It connects one nerve to another"
+   ],
+   "e": "Saltatory conduction: the impulse jumps between the nodes of Ranvier. Losing myelin slows conduction, which is what multiple sclerosis does.",
+   "lv": 2
+  },
+  {
+   "q": "Why does hyperventilation cause tingling in the fingers?",
+   "a": "Alkalosis lowers ionised calcium",
+   "w": [
+    "Too much oxygen reaches the nerves",
+    "The blood becomes thicker",
+    "Potassium leaves the cells"
+   ],
+   "e": "Alkalosis makes albumin bind more calcium, so the ionised fraction falls and nerves become excitable. Rebreathing is not recommended; slow breathing is.",
+   "lv": 3
+  },
+  {
+   "q": "What does the renin-angiotensin-aldosterone system respond to?",
+   "a": "A fall in renal perfusion",
+   "w": [
+    "A rise in blood glucose",
+    "A fall in body temperature",
+    "A rise in blood oxygen"
+   ],
+   "e": "The juxtaglomerular cells sense it. The result is vasoconstriction and sodium retention, which is why blocking it lowers blood pressure.",
+   "lv": 2
+  },
+  {
+   "q": "Why is the left ventricle thicker than the right?",
+   "a": "It pumps against higher pressure",
+   "w": [
+    "It holds considerably more blood",
+    "It beats more often each minute",
+    "It sits lower in the chest"
+   ],
+   "e": "Systemic resistance is far higher than pulmonary. Both ventricles move the same volume each beat, which is why a mismatch causes trouble.",
+   "lv": 1
+  },
+  {
+   "q": "What is the function of the sinoatrial node?",
+   "a": "It sets the heart's pace",
+   "w": [
+    "It conducts to the ventricles",
+    "It separates the two atria",
+    "It supplies the heart muscle"
+   ],
+   "e": "The fastest intrinsic rate in the heart, so it wins. If it fails, the AV node and then the ventricle take over, more slowly each time.",
+   "lv": 1
+  },
+  {
+   "q": "Why does standing up quickly sometimes cause light-headedness?",
+   "a": "Blood pools in the legs",
+   "w": [
+    "The brain uses more oxygen",
+    "Blood pressure rises too fast",
+    "The heart rate drops suddenly"
+   ],
+   "e": "Up to 700 mL shifts to the legs. Baroreceptors normally correct it within seconds; when they are slow, the symptom appears.",
+   "lv": 2
+  },
+  {
+   "q": "What does surfactant do to surface tension, and why does that matter?",
+   "a": "It lowers it, preventing collapse",
+   "w": [
+    "It raises it, keeping airways open",
+    "It has no effect on tension",
+    "It lowers it, aiding gas exchange"
+   ],
+   "e": "By Laplace's law, small alveoli would empty into large ones. Surfactant lowers tension most where the alveolus is smallest, which stabilises them.",
+   "lv": 3
+  },
+  {
+   "q": "Which organ regulates plasma bicarbonate in the long term?",
+   "a": "The kidney",
+   "w": [
+    "The lung",
+    "The liver",
+    "The spleen"
+   ],
+   "e": "The lung handles carbon dioxide in minutes, the kidney handles bicarbonate over days. That difference is what separates acute from chronic compensation.",
+   "lv": 2
+  },
+  {
+   "q": "What happens to potassium in acidosis?",
+   "a": "It moves out of the cells",
+   "w": [
+    "It moves into the cells",
+    "It is excreted much faster",
+    "It is unaffected by pH"
+   ],
+   "e": "Hydrogen ions go in, potassium comes out, so the measured potassium overstates total body stores. Treating the acidosis can then unmask a real deficit.",
+   "lv": 3
+  },
+  {
+   "q": "Why does the stomach not digest itself?",
+   "a": "Mucus and bicarbonate line it",
+   "w": [
+    "The acid is too weak to harm it",
+    "It regenerates faster than it erodes",
+    "Enzymes are inactive in the stomach"
+   ],
+   "e": "A mucus-bicarbonate layer, tight junctions and rapid turnover. Anti-inflammatories reduce the prostaglandins that maintain it, which is how they cause ulcers.",
+   "lv": 2
   }
  ]
 }

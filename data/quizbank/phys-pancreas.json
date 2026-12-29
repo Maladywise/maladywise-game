@@ -180,6 +180,171 @@
    "e": "Courvoisier’s sign: a palpable gallbladder.",
    "d": "2027-02-03",
    "src": "Triviosis #109"
+  },
+  {
+   "q": "Which cells of the pancreas make insulin?",
+   "a": "The beta cells",
+   "w": [
+    "The alpha cells",
+    "The delta cells",
+    "The acinar cells"
+   ],
+   "e": "Beta cells make insulin, alpha cells glucagon, delta cells somatostatin. The acinar cells handle the digestive enzymes instead.",
+   "lv": 1
+  },
+  {
+   "q": "What does glucagon do?",
+   "a": "It raises blood glucose",
+   "w": [
+    "It lowers blood glucose",
+    "It digests dietary fat",
+    "It stimulates insulin release"
+   ],
+   "e": "It mobilises glycogen from the liver. Given intramuscularly, it is the treatment for a hypo in someone who cannot swallow safely.",
+   "lv": 1
+  },
+  {
+   "q": "Why is the pancreas both an endocrine and an exocrine organ?",
+   "a": "It makes hormones and enzymes",
+   "w": [
+    "It sits in two body cavities",
+    "It has two separate blood supplies",
+    "It drains into two ducts"
+   ],
+   "e": "Islets secrete into the blood, acini into the duodenum. Over 95% of the gland is exocrine, which is why enzyme replacement is needed after pancreatectomy.",
+   "lv": 2
+  },
+  {
+   "q": "Which enzymes does the pancreas release into the gut?",
+   "a": "Amylase, lipase and proteases",
+   "w": [
+    "Amylase, pepsin and renin",
+    "Lipase, pepsin and bile",
+    "Trypsin, bile and lactase"
+   ],
+   "e": "Amylase for starch, lipase for fat, trypsin and chymotrypsin for protein. They are released as inactive precursors, which is the gland's own protection.",
+   "lv": 2
+  },
+  {
+   "q": "Why are pancreatic enzymes secreted as inactive precursors?",
+   "a": "So they do not digest the gland",
+   "w": [
+    "So they survive stomach acid",
+    "So they last longer in storage",
+    "So they can be measured in blood"
+   ],
+   "e": "Trypsinogen becomes trypsin only in the duodenum. When that activation happens early, the gland digests itself: acute pancreatitis.",
+   "lv": 3
+  },
+  {
+   "q": "What is the commonest cause of acute pancreatitis in Australia?",
+   "a": "Gallstones",
+   "w": [
+    "Trauma to the abdomen",
+    "A viral infection",
+    "An inherited enzyme defect"
+   ],
+   "e": "Gallstones and alcohol account for most. Hypertriglyceridaemia, drugs and ERCP make up much of the rest, and some remain idiopathic.",
+   "lv": 2
+  },
+  {
+   "q": "Which test is most useful in suspected acute pancreatitis?",
+   "a": "Serum lipase",
+   "w": [
+    "Serum amylase alone",
+    "Liver function tests",
+    "A full blood count"
+   ],
+   "e": "Lipase stays raised longer and is more specific than amylase. The height of the result says nothing about how severe the attack is.",
+   "lv": 2
+  },
+  {
+   "q": "What does steatorrhoea suggest about the pancreas?",
+   "a": "Exocrine function has failed",
+   "w": [
+    "Insulin production has failed",
+    "A duct is partly blocked",
+    "The gland is inflamed"
+   ],
+   "e": "Pale, greasy, floating and hard to flush. It appears once about 90% of enzyme output is lost, so it is a late sign.",
+   "lv": 3
+  },
+  {
+   "q": "Why can chronic pancreatitis cause diabetes?",
+   "a": "The islets are destroyed too",
+   "w": [
+    "The liver stops storing glycogen",
+    "Insulin cannot reach the blood",
+    "Enzymes break insulin down"
+   ],
+   "e": "Type 3c diabetes. Glucagon-producing cells go as well, so hypoglycaemia is more of a hazard than in type 2.",
+   "lv": 3
+  },
+  {
+   "q": "Why is pancreatic cancer so often found late?",
+   "a": "Early symptoms are vague",
+   "w": [
+    "It grows unusually slowly",
+    "It does not show on scans",
+    "It causes no symptoms at all"
+   ],
+   "e": "Back pain, weight loss and vague dyspepsia precede the painless jaundice that finally brings people in. By then most are not operable.",
+   "lv": 2
+  },
+  {
+   "q": "What is painless jaundice a red flag for?",
+   "a": "A tumour blocking the bile duct",
+   "w": [
+    "Gallstones within the bile duct",
+    "An acute viral hepatitis",
+    "Inherited Gilbert syndrome"
+   ],
+   "e": "A stone usually hurts; a tumour obstructing the duct often does not. Painless jaundice with weight loss needs imaging quickly.",
+   "lv": 3
+  },
+  {
+   "q": "Where does the pancreatic duct usually drain?",
+   "a": "Into the duodenum",
+   "w": [
+    "Into the stomach",
+    "Into the jejunum",
+    "Into the gallbladder"
+   ],
+   "e": "Joining the common bile duct at the ampulla of Vater. A stone lodged there blocks both, which is how gallstones cause pancreatitis.",
+   "lv": 2
+  },
+  {
+   "q": "Why does insulin fall and glucagon rise during a fast?",
+   "a": "To keep blood glucose up",
+   "w": [
+    "To store the remaining glucose",
+    "To slow the metabolic rate",
+    "To protect the pancreas"
+   ],
+   "e": "The brain needs a steady supply. Glycogen first, then gluconeogenesis, then ketones once the glycogen runs out.",
+   "lv": 2
+  },
+  {
+   "q": "What does somatostatin do?",
+   "a": "It damps the other hormones",
+   "w": [
+    "It raises blood glucose",
+    "It lowers blood glucose",
+    "It digests dietary protein"
+   ],
+   "e": "The brake on the system, inhibiting insulin, glucagon and growth hormone. Its analogue octreotide is used in acromegaly and variceal bleeding.",
+   "lv": 4
+  },
+  {
+   "q": "Why is enzyme replacement taken with food rather than between meals?",
+   "a": "It must mix with the meal",
+   "w": [
+    "It is destroyed by an empty stomach",
+    "It works only after eating",
+    "It causes nausea when alone"
+   ],
+   "e": "The capsules have to travel with the food to meet it in the duodenum. Taken apart from the meal they do nothing, which is a common reason it seems not to work.",
+   "lv": 3
   }
  ]
 }

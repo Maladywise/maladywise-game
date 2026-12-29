@@ -1,0 +1,2754 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 108,
+  "difficulty": "Easy",
+  "rows": [
+   "#VASE",
+   "TIBIA",
+   "ORALS",
+   "GUSTY",
+   "ASHY#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Pale grey, like cold ash"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Flowers go in it"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Shin bone"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Spoken exams"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Blustery"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "HIV, for one"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Embarrass deeply"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Full of fine sediment, like a wet-season river"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Not hard"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Roman wrap"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "number": 109,
+  "difficulty": "Easy",
+  "rows": [
+   "##BET",
+   "BRAVO",
+   "EATEN",
+   "STONE",
+   "TEN##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Wager"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Cry of \"well done!\""
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Consumed"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Renal colic culprit"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Fingers on two hands"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Relay runner's stick"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Level"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Muscle firmness, or a sound"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Top"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Heart ___"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "number": 110,
+  "difficulty": "Medium",
+  "rows": [
+   "LIP##",
+   "ADOPT",
+   "DOWRY",
+   "SLEEP",
+   "##RYE"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Cleft ___ (repaired by a paediatric team)"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Take in a child, as Pa and Ma Kent did"
+   },
+   {
+    "n": 7,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Gift a bride's family once paid"
+   },
+   {
+    "n": 8,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "What Bruce Wayne seems to get very little of"
+   },
+   {
+    "n": 9,
+    "r": 4,
+    "c": 2,
+    "len": 3,
+    "clue": "Bread grain"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "Young men; or, in cardiology, the 'widowmaker' arteries"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Hero to a small child"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Superhero's special ability"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 3,
+    "len": 4,
+    "clue": "Spiders' lunch"
+   },
+   {
+    "n": 6,
+    "r": 1,
+    "c": 4,
+    "len": 4,
+    "clue": "Blood ___ (A, B, AB or O)"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "number": 111,
+  "difficulty": "Medium",
+  "rows": [
+   "##VET",
+   "SHOVE",
+   "LATEX",
+   "ALERT",
+   "PER##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Animal doctor"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Push roughly"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Rubber that gives some people an allergy"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "First of AVPU"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "For each"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Person at the polls"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "At any time"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Message on a phone"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "___ cheek (parvovirus rash)"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "___ and hearty"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "number": 112,
+  "difficulty": "Hard",
+  "rows": [
+   "#SCAN",
+   "SHALE",
+   "HIVES",
+   "INERT",
+   "PEST#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Radiographer's product"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Fracking rock"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Itchy welts, or bee homes"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Chemically unreactive"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Nuisance"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Gleam"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Cavities, of a sort"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Measles ___: health warning listing exposure sites"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Where eggs are kept"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Vessel of many historic migrations, and quarantine stations"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "number": 113,
+  "difficulty": "Hard",
+  "rows": [
+   "#LIST",
+   "PINTO",
+   "UTTER",
+   "TREAT",
+   "TELL#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Surgeon's morning order of cases"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Spotted horse or bean"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Complete"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Care for, as a bad back"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Giveaway in poker"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Fluid bag volume"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Secret information"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Pinch"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Wrong in civil law, such as negligence"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Short golf stroke"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "number": 114,
+  "difficulty": "Genius",
+  "rows": [
+   "HAD#END",
+   "ICE#DUO",
+   "PENDING",
+   "##SAT##",
+   "ACIDITY",
+   "CAT#OWE",
+   "TRY#NOT"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Caught and got over, as in ‘she’s ___ measles’"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 3,
+    "clue": "Finish"
+   },
+   {
+    "n": 7,
+    "r": 1,
+    "c": 0,
+    "len": 3,
+    "clue": "Cold pack for a bruise"
+   },
+   {
+    "n": 8,
+    "r": 1,
+    "c": 4,
+    "len": 3,
+    "clue": "Pair"
+   },
+   {
+    "n": 9,
+    "r": 2,
+    "c": 0,
+    "len": 7,
+    "clue": "Like a swab still at the lab"
+   },
+   {
+    "n": 11,
+    "r": 3,
+    "c": 2,
+    "len": 3,
+    "clue": "Oxygen ___ (pulse ox reading)"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 7,
+    "clue": "What antacids reduce"
+   },
+   {
+    "n": 16,
+    "r": 5,
+    "c": 0,
+    "len": 3,
+    "clue": "Pet that may cause hives"
+   },
+   {
+    "n": 17,
+    "r": 5,
+    "c": 4,
+    "len": 3,
+    "clue": "Be in debt"
+   },
+   {
+    "n": 18,
+    "r": 6,
+    "c": 0,
+    "len": 3,
+    "clue": "Attempt"
+   },
+   {
+    "n": 19,
+    "r": 6,
+    "c": 4,
+    "len": 3,
+    "clue": "Negative word"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Ball-and-socket joint"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 3,
+    "clue": "Enzyme whose cousin, ___2, is SARS-CoV-2’s doorway into cells"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 7,
+    "clue": "What a DEXA scan measures in bone"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 7,
+    "clue": "Printing"
+   },
+   {
+    "n": 5,
+    "r": 0,
+    "c": 5,
+    "len": 3,
+    "clue": "Sister in a habit"
+   },
+   {
+    "n": 6,
+    "r": 0,
+    "c": 6,
+    "len": 3,
+    "clue": "Pet whose vaccination prevents most human rabies"
+   },
+   {
+    "n": 10,
+    "r": 2,
+    "c": 3,
+    "len": 3,
+    "clue": "Father"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Behave"
+   },
+   {
+    "n": 13,
+    "r": 4,
+    "c": 1,
+    "len": 3,
+    "clue": "Motor"
+   },
+   {
+    "n": 14,
+    "r": 4,
+    "c": 5,
+    "len": 3,
+    "clue": "Bones in the lower leg, counting the fibula"
+   },
+   {
+    "n": 15,
+    "r": 4,
+    "c": 6,
+    "len": 3,
+    "clue": "So far"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "number": 115,
+  "difficulty": "Easy",
+  "rows": [
+   "CHEW#",
+   "LUNAR",
+   "OMEGA",
+   "TIMES",
+   "#DASH"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "Masticate"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Of the moon"
+   },
+   {
+    "n": 7,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "___-3 fatty acid"
+   },
+   {
+    "n": 8,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Doses per day, on a script"
+   },
+   {
+    "n": 9,
+    "r": 4,
+    "c": 1,
+    "len": 4,
+    "clue": "Quick run to the bathroom"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "Thrombus"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Sticky, weather-wise"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Fluid given from below"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Pay"
+   },
+   {
+    "n": 6,
+    "r": 1,
+    "c": 4,
+    "len": 4,
+    "clue": "Itchy red patch"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "number": 116,
+  "difficulty": "Easy",
+  "rows": [
+   "#SPIT",
+   "SHINE",
+   "TONES",
+   "OVERT",
+   "PEST#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Saliva"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Gleam, like a healthy cornea under a penlight"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Heart sounds, or a dial's bleeps"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Plain to see"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Nuisance"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Push roughly"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Longs, or Christmas-y conifers"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Chemically unreactive, like a placebo"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Cervical Screening ___, due every 5 years"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "The rule when altitude sickness strikes: don't go higher"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "number": 117,
+  "difficulty": "Medium",
+  "rows": [
+   "#MOST",
+   "COVER",
+   "UVULA",
+   "FILLY",
+   "FEES#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "The bulk of"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Insure, as universal health systems aim to do for all"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Dangly bit at the back of the throat"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Young mare"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Charges that can put care out of reach"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Contagion, for one"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Plant part that becomes a seed"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Flogs"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Theatre nurse's instrument holder"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Blood pressure wrap"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "number": 118,
+  "difficulty": "Medium",
+  "rows": [
+   "#SHIP",
+   "SHINE",
+   "CAVES",
+   "ALERT",
+   "REST#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Vessel of many historic migrations, and quarantine stations"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Glow"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Cavities, of a sort"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Medical ___ pendant, for living alone safely"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "RICE starter"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Layered rock"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Itchy welts, or bee homes"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Chemically unreactive"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Nuisance"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Birds that hunt at night"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "number": 119,
+  "difficulty": "Hard",
+  "rows": [
+   "##HUM",
+   "SPORE",
+   "PURGE",
+   "ASSET",
+   "SHE##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Sing with closed lips"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Tough little seed from a fungus"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Old-time cure: clear out the bowels"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Something valuable"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "That woman"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "___ leech (a real, oversized bloodsucker)"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Strong desire to go, in an overactive bladder"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Come together"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "State of the tent after a week"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Midwife's instruction"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "number": 120,
+  "difficulty": "Hard",
+  "rows": [
+   "#ALPS",
+   "SMART",
+   "TIBIA",
+   "ENEMY",
+   "POLE#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "European peaks"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Sting"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Flowers go in it"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Foe"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Vaulter's lifter"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Acid group that's NH2"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Off-___ prescribing"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Two, three or five"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Length of ___"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Part of a staircase"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "number": 121,
+  "difficulty": "Genius",
+  "rows": [
+   "NAP#ACT",
+   "ORE#CAR",
+   "DENSITY",
+   "##DAD##",
+   "EDITION",
+   "NUN#TWO",
+   "DOG#YET"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Short sleep"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 3,
+    "clue": "Put on a costume and ___ the part"
+   },
+   {
+    "n": 7,
+    "r": 1,
+    "c": 0,
+    "len": 3,
+    "clue": "Mined rock"
+   },
+   {
+    "n": 8,
+    "r": 1,
+    "c": 4,
+    "len": 3,
+    "clue": "Thing no one in Dickens ever drove"
+   },
+   {
+    "n": 9,
+    "r": 2,
+    "c": 0,
+    "len": 7,
+    "clue": "What a DEXA scan measures in bone"
+   },
+   {
+    "n": 11,
+    "r": 3,
+    "c": 2,
+    "len": 3,
+    "clue": "Father"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 7,
+    "clue": "Version of a textbook"
+   },
+   {
+    "n": 16,
+    "r": 5,
+    "c": 0,
+    "len": 3,
+    "clue": "Sister in a habit"
+   },
+   {
+    "n": 17,
+    "r": 5,
+    "c": 4,
+    "len": 3,
+    "clue": "Number of lungs"
+   },
+   {
+    "n": 18,
+    "r": 6,
+    "c": 0,
+    "len": 3,
+    "clue": "Pet whose vaccination prevents most human rabies"
+   },
+   {
+    "n": 19,
+    "r": 6,
+    "c": 4,
+    "len": 3,
+    "clue": "Still"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Silent yes, or dozing off"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 3,
+    "clue": "'We ___ the champions'"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 7,
+    "clue": "Like a swab still at the lab"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 7,
+    "clue": "pH concern in reflux"
+   },
+   {
+    "n": 5,
+    "r": 0,
+    "c": 5,
+    "len": 3,
+    "clue": "Pet that may cause hives"
+   },
+   {
+    "n": 6,
+    "r": 0,
+    "c": 6,
+    "len": 3,
+    "clue": "Attempt"
+   },
+   {
+    "n": 10,
+    "r": 2,
+    "c": 3,
+    "len": 3,
+    "clue": "Oxygen ___ (pulse ox reading)"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Finish, like a long shift"
+   },
+   {
+    "n": 13,
+    "r": 4,
+    "c": 1,
+    "len": 3,
+    "clue": "Two"
+   },
+   {
+    "n": 14,
+    "r": 4,
+    "c": 5,
+    "len": 3,
+    "clue": "Be in the red"
+   },
+   {
+    "n": 15,
+    "r": 4,
+    "c": 6,
+    "len": 3,
+    "clue": "___ for resale"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "number": 122,
+  "difficulty": "Easy",
+  "rows": [
+   "#ELSE",
+   "BROWN",
+   "LOWED",
+   "IDEAS",
+   "PERT#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Cheeky"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Otherwise"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Colour of a tropical river in flood"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Mooed"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Brainwaves"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Wear away"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Drop the flag to half mast"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "What you do all day in the humidity"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Finishes"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Small spike on a monitor"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "number": 123,
+  "difficulty": "Easy",
+  "rows": [
+   "##CAB",
+   "STAGE",
+   "AIRED",
+   "GLASS",
+   "ALT##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Ride that Hardy took to visit Ramanujan in hospital"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Tumour's grade's partner"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Broadcast, as an adaptation of Dickens"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Microscope slide material"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Liver enzyme on an LFT, for short"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Unit for a diamond's weight"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Long periods, or grows older"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Ward count that hospital managers obsess over"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Long family story"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Scrooge's cash drawer"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "number": 124,
+  "difficulty": "Medium",
+  "rows": [
+   "##CAP",
+   "STOMA",
+   "WALES",
+   "AXONS",
+   "BAN##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Bathing headwear"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "What the wound leaves"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Country with a dragon on its flag"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Long cables leaving nerve cell bodies"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Prohibition (asbestos got a total one in Australia in 2003)"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Large bowel"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Word at the end of a prayer"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "What every registrar hopes to do in the fellowship exam"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Self-collected sample for cervical screening"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Genera and species, collectively"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "number": 125,
+  "difficulty": "Medium",
+  "rows": [
+   "SHE##",
+   "TOXIN",
+   "AMINO",
+   "TESTS",
+   "##TOE"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "That woman"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Poison made by a living thing"
+   },
+   {
+    "n": 7,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "___ acid (protein building block)"
+   },
+   {
+    "n": 8,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Pathology orders"
+   },
+   {
+    "n": 9,
+    "r": 4,
+    "c": 2,
+    "len": 3,
+    "clue": "Gout's favourite target"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "Right now, in ward-speak. Time is brain"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Nursing ___"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Be real"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 3,
+    "len": 4,
+    "clue": "Keen on"
+   },
+   {
+    "n": 6,
+    "r": 1,
+    "c": 4,
+    "len": 4,
+    "clue": "Organ that runs in winter"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "number": 126,
+  "difficulty": "Hard",
+  "rows": [
+   "#SWAP",
+   "SHALE",
+   "PILES",
+   "INERT",
+   "TEST#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Exchange"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Fracking rock"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Haemorrhoids, informally"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Chemically unreactive, like a placebo"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Finger-prick ___"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "What the sun does here"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Country with a dragon on its flag"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Wide awake after a jump scare, as on AVPU"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Nuisance"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Saliva"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "number": 127,
+  "difficulty": "Hard",
+  "rows": [
+   "##BOB",
+   "SALVE",
+   "CLOUD",
+   "ATOMS",
+   "ROD##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Short haircut"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Soothing ointment"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Remote storage for a medical image"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Things that bond, chemically"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Light-sensing cell in the retina"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Volunteers give about half a litre of it"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Donated cell in IVF"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Ward count that hospital managers obsess over"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Mark left by healing"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Low female singing voice"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "number": 128,
+  "difficulty": "Genius",
+  "rows": [
+   "LIP#ACT",
+   "ACE#CAR",
+   "DENSITY",
+   "##DAD##",
+   "EDITION",
+   "NUN#TWO",
+   "DOG#YET"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Site of a cold sore"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 3,
+    "clue": "Behave"
+   },
+   {
+    "n": 7,
+    "r": 1,
+    "c": 0,
+    "len": 3,
+    "clue": "Enzyme whose cousin, ___2, is SARS-CoV-2’s doorway into cells"
+   },
+   {
+    "n": 8,
+    "r": 1,
+    "c": 4,
+    "len": 3,
+    "clue": "Vehicle you shouldn't drive after a sedative"
+   },
+   {
+    "n": 9,
+    "r": 2,
+    "c": 0,
+    "len": 7,
+    "clue": "What a DEXA scan measures in bone"
+   },
+   {
+    "n": 11,
+    "r": 3,
+    "c": 2,
+    "len": 3,
+    "clue": "Father"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 7,
+    "clue": "Printing"
+   },
+   {
+    "n": 16,
+    "r": 5,
+    "c": 0,
+    "len": 3,
+    "clue": "Sister in a habit"
+   },
+   {
+    "n": 17,
+    "r": 5,
+    "c": 4,
+    "len": 3,
+    "clue": "People each case infects when an outbreak doubles every round"
+   },
+   {
+    "n": 18,
+    "r": 6,
+    "c": 0,
+    "len": 3,
+    "clue": "Pet whose vaccination prevents most human rabies"
+   },
+   {
+    "n": 19,
+    "r": 6,
+    "c": 4,
+    "len": 3,
+    "clue": "So far"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Young bloke"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 3,
+    "clue": "Finns cut a hole in it for a winter swim"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 7,
+    "clue": "Like a swab still at the lab"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 7,
+    "clue": "What antacids reduce"
+   },
+   {
+    "n": 5,
+    "r": 0,
+    "c": 5,
+    "len": 3,
+    "clue": "Pet that may cause hives"
+   },
+   {
+    "n": 6,
+    "r": 0,
+    "c": 6,
+    "len": 3,
+    "clue": "Attempt"
+   },
+   {
+    "n": 10,
+    "r": 2,
+    "c": 3,
+    "len": 3,
+    "clue": "Oxygen ___ (pulse ox reading)"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Finish"
+   },
+   {
+    "n": 13,
+    "r": 4,
+    "c": 1,
+    "len": 3,
+    "clue": "Pair"
+   },
+   {
+    "n": 14,
+    "r": 4,
+    "c": 5,
+    "len": 3,
+    "clue": "Be in debt"
+   },
+   {
+    "n": 15,
+    "r": 4,
+    "c": 6,
+    "len": 3,
+    "clue": "Negative word"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "number": 129,
+  "difficulty": "Easy",
+  "rows": [
+   "#MASS",
+   "DELTA",
+   "ORGAN",
+   "SCANS",
+   "EYED#"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 4,
+    "clue": "Incidental ___ (the dreaded 'incidentaloma')"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Greek D, or a fan-shaped river mouth"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Kidney, for one"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "CTs and MRIs"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 4,
+    "clue": "Looked over, as a radiologist does a film"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Clemency"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Pond scum, scientifically"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Chest X-ray instruction: ___ against the plate and breathe in"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Without, à la française"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Radiation ___ (what the lead apron is for)"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "number": 130,
+  "difficulty": "Easy",
+  "rows": [
+   "PASS#",
+   "ULCER",
+   "PIANO",
+   "SALSA",
+   "#SEED"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "What every registrar hopes to do in the fellowship exam"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Mouth sore that makes crunchy crackling hurt"
+   },
+   {
+    "n": 7,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Beethoven's instrument"
+   },
+   {
+    "n": 8,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Latin dance, or a tomato dip"
+   },
+   {
+    "n": 9,
+    "r": 4,
+    "c": 1,
+    "len": 4,
+    "clue": "A coffee 'bean' is really one"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "Young dogs"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Other name"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Do re mi fa so, for a pianist"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "One of five. Also what this grid may not make"
+   },
+   {
+    "n": 6,
+    "r": 1,
+    "c": 4,
+    "len": 4,
+    "clue": "Highway"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "number": 131,
+  "difficulty": "Medium",
+  "rows": [
+   "##SPA",
+   "MANOR",
+   "ALARM",
+   "SORES",
+   "SEE##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Place for a soak"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Grand house"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Smoke ___, or what a bird flu find in wild birds can raise"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Ulcers"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Notice"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Wire loop for removing a polyp, or a trap"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Skin opening"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Where BP cuffs go"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Incidental ___ (the dreaded 'incidentaloma')"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Soothing succulent gel"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "number": 132,
+  "difficulty": "Medium",
+  "rows": [
+   "STUD#",
+   "ERROR",
+   "NOISE",
+   "TUNES",
+   "#TEST"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "Earring type"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Trial and ___ (how Thorndike’s puzzle-box cats learned)"
+   },
+   {
+    "n": 7,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Din on a busy ward"
+   },
+   {
+    "n": 8,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Music for the waiting room"
+   },
+   {
+    "n": 9,
+    "r": 4,
+    "c": 1,
+    "len": 4,
+    "clue": "On-road driving ___, arranged by an OT after a stroke"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 4,
+    "clue": "Referred, as to a psychologist"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 5,
+    "clue": "Fish high in omega-3"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Sample in a jar"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 3,
+    "len": 5,
+    "clue": "Two of these of MMR protect about 97% against measles"
+   },
+   {
+    "n": 6,
+    "r": 1,
+    "c": 4,
+    "len": 4,
+    "clue": "RICE starter"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "number": 133,
+  "difficulty": "Hard",
+  "rows": [
+   "##PUP",
+   "SPINA",
+   "TOXIC",
+   "ELITE",
+   "PEE##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Young seal"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "___ bifida"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Poisonous, like some waste"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Class of sprinters at the Olympic final"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Do lots of, in untreated diabetes"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Short haircut, or a sprite"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Fast-twitch motor ___"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "A cheetah's reaches about 100 km/h at full tilt"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Part of a staircase"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Vaulter's lifter"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "number": 134,
+  "difficulty": "Hard",
+  "rows": [
+   "##PEE",
+   "STRAY",
+   "ARISE",
+   "NAMES",
+   "EYE##"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 3,
+    "clue": "Do lots of, in untreated diabetes"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 5,
+    "clue": "Wander off topic, as a good history sometimes must"
+   },
+   {
+    "n": 6,
+    "r": 2,
+    "c": 0,
+    "len": 5,
+    "clue": "Get up after a nap"
+   },
+   {
+    "n": 7,
+    "r": 3,
+    "c": 0,
+    "len": 5,
+    "clue": "Eponyms, basically"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Organ checked with a slit lamp"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 2,
+    "len": 5,
+    "clue": "Two, three or five"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 3,
+    "len": 4,
+    "clue": "Relieve, as ear pressure on descent"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 4,
+    "len": 4,
+    "clue": "Make contact with these when you greet a patient"
+   },
+   {
+    "n": 4,
+    "r": 1,
+    "c": 0,
+    "len": 4,
+    "clue": "Of sound mind"
+   },
+   {
+    "n": 5,
+    "r": 1,
+    "c": 1,
+    "len": 4,
+    "clue": "Theatre nurse's instrument holder"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-28",
+  "number": 135,
+  "difficulty": "Genius",
+  "rows": [
+   "NUT#ARK",
+   "ASH#CUE",
+   "PEELING",
+   "##RED##",
+   "STATION",
+   "PEP#TWO",
+   "ANY#YET"
+  ],
+  "across": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Common allergy trigger"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 3,
+    "clue": "Noah's boat"
+   },
+   {
+    "n": 7,
+    "r": 1,
+    "c": 0,
+    "len": 3,
+    "clue": "Cigarette residue"
+   },
+   {
+    "n": 8,
+    "r": 1,
+    "c": 4,
+    "len": 3,
+    "clue": "Signal to start"
+   },
+   {
+    "n": 9,
+    "r": 2,
+    "c": 0,
+    "len": 7,
+    "clue": "What sunburnt skin does a few days later"
+   },
+   {
+    "n": 11,
+    "r": 3,
+    "c": 2,
+    "len": 3,
+    "clue": "Colour of inflammation"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 7,
+    "clue": "Nurses' ___"
+   },
+   {
+    "n": 16,
+    "r": 5,
+    "c": 0,
+    "len": 3,
+    "clue": "Energy, informally"
+   },
+   {
+    "n": 17,
+    "r": 5,
+    "c": 4,
+    "len": 3,
+    "clue": "Bones in the lower leg, counting the fibula"
+   },
+   {
+    "n": 18,
+    "r": 6,
+    "c": 0,
+    "len": 3,
+    "clue": "Not a particular one"
+   },
+   {
+    "n": 19,
+    "r": 6,
+    "c": 4,
+    "len": 3,
+    "clue": "Still"
+   }
+  ],
+  "down": [
+   {
+    "n": 1,
+    "r": 0,
+    "c": 0,
+    "len": 3,
+    "clue": "Short sleep"
+   },
+   {
+    "n": 2,
+    "r": 0,
+    "c": 1,
+    "len": 3,
+    "clue": "Antibiotic ___, tracked in Australia's AURA reports"
+   },
+   {
+    "n": 3,
+    "r": 0,
+    "c": 2,
+    "len": 7,
+    "clue": "Targeted ___, like the new RAS-blocking pancreatic cancer pill"
+   },
+   {
+    "n": 4,
+    "r": 0,
+    "c": 4,
+    "len": 7,
+    "clue": "pH concern in reflux"
+   },
+   {
+    "n": 5,
+    "r": 0,
+    "c": 5,
+    "len": 3,
+    "clue": "Do a parkrun"
+   },
+   {
+    "n": 6,
+    "r": 0,
+    "c": 6,
+    "len": 3,
+    "clue": "Beer barrel"
+   },
+   {
+    "n": 10,
+    "r": 2,
+    "c": 3,
+    "len": 3,
+    "clue": "Allow"
+   },
+   {
+    "n": 12,
+    "r": 4,
+    "c": 0,
+    "len": 3,
+    "clue": "Place for a soak"
+   },
+   {
+    "n": 13,
+    "r": 4,
+    "c": 1,
+    "len": 3,
+    "clue": "Fingers on two hands"
+   },
+   {
+    "n": 14,
+    "r": 4,
+    "c": 5,
+    "len": 3,
+    "clue": "Be in the red"
+   },
+   {
+    "n": 15,
+    "r": 4,
+    "c": 6,
+    "len": 3,
+    "clue": "___ for resale"
+   }
+  ]
+ }
+]

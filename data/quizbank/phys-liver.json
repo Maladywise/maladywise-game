@@ -1,1 +1,364 @@
-{"id":"phys-liver","extra":[{"q":"Gilbert’s syndrome causes a mildly raised?","a":"Unconjugated bilirubin","w":["ALT","ALP","Conjugated bilirubin"],"e":"Harmless. Often noticed when fasting or unwell.","d":"2026-10-30","src":"Triviosis #13"},{"q":"‘Hepat-’ refers to the?","a":"Liver","w":["Heart","Blood","Spleen"],"e":"‘Hepat-’ is Greek for liver: hepatitis, hepatology, hepatomegaly.","d":"2026-11-01","src":"Triviosis #15"},{"q":"Taurine, a regular on energy-drink labels, is named after the Latin for bull or ox because it was first isolated in 1827 from?","a":"Ox bile","w":["Bull’s blood","Cow’s milk","Calf liver"],"e":"Friedrich Tiedemann and Leopold Gmelin found it in ox bile. Latin taurus means bull or ox. Your own body makes taurine too.","d":"2026-11-13","src":"Triviosis #27"},{"q":"The main pancreatic duct usually joins the common bile duct to drain into the?","a":"Duodenum","w":["Stomach","Jejunum","Gallbladder"],"e":"They meet at the ampulla of Vater, guarded by the sphincter of Oddi. Body plumbing at its finest.","d":"2026-11-19","src":"Triviosis #33"},{"q":"A tumour in the head of the pancreas can squash the bile duct. A classic early sign is?","a":"Painless jaundice","w":["Crushing chest pain","Ankle swelling","A dry cough"],"e":"Bile backs up into the blood: yellow skin and eyes, dark urine, pale stools and itch. Jaundice without pain always deserves prompt tests.","d":"2026-11-19","src":"Triviosis #33"},{"q":"In liver cirrhosis, non-selective beta blockers lower the pressure in which vessel, to cut the risk of variceal bleeding?","a":"The portal vein","w":["The hepatic artery","The inferior vena cava","The internal jugular vein"],"e":"Portal hypertension forces blood through fragile collateral veins in the oesophagus. Slowing inflow takes some pressure off them.","d":"2026-11-25","src":"Triviosis #39"},{"q":"Statins lower cholesterol by blocking which liver enzyme?","a":"HMG-CoA reductase","w":["Lipoprotein lipase","Angiotensin-converting enzyme","Cyclo-oxygenase"],"e":"It’s the rate-limiting step of cholesterol making. Akira Endo found the first statin in a fungus in the 1970s.","d":"2026-11-25","src":"Triviosis #39"},{"q":"In omphalopagus twins, joined around the abdomen, which organ is most commonly shared?","a":"The liver","w":["The spleen","The stomach","The pancreas"],"e":"Often the liver, which is partly why imaging and surgical planning take so long.","d":"2026-11-29","src":"Triviosis #43"},{"q":"In the COVID-19 pill Paxlovid, ritonavir ‘boosts’ nirmatrelvir by blocking?","a":"A liver enzyme, CYP3A4","w":["The viral spike protein","Stomach acid production","Drug filtering by kidneys"],"e":"Less breakdown means more antiviral for longer, and more of many other medicines too, so pharmacists check the whole list. Topical: WHO is watching PJ.2.1, a newer SARS-CoV-2 variant.","d":"2026-12-08","src":"Triviosis #52"},{"q":"The four humours were blood, phlegm, yellow bile and?","a":"Black bile","w":["Green bile","Spinal fluid","Sweat"],"e":"Greek medicine ran on them for around 2,000 years. Galen was a very convincing man.","d":"2026-12-14","src":"Triviosis #58"},{"q":"A person who moved from a malarial region months ago has a fever. Which malaria species can hide in the liver and relapse long after?","a":"Plasmodium vivax","w":["Plasmodium falciparum","Plasmodium malariae","Plasmodium knowlesi"],"e":"Hypnozoites, the sleeping liver stage. Ovale can do it too. Falciparum tends not to wait around.","d":"2026-12-18","src":"Triviosis #62"},{"q":"Which two malaria species leave dormant hypnozoites in the liver that cause relapses?","a":"P. vivax and P. ovale","w":["P. falciparum and P. malariae","P. knowlesi and P. vivax","P. malariae and P. ovale"],"e":"That's why primaquine or tafenoquine is added: to clear the liver stage after the blood stage is treated.","d":"2027-01-14","src":"Triviosis #89"},{"q":"Haggis, eaten on Burns Night, traditionally contains a sheep’s heart, liver and?","a":"Lungs","w":["Brain","Kidneys only","Tongue"],"e":"Lungs are banned in haggis sold in the US.","d":"2027-01-25","src":"Triviosis #100"},{"q":"Which organ cleans your blood and makes bile?","a":"Liver","w":["Heart","Lungs","Spleen"],"e":"The largest internal organ.","d":"2027-01-25","src":"Triviosis #100"},{"q":"Liver is very high in which vitamin, enough to be risky in pregnancy?","a":"Vitamin A","w":["Vitamin C","Vitamin D","Vitamin K"],"e":"Pregnant women are advised to limit it.","d":"2027-01-25","src":"Triviosis #100"},{"q":"‘Hepato’ refers to the?","a":"Liver","w":["Heart","Kidney","Hip"],"e":"Hepatitis: liver inflammation.","d":"2027-02-02","src":"Triviosis #108"},{"q":"Brown stool colour mainly comes from…","a":"Stercobilin, from bilirubin","w":["Iron","Food dye","Bacteria alone"],"e":"Pale stools can mean bile isn’t reaching the gut.","d":"2026-01-01","src":"Bowel Physiology Quiz","href":"/physiology-quiz/bowel/"}]}
+{
+ "id": "phys-liver",
+ "extra": [
+  {
+   "q": "Gilbert’s syndrome causes a mildly raised?",
+   "a": "Unconjugated bilirubin",
+   "w": [
+    "ALT",
+    "ALP",
+    "Conjugated bilirubin"
+   ],
+   "e": "Harmless. Often noticed when fasting or unwell.",
+   "d": "2026-10-30",
+   "src": "Triviosis #13"
+  },
+  {
+   "q": "‘Hepat-’ refers to the?",
+   "a": "Liver",
+   "w": [
+    "Heart",
+    "Blood",
+    "Spleen"
+   ],
+   "e": "‘Hepat-’ is Greek for liver: hepatitis, hepatology, hepatomegaly.",
+   "d": "2026-11-01",
+   "src": "Triviosis #15"
+  },
+  {
+   "q": "Taurine, a regular on energy-drink labels, is named after the Latin for bull or ox because it was first isolated in 1827 from?",
+   "a": "Ox bile",
+   "w": [
+    "Bull’s blood",
+    "Cow’s milk",
+    "Calf liver"
+   ],
+   "e": "Friedrich Tiedemann and Leopold Gmelin found it in ox bile. Latin taurus means bull or ox. Your own body makes taurine too.",
+   "d": "2026-11-13",
+   "src": "Triviosis #27"
+  },
+  {
+   "q": "The main pancreatic duct usually joins the common bile duct to drain into the?",
+   "a": "Duodenum",
+   "w": [
+    "Stomach",
+    "Jejunum",
+    "Gallbladder"
+   ],
+   "e": "They meet at the ampulla of Vater, guarded by the sphincter of Oddi. Body plumbing at its finest.",
+   "d": "2026-11-19",
+   "src": "Triviosis #33"
+  },
+  {
+   "q": "A tumour in the head of the pancreas can squash the bile duct. A classic early sign is?",
+   "a": "Painless jaundice",
+   "w": [
+    "Crushing chest pain",
+    "Ankle swelling",
+    "A dry cough"
+   ],
+   "e": "Bile backs up into the blood: yellow skin and eyes, dark urine, pale stools and itch. Jaundice without pain always deserves prompt tests.",
+   "d": "2026-11-19",
+   "src": "Triviosis #33"
+  },
+  {
+   "q": "In liver cirrhosis, non-selective beta blockers lower the pressure in which vessel, to cut the risk of variceal bleeding?",
+   "a": "The portal vein",
+   "w": [
+    "The hepatic artery",
+    "The inferior vena cava",
+    "The internal jugular vein"
+   ],
+   "e": "Portal hypertension forces blood through fragile collateral veins in the oesophagus. Slowing inflow takes some pressure off them.",
+   "d": "2026-11-25",
+   "src": "Triviosis #39"
+  },
+  {
+   "q": "Statins lower cholesterol by blocking which liver enzyme?",
+   "a": "HMG-CoA reductase",
+   "w": [
+    "Lipoprotein lipase",
+    "Angiotensin-converting enzyme",
+    "Cyclo-oxygenase"
+   ],
+   "e": "It’s the rate-limiting step of cholesterol making. Akira Endo found the first statin in a fungus in the 1970s.",
+   "d": "2026-11-25",
+   "src": "Triviosis #39"
+  },
+  {
+   "q": "In omphalopagus twins, joined around the abdomen, which organ is most commonly shared?",
+   "a": "The liver",
+   "w": [
+    "The spleen",
+    "The stomach",
+    "The pancreas"
+   ],
+   "e": "Often the liver, which is partly why imaging and surgical planning take so long.",
+   "d": "2026-11-29",
+   "src": "Triviosis #43"
+  },
+  {
+   "q": "In the COVID-19 pill Paxlovid, ritonavir ‘boosts’ nirmatrelvir by blocking?",
+   "a": "A liver enzyme, CYP3A4",
+   "w": [
+    "The viral spike protein",
+    "Stomach acid production",
+    "Drug filtering by kidneys"
+   ],
+   "e": "Less breakdown means more antiviral for longer, and more of many other medicines too, so pharmacists check the whole list. Topical: WHO is watching PJ.2.1, a newer SARS-CoV-2 variant.",
+   "d": "2026-12-08",
+   "src": "Triviosis #52"
+  },
+  {
+   "q": "The four humours were blood, phlegm, yellow bile and?",
+   "a": "Black bile",
+   "w": [
+    "Green bile",
+    "Spinal fluid",
+    "Sweat"
+   ],
+   "e": "Greek medicine ran on them for around 2,000 years. Galen was a very convincing man.",
+   "d": "2026-12-14",
+   "src": "Triviosis #58"
+  },
+  {
+   "q": "A person who moved from a malarial region months ago has a fever. Which malaria species can hide in the liver and relapse long after?",
+   "a": "Plasmodium vivax",
+   "w": [
+    "Plasmodium falciparum",
+    "Plasmodium malariae",
+    "Plasmodium knowlesi"
+   ],
+   "e": "Hypnozoites, the sleeping liver stage. Ovale can do it too. Falciparum tends not to wait around.",
+   "d": "2026-12-18",
+   "src": "Triviosis #62"
+  },
+  {
+   "q": "Which two malaria species leave dormant hypnozoites in the liver that cause relapses?",
+   "a": "P. vivax and P. ovale",
+   "w": [
+    "P. falciparum and P. malariae",
+    "P. knowlesi and P. vivax",
+    "P. malariae and P. ovale"
+   ],
+   "e": "That's why primaquine or tafenoquine is added: to clear the liver stage after the blood stage is treated.",
+   "d": "2027-01-14",
+   "src": "Triviosis #89"
+  },
+  {
+   "q": "Haggis, eaten on Burns Night, traditionally contains a sheep’s heart, liver and?",
+   "a": "Lungs",
+   "w": [
+    "Brain",
+    "Kidneys only",
+    "Tongue"
+   ],
+   "e": "Lungs are banned in haggis sold in the US.",
+   "d": "2027-01-25",
+   "src": "Triviosis #100"
+  },
+  {
+   "q": "Which organ cleans your blood and makes bile?",
+   "a": "Liver",
+   "w": [
+    "Heart",
+    "Lungs",
+    "Spleen"
+   ],
+   "e": "The largest internal organ.",
+   "d": "2027-01-25",
+   "src": "Triviosis #100"
+  },
+  {
+   "q": "Liver is very high in which vitamin, enough to be risky in pregnancy?",
+   "a": "Vitamin A",
+   "w": [
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "e": "Pregnant women are advised to limit it.",
+   "d": "2027-01-25",
+   "src": "Triviosis #100"
+  },
+  {
+   "q": "‘Hepato’ refers to the?",
+   "a": "Liver",
+   "w": [
+    "Heart",
+    "Kidney",
+    "Hip"
+   ],
+   "e": "Hepatitis: liver inflammation.",
+   "d": "2027-02-02",
+   "src": "Triviosis #108"
+  },
+  {
+   "q": "Brown stool colour mainly comes from…",
+   "a": "Stercobilin, from bilirubin",
+   "w": [
+    "Iron",
+    "Food dye",
+    "Bacteria alone"
+   ],
+   "e": "Pale stools can mean bile isn’t reaching the gut.",
+   "d": "2026-01-01",
+   "src": "Bowel Physiology Quiz",
+   "href": "/physiology-quiz/bowel/"
+  },
+  {
+   "q": "Which plasma protein does the liver make most of?",
+   "a": "Albumin",
+   "w": [
+    "Haemoglobin",
+    "Immunoglobulin",
+    "Fibrin"
+   ],
+   "e": "About 10 g a day. Its half-life is three weeks, so a low albumin reflects weeks of liver trouble, or inflammation, or losses elsewhere.",
+   "lv": 1
+  },
+  {
+   "q": "Why does liver failure cause bleeding?",
+   "a": "Clotting factors are not made",
+   "w": [
+    "Platelets are destroyed by bile",
+    "Blood vessels become fragile",
+    "Vitamin K is overproduced"
+   ],
+   "e": "All the factors except VIII come from the liver. The INR is the most useful early marker of synthetic function because factor VII turns over fastest.",
+   "lv": 2
+  },
+  {
+   "q": "What is the liver's role in bilirubin handling?",
+   "a": "It conjugates it for excretion",
+   "w": [
+    "It produces it from albumin",
+    "It stores it until needed",
+    "It converts it to bile acids"
+   ],
+   "e": "Unconjugated bilirubin from broken-down haem is made water-soluble and sent into bile. Where that step fails tells you the pattern of jaundice.",
+   "lv": 2
+  },
+  {
+   "q": "Which vein brings blood from the gut to the liver?",
+   "a": "The portal vein",
+   "w": [
+    "The hepatic vein",
+    "The inferior vena cava",
+    "The splenic vein alone"
+   ],
+   "e": "It delivers about 75% of hepatic blood flow. Every absorbed drug passes through before reaching the circulation: the first-pass effect.",
+   "lv": 1
+  },
+  {
+   "q": "What does the first-pass effect mean for a drug?",
+   "a": "Much is removed before it acts",
+   "w": [
+    "It acts faster than expected",
+    "It lasts longer in the body",
+    "It cannot be given by mouth"
+   ],
+   "e": "Some drugs are so heavily extracted that oral doses are many times the intravenous dose, which is why route changes need a dose change.",
+   "lv": 2
+  },
+  {
+   "q": "Why does cirrhosis cause ascites?",
+   "a": "Portal pressure and low albumin",
+   "w": [
+    "The liver secretes fluid directly",
+    "The kidneys stop making urine",
+    "Lymph nodes block the drainage"
+   ],
+   "e": "Portal hypertension plus low oncotic pressure, with sodium retention on top. Salt restriction and spironolactone are the first treatments.",
+   "lv": 3
+  },
+  {
+   "q": "What is the liver's role in ammonia?",
+   "a": "It converts it to urea",
+   "w": [
+    "It stores it in hepatocytes",
+    "It excretes it in bile",
+    "It converts it to glucose"
+   ],
+   "e": "The urea cycle. When it fails, ammonia reaches the brain and causes encephalopathy, which lactulose treats by trapping it in the gut.",
+   "lv": 2
+  },
+  {
+   "q": "Which vitamins does the liver store?",
+   "a": "A, D, E, K and B12",
+   "w": [
+    "Only vitamin C, nothing else",
+    "Only the B group vitamins",
+    "Vitamins C and B6 only"
+   ],
+   "e": "The fat-soluble ones plus B12, which is why deficiency can take years to appear after absorption stops.",
+   "lv": 2
+  },
+  {
+   "q": "Why is the liver able to regenerate?",
+   "a": "Hepatocytes re-enter the cycle",
+   "w": [
+    "It contains stem cells only",
+    "Its cells never fully mature",
+    "It grows new lobes over time"
+   ],
+   "e": "Up to two-thirds can be removed and regrow in weeks, which is what makes living donor transplantation possible. Cirrhosis destroys that capacity.",
+   "lv": 3
+  },
+  {
+   "q": "What does the liver do with excess glucose?",
+   "a": "Stores it as glycogen",
+   "w": [
+    "Excretes it into the bile",
+    "Converts it into protein",
+    "Passes it to the kidney"
+   ],
+   "e": "About 100 g of glycogen, enough for a day of fasting. Beyond that it is converted to fat, which is where fatty liver begins.",
+   "lv": 2
+  },
+  {
+   "q": "Why do spider naevi and palmar erythema appear in liver disease?",
+   "a": "Oestrogen is not cleared",
+   "w": [
+    "Blood pressure rises in the skin",
+    "Bilirubin stains the vessels",
+    "Albumin leaks into the skin"
+   ],
+   "e": "The liver normally metabolises oestrogen. More than five spider naevi in a man is worth taking seriously.",
+   "lv": 3
+  },
+  {
+   "q": "What is the liver's role in cholesterol?",
+   "a": "It makes and excretes it",
+   "w": [
+    "It only absorbs it from food",
+    "It converts it to glucose",
+    "It stores it as a reserve"
+   ],
+   "e": "Most cholesterol is made in the liver, not eaten, and it is removed in bile as bile acids. Statins act on that synthesis.",
+   "lv": 2
+  },
+  {
+   "q": "Why does alcohol damage the liver before any other organ?",
+   "a": "It is metabolised there first",
+   "w": [
+    "It is stored in liver cells",
+    "It thins the liver's blood supply",
+    "It blocks the bile ducts"
+   ],
+   "e": "Alcohol dehydrogenase and the MEOS pathway both sit there, and acetaldehyde is the toxic intermediate. Damage runs from fatty change to hepatitis to cirrhosis.",
+   "lv": 2
+  },
+  {
+   "q": "What does a raised GGT with a normal ALT suggest?",
+   "a": "Enzyme induction, often by alcohol",
+   "w": [
+    "Acute liver cell injury",
+    "Bile duct obstruction",
+    "Viral hepatitis"
+   ],
+   "e": "GGT is sensitive and not specific: alcohol, certain drugs and fatty liver all raise it. On its own it rarely needs further investigation.",
+   "lv": 3
+  }
+ ]
+}

@@ -198,6 +198,160 @@
    "d": "2026-01-01",
    "src": "Sarcoidosis Quiz",
    "href": "/sarcoidosis-quiz/"
+  },
+  {
+   "q": "What does the P wave represent?",
+   "a": "Atrial depolarisation",
+   "w": [
+    "Ventricular depolarisation",
+    "Ventricular repolarisation",
+    "Atrial repolarisation"
+   ],
+   "e": "Atrial repolarisation is buried inside the QRS, which is why you never see it. No P waves with an irregular rhythm suggests atrial fibrillation.",
+   "lv": 1
+  },
+  {
+   "q": "How long is a normal PR interval?",
+   "a": "120 to 200 milliseconds",
+   "w": [
+    "60 to 100 milliseconds",
+    "200 to 300 milliseconds",
+    "300 to 400 milliseconds"
+   ],
+   "e": "Three to five small squares. Longer is first degree heart block; shorter with a delta wave suggests pre-excitation.",
+   "lv": 2
+  },
+  {
+   "q": "What does a wide QRS tell you?",
+   "a": "Conduction is not taking the fast path",
+   "w": [
+    "The heart rate is too slow",
+    "The atria are enlarged",
+    "Potassium is low"
+   ],
+   "e": "Over 120 ms means bundle branch block, a ventricular origin, pacing, or a drug or electrolyte effect. Narrow means the normal conducting system is being used.",
+   "lv": 2
+  },
+  {
+   "q": "How do you estimate rate from a regular rhythm strip?",
+   "a": "300 divided by large squares",
+   "w": [
+    "150 divided by small squares",
+    "Count the P waves in ten seconds",
+    "Multiply the QRS width by ten"
+   ],
+   "e": "300, 150, 100, 75, 60, 50. For an irregular rhythm, count the complexes in a ten-second strip and multiply by six instead.",
+   "lv": 2
+  },
+  {
+   "q": "Which leads look at the inferior wall?",
+   "a": "Leads II, III and aVF",
+   "w": [
+    "Leads V1 to V4",
+    "Leads I and aVL",
+    "Leads V5 and V6"
+   ],
+   "e": "An inferior infarct needs a right-sided lead too, because right ventricular involvement changes the fluid management entirely.",
+   "lv": 2
+  },
+  {
+   "q": "What does ST elevation in V1 to V4 suggest?",
+   "a": "An anterior infarct",
+   "w": [
+    "An inferior infarct",
+    "A lateral infarct",
+    "A posterior infarct"
+   ],
+   "e": "The left anterior descending artery. Anterior infarcts carry the worst prognosis because of the muscle mass involved.",
+   "lv": 2
+  },
+  {
+   "q": "What is the most urgent ECG finding in hyperkalaemia?",
+   "a": "Broad complexes with tall T waves",
+   "w": [
+    "A short PR interval",
+    "Deep S waves in V6",
+    "Prominent U waves"
+   ],
+   "e": "Peaked T waves come first, then the PR lengthens and the QRS widens into a sine wave. Calcium gluconate protects the heart within minutes.",
+   "lv": 3
+  },
+  {
+   "q": "What does electrical alternans suggest?",
+   "a": "A large pericardial effusion",
+   "w": [
+    "A pulmonary embolism",
+    "Severe hypokalaemia",
+    "An old anterior infarct"
+   ],
+   "e": "The heart swinging in the fluid, so the QRS height alternates beat to beat. With hypotension and raised JVP, that is tamponade.",
+   "lv": 4
+  },
+  {
+   "q": "What is the classic ECG change of a pulmonary embolism?",
+   "a": "Sinus tachycardia",
+   "w": [
+    "An S1Q3T3 pattern",
+    "ST elevation in the inferior leads",
+    "A prolonged PR interval"
+   ],
+   "e": "S1Q3T3 is famous but uncommon. Sinus tachycardia is the usual finding, and a normal ECG does not exclude it.",
+   "lv": 3
+  },
+  {
+   "q": "Why is a QTc over 500 ms worth acting on?",
+   "a": "Torsades becomes a real risk",
+   "w": [
+    "It means the heart is too slow",
+    "It causes atrial fibrillation",
+    "It indicates a past infarct"
+   ],
+   "e": "Review the drug list, correct potassium and magnesium, and avoid adding another prolonging agent. Many common drugs contribute.",
+   "lv": 3
+  },
+  {
+   "q": "What does a delta wave with a short PR indicate?",
+   "a": "An accessory pathway",
+   "w": [
+    "A bundle branch block",
+    "A ventricular aneurysm",
+    "Digoxin effect"
+   ],
+   "e": "Wolff-Parkinson-White. It matters most in atrial fibrillation, where AV node blockers can be dangerous because conduction goes down the pathway instead.",
+   "lv": 4
+  },
+  {
+   "q": "What does Mobitz type II block look like?",
+   "a": "Dropped beats with a steady PR",
+   "w": [
+    "A lengthening PR, then a drop",
+    "No relationship between P and QRS",
+    "A short PR with every beat"
+   ],
+   "e": "Unlike Wenckebach, it is unpredictable and progresses to complete block, so it is a pacemaker conversation rather than a watch-and-wait.",
+   "lv": 3
+  },
+  {
+   "q": "What is the first thing to check on any ECG?",
+   "a": "The name, date and calibration",
+   "w": [
+    "The rate and the rhythm",
+    "The ST segments",
+    "The QRS axis"
+   ],
+   "e": "Right patient, right time, 25 mm/s and 10 mm/mV. More errors come from comparing the wrong trace than from misreading the right one.",
+   "lv": 1
+  },
+  {
+   "q": "What does saddle-shaped ST elevation across most leads suggest?",
+   "a": "Pericarditis",
+   "w": [
+    "An anterior infarct",
+    "A pulmonary embolism",
+    "Left ventricular hypertrophy"
+   ],
+   "e": "Widespread concave elevation with PR depression, not following a single artery. Pain that eases on sitting forward fits.",
+   "lv": 3
   }
  ]
 }
