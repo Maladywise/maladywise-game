@@ -1,4 +1,4 @@
 {
  "_about": "Ratchet for STYLE.md's option rule: the right answer must not be the longest or most detailed. site_check fails if this count rises. Re-record with _scripts/giveaway_guard.py --record after fixing some.",
- "max": 272
+ "max": 240
 }

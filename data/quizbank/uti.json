@@ -47,13 +47,13 @@
   },
   {
    "q": "Why is a urine dipstick unreliable in older people?",
-   "a": "Many have bacteria in the urine without infection",
+   "a": "Many have bacteria, no infection",
    "w": [
-    "The test expires quickly",
-    "It cannot detect nitrites",
-    "Older people cannot provide samples"
+    "The test expires far too quickly",
+    "It cannot detect any nitrites",
+    "Older people cannot give samples"
    ],
-   "e": "A positive dipstick in an older person with no urinary symptoms frequently leads to unnecessary antibiotics.",
+   "e": "Asymptomatic bacteriuria affects a large proportion of older people and should not be treated. Treating the dipstick rather than the patient causes real harm.",
    "lv": 3
   },
   {
@@ -69,13 +69,13 @@
   },
   {
    "q": "Why is nitrofurantoin avoided in significant kidney impairment?",
-   "a": "It does not reach adequate levels in the urine",
+   "a": "It cannot reach the urine",
    "w": [
     "It damages the kidney directly",
-    "It raises potassium",
-    "It is too expensive"
+    "Because it raises the potassium",
+    "Because it is far too expensive"
    ],
-   "e": "It relies on renal excretion to concentrate at the site of infection, so poor function means poor efficacy.",
+   "e": "It is concentrated by glomerular filtration, so poor filtration means a subtherapeutic urinary concentration while systemic side effects continue.",
    "lv": 3
   },
   {
@@ -102,13 +102,13 @@
   },
   {
    "q": "Which fluid-intake advice was shown in a randomised trial to roughly halve recurrent UTIs?",
-   "a": "Drinking an extra 1.5 litres of water a day",
+   "a": "An extra 1.5 litres daily",
    "w": [
-    "Drinking cranberry juice",
-    "Avoiding caffeine",
-    "Drinking only at meals"
+    "Drinking cranberry juice daily",
+    "Avoiding caffeine altogether",
+    "Drinking only with the meals"
    ],
-   "e": "In women who previously drank little. A rare example of a simple measure with trial-quality evidence.",
+   "e": "A randomised trial in women who drank little found repeat infections roughly halved. Simple, free, and better evidenced than most of what gets recommended.",
    "lv": 4
   },
   {
@@ -124,13 +124,13 @@
   },
   {
    "q": "Why is nitrofurantoin unsuitable for pyelonephritis?",
-   "a": "It does not achieve adequate tissue levels",
+   "a": "It cannot reach the tissue",
    "w": [
-    "It is too strong",
-    "It only works in men",
-    "It causes resistance"
+    "Because it is simply too strong",
+    "Because it only works in men",
+    "Because it causes resistance"
    ],
-   "e": "Good in the bladder, useless in the kidney. Kidney infection needs an agent with tissue penetration.",
+   "e": "It concentrates in urine but not in renal tissue or blood, so it treats cystitis and fails pyelonephritis. Trimethoprim or cefalexin instead.",
    "lv": 3
   },
   {
@@ -157,13 +157,13 @@
   },
   {
    "q": "Which fluid advice halved recurrent UTIs in a randomised trial?",
-   "a": "Drinking an extra 1.5 litres of water daily",
+   "a": "An extra 1.5 litres daily",
    "w": [
-    "Drinking cranberry juice",
-    "Avoiding caffeine",
-    "Drinking less in the evening"
+    "Drinking cranberry juice daily",
+    "Avoiding caffeine altogether",
+    "Drinking less in the evenings"
    ],
-   "e": "In women who previously drank little. Simple, free, and better evidenced than most supplements.",
+   "e": "Recurrences roughly halved in women with low baseline intake. The benefit does not necessarily extend to those already drinking plenty.",
    "lv": 3
   },
   {
@@ -190,35 +190,35 @@
   },
   {
    "q": "What do the trials show about cranberry products?",
-   "a": "A modest benefit at best for recurrent UTI prevention",
+   "a": "A modest benefit at best",
    "w": [
-    "They cure acute infection",
+    "They cure an acute infection",
     "They are as good as antibiotics",
-    "They have no effect at all"
+    "They have no effect whatsoever"
    ],
-   "e": "Possibly useful for prevention in some women; no role in treating an established infection.",
+   "e": "Proanthocyanidins may reduce adhesion, and the Cochrane review found a small benefit for recurrence in some groups. They do nothing for an established infection.",
    "lv": 2
   },
   {
    "q": "Which features suggest pyelonephritis rather than cystitis?",
-   "a": "Fever, flank pain and vomiting",
+   "a": "Fever, flank pain, vomiting",
    "w": [
     "Burning and frequency",
-    "Cloudy urine",
-    "Urgency alone"
+    "Urine that looks cloudy",
+    "Urgency on its own"
    ],
-   "e": "It needs a longer course, a culture, and sometimes admission.",
+   "e": "Systemic features and loin tenderness mean the kidney is involved, which changes the antibiotic, the duration and the threshold for imaging.",
    "lv": 2
   },
   {
    "q": "Which common infection is the usual sepsis source in a frail older person with no cough?",
-   "a": "Urinary tract infection",
+   "a": "A urinary tract infection",
    "w": [
-    "Conjunctivitis",
-    "Sinusitis",
-    "Tonsillitis"
+    "Conjunctivitis of the eye",
+    "Sinusitis of the face",
+    "Tonsillitis of the throat"
    ],
-   "e": "Confusion and a fall may be the only signs. Asymptomatic bacteria in the urine of an older person is NOT sepsis and does not need antibiotics by itself.",
+   "e": "Urine and chest account for most. The reverse trap matters too: a positive dipstick in a confused older person does not prove the source.",
    "d": "2026-01-01",
    "src": "Sepsis Quiz",
    "href": "/sepsis-quiz/"
