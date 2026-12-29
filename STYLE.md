@@ -805,3 +805,59 @@ the right fix; everywhere else, trim the answer.
 questions reading "What's the diagnosis?" or "What's the sign?". Those have an `img` key: the
 picture is the question. Eighty-five of them were once deleted as duplicates. Check for `img`
 before touching anything that looks repeated.
+
+## Wikimedia images cannot be fetched from here (29 Dec 2026, tested)
+
+Opacitis and Glimpsis both need freshly licensed images. Right now they cannot get them
+from this workspace, and the split is worth knowing exactly:
+
+- The Commons **API** works. `_scripts/glim_find.py` verifies filenames, authors and
+  licences fine, and now takes `--game opacitis` as well as searching a category:
+  `python3 _scripts/glim_find.py --game opacitis "Category:Radiologic signs"`.
+- The **image bytes** do not. `upload.wikimedia.org` answers 400 "use thumbnail sizes
+  listed on..." for every width tried, and `Special:FilePath` answers 429 repeatedly.
+
+So a file can be verified and still not downloaded, and nothing can be looked at before it
+ships. Writing an image puzzle means asserting what the picture shows, so these two games
+cannot be extended from here on trust. Both run dry on 31 January.
+
+Three ways out, all needing the owner: download a batch of Commons files and attach them;
+stop the two games cleanly at the end of January as the Labs games were stopped; or accept
+a pause until the download route works again.
+
+Note also that **free-text Commons search is unreliable** from a shared cloud IP - it
+answers HTTP 200 with `cirrussearch-too-busy-error` and no results, which reads exactly
+like "no acceptable images found". `glim_find.py` used to swallow that silently; it now
+raises. Prefer `Category:Name` lookups, which keep working.
+
+### The hotlink path is a trap
+
+`opacitis.js` and `glimpsis.js` can serve an image straight from Commons when a puzzle has
+`img.file` and no `img.url`, via `Special:FilePath/...?width=1000` (2000 in the lightbox).
+Nothing uses it: all 153 Opacitis images and all 99 Glimpsis images are self-hosted. Leave
+it that way. Wikimedia no longer serves arbitrary thumbnail widths, and 1000 and 2000 are
+not on its list, so a hotlinked puzzle would probably show a broken image.
+
+## Never satisfy a ratchet by editing derived files (29 Dec 2026, learned the hard way)
+
+The giveaway ratchet read 0 all month. Rebuilding the quiz banks took it to 251 in one
+command. The November fixing pass had cleaned `data/quizbank/*.json`, which is **generated**
+from the daily puzzles, and left the puzzles themselves alone. Nothing had rebuilt since, so
+the ratchet looked clean while the fault sat in the source.
+
+Fix the source, or filter at the point of generation. `quiz_banks.py` now drops any harvested
+question whose answer is far longer than every distractor, so it cannot drift out of step
+again. Before trusting any recorded baseline, rebuild what feeds it and look again.
+
+`bank_guard.py` **writes** the baseline, it does not check it. Running it does not tell you
+whether anything was lost; it records whatever is there now. `site_check.py` is the check.
+
+## Triviosis: Wednesday and Thursday read out of order (29 Dec 2026, for the owner)
+
+Since the 25 Dec weekend rule, every week has shipped as: Mon Easy, Tue Easy, **Wed Hard,
+Thu Medium**, Fri Hard, Sat and Sun Mixed. Difficulty climbs, then drops, then climbs again.
+`triviosis/check.py` encodes what is shipped rather than quietly rewriting played days.
+Worth a decision: swap Wednesday and Thursday from some future date, or leave it.
+
+Normie has its own pattern (Wed and Thu both Medium) and is frozen, so the checker records
+the two separately rather than aligning them.
