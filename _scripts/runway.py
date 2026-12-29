@@ -6,7 +6,7 @@ dated puzzles from today onwards so the thin ones are obvious before they run dr
 Usage: python3 _scripts/runway.py [--json]
 site_check calls it as a library (shortest()) so a game about to run out fails the check.
 """
-import io, json, glob, os, sys, datetime
+import io, json, glob, os, sys, datetime, signal
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -45,7 +45,9 @@ POOLED = ["bunkemia", "nomulous", "triagic", "stackulus", "labelosis", "mergeon"
 
 # Archived: pages and past puzzles stay, nothing new is written, and STYLE.md says never to flag
 # their runway. Listed so a later reader can see they were considered and left out on purpose.
-ARCHIVED = ["dactylosis", "cryptoplexy", "grandrounds", "dxtective-gauntlet", "lunicorn", "fridaemia"]
+# Cryptoplexy came OFF this list on 29 Dec 2026: it is on the main grid and in the daily run, so its
+# runway counts. Check a game against MW_GAMES in games.js before adding it here.
+ARCHIVED = ["dactylosis", "grandrounds", "dxtective-gauntlet", "lunicorn", "fridaemia"]
 
 
 def _dates_from(obj):
@@ -94,6 +96,11 @@ def shortest(today=None):
 
 
 if __name__ == "__main__":
+    # piping into head closes the pipe early; that is not an error worth a traceback
+    try:
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
+    except (AttributeError, ValueError):
+        pass
     today = datetime.date.today().isoformat()
     rows = runway(today)
     if "--json" in sys.argv:

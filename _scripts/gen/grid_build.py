@@ -11,6 +11,14 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from grid_fill import bank, slots, cells, PAT5, PAT7, ROOT
 
 B, USED = bank()
+# 29 Dec 2026: the bank only grows as fast as the months do, and it held just 22 seven-letter
+# words, which is what the Sunday 7x7 grids need. grid_extra.py widens it permanently.
+try:
+    from grid_extra import EXTRA
+    for _w, _c in EXTRA.items():
+        B.setdefault(_w, []).append(_c)
+except ImportError:
+    pass
 bylen = collections.defaultdict(list)
 for w in B: bylen[len(w)].append(w)
 MED = ("vein","bone","blood","heart","lung","nerve","drug","medic","patient","artery","muscle","skin",

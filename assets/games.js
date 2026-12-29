@@ -417,7 +417,11 @@ window.MW_XGAMES = [
   // website i.e. the web link still works." Archiving does exactly that: the page plays,
   // the link works, and it drops out of the grid, the run and the Keep playing strip.
   var ARCH = { grandrounds: 1, lunicorn: 1 } // 22 Dec 2026 (owner): Cryptoplexy revived, weekly, in the crossword run;
-  window.MW_ARCHIVED = { lunicorn: 1, cryptogenic: 1, "dxtective-gauntlet": 1, fridaemia: 1, dactylosis: 1 }; // 27 Dec 2026 (owner): Sudokrine, Sensitosis, Triagic and Nomulous back in the daily run
+  window.MW_ARCHIVED = { lunicorn: 1, "dxtective-gauntlet": 1, fridaemia: 1, dactylosis: 1 };
+  // 29 Dec 2026 (owner): "unarchive whatever is listed on main page included in daily puzzles".
+  // Cryptoplexy (cryptogenic) came off this list. It was revived on 22 Dec and put back in the daily
+  // run on 28 Dec, so it has been on the main grid and in MW_ORDER ever since, while three places still
+  // called it archived: this list, STYLE.md, and the runway check that was therefore told to ignore it. // 27 Dec 2026 (owner): Sudokrine, Sensitosis, Triagic and Nomulous back in the daily run
   MW_GAMES.filter(function (g) { return ARCH[g.id]; }).forEach(function (g) { g.archived = true; MW_XGAMES.push(g); });
   window.MW_GAMES = MW_GAMES.filter(function (g) { return !ARCH[g.id]; });
   MW_XGAMES.forEach(function (g) { if (MW_ARCHIVED[g.id]) g.archived = true; });
