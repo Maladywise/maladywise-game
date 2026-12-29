@@ -103,21 +103,21 @@
    "w": [
     "Visceral leishmaniasis",
     "Lymphatic filariasis",
-    "Scrub typhus"
+    "Scrub typhus infection"
    ],
-   "e": "Described by Thomas Winterbottom in 1803 in Sierra Leone. Slave traders used it to spot sick captives.",
+   "e": "Posterior cervical lymphadenopathy in Trypanosoma brucei gambiense infection. A useful field sign where laboratory confirmation is hard to get.",
    "d": "2027-01-14",
    "src": "Triviosis #89"
   },
   {
    "q": "Why can a central line placed in the neck cause a pneumothorax?",
-   "a": "The lung’s top sits just behind the vein",
+   "a": "The lung apex sits behind it",
    "w": [
     "The needle pops the heart",
-    "Air in the drip",
-    "The patient coughs"
+    "Air gets into the drip",
+    "Because the patient coughs"
    ],
-   "e": "Ultrasound guidance makes this rarer.",
+   "e": "The apex rises above the first rib, just deep to the subclavian and low internal jugular approaches. Ultrasound guidance has cut the rate substantially.",
    "d": "2027-01-27",
    "src": "Triviosis #102"
   },

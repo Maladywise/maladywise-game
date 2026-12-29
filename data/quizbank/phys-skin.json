@@ -63,13 +63,13 @@
   },
   {
    "q": "A giraffe’s blood pressure is roughly double ours, yet its lower legs don’t swell up. What helps?",
-   "a": "Tight, thick skin acting like a compression stocking",
+   "a": "Skin like a compression stocking",
    "w": [
-    "A small pump in each knee",
-    "Very thin, watery blood",
-    "Kidneys that switch off when standing"
+    "A small pump inside each knee",
+    "Very thin and watery blood",
+    "Kidneys that switch off standing"
    ],
-   "e": "Researchers compared it to a pilot’s anti-gravity suit. Support stockings, savanna edition.",
+   "e": "Tight fascia and thick skin resist the hydrostatic pressure in the lower legs. The same principle is behind the pressure suits pilots wear.",
    "d": "2026-12-04",
    "src": "Triviosis #48"
   },
@@ -113,11 +113,11 @@
    "q": "Hair and nails keep growing after death?",
    "a": "Myth: the skin shrinks back",
    "w": [
-    "Fact",
-    "Only hair",
-    "Only nails"
+    "Fact, they keep growing",
+    "Only the hair does this",
+    "Only the nails do this"
    ],
-   "e": "Drying skin retracts, making them look longer.",
+   "e": "Dehydration retracts the skin around the follicles and nail beds, exposing more of what was already there. Nothing grows after circulation stops.",
    "d": "2027-01-15",
    "src": "Triviosis #90"
   },

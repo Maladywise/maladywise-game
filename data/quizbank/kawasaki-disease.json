@@ -223,13 +223,13 @@
   },
   {
    "q": "What is the classic eye finding in Kawasaki disease?",
-   "a": "Bilateral conjunctival injection without discharge",
+   "a": "Red eyes, no discharge",
    "w": [
     "Purulent conjunctivitis",
     "Subconjunctival haemorrhage",
-    "Corneal ulceration"
+    "Ulceration of the cornea"
    ],
-   "e": "Non-exudative, which helps distinguish it from infective conjunctivitis.",
+   "e": "Non-exudative and sparing the limbus. The absence of discharge is what separates it from infective conjunctivitis.",
    "lv": 2
   }
  ]

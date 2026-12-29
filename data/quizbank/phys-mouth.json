@@ -63,13 +63,13 @@
   },
   {
    "q": "Rabies was long called ‘hydrophobia’ because?",
-   "a": "Swallowing triggers painful throat spasms, so patients dread drinking",
+   "a": "Swallowing causes painful spasms",
    "w": [
-    "Patients sweat out their body water so fast",
-    "The virus survives only in fresh running water",
-    "Infected animals keep well away from rivers"
+    "Patients sweat out their water so fast",
+    "The virus survives only in running water",
+    "Infected animals keep away from rivers"
    ],
-   "e": "It isn’t a fear of water itself but of the agony of swallowing, even when desperately thirsty. Early doctors used the word as a synonym for rabies.",
+   "e": "Pharyngeal spasm on attempting to drink, severe enough that the sight of water provokes terror. It is one of the most distinctive signs in medicine.",
    "d": "2026-12-09",
    "src": "Triviosis #53"
   },

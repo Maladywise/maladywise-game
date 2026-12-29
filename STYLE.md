@@ -757,10 +757,20 @@ After a fixing run: `python3 _scripts/giveaway_guard.py --record`.
 It covers the quiz banks and GP School (cases, huddle and billing all use
 `{"options": [...], "answer": <index>}`).
 
+**Done: the count reached 0 on 29 Dec 2026.** All 1,113 were fixed — GP School's 292 (cases 170,
+billing 85, huddle 37) and 821 across 84 quiz banks. The baseline is now 0, so the ratchet has
+become a plain pass/fail: any new giveaway fails site_check. Write new questions to the rule from
+the start rather than relying on a later pass.
+
 **Fix them the way the rule intends: trim the ANSWER and move the detail into the explanation.**
 Padding the wrong options clears the check but leaves the question worse — three bloated
 distractors nobody reads. The explanation is where the detail belongs, and moving it there usually
 improves the explanation too.
+
+**Glossary banks are the one exception.** In `terms-prefixes`, `terms-suffixes` and
+`terms-roots` the answer is a one- or two-word gloss with no detail to move, so the distractors
+are brought up to match its length instead. That is the only place padding the wrong options is
+the right fix; everywhere else, trim the answer.
 
 **Not every repeated stem is a duplicate.** Banks like x-ray, ct, eczema and anaemia carry many
 questions reading "What's the diagnosis?" or "What's the sign?". Those have an `img` key: the

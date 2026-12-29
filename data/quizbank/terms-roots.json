@@ -115,11 +115,11 @@
    "q": "Iatrogenic means harm caused by…",
    "a": "The doctor or the treatment",
    "w": [
-    "The patient",
-    "An unknown cause",
-    "An infection"
+    "The patient themselves",
+    "An unknown or unclear cause",
+    "An infection of some kind"
    ],
-   "e": "From iatros, healer. Idiopathic, by contrast, means arising from an unknown cause.",
+   "e": "From the Greek iatros, healer. It covers side effects, complications and errors alike, and naming it honestly is part of handling it well.",
    "lv": 4
   },
   {

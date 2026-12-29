@@ -146,13 +146,13 @@
   },
   {
    "q": "Why is a trailing zero such as \"5.0 mg\" never written on a chart?",
-   "a": "A missed decimal point reads as 50 mg",
+   "a": "A missed point reads as 50 mg",
    "w": [
-    "It is harder to read",
-    "It wastes ink",
-    "It is not standard English"
+    "It is a good deal harder to read",
+    "It wastes ink on the chart",
+    "It is not standard written English"
    ],
-   "e": "A tenfold overdose from one faint mark. The matching rule is to always write a leading zero: 0.5, never .5.",
+   "e": "A tenfold overdose from one faint mark. The matching rule is to always write a leading zero: 0.5 mg, never .5 mg.",
    "lv": 4
   },
   {

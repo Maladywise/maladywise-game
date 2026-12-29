@@ -89,11 +89,11 @@
    "q": "Which senses are usually spared in MND?",
    "a": "Sensation and eye movements",
    "w": [
-    "Hearing only",
-    "None",
-    "Smell only"
+    "The hearing, and nothing else",
+    "Nothing at all is spared",
+    "The sense of smell only"
    ],
-   "e": "Eye-tracking can let people communicate late in the illness.",
+   "e": "Sensory nerves and the oculomotor nuclei are typically spared, which is what makes eye-tracking communication possible in advanced disease.",
    "d": "2027-01-08",
    "src": "Triviosis #83"
   },

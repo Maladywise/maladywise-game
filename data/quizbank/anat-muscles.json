@@ -123,13 +123,13 @@
   },
   {
    "q": "Penguin Awareness Day: emperor penguins dive for over 20 minutes partly by?",
-   "a": "Storing oxygen in muscle myoglobin and slowing the heart",
+   "a": "Myoglobin, and a slow heart",
    "w": [
-    "Absorbing oxygen through the skin while submerged",
-    "Trapping air bubbles between their feathers",
-    "Using gill-like structures behind the throat"
+    "Absorbing oxygen through the skin",
+    "Trapping bubbles in their feathers",
+    "Using gill-like structures in the throat"
    ],
-   "e": "Their heart rate can drop to a few beats a minute.",
+   "e": "Myoglobin concentrations several times ours, plus bradycardia and peripheral vasoconstriction. The record dive is over 27 minutes.",
    "d": "2027-01-20",
    "src": "Triviosis #95"
   },
@@ -147,13 +147,13 @@
   },
   {
    "q": "Why might an ICU patient on long-term sedation get ‘ICU-acquired weakness’?",
-   "a": "Nerve and muscle damage from critical illness and immobility",
+   "a": "Nerve and muscle damage",
    "w": [
     "Too much protein in the feeding regimen",
-    "Low oxygen levels in the ICU air supply",
-    "Physiotherapy started too early and too hard"
+    "Low oxygen in the ICU air supply",
+    "Physiotherapy started too early and hard"
    ],
-   "e": "Early mobilisation helps prevent it.",
+   "e": "Critical illness polyneuropathy and myopathy. Early mobilisation and minimising sedation reduce it, which is the opposite of what the wrong answers suggest.",
    "d": "2027-01-20",
    "src": "Triviosis #95"
   },
