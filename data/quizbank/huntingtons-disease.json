@@ -36,13 +36,13 @@
   },
   {
    "q": "Weight loss in Huntington disease occurs despite…",
-   "a": "A normal or increased appetite",
+   "a": "A normal or raised appetite",
    "w": [
-    "Severe nausea",
-    "Deliberate dieting",
-    "Swallowing being normal"
+    "Having severe and constant nausea",
+    "Deliberately dieting to lose weight",
+    "Swallowing being entirely normal"
    ],
-   "e": "The constant movement raises energy use enormously. High-calorie diets are a genuine part of management.",
+   "e": "Energy expenditure from constant involuntary movement outpaces intake. High-calorie supplements and early dietetic input matter more than they first appear to.",
    "lv": 2
   },
   {
@@ -58,24 +58,24 @@
   },
   {
    "q": "Why is counselling required before predictive testing?",
-   "a": "The result cannot be undone and affects relatives too",
+   "a": "It cannot be undone",
    "w": [
-    "The test is painful",
-    "The result is often wrong",
+    "Because the test is painful",
+    "Because the result is often wrong",
     "It is legally required worldwide"
    ],
-   "e": "Protocols exist because of the risk to mental health and the implications for siblings and children. Most at-risk people choose not to test.",
+   "e": "A positive result reveals a sibling's or parent's status too, and carries implications for insurance and family planning. Around 10 to 20% of those at risk choose to test.",
    "lv": 3
   },
   {
    "q": "Juvenile Huntington disease differs from the adult form in that it more often causes…",
-   "a": "Rigidity and seizures rather than chorea",
+   "a": "Rigidity and seizures",
    "w": [
-    "More chorea",
-    "No symptoms",
-    "Only mood change"
+    "A great deal more chorea",
+    "No symptoms at all",
+    "Only a change in mood"
    ],
-   "e": "The Westphal variant. It usually comes from a very large repeat expansion inherited from the father.",
+   "e": "The Westphal variant, usually from paternal transmission with large repeat expansions. It progresses faster than the adult form.",
    "lv": 3
   },
   {
@@ -124,13 +124,13 @@
   },
   {
    "q": "Why does weight loss occur despite a normal or increased appetite?",
-   "a": "Increased energy expenditure from constant movement",
+   "a": "Energy spent on movement",
    "w": [
-    "Malabsorption",
-    "Loss of appetite",
-    "Liver failure"
+    "Malabsorption of nutrients",
+    "A marked loss of appetite",
+    "A failure of the liver"
    ],
-   "e": "People may need a markedly higher calorie intake, and weight maintenance is part of management.",
+   "e": "Chorea burns calories continuously, and swallowing difficulty compounds it later. Weight loss predicts faster progression, so it is worth treating actively.",
    "lv": 3
   },
   {
@@ -157,13 +157,13 @@
   },
   {
    "q": "How does juvenile Huntington's disease typically differ from the adult form?",
-   "a": "It more often causes rigidity and seizures rather than chorea",
+   "a": "Rigidity and seizures",
    "w": [
-    "It causes more chorea",
-    "It progresses more slowly",
-    "It spares cognition"
+    "It causes a great deal more chorea",
+    "It progresses a good deal more slowly",
+    "It spares cognition altogether"
    ],
-   "e": "The Westphal variant presents with rigidity, bradykinesia and seizures, and progresses faster.",
+   "e": "Anticipation through paternal transmission explains the larger expansions. Diagnosis is often delayed because nobody expects it in a child.",
    "lv": 4
   },
   {
@@ -212,13 +212,13 @@
   },
   {
    "q": "What does a CAG repeat count of 36 to 39 indicate?",
-   "a": "Reduced penetrance, so disease may or may not develop",
+   "a": "Reduced penetrance",
    "w": [
-    "Definitely unaffected",
+    "They are definitely unaffected",
     "Definitely affected in childhood",
-    "A laboratory error"
+    "It is a laboratory error"
    ],
-   "e": "Under 27 is normal, 27 to 35 intermediate, 36 to 39 reduced penetrance, 40 or more full penetrance.",
+   "e": "The intermediate range, where the person may never develop symptoms but can still pass on an expanded repeat. It is the hardest result to counsel.",
    "lv": 4
   },
   {
