@@ -41,11 +41,11 @@
    "q": "The vascular type of Ehlers-Danlos syndrome is the most serious because it can cause?",
    "a": "Artery or bowel rupture",
    "w": [
-    "Early cataracts",
-    "Kidney stones",
-    "Sudden deafness"
+    "Early cataracts in both eyes",
+    "Recurrent kidney stones",
+    "Sudden hearing loss"
    ],
-   "e": "It affects type III collagen (the COL3A1 gene). Easy bruising is common, and pregnancy carries a risk of uterine rupture, so specialist care matters.",
+   "e": "Vascular EDS affects type III collagen, so medium-sized arteries and the bowel can rupture spontaneously. It is the one subtype that shortens life, and needs specialist care.",
    "d": "2026-12-07",
    "src": "Triviosis #51"
   },
@@ -75,13 +75,13 @@
   },
   {
    "q": "Vitamin D mainly helps by…",
-   "a": "Increasing calcium absorption from the gut",
+   "a": "Increasing calcium absorption",
    "w": [
     "Building cartilage",
     "Lowering calcium",
     "Making bone cells divide"
    ],
-   "e": "Severe deficiency causes rickets in children and osteomalacia in adults.",
+   "e": "Without vitamin D, most dietary calcium passes straight through. It also has a smaller direct role on bone and muscle.",
    "d": "2026-01-01",
    "src": "Bone Physiology Quiz",
    "href": "/physiology-quiz/bone/"
@@ -112,13 +112,13 @@
   },
   {
    "q": "What is the main job of the large intestine?",
-   "a": "Absorbing water and forming stool",
+   "a": "Absorbing water",
    "w": [
     "Digesting protein",
     "Absorbing most nutrients",
     "Making bile"
    ],
-   "e": "Most digestion is finished before food arrives. The colon concentrates what is left.",
+   "e": "Around a litre and a half arrives each day and roughly 100 mL leaves. Nutrient absorption is the small bowel's job, almost entirely.",
    "lv": 1
   },
   {
@@ -167,13 +167,13 @@
   },
   {
    "q": "Peristalsis is?",
-   "a": "Waves of muscle contraction moving contents along",
+   "a": "Waves of muscle contraction",
    "w": [
     "Churning in the stomach only",
     "Absorption of water",
     "The urge to open the bowels"
    ],
-   "e": "A ring of contraction behind and relaxation ahead, pushing contents onward.",
+   "e": "Circular muscle contracts behind the bolus and relaxes ahead of it, so contents move in one direction whatever your posture. It works upside down.",
    "lv": 1
   },
   {
@@ -189,24 +189,24 @@
   },
   {
    "q": "The Bristol stool chart describes?",
-   "a": "The form of stool, from hard lumps to liquid",
+   "a": "The form of stool",
    "w": [
     "The colour of stool",
     "The smell of stool",
     "How often people go"
    ],
-   "e": "Types 1 to 7. Types 3 and 4 are the comfortable middle.",
+   "e": "Seven types, from hard separate lumps to entirely liquid. It gives patients and clinicians the same words, which is more useful than it sounds.",
    "lv": 1
   },
   {
    "q": "What is the normal range for how often people open their bowels?",
-   "a": "From three times a day to three times a week",
+   "a": "Three a day to three a week",
    "w": [
-    "Once a day exactly",
-    "At least twice a day",
+    "Once a day exactly, no more",
+    "At least twice a day, every day",
     "Only once every few days"
    ],
-   "e": "Wide and still normal. What matters more is a change from a person's own pattern.",
+   "e": "Anywhere in that range is normal if it is normal for that person. A change in habit matters far more than the frequency itself.",
    "lv": 1
   },
   {
@@ -244,24 +244,24 @@
   },
   {
    "q": "Lactose intolerance is caused by?",
-   "a": "Too little lactase enzyme in the small bowel",
+   "a": "Too little lactase enzyme",
    "w": [
     "An allergy to milk protein",
     "Bacteria in the stomach",
     "Gallbladder disease"
    ],
-   "e": "Undigested lactose is fermented by colonic bacteria, giving wind, bloating and loose stool.",
+   "e": "Lactase declines after weaning in most of the world's population. Undigested lactose is fermented by colonic bacteria, giving gas, bloating and loose stool. It is not a milk allergy.",
    "lv": 2
   },
   {
    "q": "Coeliac disease damages which part of the bowel?",
-   "a": "The lining of the small intestine",
+   "a": "The small bowel lining",
    "w": [
-    "The colon",
-    "The stomach",
-    "The rectum"
+    "The colon and rectum",
+    "The stomach lining",
+    "The rectum and anus"
    ],
-   "e": "Villous atrophy flattens the absorbing surface. Testing must happen while still eating gluten.",
+   "e": "Gluten triggers immune damage to the villi of the duodenum and jejunum, flattening the absorptive surface. Keep eating gluten until the tests are done, or they will be falsely negative.",
    "lv": 2
   },
   {
@@ -277,13 +277,13 @@
   },
   {
    "q": "The gastrocolic reflex explains why?",
-   "a": "Eating often prompts the urge to go",
+   "a": "Eating prompts the urge",
    "w": [
     "Stress causes constipation",
     "Fibre softens stool",
     "Bowels are quieter at night"
    ],
-   "e": "Food in the stomach stimulates colonic activity, which is why the urge often follows breakfast.",
+   "e": "Food in the stomach stimulates colonic activity, which is why the urge so often arrives after breakfast. It is normal physiology, and useful in managing constipation in children.",
    "lv": 2
   },
   {
@@ -299,13 +299,13 @@
   },
   {
    "q": "Steatorrhoea is?",
-   "a": "Pale, greasy, hard-to-flush stool from unabsorbed fat",
+   "a": "Pale, greasy, hard to flush",
    "w": [
     "Black tarry stool",
     "Blood mixed through stool",
     "Watery stool with mucus"
    ],
-   "e": "It points to fat malabsorption: pancreatic insufficiency, coeliac disease or bile problems.",
+   "e": "Unabsorbed fat, from pancreatic insufficiency, coeliac disease or bile not reaching the gut. Patients often describe it floating or leaving an oily film.",
    "lv": 2
   },
   {
@@ -332,24 +332,24 @@
   },
   {
    "q": "The ileocaecal valve exists mainly to?",
-   "a": "Stop colonic contents refluxing into the small bowel",
+   "a": "Stop colonic reflux",
    "w": [
     "Speed up digestion",
     "Absorb vitamin B12",
     "Store stool"
    ],
-   "e": "It also slows transit, giving the ileum time to finish absorbing.",
+   "e": "It keeps the heavily colonised colon out of the relatively sparse small bowel. Lose it and small intestinal bacterial overgrowth becomes much more likely.",
    "lv": 2
   },
   {
    "q": "Which blood supply problem causes pain out of proportion to examination findings?",
    "a": "Acute mesenteric ischaemia",
    "w": [
-    "Diverticulitis",
-    "Appendicitis",
-    "Constipation"
+    "Acute diverticulitis",
+    "Acute appendicitis",
+    "Simple constipation"
    ],
-   "e": "Severe pain with a soft abdomen early on. It is easy to miss and carries high mortality.",
+   "e": "A soft abdomen in someone in agony, classically in atrial fibrillation. The examination is reassuring and the diagnosis is not, which is exactly why it gets missed.",
    "lv": 2
   },
   {
@@ -365,13 +365,13 @@
   },
   {
    "q": "Why does the colon's ability to absorb water matter in cholera?",
-   "a": "The toxin drives secretion that overwhelms absorption",
+   "a": "Secretion overwhelms absorption",
    "w": [
     "The colon stops moving",
     "Water is absorbed too fast",
     "Bile is not released"
    ],
-   "e": "Litres an hour can be lost. Oral rehydration works because glucose-linked sodium uptake keeps working.",
+   "e": "Cholera toxin locks on chloride secretion, pouring fluid into the lumen far faster than the colon can take it back. The gut itself is undamaged, which is why rehydration works so well.",
    "lv": 3
   },
   {
@@ -380,64 +380,64 @@
    "w": [
     "Potassium only",
     "Bicarbonate only",
-    "Protein"
+    "Protein and amino acids"
    ],
-   "e": "Sodium-glucose cotransport is unaffected by the toxin. It is one of the great cheap interventions.",
+   "e": "Glucose and sodium are carried together by SGLT1, a pathway cholera toxin leaves intact. Water follows the sodium. It is a simple idea that has saved tens of millions of lives.",
    "lv": 3
   },
   {
    "q": "Bile acid diarrhoea typically follows?",
-   "a": "Ileal disease, resection or gallbladder removal",
+   "a": "Ileal disease or resection",
    "w": [
-    "Gastric surgery",
-    "Colon polyps",
-    "Pancreatitis"
+    "Previous gastric bypass surgery",
+    "Colon polyps removed",
+    "Acute pancreatitis"
    ],
-   "e": "Unabsorbed bile acids reach the colon and drive secretion. It responds to a bile acid sequestrant.",
+   "e": "Bile acids are reabsorbed in the terminal ileum. Lose that, or lose the gallbladder's storage, and they spill into the colon and drive secretion. It responds well to a bile acid binder.",
    "lv": 3
   },
   {
    "q": "Small intestinal bacterial overgrowth is more likely when?",
-   "a": "Motility is slowed or anatomy is altered",
+   "a": "Motility is slowed",
    "w": [
     "Fibre intake is high",
     "Stomach acid is high",
     "Transit is fast"
    ],
-   "e": "Stasis lets colonic-type bacteria colonise the small bowel. Diagnosis remains contested.",
+   "e": "Slow transit, blind loops, strictures or a lost ileocaecal valve all let colonic organisms colonise the small bowel. Acid and fast transit are protective, not causes.",
    "lv": 3
   },
   {
    "q": "In irritable bowel syndrome, which description is most accurate?",
-   "a": "A disorder of gut-brain interaction with real, measurable changes",
+   "a": "A gut-brain interaction disorder",
    "w": [
     "A psychological problem with no physical basis",
     "An autoimmune disease of the colon",
     "A condition caused only by poor diet"
    ],
-   "e": "Visceral hypersensitivity, altered motility and immune signalling are documented. It is a positive diagnosis, not a dustbin.",
+   "e": "There are measurable changes in motility, visceral sensitivity and the microbiome. It is not a psychological problem with no physical basis, and saying so to a patient is both wrong and unhelpful.",
    "lv": 3
   },
   {
    "q": "Which features alongside bowel symptoms should prompt further investigation?",
-   "a": "Weight loss, bleeding, anaemia or a new change over 50",
+   "a": "Weight loss, bleeding or anaemia",
    "w": [
     "Bloating after meals",
     "Wind in the evenings",
     "Symptoms worse with stress"
    ],
-   "e": "These are the ones that shift the odds towards something structural.",
+   "e": "Along with a new change in habit over 50, a family history, or a mass. Bloating and stress-related symptoms are not red flags on their own.",
    "lv": 3
   },
   {
    "q": "Faecal calprotectin is used to?",
-   "a": "Distinguish inflammatory bowel disease from functional symptoms",
+   "a": "Separate inflammation from function",
    "w": [
     "Diagnose coeliac disease",
     "Measure fat absorption",
     "Detect bowel cancer definitively"
    ],
-   "e": "A protein from neutrophils in the stool. Low makes inflammation unlikely; it is not a cancer test.",
+   "e": "It measures neutrophil protein in stool, so it is high in inflammatory bowel disease and normal in IBS. A useful way to avoid an unnecessary colonoscopy, not a cancer test.",
    "lv": 3
   },
   {
@@ -464,24 +464,24 @@
   },
   {
    "q": "Why does right-sided colon cancer often present late with anaemia rather than obstruction?",
-   "a": "The contents are liquid there and the lumen is wide",
+   "a": "Contents are liquid, lumen wide",
    "w": [
     "Right-sided tumours grow slower",
     "The right colon has no nerves",
     "Blood is absorbed on the right"
    ],
-   "e": "Left-sided tumours meet formed stool in a narrower tube, so they obstruct and change the stool's calibre sooner.",
+   "e": "Liquid stool passes a narrowing that would obstruct on the left, so the tumour bleeds slowly instead. Iron deficiency anaemia in an older adult means imaging the colon.",
    "lv": 3
   },
   {
    "q": "The enteric nervous system is sometimes called the second brain because it?",
-   "a": "Contains hundreds of millions of neurons and can act independently",
+   "a": "It can act independently",
    "w": [
     "Is connected directly to the cerebral cortex",
     "Produces thought",
     "Replaces vagal control entirely"
    ],
-   "e": "It runs reflexes without the brain, which is why bowel still works after spinal cord injury.",
+   "e": "Hundreds of millions of neurons in the gut wall, enough to run peristalsis and secretion with the vagus cut. It is not thinking, but it is not simply taking orders either.",
    "lv": 4
   },
   {
@@ -497,24 +497,24 @@
   },
   {
    "q": "Faecal microbiota transplant has its strongest evidence in?",
-   "a": "Recurrent Clostridioides difficile infection",
+   "a": "Recurrent C. difficile",
    "w": [
     "Irritable bowel syndrome",
-    "Obesity",
+    "Obesity and weight gain",
     "Crohn's disease"
    ],
-   "e": "Cure rates well above antibiotics for recurrent cases. Evidence elsewhere is far weaker, despite the marketing.",
+   "e": "Cure rates well above repeat antibiotics in recurrent disease. Evidence in IBS, obesity and inflammatory bowel disease is far weaker, despite the enthusiasm.",
    "lv": 4
   },
   {
    "q": "Why can a long-standing bowel obstruction cause hypovolaemia without visible fluid loss?",
-   "a": "Fluid is sequestered into the bowel lumen and wall",
+   "a": "Fluid sequestered into the bowel",
    "w": [
     "The kidneys stop working first",
     "Blood is lost into the stool",
     "Water evaporates from the abdomen"
    ],
-   "e": "Third-space losses can be litres. The patient looks dry with no history of vomiting or diarrhoea.",
+   "e": "Litres can be lost into the lumen and oedematous wall without a drop leaving the body. The patient looks dry with no history of vomiting or diarrhoea to explain it.",
    "lv": 4
   },
   {
@@ -530,13 +530,13 @@
   },
   {
    "q": "Ogilvie's syndrome is?",
-   "a": "Acute colonic pseudo-obstruction with no mechanical blockage",
+   "a": "Colonic pseudo-obstruction",
    "w": [
     "A volvulus of the sigmoid",
     "A hernia obstructing the bowel",
     "Obstruction from a tumour"
    ],
-   "e": "Massive dilatation without a lesion, often in unwell inpatients. Neostigmine can decompress it.",
+   "e": "A hugely dilated colon with no mechanical cause, typically in an unwell inpatient. Treat the precipitant; the caecal diameter decides how urgently it needs decompressing.",
    "lv": 4
   }
  ]

@@ -64,13 +64,13 @@
   },
   {
    "q": "In adults, where is most blood made?",
-   "a": "Red marrow in the pelvis, spine, sternum and ribs",
+   "a": "Red marrow in the axial skeleton",
    "w": [
     "Yellow marrow in the long bones",
     "The liver",
     "The spleen"
    ],
-   "e": "In adults, red marrow is mostly in flat bones and vertebrae. The liver and spleen make blood before birth.",
+   "e": "Pelvis, vertebrae, sternum and ribs. The long bones convert to fatty yellow marrow through childhood, which is why the iliac crest is used for biopsy.",
    "d": "2026-01-01",
    "src": "Bones Quiz: The Human Skeleton",
    "href": "/anatomy-quiz/bones/"
@@ -193,13 +193,13 @@
   },
   {
    "q": "What runs through the vertebral canal?",
-   "a": "The spinal cord and then nerve roots",
+   "a": "The cord, then nerve roots",
    "w": [
-    "The aorta",
-    "The oesophagus",
+    "The descending aorta",
+    "The oesophagus behind it",
     "The thoracic duct"
    ],
-   "e": "The cord ends around L1-L2 in adults; below that it is the cauda equina.",
+   "e": "The cord ends around L1 or L2 in adults; below that the canal holds the cauda equina. That is why a lumbar puncture below L3 is safe.",
    "lv": 1
   },
   {
@@ -226,24 +226,24 @@
   },
   {
    "q": "Most low back pain is best described as?",
-   "a": "Non-specific, with no single identifiable structure to blame",
+   "a": "Non-specific, no single cause",
    "w": [
     "Always a slipped disc",
     "Always from arthritis",
     "Usually from a serious disease"
    ],
-   "e": "Around nine in ten. Reassurance, movement and time do most of the work.",
+   "e": "In most cases no single structure can be blamed, which is not the same as nothing being wrong. Imaging rarely helps and often finds age-related changes that worry people.",
    "lv": 1
   },
   {
    "q": "A 'slipped disc' actually involves?",
-   "a": "The soft centre bulging through the outer ring",
+   "a": "The centre bulging outward",
    "w": [
     "The whole disc moving sideways",
     "A vertebra sliding forward",
     "The disc dissolving"
    ],
-   "e": "Nothing slips. Herniation of the nucleus pulposus through the annulus fibrosus.",
+   "e": "The nucleus pulposus pushes through a tear in the annulus fibrosus. Nothing slips, and most resolve without surgery.",
    "lv": 2
   },
   {
@@ -259,57 +259,57 @@
   },
   {
    "q": "Sciatica means?",
-   "a": "Pain radiating down the leg along the sciatic nerve distribution",
+   "a": "Pain down the sciatic distribution",
    "w": [
     "Any low back pain",
     "Pain across both hips",
     "Pain in the buttock only"
    ],
-   "e": "A symptom, not a diagnosis. Most settles without surgery.",
+   "e": "Radicular pain below the knee, often with numbness or weakness in a nerve root pattern. Back pain alone, or pain across both hips, is not sciatica.",
    "lv": 2
   },
   {
    "q": "Spondylolisthesis is?",
-   "a": "One vertebra slipping forward on the one below",
+   "a": "One vertebra slipping forward",
    "w": [
     "Fusion of two vertebrae",
     "A fractured spinous process",
     "Narrowing of the disc space"
    ],
-   "e": "Often at L5-S1. It may be congenital, degenerative or from a stress fracture.",
+   "e": "Most often L5 on S1. It may follow a stress fracture of the pars in adolescence, or degenerative change later.",
    "lv": 2
   },
   {
    "q": "Lumbar spinal stenosis classically causes?",
-   "a": "Leg pain on walking that eases on leaning forward",
+   "a": "Leg pain eased by leaning forward",
    "w": [
     "Pain worse when sitting",
     "Sudden severe back pain at rest",
     "Pain relieved by standing straight"
    ],
-   "e": "Neurogenic claudication. Flexion opens the canal, which is why a shopping trolley helps.",
+   "e": "Flexion opens the canal, so people walk better uphill or leaning on a trolley than they do standing straight. Sitting relieves it.",
    "lv": 2
   },
   {
    "q": "How does neurogenic claudication differ from vascular claudication?",
-   "a": "It eases with flexion, not just with stopping",
+   "a": "It eases with flexion",
    "w": [
     "It only affects one leg",
     "It improves with exercise",
     "Pulses are always absent"
    ],
-   "e": "Vascular claudication eases with rest in any position; neurogenic prefers bending forward.",
+   "e": "Vascular claudication eases simply with stopping; neurogenic claudication needs the spine flexed. Checking the pulses settles most of the remaining doubt.",
    "lv": 2
   },
   {
    "q": "Scoliosis is?",
-   "a": "A sideways curve with rotation of the spine",
+   "a": "A sideways curve with rotation",
    "w": [
     "An exaggerated forward hunch",
     "An exaggerated inward curve",
     "Fusion of the vertebrae"
    ],
-   "e": "Kyphosis is the forward hunch, lordosis the inward curve.",
+   "e": "The rotation is what produces the rib hump on forward bending, and is why scoliosis is more than a curve on a flat film.",
    "lv": 2
   },
   {
@@ -391,24 +391,24 @@
   },
   {
    "q": "Which red flag in back pain most strongly suggests cauda equina syndrome?",
-   "a": "New urinary retention or incontinence with saddle numbness",
+   "a": "Retention with saddle numbness",
    "w": [
     "Pain worse on bending",
     "Pain for more than six weeks",
     "Pain radiating to one knee"
    ],
-   "e": "It needs same-day imaging and surgical assessment. Delay costs bladder, bowel and sexual function.",
+   "e": "Painless retention with overflow is the classic finding, often with bilateral sciatica and loss of anal tone. It needs an MRI the same day, not a referral letter.",
    "lv": 3
   },
   {
    "q": "Back pain with fever and a history of intravenous drug use raises suspicion of?",
-   "a": "Spinal epidural abscess or discitis",
+   "a": "Epidural abscess or discitis",
    "w": [
     "Simple muscular strain",
     "Ankylosing spondylitis",
-    "Scoliosis"
+    "Idiopathic scoliosis"
    ],
-   "e": "Often with raised inflammatory markers. MRI, not reassurance.",
+   "e": "Fever and back pain in anyone injecting, immunosuppressed or recently bacteraemic. Delay costs cord function, and a normal X-ray proves nothing.",
    "lv": 3
   },
   {
@@ -424,24 +424,24 @@
   },
   {
    "q": "Which cancers most commonly spread to the spine?",
-   "a": "Breast, prostate, lung, kidney and thyroid",
+   "a": "Breast, prostate, lung, kidney",
    "w": [
-    "Skin and brain",
+    "Skin and brain tumours",
     "Pancreas and liver only",
     "Ovary and testis only"
    ],
-   "e": "The classic five. Prostate deposits are typically sclerotic.",
+   "e": "The classic five, with thyroid. Prostate deposits are typically sclerotic; most of the others are lytic.",
    "lv": 3
   },
   {
    "q": "Why can a thoracic disc or cord lesion cause upper motor neurone signs in the legs?",
-   "a": "The cord itself is compressed above the nerve roots",
+   "a": "The cord itself is compressed",
    "w": [
     "The roots are stretched",
     "The lumbar discs degenerate too",
     "Reflexes are always brisk in the legs"
    ],
-   "e": "Brisk reflexes, upgoing plantars and a sensory level point to cord, not root, and change the urgency.",
+   "e": "Above L1 the canal holds cord, not roots, so compression gives brisk reflexes, upgoing plantars and a sensory level. Below it, root signs are the rule.",
    "lv": 3
   },
   {
