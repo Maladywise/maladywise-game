@@ -36,13 +36,13 @@
   },
   {
    "q": "Which chest wall change is common in Marfan syndrome?",
-   "a": "A sunken or protruding breastbone",
+   "a": "A sunken or raised breastbone",
    "w": [
-    "A barrel chest",
-    "A flail segment",
-    "No chest changes"
+    "A rounded barrel chest",
+    "A flail chest segment",
+    "No chest changes at all"
    ],
-   "e": "Pectus excavatum or carinatum, from overgrowth of the ribs.",
+   "e": "Pectus excavatum or carinatum, from overgrowth of the ribs. Severe excavatum can restrict lung function and may need surgical correction.",
    "lv": 2
   },
   {
@@ -102,13 +102,13 @@
   },
   {
    "q": "Which feature points to Loeys-Dietz rather than Marfan syndrome?",
-   "a": "Widely spaced eyes and a split uvula",
+   "a": "Wide-set eyes, split uvula",
    "w": [
-    "Tall stature",
-    "Long fingers",
-    "Scoliosis"
+    "Being tall in stature",
+    "Having very long fingers",
+    "Curvature of the spine"
    ],
-   "e": "It matters because the aorta in Loeys-Dietz dissects at smaller diameters, so surgery is considered earlier.",
+   "e": "Loeys-Dietz carries a higher risk of dissection at smaller aortic diameters, so the distinction changes the threshold for surgery.",
    "lv": 4
   },
   {
@@ -157,24 +157,24 @@
   },
   {
    "q": "Which medicines are used to slow aortic enlargement?",
-   "a": "Beta blockers or angiotensin receptor blockers",
+   "a": "Beta blockers or ARBs",
    "w": [
-    "Statins",
+    "Statins for cholesterol",
     "Calcium channel blockers",
-    "Diuretics"
+    "Diuretics for fluid"
    ],
-   "e": "Losartan reached trials after preventing aneurysm in Marfan mice by blocking TGF-beta signalling.",
+   "e": "Both reduce the rate of aortic root dilation. Losartan was studied directly; the combination is used where one alone is insufficient.",
    "lv": 3
   },
   {
    "q": "What exercise is usually advised against in Marfan syndrome?",
-   "a": "Heavy isometric activity and contact sport",
+   "a": "Heavy straining and contact sport",
    "w": [
-    "Walking",
-    "Swimming",
+    "Going for a walk",
+    "Swimming at a steady pace",
     "Cycling on the flat"
    ],
-   "e": "Straining raises aortic wall stress. Moderate aerobic exercise is encouraged rather than avoided.",
+   "e": "Straining spikes aortic wall stress, and collision risks dissection. Moderate aerobic exercise is encouraged, not discouraged.",
    "lv": 3
   },
   {
@@ -190,13 +190,13 @@
   },
   {
    "q": "Why is pregnancy higher risk in Marfan syndrome?",
-   "a": "Haemodynamic changes increase the risk of aortic dissection",
+   "a": "Higher risk of dissection",
    "w": [
-    "Fertility is reduced",
+    "Because fertility is reduced",
     "The baby is always affected",
-    "Labour is prolonged"
+    "Because labour is prolonged"
    ],
-   "e": "Pre-pregnancy aortic assessment and counselling are essential, with specialist obstetric care.",
+   "e": "Blood volume and cardiac output rise substantially. Pre-pregnancy aortic assessment and counselling matter, and a root over 4 cm changes the advice.",
    "lv": 3
   },
   {
