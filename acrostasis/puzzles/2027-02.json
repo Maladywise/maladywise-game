@@ -1,0 +1,866 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 42,
+  "difficulty": "Easy",
+  "target": "KNEES",
+  "payoff": "Knee pain in a child can come from the hip: examine the joint above and the joint below, every time.",
+  "rows": [
+   {
+    "a": "KYPHOSIS",
+    "clue": "A forward curve of the upper spine"
+   },
+   {
+    "a": "NAUSEA",
+    "clue": "The feeling before vomiting"
+   },
+   {
+    "a": "ERYTHEMA",
+    "clue": "Redness of the skin"
+   },
+   {
+    "a": "EPIGLOTTIS",
+    "clue": "Flap that stops food entering the airway"
+   },
+   {
+    "a": "SHUNT",
+    "clue": "Tube that diverts fluid, often brain to abdomen"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "number": 43,
+  "difficulty": "Easy",
+  "target": "LIVER",
+  "payoff": "The liver can lose two-thirds of itself and grow back, but cirrhosis ends that and never reverses.",
+  "rows": [
+   {
+    "a": "LIGAMENT",
+    "clue": "It joins bone to bone"
+   },
+   {
+    "a": "INFECTION",
+    "clue": "The commonest trigger of the condition above"
+   },
+   {
+    "a": "VENESECTION",
+    "clue": "Removing blood as treatment, as in iron overload"
+   },
+   {
+    "a": "EMBRYO",
+    "clue": "The earliest stage after fertilisation"
+   },
+   {
+    "a": "RHINITIS",
+    "clue": "Inflamed, runny nasal lining"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "number": 44,
+  "difficulty": "Medium",
+  "target": "MOLES",
+  "payoff": "A mole that changes, itches or bleeds needs a proper look, not a photograph in six months.",
+  "rows": [
+   {
+    "a": "MUCUS",
+    "clue": "What the airway lining produces"
+   },
+   {
+    "a": "OXYTOCIN",
+    "clue": "Hormone that drives labour contractions"
+   },
+   {
+    "a": "LORDOSIS",
+    "clue": "An inward curve of the lower spine"
+   },
+   {
+    "a": "EARDRUM",
+    "clue": "It separates outer from middle ear"
+   },
+   {
+    "a": "SCAPULA",
+    "clue": "The shoulder blade"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "number": 45,
+  "difficulty": "Medium",
+  "target": "NAILS",
+  "payoff": "Nails record the last few months: ridges, pitting and splinter marks all carry a history.",
+  "rows": [
+   {
+    "a": "NEPHRITIS",
+    "clue": "Inflammation of the kidney"
+   },
+   {
+    "a": "APPENDIX",
+    "clue": "Blind-ended tube off the caecum"
+   },
+   {
+    "a": "INHALER",
+    "clue": "Puffer for asthma"
+   },
+   {
+    "a": "LARYNX",
+    "clue": "The voice box"
+   },
+   {
+    "a": "SYNOVIAL",
+    "clue": "Type of joint with a lubricating membrane"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "number": 46,
+  "difficulty": "Hard",
+  "target": "ONSET",
+  "payoff": "The onset tells you most of the diagnosis. Sudden, gradual or stuttering are three different illnesses.",
+  "rows": [
+   {
+    "a": "ORTHOPNOEA",
+    "clue": "Breathless when lying flat"
+   },
+   {
+    "a": "NOCTURIA",
+    "clue": "Getting up at night to pass urine"
+   },
+   {
+    "a": "SUTURE",
+    "clue": "Stitch that closes a wound"
+   },
+   {
+    "a": "ENZYME",
+    "clue": "Protein that speeds a reaction up"
+   },
+   {
+    "a": "TRACTION",
+    "clue": "Steady pull used to align a bone"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "number": 47,
+  "difficulty": "Hard",
+  "target": "PALMS",
+  "payoff": "A rash on the palms and soles narrows the list sharply: syphilis, measles and Kawasaki disease all belong on it.",
+  "rows": [
+   {
+    "a": "PERINEUM",
+    "clue": "Between the genitals and the anus"
+   },
+   {
+    "a": "ARTERIOLE",
+    "clue": "The smallest artery"
+   },
+   {
+    "a": "LYMPHOEDEMA",
+    "clue": "Swelling from blocked lymph drainage"
+   },
+   {
+    "a": "MIGRAINE",
+    "clue": "Headache with light sensitivity and nausea"
+   },
+   {
+    "a": "SPLENIC",
+    "clue": "Of the organ behind the stomach"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "number": 48,
+  "difficulty": "Genius",
+  "target": "RASHES",
+  "payoff": "Press a glass against it. A rash that does not fade with pressure is meningococcal disease until proven otherwise.",
+  "rows": [
+   {
+    "a": "RECEPTOR",
+    "clue": "What a hormone or drug binds to"
+   },
+   {
+    "a": "ANTRUM",
+    "clue": "Cavity, as in the stomach or sinus"
+   },
+   {
+    "a": "SPUTUM",
+    "clue": "What a productive cough brings up"
+   },
+   {
+    "a": "HAEMOPTYSIS",
+    "clue": "Coughing up blood"
+   },
+   {
+    "a": "ETHANOL",
+    "clue": "The alcohol in drinks"
+   },
+   {
+    "a": "STERNUM",
+    "clue": "Breastbone"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "number": 49,
+  "difficulty": "Easy",
+  "target": "SALIVA",
+  "payoff": "Dry mouth is not trivial: it wrecks teeth, and the commonest cause sits in the medication list.",
+  "rows": [
+   {
+    "a": "SCALPEL",
+    "clue": "The surgeon's blade"
+   },
+   {
+    "a": "ALVEOLUS",
+    "clue": "Tiny air sac in the lung"
+   },
+   {
+    "a": "LUMBAR",
+    "clue": "Of the lower back"
+   },
+   {
+    "a": "INSOMNIA",
+    "clue": "Not being able to sleep"
+   },
+   {
+    "a": "VILLI",
+    "clue": "Finger-like folds that absorb in the small bowel"
+   },
+   {
+    "a": "ALLERGEN",
+    "clue": "What sets off the immune reaction"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "number": 50,
+  "difficulty": "Easy",
+  "target": "THIRST",
+  "payoff": "Thirst with passing a lot of urine is diabetes until a glucose says otherwise, in a child the same day.",
+  "rows": [
+   {
+    "a": "TRACHEAL",
+    "clue": "Of the windpipe"
+   },
+   {
+    "a": "HEPATIC",
+    "clue": "Of the liver"
+   },
+   {
+    "a": "INCUS",
+    "clue": "The anvil, middle of the three ear bones"
+   },
+   {
+    "a": "RETINA",
+    "clue": "Light-sensitive layer at the back of the eye"
+   },
+   {
+    "a": "SYNAPSE",
+    "clue": "The gap a nerve signal crosses"
+   },
+   {
+    "a": "THROMBUS",
+    "clue": "A clot formed where it sits"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "number": 51,
+  "difficulty": "Medium",
+  "target": "URINE",
+  "payoff": "Look at the urine before testing it. Colour, smell and froth each narrow the question.",
+  "rows": [
+   {
+    "a": "URINARY",
+    "clue": "Of the system that makes and stores urine"
+   },
+   {
+    "a": "RENAL",
+    "clue": "Of the kidney"
+   },
+   {
+    "a": "IRON",
+    "clue": "What haemoglobin is built around"
+   },
+   {
+    "a": "NEURALGIA",
+    "clue": "Pain along the course of a nerve"
+   },
+   {
+    "a": "ELECTROLYTE",
+    "clue": "Sodium, potassium and the rest"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "number": 52,
+  "difficulty": "Medium",
+  "target": "VISION",
+  "payoff": "Sudden painless loss of vision is an emergency. Sudden painful loss is a different emergency.",
+  "rows": [
+   {
+    "a": "VERTIGO",
+    "clue": "The illusion that the room is spinning"
+   },
+   {
+    "a": "INCONTINENCE",
+    "clue": "Loss of bladder or bowel control"
+   },
+   {
+    "a": "SEPTUM",
+    "clue": "The wall between two chambers or nostrils"
+   },
+   {
+    "a": "INCISOR",
+    "clue": "Front cutting tooth"
+   },
+   {
+    "a": "OSSICLE",
+    "clue": "One of the three tiny bones in the middle ear"
+   },
+   {
+    "a": "NOSTRIL",
+    "clue": "One of a pair, divided by the septum"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "number": 53,
+  "difficulty": "Hard",
+  "target": "WEIGHT",
+  "payoff": "Unintentional weight loss is a red flag at any age. Quantify it: a number beats an impression.",
+  "rows": [
+   {
+    "a": "WHEAL",
+    "clue": "The raised, itchy bump of an allergic skin reaction"
+   },
+   {
+    "a": "ENAMEL",
+    "clue": "Hardest substance in the body"
+   },
+   {
+    "a": "ISCHAEMIA",
+    "clue": "Tissue starved of its blood supply"
+   },
+   {
+    "a": "GALLSTONE",
+    "clue": "A stone formed in the gallbladder"
+   },
+   {
+    "a": "HEPARIN",
+    "clue": "Injected blood thinner"
+   },
+   {
+    "a": "THALAMUS",
+    "clue": "The brain's relay station"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "number": 54,
+  "difficulty": "Hard",
+  "target": "ANKLES",
+  "payoff": "Swollen ankles are not always the heart. Think veins, lymph, albumin, thyroid and the medication list.",
+  "rows": [
+   {
+    "a": "ALBUMIN",
+    "clue": "Main protein in blood plasma"
+   },
+   {
+    "a": "NYSTAGMUS",
+    "clue": "Involuntary flicking of the eyes"
+   },
+   {
+    "a": "KIDNEY",
+    "clue": "Bean-shaped filter, one of a pair"
+   },
+   {
+    "a": "LESION",
+    "clue": "Any abnormal area of tissue"
+   },
+   {
+    "a": "EPIDURAL",
+    "clue": "Injection around the spinal cord"
+   },
+   {
+    "a": "SPINE",
+    "clue": "The column of vertebrae"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "number": 55,
+  "difficulty": "Genius",
+  "target": "BREATH",
+  "payoff": "Breathlessness at rest in a young person is a pulmonary embolism until something else explains it.",
+  "rows": [
+   {
+    "a": "BILIRUBIN",
+    "clue": "Pigment that yellows the skin"
+   },
+   {
+    "a": "RALES",
+    "clue": "An older word for crackles in the lung"
+   },
+   {
+    "a": "ENDOSCOPY",
+    "clue": "Camera test for the upper gut"
+   },
+   {
+    "a": "ANKLE",
+    "clue": "Joint between leg and foot"
+   },
+   {
+    "a": "TENDON",
+    "clue": "It joins muscle to bone"
+   },
+   {
+    "a": "HAEMATOMA",
+    "clue": "A collection of clotted blood"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "number": 56,
+  "difficulty": "Easy",
+  "target": "CHILLS",
+  "payoff": "Shaking chills mean bacteraemia far more often than a simple viral illness.",
+  "rows": [
+   {
+    "a": "CARTILAGE",
+    "clue": "Smooth tissue capping a joint"
+   },
+   {
+    "a": "HERNIA",
+    "clue": "Something pushing through where it should not"
+   },
+   {
+    "a": "ICTERUS",
+    "clue": "Another word for jaundice"
+   },
+   {
+    "a": "LACTOSE",
+    "clue": "Milk sugar some adults cannot digest"
+   },
+   {
+    "a": "LESION",
+    "clue": "Any abnormal area of tissue"
+   },
+   {
+    "a": "SPIDER",
+    "clue": "___ naevus, a sign of liver disease"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "number": 57,
+  "difficulty": "Easy",
+  "target": "DIZZY",
+  "payoff": "Pin down what dizzy means. Spinning, faint, unsteady and foggy lead to four different work-ups.",
+  "rows": [
+   {
+    "a": "DYSPNOEA",
+    "clue": "Breathlessness, in one word"
+   },
+   {
+    "a": "ILEUM",
+    "clue": "Last part of the small bowel"
+   },
+   {
+    "a": "ZYGOTE",
+    "clue": "The cell made at fertilisation"
+   },
+   {
+    "a": "ZINC",
+    "clue": "A trace element needed for wound healing"
+   },
+   {
+    "a": "YAWS",
+    "clue": "A tropical skin infection caused by a treponeme"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "number": 58,
+  "difficulty": "Medium",
+  "target": "EYELID",
+  "payoff": "A drooping lid with a small pupil on the same side is Horner syndrome, and it needs a cause.",
+  "rows": [
+   {
+    "a": "ENDOCRINE",
+    "clue": "The system of hormone-producing glands"
+   },
+   {
+    "a": "YOLK",
+    "clue": "Nutrient store of an egg"
+   },
+   {
+    "a": "ELECTRODE",
+    "clue": "What the EEG sticks to the scalp"
+   },
+   {
+    "a": "LACTOSE",
+    "clue": "Milk sugar some adults cannot digest"
+   },
+   {
+    "a": "IODINE",
+    "clue": "The element the thyroid concentrates"
+   },
+   {
+    "a": "DOPAMINE",
+    "clue": "Transmitter short in Parkinson's"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "number": 59,
+  "difficulty": "Medium",
+  "target": "FINGERS",
+  "payoff": "Cold white fingers that go blue then red is Raynaud phenomenon, and in a new older patient it needs investigating.",
+  "rows": [
+   {
+    "a": "FUNDUS",
+    "clue": "Top of the stomach, or back of the eye"
+   },
+   {
+    "a": "ITCH",
+    "clue": "What bile salts in the skin cause"
+   },
+   {
+    "a": "NEURON",
+    "clue": "The cell that carries the impulse"
+   },
+   {
+    "a": "GLAUCOMA",
+    "clue": "Raised pressure damaging the optic nerve"
+   },
+   {
+    "a": "EPISTAXIS",
+    "clue": "A nosebleed, properly named"
+   },
+   {
+    "a": "RECTAL",
+    "clue": "Of the last stretch of the bowel"
+   },
+   {
+    "a": "SPLEEN",
+    "clue": "Organ behind the stomach, often ruptured in blunt trauma"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "number": 60,
+  "difficulty": "Hard",
+  "target": "GUMS",
+  "payoff": "Bleeding gums with easy bruising is a blood count, not a dental referral.",
+  "rows": [
+   {
+    "a": "GOITRE",
+    "clue": "Visible swelling of the thyroid"
+   },
+   {
+    "a": "URETHRA",
+    "clue": "It carries urine out of the body"
+   },
+   {
+    "a": "MYELIN",
+    "clue": "Insulating sheath around a nerve fibre"
+   },
+   {
+    "a": "SUTURE",
+    "clue": "Stitch that closes a wound"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "number": 61,
+  "difficulty": "Hard",
+  "target": "HICCUP",
+  "payoff": "Hiccups lasting more than two days deserve a look for a cause below the diaphragm.",
+  "rows": [
+   {
+    "a": "HERNIA",
+    "clue": "Something pushing through where it should not"
+   },
+   {
+    "a": "INR",
+    "clue": "Clotting ratio the liver controls"
+   },
+   {
+    "a": "CYANOSIS",
+    "clue": "The blue tinge of poor oxygenation"
+   },
+   {
+    "a": "CHOLESTASIS",
+    "clue": "Bile flow slowing or stopping"
+   },
+   {
+    "a": "UVULA",
+    "clue": "The small tag hanging at the back of the throat"
+   },
+   {
+    "a": "PLEURA",
+    "clue": "Membrane lining the lung"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "number": 62,
+  "difficulty": "Genius",
+  "target": "ITCHING",
+  "payoff": "Itching with no rash at all points away from the skin: liver, kidney, thyroid or lymphoma.",
+  "rows": [
+   {
+    "a": "INSULIN",
+    "clue": "Pancreatic hormone that lowers blood sugar"
+   },
+   {
+    "a": "THYROID",
+    "clue": "Butterfly-shaped gland in the neck"
+   },
+   {
+    "a": "CLUBBING",
+    "clue": "Swollen fingertips with loss of the nail angle"
+   },
+   {
+    "a": "HEPARIN",
+    "clue": "Injected blood thinner"
+   },
+   {
+    "a": "INCUBATE",
+    "clue": "To keep warm while something develops"
+   },
+   {
+    "a": "NEBULISER",
+    "clue": "Machine that turns medicine into mist"
+   },
+   {
+    "a": "GLUCOSE",
+    "clue": "The sugar measured in a finger-prick test"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "number": 63,
+  "difficulty": "Easy",
+  "target": "JAW",
+  "payoff": "Jaw pain on exertion that settles with rest is angina until the heart is cleared.",
+  "rows": [
+   {
+    "a": "JUGULAR",
+    "clue": "The neck vein whose pressure is read at the bedside"
+   },
+   {
+    "a": "ABSCESS",
+    "clue": "A walled-off collection of pus"
+   },
+   {
+    "a": "WARFARIN",
+    "clue": "Rat poison turned blood thinner"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "number": 64,
+  "difficulty": "Easy",
+  "target": "KIDNEYS",
+  "payoff": "The kidneys fail quietly. By the time anything is felt, most of the function has gone.",
+  "rows": [
+   {
+    "a": "KERNICTERUS",
+    "clue": "Brain damage from very high newborn bilirubin"
+   },
+   {
+    "a": "INR",
+    "clue": "Clotting ratio the liver controls"
+   },
+   {
+    "a": "DYSPHAGIA",
+    "clue": "Difficulty swallowing"
+   },
+   {
+    "a": "NITRATE",
+    "clue": "Spray under the tongue for chest pain"
+   },
+   {
+    "a": "ENDOSCOPE",
+    "clue": "Camera on a tube, passed inside"
+   },
+   {
+    "a": "YAWN",
+    "clue": "Deep involuntary breath, famously catching"
+   },
+   {
+    "a": "SPINE",
+    "clue": "The column of vertebrae"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "number": 65,
+  "difficulty": "Medium",
+  "target": "LUMPS",
+  "payoff": "A hard, fixed, painless lump is the one to worry about. Painful and mobile is usually kinder news.",
+  "rows": [
+   {
+    "a": "LORDOSIS",
+    "clue": "An inward curve of the lower spine"
+   },
+   {
+    "a": "URINE",
+    "clue": "What the kidneys make"
+   },
+   {
+    "a": "MYDRIASIS",
+    "clue": "An abnormally wide pupil"
+   },
+   {
+    "a": "PLASMA",
+    "clue": "The liquid part of blood"
+   },
+   {
+    "a": "SCALPEL",
+    "clue": "The surgeon's blade"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "number": 66,
+  "difficulty": "Medium",
+  "target": "MOUTH",
+  "payoff": "An ulcer in the mouth that has not healed in three weeks needs a specialist, not another gel.",
+  "rows": [
+   {
+    "a": "MELANIN",
+    "clue": "Pigment that darkens skin"
+   },
+   {
+    "a": "OEDEMA",
+    "clue": "Swelling from fluid in the tissues"
+   },
+   {
+    "a": "URETER",
+    "clue": "Tube from kidney to bladder"
+   },
+   {
+    "a": "TACHYCARDIA",
+    "clue": "A heart rate over a hundred"
+   },
+   {
+    "a": "HAEMATOMA",
+    "clue": "A collection of clotted blood"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "number": 67,
+  "difficulty": "Hard",
+  "target": "NECK",
+  "payoff": "A neck lump in an adult over forty is cancer until proven otherwise, however soft it feels.",
+  "rows": [
+   {
+    "a": "NEUTROPHIL",
+    "clue": "Commonest white cell, first to an infection"
+   },
+   {
+    "a": "EXUDATE",
+    "clue": "Protein-rich fluid leaking from inflamed tissue"
+   },
+   {
+    "a": "CORNEA",
+    "clue": "Clear dome at the front of the eye"
+   },
+   {
+    "a": "KERATIN",
+    "clue": "Protein in hair and nails"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "number": 68,
+  "difficulty": "Hard",
+  "target": "ODOUR",
+  "payoff": "Smell is a real clinical sign: ketones, melaena, anaerobes and alcohol each announce themselves.",
+  "rows": [
+   {
+    "a": "OESOPHAGUS",
+    "clue": "Tube from throat to stomach"
+   },
+   {
+    "a": "DIGOXIN",
+    "clue": "Foxglove-derived drug for the heart"
+   },
+   {
+    "a": "OVULATION",
+    "clue": "Release of the egg, mid-cycle"
+   },
+   {
+    "a": "ULNA",
+    "clue": "Forearm bone on the little-finger side"
+   },
+   {
+    "a": "RANITIDINE",
+    "clue": "Withdrawn acid blocker"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-28",
+  "number": 69,
+  "difficulty": "Genius",
+  "target": "PULSES",
+  "payoff": "Feel both sides. A difference between arms is dissection or stenosis, not a measurement error.",
+  "rows": [
+   {
+    "a": "PUPIL",
+    "clue": "It gets smaller in bright light"
+   },
+   {
+    "a": "ULCER",
+    "clue": "A break in a surface that will not heal"
+   },
+   {
+    "a": "LUMBAR",
+    "clue": "Of the lower back"
+   },
+   {
+    "a": "SPLEEN",
+    "clue": "Organ behind the stomach, often ruptured in blunt trauma"
+   },
+   {
+    "a": "EPIDERMIS",
+    "clue": "Outermost layer of skin"
+   },
+   {
+    "a": "SEPTUM",
+    "clue": "The wall between two chambers or nostrils"
+   }
+  ]
+ }
+]

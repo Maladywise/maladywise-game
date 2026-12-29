@@ -1,0 +1,1045 @@
+[
+ {
+  "date": "2027-03-01",
+  "number": 70,
+  "difficulty": "Easy",
+  "target": "SPLINT",
+  "payoff": "A splint is not a cast. It allows for swelling, which is why it is used first in the acute injury.",
+  "rows": [
+   {
+    "a": "SCALPEL",
+    "clue": "The surgeon's blade"
+   },
+   {
+    "a": "PLACEBO",
+    "clue": "Dummy treatment used as a comparison"
+   },
+   {
+    "a": "LIGAMENT",
+    "clue": "It joins bone to bone"
+   },
+   {
+    "a": "INCISION",
+    "clue": "A surgical cut"
+   },
+   {
+    "a": "NOSTRIL",
+    "clue": "One of a pair, divided by the septum"
+   },
+   {
+    "a": "THYROID",
+    "clue": "Butterfly-shaped gland in the neck"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-02",
+  "number": 71,
+  "difficulty": "Easy",
+  "target": "TONGUE",
+  "payoff": "A smooth, sore tongue points at B12, folate or iron before it points anywhere else.",
+  "rows": [
+   {
+    "a": "TRACTION",
+    "clue": "Steady pull used to align a bone"
+   },
+   {
+    "a": "OLFACTORY",
+    "clue": "Of the sense of smell"
+   },
+   {
+    "a": "NEUTROPHIL",
+    "clue": "Commonest white cell, first to an infection"
+   },
+   {
+    "a": "GOITRE",
+    "clue": "Visible swelling of the thyroid"
+   },
+   {
+    "a": "URINE",
+    "clue": "What the kidneys make"
+   },
+   {
+    "a": "ERYTHEMA",
+    "clue": "Redness of the skin"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-03",
+  "number": 72,
+  "difficulty": "Medium",
+  "target": "VOMIT",
+  "payoff": "Vomiting without nausea, worse in the morning, raises the question of pressure inside the skull.",
+  "rows": [
+   {
+    "a": "VITILIGO",
+    "clue": "Patches of skin that lose their pigment"
+   },
+   {
+    "a": "OEDEMA",
+    "clue": "Swelling from fluid in the tissues"
+   },
+   {
+    "a": "MYELIN",
+    "clue": "Insulating sheath around a nerve fibre"
+   },
+   {
+    "a": "INHALER",
+    "clue": "Puffer for asthma"
+   },
+   {
+    "a": "THALAMUS",
+    "clue": "The brain's relay station"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-04",
+  "number": 73,
+  "difficulty": "Medium",
+  "target": "WOUNDS",
+  "payoff": "A wound that will not heal in a month is not a wound problem. Look for diabetes, ischaemia or cancer.",
+  "rows": [
+   {
+    "a": "WARFARIN",
+    "clue": "Rat poison turned blood thinner"
+   },
+   {
+    "a": "OXYTOCIN",
+    "clue": "Hormone that drives labour contractions"
+   },
+   {
+    "a": "URETER",
+    "clue": "Tube from kidney to bladder"
+   },
+   {
+    "a": "NOCTURIA",
+    "clue": "Getting up at night to pass urine"
+   },
+   {
+    "a": "DYSPNOEA",
+    "clue": "Breathlessness, in one word"
+   },
+   {
+    "a": "SYNOVIAL",
+    "clue": "Type of joint with a lubricating membrane"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-05",
+  "number": 74,
+  "difficulty": "Hard",
+  "target": "GUARDING",
+  "payoff": "A silent, rigid abdomen with guarding needs a surgeon now, not another dose of analgesia.",
+  "rows": [
+   {
+    "a": "GANGRENE",
+    "clue": "Tissue death from lost blood supply"
+   },
+   {
+    "a": "UTERUS",
+    "clue": "The womb"
+   },
+   {
+    "a": "ANTIBODY",
+    "clue": "Protein that recognises an invader"
+   },
+   {
+    "a": "RESTRAINT",
+    "clue": "What makes the condition above worse"
+   },
+   {
+    "a": "DYSPHAGIA",
+    "clue": "Difficulty swallowing"
+   },
+   {
+    "a": "INCUBATE",
+    "clue": "To keep warm while something develops"
+   },
+   {
+    "a": "NITRATE",
+    "clue": "Spray under the tongue for chest pain"
+   },
+   {
+    "a": "GLAUCOMA",
+    "clue": "Raised pressure damaging the optic nerve"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-06",
+  "number": 75,
+  "difficulty": "Hard",
+  "target": "BOWELS",
+  "payoff": "A change in bowel habit lasting six weeks in an adult over fifty is a colonoscopy conversation.",
+  "rows": [
+   {
+    "a": "BOLUS",
+    "clue": "A dose given all at once"
+   },
+   {
+    "a": "OSSICLE",
+    "clue": "One of the three tiny bones in the middle ear"
+   },
+   {
+    "a": "WHEAL",
+    "clue": "The raised, itchy bump of an allergic skin reaction"
+   },
+   {
+    "a": "ENDOCRINE",
+    "clue": "The system of hormone-producing glands"
+   },
+   {
+    "a": "LUMBAR",
+    "clue": "Of the lower back"
+   },
+   {
+    "a": "SCLERA",
+    "clue": "The white of the eye"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-07",
+  "number": 76,
+  "difficulty": "Genius",
+  "target": "COLOUR",
+  "payoff": "Pale, blue, yellow and grey each mean something different, and all four are read at the bedside.",
+  "rows": [
+   {
+    "a": "CHOLESTASIS",
+    "clue": "Bile flow slowing or stopping"
+   },
+   {
+    "a": "OMENTUM",
+    "clue": "Fatty apron hanging over the bowel"
+   },
+   {
+    "a": "LAVAGE",
+    "clue": "Washing out a cavity"
+   },
+   {
+    "a": "OVARY",
+    "clue": "It releases an egg each month"
+   },
+   {
+    "a": "ULCER",
+    "clue": "A break in a surface that will not heal"
+   },
+   {
+    "a": "RANITIDINE",
+    "clue": "Withdrawn acid blocker"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-08",
+  "number": 77,
+  "difficulty": "Easy",
+  "target": "DOSES",
+  "payoff": "Most prescribing errors are dose errors. Write the units in full and never a trailing zero.",
+  "rows": [
+   {
+    "a": "DEBRIDE",
+    "clue": "To cut away dead tissue from a wound"
+   },
+   {
+    "a": "OESOPHAGUS",
+    "clue": "Tube from throat to stomach"
+   },
+   {
+    "a": "SUPINE",
+    "clue": "Lying on the back"
+   },
+   {
+    "a": "ENDOSCOPE",
+    "clue": "Camera on a tube, passed inside"
+   },
+   {
+    "a": "SEPTUM",
+    "clue": "The wall between two chambers or nostrils"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-09",
+  "number": 78,
+  "difficulty": "Easy",
+  "target": "EARS",
+  "payoff": "Look in the ear of every facial palsy: vesicles there change the treatment and the outlook.",
+  "rows": [
+   {
+    "a": "EPILEPSY",
+    "clue": "A tendency to recurrent seizures"
+   },
+   {
+    "a": "APPENDIX",
+    "clue": "Blind-ended tube off the caecum"
+   },
+   {
+    "a": "RENAL",
+    "clue": "Of the kidney"
+   },
+   {
+    "a": "SPINE",
+    "clue": "The column of vertebrae"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-10",
+  "number": 79,
+  "difficulty": "Medium",
+  "target": "FEVERS",
+  "payoff": "A fever with no source after a week needs a methodical hunt, not another blind antibiotic.",
+  "rows": [
+   {
+    "a": "FUNDUS",
+    "clue": "Top of the stomach, or back of the eye"
+   },
+   {
+    "a": "ENAMEL",
+    "clue": "Hardest substance in the body"
+   },
+   {
+    "a": "VENESECTION",
+    "clue": "Removing blood as treatment, as in iron overload"
+   },
+   {
+    "a": "ELEVATION",
+    "clue": "Raising a limb to settle swelling"
+   },
+   {
+    "a": "REDUCTION",
+    "clue": "Putting the broken ends back together"
+   },
+   {
+    "a": "SPLENIC",
+    "clue": "Of the organ behind the stomach"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-11",
+  "number": 80,
+  "difficulty": "Medium",
+  "target": "GLANDS",
+  "payoff": "A hard, fixed node above the clavicle is cancer until proven otherwise, whichever side it is on.",
+  "rows": [
+   {
+    "a": "GLUCAGON",
+    "clue": "The hormone that raises blood glucose"
+   },
+   {
+    "a": "LESION",
+    "clue": "Any abnormal area of tissue"
+   },
+   {
+    "a": "ALBUMIN",
+    "clue": "Main protein in blood plasma"
+   },
+   {
+    "a": "NEPHRON",
+    "clue": "Filtering unit of the kidney"
+   },
+   {
+    "a": "DUODENUM",
+    "clue": "First part of the small bowel"
+   },
+   {
+    "a": "SPLEEN",
+    "clue": "Organ behind the stomach, often ruptured in blunt trauma"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-12",
+  "number": 81,
+  "difficulty": "Hard",
+  "target": "HEARING",
+  "payoff": "Sudden one-sided hearing loss is time-critical: steroids within days recover far more than at three weeks.",
+  "rows": [
+   {
+    "a": "HYPERPNOEA",
+    "clue": "Breathing more deeply than usual"
+   },
+   {
+    "a": "EARDRUM",
+    "clue": "It separates outer from middle ear"
+   },
+   {
+    "a": "ANAEMIA",
+    "clue": "Too little haemoglobin"
+   },
+   {
+    "a": "RASH",
+    "clue": "What meningococcal disease must never be waited for"
+   },
+   {
+    "a": "ICTERUS",
+    "clue": "Another word for jaundice"
+   },
+   {
+    "a": "NERVE",
+    "clue": "It carries the signal"
+   },
+   {
+    "a": "GLUCOSE",
+    "clue": "The sugar in a finger-prick test"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-13",
+  "number": 82,
+  "difficulty": "Hard",
+  "target": "INJURY",
+  "payoff": "Ask how the injury happened. A story that does not fit the pattern is the finding.",
+  "rows": [
+   {
+    "a": "ISCHAEMIA",
+    "clue": "Tissue starved of its blood supply"
+   },
+   {
+    "a": "NEBULISER",
+    "clue": "Machine that turns medicine into mist"
+   },
+   {
+    "a": "JAUNDICE",
+    "clue": "Yellowing of skin and eyes"
+   },
+   {
+    "a": "ULNA",
+    "clue": "Forearm bone on the little-finger side"
+   },
+   {
+    "a": "RECTUM",
+    "clue": "Last stretch of the large bowel"
+   },
+   {
+    "a": "YOLK",
+    "clue": "Nutrient store of an egg"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-14",
+  "number": 83,
+  "difficulty": "Genius",
+  "target": "LIMBS",
+  "payoff": "Compare the two sides. Almost every limb examination is a comparison, not a measurement.",
+  "rows": [
+   {
+    "a": "LYMPHOEDEMA",
+    "clue": "Swelling from blocked lymph drainage"
+   },
+   {
+    "a": "INFECTION",
+    "clue": "The commonest trigger of the condition above"
+   },
+   {
+    "a": "MEDICATION",
+    "clue": "The second commonest trigger"
+   },
+   {
+    "a": "BILIRUBIN",
+    "clue": "Pigment that yellows the skin"
+   },
+   {
+    "a": "SPUTUM",
+    "clue": "What a productive cough brings up"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-15",
+  "number": 84,
+  "difficulty": "Easy",
+  "target": "MEMORY",
+  "payoff": "Insight goes early in dementia, which is why self-report is the least reliable part of the history.",
+  "rows": [
+   {
+    "a": "MELANIN",
+    "clue": "Pigment that darkens skin"
+   },
+   {
+    "a": "EPISTAXIS",
+    "clue": "A nosebleed"
+   },
+   {
+    "a": "MYOCARDIUM",
+    "clue": "The heart muscle itself"
+   },
+   {
+    "a": "OLIGURIA",
+    "clue": "Passing very little urine"
+   },
+   {
+    "a": "RENIN",
+    "clue": "Kidney enzyme that raises blood pressure"
+   },
+   {
+    "a": "YAWS",
+    "clue": "A tropical skin infection caused by a treponeme"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-16",
+  "number": 85,
+  "difficulty": "Easy",
+  "target": "RETCHING",
+  "payoff": "Persistent retching on a new medicine is usually the medicine. Check the list before investigating the gut.",
+  "rows": [
+   {
+    "a": "RADIUS",
+    "clue": "Forearm bone on the thumb side"
+   },
+   {
+    "a": "EMBOLUS",
+    "clue": "A clot that has travelled from where it formed"
+   },
+   {
+    "a": "TRACHEAL",
+    "clue": "Of the windpipe"
+   },
+   {
+    "a": "CANNULA",
+    "clue": "The plastic tube left in a vein"
+   },
+   {
+    "a": "HEPATIC",
+    "clue": "Of the liver"
+   },
+   {
+    "a": "INCONTINENCE",
+    "clue": "Loss of bladder or bowel control"
+   },
+   {
+    "a": "NAUSEA",
+    "clue": "The feeling before vomiting"
+   },
+   {
+    "a": "GALLSTONE",
+    "clue": "A stone formed in the gallbladder"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-17",
+  "number": 86,
+  "difficulty": "Medium",
+  "target": "PITTING",
+  "payoff": "Press for fifteen seconds. Pitting that stays is fluid; swelling that does not pit is lymph or fat.",
+  "rows": [
+   {
+    "a": "PUPIL",
+    "clue": "It gets smaller in bright light"
+   },
+   {
+    "a": "IRON",
+    "clue": "What haemoglobin is built around"
+   },
+   {
+    "a": "TRIAGE",
+    "clue": "Sorting who is seen first"
+   },
+   {
+    "a": "TIBIA",
+    "clue": "The shin bone"
+   },
+   {
+    "a": "INSULIN",
+    "clue": "Pancreatic hormone that lowers blood sugar"
+   },
+   {
+    "a": "NYSTAGMUS",
+    "clue": "Involuntary flicking of the eyes"
+   },
+   {
+    "a": "GLUCOSE",
+    "clue": "The sugar measured in a finger-prick test"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-18",
+  "number": 87,
+  "difficulty": "Medium",
+  "target": "PALPATE",
+  "payoff": "Watch the face, not the abdomen, while palpating. The wince arrives before the words.",
+  "rows": [
+   {
+    "a": "PRONE",
+    "clue": "Lying face down"
+   },
+   {
+    "a": "ALLERGEN",
+    "clue": "What sets off the immune reaction"
+   },
+   {
+    "a": "LARYNX",
+    "clue": "The voice box"
+   },
+   {
+    "a": "PLASMA",
+    "clue": "The liquid part of blood"
+   },
+   {
+    "a": "ANTIGEN",
+    "clue": "What the immune system recognises"
+   },
+   {
+    "a": "THROMBUS",
+    "clue": "A clot formed where it sits"
+   },
+   {
+    "a": "ENDOSCOPY",
+    "clue": "Camera test for the upper gut"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-19",
+  "number": 88,
+  "difficulty": "Hard",
+  "target": "RECTUM",
+  "payoff": "The examination most often omitted and most often informative in bleeding, retention and back pain.",
+  "rows": [
+   {
+    "a": "RIGORS",
+    "clue": "Shaking chills with a fever"
+   },
+   {
+    "a": "ELECTROLYTE",
+    "clue": "Sodium, potassium and the rest"
+   },
+   {
+    "a": "CORNEAL",
+    "clue": "Of the clear front of the eye"
+   },
+   {
+    "a": "TINNITUS",
+    "clue": "Ringing in the ears"
+   },
+   {
+    "a": "URINARY",
+    "clue": "Of the system that makes and stores urine"
+   },
+   {
+    "a": "MELAENA",
+    "clue": "Black, tarry, digested blood"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-20",
+  "number": 89,
+  "difficulty": "Hard",
+  "target": "SCREEN",
+  "payoff": "Screening only helps if the result leads somewhere. Ask what you would do with each answer first.",
+  "rows": [
+   {
+    "a": "SPIDER",
+    "clue": "___ naevus, a sign of liver disease"
+   },
+   {
+    "a": "CALCIUM",
+    "clue": "Mineral measured with albumin"
+   },
+   {
+    "a": "RETINA",
+    "clue": "Light-sensitive layer at the back of the eye"
+   },
+   {
+    "a": "EMBRYO",
+    "clue": "The earliest stage after fertilisation"
+   },
+   {
+    "a": "EPIDURAL",
+    "clue": "Injection into the space around the spinal cord"
+   },
+   {
+    "a": "NEURALGIA",
+    "clue": "Pain along the course of a nerve"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-21",
+  "number": 90,
+  "difficulty": "Genius",
+  "target": "THROAT",
+  "payoff": "A sore throat that is getting worse with drooling and a muffled voice is not tonsillitis.",
+  "rows": [
+   {
+    "a": "TENDON",
+    "clue": "Cord joining muscle to bone"
+   },
+   {
+    "a": "HERNIA",
+    "clue": "Something pushing through where it should not"
+   },
+   {
+    "a": "RALES",
+    "clue": "An older word for crackles in the lung"
+   },
+   {
+    "a": "ORTHOPNOEA",
+    "clue": "Breathless when lying flat"
+   },
+   {
+    "a": "ASPIRATE",
+    "clue": "To draw fluid out with a needle, or to inhale"
+   },
+   {
+    "a": "TOURNIQUET",
+    "clue": "A band applied to stop arterial bleeding"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-22",
+  "number": 91,
+  "difficulty": "Easy",
+  "target": "URGENCY",
+  "payoff": "Urinary urgency with retention is two different problems, and treating the wrong one causes harm.",
+  "rows": [
+   {
+    "a": "URAEMIA",
+    "clue": "The illness of accumulated kidney waste"
+   },
+   {
+    "a": "RHINITIS",
+    "clue": "Inflamed, runny nasal lining"
+   },
+   {
+    "a": "GLAUCOMA",
+    "clue": "Raised pressure damaging the optic nerve"
+   },
+   {
+    "a": "ELECTRODE",
+    "clue": "What the EEG sticks to the scalp"
+   },
+   {
+    "a": "NEPHRITIS",
+    "clue": "Inflammation of the kidney"
+   },
+   {
+    "a": "CLUBBING",
+    "clue": "Swollen fingertips with loss of the nail angle"
+   },
+   {
+    "a": "YOGHURT",
+    "clue": "A food source of live cultures"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-23",
+  "number": 92,
+  "difficulty": "Easy",
+  "target": "VESSELS",
+  "payoff": "Feel the pulses in both feet in every diabetic review. Their absence predicts the ulcer.",
+  "rows": [
+   {
+    "a": "VILLI",
+    "clue": "Finger-like folds that absorb in the small bowel"
+   },
+   {
+    "a": "EPIDERMIS",
+    "clue": "Outermost layer of skin"
+   },
+   {
+    "a": "SHUNT",
+    "clue": "Tube that diverts fluid, often brain to abdomen"
+   },
+   {
+    "a": "SCAPULA",
+    "clue": "The shoulder blade"
+   },
+   {
+    "a": "EXUDATE",
+    "clue": "Protein-rich fluid leaking from inflamed tissue"
+   },
+   {
+    "a": "LORDOSIS",
+    "clue": "An inward curve of the lower spine"
+   },
+   {
+    "a": "SYNAPSE",
+    "clue": "The gap a nerve signal crosses"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-24",
+  "number": 93,
+  "difficulty": "Medium",
+  "target": "WRIST",
+  "payoff": "A scaphoid fracture can be invisible on the first film. Splint the suspicious wrist and repeat it.",
+  "rows": [
+   {
+    "a": "WARD",
+    "clue": "Where inpatients are looked after"
+   },
+   {
+    "a": "RECEPTOR",
+    "clue": "What a hormone or drug binds to"
+   },
+   {
+    "a": "IODINE",
+    "clue": "The element the thyroid concentrates"
+   },
+   {
+    "a": "STERNUM",
+    "clue": "Breastbone"
+   },
+   {
+    "a": "TACHYCARDIA",
+    "clue": "A heart rate over a hundred"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-25",
+  "number": 94,
+  "difficulty": "Medium",
+  "target": "UNSTABLE",
+  "payoff": "Chest pain at rest, or on less exertion than last week, is unstable angina and needs same-day assessment.",
+  "rows": [
+   {
+    "a": "UVULA",
+    "clue": "The small tag hanging at the back of the throat"
+   },
+   {
+    "a": "NEURON",
+    "clue": "The cell that carries the impulse"
+   },
+   {
+    "a": "SUTURE",
+    "clue": "Stitch that closes a wound"
+   },
+   {
+    "a": "TRACHEA",
+    "clue": "The windpipe"
+   },
+   {
+    "a": "ANTRUM",
+    "clue": "Cavity in the stomach or a sinus"
+   },
+   {
+    "a": "BLADDER",
+    "clue": "It holds the urine"
+   },
+   {
+    "a": "LACTOSE",
+    "clue": "Milk sugar some adults cannot digest"
+   },
+   {
+    "a": "ETHANOL",
+    "clue": "The alcohol in drinks"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-26",
+  "number": 95,
+  "difficulty": "Hard",
+  "target": "BLADDER",
+  "payoff": "Painless visible blood in the urine is bladder cancer until proven otherwise, even once and even if it settles.",
+  "rows": [
+   {
+    "a": "BLADDER",
+    "clue": "It holds the urine"
+   },
+   {
+    "a": "LARYNX",
+    "clue": "The voice box"
+   },
+   {
+    "a": "ANEURYSM",
+    "clue": "A ballooned weak spot in an artery wall"
+   },
+   {
+    "a": "DIALYSIS",
+    "clue": "Machine that does the kidney's job"
+   },
+   {
+    "a": "DOPAMINE",
+    "clue": "Transmitter short in Parkinson's"
+   },
+   {
+    "a": "ENZYME",
+    "clue": "Protein that speeds a reaction up"
+   },
+   {
+    "a": "RIBOSOME",
+    "clue": "Where the cell builds its proteins"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-27",
+  "number": 96,
+  "difficulty": "Hard",
+  "target": "CALVES",
+  "payoff": "A hot, swollen, tender calf is a clot until the scan says otherwise. Do not squeeze it to find out.",
+  "rows": [
+   {
+    "a": "CYANOSIS",
+    "clue": "The blue tinge of poor oxygenation"
+   },
+   {
+    "a": "ASPIRIN",
+    "clue": "Willow-derived painkiller and blood thinner"
+   },
+   {
+    "a": "LIGAMENT",
+    "clue": "It joins bone to bone"
+   },
+   {
+    "a": "VERTEBRA",
+    "clue": "One bone of the spinal column"
+   },
+   {
+    "a": "EPIGLOTTIS",
+    "clue": "Flap that stops food entering the airway"
+   },
+   {
+    "a": "SPIDER",
+    "clue": "___ naevus, a sign of liver disease"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-28",
+  "number": 97,
+  "difficulty": "Genius",
+  "target": "DIGITAL",
+  "payoff": "The digital examination finds what imaging misses in the prostate, the rectum and the pelvic floor.",
+  "rows": [
+   {
+    "a": "DIGOXIN",
+    "clue": "Foxglove-derived drug for the heart"
+   },
+   {
+    "a": "ILEUM",
+    "clue": "Last part of the small bowel"
+   },
+   {
+    "a": "GOITRE",
+    "clue": "Visible swelling of the thyroid"
+   },
+   {
+    "a": "INCUS",
+    "clue": "The anvil, middle of the three ear bones"
+   },
+   {
+    "a": "THALAMUS",
+    "clue": "The brain's relay station"
+   },
+   {
+    "a": "APNOEA",
+    "clue": "A pause in breathing"
+   },
+   {
+    "a": "LORDOSIS",
+    "clue": "An inward curve of the lower spine"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-29",
+  "number": 98,
+  "difficulty": "Easy",
+  "target": "ELBOW",
+  "payoff": "Pain at the elbow in a child who will not use the arm is often a pulled elbow, and it fixes in seconds.",
+  "rows": [
+   {
+    "a": "ECZEMA",
+    "clue": "Itchy, inflamed, scaly skin"
+   },
+   {
+    "a": "LYMPHOEDEMA",
+    "clue": "Swelling from blocked lymph drainage"
+   },
+   {
+    "a": "BOLUS",
+    "clue": "A dose given all at once"
+   },
+   {
+    "a": "OXYGEN",
+    "clue": "What the alveoli are for"
+   },
+   {
+    "a": "WHEAL",
+    "clue": "The raised, itchy bump of an allergic skin reaction"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-30",
+  "number": 99,
+  "difficulty": "Easy",
+  "target": "FLUIDS",
+  "payoff": "Fluid balance is not a number on a chart. Weigh the patient; it is the honest measure.",
+  "rows": [
+   {
+    "a": "FLATUS",
+    "clue": "Wind passed from the bowel"
+   },
+   {
+    "a": "LESION",
+    "clue": "Any abnormal area of tissue"
+   },
+   {
+    "a": "UREA",
+    "clue": "A waste product the kidneys clear"
+   },
+   {
+    "a": "INSOMNIA",
+    "clue": "Not being able to sleep"
+   },
+   {
+    "a": "DISTAL",
+    "clue": "Further from the centre of the body"
+   },
+   {
+    "a": "SYNOVIAL",
+    "clue": "Type of joint with a lubricating membrane"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-31",
+  "number": 100,
+  "difficulty": "Medium",
+  "target": "GROIN",
+  "payoff": "A tender groin lump in a vomiting patient is an obstructed hernia until a surgeon says otherwise.",
+  "rows": [
+   {
+    "a": "GALLSTONE",
+    "clue": "A stone formed in the gallbladder"
+   },
+   {
+    "a": "RECTAL",
+    "clue": "Of the last stretch of the bowel"
+   },
+   {
+    "a": "OVULATION",
+    "clue": "Release of the egg, mid-cycle"
+   },
+   {
+    "a": "INR",
+    "clue": "Clotting ratio the liver controls"
+   },
+   {
+    "a": "NODULE",
+    "clue": "A small firm lump in tissue"
+   }
+  ]
+ }
+]

@@ -812,5 +812,302 @@
     "clue": "Small cartilage at the sternum's tip"
    }
   ]
+ },
+ {
+  "date": "2027-01-23",
+  "number": 33,
+  "difficulty": "Hard",
+  "target": "BRUISE",
+  "payoff": "A bruise that appears without injury, in odd places, deserves a clotting screen rather than reassurance.",
+  "rows": [
+   {
+    "a": "BLADDER",
+    "clue": "It holds the urine"
+   },
+   {
+    "a": "RASH",
+    "clue": "What meningococcal disease must never be waited for"
+   },
+   {
+    "a": "URINE",
+    "clue": "What the kidneys make"
+   },
+   {
+    "a": "ISCHAEMIA",
+    "clue": "Tissue starved of its blood supply"
+   },
+   {
+    "a": "SHUNT",
+    "clue": "Tube that diverts fluid, often brain to abdomen"
+   },
+   {
+    "a": "EARDRUM",
+    "clue": "It separates outer from middle ear"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "number": 34,
+  "difficulty": "Genius",
+  "target": "CRAMPS",
+  "payoff": "Night cramps are usually benign, but check the medication list: diuretics and statins both appear in it.",
+  "rows": [
+   {
+    "a": "CYANOSIS",
+    "clue": "The blue tinge of poor oxygenation"
+   },
+   {
+    "a": "RIGORS",
+    "clue": "Shaking chills with a fever"
+   },
+   {
+    "a": "ANEURYSM",
+    "clue": "A ballooned weak spot in an artery wall"
+   },
+   {
+    "a": "MYALGIA",
+    "clue": "Aching in the muscles"
+   },
+   {
+    "a": "PLASMA",
+    "clue": "The liquid part of blood"
+   },
+   {
+    "a": "STERNUM",
+    "clue": "Breastbone"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "number": 35,
+  "difficulty": "Easy",
+  "target": "DIGITS",
+  "payoff": "Count the fingers and toes in any newborn examination. It is the step most often skipped.",
+  "rows": [
+   {
+    "a": "DYSPNOEA",
+    "clue": "Breathlessness, in one word"
+   },
+   {
+    "a": "ICTERUS",
+    "clue": "Another word for jaundice"
+   },
+   {
+    "a": "GALLSTONE",
+    "clue": "A stone formed in the gallbladder"
+   },
+   {
+    "a": "INFECTION",
+    "clue": "The commonest trigger of the condition above"
+   },
+   {
+    "a": "THYROID",
+    "clue": "Butterfly-shaped gland in the neck"
+   },
+   {
+    "a": "SCALPEL",
+    "clue": "The surgeon's blade"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "number": 36,
+  "difficulty": "Easy",
+  "target": "ENAMEL",
+  "payoff": "Enamel does not grow back. Once acid or a drill has gone through it, the repair is permanent.",
+  "rows": [
+   {
+    "a": "ECZEMA",
+    "clue": "Itchy, inflamed, scaly skin"
+   },
+   {
+    "a": "NERVE",
+    "clue": "It carries the signal"
+   },
+   {
+    "a": "ASPIRIN",
+    "clue": "Willow-derived painkiller and blood thinner"
+   },
+   {
+    "a": "MYOCLONUS",
+    "clue": "A sudden brief muscle jerk"
+   },
+   {
+    "a": "EXUDATE",
+    "clue": "Protein-rich fluid leaking from inflamed tissue"
+   },
+   {
+    "a": "LYMPHOEDEMA",
+    "clue": "Swelling from blocked lymph drainage"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "number": 37,
+  "difficulty": "Medium",
+  "target": "FEMORAL",
+  "payoff": "The femoral pulse should be felt in every baby check: its absence points to coarctation of the aorta.",
+  "rows": [
+   {
+    "a": "FIBRIN",
+    "clue": "The mesh that holds a clot together"
+   },
+   {
+    "a": "EMBRYO",
+    "clue": "The earliest stage after fertilisation"
+   },
+   {
+    "a": "MIGRAINE",
+    "clue": "Headache with light sensitivity and nausea"
+   },
+   {
+    "a": "ORTHOPNOEA",
+    "clue": "Breathless when lying flat"
+   },
+   {
+    "a": "RALES",
+    "clue": "An older word for crackles in the lung"
+   },
+   {
+    "a": "ASPIRIN",
+    "clue": "Willow-derived painkiller and blood thinner"
+   },
+   {
+    "a": "LACTOSE",
+    "clue": "Milk sugar some adults cannot digest"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "number": 38,
+  "difficulty": "Medium",
+  "target": "GRAVID",
+  "payoff": "Always ask whether pregnancy is possible before imaging, prescribing or operating.",
+  "rows": [
+   {
+    "a": "GLUCAGON",
+    "clue": "The hormone that raises blood glucose"
+   },
+   {
+    "a": "RIGIDITY",
+    "clue": "Stiffness felt throughout a limb's movement"
+   },
+   {
+    "a": "ALVEOLUS",
+    "clue": "Tiny air sac in the lung"
+   },
+   {
+    "a": "VILLI",
+    "clue": "Finger-like folds that absorb in the small bowel"
+   },
+   {
+    "a": "IODINE",
+    "clue": "The element the thyroid concentrates"
+   },
+   {
+    "a": "DOPAMINE",
+    "clue": "Transmitter short in Parkinson's"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "number": 39,
+  "difficulty": "Hard",
+  "target": "HERNIA",
+  "payoff": "A hernia that will not push back, with pain and vomiting, is an emergency rather than an outpatient referral.",
+  "rows": [
+   {
+    "a": "HEPARIN",
+    "clue": "Injected blood thinner"
+   },
+   {
+    "a": "ERYTHEMA",
+    "clue": "Redness of the skin"
+   },
+   {
+    "a": "RANITIDINE",
+    "clue": "Withdrawn acid blocker"
+   },
+   {
+    "a": "NOCTURIA",
+    "clue": "Getting up at night to pass urine"
+   },
+   {
+    "a": "ISCHAEMIA",
+    "clue": "Tissue starved of its blood supply"
+   },
+   {
+    "a": "ANEURYSM",
+    "clue": "A ballooned weak spot in an artery wall"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "number": 40,
+  "difficulty": "Hard",
+  "target": "ILEUS",
+  "payoff": "A quiet, distended abdomen after surgery is ileus until proven otherwise, and it needs patience rather than purgatives.",
+  "rows": [
+   {
+    "a": "INCONTINENCE",
+    "clue": "Loss of bladder or bowel control"
+   },
+   {
+    "a": "LARYNX",
+    "clue": "The voice box"
+   },
+   {
+    "a": "ECZEMA",
+    "clue": "Itchy, inflamed, scaly skin"
+   },
+   {
+    "a": "UREA",
+    "clue": "A waste product the kidneys clear"
+   },
+   {
+    "a": "SPINE",
+    "clue": "The column of vertebrae"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-31",
+  "number": 41,
+  "difficulty": "Genius",
+  "target": "JOINTS",
+  "payoff": "One hot swollen joint is septic arthritis until the aspirate says otherwise.",
+  "rows": [
+   {
+    "a": "JEJUNUM",
+    "clue": "The middle part of the small bowel"
+   },
+   {
+    "a": "OLIGURIA",
+    "clue": "Passing very little urine"
+   },
+   {
+    "a": "INSULIN",
+    "clue": "Pancreatic hormone that lowers blood sugar"
+   },
+   {
+    "a": "NYSTAGMUS",
+    "clue": "Involuntary flicking of the eyes"
+   },
+   {
+    "a": "TACHYCARDIA",
+    "clue": "A heart rate over a hundred"
+   },
+   {
+    "a": "SCAPULA",
+    "clue": "The shoulder blade"
+   }
+  ]
  }
 ]
