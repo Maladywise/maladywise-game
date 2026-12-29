@@ -14,13 +14,13 @@
   },
   {
    "q": "Why is Wilson disease important to diagnose despite being rare?",
-   "a": "It is treatable, and untreated it is fatal",
+   "a": "Treatable, and fatal untreated",
    "w": [
-    "It resolves on its own",
-    "It only affects the skin",
-    "There is no treatment"
+    "It resolves on its own in time",
+    "It only ever affects the skin",
+    "There is no treatment for it"
    ],
-   "e": "One of the few inherited neurological conditions where treatment genuinely changes the outcome.",
+   "e": "One of the few inherited metabolic diseases with effective treatment. Diagnosed late, the neurological damage does not fully reverse.",
    "lv": 2
   },
   {
@@ -47,13 +47,13 @@
   },
   {
    "q": "Why can caeruloplasmin be misleading as a single test?",
-   "a": "It can be normal in Wilson disease and low in other conditions",
+   "a": "It can mislead in both directions",
    "w": [
-    "It is never measured",
-    "It is always diagnostic",
-    "It only rises in cancer"
+    "Because it is never measured",
+    "Because it is always diagnostic",
+    "Because it only rises in cancer"
    ],
-   "e": "It is an acute phase reactant, so inflammation can mask a low level. Diagnosis uses several tests scored together.",
+   "e": "Normal in up to 20% of cases, and low in protein-losing states and heterozygous carriers. The diagnosis needs 24-hour urinary copper, slit lamp and often biopsy or genetics.",
    "lv": 3
   },
   {
@@ -69,13 +69,13 @@
   },
   {
    "q": "Why can starting a chelator sometimes worsen neurological symptoms?",
-   "a": "Mobilised copper redistributes to the brain",
+   "a": "Copper redistributes to the brain",
    "w": [
-    "It causes a stroke",
-    "It depletes zinc",
-    "It damages nerves directly"
+    "Because it causes a stroke",
+    "Because it depletes the zinc",
+    "It damages the nerves directly"
    ],
-   "e": "Paradoxical neurological worsening early in treatment, which is why some clinicians start lower and go slower.",
+   "e": "Paradoxical worsening affects a minority starting penicillamine. Starting low, going slow, or using zinc or trientine reduces the risk.",
    "lv": 3
   },
   {
@@ -91,24 +91,24 @@
   },
   {
    "q": "Which characteristic MRI appearance is described in Wilson disease?",
-   "a": "The face of the giant panda sign in the midbrain",
+   "a": "The giant panda sign",
    "w": [
     "The hummingbird sign",
     "The hot cross bun sign",
     "The eye of the tiger sign"
    ],
-   "e": "The eye of the tiger belongs to PKAN and the hot cross bun to multiple system atrophy, which makes these a favourite exam set.",
+   "e": "Formed by signal changes in the midbrain tegmentum. The others belong to progressive supranuclear palsy, multiple system atrophy and PKAN respectively.",
    "lv": 4
   },
   {
    "q": "Wilson disease presenting as acute liver failure is characteristically accompanied by which blood picture?",
-   "a": "Haemolytic anaemia with a low alkaline phosphatase",
+   "a": "Haemolysis, low alkaline phosphatase",
    "w": [
-    "High platelets",
-    "High alkaline phosphatase",
-    "Neutrophilia"
+    "A high platelet count",
+    "A high alkaline phosphatase",
+    "A marked neutrophilia"
    ],
-   "e": "Copper released from dying liver cells destroys red cells. The combination should trigger urgent transplant assessment.",
+   "e": "Coombs-negative haemolysis with a disproportionately low ALP and a high bilirubin-to-ALP ratio. It is a transplant emergency in a young person.",
    "lv": 4
   },
   {
@@ -167,13 +167,13 @@
   },
   {
    "q": "Which MRI appearance is described in Wilson disease?",
-   "a": "The face of the giant panda in the midbrain",
+   "a": "The giant panda sign",
    "w": [
     "The sunburst sign",
     "The string sign",
-    "The double bubble"
+    "The double bubble sign"
    ],
-   "e": "A memorable if uncommon finding, from signal change around the red nucleus and substantia nigra.",
+   "e": "Characteristic but not present in everyone, so a normal MRI does not exclude neurological Wilson disease.",
    "lv": 4
   },
   {
@@ -189,35 +189,35 @@
   },
   {
    "q": "Which family members must be screened after a diagnosis?",
-   "a": "First-degree relatives, especially siblings",
+   "a": "First-degree relatives",
    "w": [
-    "Only parents",
-    "Only children",
-    "No screening is needed"
+    "Only the parents, nobody else",
+    "Only the children, nobody else",
+    "No screening is needed at all"
    ],
-   "e": "Autosomal recessive, so each sibling has a one in four chance. Treating presymptomatic disease prevents it entirely.",
+   "e": "Autosomal recessive, so each sibling has a one in four chance. Presymptomatic treatment prevents the disease entirely, which is why screening matters.",
    "lv": 3
   },
   {
    "q": "Why does Wilson disease matter despite being rare?",
-   "a": "It is treatable, and fatal if missed",
+   "a": "Treatable, and fatal if missed",
    "w": [
-    "It is contagious",
-    "It always resolves",
-    "It only affects the eyes"
+    "Because it is contagious",
+    "It always resolves by itself",
+    "It only ever affects the eyes"
    ],
-   "e": "One of the few genuinely reversible causes of cirrhosis and movement disorder, if caught before organ damage.",
+   "e": "Worth considering in any unexplained liver disease or new movement disorder in someone under 40.",
    "lv": 2
   },
   {
    "q": "What happens if treatment is stopped?",
-   "a": "Copper re-accumulates and can cause fatal liver failure",
+   "a": "Copper re-accumulates",
    "w": [
-    "Nothing, it is curative",
-    "Symptoms stay stable",
-    "Only the eye signs return"
+    "Nothing, the treatment is curative",
+    "The symptoms stay quite stable",
+    "Only the eye signs come back"
    ],
-   "e": "Treatment is lifelong. Stopping is a recognised cause of acute decompensation, including in teenagers who disengage.",
+   "e": "Treatment is for life. Stopping, including in adolescence when adherence slips, can cause acute liver failure within months.",
    "lv": 3
   },
   {
@@ -233,13 +233,13 @@
   },
   {
    "q": "When does Wilson disease usually present?",
-   "a": "Between about 5 and 35 years",
+   "a": "Between about 5 and 35",
    "w": [
-    "In infancy",
-    "After 60",
-    "Only in old age"
+    "During early infancy",
+    "After the age of 60",
+    "Only in very old age"
    ],
-   "e": "Liver disease tends to present earlier, neurological and psychiatric presentations later.",
+   "e": "Liver disease tends to present younger, neurological and psychiatric features later. Cases outside that window are described, so age alone should not exclude it.",
    "lv": 2
   },
   {
