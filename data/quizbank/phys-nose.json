@@ -87,57 +87,57 @@
   },
   {
    "q": "Most nosebleeds come from which part of the nose?",
-   "a": "Little's area, on the front of the septum",
+   "a": "Little's area",
    "w": [
     "The back of the throat",
     "The frontal sinus",
     "The turbinates at the roof"
    ],
-   "e": "Little's area carries Kiesselbach's plexus, where several arteries meet just inside the nostril. Pinch the soft part, not the bridge.",
+   "e": "Little's area, on the front of the septum, where several arteries meet. That is why pinching the soft part works and why most nosebleeds are not sinister.",
    "lv": 1
   },
   {
    "q": "Where should you pinch for a nosebleed?",
-   "a": "The soft part of the nose, below the bony bridge",
+   "a": "The soft part, below the bridge",
    "w": [
     "The bony bridge",
-    "The bridge between the eyes",
+    "The bridge right between the eyes",
     "The nostrils' outer rim"
    ],
-   "e": "Pinch the soft part firmly for ten unbroken minutes, leaning forward, not back.",
+   "e": "Pinch the soft cartilage below the bony bridge, firmly, for ten minutes without letting go to check. Pinching the bone does nothing at all.",
    "lv": 1
   },
   {
    "q": "Why lean forward rather than back during a nosebleed?",
-   "a": "So blood does not run down the throat",
+   "a": "So blood does not run back",
    "w": [
-    "To raise blood pressure",
+    "To raise the blood pressure up",
     "To close the airway",
     "To cool the nose"
    ],
-   "e": "Swallowed blood irritates the stomach and makes vomiting likely, and it hides how much has been lost.",
+   "e": "Leaning back sends blood down the throat, which causes swallowing, nausea and vomiting, and hides how much has been lost.",
    "lv": 1
   },
   {
    "q": "What are the turbinates?",
-   "a": "Scrolls of bone covered in mucosa that swirl the air",
+   "a": "Scrolls of bone covered in mucosa",
    "w": [
     "Cartilage struts holding the nose open",
     "Glands that make mucus only",
     "Nerve endings for smell"
    ],
-   "e": "They warm, humidify and filter air by increasing the surface it flows over.",
+   "e": "Three on each side. They make the airflow turbulent so it meets a far larger warm, wet surface than a straight tube would offer.",
    "lv": 1
   },
   {
    "q": "Roughly what does the nose do to inhaled air before it reaches the lungs?",
-   "a": "Warms it, moistens it and filters it",
+   "a": "Warms, moistens and filters",
    "w": [
     "Cools it and dries it",
     "Adds oxygen to it",
     "Removes carbon dioxide"
    ],
-   "e": "Air arrives at the throat close to body temperature and nearly fully humidified.",
+   "e": "Air arrives at the throat close to body temperature and nearly fully humidified, whatever the weather outside. Mouth breathing skips most of this.",
    "lv": 1
   },
   {
@@ -164,46 +164,46 @@
   },
   {
    "q": "What is the nasal septum made of?",
-   "a": "Bone at the back and cartilage at the front",
+   "a": "Bone behind, cartilage in front",
    "w": [
-    "Cartilage only",
-    "Bone only",
-    "Muscle and skin"
+    "Cartilage all the way",
+    "Bone all the way through it",
+    "Muscle and skin only"
    ],
-   "e": "Vomer and ethmoid behind, septal cartilage in front.",
+   "e": "Vomer and ethmoid behind, quadrangular cartilage in front, which is why a septal haematoma threatens the cartilage and the shape of the nose.",
    "lv": 1
   },
   {
    "q": "Mucus in the nose is moved towards the throat by?",
    "a": "Cilia, tiny beating hairs",
    "w": [
-    "Gravity alone",
-    "Sneezing only",
-    "Muscle contraction"
+    "Gravity alone pulling it",
+    "Sneezing it out only",
+    "Muscle contraction in the wall"
    ],
-   "e": "The mucociliary escalator clears about a litre of mucus a day, mostly swallowed without notice.",
+   "e": "Cilia beat in coordinated waves, moving the mucus blanket backwards to be swallowed. Smoking paralyses them, which is part of why smokers cough.",
    "lv": 1
   },
   {
    "q": "A sneeze is best described as?",
-   "a": "A reflex that expels irritants from the nose",
+   "a": "A reflex that expels irritants",
    "w": [
     "A voluntary act",
     "A sign of infection only",
     "A way of equalising ear pressure"
    ],
-   "e": "Triggered through the trigeminal nerve, it clears the nose at speed.",
+   "e": "A brainstem reflex, not a voluntary act, and not in itself a sign of infection. Air leaves at remarkable speed.",
    "lv": 1
   },
   {
    "q": "The nasal cycle refers to?",
-   "a": "The two sides taking turns to be more congested",
+   "a": "The sides taking turns to congest",
    "w": [
     "Mucus thickening overnight",
     "Smell fading with repeated exposure",
-    "Sneezing in bursts of three"
+    "Sneezing in bursts of three at once"
    ],
-   "e": "Most people swing every few hours and never notice. It becomes obvious when one side is already narrow.",
+   "e": "Each side swells and shrinks in turn over a few hours, so one nostril is usually doing more of the work. Most people never notice until they lie on one side.",
    "lv": 2
   },
   {
@@ -263,24 +263,24 @@
   },
   {
    "q": "Nasal polyps are?",
-   "a": "Soft swellings of inflamed sinus lining",
+   "a": "Soft swellings of sinus lining",
    "w": [
-    "Small cancers",
-    "Blood clots",
-    "Enlarged turbinates"
+    "Small cancers of the lining",
+    "Blood clots in the nose",
+    "Enlarged turbinates inside"
    ],
-   "e": "Painless, pale and often bilateral. One-sided polyps in an adult need a proper look.",
+   "e": "Pale, soft and insensitive, which is how they differ from a swollen turbinate. In a child they should prompt a sweat test for cystic fibrosis.",
    "lv": 2
   },
   {
    "q": "A child with a one-sided, foul-smelling nasal discharge most likely has?",
-   "a": "A foreign body in the nose",
+   "a": "A foreign body",
    "w": [
-    "Allergic rhinitis",
-    "A nasal polyp",
-    "A deviated septum"
+    "Allergic rhinitis in season",
+    "A nasal polyp growing",
+    "A deviated nasal septum"
    ],
-   "e": "Unilateral and smelly is the classic pairing. Allergy is almost always both sides.",
+   "e": "One-sided and foul-smelling is a foreign body until proven otherwise, often a bead or foam, and often there for weeks before anyone notices.",
    "lv": 2
   },
   {
@@ -296,13 +296,13 @@
   },
   {
    "q": "Rhinitis medicamentosa is rebound congestion from?",
-   "a": "Overusing a decongestant nasal spray",
+   "a": "Overusing a decongestant spray",
    "w": [
-    "Steroid nasal spray",
-    "Saline rinses",
-    "Antihistamine tablets"
+    "A steroid nasal spray",
+    "Saline rinses twice daily",
+    "Antihistamine tablets daily"
    ],
-   "e": "More than a few days of a topical decongestant and the nose blocks worse when it wears off.",
+   "e": "More than a few days of oxymetazoline or similar and the nose rebounds worse than before, driving further use. Steroid sprays do not do this.",
    "lv": 2
   },
   {
@@ -318,24 +318,24 @@
   },
   {
    "q": "Where does the nasolacrimal duct drain?",
-   "a": "Into the nose, under the inferior turbinate",
+   "a": "Under the inferior turbinate",
    "w": [
     "Into the maxillary sinus",
     "Into the throat directly",
     "Into the frontal sinus"
    ],
-   "e": "Which is why crying makes the nose run, and why eye drops can be tasted.",
+   "e": "Which is why crying makes the nose run, and why a blocked duct in a baby gives a watery eye rather than anything in the nose.",
    "lv": 2
   },
   {
    "q": "The adenoids sit?",
-   "a": "At the back of the nose, above the soft palate",
+   "a": "Above the soft palate",
    "w": [
     "On the nasal septum",
     "Inside the maxillary sinus",
     "At the base of the tongue"
    ],
-   "e": "Enlarged adenoids block nasal breathing in children and contribute to snoring.",
+   "e": "At the back of the nose, which is why enlarged adenoids block nasal breathing and change the voice without being visible in the mouth.",
    "lv": 2
   },
   {
@@ -351,24 +351,24 @@
   },
   {
    "q": "Why do viral infections cause lasting smell loss in some people?",
-   "a": "Damage to the olfactory epithelium and its supporting cells",
+   "a": "Damage to the olfactory epithelium",
    "w": [
     "The nose stays permanently blocked",
     "The tongue loses taste buds",
     "The sinuses fill with fluid for months"
    ],
-   "e": "Recovery is often slow and may be incomplete; smell training has modest evidence and is low risk.",
+   "e": "The supporting sustentacular cells are hit hardest. Most people recover as the epithelium regenerates, but it can take months, and smell training helps.",
    "lv": 3
   },
   {
    "q": "Parosmia after a viral illness is thought to come from?",
-   "a": "Regenerating nerve fibres wiring up imprecisely",
+   "a": "Nerve fibres rewiring imprecisely",
    "w": [
     "Permanent loss of all receptors",
     "Sinus infection",
     "Damage to the tongue"
    ],
-   "e": "Coffee and meat smelling foul is typical, and it usually settles over months.",
+   "e": "Axons regrow but reach the wrong glomeruli, so familiar smells arrive distorted and often disgusting. It is a sign of recovery, however unwelcome.",
    "lv": 3
   },
   {
@@ -384,24 +384,24 @@
   },
   {
    "q": "The ostiomeatal complex matters in sinus disease because?",
-   "a": "Several sinuses drain through that narrow common area",
+   "a": "Several sinuses drain through it",
    "w": [
     "It is where polyps always form",
     "It holds the olfactory nerves",
     "It separates nose from orbit"
    ],
-   "e": "Block it and the frontal, maxillary and anterior ethmoid sinuses all suffer, which is why surgery targets it.",
+   "e": "The maxillary, anterior ethmoid and frontal sinuses all drain through this one narrow area, so a small amount of swelling there blocks several sinuses at once.",
    "lv": 3
   },
   {
    "q": "The maxillary sinus drains poorly in an upright adult because?",
-   "a": "Its opening sits near the roof of the sinus",
+   "a": "Its opening sits near the roof",
    "w": [
     "It has no opening",
-    "It is the smallest sinus",
+    "It is the smallest of the sinuses",
     "Cilia do not line it"
    ],
-   "e": "Clearance depends on cilia working uphill, which is why it suffers when they are damaged.",
+   "e": "The ostium is high on the medial wall, so an upright adult has to move mucus uphill. Cilia manage it until they are overwhelmed by infection or swelling.",
    "lv": 3
   },
   {
@@ -417,112 +417,112 @@
   },
   {
    "q": "Why is a septal haematoma after nasal injury urgent?",
-   "a": "It can destroy the cartilage and collapse the bridge",
+   "a": "It can destroy the cartilage",
    "w": [
     "It always becomes cancerous",
     "It blocks the tear duct",
     "It causes permanent anosmia"
    ],
-   "e": "The cartilage is fed through the overlying lining; lift that off with blood and it dies within days. Drain it.",
+   "e": "The cartilage is fed only from the mucoperichondrium on each side. A haematoma lifts it off, the cartilage dies within days, and the bridge collapses into a saddle. Drain it, do not watch it.",
    "lv": 3
   },
   {
    "q": "Posterior nosebleeds differ from anterior ones because they?",
-   "a": "Bleed more heavily and are harder to control with pressure",
+   "a": "Bleed more heavily",
    "w": [
     "Are always painless",
     "Occur only in children",
     "Stop on their own quickly"
    ],
-   "e": "Often from the sphenopalatine artery, and they more often need packing or intervention.",
+   "e": "From the sphenopalatine artery, behind the reach of pinching. Blood runs down the throat rather than out, so the loss is easily underestimated.",
    "lv": 3
   },
   {
    "q": "Recurrent nosebleeds with visible small red spots on the lips and tongue suggest?",
-   "a": "Hereditary haemorrhagic telangiectasia",
+   "a": "Hereditary telangiectasia",
    "w": [
-    "Simple dry air",
-    "Nasal polyps",
-    "Allergic rhinitis"
+    "Simply very dry air",
+    "Nasal polyps bleeding",
+    "Allergic rhinitis in season"
    ],
-   "e": "Osler-Weber-Rendu. Worth recognising because of associated arteriovenous malformations in lung, liver and brain.",
+   "e": "Osler-Weber-Rendu. Recurrent nosebleeds with telangiectasia on the lips, tongue and fingers, often with a family history, and sometimes arteriovenous malformations in lung, liver or brain.",
    "lv": 3
   },
   {
    "q": "Saline nasal irrigation helps chronic sinus symptoms mainly by?",
-   "a": "Clearing mucus and irritants and improving mucociliary function",
+   "a": "Clearing mucus and irritants",
    "w": [
     "Killing bacteria directly",
     "Shrinking the turbinate bone",
     "Numbing the lining"
    ],
-   "e": "Modest but real benefit with few harms. Use cooled boiled or distilled water, never straight tap water.",
+   "e": "It is mechanical, not antibacterial: washing away mucus, allergens and irritants and helping the cilia work. Cheap, safe and genuinely effective in chronic sinus symptoms.",
    "lv": 3
   },
   {
    "q": "Why must nasal irrigation never use untreated tap water?",
-   "a": "Risk of introducing organisms such as Naegleria fowleri",
+   "a": "Risk of Naegleria fowleri",
    "w": [
     "Tap water is too cold",
     "Chlorine damages cilia",
     "It dilutes mucus too much"
    ],
-   "e": "Rare but usually fatal amoebic meningoencephalitis. Boiled and cooled, distilled or sterile water only.",
+   "e": "A rare but almost always fatal amoebic meningoencephalitis. Use boiled and cooled, distilled or sterile water, never straight from the tap.",
    "lv": 4
   },
   {
    "q": "Anosmia after head injury is often permanent because?",
-   "a": "The olfactory filaments are sheared at the cribriform plate",
+   "a": "The olfactory filaments are sheared",
    "w": [
-    "The nose is blocked by scar",
+    "The nose is blocked by scar tissue",
     "The tongue is injured",
     "The sinuses fill with blood"
    ],
-   "e": "Shearing as the brain moves against a fixed plate. It also carries a medicolegal weight patients rarely expect.",
+   "e": "The fine filaments passing through the cribriform plate shear as the brain moves against the skull. Some recovery is possible over a year or two, but much of it is permanent.",
    "lv": 4
   },
   {
    "q": "Unilateral nasal obstruction with bleeding in an adolescent boy should raise suspicion of?",
-   "a": "Juvenile nasopharyngeal angiofibroma",
+   "a": "Nasopharyngeal angiofibroma",
    "w": [
-    "A simple polyp",
-    "Allergic rhinitis",
-    "A deviated septum"
+    "A simple nasal polyp",
+    "Allergic rhinitis alone",
+    "A badly deviated septum"
    ],
-   "e": "Benign but highly vascular. Do not biopsy it in clinic: image it first.",
+   "e": "Benign but highly vascular and locally destructive, almost exclusively in adolescent boys. Never biopsy it in the clinic: it can bleed catastrophically.",
    "lv": 4
   },
   {
    "q": "Cocaine use can perforate the nasal septum because it?",
-   "a": "Constricts the vessels supplying the cartilage",
+   "a": "Constricts the cartilage's vessels",
    "w": [
     "Dissolves cartilage chemically",
     "Causes an allergic reaction",
     "Blocks the tear duct"
    ],
-   "e": "Repeated vasoconstriction starves the cartilage. Chronic inflammatory disease such as granulomatosis with polyangiitis can do the same.",
+   "e": "Intense vasoconstriction starves the septal cartilage, which has no blood supply of its own. Repeated use causes ischaemic necrosis and a perforation.",
    "lv": 4
   },
   {
    "q": "Samter's triad is?",
-   "a": "Asthma, nasal polyps and aspirin sensitivity",
+   "a": "Asthma, polyps, aspirin sensitivity",
    "w": [
-    "Asthma, eczema and hay fever",
+    "Asthma, eczema and hay fever together",
     "Polyps, anosmia and sinusitis",
     "Asthma, reflux and rhinitis"
    ],
-   "e": "Also called aspirin-exacerbated respiratory disease. Worth knowing before anyone reaches for an NSAID.",
+   "e": "Also called aspirin-exacerbated respiratory disease. Ask about it before recommending any NSAID to someone with polyps and asthma, because the reaction can be severe.",
    "lv": 4
   },
   {
-   "q": "Why is smell testing sometimes used in assessing suspected functional symptoms carefully?",
-   "a": "Because smell loss has objective tests, unlike many symptoms",
+   "q": "Why is formal smell testing useful when someone reports losing their sense of smell?",
+   "a": "It measures loss objectively",
    "w": [
-    "Because smell cannot be faked",
-    "Because smell loss proves a brain lesion",
-    "Because smell returns predictably"
+    "It identifies the exact virus",
+    "It predicts recovery precisely",
+    "It rules out a brain tumour"
    ],
-   "e": "Standardised scratch-and-sniff tests give a measurable result, but a poor score is never on its own proof of anything: test results inform, they do not label a person.",
+   "e": "Self-reported smell is unreliable in both directions: gradual loss is underestimated and partial recovery overestimated. A scratch-and-sniff test gives a number to follow over time, which also settles the question for anyone who has been told they are imagining it.",
    "lv": 4
   }
  ]

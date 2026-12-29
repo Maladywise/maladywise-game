@@ -340,13 +340,13 @@
   {
    "q": "What are you looking at?",
    "ctx": "A school note went home about an itchy scalp outbreak. This is what the microscope showed on a few hairs.",
-   "a": "Head lice eggs (nits)",
+   "a": "Head lice eggs",
    "w": [
     "Dandruff",
     "Hair casts",
-    "Scabies mites"
+    "Scabies mites in burrows"
    ],
-   "e": "Nits are glued on; dandruff and hair casts slide off. Nits more than about 1 cm from the scalp are usually empty shells, so they don't prove active infestation.",
+   "e": "These are nits. They are glued on; dandruff and hair casts slide off. Nits more than about 1 cm from the scalp are usually empty shells, so they don't prove an active infestation.",
    "lv": 2,
    "img": {
     "url": "/glimpsis/img/2026-11-25.jpg",
@@ -361,13 +361,13 @@
   {
    "q": "What's the diagnosis?",
    "ctx": "A 22-year-old swimmer with itchy, peeling, cracked skin between the toes.",
-   "a": "Tinea pedis (athlete's foot)",
+   "a": "Tinea pedis",
    "w": [
     "Pitted keratolysis",
     "Erythrasma",
     "Contact dermatitis"
    ],
-   "e": "Cracked toe webs are a common doorway for bacteria and a frequent cause of recurrent leg cellulitis, so check between the toes of anyone who gets it. The fourth web space is often the first to show.",
+   "e": "Athlete's foot. Cracked toe webs are a common doorway for bacteria and a frequent cause of recurrent leg cellulitis, so check between the toes of anyone who gets it.",
    "lv": 1,
    "img": {
     "url": "/glimpsis/img/2026-11-30.jpg",
@@ -382,13 +382,13 @@
   {
    "q": "What's the diagnosis?",
    "ctx": "A 25-year-old who felt tingling on the lip yesterday and now has small, tender blisters.",
-   "a": "Cold sore (herpes labialis)",
+   "a": "Cold sore",
    "w": [
     "Impetigo",
     "Angular cheilitis",
     "Aphthous ulcer"
    ],
-   "e": "WHO estimates about two in three people under 50 carry HSV-1, most without symptoms. Sunlight, illness and stress can wake it. Tingling a day ahead is typical, and the blister fluid is infectious.",
+   "e": "Herpes labialis. WHO estimates about two in three people under 50 carry HSV-1, most without symptoms. Sunlight, illness and stress can wake it, and the tingle comes a day ahead.",
    "lv": 1,
    "img": {
     "url": "/glimpsis/img/2026-12-08.jpg",
@@ -487,13 +487,13 @@
   {
    "q": "What's the diagnosis?",
    "ctx": "Christmas Eve: a 7-year-old with bright red cheeks a week after a mild cold. She feels perfectly well.",
-   "a": "Slapped cheek (fifth disease)",
+   "a": "Slapped cheek",
    "w": [
     "Scarlet fever",
     "Measles",
     "Sunburn"
    ],
-   "e": "By the time the rash appears the child is no longer infectious, so there's no need to keep them home. Pregnant contacts should see their doctor, as infection in pregnancy can rarely cause severe fetal anaemia.",
+   "e": "Fifth disease, from parvovirus B19. By the time the rash appears the child is no longer infectious, so there is no need to keep them home. Pregnant contacts should see their doctor.",
    "lv": 2,
    "img": {
     "url": "/glimpsis/img/2026-12-24.jpg",
@@ -720,13 +720,13 @@
   },
   {
    "q": "In 1854, John Snow traced a London cholera outbreak to?",
-   "a": "A water pump on Broad Street",
+   "a": "A water pump",
    "w": [
     "A bakery",
     "Sewer rats",
     "Fumes from the Thames"
    ],
-   "e": "He mapped the deaths house by house. Most people still blamed ‘miasma’, or bad air.",
+   "e": "The pump on Broad Street. He mapped the deaths house by house and had the handle removed. Most people still blamed 'miasma', or bad air.",
    "d": "2026-11-10",
    "src": "Triviosis #24"
   },
@@ -1116,25 +1116,25 @@
   },
   {
    "q": "Pontiac fever, caused by the same bacteria as Legionnaires’ disease, is?",
-   "a": "A mild flu-like illness without pneumonia",
+   "a": "A mild flu-like illness",
    "w": [
     "A severe brain infection",
     "A skin rash caught in spas",
     "A form of food poisoning"
    ],
-   "e": "Named after a 1968 outbreak in a Pontiac, Michigan health department building. Most people recover in a few days.",
+   "e": "Same bacteria as Legionnaires' disease but no pneumonia. Named after a 1968 outbreak in a Pontiac, Michigan health department building. Most people recover in a few days.",
    "d": "2026-11-21",
    "src": "Triviosis #35"
   },
   {
    "q": "Hospitals urge soap and water rather than alcohol gel during norovirus outbreaks because norovirus?",
-   "a": "Has no fatty envelope, so alcohol works poorly on it",
+   "a": "Has no fatty envelope",
    "w": [
     "Lives only on wet surfaces",
     "Is spread mainly through the air",
     "Is killed by soap but feeds on alcohol"
    ],
-   "e": "Envelope-free viruses shrug off alcohol. Rubbing and rinsing physically removes them.",
+   "e": "Alcohol gels work by dissolving a virus's fatty envelope, and norovirus has none, so they barely touch it. Rubbing and rinsing physically removes the virus instead.",
    "d": "2026-11-21",
    "src": "Triviosis #35"
   },
@@ -1142,11 +1142,11 @@
    "q": "Salmonella bacteria are named after?",
    "a": "Daniel Salmon, a US vet",
    "w": [
-    "The fish, salmon",
-    "A Spanish town",
-    "Salami"
+    "The fish of the same name",
+    "A town in Spain",
+    "The salami it was found in"
    ],
-   "e": "Daniel Elmer Salmon led the lab; his assistant Theobald Smith did much of the work. The US FDA is tracking several new Salmonella outbreaks this month.",
+   "e": "Daniel Elmer Salmon led the lab; his assistant Theobald Smith did much of the work and arguably deserved the name.",
    "d": "2026-11-23",
    "src": "Triviosis #37"
   },
@@ -1332,13 +1332,13 @@
   },
   {
    "q": "The 1803 Balmis Expedition carried smallpox vaccine from Spain to the Americas by?",
-   "a": "Passing it arm to arm among orphan boys",
+   "a": "Arm to arm among orphan boys",
    "w": [
-    "Freezing it in ice",
-    "Sealing it in glass tubes",
-    "Carrying infected cattle"
+    "Freezing it in blocks of ice",
+    "Sealing it inside glass tubes",
+    "Carrying infected cattle aboard"
    ],
-   "e": "Nurse Isabel Zendal cared for the boys. WHO has called her the first nurse in international mission.",
+   "e": "Twenty-two orphan boys were vaccinated in sequence so the live vaccine survived the voyage. Nurse Isabel Zendal cared for them, and WHO has called her the first nurse in international mission.",
    "d": "2026-12-05",
    "src": "Triviosis #49"
   },
@@ -1406,11 +1406,11 @@
    "q": "A traveller back from sub-Saharan Africa has a fever. Which test is the urgent first priority?",
    "a": "Malaria film or rapid test",
    "w": [
-    "Ebola PCR test",
-    "Typhoid serology",
-    "Dengue antibody test"
+    "An urgent Ebola PCR test",
+    "Typhoid serology testing",
+    "A dengue antibody test"
    ],
-   "e": "Falciparum malaria can turn severe within a day, and one negative film isn't enough: repeat 12–24 hours apart. Malaria is far more common in returned travellers than Ebola.",
+   "e": "Falciparum malaria can turn severe within a day, and one negative film is not enough: repeat 12 to 24 hours apart. It is far more common in returned travellers than the frightening alternatives.",
    "d": "2026-12-08",
    "src": "Triviosis #52"
   },
@@ -1452,13 +1452,13 @@
   },
   {
    "q": "Rabies was long called ‘hydrophobia’ because?",
-   "a": "Swallowing triggers painful throat spasms, so patients dread drinking",
+   "a": "Swallowing triggers painful spasms",
    "w": [
     "Patients sweat out their body water so fast",
     "The virus survives only in fresh running water",
     "Infected animals keep well away from rivers"
    ],
-   "e": "It isn’t a fear of water itself but of the agony of swallowing, even when desperately thirsty. Early doctors used the word as a synonym for rabies.",
+   "e": "It is not a fear of water itself but of the agony of swallowing, even when desperately thirsty. Early doctors used hydrophobia as a synonym for rabies.",
    "d": "2026-12-09",
    "src": "Triviosis #53"
   },
@@ -1968,13 +1968,13 @@
   },
   {
    "q": "World Braille Day marks the birthday of Louis Braille. How did he lose his sight?",
-   "a": "An accident with a tool in his father’s workshop, then infection",
+   "a": "A workshop accident, then infection",
    "w": [
     "Measles during an epidemic as a small child",
     "Glaucoma that went untreated for several years",
     "He was born blind, as his brother had been"
    ],
-   "e": "He was three. The infection spread to both eyes.",
+   "e": "He stabbed his eye with an awl in his father's workshop as a toddler; the infection spread to the other eye. He devised his reading system as a teenager.",
    "d": "2027-01-04",
    "src": "Triviosis #79"
   },
@@ -1994,9 +1994,9 @@
    "q": "Psittacosis, a pneumonia, is caught from?",
    "a": "Parrots and other birds",
    "w": [
-    "Dogs",
-    "Fish",
-    "Cows"
+    "Dogs and other pets",
+    "Fish in aquariums",
+    "Cows and cattle"
    ],
    "e": "Breathing in dried droppings or feather dust.",
    "d": "2027-01-05",
@@ -2200,13 +2200,13 @@
   },
   {
    "q": "Which infection is a classic trigger?",
-   "a": "Campylobacter gastroenteritis",
+   "a": "Campylobacter",
    "w": [
     "Tooth decay",
-    "Head lice",
-    "Tinea"
+    "Head lice infestation",
+    "Tinea of the feet"
    ],
-   "e": "Many cases follow a respiratory or gut infection in the previous weeks. Zika virus was linked to outbreaks.",
+   "e": "Campylobacter gastroenteritis is the classic trigger for Guillain-Barre syndrome, usually one to three weeks after the diarrhoea has settled.",
    "d": "2026-01-01",
    "src": "Guillain–Barré Syndrome Quiz",
    "href": "/guillain-barre-syndrome-quiz/"
@@ -2226,13 +2226,13 @@
   },
   {
    "q": "An ALT in the thousands most suggests…",
-   "a": "Acute hepatitis, paracetamol overdose or poor liver blood flow",
+   "a": "Hepatitis, paracetamol, ischaemia",
    "w": [
-    "A recent fatty meal",
-    "Gilbert’s syndrome",
-    "Fatty liver from weight"
+    "A recent large fatty meal",
+    "Gilbert's syndrome alone",
+    "Fatty liver from excess weight"
    ],
-   "e": "Very high ALT is urgent. Chronic hepatitis B or C often causes only small rises, so size doesn’t always match seriousness.",
+   "e": "An ALT in the thousands means hepatocytes are dying in bulk: acute viral hepatitis, paracetamol overdose, or a liver starved of blood flow. Fatty liver and Gilbert's never get near it.",
    "d": "2026-01-01",
    "src": "High ALT Quiz",
    "href": "/high-alt-quiz/"
@@ -2278,39 +2278,39 @@
   },
   {
    "q": "A large branching ‘staghorn’ stone is classically linked to…",
-   "a": "Repeated urinary infections (struvite stones)",
+   "a": "Repeated urinary infections",
    "w": [
-    "Too much water",
+    "Drinking too much water",
     "Vitamin C deficiency",
-    "High-fibre diets"
+    "A high-fibre diet"
    ],
-   "e": "Certain bacteria make urine alkaline and build these stones. They usually need surgery.",
+   "e": "Struvite stones, formed when urease-producing bacteria such as Proteus alkalinise the urine. They can fill the whole collecting system and need removing, not dissolving.",
    "d": "2026-01-01",
    "src": "Kidney Stones Quiz",
    "href": "/kidney-stones-quiz/"
   },
   {
    "q": "Which medicines can worsen myasthenia gravis?",
-   "a": "Some antibiotics, magnesium and beta blockers",
+   "a": "Some antibiotics and magnesium",
    "w": [
-    "Vitamin D and calcium",
+    "Vitamin D and calcium tablets",
     "Saline drips and fluids",
     "Paracetamol and ibuprofen"
    ],
-   "e": "Always tell prescribers you have MG. Many infections and medicines can trigger a flare.",
+   "e": "Aminoglycosides, macrolides and fluoroquinolones, along with magnesium and beta blockers, can all unmask or worsen myasthenia. Check any new drug against a myasthenia list before prescribing.",
    "d": "2026-01-01",
    "src": "Myasthenia Gravis Quiz",
    "href": "/myasthenia-gravis-quiz/"
   },
   {
    "q": "What does vaginal oestrogen treat?",
-   "a": "Dryness, pain with sex and recurrent bladder infections",
+   "a": "Dryness and painful sex",
    "w": [
-    "Weight gain",
-    "Hair thinning",
+    "Generalised weight gain",
+    "Thinning of the hair",
     "Hot flushes all over the body"
    ],
-   "e": "Low-dose vaginal oestrogen is very safe and can be used long term.",
+   "e": "Vaginal oestrogen treats genitourinary symptoms: dryness, painful sex and recurrent urinary infections. It does little for hot flushes, which need systemic treatment.",
    "d": "2026-01-01",
    "src": "Perimenopause Quiz",
    "href": "/perimenopause-quiz/"
@@ -2330,13 +2330,13 @@
   },
   {
    "q": "Which feature points to pneumonia rather than bronchitis?",
-   "a": "Fever with a high respiratory rate and focal chest signs",
+   "a": "High respiratory rate, focal signs",
    "w": [
-    "A cough lasting three days",
+    "A cough lasting only three days",
     "A sore throat beforehand",
     "Yellow or green sputum"
    ],
-   "e": "Sputum colour does not distinguish bacterial from viral, and never has.",
+   "e": "Respiratory rate is the most useful bedside sign and the one most often not counted. Sputum colour says nothing about whether it is bacterial.",
    "d": "2026-01-01",
    "src": "Pneumonia Quiz",
    "href": "/pneumonia-quiz/"
@@ -2408,13 +2408,13 @@
   },
   {
    "q": "Which is a true complication of pneumonia?",
-   "a": "Empyema: infected fluid in the pleural space",
+   "a": "Empyema",
    "w": [
     "Asthma developing within a week",
     "Permanent loss of one lung",
     "Diabetes"
    ],
-   "e": "Fluid that does not settle, or a swinging fever, suggests it. It usually needs drainage, not just more antibiotics.",
+   "e": "Infected fluid in the pleural space. It needs drainage as well as antibiotics, so a patient not improving after a few days deserves a repeat image.",
    "d": "2026-01-01",
    "src": "Pneumonia Quiz",
    "href": "/pneumonia-quiz/"
@@ -2447,13 +2447,13 @@
   },
   {
    "q": "What is the outlook for most people with POTS?",
-   "a": "Many improve over a few years, especially after a virus",
+   "a": "Many improve over a few years",
    "w": [
     "It always gets worse with age",
     "It never changes once it starts",
     "It usually shortens life expectancy"
    ],
-   "e": "Treatment can make a big difference in the meantime.",
+   "e": "Especially where it followed a virus. It is not progressive and does not shorten life, which is worth saying plainly to someone who has been told otherwise.",
    "d": "2026-01-01",
    "src": "POTS Quiz",
    "href": "/pots-quiz/"
@@ -2499,13 +2499,13 @@
   },
   {
    "q": "Can someone have sepsis with a normal temperature?",
-   "a": "Yes, and a low temperature is a worse sign",
+   "a": "Yes; a low temperature is worse",
    "w": [
     "No, fever is always present",
     "Only if they have taken paracetamol",
     "Only in children"
    ],
-   "e": "Older people, people on steroids and the very unwell often run cool. Hypothermia with infection carries a higher mortality than fever.",
+   "e": "Hypothermia in sepsis carries a worse outlook than fever. Older and immunosuppressed people in particular may never mount a temperature.",
    "d": "2026-01-01",
    "src": "Sepsis Quiz",
    "href": "/sepsis-quiz/"
@@ -2551,13 +2551,13 @@
   },
   {
    "q": "Which statement about fluids in sepsis is correct?",
-   "a": "Early fluid is given, then reassessed: more is not always better",
+   "a": "Give fluid early, then reassess",
    "w": [
     "As much fluid as possible, as fast as possible",
     "Only oral fluids are used",
     "Fluids are withheld until cultures return"
    ],
-   "e": "Too much fluid causes pulmonary oedema and worsens outcomes. Give a measured amount, then look at the response.",
+   "e": "Early fluid matters, but so does stopping: unmeasured volume causes harm. Reassess after each bolus rather than running a fixed total.",
    "d": "2026-01-01",
    "src": "Sepsis Quiz",
    "href": "/sepsis-quiz/"
@@ -2566,9 +2566,9 @@
    "q": "Which common infection is the usual sepsis source in a frail older person with no cough?",
    "a": "Urinary tract infection",
    "w": [
-    "Conjunctivitis",
-    "Sinusitis",
-    "Tonsillitis"
+    "Acute conjunctivitis in one eye",
+    "Bacterial sinusitis",
+    "Acute tonsillitis"
    ],
    "e": "Confusion and a fall may be the only signs. Asymptomatic bacteria in the urine of an older person is NOT sepsis and does not need antibiotics by itself.",
    "d": "2026-01-01",
@@ -2577,26 +2577,26 @@
   },
   {
    "q": "What is the biggest practical barrier to treating sepsis early?",
-   "a": "Recognising it: the early signs look like an ordinary infection",
+   "a": "Recognising it early",
    "w": [
     "Lack of blood culture bottles",
     "Antibiotic supply",
     "Waiting for a chest X-ray"
    ],
-   "e": "Hence the standard question when someone is unexpectedly unwell: could this be sepsis?",
+   "e": "The early signs look like any infection, and the treatments are cheap and available. Recognition is the bottleneck, which is why screening tools exist at triage.",
    "d": "2026-01-01",
    "src": "Sepsis Quiz",
    "href": "/sepsis-quiz/"
   },
   {
    "q": "Which virus causes shingles?",
-   "a": "The chickenpox virus (varicella zoster)",
+   "a": "The chickenpox virus",
    "w": [
     "The measles virus",
     "The flu virus",
     "The cold sore virus"
    ],
-   "e": "After chickenpox, the virus sleeps in nerve roots and can wake up years later.",
+   "e": "Varicella zoster, reactivating from the dorsal root ganglia where it has been dormant since childhood chickenpox.",
    "d": "2026-01-01",
    "src": "Shingles Quiz",
    "href": "/shingles-quiz/"
@@ -2668,26 +2668,26 @@
   },
   {
    "q": "Which test diagnoses malaria?",
-   "a": "A thick and thin blood film, or a rapid antigen test",
+   "a": "A blood film or rapid test",
    "w": [
-    "A chest X-ray",
-    "A stool culture",
-    "A throat swab"
+    "A chest X-ray of the lungs",
+    "A stool culture sample",
+    "A swab from the throat"
    ],
-   "e": "A single negative film does not exclude it. Guidance is to repeat at 12 to 24 hours and again, up to three times, if suspicion remains.",
+   "e": "Thick films find the parasite, thin films identify the species and count the parasitaemia. A single negative does not exclude it: repeat 12 to 24 hours apart.",
    "d": "2026-01-01",
    "src": "Tropical Medicine Quiz",
    "href": "/tropical-medicine-quiz/"
   },
   {
    "q": "Dengue is spread by a mosquito that bites mainly when?",
-   "a": "During the day, especially early morning and late afternoon",
+   "a": "During the day",
    "w": [
     "Only at night",
     "Only indoors after dark",
     "Only at midnight"
    ],
-   "e": "<i>Aedes aegypti</i> is a daytime biter, which is why night-time nets alone do not protect against dengue.",
+   "e": "Aedes aegypti bites by day, peaking early morning and late afternoon, so a bed net at night protects you from malaria but not from dengue.",
    "d": "2026-01-01",
    "src": "Tropical Medicine Quiz",
    "href": "/tropical-medicine-quiz/"
@@ -2733,13 +2733,13 @@
   },
   {
    "q": "Why is strongyloidiasis dangerous in someone given steroids?",
-   "a": "The worm can multiply uncontrollably, causing a fatal hyperinfection",
+   "a": "It can cause fatal hyperinfection",
    "w": [
     "It becomes resistant to treatment",
     "Steroids make the itch worse",
     "It stops the worm being detected"
    ],
-   "e": "The parasite can persist for decades after exposure. Screening before immunosuppression is standard for anyone with a tropical or remote Australian history.",
+   "e": "Strongyloides completes its whole life cycle inside the host, so immunosuppression lets it multiply unchecked. Screen before steroids in anyone from an endemic area, however long ago.",
    "d": "2026-01-01",
    "src": "Tropical Medicine Quiz",
    "href": "/tropical-medicine-quiz/"
@@ -2759,11 +2759,11 @@
   },
   {
    "q": "Which is a classic bladder infection symptom?",
-   "a": "Burning and frequent, urgent weeing",
+   "a": "Burning and frequent weeing",
    "w": [
-    "Swollen ankles",
-    "Ringing in the ears",
-    "An itchy scalp"
+    "Swollen ankles and feet",
+    "Ringing in both ears",
+    "An itchy, flaky scalp"
    ],
    "e": "Blood in the urine and lower tummy pain are common too.",
    "d": "2026-01-01",
@@ -2824,13 +2824,13 @@
   },
   {
    "q": "Should cloudy or smelly urine alone be treated with antibiotics in an older person?",
-   "a": "No: bacteria without symptoms usually shouldn’t be treated",
+   "a": "No: not without symptoms",
    "w": [
     "Yes, always",
     "Only if it smells strongly",
     "Yes, with a long course"
    ],
-   "e": "Asymptomatic bacteriuria is common in older people. Treating it causes side effects and resistance without benefit. Pregnancy is the exception.",
+   "e": "Asymptomatic bacteriuria is common in older people and treating it causes harm without benefit. Cloudy or strong-smelling urine alone is not a symptom. Pregnancy is the main exception.",
    "d": "2026-01-01",
    "src": "UTI Quiz",
    "href": "/uti-quiz/"
