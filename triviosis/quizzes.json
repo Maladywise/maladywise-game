@@ -7890,7 +7890,7 @@
  {
   "date": "2026-12-30",
   "number": 74,
-  "difficulty": "Medium",
+  "difficulty": "Hard",
   "theme": "Bile ducts, blood tests for cancer, and a nod to Tiger",
   "questions": [
    {
@@ -8238,24 +8238,24 @@
     "e": "Christmas Day came first, then Boxing Day, then New Year's Day (Phillips et al, Circulation 2004). Delayed help-seeking over the holidays is one suspected reason."
    },
    {
-    "q": "Today is Charles Goodyear’s birthday. Vulcanisation, the process he found, involves heating rubber with?",
-    "a": "Sulfur",
+    "q": "A death from Powassan virus in Illinois made headlines this week. Powassan belongs to the same virus family as?",
+    "a": "Dengue and West Nile",
     "w": [
-     "Lead",
-     "Salt",
-     "Charcoal"
+     "Measles and mumps",
+     "Influenza and RSV",
+     "Rabies and Ebola"
     ],
-    "e": "A lucky spill on a hot stove, according to the legend. He died in debt."
+    "e": "It's a flavivirus, spread mainly by deer and woodchuck ticks. About 1 in 10 people with brain infection die, and about half of survivors have lasting problems (CDC)."
    },
    {
-    "q": "Natural latex comes from which tree?",
-    "a": "Hevea brasiliensis",
+    "q": "The expanding, often bullseye-like rash of early Lyme disease is called?",
+    "a": "Erythema migrans",
     "w": [
-     "Eucalyptus globulus",
-     "Ficus benjamina",
-     "Acacia senegal"
+     "Erythema marginatum",
+     "Erythema multiforme",
+     "Erythema nodosum"
     ],
-    "e": "From the Amazon, famously smuggled to Asian plantations in the 1870s."
+    "e": "It appears in about 7 to 8 in 10 people with Lyme disease, and it's rarely itchy or painful (CDC)."
    },
    {
     "q": "Today is Tiger Woods’s birthday. He won the 2019 Masters less than two years after surgery on his?",
@@ -8265,17 +8265,17 @@
      "Left hip",
      "Right shoulder"
     ],
-    "e": "A spinal fusion in 2017, then his 15th major title. Few had seen that coming."
+    "e": "Back surgery in 2017, then his 15th major title. Few had seen that coming."
    },
    {
-    "q": "Golfer’s elbow is pain at the?",
-    "a": "Medial epicondyle",
+    "q": "Which liver disease, closely tied to ulcerative colitis, carries up to about a 1 in 5 lifetime risk of cholangiocarcinoma?",
+    "a": "Primary sclerosing cholangitis",
     "w": [
-     "Lateral epicondyle",
-     "Olecranon",
-     "Radial head"
+     "Primary biliary cholangitis",
+     "Autoimmune hepatitis",
+     "Haemochromatosis"
     ],
-    "e": "Tennis elbow gets the outside. Most sufferers have played neither, which rather spoils the naming."
+    "e": "Most people with PSC also have inflammatory bowel disease, usually ulcerative colitis. PBC is the one that mostly affects middle-aged women and rarely causes bile duct cancer."
    },
    {
     "q": "Herman Boerhaave, born on this date in 1668, described the oesophageal rupture named after him in 1724, in?",
@@ -8346,44 +8346,44 @@
     "e": "In a 2023 study of 165 adults, a too-small cuff gave higher readings in 39% of people. Size the cuff to the arm, every time."
    },
    {
-    "q": "Caroline Hampton, the nurse who became William Halsted’s wife, is the reason surgical rubber gloves exist. Why?",
-    "a": "Antiseptics were harming her hands",
+    "q": "CDC says a tick carrying Lyme bacteria usually has to stay attached for how long before it passes them on?",
+    "a": "More than 24 hours",
     "w": [
-     "She was allergic to soap",
-     "She wanted warmer hands",
-     "She needed a better grip on instruments"
+     "About 10 minutes",
+     "About 2 hours",
+     "About a week"
     ],
-    "e": "Goodyear made her some thin ones. The romance wrote itself, and everyone else followed later."
+    "e": "That's why a daily tick check works for Lyme. Some tick viruses, Powassan among them, can pass on far faster."
    },
    {
-    "q": "People with latex allergy may also react to which fruits?",
-    "a": "Banana, avocado and kiwi",
+    "q": "Queensland tick typhus, found along Australia's east coast, is treated first line with?",
+    "a": "Doxycycline",
     "w": [
-     "Apple, pear and peach",
-     "Orange, lemon and lime",
-     "Strawberry, raspberry and grape"
+     "Amoxicillin",
+     "Cefalexin",
+     "Flucloxacillin"
     ],
-    "e": "Latex-fruit syndrome. The proteins look similar, and the immune system isn’t fussy."
+    "e": "It's caused by Rickettsia australis. Look for a small black scab, an eschar, where the tick bit (AJGP 2018)."
    },
    {
-    "q": "The Ottawa ankle rules help decide?",
-    "a": "Whether an ankle injury needs an X-ray",
+    "q": "Lirafugratinib, approved by the FDA in September 2026 for previously treated cholangiocarcinoma, targets which rearranged gene?",
+    "a": "FGFR2",
     "w": [
-     "How long to rest",
-     "Whether to strap the ankle",
-     "When to return to sport"
+     "IDH1",
+     "HER2",
+     "KRAS"
     ],
-    "e": "Cut needless X-rays while missing almost no fractures. A small victory for common sense."
+    "e": "FGFR2 rearrangements drive roughly 10 to 20% of these cancers. In its trial, tumours shrank substantially in 46% of people. IDH1 is a different target, with its own drug (ivosidenib)."
    },
    {
-    "q": "France won the women’s European handball title on 20 December. In pivoting sports like handball, non-contact ACL tears occur several times more often in which group of athletes?",
-    "a": "Women",
+    "q": "Which procedure can both image a biliary blockage and relieve it on the spot with a stent?",
+    "a": "ERCP",
     "w": [
-     "Men",
-     "Older players",
-     "Tall players"
+     "MRCP",
+     "HIDA scan",
+     "CT cholangiography"
     ],
-    "e": "Women tear the ACL roughly two to eight times as often as men in the same sport. Some of the first prevention trials were run in Norwegian women’s handball, and neuromuscular warm-ups now cut non-contact ACL tears in female athletes by about two-thirds in pooled trials."
+    "e": "MRCP gives beautiful pictures and touches nothing. ERCP goes in through the duodenum with a camera, so it can clear stones and place stents. Being invasive, it carries real risks, so it is kept for when treatment is likely to be needed."
    },
    {
     "q": "Mackler’s triad of Boerhaave syndrome is vomiting, lower chest pain and?",
@@ -11788,6 +11788,2706 @@
      "Reflux"
     ],
     "e": "An emergency."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "number": 110,
+  "difficulty": "Medium",
+  "theme": "World Cancer Day: finding it early",
+  "questions": [
+   {
+    "q": "World Cancer Day falls today. Australia's bowel cancer screening test is posted to people in which age range?",
+    "a": "45 to 74",
+    "w": [
+     "18 to 40",
+     "Over 80 only",
+     "Anyone who asks for one"
+    ],
+    "e": "Free, in the post, every two years. Doing it cuts the chance of dying from bowel cancer by about 15 to 25 per cent."
+   },
+   {
+    "q": "Cervical screening in Australia now looks first for which thing?",
+    "a": "Human papillomavirus",
+    "w": [
+     "Abnormal cells under a microscope",
+     "Blood in the sample",
+     "Bacteria"
+    ],
+    "e": "HPV first, cytology second. It picks up more, which is why the interval stretched to five years."
+   },
+   {
+    "q": "Breast screening by mammogram is offered free in Australia from what age?",
+    "a": "40, and actively invited from 50",
+    "w": [
+     "25",
+     "65",
+     "Only after a lump is found"
+    ],
+    "e": "Invitations start at 50 and run to 74, but women from 40 can book one."
+   },
+   {
+    "q": "Which of these is the single biggest preventable cause of cancer worldwide?",
+    "a": "Tobacco",
+    "w": [
+     "Mobile phones",
+     "Artificial sweeteners",
+     "Microwave ovens"
+    ],
+    "e": "Tobacco is behind roughly a fifth of all cancer deaths. The other three are not causes at all."
+   },
+   {
+    "q": "A mole that has changed shape, colour or size over a few months should be?",
+    "a": "Checked by a doctor",
+    "w": [
+     "Watched for another year",
+     "Scraped off at home",
+     "Covered with a plaster"
+    ],
+    "e": "Change is the single most useful melanoma sign. Early melanoma is usually curable with surgery alone."
+   },
+   {
+    "q": "Coughing up blood for more than a week in a long-term smoker needs?",
+    "a": "A chest X-ray and a prompt appointment",
+    "w": [
+     "Cough syrup and rest at home",
+     "A week of antibiotics and review",
+     "Nothing at all unless it hurts"
+    ],
+    "e": "It is often something benign, but lung cancer has to be excluded, and early is everything."
+   },
+   {
+    "q": "Which vaccine prevents a cancer?",
+    "a": "HPV vaccine",
+    "w": [
+     "Tetanus vaccine",
+     "Flu vaccine",
+     "Whooping cough vaccine"
+    ],
+    "e": "HPV vaccination prevents nearly all cervical cancer, plus many mouth, throat and anal cancers. Hepatitis B is the other."
+   },
+   {
+    "q": "Unintentional weight loss of more than 5 per cent in six months should prompt?",
+    "a": "A medical review",
+    "w": [
+     "A bigger lunch",
+     "Nothing, if the person feels fine",
+     "A gym membership"
+    ],
+    "e": "It is one of the few symptoms that raises the odds of cancer across many sites at once."
+   },
+   {
+    "q": "Which statement about sunscreen and skin cancer is right?",
+    "a": "Regular use reduces melanoma risk",
+    "w": [
+     "It only prevents sunburn, not cancer",
+     "It increases risk",
+     "It makes no difference"
+    ],
+    "e": "An Australian trial found daily use roughly halved melanoma rates over ten years of follow-up."
+   },
+   {
+    "q": "Most cancers in Australia are diagnosed in people over which age?",
+    "a": "60",
+    "w": [
+     "20",
+     "35",
+     "90"
+    ],
+    "e": "Age is the single strongest risk factor, which is why screening programmes are built around it."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "number": 111,
+  "difficulty": "Hard",
+  "theme": "Screens, thumbs and phones",
+  "questions": [
+   {
+    "q": "The iPhone was unveiled on this date in 2007. ‘Texting thumb’ is usually?",
+    "a": "De Quervain’s tenosynovitis",
+    "w": [
+     "Carpal tunnel syndrome",
+     "Trigger thumb only",
+     "Gout"
+    ],
+    "e": "Inflamed tendons at the base of the thumb."
+   },
+   {
+    "q": "‘Cubital tunnel syndrome’ from holding a phone to your ear with a bent elbow squeezes the?",
+    "a": "Ulnar nerve",
+    "w": [
+     "Median nerve",
+     "Radial nerve",
+     "Axillary nerve"
+    ],
+    "e": "Tingling in the ring and little fingers."
+   },
+   {
+    "q": "Blue light from screens at night mainly affects sleep by suppressing?",
+    "a": "Melatonin",
+    "w": [
+     "Cortisol",
+     "Insulin",
+     "Adrenaline"
+    ],
+    "e": "Light, of any colour, tells the brain it’s daytime."
+   },
+   {
+    "q": "‘Text neck’ refers to?",
+    "a": "Neck and upper back strain from looking down",
+    "w": [
+     "A contact rash from phone case materials",
+     "A swollen thyroid from pressure on the neck",
+     "Hearing loss from holding the phone to the ear"
+    ],
+    "e": "Tilting the head forward multiplies the load on the neck."
+   },
+   {
+    "q": "Phones carry bacteria. Compared with a toilet seat, studies often find phones carry?",
+    "a": "More bacteria",
+    "w": [
+     "Far fewer",
+     "None",
+     "Only viruses"
+    ],
+    "e": "Toilet seats get cleaned more often."
+   },
+   {
+    "q": "Which eye problem from screen use causes dry, tired eyes?",
+    "a": "Digital eye strain",
+    "w": [
+     "Glaucoma",
+     "Cataract",
+     "Retinal detachment"
+    ],
+    "e": "We blink less when staring at screens."
+   },
+   {
+    "q": "The ‘20-20-20 rule’ suggests every 20 minutes, look at something 20 feet away for?",
+    "a": "20 seconds",
+    "w": [
+     "20 minutes",
+     "2 seconds",
+     "20 breaths"
+    ],
+    "e": "It relaxes the focusing muscles."
+   },
+   {
+    "q": "‘Phantom vibration syndrome’ is?",
+    "a": "Feeling a phone buzz that didn’t",
+    "w": [
+     "Hearing a ring in your ear",
+     "A heart rhythm problem",
+     "Tingling from a phone battery"
+    ],
+    "e": "Most heavy phone users report it."
+   },
+   {
+    "q": "Which phone feature helps paramedics even when your phone is locked?",
+    "a": "Medical ID (emergency health info)",
+    "w": [
+     "Face ID (facial recognition unlock)",
+     "Do Not Disturb (silences alerts)",
+     "Airplane mode (radios switched off)"
+    ],
+    "e": "Paramedics can see allergies, medicines and contacts."
+   },
+   {
+    "q": "Hearing damage from earbuds depends on volume and?",
+    "a": "How long you listen",
+    "w": [
+     "The brand of phone",
+     "The genre of song",
+     "The battery level"
+    ],
+    "e": "The 60/60 rule: under 60% volume, under 60 minutes at a time."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "number": 112,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "Today’s date, written 11/23, gives the start of the Fibonacci sequence. Which number comes next after 5, 8, 13?",
+    "a": "21",
+    "w": [
+     "18",
+     "20",
+     "26"
+    ],
+    "e": "Add the last two. That’s all of it, and medieval Italian rabbits never looked back."
+   },
+   {
+    "q": "The ratio of neighbouring Fibonacci numbers closes in on the golden ratio, which is about?",
+    "a": "1.618",
+    "w": [
+     "1.414",
+     "2.718",
+     "3.142"
+    ],
+    "e": "Beware anyone who says your navel proves it. The body is less tidy than the internet."
+   },
+   {
+    "q": "Peter Roget, born on this date, wrote the first thesaurus and was also a?",
+    "a": "Doctor",
+    "w": [
+     "Sailor",
+     "Priest",
+     "Farmer"
+    ],
+    "e": "He started his word lists to cope with depression."
+   },
+   {
+    "q": "‘-itis’ at the end of a word means?",
+    "a": "Inflammation",
+    "w": [
+     "Removal",
+     "Pain",
+     "Tumour"
+    ],
+    "e": "Tonsillitis: inflamed tonsils."
+   },
+   {
+    "q": "National Puzzle Day. A woman with fatigue, cold intolerance, weight gain and constipation most likely has?",
+    "a": "Hypothyroidism",
+    "w": [
+     "Hyperthyroidism",
+     "Diabetes",
+     "Anaemia only"
+    ],
+    "e": "TSH is high."
+   },
+   {
+    "q": "Fever, neck stiffness and a non-blanching rash in a teenager means?",
+    "a": "Meningococcal disease until proven otherwise",
+    "w": [
+     "Measles, which also causes fever and rash",
+     "An allergic reaction to a new medicine",
+     "Severe sunburn with fever and chills"
+    ],
+    "e": "Give antibiotics immediately."
+   },
+   {
+    "q": "World Cancer Day falls today. Australia's bowel cancer screening test is posted to people in which age range?",
+    "a": "45 to 74",
+    "w": [
+     "18 to 40",
+     "Over 80 only",
+     "Anyone who asks for one"
+    ],
+    "e": "Free, in the post, every two years. Doing it cuts the chance of dying from bowel cancer by about 15 to 25 per cent."
+   },
+   {
+    "q": "Cervical screening in Australia now looks first for which thing?",
+    "a": "Human papillomavirus",
+    "w": [
+     "Abnormal cells under a microscope",
+     "Blood in the sample",
+     "Bacteria"
+    ],
+    "e": "HPV first, cytology second. It picks up more, which is why the interval stretched to five years."
+   },
+   {
+    "q": "The iPhone was unveiled on this date in 2007. ‘Texting thumb’ is usually?",
+    "a": "De Quervain’s tenosynovitis",
+    "w": [
+     "Carpal tunnel syndrome",
+     "Trigger thumb only",
+     "Gout"
+    ],
+    "e": "Inflamed tendons at the base of the thumb."
+   },
+   {
+    "q": "‘Cubital tunnel syndrome’ from holding a phone to your ear with a bent elbow squeezes the?",
+    "a": "Ulnar nerve",
+    "w": [
+     "Median nerve",
+     "Radial nerve",
+     "Axillary nerve"
+    ],
+    "e": "Tingling in the ring and little fingers."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "number": 113,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "Body mass index is calculated as weight in kilograms divided by?",
+    "a": "Height in metres, squared",
+    "w": [
+     "Height in metres",
+     "Height in centimetres",
+     "Waist in metres"
+    ],
+    "e": "A population tool from Adolphe Quetelet in the 1830s, who was an astronomer and statistician, not a doctor."
+   },
+   {
+    "q": "On a fictional chart, a 20 kg child is due paracetamol at 15 mg/kg. That dose is?",
+    "a": "300 mg",
+    "w": [
+     "150 mg",
+     "200 mg",
+     "500 mg"
+    ],
+    "e": "20 times 15. Yes, it’s that simple. And yes, people still check it twice, as they should."
+   },
+   {
+    "q": "‘-ectomy’ means?",
+    "a": "Cutting something out",
+    "w": [
+     "Looking inside",
+     "A scar",
+     "A blockage"
+    ],
+    "e": "Appendicectomy: removing the appendix."
+   },
+   {
+    "q": "‘Cardio’ refers to the?",
+    "a": "Heart",
+    "w": [
+     "Lungs",
+     "Brain",
+     "Skin"
+    ],
+    "e": "From Greek kardia."
+   },
+   {
+    "q": "Sudden worst-ever headache, ‘like a thunderclap’, suggests?",
+    "a": "Subarachnoid haemorrhage",
+    "w": [
+     "Migraine",
+     "Tension headache",
+     "Sinusitis"
+    ],
+    "e": "Needs urgent CT."
+   },
+   {
+    "q": "A young man with back stiffness worse in the morning, better with exercise, has?",
+    "a": "Ankylosing spondylitis (axial spondyloarthritis)",
+    "w": [
+     "Disc prolapse pressing on a nerve root",
+     "Muscle strain from heavy lifting",
+     "Kidney stones passing down the ureter"
+    ],
+    "e": "Inflammatory back pain pattern."
+   },
+   {
+    "q": "Breast screening by mammogram is offered free in Australia from what age?",
+    "a": "40, and actively invited from 50",
+    "w": [
+     "25",
+     "65",
+     "Only after a lump is found"
+    ],
+    "e": "Invitations start at 50 and run to 74, but women from 40 can book one."
+   },
+   {
+    "q": "Which of these is the single biggest preventable cause of cancer worldwide?",
+    "a": "Tobacco",
+    "w": [
+     "Mobile phones",
+     "Artificial sweeteners",
+     "Microwave ovens"
+    ],
+    "e": "Tobacco is behind roughly a fifth of all cancer deaths. The other three are not causes at all."
+   },
+   {
+    "q": "Blue light from screens at night mainly affects sleep by suppressing?",
+    "a": "Melatonin",
+    "w": [
+     "Cortisol",
+     "Insulin",
+     "Adrenaline"
+    ],
+    "e": "Light, of any colour, tells the brain it’s daytime."
+   },
+   {
+    "q": "‘Text neck’ refers to?",
+    "a": "Neck and upper back strain from looking down",
+    "w": [
+     "A contact rash from phone case materials",
+     "A swollen thyroid from pressure on the neck",
+     "Hearing loss from holding the phone to the ear"
+    ],
+    "e": "Tilting the head forward multiplies the load on the neck."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "number": 114,
+  "difficulty": "Easy",
+  "theme": "Bones and breaks",
+  "questions": [
+   {
+    "q": "How many bones are in an adult human skeleton?",
+    "a": "206",
+    "w": [
+     "150",
+     "320",
+     "412"
+    ],
+    "e": "Babies start with around 270. Some fuse as they grow, including the bones of the skull and the sacrum."
+   },
+   {
+    "q": "Which is the longest bone in the body?",
+    "a": "The thigh bone",
+    "w": [
+     "The shin bone",
+     "The upper arm bone",
+     "The collarbone"
+    ],
+    "e": "The femur. In an adult it is roughly a quarter of their height."
+   },
+   {
+    "q": "Which bone sits inside a tendon rather than joining two bones?",
+    "a": "The kneecap",
+    "w": [
+     "The collarbone",
+     "The shoulder blade",
+     "The breastbone"
+    ],
+    "e": "A sesamoid bone. It acts as a pulley, letting the thigh muscle straighten the knee with far less force."
+   },
+   {
+    "q": "Which bone is most commonly broken in a fall onto an outstretched hand?",
+    "a": "The wrist end of the radius",
+    "w": [
+     "The neck of the femur",
+     "The angle of the jaw",
+     "The blade of the scapula"
+    ],
+    "e": "A Colles fracture. Common enough that it has a name and a standard plaster."
+   },
+   {
+    "q": "What does a plaster cast actually do for a broken bone?",
+    "a": "Holds it still so it can knit",
+    "w": [
+     "Makes the bone grow back faster",
+     "Kills the germs around the break",
+     "Dissolves the broken bone ends"
+    ],
+    "e": "Bone heals itself. The cast stops the ends moving while it does."
+   },
+   {
+    "q": "Which mineral makes bone hard?",
+    "a": "Calcium",
+    "w": [
+     "Iron",
+     "Potassium",
+     "Zinc"
+    ],
+    "e": "Calcium, bound with phosphate. The body keeps a tight grip on blood calcium and will take it from bone if it must."
+   },
+   {
+    "q": "Which activity builds bone strength best?",
+    "a": "Weight-bearing exercise like walking or lifting",
+    "w": [
+     "Swimming steady laps in a heated pool",
+     "Cycling on the flat for an hour or two",
+     "Stretching slowly on a mat at home"
+    ],
+    "e": "Bone responds to load. Swimming is excellent for the heart, but it does little for bone density."
+   },
+   {
+    "q": "Bone marrow's main job is to?",
+    "a": "Make blood cells",
+    "w": [
+     "Store fat only",
+     "Cushion joints",
+     "Carry nerves"
+    ],
+    "e": "Red marrow turns out red cells, white cells and platelets, in the millions, every second."
+   },
+   {
+    "q": "Osteoporosis means?",
+    "a": "Bones have become thin and fragile",
+    "w": [
+     "Bones have grown too thick",
+     "A bone infection",
+     "A bone has healed crookedly"
+    ],
+    "e": "Often silent until a fracture. A broken hip after a small fall is the classic first sign."
+   },
+   {
+    "q": "Which vitamin does the body need to absorb calcium?",
+    "a": "Vitamin D",
+    "w": [
+     "Vitamin C",
+     "Vitamin K",
+     "Vitamin B12"
+    ],
+    "e": "Mostly made in the skin from sunlight. Without it, calcium in the diet is poorly absorbed."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "number": 115,
+  "difficulty": "Easy",
+  "theme": "Dr Google: health advice online",
+  "questions": [
+   {
+    "q": "Safer Internet Day falls around now. Which is the best sign that a health website can be trusted?",
+    "a": "It says who wrote it, when, and what it is based on",
+    "w": [
+     "It looks professional, loads quickly and has no advertisements",
+     "It appears right at the very top of the search results",
+     "It has been shared, liked and commented on by thousands"
+    ],
+    "e": "Authorship, date and sources. Design and ranking say nothing about accuracy."
+   },
+   {
+    "q": "A site selling a supplement also publishes an article saying you need it. That is?",
+    "a": "A conflict of interest",
+    "w": [
+     "Independent research",
+     "Peer review",
+     "A clinical trial"
+    ],
+    "e": "Not automatically wrong, but the seller is not a neutral judge of whether you need the product."
+   },
+   {
+    "q": "'Doctors hate this one trick' in a headline usually signals?",
+    "a": "An advertisement",
+    "w": [
+     "A major discovery",
+     "A medical journal",
+     "Government advice"
+    ],
+    "e": "Real findings are dull in headline form. Outrage and secrecy are selling techniques."
+   },
+   {
+    "q": "Which kind of study gives the strongest evidence that a treatment works?",
+    "a": "A randomised controlled trial",
+    "w": [
+     "A testimonial",
+     "A case report",
+     "A survey of users"
+    ],
+    "e": "Randomising removes the biases that make almost anything look effective."
+   },
+   {
+    "q": "Reading your symptoms online and landing on a frightening diagnosis is so common it has a name:",
+    "a": "Cyberchondria",
+    "w": [
+     "Nocebo",
+     "Somatisation",
+     "Health literacy"
+    ],
+    "e": "Search results are ranked by interest, not by likelihood. The common things stay boring and unclicked."
+   },
+   {
+    "q": "Which detail most often makes an online health claim misleading?",
+    "a": "A relative risk with no baseline risk",
+    "w": [
+     "A long list of references at the end",
+     "Technical language used all the way through",
+     "A named author with stated qualifications"
+    ],
+    "e": "'Doubles your risk' means little until you know whether the risk was 1 in 10 or 1 in a million."
+   },
+   {
+    "q": "A health forum post describing a treatment that cured someone is?",
+    "a": "One person's experience, not evidence",
+    "w": [
+     "Proof the treatment works",
+     "A clinical trial",
+     "Peer-reviewed"
+    ],
+    "e": "Most conditions improve on their own at some point, so single stories cannot separate cure from coincidence."
+   },
+   {
+    "q": "The safest way to check a medicine interaction found online is to?",
+    "a": "Ask a pharmacist",
+    "w": [
+     "Trust the first result",
+     "Ask in a forum",
+     "Try it and see"
+    ],
+    "e": "Pharmacists do this all day and it costs nothing to ask."
+   },
+   {
+    "q": "An AI chatbot gives you confident health advice. The main risk is that it?",
+    "a": "Can be confidently wrong",
+    "w": [
+     "Is always out of date",
+     "Cannot write clearly",
+     "Will refuse to answer"
+    ],
+    "e": "Fluent and wrong is a harder error to catch than obviously wrong."
+   },
+   {
+    "q": "Which Australian service gives free registered-nurse advice by phone?",
+    "a": "healthdirect",
+    "w": [
+     "Triple zero",
+     "Centrelink",
+     "The Bureau of Meteorology"
+    ],
+    "e": "1800 022 222, around the clock. Triple zero is for emergencies only."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "number": 116,
+  "difficulty": "Hard",
+  "theme": "Global health",
+  "questions": [
+   {
+    "q": "Which single vaccine is estimated to prevent the most deaths worldwide each year?",
+    "a": "Measles",
+    "w": [
+     "Tetanus",
+     "Hepatitis B",
+     "Yellow fever"
+    ],
+    "e": "Measles is brutally contagious and still kills over 100,000 children a year, nearly all unvaccinated. The vaccine has been the biggest single life-saver of the childhood schedule."
+   },
+   {
+    "q": "Which disease is the only human disease eradicated so far?",
+    "a": "Smallpox",
+    "w": [
+     "Polio",
+     "Measles",
+     "Guinea worm"
+    ],
+    "e": "Declared eradicated in 1980."
+   },
+   {
+    "q": "Polio remains endemic in which two countries?",
+    "a": "Pakistan and Afghanistan",
+    "w": [
+     "Nigeria and India",
+     "Brazil and Peru",
+     "Egypt and Sudan"
+    ],
+    "e": "Wild poliovirus cases have fallen by over 99% since 1988."
+   },
+   {
+    "q": "Guinea worm disease is close to eradication, largely through?",
+    "a": "Filtering drinking water and health education",
+    "w": [
+     "A vaccine rolled out across Africa",
+     "A new drug that kills the adult worm",
+     "Gene drive technology in the host insect"
+    ],
+    "e": "Cases fell from an estimated 3.5 million a year in 1986 to 10 in 2025, with no drug and no vaccine."
+   },
+   {
+    "q": "Which infection kills the most people worldwide each year?",
+    "a": "Tuberculosis",
+    "w": [
+     "Malaria",
+     "HIV",
+     "Dengue"
+    ],
+    "e": "Over a million deaths a year."
+   },
+   {
+    "q": "A child is bitten by a stray dog in a rabies-endemic country. After washing the wound thoroughly, what else is needed?",
+    "a": "Rabies vaccine, plus immunoglobulin for deep bites",
+    "w": [
+     "Antibiotics alone, taken for a week",
+     "A tetanus booster and nothing else",
+     "Nothing at all, if the dog looks well"
+    ],
+    "e": "Once symptoms appear, rabies is essentially always fatal. Before that, washing plus vaccination is almost completely effective — which is why it is never ‘wait and see’."
+   },
+   {
+    "q": "Which malaria parasite causes nearly all malaria deaths?",
+    "a": "Plasmodium falciparum",
+    "w": [
+     "Plasmodium vivax",
+     "Plasmodium ovale",
+     "Plasmodium malariae"
+    ],
+    "e": "Falciparum sticks infected red cells to blood vessel walls, which is why it causes cerebral malaria. Vivax makes you miserable and relapses; falciparum is the one that kills."
+   },
+   {
+    "q": "Severe acute malnutrition in children is now treated at home, where possible, with what?",
+    "a": "Ready-to-use therapeutic food, a peanut paste",
+    "w": [
+     "Intravenous nutrition in hospital",
+     "Fortified milk given on a ward",
+     "High-dose vitamins on their own"
+    ],
+    "e": "It needs no water, no fridge and no cooking, so families can treat a child at home. It moved malnutrition care out of hospitals and saved an enormous number of lives."
+   },
+   {
+    "q": "Oral rehydration solution is a mix of water, salt and?",
+    "a": "Sugar",
+    "w": [
+     "Vinegar",
+     "Milk",
+     "Charcoal"
+    ],
+    "e": "The glucose helps the gut absorb the salt and water. It has saved millions of children."
+   },
+   {
+    "q": "Which mosquito-borne disease has a vaccine (RTS,S) recommended by WHO since 2021?",
+    "a": "Malaria",
+    "w": [
+     "Dengue only",
+     "Zika",
+     "Chikungunya"
+    ],
+    "e": "A second, R21, followed in 2023."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "number": 117,
+  "difficulty": "Medium",
+  "theme": "Counting things: how we know what works",
+  "questions": [
+   {
+    "q": "A trial reports a drug cuts heart attacks from 2 per cent to 1 per cent. The relative risk reduction is?",
+    "a": "50 per cent",
+    "w": [
+     "1 per cent",
+     "2 per cent",
+     "99 per cent"
+    ],
+    "e": "Halved in relative terms, one person in a hundred in absolute terms. Both are true and only one sounds impressive."
+   },
+   {
+    "q": "What does a placebo group in a trial control for?",
+    "a": "Everything except the drug itself",
+    "w": [
+     "Only the drug's side effects",
+     "The cost of treatment",
+     "The dose"
+    ],
+    "e": "Expectation, natural recovery and regression to the mean all affect the placebo group equally."
+   },
+   {
+    "q": "Blinding in a trial means?",
+    "a": "Participants or assessors do not know who got what",
+    "w": [
+     "Participants cannot see the treatment room",
+     "The results are hidden from the sponsor",
+     "The whole trial is kept secret until the end"
+    ],
+    "e": "It stops knowledge of the allocation colouring how symptoms are reported and measured."
+   },
+   {
+    "q": "A test's sensitivity describes how well it?",
+    "a": "Picks up people who have the condition",
+    "w": [
+     "Rules out people who do not",
+     "Predicts the future",
+     "Measures severity"
+    ],
+    "e": "Sensitive tests are good for ruling out. Specific tests are good for ruling in."
+   },
+   {
+    "q": "Why can a very accurate test still give mostly false positives?",
+    "a": "Because the condition is rare",
+    "w": [
+     "Because the lab is careless",
+     "Because the test is old",
+     "Because of the weather"
+    ],
+    "e": "If one in ten thousand has it, even a one per cent false positive rate swamps the true cases."
+   },
+   {
+    "q": "A p-value of 0.05 means roughly?",
+    "a": "A result this extreme would happen 1 time in 20 by chance alone",
+    "w": [
+     "The treatment works in 95 per cent of the people given it",
+     "There is a 5 per cent measurement error somewhere in the data",
+     "95 per cent of the patients in the trial improved on treatment"
+    ],
+    "e": "It says nothing about how large or useful the effect is."
+   },
+   {
+    "q": "Confounding is when?",
+    "a": "Another factor explains the apparent link",
+    "w": [
+     "The study was too small to show it",
+     "Too many participants dropped out",
+     "Some of the data were mistyped"
+    ],
+    "e": "The classic example: coffee drinkers once looked more prone to lung cancer, because more of them smoked."
+   },
+   {
+    "q": "A systematic review differs from an ordinary review because it?",
+    "a": "Searches and appraises all the evidence by a set method",
+    "w": [
+     "Is written by a well-known specialist in the field",
+     "Is considerably longer than an ordinary review article",
+     "Is published faster than other kinds of review"
+    ],
+    "e": "The method is declared in advance, so the author cannot quietly pick the studies that agree with them."
+   },
+   {
+    "q": "Publication bias means?",
+    "a": "Studies showing an effect are more likely to be published",
+    "w": [
+     "Journals charge authors too much money to publish in them",
+     "Authors write badly and have their papers rejected",
+     "Readers only ever read the abstract and not the paper"
+    ],
+    "e": "Trial registration exists largely to make the missing negative studies visible."
+   },
+   {
+    "q": "If a screening test finds harmless disease that would never have caused trouble, that is?",
+    "a": "Overdiagnosis",
+    "w": [
+     "A false positive",
+     "Lead-time bias",
+     "A type I error"
+    ],
+    "e": "The diagnosis is correct. The problem is that treating it can only do harm."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "number": 118,
+  "difficulty": "Hard",
+  "theme": "Alcohol and the body",
+  "questions": [
+   {
+    "q": "US Prohibition was ratified on this date in 1919. Which enzyme does most of the work breaking down alcohol in the liver?",
+    "a": "Alcohol dehydrogenase",
+    "w": [
+     "Lipase",
+     "Amylase",
+     "Catalase only"
+    ],
+    "e": "It turns ethanol into acetaldehyde."
+   },
+   {
+    "q": "The ‘Asian flush’ after drinking is due to?",
+    "a": "Slow breakdown of acetaldehyde",
+    "w": [
+     "An allergy to grapes",
+     "Fast breakdown of alcohol",
+     "Low blood sugar"
+    ],
+    "e": "A variant of ALDH2. It also raises oesophageal cancer risk."
+   },
+   {
+    "q": "Disulfiram (Antabuse) makes people sick when they drink by blocking?",
+    "a": "Aldehyde dehydrogenase",
+    "w": [
+     "Alcohol dehydrogenase",
+     "Stomach emptying",
+     "Liver blood flow"
+    ],
+    "e": "Acetaldehyde builds up."
+   },
+   {
+    "q": "Wernicke’s encephalopathy in heavy drinkers is from lack of which vitamin?",
+    "a": "Thiamine (B1)",
+    "w": [
+     "Vitamin C",
+     "Vitamin B12",
+     "Vitamin D"
+    ],
+    "e": "Give thiamine before glucose."
+   },
+   {
+    "q": "Australia’s guideline is no more than how many standard drinks a week?",
+    "a": "10",
+    "w": [
+     "4",
+     "21",
+     "28"
+    ],
+    "e": "And no more than 4 on any one day."
+   },
+   {
+    "q": "A standard drink in Australia contains how much pure alcohol?",
+    "a": "10 grams",
+    "w": [
+     "5 grams",
+     "20 grams",
+     "30 grams"
+    ],
+    "e": "A pint of full-strength beer is about 2."
+   },
+   {
+    "q": "Alcohol makes you wee more by blocking which hormone?",
+    "a": "Antidiuretic hormone",
+    "w": [
+     "Insulin",
+     "Aldosterone",
+     "Thyroxine"
+    ],
+    "e": "Hence the dehydrated hangover."
+   },
+   {
+    "q": "Delirium tremens from alcohol withdrawal usually starts?",
+    "a": "2 to 3 days after the last drink",
+    "w": [
+     "Within an hour of the last drink",
+     "About a month after stopping",
+     "Only while still drinking heavily"
+    ],
+    "e": "It can be fatal without treatment."
+   },
+   {
+    "q": "Methanol poisoning damages which organ especially?",
+    "a": "The eyes",
+    "w": [
+     "The ears",
+     "The skin",
+     "The teeth"
+    ],
+    "e": "Its breakdown product, formic acid, harms the optic nerve."
+   },
+   {
+    "q": "A ‘holiday heart’ after a binge is usually which rhythm?",
+    "a": "Atrial fibrillation",
+    "w": [
+     "Complete heart block",
+     "Ventricular fibrillation",
+     "Normal sinus rhythm"
+    ],
+    "e": "Often settles once sober."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "number": 119,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "How many bones are in an adult human skeleton?",
+    "a": "206",
+    "w": [
+     "150",
+     "320",
+     "412"
+    ],
+    "e": "Babies start with around 270. Some fuse as they grow, including the bones of the skull and the sacrum."
+   },
+   {
+    "q": "Which is the longest bone in the body?",
+    "a": "The thigh bone",
+    "w": [
+     "The shin bone",
+     "The upper arm bone",
+     "The collarbone"
+    ],
+    "e": "The femur. In an adult it is roughly a quarter of their height."
+   },
+   {
+    "q": "Safer Internet Day falls around now. Which is the best sign that a health website can be trusted?",
+    "a": "It says who wrote it, when, and what it is based on",
+    "w": [
+     "It looks professional, loads quickly and has no advertisements",
+     "It appears right at the very top of the search results",
+     "It has been shared, liked and commented on by thousands"
+    ],
+    "e": "Authorship, date and sources. Design and ranking say nothing about accuracy."
+   },
+   {
+    "q": "A site selling a supplement also publishes an article saying you need it. That is?",
+    "a": "A conflict of interest",
+    "w": [
+     "Independent research",
+     "Peer review",
+     "A clinical trial"
+    ],
+    "e": "Not automatically wrong, but the seller is not a neutral judge of whether you need the product."
+   },
+   {
+    "q": "Which single vaccine is estimated to prevent the most deaths worldwide each year?",
+    "a": "Measles",
+    "w": [
+     "Tetanus",
+     "Hepatitis B",
+     "Yellow fever"
+    ],
+    "e": "Measles is brutally contagious and still kills over 100,000 children a year, nearly all unvaccinated. The vaccine has been the biggest single life-saver of the childhood schedule."
+   },
+   {
+    "q": "Which disease is the only human disease eradicated so far?",
+    "a": "Smallpox",
+    "w": [
+     "Polio",
+     "Measles",
+     "Guinea worm"
+    ],
+    "e": "Declared eradicated in 1980."
+   },
+   {
+    "q": "A trial reports a drug cuts heart attacks from 2 per cent to 1 per cent. The relative risk reduction is?",
+    "a": "50 per cent",
+    "w": [
+     "1 per cent",
+     "2 per cent",
+     "99 per cent"
+    ],
+    "e": "Halved in relative terms, one person in a hundred in absolute terms. Both are true and only one sounds impressive."
+   },
+   {
+    "q": "What does a placebo group in a trial control for?",
+    "a": "Everything except the drug itself",
+    "w": [
+     "Only the drug's side effects",
+     "The cost of treatment",
+     "The dose"
+    ],
+    "e": "Expectation, natural recovery and regression to the mean all affect the placebo group equally."
+   },
+   {
+    "q": "US Prohibition was ratified on this date in 1919. Which enzyme does most of the work breaking down alcohol in the liver?",
+    "a": "Alcohol dehydrogenase",
+    "w": [
+     "Lipase",
+     "Amylase",
+     "Catalase only"
+    ],
+    "e": "It turns ethanol into acetaldehyde."
+   },
+   {
+    "q": "The ‘Asian flush’ after drinking is due to?",
+    "a": "Slow breakdown of acetaldehyde",
+    "w": [
+     "An allergy to grapes",
+     "Fast breakdown of alcohol",
+     "Low blood sugar"
+    ],
+    "e": "A variant of ALDH2. It also raises oesophageal cancer risk."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "number": 120,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "Which bone sits inside a tendon rather than joining two bones?",
+    "a": "The kneecap",
+    "w": [
+     "The collarbone",
+     "The shoulder blade",
+     "The breastbone"
+    ],
+    "e": "A sesamoid bone. It acts as a pulley, letting the thigh muscle straighten the knee with far less force."
+   },
+   {
+    "q": "Which bone is most commonly broken in a fall onto an outstretched hand?",
+    "a": "The wrist end of the radius",
+    "w": [
+     "The neck of the femur",
+     "The angle of the jaw",
+     "The blade of the scapula"
+    ],
+    "e": "A Colles fracture. Common enough that it has a name and a standard plaster."
+   },
+   {
+    "q": "'Doctors hate this one trick' in a headline usually signals?",
+    "a": "An advertisement",
+    "w": [
+     "A major discovery",
+     "A medical journal",
+     "Government advice"
+    ],
+    "e": "Real findings are dull in headline form. Outrage and secrecy are selling techniques."
+   },
+   {
+    "q": "Which kind of study gives the strongest evidence that a treatment works?",
+    "a": "A randomised controlled trial",
+    "w": [
+     "A testimonial",
+     "A case report",
+     "A survey of users"
+    ],
+    "e": "Randomising removes the biases that make almost anything look effective."
+   },
+   {
+    "q": "Polio remains endemic in which two countries?",
+    "a": "Pakistan and Afghanistan",
+    "w": [
+     "Nigeria and India",
+     "Brazil and Peru",
+     "Egypt and Sudan"
+    ],
+    "e": "Wild poliovirus cases have fallen by over 99% since 1988."
+   },
+   {
+    "q": "Guinea worm disease is close to eradication, largely through?",
+    "a": "Filtering drinking water and health education",
+    "w": [
+     "A vaccine rolled out across Africa",
+     "A new drug that kills the adult worm",
+     "Gene drive technology in the host insect"
+    ],
+    "e": "Cases fell from an estimated 3.5 million a year in 1986 to 10 in 2025, with no drug and no vaccine."
+   },
+   {
+    "q": "Blinding in a trial means?",
+    "a": "Participants or assessors do not know who got what",
+    "w": [
+     "Participants cannot see the treatment room",
+     "The results are hidden from the sponsor",
+     "The whole trial is kept secret until the end"
+    ],
+    "e": "It stops knowledge of the allocation colouring how symptoms are reported and measured."
+   },
+   {
+    "q": "A test's sensitivity describes how well it?",
+    "a": "Picks up people who have the condition",
+    "w": [
+     "Rules out people who do not",
+     "Predicts the future",
+     "Measures severity"
+    ],
+    "e": "Sensitive tests are good for ruling out. Specific tests are good for ruling in."
+   },
+   {
+    "q": "Disulfiram (Antabuse) makes people sick when they drink by blocking?",
+    "a": "Aldehyde dehydrogenase",
+    "w": [
+     "Alcohol dehydrogenase",
+     "Stomach emptying",
+     "Liver blood flow"
+    ],
+    "e": "Acetaldehyde builds up."
+   },
+   {
+    "q": "Wernicke’s encephalopathy in heavy drinkers is from lack of which vitamin?",
+    "a": "Thiamine (B1)",
+    "w": [
+     "Vitamin C",
+     "Vitamin B12",
+     "Vitamin D"
+    ],
+    "e": "Give thiamine before glucose."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "number": 121,
+  "difficulty": "Easy",
+  "theme": "Growing up: the first five years",
+  "questions": [
+   {
+    "q": "Most babies take their first steps between which ages?",
+    "a": "9 and 18 months",
+    "w": [
+     "4 and 6 months",
+     "2 and 3 years",
+     "6 and 9 months"
+    ],
+    "e": "A wide, normal range. Not walking at all by 18 months is worth checking."
+   },
+   {
+    "q": "The soft spot on a baby's head usually closes by about?",
+    "a": "18 months",
+    "w": [
+     "6 weeks",
+     "5 years",
+     "10 years"
+    ],
+    "e": "The anterior fontanelle. It lets the skull flex during birth and the brain grow fast afterwards."
+   },
+   {
+    "q": "Babies are recommended to sleep in which position?",
+    "a": "On their back",
+    "w": [
+     "On their front",
+     "On their side",
+     "Propped up on a pillow"
+    ],
+    "e": "Back to sleep. The campaign cut sudden infant deaths by more than half in Australia."
+   },
+   {
+    "q": "Which milestone usually comes first?",
+    "a": "Smiling at faces",
+    "w": [
+     "Saying two words together",
+     "Walking",
+     "Riding a tricycle"
+    ],
+    "e": "A social smile by around six to eight weeks. Not smiling by three months is worth a look."
+   },
+   {
+    "q": "Exclusive breastfeeding is recommended for about how long before solids start?",
+    "a": "Six months",
+    "w": [
+     "Six weeks",
+     "Two years",
+     "Three months"
+    ],
+    "e": "Then solids alongside milk feeds. Waiting much past six months does not reduce allergy, and may increase it."
+   },
+   {
+    "q": "Introducing peanut early to most babies, from around six months, does what to allergy risk?",
+    "a": "Reduces it",
+    "w": [
+     "Increases it sharply",
+     "Makes no difference",
+     "Causes asthma"
+    ],
+    "e": "A reversal of the old advice. Delay turned out to be part of the problem."
+   },
+   {
+    "q": "A two-year-old who does not use any single words should be?",
+    "a": "Assessed, including a hearing check",
+    "w": [
+     "Left for another year",
+     "Given a tablet to copy from",
+     "Told to try harder"
+    ],
+    "e": "Hearing loss and glue ear are common and treatable causes of late talking."
+   },
+   {
+    "q": "Losing a skill a child already had, such as words or walking, is?",
+    "a": "Always worth urgent review",
+    "w": [
+     "Normal in toddlers",
+     "A growth spurt",
+     "Caused by teething"
+    ],
+    "e": "Regression is the single most important developmental red flag."
+   },
+   {
+    "q": "Teething can cause which of these?",
+    "a": "Dribbling and sore gums",
+    "w": [
+     "A high fever",
+     "Diarrhoea for a week",
+     "A non-blanching rash"
+    ],
+    "e": "Blaming a fever on teething is how serious infections get missed."
+   },
+   {
+    "q": "Tummy time, while the baby is awake and watched, helps mainly with?",
+    "a": "Neck and shoulder strength",
+    "w": [
+     "Digestion",
+     "Sleeping through the night",
+     "Tooth development"
+    ],
+    "e": "It also reduces the flat spot that back sleeping can leave on the head."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "number": 122,
+  "difficulty": "Easy",
+  "theme": "Sleep",
+  "questions": [
+   {
+    "q": "Most adults need how much sleep a night?",
+    "a": "7 to 9 hours",
+    "w": [
+     "4 to 5 hours",
+     "10 to 12 hours",
+     "It does not matter"
+    ],
+    "e": "Teenagers need more, around 8 to 10. Needing far less than seven and feeling fine is genuinely rare."
+   },
+   {
+    "q": "Which drink keeps people awake longest after it is drunk?",
+    "a": "Coffee",
+    "w": [
+     "Orange juice",
+     "Milk",
+     "Herbal tea"
+    ],
+    "e": "Caffeine's half-life is about five hours, so an afternoon coffee is still working at bedtime."
+   },
+   {
+    "q": "Alcohol before bed does what to sleep?",
+    "a": "Helps you fall asleep but wrecks the second half of the night",
+    "w": [
+     "Improves the quality of sleep right through the whole night, start to finish",
+     "Has no measurable effect on sleep in either direction at any dose",
+     "Prevents snoring by keeping the muscles of the upper airway open"
+    ],
+    "e": "It suppresses dreaming sleep early on, then fragments the night as it wears off."
+   },
+   {
+    "q": "Loud snoring with pauses in breathing suggests?",
+    "a": "Sleep apnoea",
+    "w": [
+     "A blocked nose",
+     "Nothing at all",
+     "Dreaming"
+    ],
+    "e": "Worth testing for. Treating it lowers blood pressure and daytime sleepiness."
+   },
+   {
+    "q": "Which is the best first step for long-term insomnia?",
+    "a": "Cognitive behavioural therapy for insomnia",
+    "w": [
+     "Sleeping tablets taken nightly",
+     "A nightcap before going to bed",
+     "Simply going to bed much earlier"
+    ],
+    "e": "It outperforms tablets in the long run and has no hangover or dependence."
+   },
+   {
+    "q": "Screens late at night affect sleep mainly by?",
+    "a": "Keeping the brain engaged and delaying bedtime",
+    "w": [
+     "Damaging the surface of the eyes",
+     "Raising the body's core temperature",
+     "Drying out the mouth and throat"
+    ],
+    "e": "Blue light matters a little. What you are doing on the screen matters more."
+   },
+   {
+    "q": "Lying awake for 20 minutes or more, the usual advice is to?",
+    "a": "Get up, do something dull, and return when sleepy",
+    "w": [
+     "Stay in bed and try much harder to sleep",
+     "Check the time every few minutes",
+     "Have a snack and scroll on the phone"
+    ],
+    "e": "Staying in bed awake teaches the brain that bed is a place for being awake."
+   },
+   {
+    "q": "Which shift pattern is hardest on the body clock?",
+    "a": "Rotating shifts that change direction often",
+    "w": [
+     "A permanent day shift, every week",
+     "A fixed early start, five days a week",
+     "A four-day week with long days"
+    ],
+    "e": "The clock shifts forwards more easily than backwards, which is why rotating clockwise is kinder."
+   },
+   {
+    "q": "Napping during the day is?",
+    "a": "Short and early",
+    "w": [
+     "Always harmful to adults",
+     "Essential for every adult",
+     "Usually a sign of illness"
+    ],
+    "e": "Twenty minutes before mid-afternoon. Long or late naps eat into the night's sleep pressure. Twenty minutes before mid-afternoon."
+   },
+   {
+    "q": "Sleep is when the brain does which of these?",
+    "a": "Clears waste products and consolidates memory",
+    "w": [
+     "Shuts down completely until morning",
+     "Stops using energy altogether",
+     "Grows new bone in the skull"
+    ],
+    "e": "Dreaming sleep is nearly as active as being awake, and memory is replayed and filed during the night."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "number": 123,
+  "difficulty": "Hard",
+  "theme": "Inventor-doctors: Franklin and friends",
+  "questions": [
+   {
+    "q": "Benjamin Franklin, born on this date in 1706, is credited with inventing?",
+    "a": "Bifocal glasses",
+    "w": [
+     "The stethoscope",
+     "The thermometer",
+     "Contact lenses"
+    ],
+    "e": "He cut two lenses in half and joined them."
+   },
+   {
+    "q": "Franklin also designed a flexible urinary catheter for?",
+    "a": "His brother",
+    "w": [
+     "Himself",
+     "George Washington",
+     "His dog"
+    ],
+    "e": "His brother John had bladder stones."
+   },
+   {
+    "q": "Who invented the modern clinical thermometer, small enough to read in five minutes?",
+    "a": "Thomas Clifford Allbutt",
+    "w": [
+     "Galileo Galilei",
+     "Daniel Fahrenheit",
+     "Anders Celsius"
+    ],
+    "e": "Earlier ones were a foot long and took 20 minutes."
+   },
+   {
+    "q": "The first successful human-to-human blood transfusion with blood typing was possible after Karl Landsteiner discovered blood groups in?",
+    "a": "1901",
+    "w": [
+     "1801",
+     "1951",
+     "1981"
+    ],
+    "e": "He won a Nobel Prize in 1930."
+   },
+   {
+    "q": "Willem Einthoven built the first practical ECG machine, weighing about?",
+    "a": "270 kg",
+    "w": [
+     "2 kg",
+     "27 kg",
+     "2,700 kg"
+    ],
+    "e": "Patients put their limbs in buckets of salty water."
+   },
+   {
+    "q": "The Australian-invented bionic ear (cochlear implant) was pioneered by?",
+    "a": "Graeme Clark",
+    "w": [
+     "Fiona Wood",
+     "Howard Florey",
+     "Colin Sullivan"
+    ],
+    "e": "First implanted in Melbourne in 1978."
+   },
+   {
+    "q": "Spray-on skin for burns was developed by?",
+    "a": "Fiona Wood",
+    "w": [
+     "Graeme Clark",
+     "Ian Frazer",
+     "Barry Marshall"
+    ],
+    "e": "Used after the 2002 Bali bombings."
+   },
+   {
+    "q": "Which Australian developed the HPV vaccine technology with Jian Zhou?",
+    "a": "Ian Frazer",
+    "w": [
+     "Howard Florey",
+     "Fiona Stanley",
+     "Peter Doherty"
+    ],
+    "e": "Now preventing cervical cancer worldwide."
+   },
+   {
+    "q": "Franklin noticed lead poisoning among?",
+    "a": "Printers",
+    "w": [
+     "Sailors far out at sea",
+     "Farmers well inland",
+     "Soldiers away at war"
+    ],
+    "e": "He linked ‘dry gripes’ to handling lead type. Typesetters handled lead type all day."
+   },
+   {
+    "q": "Franklin’s ‘glass armonica’ was later blamed, wrongly, for?",
+    "a": "Causing madness",
+    "w": [
+     "Curing gout",
+     "Causing deafness",
+     "Spreading smallpox"
+    ],
+    "e": "People thought its eerie tones overstimulated the nerves."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "number": 124,
+  "difficulty": "Medium",
+  "theme": "The gut",
+  "questions": [
+   {
+    "q": "How long is the small intestine in an adult, roughly?",
+    "a": "6 metres",
+    "w": [
+     "1 metre",
+     "20 metres",
+     "30 centimetres"
+    ],
+    "e": "Coiled into the abdomen, with a surface area, once folds and villi are counted, closer to a tennis court."
+   },
+   {
+    "q": "Which part of the gut absorbs most water?",
+    "a": "The small intestine",
+    "w": [
+     "The stomach",
+     "The oesophagus",
+     "The rectum"
+    ],
+    "e": "Around 8 litres a day pass through, most reabsorbed before the colon takes the rest."
+   },
+   {
+    "q": "Coeliac disease is?",
+    "a": "An immune reaction to gluten that damages the small bowel",
+    "w": [
+     "An allergy to wheat protein that brings up hives",
+     "A bacterial infection of the upper part of the small bowel",
+     "A food intolerance that causes no damage to the bowel"
+    ],
+    "e": "The damage is the point. It is why testing must happen before gluten is cut out, not after."
+   },
+   {
+    "q": "The commonest cause of a stomach ulcer is?",
+    "a": "Helicobacter pylori or anti-inflammatory medicines",
+    "w": [
+     "Spicy food eaten regularly over years",
+     "Stress at work over many years",
+     "Drinking far too much strong coffee"
+    ],
+    "e": "A discovery that won a Nobel Prize and made most ulcer surgery unnecessary."
+   },
+   {
+    "q": "Which sign in someone with reflux needs prompt investigation?",
+    "a": "Difficulty swallowing",
+    "w": [
+     "Burping",
+     "Symptoms after a big meal",
+     "Relief from antacids"
+    ],
+    "e": "Food sticking, weight loss, vomiting blood or anaemia all change reflux from nuisance to referral."
+   },
+   {
+    "q": "Irritable bowel syndrome is diagnosed by?",
+    "a": "A recognised symptom pattern, with red flags excluded",
+    "w": [
+     "A single blood test taken while fasting",
+     "A biopsy of the lining of the bowel",
+     "A plain abdominal X-ray taken standing"
+    ],
+    "e": "A positive diagnosis, not a label of last resort. It is real, common, and has treatments that work."
+   },
+   {
+    "q": "Which bowel symptom most needs a same-week appointment?",
+    "a": "Blood in the stool with a change in habit",
+    "w": [
+     "Occasional bloating after a large or rich meal",
+     "Wind after a plate of beans or lentils",
+     "Mild heartburn late in the evening after eating"
+    ],
+    "e": "Together they are the pattern that bowel cancer most often presents with."
+   },
+   {
+    "q": "Most of the gut's bacteria live in which part?",
+    "a": "The large bowel",
+    "w": [
+     "The stomach",
+     "The duodenum",
+     "The oesophagus"
+    ],
+    "e": "Stomach acid keeps numbers low higher up. The colon holds the overwhelming majority."
+   },
+   {
+    "q": "The gut has its own nervous system, sometimes called?",
+    "a": "The second brain",
+    "w": [
+     "The vagal plexus",
+     "The spinal reflex arc",
+     "The parasympathetic cord"
+    ],
+    "e": "Hundreds of millions of neurons. The gut keeps working even if its link to the brain is cut."
+   },
+   {
+    "q": "Chronic constipation in an adult over 50, newly started, should prompt?",
+    "a": "A look for a cause, including bowel cancer",
+    "w": [
+     "More fibre and nothing else at all",
+     "A long course of daily laxatives",
+     "Reassurance and no further action"
+    ],
+    "e": "New and persistent is the key phrase. Lifelong constipation is a different problem."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "number": 125,
+  "difficulty": "Hard",
+  "theme": "Women in medicine",
+  "questions": [
+   {
+    "q": "Elizabeth Blackwell became the first woman to earn a US medical degree on this date in?",
+    "a": "1849",
+    "w": [
+     "1749",
+     "1899",
+     "1929"
+    ],
+    "e": "Her classmates voted to admit her, thinking it was a joke."
+   },
+   {
+    "q": "Who was the first woman to qualify as a doctor in Britain, by passing the Apothecaries’ exam?",
+    "a": "Elizabeth Garrett Anderson",
+    "w": [
+     "Florence Nightingale",
+     "Sophia Jex-Blake",
+     "Mary Seacole"
+    ],
+    "e": "The Society then changed its rules to stop other women doing the same."
+   },
+   {
+    "q": "James Barry, a 19th-century British army surgeon, was found after death to be?",
+    "a": "Assigned female at birth",
+    "w": [
+     "Not a qualified doctor",
+     "Two different people",
+     "A famous poet"
+    ],
+    "e": "Barry performed one of the first successful caesareans in Africa."
+   },
+   {
+    "q": "Who was Australia’s first registered female doctor?",
+    "a": "Constance Stone",
+    "w": [
+     "Fiona Stanley",
+     "Lilian Cooper",
+     "Elizabeth Kenny"
+    ],
+    "e": "She founded the Queen Victoria Hospital in Melbourne."
+   },
+   {
+    "q": "Marie Curie won Nobel Prizes in physics and?",
+    "a": "Chemistry",
+    "w": [
+     "Medicine",
+     "Peace",
+     "Literature"
+    ],
+    "e": "She remains the only person to win in two sciences."
+   },
+   {
+    "q": "Virginia Apgar’s score for newborns checks five things, including?",
+    "a": "Heart rate and breathing",
+    "w": [
+     "Weight and length",
+     "Blood type",
+     "Eye colour"
+    ],
+    "e": "Scored at 1 and 5 minutes."
+   },
+   {
+    "q": "Gertrude Elion won a Nobel Prize for developing drugs including?",
+    "a": "Aciclovir",
+    "w": [
+     "Penicillin",
+     "Insulin",
+     "Aspirin"
+    ],
+    "e": "She never finished a PhD. Azathioprine is the other classic example."
+   },
+   {
+    "q": "Which Australian nurse developed a controversial polio treatment using hot packs and movement?",
+    "a": "Sister Elizabeth Kenny",
+    "w": [
+     "Vivian Bullwinkel",
+     "Nancy Wake",
+     "Olive Pink"
+    ],
+    "e": "Her methods influenced modern physiotherapy."
+   },
+   {
+    "q": "Rosalind Franklin’s Photo 51 helped reveal the structure of?",
+    "a": "DNA",
+    "w": [
+     "Insulin",
+     "Haemoglobin",
+     "Viruses"
+    ],
+    "e": "She died at 37, before the 1962 Nobel Prize."
+   },
+   {
+    "q": "Françoise Barré-Sinoussi shared a Nobel Prize for discovering?",
+    "a": "HIV",
+    "w": [
+     "Hepatitis C",
+     "Prions",
+     "H. pylori"
+    ],
+    "e": "With Luc Montagnier, in 2008."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "number": 126,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "Most babies take their first steps between which ages?",
+    "a": "9 and 18 months",
+    "w": [
+     "4 and 6 months",
+     "2 and 3 years",
+     "6 and 9 months"
+    ],
+    "e": "A wide, normal range. Not walking at all by 18 months is worth checking."
+   },
+   {
+    "q": "The soft spot on a baby's head usually closes by about?",
+    "a": "18 months",
+    "w": [
+     "6 weeks",
+     "5 years",
+     "10 years"
+    ],
+    "e": "The anterior fontanelle. It lets the skull flex during birth and the brain grow fast afterwards."
+   },
+   {
+    "q": "Most adults need how much sleep a night?",
+    "a": "7 to 9 hours",
+    "w": [
+     "4 to 5 hours",
+     "10 to 12 hours",
+     "It does not matter"
+    ],
+    "e": "Teenagers need more, around 8 to 10. Needing far less than seven and feeling fine is genuinely rare."
+   },
+   {
+    "q": "Which drink keeps people awake longest after it is drunk?",
+    "a": "Coffee",
+    "w": [
+     "Orange juice",
+     "Milk",
+     "Herbal tea"
+    ],
+    "e": "Caffeine's half-life is about five hours, so an afternoon coffee is still working at bedtime."
+   },
+   {
+    "q": "Benjamin Franklin, born on this date in 1706, is credited with inventing?",
+    "a": "Bifocal glasses",
+    "w": [
+     "The stethoscope",
+     "The thermometer",
+     "Contact lenses"
+    ],
+    "e": "He cut two lenses in half and joined them."
+   },
+   {
+    "q": "Franklin also designed a flexible urinary catheter for?",
+    "a": "His brother",
+    "w": [
+     "Himself",
+     "George Washington",
+     "His dog"
+    ],
+    "e": "His brother John had bladder stones."
+   },
+   {
+    "q": "How long is the small intestine in an adult, roughly?",
+    "a": "6 metres",
+    "w": [
+     "1 metre",
+     "20 metres",
+     "30 centimetres"
+    ],
+    "e": "Coiled into the abdomen, with a surface area, once folds and villi are counted, closer to a tennis court."
+   },
+   {
+    "q": "Which part of the gut absorbs most water?",
+    "a": "The small intestine",
+    "w": [
+     "The stomach",
+     "The oesophagus",
+     "The rectum"
+    ],
+    "e": "Around 8 litres a day pass through, most reabsorbed before the colon takes the rest."
+   },
+   {
+    "q": "Elizabeth Blackwell became the first woman to earn a US medical degree on this date in?",
+    "a": "1849",
+    "w": [
+     "1749",
+     "1899",
+     "1929"
+    ],
+    "e": "Her classmates voted to admit her, thinking it was a joke."
+   },
+   {
+    "q": "Who was the first woman to qualify as a doctor in Britain, by passing the Apothecaries’ exam?",
+    "a": "Elizabeth Garrett Anderson",
+    "w": [
+     "Florence Nightingale",
+     "Sophia Jex-Blake",
+     "Mary Seacole"
+    ],
+    "e": "The Society then changed its rules to stop other women doing the same."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "number": 127,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "Babies are recommended to sleep in which position?",
+    "a": "On their back",
+    "w": [
+     "On their front",
+     "On their side",
+     "Propped up on a pillow"
+    ],
+    "e": "Back to sleep. The campaign cut sudden infant deaths by more than half in Australia."
+   },
+   {
+    "q": "Which milestone usually comes first?",
+    "a": "Smiling at faces",
+    "w": [
+     "Saying two words together",
+     "Walking",
+     "Riding a tricycle"
+    ],
+    "e": "A social smile by around six to eight weeks. Not smiling by three months is worth a look."
+   },
+   {
+    "q": "Alcohol before bed does what to sleep?",
+    "a": "Helps you fall asleep but wrecks the second half of the night",
+    "w": [
+     "Improves the quality of sleep right through the whole night, start to finish",
+     "Has no measurable effect on sleep in either direction at any dose",
+     "Prevents snoring by keeping the muscles of the upper airway open"
+    ],
+    "e": "It suppresses dreaming sleep early on, then fragments the night as it wears off."
+   },
+   {
+    "q": "Loud snoring with pauses in breathing suggests?",
+    "a": "Sleep apnoea",
+    "w": [
+     "A blocked nose",
+     "Nothing at all",
+     "Dreaming"
+    ],
+    "e": "Worth testing for. Treating it lowers blood pressure and daytime sleepiness."
+   },
+   {
+    "q": "Who invented the modern clinical thermometer, small enough to read in five minutes?",
+    "a": "Thomas Clifford Allbutt",
+    "w": [
+     "Galileo Galilei",
+     "Daniel Fahrenheit",
+     "Anders Celsius"
+    ],
+    "e": "Earlier ones were a foot long and took 20 minutes."
+   },
+   {
+    "q": "The first successful human-to-human blood transfusion with blood typing was possible after Karl Landsteiner discovered blood groups in?",
+    "a": "1901",
+    "w": [
+     "1801",
+     "1951",
+     "1981"
+    ],
+    "e": "He won a Nobel Prize in 1930."
+   },
+   {
+    "q": "Coeliac disease is?",
+    "a": "An immune reaction to gluten that damages the small bowel",
+    "w": [
+     "An allergy to wheat protein that brings up hives",
+     "A bacterial infection of the upper part of the small bowel",
+     "A food intolerance that causes no damage to the bowel"
+    ],
+    "e": "The damage is the point. It is why testing must happen before gluten is cut out, not after."
+   },
+   {
+    "q": "The commonest cause of a stomach ulcer is?",
+    "a": "Helicobacter pylori or anti-inflammatory medicines",
+    "w": [
+     "Spicy food eaten regularly over years",
+     "Stress at work over many years",
+     "Drinking far too much strong coffee"
+    ],
+    "e": "A discovery that won a Nobel Prize and made most ulcer surgery unnecessary."
+   },
+   {
+    "q": "James Barry, a 19th-century British army surgeon, was found after death to be?",
+    "a": "Assigned female at birth",
+    "w": [
+     "Not a qualified doctor",
+     "Two different people",
+     "A famous poet"
+    ],
+    "e": "Barry performed one of the first successful caesareans in Africa."
+   },
+   {
+    "q": "Who was Australia’s first registered female doctor?",
+    "a": "Constance Stone",
+    "w": [
+     "Fiona Stanley",
+     "Lilian Cooper",
+     "Elizabeth Kenny"
+    ],
+    "e": "She founded the Queen Victoria Hospital in Melbourne."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "number": 128,
+  "difficulty": "Easy",
+  "theme": "Teeth and the mouth",
+  "questions": [
+   {
+    "q": "How many teeth does an adult usually have, including wisdom teeth?",
+    "a": "32",
+    "w": [
+     "20",
+     "24",
+     "40"
+    ],
+    "e": "Children have 20 baby teeth. The adult set comes through from about six years old."
+   },
+   {
+    "q": "Tooth decay is caused by?",
+    "a": "Acid made by bacteria feeding on sugar",
+    "w": [
+     "Sugar touching the surface of the tooth",
+     "Very cold drinks taken quickly",
+     "Brushing far too hard, for too long"
+    ],
+    "e": "Which is why how often you eat sugar matters more than how much."
+   },
+   {
+    "q": "Fluoride in drinking water does what?",
+    "a": "Reduces tooth decay",
+    "w": [
+     "Whitens teeth",
+     "Prevents gum disease",
+     "Replaces brushing"
+    ],
+    "e": "Australian studies put the reduction in decay at roughly a quarter to a third."
+   },
+   {
+    "q": "Bleeding gums when brushing usually mean?",
+    "a": "Gum inflammation from plaque",
+    "w": [
+     "You are brushing correctly",
+     "A vitamin overdose",
+     "Nothing at all"
+    ],
+    "e": "Reversible at that stage. Left alone it can become periodontitis, which destroys the bone around the tooth."
+   },
+   {
+    "q": "A knocked-out adult tooth should be?",
+    "a": "Put back in the socket or kept in milk, and seen urgently",
+    "w": [
+     "Washed in hot water, dried, and then stored in a tissue",
+     "Thrown away, because a tooth cannot be put back in",
+     "Scrubbed clean with soap and water and left out to dry"
+    ],
+    "e": "Minutes count. Handle it by the crown, never the root."
+   },
+   {
+    "q": "How long should you wait to brush after vomiting or an acidic drink?",
+    "a": "About 30 minutes",
+    "w": [
+     "Brush immediately",
+     "A full day",
+     "Never brush after"
+    ],
+    "e": "Enamel is softened by acid, and brushing straight away scrubs some of it away."
+   },
+   {
+    "q": "A mouth ulcer that has not healed after three weeks should be?",
+    "a": "Checked by a dentist or doctor",
+    "w": [
+     "Ignored for a few months",
+     "Treated with more mouthwash",
+     "Covered over with a plaster"
+    ],
+    "e": "Most are harmless, but mouth cancer is far more survivable when it is caught early."
+   },
+   {
+    "q": "Grinding teeth at night is called?",
+    "a": "Bruxism",
+    "w": [
+     "Trismus",
+     "Halitosis",
+     "Gingivitis"
+    ],
+    "e": "Often linked to stress and to sleep apnoea. A splint protects the teeth while the cause is sorted."
+   },
+   {
+    "q": "Which habit most raises the risk of mouth cancer?",
+    "a": "Smoking, especially with heavy drinking",
+    "w": [
+     "Chewing sugar-free gum daily",
+     "Drinking tea every day",
+     "Eating very spicy food"
+    ],
+    "e": "Together, tobacco and alcohol multiply the risk rather than just adding to it."
+   },
+   {
+    "q": "Dry mouth matters because saliva?",
+    "a": "Protects teeth and helps you swallow",
+    "w": [
+     "Only helps with tasting food",
+     "Has no real role at all",
+     "Causes decay over time"
+    ],
+    "e": "Many common medicines dry the mouth, and decay often follows within a year or two."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "number": 129,
+  "difficulty": "Easy",
+  "theme": "Sun, skin and shade",
+  "questions": [
+   {
+    "q": "Which type of ultraviolet light mainly causes sunburn?",
+    "a": "UVB",
+    "w": [
+     "UVA",
+     "Infrared",
+     "Visible light"
+    ],
+    "e": "UVA goes deeper and drives ageing and some cancers. Both matter, and both come through on a cloudy day."
+   },
+   {
+    "q": "At what UV index is sun protection recommended in Australia?",
+    "a": "3 and above",
+    "w": [
+     "8 and above",
+     "Only above 11",
+     "Only in summer"
+    ],
+    "e": "The index is published daily. In much of Australia it passes 3 for most of the year."
+   },
+   {
+    "q": "Sunscreen should be reapplied how often while outdoors?",
+    "a": "Every two hours, and after swimming or sweating",
+    "w": [
+     "Once in the morning is quite enough",
+     "Only if you start to feel hot",
+     "Every ten minutes while out in the sun"
+    ],
+    "e": "Most people also apply far too little. An adult needs about a teaspoon per limb."
+   },
+   {
+    "q": "SPF 50 blocks roughly what proportion of UVB compared with SPF 30's 97 per cent?",
+    "a": "98 per cent",
+    "w": [
+     "50 per cent",
+     "99.9 per cent",
+     "Exactly twice as much"
+    ],
+    "e": "A small gain, which is why applying enough beats chasing a higher number."
+   },
+   {
+    "q": "Which of these gives the most reliable sun protection?",
+    "a": "Shade and clothing",
+    "w": [
+     "Sunscreen alone",
+     "A base tan",
+     "Staying in the water"
+    ],
+    "e": "A tan is damage, and water lets UV straight through to the skin."
+   },
+   {
+    "q": "Most Australians get their vitamin D from?",
+    "a": "Sunlight on the skin",
+    "w": [
+     "Food and drink",
+     "Supplements",
+     "Drinking water"
+    ],
+    "e": "A few minutes on most days is enough for most people in summer. Longer is needed in southern winters."
+   },
+   {
+    "q": "Which skin cancer is the most common in Australia?",
+    "a": "Basal cell carcinoma",
+    "w": [
+     "Melanoma",
+     "Squamous cell carcinoma",
+     "Merkel cell carcinoma"
+    ],
+    "e": "By far the commonest, and rarely dangerous, but it keeps growing locally if left."
+   },
+   {
+    "q": "Sunburn in childhood matters because it?",
+    "a": "Raises melanoma risk later in life",
+    "w": [
+     "Only hurts at the time",
+     "Builds resistance",
+     "Helps vitamin D stores"
+    ],
+    "e": "Blistering sunburns before adulthood roughly double melanoma risk."
+   },
+   {
+    "q": "Solariums, or tanning beds, in Australia are?",
+    "a": "Banned for commercial use",
+    "w": [
+     "Freely available",
+     "Allowed with a doctor's note",
+     "Only allowed in winter"
+    ],
+    "e": "Banned since 2015 after the evidence on melanoma risk became undeniable."
+   },
+   {
+    "q": "Which part of the body is most often missed when applying sunscreen?",
+    "a": "The ears",
+    "w": [
+     "The forearms",
+     "The chest",
+     "The shins"
+    ],
+    "e": "Ears, the back of the neck and the tops of the feet. All common sites for skin cancer."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "number": 130,
+  "difficulty": "Hard",
+  "theme": "Lessons in medicine: International Day of Education",
+  "questions": [
+   {
+    "q": "Whose 1910 report closed many poor-quality North American medical schools?",
+    "a": "Abraham Flexner",
+    "w": [
+     "William Osler",
+     "John Shaw Billings",
+     "William Halsted"
+    ],
+    "e": "The Flexner Report pushed for science-based, university medical schools. It also shut most schools that trained Black and women doctors."
+   },
+   {
+    "q": "Elizabeth Garrett Anderson qualified in 1865 through a loophole in which body's licence?",
+    "a": "The Society of Apothecaries",
+    "w": [
+     "The Royal College of Physicians",
+     "The Royal College of Surgeons",
+     "The University of London"
+    ],
+    "e": "Its charter didn't exclude women, so she passed its exam. It promptly changed the rules."
+   },
+   {
+    "q": "Which bedside sign, drilled into every student, is dullness to percussion that moves when the patient rolls onto their side?",
+    "a": "Shifting dullness",
+    "w": [
+     "Murphy’s sign",
+     "Rovsing’s sign",
+     "Tinel’s sign"
+    ],
+    "e": "It suggests free fluid in the abdomen. The fluid moves, the gas-filled bowel floats, and the dull note shifts with it."
+   },
+   {
+    "q": "The OSCE, the circuit-of-stations clinical exam, was first described in 1975 by Ronald Harden at?",
+    "a": "Dundee",
+    "w": [
+     "Edinburgh",
+     "Glasgow",
+     "McMaster"
+    ],
+    "e": "Published in the BMJ. Students worldwide have been nervously watching the bell ever since."
+   },
+   {
+    "q": "Generations of students have learned SOCRATES. What is it for?",
+    "a": "Taking a pain history",
+    "w": [
+     "Examining a lump",
+     "Assessing consciousness",
+     "Reading a chest X-ray"
+    ],
+    "e": "Site, Onset, Character, Radiation, Associations, Timing, Exacerbating and relieving factors, Severity. Clunky, and still the fastest route to a diagnosis."
+   },
+   {
+    "q": "Students are taught that a painless jaundice with a palpable gallbladder is unlikely to be caused by gallstones. What is that rule called?",
+    "a": "Courvoisier’s law",
+    "w": [
+     "Charcot’s triad",
+     "Murphy’s law",
+     "Virchow’s triad"
+    ],
+    "e": "A gallbladder scarred by stones usually cannot stretch. A soft, distended one points instead to something blocking the duct from outside — often a pancreatic cancer."
+   },
+   {
+    "q": "The surgical residency system, with its 'see one, do one, teach one' reputation, is most linked to which Johns Hopkins surgeon?",
+    "a": "William Halsted",
+    "w": [
+     "Harvey Cushing",
+     "Joseph Lister",
+     "William Osler"
+    ],
+    "e": "Halsted built the first formal surgical residency in the 1890s."
+   },
+   {
+    "q": "The Hippocratic Oath promises to teach the art of medicine, without fee, to?",
+    "a": "The teacher's own children",
+    "w": [
+     "Any patient who asks",
+     "The king's physicians",
+     "Orphans of the city"
+    ],
+    "e": "Medicine was a family guild. Modern versions replace this with respect for teachers and sharing knowledge."
+   },
+   {
+    "q": "Who is regarded as the first Māori medical doctor, graduating in 1899?",
+    "a": "Māui Pōmare",
+    "w": [
+     "Peter Buck",
+     "Āpirana Ngata",
+     "James Carroll"
+    ],
+    "e": "He trained in Chicago and became New Zealand's first Māori health officer. Peter Buck (Te Rangi Hīroa) graduated from Otago in 1904."
+   },
+   {
+    "q": "The 512 Hz tuning fork, handed out in first year, is used for which pair of bedside tests?",
+    "a": "Rinne and Weber",
+    "w": [
+     "Romberg and Trendelenburg",
+     "Phalen and Tinel",
+     "Allen and Adson"
+    ],
+    "e": "512 Hz is the compromise: low enough to be heard well, high enough not to be felt as a buzz. The same fork is also used to test vibration sense."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "number": 131,
+  "difficulty": "Medium",
+  "theme": "Kidneys and water",
+  "questions": [
+   {
+    "q": "How much blood do the kidneys filter in a day?",
+    "a": "About 180 litres",
+    "w": [
+     "About 5 litres",
+     "About 20 litres",
+     "About 1000 litres"
+    ],
+    "e": "Nearly all of it is reabsorbed. Only one to two litres leaves as urine."
+   },
+   {
+    "q": "eGFR on a blood test estimates?",
+    "a": "How well the kidneys filter",
+    "w": [
+     "How much urine is made",
+     "Bladder capacity",
+     "Salt intake"
+    ],
+    "e": "Calculated from creatinine, age and sex. It falls gradually with age in most people."
+   },
+   {
+    "q": "Which pair of conditions causes most kidney failure in Australia?",
+    "a": "Diabetes and high blood pressure",
+    "w": [
+     "Kidney stones and infections",
+     "Gout and arthritis",
+     "Asthma and reflux"
+    ],
+    "e": "Both are usually silent in the kidney until a lot of function has gone."
+   },
+   {
+    "q": "Protein in the urine matters because it?",
+    "a": "Signals kidney damage and raises cardiovascular risk",
+    "w": [
+     "Means far too much protein was eaten",
+     "Shows the filters are working well",
+     "Indicates dehydration and nothing else"
+    ],
+    "e": "It is one of the strongest predictors of both kidney decline and heart disease."
+   },
+   {
+    "q": "Which common medicine combination can injure the kidney when someone is dehydrated?",
+    "a": "An ACE inhibitor, a diuretic and an anti-inflammatory",
+    "w": [
+     "Paracetamol taken together with an antihistamine",
+     "An inhaler taken alongside a daily statin",
+     "Iron tablets taken together with vitamin C"
+    ],
+    "e": "Sometimes called the triple whammy. Withholding them during a vomiting illness prevents a lot of harm."
+   },
+   {
+    "q": "Classic renal colic pain is described as?",
+    "a": "Severe, in waves, from the loin to the groin",
+    "w": [
+     "A dull constant ache low in the back",
+     "Burning only on passing urine",
+     "Pain that eases off on lying still"
+    ],
+    "e": "People with it cannot keep still, which is the opposite of peritonitis."
+   },
+   {
+    "q": "Most kidney stones are made of?",
+    "a": "Calcium oxalate",
+    "w": [
+     "Uric acid",
+     "Cystine",
+     "Struvite"
+    ],
+    "e": "Drinking enough to pass two to three litres of urine a day roughly halves the recurrence rate."
+   },
+   {
+    "q": "How much water does a healthy adult actually need each day?",
+    "a": "Enough that urine stays pale, from drink and food",
+    "w": [
+     "Exactly eight glasses of water, every day",
+     "At least four litres of water, every day",
+     "As little as you can reasonably manage"
+    ],
+    "e": "Food provides around a fifth of it. The eight-glass rule has no good evidence behind it."
+   },
+   {
+    "q": "Which hormone makes the kidney hold on to water?",
+    "a": "Antidiuretic hormone",
+    "w": [
+     "Insulin",
+     "Thyroxine",
+     "Adrenaline"
+    ],
+    "e": "Also called vasopressin. Alcohol suppresses it, which is why a night out means a dry morning."
+   },
+   {
+    "q": "Drinking far too much water too quickly can cause?",
+    "a": "Dangerously low blood sodium",
+    "w": [
+     "High blood sodium",
+     "Kidney stones",
+     "Nothing at all"
+    ],
+    "e": "Water intoxication. It has killed people in endurance events and in drinking challenges."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "number": 132,
+  "difficulty": "Hard",
+  "theme": "Neglected tropical diseases",
+  "questions": [
+   {
+    "q": "Chagas disease is spread by the triatomine ‘kissing bug’. How does the parasite actually get in?",
+    "a": "In the bug’s faeces, rubbed into the bite or the eye",
+    "w": [
+     "In its saliva, injected into the skin as it bites",
+     "Through drinking water that the bug has contaminated",
+     "By breathing in its dried droppings as household dust"
+    ],
+    "e": "The bug bites, then defecates beside the wound; scratching does the rest. Swelling of one eyelid after this is called Romaña’s sign."
+   },
+   {
+    "q": "River blindness (onchocerciasis) is spread by?",
+    "a": "Blackflies",
+    "w": [
+     "Mosquitoes",
+     "Ticks",
+     "Snails"
+    ],
+    "e": "Ivermectin, donated since 1987, has transformed control."
+   },
+   {
+    "q": "Which NTD is spread by freshwater snails?",
+    "a": "Schistosomiasis",
+    "w": [
+     "Leprosy",
+     "Trachoma",
+     "Dengue"
+    ],
+    "e": "Larvae burrow through skin in contaminated water."
+   },
+   {
+    "q": "Trachoma, the leading infectious cause of blindness, is still found in?",
+    "a": "Some remote Aboriginal communities in Australia",
+    "w": [
+     "Only in sub-Saharan Africa these days",
+     "Only in parts of rural South America",
+     "Nowhere: it was eliminated worldwide in 2000"
+    ],
+    "e": "Australia is working to eliminate it."
+   },
+   {
+    "q": "The ‘SAFE’ strategy for trachoma includes surgery, antibiotics, facial cleanliness and?",
+    "a": "Clean water",
+    "w": [
+     "Spectacles",
+     "Sunscreen",
+     "Exercise"
+    ],
+    "e": "Clean water and toilets. Improving water and sanitation is what breaks the cycle."
+   },
+   {
+    "q": "Lymphatic filariasis causes?",
+    "a": "Elephantiasis",
+    "w": [
+     "Blindness",
+     "Paralysis",
+     "Hair loss"
+    ],
+    "e": "Spread by mosquitoes."
+   },
+   {
+    "q": "Which NTD was the 2015 Nobel Prize partly awarded for treating, with ivermectin?",
+    "a": "River blindness",
+    "w": [
+     "Malaria",
+     "Leprosy",
+     "Rabies"
+    ],
+    "e": "William Campbell and Satoshi Ōmura. It treats lymphatic filariasis too."
+   },
+   {
+    "q": "Guinea worm would be the first disease eradicated without which of these?",
+    "a": "Any drug or vaccine",
+    "w": [
+     "A global surveillance network",
+     "Door-to-door case finding",
+     "International funding"
+    ],
+    "e": "There is still no treatment but winding the worm out on a stick. It is being beaten by filtering drinking water: 3.5 million cases in 1986, 10 in 2025."
+   },
+   {
+    "q": "After a snakebite in rural Africa or Asia, which first aid genuinely helps?",
+    "a": "Immobilise the limb, keep still, and get to hospital",
+    "w": [
+     "Cut the wound open and suck the venom out",
+     "Apply a tight tourniquet above the bite",
+     "Pack the whole limb in ice and elevate it"
+    ],
+    "e": "Cutting, sucking, tourniquets and ice all cause harm and waste time. Keeping the limb still and getting to antivenom is the whole of it."
+   },
+   {
+    "q": "Which NTD causes ‘dog-bite’ deaths almost entirely preventable by vaccinating dogs?",
+    "a": "Rabies",
+    "w": [
+     "Leptospirosis",
+     "Toxoplasmosis",
+     "Tetanus"
+    ],
+    "e": "Almost always fatal once symptoms start."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "number": 133,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "How many teeth does an adult usually have, including wisdom teeth?",
+    "a": "32",
+    "w": [
+     "20",
+     "24",
+     "40"
+    ],
+    "e": "Children have 20 baby teeth. The adult set comes through from about six years old."
+   },
+   {
+    "q": "Tooth decay is caused by?",
+    "a": "Acid made by bacteria feeding on sugar",
+    "w": [
+     "Sugar touching the surface of the tooth",
+     "Very cold drinks taken quickly",
+     "Brushing far too hard, for too long"
+    ],
+    "e": "Which is why how often you eat sugar matters more than how much."
+   },
+   {
+    "q": "Which type of ultraviolet light mainly causes sunburn?",
+    "a": "UVB",
+    "w": [
+     "UVA",
+     "Infrared",
+     "Visible light"
+    ],
+    "e": "UVA goes deeper and drives ageing and some cancers. Both matter, and both come through on a cloudy day."
+   },
+   {
+    "q": "At what UV index is sun protection recommended in Australia?",
+    "a": "3 and above",
+    "w": [
+     "8 and above",
+     "Only above 11",
+     "Only in summer"
+    ],
+    "e": "The index is published daily. In much of Australia it passes 3 for most of the year."
+   },
+   {
+    "q": "Whose 1910 report closed many poor-quality North American medical schools?",
+    "a": "Abraham Flexner",
+    "w": [
+     "William Osler",
+     "John Shaw Billings",
+     "William Halsted"
+    ],
+    "e": "The Flexner Report pushed for science-based, university medical schools. It also shut most schools that trained Black and women doctors."
+   },
+   {
+    "q": "Elizabeth Garrett Anderson qualified in 1865 through a loophole in which body's licence?",
+    "a": "The Society of Apothecaries",
+    "w": [
+     "The Royal College of Physicians",
+     "The Royal College of Surgeons",
+     "The University of London"
+    ],
+    "e": "Its charter didn't exclude women, so she passed its exam. It promptly changed the rules."
+   },
+   {
+    "q": "How much blood do the kidneys filter in a day?",
+    "a": "About 180 litres",
+    "w": [
+     "About 5 litres",
+     "About 20 litres",
+     "About 1000 litres"
+    ],
+    "e": "Nearly all of it is reabsorbed. Only one to two litres leaves as urine."
+   },
+   {
+    "q": "eGFR on a blood test estimates?",
+    "a": "How well the kidneys filter",
+    "w": [
+     "How much urine is made",
+     "Bladder capacity",
+     "Salt intake"
+    ],
+    "e": "Calculated from creatinine, age and sex. It falls gradually with age in most people."
+   },
+   {
+    "q": "Chagas disease is spread by the triatomine ‘kissing bug’. How does the parasite actually get in?",
+    "a": "In the bug’s faeces, rubbed into the bite or the eye",
+    "w": [
+     "In its saliva, injected into the skin as it bites",
+     "Through drinking water that the bug has contaminated",
+     "By breathing in its dried droppings as household dust"
+    ],
+    "e": "The bug bites, then defecates beside the wound; scratching does the rest. Swelling of one eyelid after this is called Romaña’s sign."
+   },
+   {
+    "q": "River blindness (onchocerciasis) is spread by?",
+    "a": "Blackflies",
+    "w": [
+     "Mosquitoes",
+     "Ticks",
+     "Snails"
+    ],
+    "e": "Ivermectin, donated since 1987, has transformed control."
+   }
+  ]
+ },
+ {
+  "date": "2027-02-28",
+  "number": 134,
+  "difficulty": "Mixed",
+  "theme": "The week's mix",
+  "questions": [
+   {
+    "q": "Fluoride in drinking water does what?",
+    "a": "Reduces tooth decay",
+    "w": [
+     "Whitens teeth",
+     "Prevents gum disease",
+     "Replaces brushing"
+    ],
+    "e": "Australian studies put the reduction in decay at roughly a quarter to a third."
+   },
+   {
+    "q": "Bleeding gums when brushing usually mean?",
+    "a": "Gum inflammation from plaque",
+    "w": [
+     "You are brushing correctly",
+     "A vitamin overdose",
+     "Nothing at all"
+    ],
+    "e": "Reversible at that stage. Left alone it can become periodontitis, which destroys the bone around the tooth."
+   },
+   {
+    "q": "Sunscreen should be reapplied how often while outdoors?",
+    "a": "Every two hours, and after swimming or sweating",
+    "w": [
+     "Once in the morning is quite enough",
+     "Only if you start to feel hot",
+     "Every ten minutes while out in the sun"
+    ],
+    "e": "Most people also apply far too little. An adult needs about a teaspoon per limb."
+   },
+   {
+    "q": "SPF 50 blocks roughly what proportion of UVB compared with SPF 30's 97 per cent?",
+    "a": "98 per cent",
+    "w": [
+     "50 per cent",
+     "99.9 per cent",
+     "Exactly twice as much"
+    ],
+    "e": "A small gain, which is why applying enough beats chasing a higher number."
+   },
+   {
+    "q": "Which bedside sign, drilled into every student, is dullness to percussion that moves when the patient rolls onto their side?",
+    "a": "Shifting dullness",
+    "w": [
+     "Murphy’s sign",
+     "Rovsing’s sign",
+     "Tinel’s sign"
+    ],
+    "e": "It suggests free fluid in the abdomen. The fluid moves, the gas-filled bowel floats, and the dull note shifts with it."
+   },
+   {
+    "q": "The OSCE, the circuit-of-stations clinical exam, was first described in 1975 by Ronald Harden at?",
+    "a": "Dundee",
+    "w": [
+     "Edinburgh",
+     "Glasgow",
+     "McMaster"
+    ],
+    "e": "Published in the BMJ. Students worldwide have been nervously watching the bell ever since."
+   },
+   {
+    "q": "Which pair of conditions causes most kidney failure in Australia?",
+    "a": "Diabetes and high blood pressure",
+    "w": [
+     "Kidney stones and infections",
+     "Gout and arthritis",
+     "Asthma and reflux"
+    ],
+    "e": "Both are usually silent in the kidney until a lot of function has gone."
+   },
+   {
+    "q": "Protein in the urine matters because it?",
+    "a": "Signals kidney damage and raises cardiovascular risk",
+    "w": [
+     "Means far too much protein was eaten",
+     "Shows the filters are working well",
+     "Indicates dehydration and nothing else"
+    ],
+    "e": "It is one of the strongest predictors of both kidney decline and heart disease."
+   },
+   {
+    "q": "Which NTD is spread by freshwater snails?",
+    "a": "Schistosomiasis",
+    "w": [
+     "Leprosy",
+     "Trachoma",
+     "Dengue"
+    ],
+    "e": "Larvae burrow through skin in contaminated water."
+   },
+   {
+    "q": "Trachoma, the leading infectious cause of blindness, is still found in?",
+    "a": "Some remote Aboriginal communities in Australia",
+    "w": [
+     "Only in sub-Saharan Africa these days",
+     "Only in parts of rural South America",
+     "Nowhere: it was eliminated worldwide in 2000"
+    ],
+    "e": "Australia is working to eliminate it."
    }
   ]
  }

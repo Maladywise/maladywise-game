@@ -330,6 +330,20 @@ def run():
                 continue
             dd_seen.add(k); dd.append(q)
         extra = dd
+        # 29 Dec 2026: a harvested question whose right answer is far longer than every
+        # distractor is guessable without reading the question (STYLE.md, 26 Nov 2026).
+        # The earlier fixing pass cleaned the bank files but not the daily puzzles they are
+        # harvested from, so every rebuild quietly put them back and site_check's giveaway
+        # ratchet rose from 0 to 251. Filter at harvest: the bank is derived content, so
+        # this is the right place, and it cannot drift out of step again. Hand-written
+        # questions on the quiz page itself are untouched.
+        try:
+            import giveaway_guard
+            extra = [q for q in extra
+                     if not (isinstance(q.get("a"), str) and isinstance(q.get("w"), list)
+                             and giveaway_guard.is_giveaway(q["a"], q["w"]))]
+        except Exception as e:
+            print("  giveaway filter skipped: %s" % e)
         if len(extra) < MIN_EXTRA:
             t = s.replace(bank_attr, "")
             # 13 Dec 2026: dropping the bank used to leave the old JSON on disk. Nothing loaded it, but it
