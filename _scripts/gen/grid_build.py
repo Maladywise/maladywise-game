@@ -8,7 +8,7 @@ dated before this month, so rebuilding one month does not renumber the ones afte
 """
 import json, os, sys, random, collections, datetime, glob, io as _io
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-from grid_fill import bank, slots, cells, PAT5, PAT7, ROOT
+from grid_fill import bank, slots, cells, PAT5, PAT5_ALL, PAT7, ROOT
 
 B, USED = bank()
 # 29 Dec 2026: the bank only grows as fast as the months do, and it held just 22 seven-letter
@@ -99,7 +99,7 @@ while d.month == MONTH:
     # relaxes all the way rather than failing the build: a word appearing six or seven times across
     # roughly 250 entries is a far smaller problem than a month with no puzzles in it.
     for attempt in range(90):
-        pat = PAT7 if sunday else PAT5[(len(out) + attempt) % 4]
+        pat = PAT7 if sunday else PAT5_ALL[(len(out) + attempt) % len(PAT5_ALL)]
         grid, sl = solve(pat, rng)
         if not grid: continue
         rows = ["".join(r) for r in grid]
@@ -112,7 +112,16 @@ while d.month == MONTH:
         if best is None or sc > best[0]: best = (sc, rows, acr, dwn, ws)
         if sc >= (5 if sunday else 4): break
     if best is None:
-        print("could not build", d); sys.exit(1)
+        # 29 Dec 2026: this used to exit and write nothing, so a failure on day 24 threw away the
+        # twenty-three grids already built. Write what there is, report the gap, and leave a
+        # non-zero exit so a script calling this still knows the month is short.
+        print("could not build", d, "- writing the %d day(s) already built" % len(out))
+        if out:
+            json.dump(out, open(os.path.join(ROOT, "gridectomy/puzzles/%s.json" % YM), "w", encoding="utf-8"),
+                      ensure_ascii=False, indent=1)
+            print("gridectomy %s: PARTIAL, %d days, #%d to #%d, last %s"
+                  % (YM, len(out), out[0]["number"], out[-1]["number"], out[-1]["date"]))
+        sys.exit(1)
     sc, rows, acr, dwn, ws = best
     seen.add(tuple(rows))
     for w in ws: wordcount[w] += 1

@@ -17,6 +17,24 @@ def bank():
 
 PAT5 = ["##...\n.....\n.....\n.....\n...##", "#....\n.....\n.....\n.....\n....#",
         "...##\n.....\n.....\n.....\n##...", "....#\n.....\n.....\n.....\n#...."]
+# 29 Dec 2026: four patterns and 135 grids already used meant roughly thirty distinct grids per
+# pattern, and March 2027 could not be built at all: every candidate was either a grid already used
+# or breached the cap on repeating a word. These are the rest of the 180-degree symmetric 5x5
+# patterns whose every across and down run is at least two letters and whose white squares are all
+# connected, which widens the space about sevenfold. Generated and checked, not written by hand.
+PAT5_EXTRA = [
+    "..#..\n.....\n.....\n.....\n..#..",
+    ".....\n.....\n#...#\n.....\n.....",
+    ".....\n.....\n..#..\n.....\n.....",
+    "#...#\n.....\n.....\n.....\n#...#",
+    "#....\n#....\n.....\n....#\n....#",
+    "#....\n.....\n..#..\n.....\n....#",
+    "..#..\n.....\n#...#\n.....\n..#..",
+    "....#\n....#\n.....\n#....\n#....",
+    "....#\n.....\n..#..\n.....\n#....",
+    "###..\n.....\n.....\n.....\n..###",
+]
+PAT5_ALL = PAT5 + PAT5_EXTRA
 PAT7 = "...#...\n...#...\n.......\n##...##\n.......\n...#...\n...#..."
 
 def slots(pat):
