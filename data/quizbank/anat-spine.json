@@ -468,24 +468,24 @@
   },
   {
    "q": "Why does height loss matter in an older patient?",
-   "a": "It can be the only sign of vertebral fractures",
+   "a": "It can be the only sign",
    "w": [
     "It always means scoliosis",
     "It is a normal finding to ignore",
     "It indicates disc hydration"
    ],
-   "e": "Significant loss warrants thinking about osteoporosis and imaging.",
+   "e": "Vertebral compression fractures are often painless and found only by a lost few centimetres of height or a new stoop. Measure, do not estimate.",
    "lv": 3
   },
   {
    "q": "The ligamentum flavum contributes to spinal stenosis because it?",
-   "a": "Thickens and buckles inward with age",
+   "a": "It thickens and buckles in",
    "w": [
     "Calcifies into bone",
     "Detaches from the lamina",
     "Stretches and lengthens"
    ],
-   "e": "Along with disc bulging and facet hypertrophy, it narrows the canal from behind.",
+   "e": "Degenerative thickening narrows the canal from behind, while disc bulging narrows it from the front. Extension buckles it further, which is why standing straight hurts.",
    "lv": 3
   },
   {
@@ -501,13 +501,13 @@
   },
   {
    "q": "Why is atlanto-axial instability a concern in Down syndrome and rheumatoid arthritis?",
-   "a": "Laxity or erosion of the transverse ligament lets the dens move",
+   "a": "The transverse ligament fails",
    "w": [
     "The atlas fuses to the skull",
     "The cord is shorter",
     "The vertebral arteries are absent"
    ],
-   "e": "It risks cord compression with neck flexion, which matters before anaesthesia or contact sport.",
+   "e": "Ligamentous laxity in Down syndrome, erosion in rheumatoid arthritis. Either lets the odontoid peg move against the cord, which matters before any anaesthetic or neck manipulation.",
    "lv": 4
   },
   {
@@ -534,13 +534,13 @@
   },
   {
    "q": "Autonomic dysreflexia in a patient with a cord lesion above T6 is usually triggered by?",
-   "a": "A blocked catheter or a distended bladder",
+   "a": "A blocked catheter",
    "w": [
-    "Exercise",
-    "A warm room",
+    "Vigorous exercise",
+    "A very warm room",
     "Low blood sugar"
    ],
-   "e": "Severe hypertension with a pounding headache. Sit them up and find the trigger: it can be fatal.",
+   "e": "Any noxious stimulus below the lesion, most often bladder or bowel. The blood pressure soars with a pounding headache; sit them up, find the cause and relieve it.",
    "lv": 4
   },
   {
@@ -556,13 +556,13 @@
   },
   {
    "q": "Why is MRI of the whole spine advised in suspected metastatic cord compression?",
-   "a": "Deposits are often at more than one level",
+   "a": "Deposits are often multilevel",
    "w": [
     "The lumbar spine images poorly",
     "Contrast is needed throughout",
     "It is faster than targeted imaging"
    ],
-   "e": "Treating one level while missing another above it is a known and costly error.",
+   "e": "A third have disease at more than one level, and a second deposit changes the radiotherapy field and the surgical plan. Image the whole spine, not the painful bit.",
    "lv": 4
   }
  ]

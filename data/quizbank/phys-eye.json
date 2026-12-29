@@ -110,13 +110,13 @@
   },
   {
    "q": "What controls how much light enters the eye?",
-   "a": "The iris, by changing the pupil size",
+   "a": "The iris",
    "w": [
-    "The lens",
-    "The cornea",
-    "The retina"
+    "The lens behind it",
+    "The cornea in front",
+    "The retina at the back"
    ],
-   "e": "Constricting in bright light, widening in dim.",
+   "e": "Two muscles in the iris: a circular sphincter to constrict and radial fibres to dilate. The cornea and lens focus the light, they do not meter it.",
    "lv": 1
   },
   {
@@ -143,24 +143,24 @@
   },
   {
    "q": "The sharpest vision comes from which part of the retina?",
-   "a": "The fovea, at the centre of the macula",
+   "a": "The fovea",
    "w": [
     "The optic disc",
     "The peripheral retina",
     "The ora serrata"
    ],
-   "e": "Densely packed cones and almost no overlying layers.",
+   "e": "At the centre of the macula, packed with cones and with the overlying retinal layers pushed aside. It is why you move your eyes to read rather than taking the page in at once.",
    "lv": 1
   },
   {
    "q": "Why is there a blind spot in each eye?",
-   "a": "The optic disc has no light-sensitive cells",
+   "a": "The optic disc has no receptors",
    "w": [
     "The lens blocks light there",
     "The macula is too thick",
     "Blood vessels cover the fovea"
    ],
-   "e": "Where the nerve leaves the eye. The brain fills in, so it goes unnoticed.",
+   "e": "Where the nerve fibres leave and the vessels enter there is no photoreceptor at all. The brain fills the gap so convincingly that most people never notice it.",
    "lv": 1
   },
   {
@@ -253,24 +253,24 @@
   },
   {
    "q": "A sixth nerve palsy causes?",
-   "a": "Failure to abduct the eye, with horizontal double vision",
+   "a": "Failure to abduct the eye",
    "w": [
     "A drooping lid and dilated pupil",
     "Vertical double vision on reading",
     "Loss of colour vision"
    ],
-   "e": "The lateral rectus is out. It can be a false localising sign in raised intracranial pressure.",
+   "e": "The lateral rectus fails, so the eye will not turn outwards and the images separate side by side. Raised intracranial pressure is a classic false localising cause.",
    "lv": 2
   },
   {
    "q": "A third nerve palsy with a dilated pupil is worrying because it suggests?",
-   "a": "A compressive lesion such as an aneurysm",
+   "a": "A compressive lesion",
    "w": [
     "Simple fatigue",
     "Diabetes only",
     "A refractive error"
    ],
-   "e": "Pupil fibres run on the outside and are hit first by compression. A pupil-sparing palsy is more often microvascular.",
+   "e": "Pupil fibres run on the outside of the nerve, so compression hits them first. A painful third nerve palsy with a blown pupil is a posterior communicating aneurysm until imaging says otherwise.",
    "lv": 2
   },
   {
@@ -286,24 +286,24 @@
   },
   {
    "q": "Why is open-angle glaucoma often found late?",
-   "a": "It takes peripheral vision first, painlessly",
+   "a": "It takes peripheral vision first",
    "w": [
     "It causes sudden blindness",
     "It is always painful",
     "It affects reading first"
    ],
-   "e": "People compensate without noticing until a large field is gone. Hence screening.",
+   "e": "No pain, and central vision is preserved until late, so people compensate without noticing. Half of those affected do not know they have it, which is the whole argument for screening.",
    "lv": 2
   },
   {
    "q": "Acute angle-closure glaucoma typically presents with?",
-   "a": "A painful red eye, blurred vision and haloes, often with vomiting",
+   "a": "Painful red eye with haloes",
    "w": [
     "A gritty eye with discharge",
     "Painless gradual blurring",
     "Itchy watery eyes both sides"
    ],
-   "e": "A hard, red eye with a fixed mid-dilated pupil. It is an emergency.",
+   "e": "Often with nausea and vomiting, a hazy cornea and a fixed mid-dilated pupil. The eye feels hard. It threatens sight within hours.",
    "lv": 2
   },
   {
@@ -396,13 +396,13 @@
   },
   {
    "q": "A relative afferent pupillary defect indicates?",
-   "a": "A problem with the optic nerve or severe retinal disease",
+   "a": "An optic nerve problem",
    "w": [
     "A problem with the iris muscle",
     "Cataract",
     "A corneal scar"
    ],
-   "e": "The swinging light test. A dense cataract does not cause one, which is a useful discriminator.",
+   "e": "Or severe retinal disease. The swinging torch test: the affected pupil dilates as the light swings onto it because the signal coming in is weaker. A cataract does not cause it.",
    "lv": 3
   },
   {
@@ -429,90 +429,90 @@
   },
   {
    "q": "Why does the eye have an immune privilege?",
-   "a": "It limits inflammation that would scar and blind it",
+   "a": "It limits scarring inflammation",
    "w": [
-    "It has no blood supply",
-    "It has no nerves",
-    "Tears sterilise it"
+    "It has no blood supply at all",
+    "It has no nerve endings",
+    "Tears keep it sterile"
    ],
-   "e": "A tolerant environment protects vision, but it also lets some infections run further before being noticed.",
+   "e": "The eye tolerates antigens that would provoke a damaging response elsewhere, because scarring in a transparent structure costs vision. It is why corneal grafts do so well.",
    "lv": 3
   },
   {
    "q": "Sympathetic ophthalmia is?",
-   "a": "Inflammation in the uninjured eye after injury to the other",
+   "a": "Inflammation in the uninjured eye",
    "w": [
     "Inflammation from contact lenses",
     "Glaucoma in both eyes",
     "Infection spreading through tears"
    ],
-   "e": "A rare autoimmune response to exposed ocular antigens. It is why a badly damaged eye is sometimes removed.",
+   "e": "An autoimmune response after penetrating injury or surgery exposes hidden ocular antigens. Rare, and the reason a blind painful injured eye is sometimes removed.",
    "lv": 3
   },
   {
    "q": "Horner's syndrome consists of?",
-   "a": "Small pupil, drooping lid and reduced sweating on one side",
+   "a": "Small pupil, ptosis, less sweating",
    "w": [
     "Large pupil, drooping lid and double vision",
     "Small pupil, bulging eye and headache",
     "Large pupil, red eye and pain"
    ],
-   "e": "Miosis, ptosis and anhidrosis. In a painful neck it raises carotid dissection.",
+   "e": "A three-neurone sympathetic pathway that detours through the chest, which is why a new Horner's with arm pain suggests a lung apex tumour, and with neck pain a carotid dissection.",
    "lv": 3
   },
   {
    "q": "Papilloedema means?",
-   "a": "Swelling of the optic disc from raised intracranial pressure",
+   "a": "Disc swelling from raised pressure",
    "w": [
     "Inflammation of the iris",
     "Swelling of the macula",
     "A detached retina"
    ],
-   "e": "Bilateral, and vision is often preserved early. Optic neuritis is usually unilateral with early visual loss and pain on movement.",
+   "e": "Pressure is transmitted along the optic nerve sheath, so both discs swell. Vision is often normal at first, which is exactly why it is worth looking.",
    "lv": 3
   },
   {
    "q": "Optic neuritis classically causes?",
-   "a": "Painful loss of vision in one eye with reduced colour vision",
+   "a": "Painful one-eyed loss of vision",
    "w": [
     "Painless gradual loss in both eyes",
     "Sudden flashes and floaters",
     "Double vision on looking sideways"
    ],
-   "e": "Pain on eye movement and a washed-out red. It has an association with multiple sclerosis.",
+   "e": "With pain on eye movement and washed-out colours, classically in a young woman. It is often the first presentation of multiple sclerosis.",
    "lv": 3
   },
   {
    "q": "Why does the retina's blood supply matter so much in central retinal artery occlusion?",
-   "a": "The inner retina has essentially one supply with no collateral",
+   "a": "One supply, no collateral",
    "w": [
     "The retina can survive days without blood",
     "The choroid takes over fully",
     "The vitreous supplies oxygen"
    ],
-   "e": "Sudden painless severe loss, a cherry-red spot at the macula. It is a stroke of the eye.",
+   "e": "The central retinal artery is an end artery for the inner retina, so occlusion means infarction within about 90 minutes. Treat it like a stroke of the eye.",
    "lv": 3
   },
   {
    "q": "Why do the colours of a sunset look different to someone who is colour blind?",
-   "a": "A cone type is missing or shifted, so some hues cannot be told apart",
+   "a": "A cone type is missing",
    "w": [
-    "The rods are damaged",
-    "The lens yellows",
+    "The rods are damaged too",
+    "The lens has yellowed",
     "The optic nerve is thinner"
    ],
-   "e": "Most commonly red-green, X-linked, affecting about one in twelve men.",
+   "e": "Usually the red or green cone, so those hues collapse together. Rods, lens and optic nerve are all normal. It affects about one in twelve men.",
    "lv": 4
   },
   {
    "q": "Retinitis pigmentosa typically takes which vision first?",
-   "a": "Night vision and the periphery",
+   "a": "Night vision and periphery",
    "w": [
-    "Central reading vision",
+    "Central reading vision first",
     "Colour vision only",
     "Near vision only"
    ],
-   "e": "Rods go first, leaving tunnel vision. It is a family of inherited conditions, not one disease.",
+   "e": "Rods go first, so night blindness and tunnel vision come long before reading is affected. Central vision can be preserved for decades.",
    "lv": 4
   },
   {
@@ -528,24 +528,24 @@
   },
   {
    "q": "The aqueous humour is produced by the ciliary body and drains mainly through?",
-   "a": "The trabecular meshwork into Schlemm's canal",
+   "a": "The trabecular meshwork",
    "w": [
     "The optic nerve sheath",
     "The retinal veins",
     "The lacrimal duct"
    ],
-   "e": "Blockage there raises pressure in open-angle glaucoma; in angle closure the iris physically blocks the angle.",
+   "e": "Into Schlemm's canal at the drainage angle. Resistance there raises the pressure in open-angle glaucoma; a blocked angle does it abruptly in closed-angle.",
    "lv": 4
   },
   {
    "q": "Why does a child's squint need assessing rather than watching?",
-   "a": "The brain can suppress one eye and that vision may not develop",
+   "a": "The brain suppresses one eye",
    "w": [
     "It always resolves by school age",
     "It is only cosmetic",
     "Glasses never help"
    ],
-   "e": "Amblyopia. Treatment works in early childhood and much less well later.",
+   "e": "Suppression prevents double vision but the pathway never develops, giving amblyopia. There is a window in early childhood, after which it cannot be recovered.",
    "lv": 4
   },
   {
