@@ -44,6 +44,7 @@ TAGLINE = {
     "/first-aid-quiz/": "Don't just stand there.",
     "/stroke-quiz/": "Time is brain.",
     "/adhd-quiz/": "Focus, for ten questions.",
+    "/clinical-cases-quiz/": "Six lines, one diagnosis.",
     "/anaemia-quiz/": "Running low.",
     "/anatomy-quiz/bones/": "206, and counting.",
     "/anatomy-quiz/brain/": "Use it or lose it.",
@@ -176,7 +177,11 @@ def short(title, slug):
 
 
 def main():
+    # 29 Dec 2026 (owner): the Clinical Case tile shipped with no tagline and nobody noticed,
+    # because a missing entry just left the line blank and the tile short. A quiz without one
+    # now fails the build instead of rendering a hole in the row.
     out = []
+    missing = []
     files = sorted(glob.glob(os.path.join(ROOT, "*-quiz", "index.html")))
     files += sorted(glob.glob(os.path.join(ROOT, "anatomy-quiz", "*", "index.html")))
     for f in files:
@@ -202,6 +207,8 @@ def main():
         row = {"u": url, "n": name, "i": ic.group(1)}
         if TAGLINE.get(url):
             row["t"] = TAGLINE[url]
+        else:
+            missing.append(url)
         out.append(row)
 
     # Sorted by slug, a day's three would be alphabetical neighbours: Huntington's,
@@ -218,8 +225,12 @@ def main():
         s = re.sub(re.escape(BEGIN) + r".*?" + re.escape(END), lambda m: block, s, flags=re.S)
     else:
         s = s.replace("  /* COUNTS:BEGIN", "  " + block + "\n  /* COUNTS:BEGIN", 1)
+    if missing:
+        for u in missing:
+            print("  FAIL no tagline for", u)
+        raise SystemExit("%d quiz(zes) without a tagline; add them to TAGLINE above" % len(missing))
     io.open(p, "w", encoding="utf-8").write(s)
-    print("quiz_tiles: %d quizzes" % len(out))
+    print("quiz_tiles: %d quizzes, every one with a tagline" % len(out))
 
 
 if __name__ == "__main__":

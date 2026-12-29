@@ -43,6 +43,10 @@ GAMES = {
 POOLED = ["bunkemia", "nomulous", "triagic", "stackulus", "labelosis", "mergeon",
           "clinicraft", "organ-drop", "zebroid"]
 
+# Labs games, left to run dry on purpose (owner, 29 Dec 2026: "stop adding labs games, let them
+# run dry"). Written to 31 Mar 2027, then they stop. Not flagged, because the shortfall is the plan.
+DRYING = ["sensitosis", "fittula", "cluetaneous", "acrostasis"]
+
 # Archived: pages and past puzzles stay, nothing new is written, and STYLE.md says never to flag
 # their runway. Listed so a later reader can see they were considered and left out on purpose.
 # Cryptoplexy and Lunicorn both came OFF this list on 29 Dec 2026: each is on the main grid, so each
@@ -84,6 +88,8 @@ def runway(today=None, include_archived=False):
     for g in sorted(GAMES):
         if g in ARCHIVED and not include_archived:
             continue
+        if g in DRYING and not include_archived:
+            continue
         ds = [d for d in dates_for(g) if d >= today]
         last = max(dates_for(g)) if dates_for(g) else None
         rows.append({"game": g, "ahead": len(ds), "last": last})
@@ -112,3 +118,4 @@ if __name__ == "__main__":
         print(" %s %-12s %4d  last %s" % (bar, r["game"], r["ahead"], r["last"] or "-"))
     print("\n  pooled (cannot run out): " + ", ".join(POOLED))
     print("  archived (nothing new written): " + ", ".join(ARCHIVED))
+    print("  Labs, left to run dry after 31 Mar 2027: " + ", ".join(DRYING))

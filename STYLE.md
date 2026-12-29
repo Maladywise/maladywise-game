@@ -458,8 +458,13 @@ From playing the fatty liver quiz: several questions could be answered without k
 ## Puzzle runway (`_scripts/runway.py`, 29 Dec 2026)
 
 - `python3 _scripts/runway.py` counts the dated puzzles each game has from today on, flags anything under 60 days
-  (`!`) and under 30 (`!!`), and lists the pooled games that cannot run out and the archived ones nothing is written
-  for. `--json` for a machine-readable version. Run it before saying a game is covered.
+  (`!`) and under 30 (`!!`), and lists the pooled games that cannot run out, the archived ones nothing is written
+  for, and the Labs games that are being left to run dry. `--json` for a machine-readable version. Run it before
+  saying a game is covered.
+- **Sort the runway by plays a day, not by days left.** `assets/games.js` holds `MW_POPULAR`: 28 days of opens per
+  page, regenerated daily. Days-remaining puts Cryptoplexy (5 plays a day) above Zebritis (71 a day) because it runs
+  out eleven days sooner, which is the wrong way round. Multiply days left by plays a day and write for the top of
+  that list.
 - Aim for about three months ahead. Two games were two days from empty on 29 Dec 2026 and nothing was watching.
 - Generators, so a month is a writing job rather than a layout job: `_scripts/gen/sut_pack.py` and
   `sut_build.py` (Suturix boards from a clue, a spangram and a word pool), `_scripts/gen/sen_build.py`
@@ -682,7 +687,13 @@ was. It isn't.
 
 - **In the run, counted, in the streak:** Quantosis, Nomulous, Bunkemia, Sudokrine, Suturix, and the rest of the registered dailies. 20 counted games.
 - **Out of the run, on the home page, not counted:** Triagic, Mergeon (both in `EXTRA` with an Arcade chip) and GP School (its own purple tile).
-- **Out of the run and in Labs:** Sensitosis (in `LAB_G`), Fittula, Cluetaneous, Acrostasis. Cryptoplexy was listed here too and is not: it is in the run (owner, 28 Dec 2026), confirmed against the code on 29 Dec.
+- **Out of the run and in Labs:** Sensitosis (in `LAB_G`), Fittula, Cluetaneous, Acrostasis.
+- **Labs games get no more puzzles (owner, 29 Dec 2026): "stop adding labs games, let them run dry."** Sensitosis,
+  Fittula, Cluetaneous and Acrostasis are written to 31 March 2027 and nothing further is written for them. When a
+  Labs game reaches its last puzzle it simply stops; do not top it up, do not flag it, and do not count it in the
+  runway. The reason is in the numbers: between them those four are played about 4 a day, against 71 a day for
+  Zebritis, and three months of content was written for them on 29 Dec before anyone checked the usage. Write for
+  what is played. Cryptoplexy was listed here too and is not: it is in the run (owner, 28 Dec 2026), confirmed against the code on 29 Dec.
 - This list moved three times on 27-28 Dec. Do not promote or demote anything here without the owner saying so, and change `LAB_G`, `ARCH`, `MW_ARCHIVED`, `LABS`, `LABS_PAGES`, the Labs cards and the games index together or the game ends up listed in two places at once.
 
 ## Triagic is an Arcade game, not a daily one (27 Dec 2026, after checking the code)
