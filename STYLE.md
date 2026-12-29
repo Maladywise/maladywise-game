@@ -861,3 +861,21 @@ Worth a decision: swap Wednesday and Thursday from some future date, or leave it
 
 Normie has its own pattern (Wed and Thu both Medium) and is frozen, so the checker records
 the two separately rather than aligning them.
+
+## Three owner decisions (29 Dec 2026)
+
+- **Glimpsis and Opacitis: pause and retry later.** Neither gets new puzzles while the
+  image fetch is blocked (see the note above). Both run out after 31 January and the pages
+  stay up. They are NOT archived and NOT left to run dry like the Labs games: try the
+  download route again in a few weeks, and write both the moment it works.
+- **Cryptoplexy: keep it going.** Not retired, despite 0.2 opens a day. New cryptics are
+  still wanted. Until one is written the game replays its bank, each replay labelled as a
+  replay, so nothing goes dark. `runway.py` no longer flags it urgent for that reason, but
+  still lists it so new puzzles get written. The hard part is unchanged and documented at
+  the top of `_scripts/cry_mini.py`: twenty-eight sound cryptic clues cannot be produced
+  at pace, and clue fodder written by eye has been wrong far more often than right. Write
+  them slowly, with the fodder machine-verified against a real word list, never by eye.
+- **Triviosis: swap Wednesday and Thursday from 1 March 2027.** The week then climbs
+  steadily: Mon Easy, Tue Easy, Wed Medium, Thu Hard, Fri Hard, weekends Mixed. February
+  is already written the old way and stays as it is. `triviosis/check.py` holds both
+  patterns and switches at `SWAP_FROM`.

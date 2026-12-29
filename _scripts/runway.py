@@ -54,6 +54,14 @@ DRYING = ["sensitosis", "fittula", "cluetaneous", "acrostasis"]
 # Check a game against MW_GAMES in games.js before adding it here.
 ARCHIVED = ["dactylosis", "grandrounds", "dxtective-gauntlet", "fridaemia"]
 
+# Games that never go dark when the written puzzles run out, because the game itself falls back.
+# Cryptoplexy replays its bank in order, each replay labelled as one (cryptogenic.js, owner
+# 28 Dec 2026), because twenty-eight sound cryptic clues a week is not writable - see the note at
+# the top of _scripts/cry_mini.py. So a thin Cryptoplexy runway means players see a labelled
+# replay, not an empty page. Still reported, so new cryptics get written, but never flagged
+# urgent: at 0.2 opens a day it would otherwise sit above games played 70 times a day.
+REPLAYS = ["cryptoplexy"]
+
 
 def _dates_from(obj):
     if isinstance(obj, dict):
@@ -114,8 +122,12 @@ if __name__ == "__main__":
         print(json.dumps(rows, indent=1)); sys.exit(0)
     print("Puzzles dated %s or later\n" % today)
     for r in rows:
-        bar = "!!" if r["ahead"] < 30 else ("! " if r["ahead"] < 60 else "  ")
-        print(" %s %-12s %4d  last %s" % (bar, r["game"], r["ahead"], r["last"] or "-"))
+        if r["game"] in REPLAYS:
+            bar, tail = "  ", "  then labelled replays"
+        else:
+            bar = "!!" if r["ahead"] < 30 else ("! " if r["ahead"] < 60 else "  ")
+            tail = ""
+        print(" %s %-12s %4d  last %s%s" % (bar, r["game"], r["ahead"], r["last"] or "-", tail))
     print("\n  pooled (cannot run out): " + ", ".join(POOLED))
     print("  archived (nothing new written): " + ", ".join(ARCHIVED))
     print("  Labs, left to run dry after 31 Mar 2027: " + ", ".join(DRYING))

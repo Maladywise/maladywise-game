@@ -9,9 +9,10 @@ Rules checked:
   dates       valid, unique, contiguous numbering, no gap in the run of days
   difficulty  the pattern actually shipped since the weekend rule of 25 Dec 2026:
               Mon Easy, Tue Easy, Wed Hard, Thu Medium, Fri Hard, Sat and Sun Mixed.
-              Wed and Thu read out of order - Hard sits before Medium - which is how
-              every week since has shipped, so the checker encodes it rather than
-              quietly rewriting played days. Worth an owner decision, not a silent fix.
+              From SWAP_FROM the owner swapped Wednesday and Thursday (29 Dec 2026), so
+              difficulty climbs steadily: Mon Easy, Tue Easy, Wed Medium, Thu Hard, Fri
+              Hard. Before that date it shipped the other way round, Hard then Medium, and
+              those days are left as played.
               "Einstein" is a deliberate one-off special and is allowed any day.
               Days before PATTERN_FROM predate the rule and are not checked for it.
   repeats     the same question text must not appear twice, and a theme must not repeat
@@ -36,6 +37,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEEKDAY = {
     "Medical": ["Easy", "Easy", "Hard", "Medium", "Hard", "Mixed", "Mixed"],
     "Normie": ["Easy", "Easy", "Medium", "Medium", "Hard", "Mixed", "Mixed"],
+}
+# Owner, 29 Dec 2026: swap Wednesday and Thursday from March, so the week climbs.
+SWAP_FROM = "2027-03-01"
+SWAPPED = {
+    "Medical": ["Easy", "Easy", "Medium", "Hard", "Hard", "Mixed", "Mixed"],
+    "Normie": WEEKDAY["Normie"],   # Normie is frozen; nothing new is written for it
 }
 PATTERN_FROM = "2026-12-25"
 ALL_DIFF = {"Easy", "Medium", "Hard", "Genius", "Mixed", "Einstein"}
@@ -63,7 +70,7 @@ def check(path, label):
         dates.append(dd)
         nums.append(d.get("number"))
         weekend = dd.weekday() >= 5
-        want = WEEKDAY[label][dd.weekday()]
+        want = (SWAPPED if d["date"] >= SWAP_FROM else WEEKDAY)[label][dd.weekday()]
         got = d.get("difficulty")
         if got not in ALL_DIFF:
             err("%s unknown difficulty %r" % (w, got))
