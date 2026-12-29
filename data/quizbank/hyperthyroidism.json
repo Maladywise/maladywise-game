@@ -3,13 +3,13 @@
  "extra": [
   {
    "q": "Which symptom fits an overactive thyroid?",
-   "a": "Weight loss despite a good appetite",
+   "a": "Weight loss, good appetite",
    "w": [
-    "Feeling cold",
-    "Constipation",
-    "Weight gain"
+    "Feeling cold most of the time",
+    "Constipation and bloating",
+    "Weight gain over months"
    ],
-   "e": "Heat intolerance, sweating, tremor, anxiety and loose stools complete the picture.",
+   "e": "Also tremor, palpitations, heat intolerance, anxiety and loose stools. In older people it can present only as atrial fibrillation or apathy.",
    "lv": 1
   },
   {
@@ -27,33 +27,33 @@
    "q": "Which symptom on carbimazole requires an urgent full blood count?",
    "a": "A sore throat or fever",
    "w": [
-    "A mild rash",
-    "Nausea",
-    "A metallic taste"
+    "A mild and transient rash",
+    "Nausea without vomiting",
+    "A metallic taste in the mouth"
    ],
-   "e": "Agranulocytosis is rare but can be fatal. Every patient is told this before the first tablet.",
+   "e": "Agranulocytosis is rare but can be fatal. Every patient starting carbimazole should be told to stop it and get a blood count that day.",
    "lv": 3
   },
   {
    "q": "Thyroid storm is treated with propylthiouracil in preference to carbimazole partly because it also…",
-   "a": "Blocks conversion of T4 to the more active T3",
+   "a": "It blocks T4 to T3 conversion",
    "w": [
-    "Works within minutes",
-    "Is safer in pregnancy",
-    "Prevents eye disease"
+    "It works within a few minutes",
+    "It is safer during pregnancy",
+    "It prevents the eye disease"
    ],
-   "e": "A useful extra action in a crisis, which is why the usual preference between the two drugs reverses.",
+   "e": "Peripheral blockade adds to the synthesis block, which matters when the thyroid hormone level is the emergency. Carbimazole is preferred outside a storm.",
    "lv": 4
   },
   {
    "q": "Which part of the neck swells in thyroid disease?",
-   "a": "The front, just below the Adam’s apple",
+   "a": "The front of the neck",
    "w": [
     "The back of the neck",
-    "Behind the ears",
-    "The collarbone"
+    "Just behind the ears",
+    "Around the collarbone"
    ],
-   "e": "A goitre moves upwards on swallowing, which is how it is distinguished from other neck lumps.",
+   "e": "A thyroid swelling moves up on swallowing, which is what distinguishes it from a lymph node or a cyst.",
    "lv": 1
   },
   {
@@ -69,13 +69,13 @@
   },
   {
    "q": "Why can amiodarone cause both an overactive and an underactive thyroid?",
-   "a": "It is heavily iodinated and also toxic to the gland",
+   "a": "Iodine load plus direct toxicity",
    "w": [
-    "It blocks TSH",
-    "It is a stimulant",
-    "It destroys the pituitary"
+    "Because it blocks the TSH",
+    "Because it is a stimulant",
+    "It destroys the pituitary gland"
    ],
-   "e": "Each molecule carries a large iodine load, and it can additionally cause a destructive thyroiditis.",
+   "e": "Type 1 is an iodine-induced excess in an abnormal gland; type 2 is a destructive thyroiditis. They are treated differently, which is why distinguishing them matters.",
    "lv": 3
   },
   {
@@ -91,13 +91,13 @@
   },
   {
    "q": "Which thyroid condition causes a painful, tender gland after a viral illness?",
-   "a": "Subacute (de Quervain) thyroiditis",
+   "a": "Subacute thyroiditis",
    "w": [
-    "Graves disease",
+    "Graves disease of the thyroid",
     "Hashimoto thyroiditis",
-    "Toxic adenoma"
+    "A toxic thyroid adenoma"
    ],
-   "e": "Pain is the clue: it is one of the few genuinely tender thyroids, and it typically runs through hyperthyroid then hypothyroid phases before recovering.",
+   "e": "A tender gland with a high ESR, two to six weeks after a viral illness. It runs through thyrotoxic, hypothyroid and recovery phases.",
    "lv": 4
   },
   {
@@ -178,35 +178,35 @@
   },
   {
    "q": "Why does thyroiditis not need an antithyroid drug?",
-   "a": "The hormone is being released from a damaged gland, not overproduced",
+   "a": "Leaking, not overproduced",
    "w": [
-    "It resolves within a day",
-    "Antithyroid drugs do not work on the thyroid",
-    "It is caused by bacteria"
+    "It resolves within a single day",
+    "Antithyroid drugs do not work",
+    "It is caused by a bacterium"
    ],
-   "e": "Blocking synthesis achieves nothing when stored hormone is leaking out. Beta blockers manage symptoms until it settles.",
+   "e": "Nothing is being synthesised, so blocking synthesis achieves nothing. Beta blockers for symptoms, and the uptake scan is what tells the two apart.",
    "lv": 3
   },
   {
    "q": "What distinguishes Graves' disease from thyroiditis on a nuclear scan?",
-   "a": "Graves' shows high uptake, thyroiditis shows low uptake",
+   "a": "High uptake, versus low",
    "w": [
-    "Both show high uptake",
-    "Both show low uptake",
-    "Graves' shows low uptake"
+    "Both of them show high uptake",
+    "Both of them show low uptake",
+    "Graves' disease shows low uptake"
    ],
-   "e": "The scan answers the question when the clinical picture is unclear, and determines treatment.",
+   "e": "Graves' drives the gland to take up more; thyroiditis has a damaged gland leaking stored hormone. It is the single most useful test for separating them.",
    "lv": 3
   },
   {
    "q": "Why is propylthiouracil preferred in thyroid storm?",
-   "a": "It also blocks conversion of T4 to T3 in the periphery",
+   "a": "It also blocks T4 to T3",
    "w": [
-    "It works more slowly",
-    "It is safer in the liver",
+    "Because it works more slowly",
+    "Because it is safer on the liver",
     "It can be given intravenously"
    ],
-   "e": "The additional peripheral blockade matters when hormone levels must drop fast, despite its greater liver toxicity.",
+   "e": "Propylthiouracil actually carries the higher risk of liver injury, which is why it is reserved for storm and the first trimester rather than used routinely.",
    "lv": 4
   }
  ]
