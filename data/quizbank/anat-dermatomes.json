@@ -415,13 +415,13 @@
   },
   {
    "q": "Dermatomes overlap considerably. What does that mean at the bedside?",
-   "a": "Cutting one root often leaves little or no numbness",
+   "a": "One root leaves little numbness",
    "w": [
     "Numbness is always wider than expected",
-    "Reflexes disappear first",
+    "The reflexes disappear first",
     "Pain is felt on the opposite side"
    ],
-   "e": "Neighbouring roots cover the same skin, so a single root lesion can be almost silent to light touch.",
+   "e": "Adjacent roots cover the same skin, so a single root lesion gives a vague patch rather than a crisp band. Two adjacent roots are needed for dense loss.",
    "lv": 3
   },
   {
@@ -448,13 +448,13 @@
   },
   {
    "q": "Why is there no C1 dermatome?",
-   "a": "The C1 root usually has no sensory skin supply",
+   "a": "C1 has no skin supply",
    "w": [
     "C1 supplies only the tongue",
-    "C1 fuses with the trigeminal nerve",
+    "C1 fuses with the trigeminal",
     "C1 supplies only the scalp"
    ],
-   "e": "C1 is essentially motor, to small suboccipital muscles, so the map starts at C2.",
+   "e": "It is essentially a motor root. The back of the head is C2 and C3, and the face is trigeminal, which is why there is no C1 band on any map.",
    "lv": 3
   },
   {
@@ -492,24 +492,24 @@
   },
   {
    "q": "Cardiac pain is often felt in the left arm and jaw because?",
-   "a": "Heart and skin afferents converge on the same cord segments",
+   "a": "Afferents converge in the cord",
    "w": [
     "The heart touches the arm nerves",
-    "Blood carries pain signals to the arm",
+    "Blood carries signals to the arm",
     "The vagus nerve supplies the arm"
    ],
-   "e": "Convergence at roughly T1–T4: the brain reads visceral pain as coming from the skin it knows better.",
+   "e": "Visceral and somatic fibres from T1 to T4 arrive at the same dorsal horn neurons, and the brain attributes the pain to the skin it knows better.",
    "lv": 3
   },
   {
    "q": "Different dermatome maps disagree with each other mainly because?",
-   "a": "They were drawn from different methods and patients",
+   "a": "Drawn by different methods",
    "w": [
     "Dermatomes change with age",
-    "Maps are drawn from cadavers only",
-    "Dermatomes differ between the sexes"
+    "Maps come from cadavers only",
+    "They differ between the sexes"
    ],
-   "e": "Foerster, Keegan and Garrett and later maps all differ. Treat any map as a guide, not a measurement.",
+   "e": "Foerster cut roots, Keegan and Garrett used herniated discs, and Head used shingles. The disagreement is real, so no map should be read as precise.",
    "lv": 3
   },
   {
@@ -525,13 +525,13 @@
   },
   {
    "q": "Numbness in a glove distribution, stopping neatly at the wrist, fits which pattern?",
-   "a": "A non-anatomical or peripheral pattern, not a dermatome",
+   "a": "Not a dermatomal pattern",
    "w": [
-    "A C6 dermatome",
-    "A C8 dermatome",
-    "A T1 dermatome"
+    "It fits the C6 dermatome",
+    "It fits the C8 dermatome",
+    "It fits the T1 dermatome"
    ],
-   "e": "No single root maps to a glove. It suggests a peripheral neuropathy or a functional pattern, and deserves a proper look either way.",
+   "e": "No single root stops at the wrist. It may mean a peripheral neuropathy, or it may be functional, and neither deserves a dismissive response.",
    "lv": 3
   },
   {
@@ -558,24 +558,24 @@
   },
   {
    "q": "Brown-Séquard syndrome, from a half-cut cord, produces which pattern?",
-   "a": "Weakness on the same side, loss of pain and temperature on the other",
+   "a": "Weak one side, numb the other",
    "w": [
-    "Weakness and all sensory loss on the same side",
-    "Weakness and all sensory loss on the opposite side",
-    "Loss of pain and temperature on both sides"
+    "Weakness and all sensory loss, same side",
+    "Weakness and all sensory loss, other side",
+    "Loss of pain and temperature both sides"
    ],
-   "e": "The corticospinal tract has already crossed; the spinothalamic crosses in the cord, a few segments up.",
+   "e": "The corticospinal tract has already crossed in the medulla; the spinothalamic crosses in the cord. Hence ipsilateral weakness with contralateral pain and temperature loss.",
    "lv": 4
   },
   {
    "q": "In a suspected spinal cord lesion, sensory testing at the level is unreliable because?",
-   "a": "The level is often several segments below the true lesion",
+   "a": "The level reads too low",
    "w": [
     "Sensation returns before power",
-    "Pain fibres do not cross",
+    "The pain fibres do not cross",
     "The level moves during the day"
    ],
-   "e": "Overlap and the distance fibres travel before crossing blur it, so imaging decides, not the tape measure.",
+   "e": "Spinothalamic fibres ascend a few segments before crossing, so the sensory level underestimates the lesion. Image above it, not at it.",
    "lv": 4
   }
  ]

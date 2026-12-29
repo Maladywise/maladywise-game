@@ -14,13 +14,13 @@
   },
   {
    "q": "Can someone have ADHD without being hyperactive?",
-   "a": "Yes, the inattentive presentation is common",
+   "a": "Yes, the inattentive type",
    "w": [
     "No, hyperactivity is required",
-    "Only in adults",
-    "Only in boys"
+    "Only ever in adults",
+    "Only in boys, not girls"
    ],
-   "e": "The predominantly inattentive presentation is why ADHD is so often missed, particularly in girls and women.",
+   "e": "It accounts for a large share of diagnoses and is the one most often missed, because nobody is disrupting the classroom.",
    "lv": 1
   },
   {
@@ -60,11 +60,11 @@
    "q": "Roughly how much of the risk of ADHD is heritable?",
    "a": "About 70 to 80 per cent",
    "w": [
-    "About 10 per cent",
-    "About 30 per cent",
-    "Essentially none"
+    "About 10 per cent of it",
+    "About 30 per cent of it",
+    "Essentially none at all"
    ],
-   "e": "One of the most heritable psychiatric conditions, comparable to height. Parenting style is not a cause.",
+   "e": "Among the most heritable of psychiatric conditions, comparable to height. Parents often recognise themselves during a child's assessment.",
    "lv": 3
   },
   {
@@ -80,24 +80,24 @@
   },
   {
    "q": "Why is ADHD frequently missed in girls?",
-   "a": "The inattentive presentation is quieter and less disruptive",
+   "a": "It is quieter, less disruptive",
    "w": [
-    "Girls cannot have ADHD",
-    "It develops later in girls",
-    "Girls outgrow it"
+    "Because girls cannot have ADHD",
+    "It develops later on in girls",
+    "Because girls simply outgrow it"
    ],
-   "e": "Disruptive behaviour gets referred. Quiet daydreaming gets a comment on a report card.",
+   "e": "Girls also mask and compensate, so diagnosis often comes in adulthood after years of being called careless, anxious or a daydreamer.",
    "lv": 3
   },
   {
    "q": "Rejection sensitive dysphoria, often described by people with ADHD, refers to…",
-   "a": "An intense emotional response to perceived rejection or criticism",
+   "a": "Intense response to rejection",
    "w": [
     "A reaction to stimulant withdrawal",
-    "A formal DSM diagnosis",
-    "A type of seizure"
+    "A formal diagnosis in the DSM",
+    "A particular type of seizure"
    ],
-   "e": "Widely described clinically and strongly felt by patients, though it is not itself a formal diagnostic criterion.",
+   "e": "Not in the DSM, but described consistently enough to be worth naming. Recognising it helps people make sense of a reaction that feels disproportionate.",
    "lv": 4
   },
   {
@@ -113,24 +113,24 @@
   },
   {
    "q": "What does rejection sensitive dysphoria describe?",
-   "a": "Intense emotional pain in response to perceived rejection",
+   "a": "Intense pain at rejection",
    "w": [
-    "A type of tic",
-    "A medication side effect",
-    "A sleep disorder"
+    "A particular type of tic",
+    "A side effect of medication",
+    "A disorder of the sleep"
    ],
-   "e": "Widely described by people with ADHD, though it is not a formal diagnostic criterion.",
+   "e": "Described widely by people with ADHD, though it is not a formal diagnosis. Emotional dysregulation more broadly is a recognised part of the condition.",
    "lv": 3
   },
   {
    "q": "What does hyperfocus describe in ADHD?",
-   "a": "Intense sustained attention on something engaging",
+   "a": "Deep attention when engaged",
    "w": [
-    "A medication effect",
-    "A form of tic",
-    "Daydreaming"
+    "An effect of the medication",
+    "A particular form of tic",
+    "Ordinary daydreaming"
    ],
-   "e": "It seems to contradict an attention deficit, but it reflects difficulty regulating attention rather than lacking it.",
+   "e": "ADHD is a problem of attention regulation rather than attention deficit. Hyperfocus is the same dysregulation pointing the other way.",
    "lv": 2
   },
   {
@@ -146,13 +146,13 @@
   },
   {
    "q": "What should be checked before starting a stimulant?",
-   "a": "Cardiovascular history, blood pressure and pulse",
+   "a": "History, blood pressure, pulse",
    "w": [
-    "Liver biopsy",
-    "Bone density",
-    "Lung function"
+    "A biopsy of the liver",
+    "A scan of bone density",
+    "A test of lung function"
    ],
-   "e": "A personal or family history of sudden cardiac death or structural heart disease warrants cardiology input.",
+   "e": "Including a family history of sudden cardiac death. An ECG is not routine, but any red flag in the history means one.",
    "lv": 2
   },
   {
