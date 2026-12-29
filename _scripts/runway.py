@@ -41,7 +41,11 @@ GAMES = {
 # Games with no dated puzzle file: every play is generated or drawn from a pool,
 # so they can never run out and are not counted here.
 POOLED = ["bunkemia", "nomulous", "triagic", "stackulus", "labelosis", "mergeon",
-          "clinicraft", "organ-drop", "zebroid", "grandrounds"]
+          "clinicraft", "organ-drop", "zebroid"]
+
+# Archived: pages and past puzzles stay, nothing new is written, and STYLE.md says never to flag
+# their runway. Listed so a later reader can see they were considered and left out on purpose.
+ARCHIVED = ["dactylosis", "cryptoplexy", "grandrounds", "dxtective-gauntlet", "lunicorn", "fridaemia"]
 
 
 def _dates_from(obj):
@@ -71,10 +75,12 @@ def dates_for(game):
     return sorted(seen)
 
 
-def runway(today=None):
+def runway(today=None, include_archived=False):
     today = today or datetime.date.today().isoformat()
     rows = []
     for g in sorted(GAMES):
+        if g in ARCHIVED and not include_archived:
+            continue
         ds = [d for d in dates_for(g) if d >= today]
         last = max(dates_for(g)) if dates_for(g) else None
         rows.append({"game": g, "ahead": len(ds), "last": last})
@@ -97,3 +103,4 @@ if __name__ == "__main__":
         bar = "!!" if r["ahead"] < 30 else ("! " if r["ahead"] < 60 else "  ")
         print(" %s %-12s %4d  last %s" % (bar, r["game"], r["ahead"], r["last"] or "-"))
     print("\n  pooled (cannot run out): " + ", ".join(POOLED))
+    print("  archived (nothing new written): " + ", ".join(ARCHIVED))

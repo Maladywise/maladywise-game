@@ -17,7 +17,8 @@ Every scheduled task and puzzle writer must read and follow this file. It overri
 
 ## CORE GAMES ONLY (4 Dec 2026, owner's decision; overrides EVERY task prompt, including their UPDATE blocks)
 - Live games, in play order: Dxtective, Wordemic, Glimpsis, Opacitis, Anatomegaly, Zebritis, Panelysis, Arrhythmix, Comorbix, Linkase, Gridectomy, Morphemia, Toxiquest, Triviosis. Arcade games (Mergeon, Basil + Clover) stay.
-- ARCHIVED (pages and past puzzles stay; write, swap, theme, test and report NOTHING new for them, and never flag their runway): Suturix, Sudokrine, Sensitosis, Cryptoplexy (cryptogenic/), Dx Gauntlet. Sudokrine "fact" lines no longer matter. Never post about, link or promote archived games on X.
+- ARCHIVED (pages and past puzzles stay; write, swap, theme, test and report NOTHING new for them, and never flag their runway): Cryptoplexy (cryptogenic/), Dx Gauntlet, Dactylosis, Grand Rounds, Lunicorn, Fridaemia. Never post about, link or promote archived games on X.
+- **This line used to list Suturix, Sudokrine and Sensitosis as archived, and that nearly took a live game dark** (fixed 29 Dec 2026). All three were un-archived on 18 Dec and keep getting new puzzles; Suturix is in the daily run and counted. The stale line said to write nothing for them and never flag their runway, so nobody noticed Suturix and Sensitosis were two days from running out. When a game comes back, fix THIS line as well as the code: `_scripts/runway.py` now keeps its own `ARCHIVED` list and is the thing to trust for runway. Sudokrine "fact" lines no longer matter.
 - LABS (6 Dec 2026, owner), at /labs/: Nomulous, Triagic, Lunicorn, Fridaemia, Stackulus, Bunkemia (lab/bunkemia/) and Gaslitis (lab/gaslitis-r8q/). Not archived — they are live, outside the daily run, and don't touch streaks or counts. They were shelved before they had a chance to find anyone. None needs new content: each loops its own bank, randomises, or is generated, and Lunicorn's moon dates run to October 2033. So write nothing new for them and never flag their runway, but do keep them working. Built by _scripts/labs_page.py. Linked from /medical-games/ only, not the main nav. All seven checked 6 Dec 2026: load clean, no console errors, no failed requests.
 - ARCHIVED 6 Dec 2026 (owner): puzzle runs. The owner found them clunky. The nine pages under /runs/ stay and still play, and keep their collapsed index of every past puzzle in that specialty, which is worth something in search. Removed: the specialty row on the home page, the in-game Next-puzzle bar (?run=<slug>), and their CSS. _scripts/runs_tag.py and _scripts/runs_pages.py are kept but are not part of any build; don’t write, extend or promote runs, and never link them from the home page or X.
 - Grand Rounds is LIVE again (6 Dec 2026, owner). It was archived on 4 Dec in the ARCH/MW_ARCHIVED lists in games.js, but it was the second best performing game on the site by search the whole time it was off: 78 clicks and 1,114 impressions over 16 months across /grand-rounds/ and the old /grandrounds/ URL, behind only Zebritis. It runs Sundays, at /grand-rounds/; the folder on disk is grandrounds/. Quizzes run to 7 Feb 2027 (#17, written 7 Dec 2026); it needs writing like any live game, and the weekly runway task still excludes it.
@@ -453,6 +454,16 @@ From playing the fatty liver quiz: several questions could be answered without k
 - Recurring themes: **Muscle Monday** every Monday, and a **Hand Day** about once a week. Other good themes: feet and ankles, pelvis and pelvic floor, neck and throat, face and jaw, hormone glands, back muscles, forearm, lower leg.
 - Balance per month (Nov–Dec 2026 were heavy on brain and heart and light on muscles): aim for about 30% muscles and tendons, and regular foot, hand muscle, pelvis, neck, face and endocrine rounds. Brain and heart no more than ~10% each.
 - Still no answer repeated within 6 weeks; use the diagram art where a part exists (check with LBL_PARTS in anatomegaly/art.js).
+
+## Puzzle runway (`_scripts/runway.py`, 29 Dec 2026)
+
+- `python3 _scripts/runway.py` counts the dated puzzles each game has from today on, flags anything under 60 days
+  (`!`) and under 30 (`!!`), and lists the pooled games that cannot run out and the archived ones nothing is written
+  for. `--json` for a machine-readable version. Run it before saying a game is covered.
+- Aim for about three months ahead. Two games were two days from empty on 29 Dec 2026 and nothing was watching.
+- Generators, so a month is a writing job rather than a layout job: `_scripts/gen/sut_pack.py` and
+  `sut_build.py` (Suturix boards from a clue, a spangram and a word pool), `_scripts/gen/sen_build.py`
+  (Sensitosis days from the test bank), `_scripts/gen/grid_fill.py` (Gridectomy grids from the clue bank).
 
 ## Sensitosis: one test a day
 - From 14 Nov 2026 players see ONE test a day (owner's request). Day files still hold 5 rounds; the game shows the first round that has no twist and whose scenario doesn't start with "Same…", so put the day's best standalone test first. Days before 14 Nov keep all 5. Score is out of 100; 50+ counts as a pass.
