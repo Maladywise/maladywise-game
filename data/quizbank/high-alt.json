@@ -237,6 +237,138 @@
    "d": "2026-01-01",
    "src": "Fatty Liver Quiz",
    "href": "/fatty-liver-quiz/"
+  },
+  {
+   "q": "What does ALT stand for?",
+   "a": "Alanine aminotransferase",
+   "w": [
+    "Alkaline liver test",
+    "Albumin level test",
+    "Acute liver titre"
+   ],
+   "e": "An enzyme concentrated in hepatocytes, so a rise points to liver cell injury. AST is less specific, appearing in muscle and heart too.",
+   "lv": 1
+  },
+  {
+   "q": "What does an AST to ALT ratio above two suggest?",
+   "a": "Alcohol-related liver disease",
+   "w": [
+    "Viral hepatitis",
+    "Fatty liver disease",
+    "Bile duct obstruction"
+   ],
+   "e": "Particularly with a raised GGT. In most other liver disease the ALT exceeds the AST.",
+   "lv": 3
+  },
+  {
+   "q": "Which common medicine most often raises the ALT?",
+   "a": "Paracetamol in overdose",
+   "w": [
+    "Aspirin at low dose",
+    "Metformin",
+    "Amoxicillin"
+   ],
+   "e": "Also statins, antibiotics such as flucloxacillin and augmentin, antiepileptics and herbal preparations. The medication history is the first question.",
+   "lv": 2
+  },
+  {
+   "q": "Why can a mildly raised ALT be rechecked rather than investigated?",
+   "a": "Many settle on their own",
+   "w": [
+    "The test is often wrong",
+    "It never means anything",
+    "Investigation is too costly"
+   ],
+   "e": "A transient rise after illness, exercise or a medication is common. Persistently abnormal over three months is what warrants the full work-up.",
+   "lv": 2
+  },
+  {
+   "q": "What is included in a non-invasive liver screen?",
+   "a": "Viral, autoimmune and iron studies",
+   "w": [
+    "Only the viral hepatitis tests",
+    "A liver biopsy first",
+    "An ultrasound on its own"
+   ],
+   "e": "Hepatitis B and C, autoantibodies and immunoglobulins, iron studies, caeruloplasmin in the young, alpha-1 antitrypsin, plus an ultrasound.",
+   "lv": 3
+  },
+  {
+   "q": "Which inherited condition should be considered in a young person?",
+   "a": "Wilson disease",
+   "w": [
+    "Gilbert syndrome",
+    "Haemophilia",
+    "Thalassaemia"
+   ],
+   "e": "Under 40 with unexplained liver disease, especially with any neurological or psychiatric change. It is treatable and fatal if missed.",
+   "lv": 3
+  },
+  {
+   "q": "What does a FibroScan add to blood tests?",
+   "a": "A measure of stiffness",
+   "w": [
+    "A count of liver cells",
+    "The amount of liver fat only",
+    "The size of the bile ducts"
+   ],
+   "e": "It estimates fibrosis and spares many people a biopsy. Obesity and ascites reduce its reliability.",
+   "lv": 3
+  },
+  {
+   "q": "Why does muscle injury confuse liver tests?",
+   "a": "AST and ALT come from muscle too",
+   "w": [
+    "It raises the bilirubin level",
+    "It blocks the bile ducts off",
+    "It lowers the serum albumin"
+   ],
+   "e": "A hard gym session, a fall or rhabdomyolysis all raise them. A creatine kinase sorts it out in one test.",
+   "lv": 2
+  },
+  {
+   "q": "What does an ALT in the thousands point to?",
+   "a": "Acute hepatocellular injury",
+   "w": [
+    "Fatty liver disease",
+    "A gallstone in the duct",
+    "Gilbert syndrome"
+   ],
+   "e": "Viral hepatitis, paracetamol, ischaemia or autoimmune hepatitis. It needs same-day assessment and a paracetamol level.",
+   "lv": 2
+  },
+  {
+   "q": "Which lifestyle change improves fatty liver most?",
+   "a": "Losing seven per cent of weight",
+   "w": [
+    "Cutting out all dietary fat",
+    "Taking vitamin E only",
+    "Avoiding coffee entirely"
+   ],
+   "e": "Seven to ten per cent improves inflammation and can reverse fibrosis. Coffee, oddly, appears mildly protective.",
+   "lv": 2
+  },
+  {
+   "q": "Why is alcohol intake asked about specifically in units?",
+   "a": "People underestimate it",
+   "w": [
+    "Units are required by law",
+    "It changes the blood test",
+    "Only doctors use units"
+   ],
+   "e": "A standard drink in Australia is 10 g of alcohol, and a home-poured glass of wine is often two. Asking in drinks per week gets closer to the truth.",
+   "lv": 2
+  },
+  {
+   "q": "What should be done about a statin if the ALT rises?",
+   "a": "Usually continue and recheck",
+   "w": [
+    "Stop it immediately",
+    "Switch to another statin",
+    "Halve the dose at once"
+   ],
+   "e": "A rise under three times the upper limit is not a reason to stop. Statins are, if anything, beneficial in fatty liver.",
+   "lv": 3
   }
  ]
 }

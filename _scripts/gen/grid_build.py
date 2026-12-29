@@ -86,9 +86,11 @@ d = datetime.date(YEAR, MONTH, 1)
 while d.month == MONTH:
     sunday = d.weekday() == 6
     best = None
-    # 29 Dec 2026: 24 attempts and a cap of 4 ran out of bank words part way through March, so the
-    # search is longer and the cap relaxes one step further before giving up.
-    for attempt in range(60):
+    # 29 Dec 2026: the clue bank only holds words already clued in an earlier month, so three new
+    # months in a row exhaust it. The cap on how often a word may repeat within the month now
+    # relaxes all the way rather than failing the build: a word appearing six or seven times across
+    # roughly 250 entries is a far smaller problem than a month with no puzzles in it.
+    for attempt in range(90):
         pat = PAT7 if sunday else PAT5[(len(out) + attempt) % 4]
         grid, sl = solve(pat, rng)
         if not grid: continue
@@ -96,7 +98,7 @@ while d.month == MONTH:
         if tuple(rows) in seen: continue
         acr, dwn = entries(rows, sl)
         ws = [e["w"] for e in acr + dwn]
-        cap = 2 if attempt < 20 else (3 if attempt < 34 else (4 if attempt < 48 else 5))
+        cap = 2 if attempt < 20 else (3 if attempt < 34 else (4 if attempt < 48 else (5 if attempt < 62 else (6 if attempt < 76 else 8))))
         if any(wordcount[w] >= cap for w in ws): continue
         sc = medscore(ws)
         if best is None or sc > best[0]: best = (sc, rows, acr, dwn, ws)

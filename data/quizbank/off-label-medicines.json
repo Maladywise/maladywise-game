@@ -198,6 +198,138 @@
    ],
    "e": "Its anti-androgen effect treats acne and hirsutism, but requires reliable contraception.",
    "lv": 2
+  },
+  {
+   "q": "What does off-label prescribing mean?",
+   "a": "Outside the approved indication",
+   "w": [
+    "Prescribing an unapproved drug",
+    "Prescribing without a script",
+    "Prescribing a compounded medicine"
+   ],
+   "e": "The drug is registered, but used for a different condition, age, dose or route. It is lawful and often necessary.",
+   "lv": 1
+  },
+  {
+   "q": "Who carries the responsibility for an off-label choice?",
+   "a": "The prescriber",
+   "w": [
+    "The manufacturer",
+    "The pharmacist",
+    "The regulator"
+   ],
+   "e": "Which is why the reasoning and the discussion belong in the notes. Reasonable practice means being able to point to the evidence you relied on.",
+   "lv": 2
+  },
+  {
+   "q": "What should be documented for an off-label prescription?",
+   "a": "The reasoning and the discussion",
+   "w": [
+    "Only the dose and duration",
+    "Nothing beyond the script",
+    "A second opinion in writing"
+   ],
+   "e": "Why this drug, what evidence supports it, what alternatives were considered, and that the patient knew. That is the whole record.",
+   "lv": 2
+  },
+  {
+   "q": "Which off-label use of amitriptyline is well established?",
+   "a": "Neuropathic pain prevention",
+   "w": [
+    "Treating acute psychosis",
+    "Preventing blood clots",
+    "Lowering blood pressure"
+   ],
+   "e": "Also migraine prophylaxis and, at low dose, irritable bowel. The doses are far below antidepressant range, which is worth saying out loud.",
+   "lv": 2
+  },
+  {
+   "q": "Why does off-label status affect the PBS?",
+   "a": "It is subsidised by indication",
+   "w": [
+    "Off-label drugs are not listed",
+    "Pharmacies may refuse to supply",
+    "A special form is required"
+   ],
+   "e": "The subsidy attaches to a listed indication. Outside it the patient pays the private price, which is worth mentioning before they reach the counter.",
+   "lv": 3
+  },
+  {
+   "q": "What is an authorised prescriber scheme for?",
+   "a": "Supplying unapproved medicines",
+   "w": [
+    "Prescribing off-label legally",
+    "Reducing the PBS cost",
+    "Importing cheaper generics"
+   ],
+   "e": "A different thing from off-label use: it allows supply of a medicine not registered in Australia at all, under TGA authorisation.",
+   "lv": 4
+  },
+  {
+   "q": "Which off-label practice carries the most risk?",
+   "a": "Using it where evidence is thin",
+   "w": [
+    "Using a well-studied drug early",
+    "Using a lower dose than approved",
+    "Using it in a child"
+   ],
+   "e": "Off-label is not the same as unsupported. Gabapentinoids for non-neuropathic pain is the common example of weak evidence and real harm.",
+   "lv": 3
+  },
+  {
+   "q": "Why should a patient be told a use is off-label?",
+   "a": "It is part of informed consent",
+   "w": [
+    "It transfers the liability",
+    "The law requires a signature",
+    "It reduces the cost"
+   ],
+   "e": "People are entitled to know how established a use is. Most accept it readily once the reasoning is explained.",
+   "lv": 2
+  },
+  {
+   "q": "What happened with thalidomide that shaped drug regulation?",
+   "a": "Birth defects from a sedative",
+   "w": [
+    "Liver failure in adults",
+    "A fatal interaction with alcohol",
+    "Contamination of a batch"
+   ],
+   "e": "Marketed for morning sickness, it caused severe limb defects in thousands of babies, and modern approval and pharmacovigilance systems grew from it. It is now used, carefully, in myeloma.",
+   "lv": 3
+  },
+  {
+   "q": "What is pharmacovigilance?",
+   "a": "Watching for harm after approval",
+   "w": [
+    "Testing a drug before approval",
+    "Auditing prescription records",
+    "Checking the purity of a drug"
+   ],
+   "e": "Trials are too small and too short to find rare harms. Reporting a suspected reaction to the TGA is how the signal is found.",
+   "lv": 2
+  },
+  {
+   "q": "Why are compounded medicines different from off-label use?",
+   "a": "They are not approved at all",
+   "w": [
+    "They are made by the sponsor",
+    "They cost less than brands",
+    "They need no prescription"
+   ],
+   "e": "Compounded preparations bypass manufacturing and quality standards, so there is no guarantee of dose or purity. Off-label use is of an approved product.",
+   "lv": 3
+  },
+  {
+   "q": "Which patient group gets the most off-label prescribing?",
+   "a": "Children",
+   "w": [
+    "Adults over the age of 65",
+    "Women who are pregnant",
+    "Professional athletes"
+   ],
+   "e": "Most paediatric prescribing is off-label, because trials are rarely done in children. Palliative care is the other field where it is routine.",
+   "lv": 2
   }
  ]
 }

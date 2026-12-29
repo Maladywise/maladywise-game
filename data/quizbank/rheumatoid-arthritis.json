@@ -198,6 +198,138 @@
    ],
    "e": "It raises the risk of developing rheumatoid arthritis, worsens severity and reduces treatment response. It is also associated with anti-CCP antibody production, linking it to the disease mechanism itself.",
    "lv": 3
+  },
+  {
+   "q": "Which joints are usually affected first?",
+   "a": "The small joints of the hands",
+   "w": [
+    "The large joints of the legs",
+    "The joints of the spine",
+    "The joints of the jaw"
+   ],
+   "e": "MCPs, PIPs and wrists, symmetrically, with morning stiffness over an hour. DIP involvement points elsewhere.",
+   "lv": 1
+  },
+  {
+   "q": "What does anti-CCP add to rheumatoid factor?",
+   "a": "Far greater specificity",
+   "w": [
+    "Greater sensitivity only",
+    "A measure of disease activity",
+    "A guide to treatment choice"
+   ],
+   "e": "Rheumatoid factor appears in infection, other autoimmune disease and healthy older people. Anti-CCP is more specific and predicts erosive disease.",
+   "lv": 2
+  },
+  {
+   "q": "Why does rheumatoid arthritis need treating within weeks?",
+   "a": "Erosions begin early",
+   "w": [
+    "The medicines work better early",
+    "The diagnosis becomes harder",
+    "Costs rise with delay"
+   ],
+   "e": "Joint damage starts in the first months and does not reverse. Treat-to-target within a window of weeks changed the outlook for this disease.",
+   "lv": 2
+  },
+  {
+   "q": "Which drug is first-line for most patients?",
+   "a": "Methotrexate",
+   "w": [
+    "Prednisolone",
+    "Ibuprofen",
+    "Adalimumab"
+   ],
+   "e": "Weekly, with folic acid on other days. Biologics are added when the target is not reached, not used first.",
+   "lv": 2
+  },
+  {
+   "q": "Why is weekly methotrexate dosing a safety issue?",
+   "a": "Daily dosing has killed people",
+   "w": [
+    "The tablets look alike",
+    "It must be taken with food",
+    "It is dispensed monthly"
+   ],
+   "e": "Fatal marrow suppression and mucositis. A fixed day, weekly dispensing and a patient who knows the rule are the safeguards.",
+   "lv": 2
+  },
+  {
+   "q": "What lung complication can rheumatoid arthritis cause?",
+   "a": "Interstitial lung disease",
+   "w": [
+    "Asthma of late onset",
+    "Recurrent pneumothorax",
+    "Bronchiectasis only"
+   ],
+   "e": "Breathlessness and a dry cough in rheumatoid arthritis deserves imaging, not reassurance. Methotrexate pneumonitis is a separate, rarer problem.",
+   "lv": 3
+  },
+  {
+   "q": "Why is cardiovascular risk raised in rheumatoid arthritis?",
+   "a": "Inflammation damages vessels",
+   "w": [
+    "The medicines raise cholesterol",
+    "Patients exercise less",
+    "It is not actually raised"
+   ],
+   "e": "Comparable to diabetes as a risk factor. Controlling the disease lowers it, and the risk calculators underestimate it.",
+   "lv": 3
+  },
+  {
+   "q": "What is a flare, and how is it managed?",
+   "a": "A worsening, often needing steroids",
+   "w": [
+    "A permanent deterioration",
+    "A side effect of treatment",
+    "The disease moving to a new joint"
+   ],
+   "e": "Short-course steroids settle it while the longer-acting treatment is reviewed. Repeated flares mean the regimen needs changing.",
+   "lv": 2
+  },
+  {
+   "q": "Which vaccinations matter before starting a biologic?",
+   "a": "Live vaccines beforehand",
+   "w": [
+    "None are required",
+    "Only influenza each year",
+    "Only after starting"
+   ],
+   "e": "Live vaccines cannot be given once immunosuppressed, so shingles and others are planned first. Influenza and pneumococcal are given regardless.",
+   "lv": 3
+  },
+  {
+   "q": "Why are hand exercises recommended?",
+   "a": "They preserve function and grip",
+   "w": [
+    "They prevent new erosions",
+    "They replace medication",
+    "They reduce the blood markers"
+   ],
+   "e": "Strengthening and range of movement protect function. Exercise does not accelerate damage, which is the fear that stops people doing it.",
+   "lv": 2
+  },
+  {
+   "q": "What is a rheumatoid nodule?",
+   "a": "A firm lump over pressure points",
+   "w": [
+    "A swollen lymph node",
+    "An inflamed joint lining",
+    "A deposit of urate crystals"
+   ],
+   "e": "Elbows and extensor surfaces, in seropositive disease. They can appear in the lungs, and methotrexate occasionally makes them worse.",
+   "lv": 3
+  },
+  {
+   "q": "Why is tuberculosis screening done before a TNF inhibitor?",
+   "a": "It can reactivate latent TB",
+   "w": [
+    "TNF inhibitors cause TB",
+    "TB mimics rheumatoid disease",
+    "It is a funding requirement"
+   ],
+   "e": "Blocking TNF disrupts granuloma integrity, so dormant infection reactivates. A chest X-ray plus an interferon-gamma release assay is the standard check.",
+   "lv": 3
   }
  ]
 }

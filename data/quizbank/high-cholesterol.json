@@ -245,6 +245,138 @@
    "d": "2026-01-01",
    "src": "Pharmacology Quiz: Drug Classes, Antidotes and Interactions",
    "href": "/pharmacology-quiz/"
+  },
+  {
+   "q": "Which lipid fraction carries most cardiovascular risk?",
+   "a": "LDL cholesterol",
+   "w": [
+    "HDL cholesterol",
+    "Total cholesterol",
+    "Triglycerides"
+   ],
+   "e": "LDL, and non-HDL cholesterol if triglycerides are high. The causal evidence from genetics and trials is as strong as it gets in medicine.",
+   "lv": 1
+  },
+  {
+   "q": "What is familial hypercholesterolaemia?",
+   "a": "An inherited high LDL",
+   "w": [
+    "A diet-related high LDL",
+    "A temporary high LDL",
+    "High LDL after menopause"
+   ],
+   "e": "Around 1 in 250, and mostly undiagnosed. An LDL over 5, tendon xanthomas or premature heart disease in the family should prompt the thought.",
+   "lv": 2
+  },
+  {
+   "q": "Why does a family history of early heart disease matter?",
+   "a": "It suggests an inherited cause",
+   "w": [
+    "It changes the test chosen",
+    "It only matters after 60",
+    "It has no effect on risk"
+   ],
+   "e": "A first-degree relative affected before 55 in men or 65 in women. It raises the calculated risk and should prompt cascade testing in the family.",
+   "lv": 2
+  },
+  {
+   "q": "What do statins actually do?",
+   "a": "Reduce cholesterol production",
+   "w": [
+    "Remove cholesterol from plaque",
+    "Block cholesterol absorption",
+    "Dissolve existing clots"
+   ],
+   "e": "They inhibit HMG-CoA reductase in the liver, which also upregulates LDL receptors. The plaque-stabilising effect matters as much as the number.",
+   "lv": 2
+  },
+  {
+   "q": "What is ezetimibe used for?",
+   "a": "Blocking cholesterol absorption",
+   "w": [
+    "Raising HDL cholesterol",
+    "Lowering triglycerides",
+    "Dissolving plaque"
+   ],
+   "e": "Added when a statin alone does not reach target, or when a statin is not tolerated. A further 15 to 20% LDL reduction.",
+   "lv": 3
+  },
+  {
+   "q": "What are PCSK9 inhibitors?",
+   "a": "Injections that clear LDL",
+   "w": [
+    "Tablets that block absorption",
+    "Infusions that dissolve plaque",
+    "Injections that raise HDL"
+   ],
+   "e": "They stop the LDL receptor being degraded, so the liver clears more. Reserved for familial disease or very high risk, mainly because of cost.",
+   "lv": 4
+  },
+  {
+   "q": "Why are plant sterols added to some spreads?",
+   "a": "They block cholesterol absorption",
+   "w": [
+    "They raise HDL cholesterol",
+    "They act like a statin",
+    "They thin the blood"
+   ],
+   "e": "Around 10% LDL reduction at 2 g a day. Useful alongside other measures, not instead of treatment where risk is high.",
+   "lv": 3
+  },
+  {
+   "q": "Which food change lowers LDL most effectively?",
+   "a": "Replacing saturated with unsaturated",
+   "w": [
+    "Cutting out all dietary cholesterol",
+    "Eating more coconut oil",
+    "Avoiding eggs completely"
+   ],
+   "e": "What the saturated fat is replaced with decides the benefit. Dietary cholesterol itself matters far less than was once believed.",
+   "lv": 2
+  },
+  {
+   "q": "How does exercise change the lipid profile?",
+   "a": "It mainly raises HDL",
+   "w": [
+    "It mainly lowers LDL",
+    "It lowers triglycerides only",
+    "It has no measurable effect"
+   ],
+   "e": "The LDL change is modest. Its cardiovascular benefit is real but largely independent of the lipid numbers.",
+   "lv": 2
+  },
+  {
+   "q": "When should lipids be rechecked after starting a statin?",
+   "a": "At about six to twelve weeks",
+   "w": [
+    "After a week of treatment",
+    "Not for a full year",
+    "Only if symptoms develop"
+   ],
+   "e": "Enough time for the effect to settle, and early enough to adjust. Checking too early leads to needless dose changes.",
+   "lv": 2
+  },
+  {
+   "q": "Why is a very low HDL worth noting?",
+   "a": "It marks higher risk",
+   "w": [
+    "It needs treating directly",
+    "It makes LDL harmless",
+    "It indicates liver disease"
+   ],
+   "e": "It is a risk marker rather than a treatment target: drugs that raise HDL have not reduced events. Exercise, weight and smoking all shift it.",
+   "lv": 3
+  },
+  {
+   "q": "What should be done before starting a statin?",
+   "a": "Check thyroid, liver and kidney",
+   "w": [
+    "Order a coronary angiogram",
+    "Measure the HDL alone",
+    "Arrange a stress test"
+   ],
+   "e": "Hypothyroidism, kidney and liver disease all raise lipids and are reversible. Treating the cause can make the statin unnecessary.",
+   "lv": 2
   }
  ]
 }

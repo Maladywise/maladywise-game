@@ -230,6 +230,138 @@
    "d": "2026-01-01",
    "src": "Muscle Anatomy Quiz",
    "href": "/anatomy-quiz/muscles/"
+  },
+  {
+   "q": "How many lobes does each lung have?",
+   "a": "Three on the right, two on the left",
+   "w": [
+    "Three on each side of the chest",
+    "Two on each side of the chest",
+    "Two on the right, three left"
+   ],
+   "e": "The left lung gives up a lobe to the heart, and keeps the lingula as its equivalent of a middle lobe.",
+   "lv": 1
+  },
+  {
+   "q": "Why do inhaled objects usually go to the right lung?",
+   "a": "The right bronchus is steeper",
+   "w": [
+    "The right lung is larger",
+    "The left bronchus is narrower",
+    "The right lung has more lobes"
+   ],
+   "e": "Wider, shorter and more vertical. The right lower lobe is the classic site for an aspiration pneumonia in someone lying flat.",
+   "lv": 2
+  },
+  {
+   "q": "What lines the pleural cavity?",
+   "a": "Visceral and parietal pleura",
+   "w": [
+    "A single pleural membrane",
+    "The pericardium",
+    "The diaphragmatic fascia"
+   ],
+   "e": "A few millilitres of fluid between them lets the lung slide. Only the parietal layer has pain fibres, which is why pleuritic pain is sharp and localised.",
+   "lv": 2
+  },
+  {
+   "q": "Which muscle does most of the work of quiet breathing?",
+   "a": "The diaphragm",
+   "w": [
+    "The intercostal muscles",
+    "The scalene muscles",
+    "The abdominal muscles"
+   ],
+   "e": "About 70% of tidal volume. It is supplied by the phrenic nerve from C3, 4 and 5, which is why a high cervical injury stops breathing.",
+   "lv": 1
+  },
+  {
+   "q": "What is the carina?",
+   "a": "Where the trachea divides",
+   "w": [
+    "The tip of the lung",
+    "The base of the lung",
+    "The opening of the larynx"
+   ],
+   "e": "At about the level of T4-5. It is richly innervated, which is why touching it during suction provokes a violent cough.",
+   "lv": 2
+  },
+  {
+   "q": "Why does the lung collapse when the chest is opened?",
+   "a": "Elastic recoil pulls it in",
+   "w": [
+    "Air pressure crushes it",
+    "The diaphragm relaxes",
+    "Blood drains out of it"
+   ],
+   "e": "The lung is held expanded by negative pleural pressure. Let air into that space and the recoil wins: a pneumothorax.",
+   "lv": 2
+  },
+  {
+   "q": "Which structures enter at the lung hilum?",
+   "a": "Bronchus, artery and veins",
+   "w": [
+    "Only the main bronchus",
+    "The bronchus and the nerve",
+    "The oesophagus and the artery"
+   ],
+   "e": "Plus lymphatics and nerves. On a chest X-ray, the hila are mostly pulmonary arteries, which is why they enlarge in pulmonary hypertension.",
+   "lv": 2
+  },
+  {
+   "q": "What is the function of the cilia in the airways?",
+   "a": "They sweep mucus upwards",
+   "w": [
+    "They warm the inhaled air",
+    "They absorb the oxygen",
+    "They sense irritants"
+   ],
+   "e": "The mucociliary escalator, moving a litre of mucus a day. Smoking paralyses it, which is why a smoker's cough is worst in the morning.",
+   "lv": 2
+  },
+  {
+   "q": "How does the pulmonary circulation differ from the systemic?",
+   "a": "It runs at low pressure",
+   "w": [
+    "It carries much less blood",
+    "It has no capillaries",
+    "It lacks valves entirely"
+   ],
+   "e": "About a fifth of systemic pressure, with the whole cardiac output passing through. That low pressure is why it tolerates volume badly.",
+   "lv": 3
+  },
+  {
+   "q": "What is hypoxic pulmonary vasoconstriction?",
+   "a": "Vessels narrow in poorly aired lung",
+   "w": [
+    "Vessels widen when oxygen falls",
+    "The airways narrow with low oxygen",
+    "The lung expands to compensate"
+   ],
+   "e": "It redirects blood to better-ventilated lung, which is the opposite of what systemic vessels do. Chronically, it causes pulmonary hypertension.",
+   "lv": 3
+  },
+  {
+   "q": "Why does the apex of the lung matter clinically?",
+   "a": "It rises above the first rib",
+   "w": [
+    "It holds the most air",
+    "It has no blood supply",
+    "It is the thickest part"
+   ],
+   "e": "Which is why a central line in the neck can cause a pneumothorax, and why a Pancoast tumour reaches the brachial plexus.",
+   "lv": 3
+  },
+  {
+   "q": "What does the bronchial circulation supply?",
+   "a": "The airways themselves",
+   "w": [
+    "The alveolar capillaries",
+    "The pleural membranes only",
+    "The diaphragm"
+   ],
+   "e": "A separate systemic supply from the aorta, feeding the airway walls. Massive haemoptysis usually comes from it, not from the pulmonary arteries.",
+   "lv": 4
   }
  ]
 }

@@ -244,6 +244,138 @@
    "d": "2026-01-01",
    "src": "Stroke Quiz",
    "href": "/stroke-quiz/"
+  },
+  {
+   "q": "What does the pulse feel like in atrial fibrillation?",
+   "a": "Irregularly irregular",
+   "w": [
+    "Regular but very fast",
+    "Regularly irregular",
+    "Slow and bounding"
+   ],
+   "e": "No pattern at all, and often a pulse deficit, where the apex rate exceeds the radial because weak beats do not reach the wrist.",
+   "lv": 1
+  },
+  {
+   "q": "Which score guides anticoagulation?",
+   "a": "CHA2DS2-VASc",
+   "w": [
+    "The Wells score",
+    "The CURB-65 score",
+    "The Glasgow score"
+   ],
+   "e": "Congestive failure, hypertension, age, diabetes, stroke, vascular disease and sex. One point in a man or two in a woman is usually enough to anticoagulate.",
+   "lv": 2
+  },
+  {
+   "q": "Why is aspirin no longer used to prevent stroke in AF?",
+   "a": "It barely helps and still bleeds",
+   "w": [
+    "It interacts with beta blockers",
+    "It cannot be taken long term",
+    "It works only in young patients"
+   ],
+   "e": "The clot forms in stasis, not on a platelet plug, so anticoagulation is what works. Aspirin carries much of the bleeding risk and little of the benefit.",
+   "lv": 2
+  },
+  {
+   "q": "What are DOACs, and how do they compare to warfarin?",
+   "a": "Direct agents, no INR needed",
+   "w": [
+    "Stronger agents, needing an INR",
+    "Weaker agents, used in mild AF",
+    "Injected agents, used in hospital"
+   ],
+   "e": "Apixaban, rivaroxaban and dabigatran: at least as effective, less intracranial bleeding, no monitoring. Dose must be adjusted for renal function and weight.",
+   "lv": 2
+  },
+  {
+   "q": "Which valve problem rules out a DOAC?",
+   "a": "Mechanical valves and mitral stenosis",
+   "w": [
+    "Any heart murmur at all",
+    "A bicuspid aortic valve",
+    "Mild mitral regurgitation"
+   ],
+   "e": "Warfarin remains the only option there. The term valvular AF causes endless confusion, which is why it is being dropped in favour of naming the lesion.",
+   "lv": 3
+  },
+  {
+   "q": "What is paroxysmal atrial fibrillation?",
+   "a": "It comes and goes on its own",
+   "w": [
+    "It lasts more than a year",
+    "It never returns to rhythm",
+    "It only happens at night"
+   ],
+   "e": "Terminating within seven days, usually within two. The stroke risk is the same as persistent AF, which surprises people.",
+   "lv": 2
+  },
+  {
+   "q": "Why is thyroid function checked in new AF?",
+   "a": "An overactive thyroid causes it",
+   "w": [
+    "Thyroid drugs cause AF",
+    "AF damages the thyroid",
+    "It is a routine formality"
+   ],
+   "e": "Thyrotoxicosis can present as AF alone, particularly in older people with no other adrenergic features. Treating it may restore rhythm.",
+   "lv": 2
+  },
+  {
+   "q": "What does rhythm control aim to do?",
+   "a": "Restore sinus rhythm",
+   "w": [
+    "Slow the ventricular rate",
+    "Stop the anticoagulant",
+    "Prevent all symptoms"
+   ],
+   "e": "Cardioversion, antiarrhythmics or ablation. Early rhythm control now looks better than once thought, particularly within a year of diagnosis.",
+   "lv": 2
+  },
+  {
+   "q": "Why must anticoagulation precede elective cardioversion?",
+   "a": "Restoring rhythm can throw a clot",
+   "w": [
+    "The shock thins the blood",
+    "It makes the shock work better",
+    "Sedation requires it"
+   ],
+   "e": "Three weeks before and four weeks after, or a transoesophageal echo to exclude a clot first. The atrium stuns and contracts poorly for weeks afterwards.",
+   "lv": 3
+  },
+  {
+   "q": "Which lifestyle factors drive atrial fibrillation?",
+   "a": "Alcohol, weight and sleep apnoea",
+   "w": [
+    "Caffeine and stress alone",
+    "Cold weather",
+    "Standing for long periods"
+   ],
+   "e": "Weight loss and alcohol reduction measurably reduce the burden, and treating sleep apnoea improves ablation success. They are treatment, not advice.",
+   "lv": 2
+  },
+  {
+   "q": "What is the atrial appendage, and why does it matter?",
+   "a": "Where most clots form",
+   "w": [
+    "The valve between the atria",
+    "The atrial blood supply",
+    "The pacemaker of the atrium"
+   ],
+   "e": "A blind pouch where blood stagnates. It can be occluded with a device when anticoagulation is not possible.",
+   "lv": 3
+  },
+  {
+   "q": "Why is a smartwatch notification of AF worth acting on?",
+   "a": "It needs confirming on an ECG",
+   "w": [
+    "It is always a false alarm",
+    "It replaces an ECG",
+    "It means urgent admission"
+   ],
+   "e": "A single-lead trace is suggestive, not diagnostic. Someone who feels well needs a prompt appointment and a proper ECG, not an ambulance.",
+   "lv": 2
   }
  ]
 }
