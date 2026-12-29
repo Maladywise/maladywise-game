@@ -45,9 +45,10 @@ POOLED = ["bunkemia", "nomulous", "triagic", "stackulus", "labelosis", "mergeon"
 
 # Archived: pages and past puzzles stay, nothing new is written, and STYLE.md says never to flag
 # their runway. Listed so a later reader can see they were considered and left out on purpose.
-# Cryptoplexy came OFF this list on 29 Dec 2026: it is on the main grid and in the daily run, so its
-# runway counts. Check a game against MW_GAMES in games.js before adding it here.
-ARCHIVED = ["dactylosis", "grandrounds", "dxtective-gauntlet", "lunicorn", "fridaemia"]
+# Cryptoplexy and Lunicorn both came OFF this list on 29 Dec 2026: each is on the main grid, so each
+# counts. Lunicorn needs no entry in GAMES below, because its full-moon dates are computed, not written.
+# Check a game against MW_GAMES in games.js before adding it here.
+ARCHIVED = ["dactylosis", "grandrounds", "dxtective-gauntlet", "fridaemia"]
 
 
 def _dates_from(obj):

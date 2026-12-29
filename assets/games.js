@@ -414,10 +414,13 @@ window.MW_XGAMES = [
   // 24 Dec 2026 (owner): Grand Rounds retired. Hand-written every week for 0-3 plays, the worst
   // return on the site for the effort. Its page and past quizzes stay up; nothing new is written.
   // 25 Dec 2026 (owner): "Keep lunicorn as playable all the time just not shown on the
-  // website i.e. the web link still works." Archiving does exactly that: the page plays,
-  // the link works, and it drops out of the grid, the run and the Keep playing strip.
-  var ARCH = { grandrounds: 1, lunicorn: 1 } // 22 Dec 2026 (owner): Cryptoplexy revived, weekly, in the crossword run;
-  window.MW_ARCHIVED = { lunicorn: 1, "dxtective-gauntlet": 1, fridaemia: 1, dactylosis: 1 };
+  // website i.e. the web link still works." Archiving did exactly that: the page played, the link
+  // worked, and it dropped out of the grid, the run and the Keep playing strip.
+  // 29 Dec 2026 (owner): "Lunicorn is active. Unarchive." So it is out of both lists. Its entry
+  // carries moon: true, and openToday checks MW_FULLMOON, so it joins the grid on the day of a full
+  // moon and is absent the rest of the month, which is what it was built to do on 24 Dec.
+  var ARCH = { grandrounds: 1 } // 22 Dec 2026 (owner): Cryptoplexy revived, weekly, in the crossword run;
+  window.MW_ARCHIVED = { "dxtective-gauntlet": 1, fridaemia: 1, dactylosis: 1 };
   // 29 Dec 2026 (owner): "unarchive whatever is listed on main page included in daily puzzles".
   // Cryptoplexy (cryptogenic) came off this list. It was revived on 22 Dec and put back in the daily
   // run on 28 Dec, so it has been on the main grid and in MW_ORDER ever since, while three places still
