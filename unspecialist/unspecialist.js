@@ -825,7 +825,7 @@
     }).catch(function () {}));
   }
   if (/^#(desk|cheat)/.test(location.hash)) loadBilling();
-  Promise.all([getJSON(DATA + "huddle.json?v=6"), getJSON(DATA + "cases.json?v=12"), getJSON(DATA + "results.json?v=4")]).then(function (r) {
+  Promise.all([getJSON(DATA + "huddle.json?v=7"), getJSON(DATA + "cases.json?v=12"), getJSON(DATA + "results.json?v=4")]).then(function (r) {
     D.huddle = r[0]; D.cases = r[1]; D.results = r[2];
     render();
     setTimeout(loadBilling, 1200);
