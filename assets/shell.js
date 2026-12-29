@@ -383,14 +383,15 @@
   window.MW_openToday = openToday;
   // Game of the day (5 Dec 2026, owner): each weekday has one headline game, and it takes slot 3 of Today's 3,
   // after Dxtective and Wordemic. Sydney weekday, JS getDay (0 = Sun).
-  // Sun Anatomegaly Full Body; Mon Arrhythmix; Tue Glimpsathon; Wed none (Super Zebritis retired, owner 16 Dec 2026); Thu Super Comorbix;
-  // Fri none (Long Friday retired, owner 16 Dec 2026); Sat Long Linkase.
+  // Sun Anatomegaly Full Body; Mon Arrhythmix; Tue none (Glimpsathon retired, owner 29 Dec 2026); Wed none (Super
+  // Zebritis retired, owner 16 Dec 2026); Thu Super Comorbix; Fri none (Long Friday retired, owner 16 Dec 2026);
+  // Sat Long Linkase.
   // 22 Dec 2026 (owner): the game of the day is now whatever is actually special today -- a Super
   // Thursday, an Einstein day -- rather than a fixed weekday table. If two are special, the quieter
   // one takes the slot, because that is where the slot does the most good. If nothing is special,
   // the old weekday table still applies, and if that day is blank we rotate through the games that
   // never otherwise get near the top, so every game gets its turn.
-  var DAYGAME = ["labelosis", "arrhythmix", "glimpsis", "", "comorbix", "", "linkase"];
+  var DAYGAME = ["labelosis", "arrhythmix", "", "", "comorbix", "", "linkase"];
   // 24 Dec 2026 (owner): a weekly special can now run on more than one day (Weekend Triviosis is
   // Saturday and Sunday), so special.dow takes a number or an array of them.
   function spDow(sp, dow) {
@@ -2868,7 +2869,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       }
     }
     if (window.MW_ABOUT_N) aboutBlock();
-    else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=5"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
+    else { var abs = document.createElement("script"); abs.src = "/assets/about.js?v=6"; abs.async = true; abs.onload = function () { try { aboutBlock(); } catch (e) {} }; document.head.appendChild(abs); }
     if (medOnly || q.get("date") || q.get("play") !== null || sp.hasAttribute("data-skip")) { start(); return; }
     sp.style.setProperty("--accent", accentOf(g));
     var archNote = LABS_PAGES.some(function (x) { return x[0] === g.id; }) ? '<p class="mw-archived">\ud83e\uddea <b>Labs.</b> Not part of the daily run, and it won\u2019t touch your streak. <a href="/labs/">More Labs games \u203a</a> <a href="/">Today\u2019s games \u203a</a></p>' : g.archived ? '<p class="mw-archived">\ud83d\udce6 <b>Archived game.</b> No new puzzles, but past ones still work. <a href="/">Today\u2019s games \u203a</a></p>' : "";

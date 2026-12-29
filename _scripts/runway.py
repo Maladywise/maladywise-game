@@ -1,0 +1,99 @@
+"""How many days of puzzles each dated game has left.
+
+Owner asked on 29 Dec 2026 for a few months' cover on every game. This counts the
+dated puzzles from today onwards so the thin ones are obvious before they run dry.
+
+Usage: python3 _scripts/runway.py [--json]
+site_check calls it as a library (shortest()) so a game about to run out fails the check.
+"""
+import io, json, glob, os, sys, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# game -> (glob of dated files, kind). "months" = YYYY-MM.json holding a list of
+# {date: ...}; "single" = one file holding a list; "daily" = one file per date.
+GAMES = {
+    "dxtective":   ("cases/20*.json", "months"),
+    "wordemic":    ("wordemic/puzzles/20*.json", "months"),
+    "panelysis":   ("panelysis/puzzles/20*.json", "months"),
+    "glimpsis":    ("glimpsis/puzzles/20*.json", "months"),
+    "opacitis":    ("opacitis/puzzles/20*.json", "months"),
+    "anatomegaly": ("anatomegaly/puzzles/20*.json", "months"),
+    "linkase":     ("linkase/puzzles/20*.json", "months"),
+    "zebritis":    ("zebritis/puzzles/20*.json", "months"),
+    "gridectomy":  ("gridectomy/puzzles/20*.json", "months"),
+    "comorbix":    ("comorbix/puzzles/20*.json", "months"),
+    "toxiquest":   ("toxiquest/puzzles/20*.json", "months"),
+    "sudokrine":   ("sudokrine/puzzles/20*.json", "months"),
+    "acrostasis":  ("acrostasis/puzzles/20*.json", "months"),
+    "morphemia":   ("morphemia/puzzles/20*.json", "months"),
+    "quantosis":   ("quantosis/puzzles/20*.json", "months"),
+    "dactylosis":  ("dactylosis/puzzles/20*.json", "months"),
+    "suturix":     ("suturix/puzzles/20*.json", "months"),
+    "sensitosis":  ("sensitosis/puzzles/20*.json", "months"),
+    "fittula":     ("fittula/puzzles/20*.json", "months"),
+    "cluetaneous": ("cluetaneous/puzzles/20*.json", "months"),
+    "arrhythmix":  ("arrhythmix/puzzles/puzzles.json", "single"),
+    "cryptoplexy": ("cryptoplexy/puzzles.json", "single"),
+    "triviosis":   ("triviosis/quizzes.json", "single"),
+}
+
+# Games with no dated puzzle file: every play is generated or drawn from a pool,
+# so they can never run out and are not counted here.
+POOLED = ["bunkemia", "nomulous", "triagic", "stackulus", "labelosis", "mergeon",
+          "clinicraft", "organ-drop", "zebroid", "grandrounds"]
+
+
+def _dates_from(obj):
+    if isinstance(obj, dict):
+        obj = obj.get("puzzles") or obj.get("items") or obj.get("quizzes") or []
+    out = []
+    for x in obj if isinstance(obj, list) else []:
+        d = isinstance(x, dict) and x.get("date")
+        if d:
+            out.append(d)
+    return out
+
+
+def dates_for(game):
+    pat, kind = GAMES[game]
+    seen = set()
+    for p in glob.glob(os.path.join(ROOT, pat)):
+        try:
+            obj = json.load(io.open(p, encoding="utf-8"))
+        except Exception:
+            continue
+        if kind == "daily":
+            base = os.path.basename(p)[:-5]
+            seen.add(base)
+        else:
+            seen.update(_dates_from(obj))
+    return sorted(seen)
+
+
+def runway(today=None):
+    today = today or datetime.date.today().isoformat()
+    rows = []
+    for g in sorted(GAMES):
+        ds = [d for d in dates_for(g) if d >= today]
+        last = max(dates_for(g)) if dates_for(g) else None
+        rows.append({"game": g, "ahead": len(ds), "last": last})
+    rows.sort(key=lambda r: r["ahead"])
+    return rows
+
+
+def shortest(today=None):
+    r = runway(today)
+    return r[0] if r else None
+
+
+if __name__ == "__main__":
+    today = datetime.date.today().isoformat()
+    rows = runway(today)
+    if "--json" in sys.argv:
+        print(json.dumps(rows, indent=1)); sys.exit(0)
+    print("Puzzles dated %s or later\n" % today)
+    for r in rows:
+        bar = "!!" if r["ahead"] < 30 else ("! " if r["ahead"] < 60 else "  ")
+        print(" %s %-12s %4d  last %s" % (bar, r["game"], r["ahead"], r["last"] or "-"))
+    print("\n  pooled (cannot run out): " + ", ".join(POOLED))

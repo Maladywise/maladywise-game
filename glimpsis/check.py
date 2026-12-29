@@ -43,8 +43,10 @@ def check(files, normie):
             key = i.get("file") or i.get("url")
             if key in seen: err(f"{w} image reused from {seen[key]}")
             seen[key] = d
-            # From 15 Dec 2026 Glimpsathon replaces the Tuesday daily, so that daily is never shown as a puzzle: its image and answer are free for a Glimpsathon.
-            if not normie and dd.weekday() == 1 and dd >= datetime.date(2026, 12, 15): shown = False
+            # 15 to 29 Dec 2026 only: Glimpsathon replaced the Tuesday daily, so those four dailies were never shown
+            # and their images and answers were free for a Glimpsathon. Glimpsathon was retired on 29 Dec 2026, so
+            # every Tuesday from 30 Dec is an ordinary shown daily again.
+            if not normie and dd.weekday() == 1 and datetime.date(2026, 12, 15) <= dd <= datetime.date(2026, 12, 29): shown = False
             else: shown = True
             for k2 in ({i.get("page"), key} if shown else ()):
                 if k2: IMGKEYS[k2] = ("N " if normie else "") + d

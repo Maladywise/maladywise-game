@@ -5,11 +5,12 @@
    Normie mode ("What is it?"): puzzles/normie/YYYY-MM.json, same entry format (why = what it is, pearl = fun fact, assoc optional),
    images self-hosted in img/normie/, "n-" storage keys, no medicine. Missing Normie file -> MW_noNormie. Check with glimpsis/check.py.
    Practice: 5 random PAST daily images a round, one pick each, never counts (no stats, streaks or shares).
-   25 Dec 2026 (owner): the button that started it was removed; the code stays for Glimpsathon.
-   Glimpsathon ("Ten on Tuesday", from 2026-11-17): puzzles/athon/YYYY-MM-DD.json (Normie: puzzles/athon/normie/) =
-   {date, number, items:[10 x {difficulty, context?, img:{url, source, page, author, licence, licence_url, alt}, answer, wrong:[5], why, look?, pearl}]},
-   items ramp 3 Easy, 3 Medium, 3 Hard, 1 Genius; images in img/athon/(normie/)YYYY-MM-DD-NN.jpg. One pick each, one scored go,
-   stored in "glm-athon-<date>" (separate from daily stats). */
+   25 Dec 2026 (owner): the button that started it was removed; the sprint code stays.
+   Glimpsathon ("Ten on Tuesday", 17 Nov to 29 Dec 2026): RETIRED 29 Dec 2026 (owner) - "remove Glimpsathon as a
+   special day, just leave normal". Tuesday is an ordinary daily again from 30 Dec 2026. The sprint code below still
+   runs the practice round; the athon branch is only reachable for the Tuesdays that already ran, and nothing links
+   to it. Those Tuesdays (15 to 29 Dec) keep their daily hidden, because two of their images were used in a
+   Glimpsathon and showing them now would be a repeat. */
 (function () {
   "use strict";
   var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "10", TRIES = 3;
@@ -174,10 +175,11 @@
     return cache[m];
   }
   function prevMonth(m) { var p = m.split("-").map(Number); p[1]--; if (!p[1]) { p[1] = 12; p[0]--; } return p[0] + "-" + ("0" + p[1]).slice(-2); }
-  // From 15 Dec 2026 (owner): on Tuesdays Glimpsathon replaces the daily image (10 images, not 11). Finishing it counts as
-  // that day's Glimpsis (done tick, streak), so the home page and "next game" buttons treat it like any other day.
-  var TUE_FROM = "2026-12-15";
-  function tueOnly(d) { return isAthonDay(d) && d >= TUE_FROM; }
+  // 15 to 29 Dec 2026: Glimpsathon replaced the Tuesday daily. Retired 29 Dec 2026, so the window is closed and
+  // every Tuesday from 30 Dec is an ordinary daily. The window stays because those four Tuesday dailies were never
+  // shown and two of their images went into a Glimpsathon: unhiding them now would repeat a picture.
+  var TUE_FROM = "2026-12-15", TUE_TO = "2026-12-29";
+  function tueOnly(d) { return isAthonDay(d) && d >= TUE_FROM && d <= TUE_TO; }
   function show(date) {
     today = date; loadDay(); P = null;
     if (tueOnly(date)) return athonFile(date).then(function (A) {
@@ -234,20 +236,9 @@
   }
   function mmss(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
   function aKey(d) { return PFX + "glm-athon-" + d; }
-  function renderXbox() {
-    var x = $("xbox"), d = today; x.hidden = true;
-    if (!isAthonDay(d)) return;
-    athonFile(d).then(function (A) {
-      if (d !== today || !A || !A.items || !A.items.length) return;
-      var s = load(aKey(d), null), n = A.items.length, sc = s ? s.picks.filter(function (p, i) { return A.items[i] && p === A.items[i].answer; }).length : 0;
-      var btn = !s || !s.picks.length ? "Start Glimpsathon" : s.done ? "See your " + sc + "/" + n : "Carry on (" + s.picks.length + "/" + n + ")";
-      x.innerHTML = '<p class="xt">🔎 Today is Glimpsathon: ' + n + " " + AUNIT + ", one go</p>" +
-        '<p class="xs">Ten on Tuesday, #' + esc(A.number) + ". Easy to Genius, one pick each. The clock is just for fun." + (tueOnly(d) ? " It replaces the daily image today." : " Today’s daily image is still below.") + "</p>" +
-        '<button type="button" class="btn" id="glm-xgo">' + btn + "</button>";
-      x.hidden = false;
-      $("xgo").onclick = function () { startAthon(A); };
-    });
-  }
+  // 29 Dec 2026 (owner): Glimpsathon retired, so nothing is promoted above the daily any more. The box it filled
+  // is kept empty rather than removed, so a future promo has somewhere to go.
+  function renderXbox() { $("xbox").hidden = true; }
   function spShow(on) {
     $("main").hidden = on; $("sprint").hidden = !on;
     if (!on) { clearInterval(spTimer); SP = null; }
