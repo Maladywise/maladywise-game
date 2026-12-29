@@ -1,0 +1,618 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 92,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "hcv_rapid"
+   },
+   {
+    "test": "dipany"
+   },
+   {
+    "test": "murphy"
+   },
+   {
+    "test": "cspine"
+   },
+   {
+    "test": "hawkins"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-02",
+  "number": 93,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "hints"
+   },
+   {
+    "test": "trendel"
+   },
+   {
+    "test": "mammo"
+   },
+   {
+    "test": "hpv"
+   },
+   {
+    "test": "mono"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "number": 94,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "homans"
+   },
+   {
+    "test": "pct_sepsis"
+   },
+   {
+    "test": "papill"
+   },
+   {
+    "test": "s3"
+   },
+   {
+    "test": "amylase_panc"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-04",
+  "number": 95,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "hpylori_serology"
+   },
+   {
+    "test": "strep"
+   },
+   {
+    "test": "ttg_coeliac"
+   },
+   {
+    "test": "mcmurray"
+   },
+   {
+    "test": "spurling"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "number": 96,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "ottawa"
+   },
+   {
+    "test": "jolt"
+   },
+   {
+    "test": "hoover"
+   },
+   {
+    "test": "preg"
+   },
+   {
+    "test": "hoffmann"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "number": 97,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "ottawaknee"
+   },
+   {
+    "test": "apley"
+   },
+   {
+    "test": "usapp"
+   },
+   {
+    "test": "ddimer"
+   },
+   {
+    "test": "babinski"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-07",
+  "number": 98,
+  "difficulty": "Genius",
+  "rounds": [
+   {
+    "test": "pap"
+   },
+   {
+    "test": "dermo"
+   },
+   {
+    "test": "fast"
+   },
+   {
+    "test": "rat-asym"
+   },
+   {
+    "test": "thompson"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-08",
+  "number": 99,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "rf_ra"
+   },
+   {
+    "test": "tinel"
+   },
+   {
+    "test": "droparm"
+   },
+   {
+    "test": "nitrite"
+   },
+   {
+    "test": "drawer"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-09",
+  "number": 100,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "rovsing"
+   },
+   {
+    "test": "wells"
+   },
+   {
+    "test": "lipase_panc"
+   },
+   {
+    "test": "centor"
+   },
+   {
+    "test": "shift"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "number": 101,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "dixhallpike"
+   },
+   {
+    "test": "ca125_ovarian"
+   },
+   {
+    "test": "lachman"
+   },
+   {
+    "test": "trop99"
+   },
+   {
+    "test": "calpro"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-11",
+  "number": 102,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "ferr30"
+   },
+   {
+    "test": "ottawaknee"
+   },
+   {
+    "test": "turgor"
+   },
+   {
+    "test": "hpstool"
+   },
+   {
+    "test": "pct_sepsis"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "number": 103,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "fast"
+   },
+   {
+    "test": "kernig"
+   },
+   {
+    "test": "centor"
+   },
+   {
+    "test": "wave"
+   },
+   {
+    "test": "rovsing"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "number": 104,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "dipany"
+   },
+   {
+    "test": "apley"
+   },
+   {
+    "test": "fluK"
+   },
+   {
+    "test": "eye"
+   },
+   {
+    "test": "drift"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "number": 105,
+  "difficulty": "Genius",
+  "rounds": [
+   {
+    "test": "fluA"
+   },
+   {
+    "test": "hints"
+   },
+   {
+    "test": "crp"
+   },
+   {
+    "test": "hawkins"
+   },
+   {
+    "test": "mcmurray"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "number": 106,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "jolt"
+   },
+   {
+    "test": "papill"
+   },
+   {
+    "test": "rat-asym"
+   },
+   {
+    "test": "slr"
+   },
+   {
+    "test": "ddimer"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-16",
+  "number": 107,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "mammo"
+   },
+   {
+    "test": "anticcp_ra"
+   },
+   {
+    "test": "homans"
+   },
+   {
+    "test": "ferr15"
+   },
+   {
+    "test": "hoffmann"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-17",
+  "number": 108,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "babinski"
+   },
+   {
+    "test": "amylase_panc"
+   },
+   {
+    "test": "trendel"
+   },
+   {
+    "test": "trop01"
+   },
+   {
+    "test": "droparm"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-18",
+  "number": 109,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "mono"
+   },
+   {
+    "test": "drawer"
+   },
+   {
+    "test": "shift"
+   },
+   {
+    "test": "preg"
+   },
+   {
+    "test": "rf_ra"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-19",
+  "number": 110,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "dermo"
+   },
+   {
+    "test": "cspine"
+   },
+   {
+    "test": "ntprobnp_hf"
+   },
+   {
+    "test": "trop99"
+   },
+   {
+    "test": "calpro"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "number": 111,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "murphy"
+   },
+   {
+    "test": "hoover"
+   },
+   {
+    "test": "jvp"
+   },
+   {
+    "test": "esr_gca"
+   },
+   {
+    "test": "phalen"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-21",
+  "number": 112,
+  "difficulty": "Genius",
+  "rounds": [
+   {
+    "test": "neck"
+   },
+   {
+    "test": "calproK"
+   },
+   {
+    "test": "hba1c_dm"
+   },
+   {
+    "test": "emptycan"
+   },
+   {
+    "test": "lipase_panc"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-22",
+  "number": 113,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "neer"
+   },
+   {
+    "test": "bnp_hf"
+   },
+   {
+    "test": "tinel"
+   },
+   {
+    "test": "usapp"
+   },
+   {
+    "test": "ttg_coeliac"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-23",
+  "number": 114,
+  "difficulty": "Easy",
+  "rounds": [
+   {
+    "test": "psa3"
+   },
+   {
+    "test": "spurling"
+   },
+   {
+    "test": "ana_sle"
+   },
+   {
+    "test": "ubt"
+   },
+   {
+    "test": "ottawa"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-24",
+  "number": 115,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "psa4"
+   },
+   {
+    "test": "fit"
+   },
+   {
+    "test": "thompson"
+   },
+   {
+    "test": "hpylori_serology"
+   },
+   {
+    "test": "psoas"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "number": 116,
+  "difficulty": "Medium",
+  "rounds": [
+   {
+    "test": "brudz"
+   },
+   {
+    "test": "s3"
+   },
+   {
+    "test": "wells"
+   },
+   {
+    "test": "hcv_rapid"
+   },
+   {
+    "test": "pap"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-26",
+  "number": 117,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "rat-sym"
+   },
+   {
+    "test": "ca125_ovarian"
+   },
+   {
+    "test": "crt"
+   },
+   {
+    "test": "hpv"
+   },
+   {
+    "test": "strep"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "number": 118,
+  "difficulty": "Hard",
+  "rounds": [
+   {
+    "test": "calpro"
+   },
+   {
+    "test": "ctapp"
+   },
+   {
+    "test": "nitrite"
+   },
+   {
+    "test": "lachman"
+   },
+   {
+    "test": "jolt"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-28",
+  "number": 119,
+  "difficulty": "Genius",
+  "rounds": [
+   {
+    "test": "cspine"
+   },
+   {
+    "test": "bnp_hf"
+   },
+   {
+    "test": "ottawaknee"
+   },
+   {
+    "test": "hawkins"
+   },
+   {
+    "test": "s3"
+   }
+  ]
+ }
+]
