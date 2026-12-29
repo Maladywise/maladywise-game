@@ -11225,7 +11225,7 @@
   "safety": {
    "options": [
     "Come back only if the cough lasts a month",
-    "Return straight away for grunting, pauses in breathing, or feeding under half normal",
+    "Return now for grunting, breathing pauses or poor feeding",
     "No need for review, it always settles",
     "Start the antibiotics if she is still coughing tomorrow"
    ],
@@ -11384,7 +11384,7 @@
   "safety": {
    "options": [
     "Review only if it is still happening at age ten",
-    "Come back sooner if he starts wetting in the day, drinking a lot or losing weight",
+    "Sooner if daytime wetting, thirst or weight loss",
     "No follow-up needed",
     "Punish the wet nights consistently"
    ],
@@ -11530,7 +11530,7 @@
   "safety": {
    "options": [
     "No review needed, it always settles",
-    "Come back for night pain, swelling, fever, or a limp that does not go",
+    "Back for night pain, swelling or fever",
     "Return only if he cannot play at all",
     "Repeat the X-ray in six weeks regardless"
    ],
@@ -11690,7 +11690,7 @@
   "safety": {
    "options": [
     "Come back in three months",
-    "Seek help urgently for confusion, hallucinations, fever or a seizure",
+    "Urgently for confusion, fever or seizure",
     "Stop the thiamine once she feels better",
     "Only return if she relapses"
    ],
@@ -11804,9 +11804,9 @@
   "dx": {
    "options": [
     "Nicotine dependence from vaping",
-    "Asthma",
-    "Anxiety disorder",
-    "No dependence"
+    "Asthma triggered by exercise",
+    "An anxiety disorder alone",
+    "No dependence at all"
    ],
    "answer": 0,
    "danger": []
@@ -11837,10 +11837,10 @@
   },
   "safety": {
    "options": [
-    "No follow-up needed",
-    "Come back if the chest tightness persists or worsens despite quitting",
-    "Only return if he relapses",
-    "Review in a year"
+    "No follow-up needed at all",
+    "Back if chest tightness persists",
+    "Only return if he starts vaping again",
+    "Review again in a year"
    ],
    "answer": 1,
    "danger": [
@@ -11990,7 +11990,7 @@
   "safety": {
    "options": [
     "She can drive herself to hospital",
-    "Go by ambulance, because a second reaction can happen hours later",
+    "Go by ambulance: a second reaction can follow",
     "No hospital needed if she feels well in 20 minutes",
     "Take an antihistamine if it comes back"
    ],
@@ -12143,7 +12143,7 @@
   "safety": {
    "options": [
     "If he is still well tonight, no need to attend",
-    "Go now, and go back urgently for drooling, vomiting, chest pain or difficulty swallowing",
+    "Go now; back urgently for drooling or vomiting",
     "Give him bread to push it down",
     "Wait for it to pass in the nappy"
    ],
@@ -12266,9 +12266,9 @@
   ],
   "dx": {
    "options": [
-    "Over-anticoagulation from a drug interaction",
-    "Warfarin failure",
-    "Immune thrombocytopenia",
+    "Over-anticoagulation from an interaction",
+    "Warfarin failing to anticoagulate him",
+    "Immune thrombocytopenic purpura",
     "Normal bruising for his age"
    ],
    "answer": 0,
@@ -12305,7 +12305,7 @@
   "safety": {
    "options": [
     "Come back in a week for a routine INR",
-    "Go to hospital now for black stools, blood in urine, a fall or any headache",
+    "Hospital now for black stools, blood or a fall",
     "Restart the ibuprofen once the bruising settles",
     "No review needed"
    ],
@@ -12418,10 +12418,10 @@
   ],
   "dx": {
    "options": [
-    "Unmet contraceptive need with iron deficiency and no catch-up health assessment",
-    "Simple request for contraception",
-    "Depression alone",
-    "Nothing significant"
+    "Contraceptive need plus iron deficiency",
+    "A simple request for contraception",
+    "Depression and nothing else",
+    "Nothing of any significance"
    ],
    "answer": 0,
    "danger": [
@@ -12455,7 +12455,7 @@
   "safety": {
    "options": [
     "No follow-up needed once contraception is started",
-    "Review with an interpreter to go through results and the health assessment",
+    "Review with an interpreter for results",
     "Ask the daughter to pass on the results",
     "Come back in a year"
    ],
@@ -12625,7 +12625,7 @@
   "safety": {
    "options": [
     "Come back in a month",
-    "Call an ambulance for chest pain at rest, lasting over 10 minutes, or not relieved by GTN",
+    "Ambulance for rest pain over 10 minutes",
     "Take an extra diazepam if it happens again",
     "No action needed unless she collapses"
    ],
@@ -12783,10 +12783,10 @@
   },
   "safety": {
    "options": [
-    "Come back tomorrow if no better",
+    "Come back tomorrow if he is no better",
     "He is going to hospital now by ambulance",
-    "Rest and fluids at home",
-    "Return if he develops a fever"
+    "Rest and fluids at home today",
+    "Return only if he develops a fever"
    ],
    "answer": 1,
    "danger": [
@@ -12906,10 +12906,10 @@
   ],
   "dx": {
    "options": [
-    "Transient ischaemic attack with new atrial fibrillation",
-    "Migraine aura",
-    "Bell's palsy",
-    "Anxiety"
+    "TIA with new atrial fibrillation",
+    "Migraine with visual aura",
+    "Bell's palsy affecting the face",
+    "An acute anxiety attack"
    ],
    "answer": 0,
    "danger": [
@@ -12942,10 +12942,10 @@
   },
   "safety": {
    "options": [
-    "Come back if it happens again",
-    "Call an ambulance if any symptom returns, and she is being seen today",
-    "Rest at home for a week",
-    "No restrictions needed"
+    "Come back if it happens again later",
+    "Ambulance if symptoms return",
+    "Rest at home for a week or so",
+    "No restrictions needed at all"
    ],
    "answer": 1,
    "danger": [
@@ -13064,10 +13064,10 @@
   ],
   "dx": {
    "options": [
-    "Diabetic ketoacidosis, new type 1 diabetes",
-    "Gastroenteritis",
-    "Appendicitis",
-    "Eating disorder"
+    "Ketoacidosis, new type 1 diabetes",
+    "Acute gastroenteritis with vomiting and pain",
+    "Acute appendicitis",
+    "An eating disorder"
    ],
    "answer": 0,
    "danger": [
@@ -13690,10 +13690,10 @@
   ],
   "dx": {
    "options": [
-    "Request that needs clinical review before renewal",
-    "Routine administrative task",
-    "Drug seeking",
-    "Nothing of concern"
+    "Needs review before renewal",
+    "A routine administrative task",
+    "Drug seeking behaviour",
+    "Nothing of any concern here"
    ],
    "answer": 0,
    "danger": [
@@ -13727,7 +13727,7 @@
   "safety": {
    "options": [
     "Reorder through the app next time",
-    "Come in Thursday, sooner if things get worse, and here is who to call tonight",
+    "Thursday, sooner if worse; a number tonight",
     "No review needed",
     "Stop the medication if she feels better"
    ],
@@ -13856,10 +13856,10 @@
   ],
   "dx": {
    "options": [
-    "Failure of the results follow-up system",
-    "Patient non-attendance",
-    "Radiology error",
-    "No error occurred"
+    "Failure of the follow-up system",
+    "Patient non-attendance at follow-up",
+    "An error made by radiology",
+    "No error occurred at all"
    ],
    "answer": 0,
    "danger": [
@@ -13892,7 +13892,7 @@
   "safety": {
    "options": [
     "Wait for the specialist to contact him",
-    "He has an appointment today, and you will phone him tomorrow either way",
+    "Appointment today; you will phone tomorrow",
     "No follow-up needed now it is referred",
     "Ring back if he has symptoms"
    ],
@@ -14050,7 +14050,7 @@
   "safety": {
    "options": [
     "Review in a month",
-    "Being seen today; call an ambulance for any further blackout",
+    "Seen today; ambulance for any blackout",
     "Stand up slowly",
     "Stop the diuretic and see how he goes"
    ],
@@ -14172,10 +14172,10 @@
   ],
   "dx": {
    "options": [
-    "Ongoing injury with partial work capacity",
-    "Fully fit for work",
-    "Totally unfit for any work",
-    "Malingering"
+    "Ongoing injury, partial capacity",
+    "Fully fit for normal work",
+    "Totally unfit for any work at all",
+    "Malingering for a certificate"
    ],
    "answer": 0,
    "danger": [
@@ -14209,7 +14209,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in two weeks, sooner for new leg weakness, numbness or bladder problems",
+    "Two weeks; sooner for leg weakness",
     "Return only if the employer complains",
     "Come back when the form expires"
    ],
@@ -14329,10 +14329,10 @@
   ],
   "dx": {
    "options": [
-    "Falls from polypharmacy and postural hypotension",
-    "Parkinson's disease",
-    "Cardiac arrhythmia",
-    "Normal ageing"
+    "Polypharmacy and postural hypotension",
+    "Early Parkinson's disease",
+    "An intermittent cardiac arrhythmia",
+    "Normal ageing and nothing more"
    ],
    "answer": 0,
    "danger": [
@@ -14364,7 +14364,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in two weeks with repeat lying and standing blood pressure",
+    "Two weeks; repeat lying and standing BP",
     "Stop all tablets and see what happens",
     "Return only after another fall"
    ],
@@ -14495,7 +14495,7 @@
   ],
   "dx": {
    "options": [
-    "High-dose opioid dependence with sedative and alcohol risk",
+    "Opioid dependence with sedative risk",
     "Uncontrolled pain needing a dose increase",
     "Drug seeking",
     "Depression alone"
@@ -14532,7 +14532,7 @@
   "safety": {
    "options": [
     "No review needed between scripts",
-    "Regular review through the taper, and seek help urgently for drowsiness or breathing problems",
+    "Review through the taper; urgent if drowsy",
     "Increase the dose if withdrawal is bad",
     "Only return if he relapses"
    ],
@@ -14682,7 +14682,7 @@
   "safety": {
    "options": [
     "No need to return",
-    "Come back for fever, breathlessness or getting worse after a week",
+    "Back for fever or breathlessness",
     "Start the antibiotics on day five regardless",
     "Return only if it lasts a month"
    ],
@@ -14811,10 +14811,10 @@
   ],
   "dx": {
    "options": [
-    "Insomnia with reversible contributors and adjustment to separation",
-    "Primary sleep disorder",
-    "Major depression",
-    "Obstructive sleep apnoea"
+    "Insomnia with reversible contributors",
+    "A primary sleep disorder alone",
+    "Major depressive disorder",
+    "Obstructive sleep apnoea at night"
    ],
    "answer": 0,
    "danger": []
@@ -14845,7 +14845,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in two weeks, sooner if mood worsens, and here is who to call",
+    "Two weeks; sooner if mood worsens",
     "Double the dose if it does not work",
     "Come back in six months"
    ],
@@ -15010,7 +15010,7 @@
   "safety": {
    "options": [
     "Come back at the 4-month check",
-    "Review this week, with a number to call tonight if things get worse",
+    "This week; a number for tonight",
     "No follow-up needed",
     "Only return if she stops coping"
    ],
@@ -15167,7 +15167,7 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Monthly review, and contact sooner if he feels he cannot go on",
+    "Monthly; sooner if he cannot go on",
     "Return in a year",
     "Only if the daughter is worried again"
    ],
@@ -15327,7 +15327,7 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Seen this week, and call the mental health line or 000 for any thoughts of harm",
+    "This week; the crisis line or 000",
     "Come back in three months",
     "Stop cannabis and he will be fine"
    ],
@@ -15449,10 +15449,10 @@
   ],
   "dx": {
    "options": [
-    "Occupational burnout with depressive symptoms and harmful alcohol use",
-    "Normal tiredness",
-    "Primary alcohol use disorder",
-    "Nothing significant"
+    "Burnout with low mood and alcohol",
+    "Normal tiredness from working long hours",
+    "A primary alcohol use disorder",
+    "Nothing of any significance"
    ],
    "answer": 0,
    "danger": [
@@ -15485,10 +15485,10 @@
   },
   "safety": {
    "options": [
-    "No follow-up needed",
-    "Review next week, with crisis contacts and the doctors' health service number",
-    "Come back if it gets worse",
-    "Manage it herself"
+    "No follow-up needed at all",
+    "Next week, with crisis contacts",
+    "Come back only if it gets worse",
+    "Manage it herself from here"
    ],
    "answer": 1,
    "danger": [
@@ -15643,7 +15643,7 @@
   "safety": {
    "options": [
     "Review in a month",
-    "Review in 2 days, and seek help urgently for breathlessness at rest or at night",
+    "Two days; urgent if breathless at rest",
     "No review needed",
     "Double the diuretic if it gets worse"
    ],
@@ -15765,10 +15765,10 @@
   ],
   "dx": {
    "options": [
-    "COPD exacerbation with modifiable maintenance problems",
-    "Pneumonia",
-    "Heart failure",
-    "Lung cancer"
+    "COPD exacerbation, maintenance gaps",
+    "Community-acquired pneumonia today",
+    "Decompensated heart failure",
+    "An undiagnosed lung cancer"
    ],
    "answer": 0,
    "danger": [
@@ -15801,7 +15801,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in a week, and seek help urgently if more breathless or confused",
+    "A week; urgent if more breathless",
     "Repeat the prednisone if not better",
     "Come back in six months"
    ],
@@ -15974,7 +15974,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review to start treatment, and call 000 for stroke symptoms, using the FAST test",
+    "Review to start; 000 for stroke",
     "Return in a year",
     "Take aspirin if she feels palpitations"
    ],
@@ -16144,7 +16144,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Repeat kidney function in 3 months, sooner if unwell or vomiting",
+    "Repeat kidney function in 3 months",
     "Return in a year",
     "Stop the blood pressure tablets to protect the kidneys"
    ],
@@ -16279,10 +16279,10 @@
   ],
   "dx": {
    "options": [
-    "Osteoporosis with a minimal-trauma fracture",
-    "Isolated wrist injury",
-    "Osteoarthritis",
-    "Vitamin D deficiency alone"
+    "Osteoporotic minimal-trauma fracture",
+    "An isolated wrist injury only",
+    "Osteoarthritis of the wrist joint",
+    "Vitamin D deficiency on its own"
    ],
    "answer": 0,
    "danger": [
@@ -16315,8 +16315,8 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 6 weeks to check treatment, and sooner for new back pain or another fall",
-    "Return if she breaks something else",
+    "Six weeks; sooner for new back pain",
+    "Return only if she breaks something else",
     "Calcium tablets are enough"
    ],
    "answer": 1,
@@ -16450,9 +16450,9 @@
   ],
   "dx": {
    "options": [
-    "Autoimmune hypothyroidism with iron deficiency",
-    "Depression",
-    "Chronic fatigue",
+    "Hypothyroidism with iron deficiency",
+    "Depression with low energy levels",
+    "Chronic fatigue syndrome",
     "Normal for a busy parent"
    ],
    "answer": 0,
@@ -16487,7 +16487,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Recheck thyroid function in 6 to 8 weeks, sooner for palpitations or chest pain",
+    "Recheck thyroid in 6 to 8 weeks",
     "Return in a year",
     "Double the dose if still tired next week"
    ],
@@ -16623,10 +16623,10 @@
   ],
   "dx": {
    "options": [
-    "Recurrent gout requiring urate-lowering therapy",
-    "Septic arthritis",
-    "Osteoarthritis",
-    "Pseudogout"
+    "Recurrent gout needing urate-lowering",
+    "Septic arthritis of the affected joint",
+    "Osteoarthritis of the big toe",
+    "Acute pseudogout"
    ],
    "answer": 0,
    "danger": [
@@ -16659,8 +16659,8 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review urate in 4 weeks; seek help urgently for a hot swollen joint with fever",
-    "Stop the preventive tablet if a flare happens",
+    "Urate in 4 weeks; urgent if hot and febrile",
+    "Stop the preventive tablet if a flare happens again",
     "Return only when it flares"
    ],
    "answer": 1,
@@ -16796,10 +16796,10 @@
   ],
   "dx": {
    "options": [
-    "Possible necrotising soft tissue infection",
-    "Uncomplicated cellulitis",
-    "Contact dermatitis",
-    "Deep vein thrombosis"
+    "Possible necrotising infection",
+    "Uncomplicated cellulitis of the leg",
+    "An acute contact dermatitis",
+    "A deep vein thrombosis"
    ],
    "answer": 0,
    "danger": [
@@ -16998,8 +16998,8 @@
   "safety": {
    "options": [
     "No review needed",
-    "Burns review as arranged, and return sooner for fever, increasing pain or smell",
-    "Leave the dressing for two weeks",
+    "Burns review; sooner for fever or smell",
+    "Leave the dressing on for two weeks",
     "Pop any blisters at home"
    ],
    "answer": 1,
@@ -17129,10 +17129,10 @@
   ],
   "dx": {
    "options": [
-    "Penetrating eye injury with intraocular foreign body",
-    "Corneal abrasion",
-    "Conjunctivitis",
-    "Superficial foreign body"
+    "Penetrating injury, intraocular body",
+    "A simple corneal abrasion",
+    "Acute conjunctivitis",
+    "A superficial foreign body on the surface"
    ],
    "answer": 0,
    "danger": [
@@ -17166,7 +17166,7 @@
   "safety": {
    "options": [
     "Review tomorrow",
-    "Going to the eye unit now; do not rub or press the eye",
+    "Eye unit now; do not press it",
     "Use the drops and return in a week",
     "Return to work after lunch"
    ],
@@ -17331,7 +17331,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Wound review in 2 to 3 days, sooner for fever or spreading redness",
+    "Wound review in 2 to 3 days",
     "Leave the packing in for two weeks",
     "Only return if it comes back"
    ],
@@ -17461,10 +17461,10 @@
   ],
   "dx": {
    "options": [
-    "Suspected melanoma with a possible nodal metastasis",
-    "Seborrhoeic keratosis",
-    "Benign naevus",
-    "Basal cell carcinoma"
+    "Suspected melanoma, possible node",
+    "A seborrhoeic keratosis",
+    "A benign pigmented naevus only",
+    "A basal cell carcinoma"
    ],
    "answer": 0,
    "danger": [
@@ -17498,9 +17498,9 @@
   "safety": {
    "options": [
     "Come back in three months",
-    "Results and specialist appointment within days; contact us if the node grows",
+    "Results and appointment within days",
     "No follow-up needed",
-    "Only return if it bleeds again"
+    "Only return if it bleeds again later"
    ],
    "answer": 1,
    "danger": [
@@ -17620,10 +17620,10 @@
   ],
   "dx": {
    "options": [
-    "Spinal metastases with early cord compression",
-    "Mechanical back pain",
-    "Lumbar disc prolapse",
-    "Osteoarthritis"
+    "Metastases with cord compression",
+    "Simple mechanical back pain",
+    "A lumbar disc prolapse",
+    "Osteoarthritis of the lumbar spine"
    ],
    "answer": 0,
    "danger": [
@@ -17657,9 +17657,9 @@
   "safety": {
    "options": [
     "Review in six weeks",
-    "Going in today; call 000 immediately for leg weakness, numbness or trouble passing urine",
+    "In today; 000 for leg weakness",
     "Exercises and anti-inflammatories",
-    "Return if the pain worsens"
+    "Return only if the pain worsens"
    ],
    "answer": 1,
    "danger": [
@@ -17785,10 +17785,10 @@
   ],
   "dx": {
    "options": [
-    "Iron deficiency anaemia from heavy menstrual bleeding",
-    "Postnatal fatigue",
-    "Depression",
-    "Hypothyroidism"
+    "Iron deficiency from heavy periods",
+    "Ordinary postnatal fatigue",
+    "Depression after the recent birth",
+    "Undiagnosed hypothyroidism"
    ],
    "answer": 0,
    "danger": [
@@ -17822,7 +17822,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review after treatment, and seek help urgently for chest pain, fainting or severe breathlessness",
+    "After treatment; urgent if chest pain",
     "Take supermarket iron and see how you go",
     "Return in a year"
    ],
@@ -17980,7 +17980,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review after imaging; return sooner if the knee locks and will not straighten",
+    "After imaging; sooner if it locks",
     "Lose weight and it will settle",
     "Come back in a year"
    ],
@@ -18146,7 +18146,7 @@
   "safety": {
    "options": [
     "Review in a month",
-    "Review in 2 to 3 days; go to hospital for worsening pain, vomiting or high fever",
+    "Two to three days; hospital if worse",
     "Painkillers and rest",
     "Wait for the swab results before doing anything"
    ],
@@ -18266,10 +18266,10 @@
   ],
   "dx": {
    "options": [
-    "Delirium on a background of dementia",
-    "Progression of dementia",
-    "Depression",
-    "Normal ageing"
+    "Delirium on top of dementia",
+    "Progression of her dementia",
+    "Depression in older age",
+    "Normal ageing and nothing else"
    ],
    "answer": 0,
    "danger": [
@@ -18303,8 +18303,8 @@
   "safety": {
    "options": [
     "No review needed",
-    "Daily review while unwell; go to hospital for drowsiness, not drinking or new weakness",
-    "Discuss a nursing home this week",
+    "Daily while unwell; hospital if drowsy",
+    "Discuss a nursing home place this week",
     "Wait and see over the next month"
    ],
    "answer": 1,
@@ -18469,7 +18469,7 @@
   "safety": {
    "options": [
     "No action needed, they are harmless",
-    "Call 000 for a seizure over 5 minutes, or if he is drowsy, has a rash or will not drink",
+    "000 if a seizure lasts 5 minutes",
     "Give regular paracetamol to prevent further seizures",
     "Return in six weeks for an EEG"
    ],
@@ -18636,7 +18636,7 @@
   "safety": {
    "options": [
     "Try a different formula first",
-    "Going to hospital today; go sooner if she becomes floppy or stops wetting nappies",
+    "Hospital today; sooner if floppy",
     "Smaller more frequent feeds at home",
     "Review in a week"
    ],
@@ -18802,7 +18802,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 4 to 6 weeks; go to hospital if the reliever is not lasting 4 hours or he cannot speak in sentences",
+    "4 to 6 weeks; hospital if worse",
     "Use the reliever as often as needed",
     "Return next winter"
    ],
@@ -18940,10 +18940,10 @@
   ],
   "dx": {
    "options": [
-    "Anxiety and low mood with bullying, presenting as abdominal pain",
-    "Inflammatory bowel disease",
-    "School refusal as behaviour",
-    "Irritable bowel syndrome"
+    "Low mood and bullying, pain real",
+    "Inflammatory bowel disease, despite tests",
+    "School refusal as a behaviour problem",
+    "Irritable bowel syndrome alone"
    ],
    "answer": 0,
    "danger": [
@@ -18977,7 +18977,7 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Review within a week, with crisis contacts given to Ruby and her mother",
+    "Within a week, with crisis contacts",
     "Go back to school and it will settle",
     "Return if the pain worsens"
    ],
@@ -19275,10 +19275,10 @@
   ],
   "dx": {
    "options": [
-    "Coeliac disease causing growth failure",
-    "Constitutional short stature",
+    "Coeliac causing growth failure",
+    "Constitutional short stature only",
     "Growth hormone deficiency",
-    "Normal variation"
+    "Normal variation in growth"
    ],
    "answer": 0,
    "danger": [
@@ -19312,8 +19312,8 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review after results; return sooner for vomiting, severe pain or weight loss",
-    "Start a gluten-free diet now",
+    "After results; sooner if vomiting",
+    "Start a gluten-free diet right now",
     "Remeasure in a year"
    ],
    "answer": 1,
@@ -19649,7 +19649,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 3 months to go through results and the fertility plan",
+    "Three months, for results and plan",
     "Come back when she is pregnant",
     "Only return if periods stop completely"
    ],
@@ -19821,7 +19821,7 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Review in 6 weeks to see if treatment is working; sooner for severe sudden pain or fever",
+    "Six weeks; sooner for severe pain",
     "Take more ibuprofen",
     "Come back if she still cannot conceive in a year"
    ],
@@ -19995,9 +19995,9 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 3 months, sooner for unexpected bleeding or if symptoms worsen",
+    "Three months; sooner if bleeding",
     "Come back in a year",
-    "Only return if periods stop"
+    "Only return if her periods stop"
    ],
    "answer": 1,
    "danger": [
@@ -20166,8 +20166,8 @@
   },
   "safety": {
    "options": [
-    "Wait and see over the next month",
-    "Go to hospital now for heavy bleeding, severe or one-sided pain, shoulder pain or faintness",
+    "Wait and see over the next month or so",
+    "Hospital now for bleeding or faintness",
     "No follow-up needed",
     "Return only if she passes tissue"
    ],
@@ -20345,7 +20345,7 @@
   "safety": {
    "options": [
     "Come back in a month",
-    "A safe way to contact us, crisis line numbers, and what to do in immediate danger",
+    "A safe contact route and crisis numbers",
     "Leave him today",
     "Bring her partner next time to discuss it together"
    ],
@@ -20513,7 +20513,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Seen today; return urgently for breathlessness, chest pain or worsening movements",
+    "Seen today; urgent if breathless",
     "Rest at home for a week",
     "Come back if the joints are still sore"
    ],
@@ -20686,9 +20686,9 @@
   "safety": {
    "options": [
     "Rest at home and review in a week",
-    "Transferring today; worsening urine output, confusion or bleeding means call an ambulance",
+    "Transferring today; ambulance if worse",
     "Paracetamol and fluids",
-    "Come back if the jaundice worsens"
+    "Come back only if the jaundice worsens"
    ],
    "answer": 1,
    "danger": [
@@ -20816,7 +20816,7 @@
   ],
   "dx": {
    "options": [
-    "Multiple untreated conditions with a presenting foot problem",
+    "Several untreated conditions",
     "Isolated fungal foot infection",
     "Peripheral neuropathy alone",
     "Nothing significant"
@@ -20852,9 +20852,9 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Come back any time without an appointment; go to hospital for another seizure or coughing blood",
+    "Any time without an appointment",
     "Return in six months",
-    "Only if the feet get worse"
+    "Only if the feet get any worse"
    ],
    "answer": 1,
    "danger": [
@@ -20994,9 +20994,9 @@
   "dx": {
    "options": [
     "Acute coronary occlusion (ACOMI)",
-    "Reflux",
-    "Musculoskeletal pain",
-    "Anxiety"
+    "Gastro-oesophageal reflux",
+    "Musculoskeletal chest wall pain",
+    "An acute anxiety attack"
    ],
    "answer": 0,
    "danger": [
@@ -21031,7 +21031,7 @@
   "safety": {
    "options": [
     "Drive in if it gets worse",
-    "Retrieval is coming; she stays here, monitored, and someone is with her",
+    "Retrieval coming; stays monitored",
     "Rest and repeat the ECG tomorrow",
     "Antacids and review"
    ],
@@ -21204,7 +21204,7 @@
   "safety": {
    "options": [
     "Keep working and come back in a month",
-    "Seen by the TB service this week; return urgently for coughing more blood or breathlessness",
+    "TB service this week; urgent if worse",
     "No follow-up needed",
     "Antibiotics and review"
    ],
@@ -21369,7 +21369,7 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "He needs hospital observation today; call 000 if he becomes drowsy again",
+    "Hospital today; 000 if drowsy again",
     "Rest at home with sugary drinks",
     "Skip tomorrow's tablet and see"
    ],
@@ -21534,7 +21534,7 @@
   "safety": {
    "options": [
     "Review in a week",
-    "Going by ambulance now; nothing to eat or drink",
+    "Ambulance now; nil by mouth",
     "Stop the iron tablets",
     "Return if he vomits blood again"
    ],
@@ -21703,7 +21703,7 @@
   "safety": {
    "options": [
     "Go home and come back if unwell",
-    "She is going now by ambulance, and someone stays with her until it arrives",
+    "Ambulance now; stay with her",
     "Make herself vomit",
     "Drink plenty of water and rest"
    ],
@@ -21869,7 +21869,7 @@
   "safety": {
    "options": [
     "Use the reliever more often at home",
-    "Going by ambulance now; stay with her until it arrives",
+    "Ambulance now; someone stays",
     "Come back tomorrow",
     "Rest and it will settle"
    ],
@@ -22005,10 +22005,10 @@
   ],
   "dx": {
    "options": [
-    "Statin myopathy from a drug interaction",
-    "Viral myalgia",
+    "Statin myopathy from interaction",
+    "Viral myalgia after a cold",
     "Polymyalgia rheumatica",
-    "Dental infection spreading"
+    "A spreading dental infection"
    ],
    "answer": 0,
    "danger": [
@@ -22042,8 +22042,8 @@
   "safety": {
    "options": [
     "No review needed",
-    "Seen today; go to hospital for worsening muscle pain, dark urine or passing less urine",
-    "Keep taking it and see",
+    "Seen today; hospital if dark urine",
+    "Keep taking it and see what happens",
     "Review in a month"
    ],
    "answer": 1,
@@ -22181,10 +22181,10 @@
   ],
   "dx": {
    "options": [
-    "Methamphetamine intoxication with paranoia and cardiovascular effects",
-    "Primary psychotic illness",
-    "Anxiety attack",
-    "Thyrotoxicosis"
+    "Methamphetamine with paranoia",
+    "A primary psychotic illness",
+    "An acute anxiety attack",
+    "Undiagnosed thyrotoxicosis"
    ],
    "answer": 0,
    "danger": [
@@ -22217,7 +22217,7 @@
   "safety": {
    "options": [
     "No follow-up",
-    "Come back any time; go to hospital for chest pain, severe headache or if the paranoia worsens",
+    "Any time; hospital for chest pain",
     "Take a sedative and sleep it off",
     "Return only when he has stopped using"
    ],
@@ -22354,10 +22354,10 @@
   ],
   "dx": {
    "options": [
-    "Adrenal crisis precipitated by stopping long-term steroids during illness",
+    "Adrenal crisis from stopping steroids",
     "Pneumonia alone",
     "Dehydration from vomiting",
-    "Sepsis without adrenal involvement"
+    "Sepsis without any adrenal involvement"
    ],
    "answer": 0,
    "danger": [
@@ -22391,7 +22391,7 @@
   "safety": {
    "options": [
     "Restart the steroid when she feels better",
-    "Going in now; never stop steroids abruptly, and double the dose when unwell",
+    "In now; never stop steroids abruptly",
     "Stay off the steroid until the infection clears",
     "Review in a week"
    ],
@@ -22564,9 +22564,9 @@
   "safety": {
    "options": [
     "Rest and fluids at home",
-    "Going in today; lithium toxicity can cause lasting harm",
+    "In today; toxicity can cause harm",
     "Halve the dose and continue",
-    "Return if the shaking worsens"
+    "Return only if the shaking worsens"
    ],
    "answer": 1,
    "danger": [
@@ -22693,10 +22693,10 @@
   ],
   "dx": {
    "options": [
-    "Ineffective treatment from poor inhaler technique and device mismatch",
-    "Progressive COPD needing escalation",
-    "Heart failure",
-    "Lung cancer"
+    "Poor inhaler technique and device",
+    "Progressive COPD needing treatment escalation",
+    "Decompensated heart failure",
+    "An undiagnosed lung cancer"
    ],
    "answer": 0,
    "danger": []
@@ -22727,7 +22727,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 4 weeks to recheck technique; seek help for increasing breathlessness or fever",
+    "4 weeks to recheck technique",
     "Use the reliever more often",
     "Come back in a year"
    ],
@@ -22864,9 +22864,9 @@
   ],
   "dx": {
    "options": [
-    "Obsessive compulsive disorder with irritant dermatitis",
-    "Contact dermatitis",
-    "Eczema",
+    "OCD with irritant dermatitis",
+    "An allergic contact dermatitis",
+    "Atopic eczema of the hands",
     "Generalised anxiety disorder"
    ],
    "answer": 0,
@@ -22898,7 +22898,7 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Review in 2 weeks to see the referral is in place, sooner if his mood drops",
+    "Two weeks; sooner if mood drops",
     "Stop washing and it will settle",
     "Return in six months"
    ],
@@ -23028,10 +23028,10 @@
   ],
   "dx": {
    "options": [
-    "Carer strain with her own untreated health needs",
-    "Depression alone",
-    "Nothing requiring attention",
-    "Hypertension alone"
+    "Carer strain plus her own needs",
+    "Depression alone and nothing else here",
+    "Nothing requiring any attention",
+    "Hypertension on its own"
    ],
    "answer": 0,
    "danger": [
@@ -23064,7 +23064,7 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Her own appointment in 2 weeks, with crisis numbers for her and for carer support",
+    "Her own appointment in 2 weeks",
     "Come back when she cannot cope",
     "Only if her husband deteriorates"
    ],
@@ -23201,7 +23201,7 @@
   ],
   "dx": {
    "options": [
-    "Confirmed malignancy requiring clear communication and an urgent pathway",
+    "Confirmed malignancy, urgent pathway",
     "Uncertain result needing repeat",
     "Benign finding",
     "Result to be given by the specialist"
@@ -23238,8 +23238,8 @@
   "safety": {
    "options": [
     "No follow-up needed",
-    "Review within a few days, and contact us any time before then with questions",
-    "Wait for the specialist to explain",
+    "Within a few days; call any time",
+    "Wait for the specialist to explain it",
     "Come back in a month"
    ],
    "answer": 1,
@@ -23375,10 +23375,10 @@
   ],
   "dx": {
    "options": [
-    "Reasonable request for information and shared decision-making",
-    "Health anxiety",
-    "Difficult patient",
-    "Need for urgent surgery"
+    "A reasonable information request",
+    "Underlying health anxiety",
+    "A difficult patient to manage",
+    "A need for urgent surgery"
    ],
    "answer": 0,
    "danger": [
@@ -23411,7 +23411,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 6 weeks; seek help urgently for leg weakness, numbness or bladder problems",
+    "Six weeks; urgent if leg weakness",
     "Book the surgery and stop worrying",
     "Return only if the pain worsens"
    ],
@@ -23542,10 +23542,10 @@
   ],
   "dx": {
    "options": [
-    "Legitimate complaint requiring open response and system change",
-    "Unreasonable complaint",
-    "Misunderstanding only",
-    "Matter for lawyers"
+    "Legitimate: needs change",
+    "An unreasonable complaint",
+    "A misunderstanding only",
+    "A matter for the lawyers"
    ],
    "answer": 0,
    "danger": [
@@ -23579,8 +23579,8 @@
   "safety": {
    "options": [
     "No further contact needed",
-    "Written response within the agreed timeframe, and a contact if she has more questions",
-    "Refer her to the regulator",
+    "Written response, with a contact",
+    "Refer her straight to the regulator",
     "Close the file"
    ],
    "answer": 1,
@@ -23745,7 +23745,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Seen tomorrow; call 000 for fainting, chest pain or a fall with injury",
+    "Tomorrow; 000 for fainting or chest pain",
     "Keep taking everything until the next appointment",
     "Review in a month"
    ],
@@ -23875,10 +23875,10 @@
   ],
   "dx": {
    "options": [
-    "Confidentiality request requiring refusal to disclose",
-    "Reasonable next-of-kin enquiry",
-    "Safeguarding referral",
-    "Nothing to record"
+    "Confidential: cannot disclose",
+    "A reasonable next-of-kin enquiry",
+    "A safeguarding referral",
+    "Nothing worth recording"
    ],
    "answer": 0,
    "danger": [
@@ -23911,7 +23911,7 @@
   "safety": {
    "options": [
     "Call back once you have spoken to the patient",
-    "Nothing can be confirmed; here is what to do if she fears for her daughter's immediate safety",
+    "Confirm nothing; what to do if afraid",
     "Ask the patient to ring her mother",
     "Send the results by post"
    ],
@@ -24033,10 +24033,10 @@
   ],
   "dx": {
    "options": [
-    "Relapse of major depression after unmonitored cessation",
-    "Anxiety",
-    "Adjustment disorder",
-    "Nothing significant"
+    "Relapse of major depression",
+    "An acute anxiety disorder",
+    "An adjustment disorder",
+    "Nothing of significance"
    ],
    "answer": 0,
    "danger": [
@@ -24070,7 +24070,7 @@
   "safety": {
    "options": [
     "Review in a month",
-    "Review in 3 days, with crisis numbers given to her and her sister tonight",
+    "Three days, with crisis numbers",
     "No follow-up needed",
     "Come back when the tablets run out"
    ],
@@ -24193,10 +24193,10 @@
   ],
   "dx": {
    "options": [
-    "Severe acute asthma in undertreated asthma",
-    "Croup",
-    "Bronchiolitis",
-    "Anxiety"
+    "Severe asthma, undertreated",
+    "Croup with a barking cough",
+    "Acute bronchiolitis",
+    "An acute anxiety attack"
    ],
    "answer": 0,
    "danger": [
@@ -24230,7 +24230,7 @@
   "safety": {
    "options": [
     "Use the reliever more often at home",
-    "Going by ambulance now; stay with him until it arrives",
+    "Ambulance now; stay with him",
     "Review next week",
     "Rest and it will settle"
    ],
@@ -24353,10 +24353,10 @@
   ],
   "dx": {
    "options": [
-    "Hip fracture after untreated osteoporosis",
-    "Soft tissue injury",
-    "Hip osteoarthritis",
-    "Stroke"
+    "Hip fracture from osteoporosis",
+    "A soft tissue injury",
+    "Hip osteoarthritis flaring up",
+    "A stroke that caused the fall"
    ],
    "answer": 0,
    "danger": [
@@ -24390,7 +24390,7 @@
   "safety": {
    "options": [
     "Review tomorrow",
-    "Going by ambulance now; nothing to eat or drink",
+    "Ambulance now; nil by mouth",
     "Rest at home with painkillers",
     "Return if the pain worsens"
    ],
@@ -24515,10 +24515,10 @@
   ],
   "dx": {
    "options": [
-    "Acute ischaemic stroke in untreated atrial fibrillation",
-    "Transient ischaemic attack",
-    "Bell's palsy",
-    "Hypoglycaemia"
+    "Ischaemic stroke with AF",
+    "A transient ischaemic attack",
+    "Bell's palsy of the face",
+    "Hypoglycaemia from her tablets"
    ],
    "answer": 0,
    "danger": [
@@ -24553,7 +24553,7 @@
   "safety": {
    "options": [
     "Wait and see if it resolves",
-    "Going by ambulance now; nothing by mouth until swallowing is assessed",
+    "Ambulance now; nil by mouth",
     "Aspirin and review tomorrow",
     "Rest at home"
    ],
@@ -24686,9 +24686,9 @@
   ],
   "dx": {
    "options": [
-    "Benzodiazepine dependence following a short-term prescription",
-    "Primary anxiety disorder",
-    "Insomnia",
+    "Benzodiazepine dependence",
+    "A primary anxiety disorder",
+    "Insomnia on its own",
     "Alcohol use disorder alone"
    ],
    "answer": 0,
@@ -24722,7 +24722,7 @@
   "safety": {
    "options": [
     "No review needed between scripts",
-    "Regular review through the taper; seek help urgently for confusion, seizures or severe agitation",
+    "Review through the taper",
     "Stop if he feels ready",
     "Return in six months"
    ],
@@ -24887,9 +24887,9 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 4 weeks to check treatment is working; sooner for severe sudden pain or fever",
+    "Four weeks; sooner for severe pain",
     "More ibuprofen",
-    "Come back after the specialist"
+    "Come back only after the specialist"
    ],
    "answer": 1,
    "danger": [
@@ -25047,7 +25047,7 @@
   "safety": {
    "options": [
     "Rest and anti-inflammatories",
-    "Going in today; a hot joint with fever needs aspiration urgently",
+    "In today; needs aspiration",
     "Review in a week",
     "Return if the fever worsens"
    ],
@@ -25186,10 +25186,10 @@
   ],
   "dx": {
    "options": [
-    "Anovulatory bleeding with endometrial thickening and anaemia",
-    "Miscarriage",
-    "Fibroids",
-    "Normal cycle variation"
+    "Anovulatory bleeding with anaemia",
+    "An early miscarriage",
+    "Uterine fibroids",
+    "Normal variation in her cycle"
    ],
    "answer": 0,
    "danger": [
@@ -25223,9 +25223,9 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review within a week; go to hospital for soaking through hourly, fainting or chest pain",
-    "Iron tablets and wait",
-    "Return in three months"
+    "Within a week; hospital if faint",
+    "Iron tablets and wait and see",
+    "Return in about three months"
    ],
    "answer": 1,
    "danger": [
@@ -25352,9 +25352,9 @@
   ],
   "dx": {
    "options": [
-    "Progressive chronic kidney disease accelerated by continued NSAID use",
-    "Acute kidney injury alone",
-    "Age-related decline",
+    "Progressive CKD worsened by NSAIDs",
+    "Acute kidney injury and nothing else",
+    "Age-related decline in function",
     "Renal artery stenosis"
    ],
    "answer": 0,
@@ -25388,7 +25388,7 @@
   "safety": {
    "options": [
     "Review in six months",
-    "Repeat bloods in 2 weeks; seek help urgently for vomiting, confusion or palpitations",
+    "Bloods in 2 weeks; urgent if vomiting",
     "No review needed",
     "Keep taking the ibuprofen if the knee is bad"
    ],
@@ -25509,10 +25509,10 @@
   ],
   "dx": {
    "options": [
-    "COPD exacerbation with possible carbon dioxide retention",
-    "Pneumonia",
-    "Heart failure",
-    "Anxiety"
+    "COPD with CO2 retention",
+    "Community-acquired pneumonia",
+    "Decompensated heart failure",
+    "An acute anxiety attack"
    ],
    "answer": 0,
    "danger": [
@@ -25668,10 +25668,10 @@
   ],
   "dx": {
    "options": [
-    "Head injury on anticoagulation after a postural fall",
-    "Simple mechanical fall",
-    "Stroke",
-    "Urinary tract infection"
+    "Head injury, anticoagulated",
+    "A simple mechanical fall",
+    "A stroke causing the fall",
+    "A urinary tract infection"
    ],
    "answer": 0,
    "danger": [
@@ -25704,8 +25704,8 @@
   },
   "safety": {
    "options": [
-    "Watch at home overnight",
-    "Going by ambulance now; anticoagulated head injuries can bleed late",
+    "Watch him at home overnight",
+    "Ambulance now; can bleed late",
     "Paracetamol and rest",
     "Review in the morning"
    ],
@@ -25839,7 +25839,7 @@
   ],
   "dx": {
    "options": [
-    "Escalating depression and self-harm risk with ongoing bullying",
+    "Escalating depression and risk",
     "Adjustment reaction",
     "Behavioural problem",
     "Nothing requiring urgent action"
@@ -25876,9 +25876,9 @@
   "safety": {
    "options": [
     "Review in six weeks",
-    "Review within days, with crisis numbers for Ruby and her mother tonight",
+    "Within days, with crisis numbers",
     "No follow-up needed",
-    "Only if things get worse"
+    "Only if things get any worse"
    ],
    "answer": 1,
    "danger": [
@@ -26007,10 +26007,10 @@
   ],
   "dx": {
    "options": [
-    "Treatment failure from device mismatch, technique and cost",
-    "Progressive COPD needing escalation",
-    "Non-compliance",
-    "Heart failure"
+    "Device mismatch, technique and cost",
+    "Progressive COPD needing treatment escalation",
+    "Simple non-compliance with treatment",
+    "Decompensated heart failure"
    ],
    "answer": 0,
    "danger": [
@@ -26043,8 +26043,8 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 4 weeks to recheck technique; seek help for increasing breathlessness",
-    "Use the reliever more",
+    "Four weeks to recheck technique",
+    "Use the reliever a lot more",
     "Come back in a year"
    ],
    "answer": 1,
@@ -26173,9 +26173,9 @@
   "dx": {
    "options": [
     "Untreated autoimmune hypothyroidism",
-    "Depression",
-    "Chronic fatigue",
-    "Anaemia alone"
+    "Depression with low energy levels",
+    "Chronic fatigue syndrome",
+    "Anaemia on its own"
    ],
    "answer": 0,
    "danger": [
@@ -26209,7 +26209,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Recheck in 6 weeks; seek help sooner for palpitations or chest pain",
+    "Recheck in 6 weeks",
     "Return in a year",
     "Double the dose if still tired next week"
    ],
@@ -26339,10 +26339,10 @@
   ],
   "dx": {
    "options": [
-    "Coeliac disease with growth failure and delayed puberty",
-    "Constitutional delay",
+    "Coeliac with growth failure",
+    "Constitutional delay of puberty",
     "Growth hormone deficiency",
-    "Normal variation"
+    "Normal variation in growth"
    ],
    "answer": 0,
    "danger": [
@@ -26376,7 +26376,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Seen by paediatrics within weeks; return sooner for vomiting, severe pain or further weight loss",
+    "Paediatrics within weeks",
     "Start a gluten-free diet now",
     "Remeasure next year"
    ],
@@ -26506,10 +26506,10 @@
   ],
   "dx": {
    "options": [
-    "Viral upper respiratory tract infection with a learned expectation",
-    "Bacterial sinusitis",
-    "Pneumonia",
-    "Asthma"
+    "Viral URTI, learned expectation",
+    "Bacterial sinusitis needing antibiotics",
+    "Community-acquired pneumonia",
+    "Undiagnosed asthma"
    ],
    "answer": 0,
    "danger": [
@@ -26542,7 +26542,7 @@
   "safety": {
    "options": [
     "No need to return",
-    "Come back for fever, breathlessness or worsening after a week",
+    "Back for fever or breathlessness",
     "Start the antibiotics on day five anyway",
     "Return in a month"
    ],
@@ -26674,7 +26674,7 @@
   ],
   "dx": {
    "options": [
-    "Carer breakdown with depression and safety concerns",
+    "Carer breakdown with depression",
     "Normal carer tiredness",
     "Dementia in the carer",
     "Nothing requiring urgent action"
@@ -26711,7 +26711,7 @@
   "safety": {
    "options": [
     "Review next month",
-    "Review within days, with crisis numbers and carer support contacts tonight",
+    "Within days, with crisis numbers tonight",
     "No follow-up needed",
     "Only if her husband deteriorates"
    ],
@@ -26843,9 +26843,9 @@
   "dx": {
    "options": [
     "Untreated menopausal symptoms",
-    "Early dementia",
-    "Depression",
-    "Hypothyroidism"
+    "Early onset dementia",
+    "Depression in midlife",
+    "Undiagnosed hypothyroidism"
    ],
    "answer": 0,
    "danger": [
@@ -26879,7 +26879,7 @@
   "safety": {
    "options": [
     "No review needed",
-    "Review in 6 to 8 weeks to see if it is working; sooner for unexpected bleeding",
+    "Six to eight weeks",
     "Come back in a year",
     "Only if the memory gets worse"
    ],
