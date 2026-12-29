@@ -461,10 +461,11 @@ From playing the fatty liver quiz: several questions could be answered without k
   (`!`) and under 30 (`!!`), and lists the pooled games that cannot run out, the archived ones nothing is written
   for, and the Labs games that are being left to run dry. `--json` for a machine-readable version. Run it before
   saying a game is covered.
-- **Sort the runway by plays a day, not by days left.** `assets/games.js` holds `MW_POPULAR`: 28 days of opens per
-  page, regenerated daily. Days-remaining puts Cryptoplexy (5 plays a day) above Zebritis (71 a day) because it runs
-  out eleven days sooner, which is the wrong way round. Multiply days left by plays a day and write for the top of
-  that list.
+- **Sort the runway by plays a day divided by days left.** `assets/games.js` holds `MW_POPULAR`: 28 days of opens
+  per page, regenerated daily. Days-remaining alone puts Cryptoplexy (5 plays a day) above Zebritis (71 a day)
+  because it runs out eleven days sooner, which is the wrong way round. Multiplying the two is wrong in the other
+  direction: it makes a quiet game with months of cover look urgent. Divide plays a day by days of cover and work
+  down from the top. On 29 Dec 2026 that gives Zebritis, Opacitis, Glimpsis, Triviosis, in that order.
 - Aim for about three months ahead. Two games were two days from empty on 29 Dec 2026 and nothing was watching.
 - Generators, so a month is a writing job rather than a layout job: `_scripts/gen/sut_pack.py` and
   `sut_build.py` (Suturix boards from a clue, a spangram and a word pool), `_scripts/gen/sen_build.py`
