@@ -204,6 +204,138 @@
    "d": "2026-01-01",
    "src": "CPR and First Aid Quiz",
    "href": "/first-aid-quiz/"
+  },
+  {
+   "q": "What makes the airway narrow in an asthma attack?",
+   "a": "Muscle spasm, swelling and mucus",
+   "w": [
+    "Only the muscle tightening",
+    "Only swelling of the lining",
+    "Collapse of the airway wall"
+   ],
+   "e": "Three processes, which is why a reliever alone is not enough: it relaxes the muscle but leaves the inflammation and the mucus behind.",
+   "lv": 1
+  },
+  {
+   "q": "Why does a peak flow reading need the patient's own best?",
+   "a": "Predicted values vary widely",
+   "w": [
+    "The meters are all different",
+    "It changes with the weather",
+    "Effort cannot be measured"
+   ],
+   "e": "Compare against their personal best, not a chart. A written action plan is built around percentages of that number.",
+   "lv": 2
+  },
+  {
+   "q": "What does a written asthma action plan contain?",
+   "a": "What to do as things worsen",
+   "w": [
+    "Only the daily inhaler doses",
+    "A list of known triggers",
+    "The results of spirometry"
+   ],
+   "e": "Green, amber and red: usual treatment, what to step up, and when to call an ambulance. Having one reduces hospital admissions.",
+   "lv": 1
+  },
+  {
+   "q": "Why is inhaler technique checked at every review?",
+   "a": "Most people get it wrong",
+   "w": [
+    "The devices wear out quickly",
+    "The dose changes over time",
+    "Technique affects the taste"
+   ],
+   "e": "Studies repeatedly find the majority use their device incorrectly. Poor technique looks exactly like poor control and leads to needless escalation.",
+   "lv": 2
+  },
+  {
+   "q": "Which occupational exposure classically causes asthma?",
+   "a": "Isocyanates in spray painting",
+   "w": [
+    "Dust from office paper",
+    "Cold air in a freezer room",
+    "Noise in a workshop"
+   ],
+   "e": "Flour, wood dust, latex and animal proteins too. The clue is symptoms that settle on holidays and return at work.",
+   "lv": 3
+  },
+  {
+   "q": "Why is aspirin relevant in some people with asthma?",
+   "a": "It can trigger severe attacks",
+   "w": [
+    "It prevents asthma attacks",
+    "It interacts with inhalers",
+    "It masks the symptoms"
+   ],
+   "e": "Aspirin-exacerbated respiratory disease: asthma, nasal polyps and sensitivity to aspirin and other NSAIDs. Worth asking before prescribing one.",
+   "lv": 3
+  },
+  {
+   "q": "What does a rising reliever use tell you?",
+   "a": "Control is slipping",
+   "w": [
+    "The reliever is wearing out",
+    "The dose needs doubling",
+    "The diagnosis is wrong"
+   ],
+   "e": "More than two canisters a year is associated with increased risk of severe attacks. It is the single most useful question at review.",
+   "lv": 2
+  },
+  {
+   "q": "Why are oral steroids given in an asthma flare?",
+   "a": "They settle the inflammation",
+   "w": [
+    "They open the airway quickly",
+    "They thin the mucus",
+    "They prevent infection"
+   ],
+   "e": "They take hours to work, so the reliever handles the first part. A short course needs no taper, and the trigger for starting should be in the action plan.",
+   "lv": 2
+  },
+  {
+   "q": "What is the role of a preventer inhaler?",
+   "a": "It treats the inflammation",
+   "w": [
+    "It opens the airway in minutes",
+    "It replaces the reliever",
+    "It prevents chest infections"
+   ],
+   "e": "An inhaled corticosteroid, taken whether or not there are symptoms. Most asthma deaths occur in people not taking one.",
+   "lv": 1
+  },
+  {
+   "q": "Why rinse the mouth after an inhaled steroid?",
+   "a": "To prevent oral thrush",
+   "w": [
+    "To improve the absorption",
+    "To stop the taste lingering",
+    "To protect the teeth from acid"
+   ],
+   "e": "Also hoarseness. A spacer reduces both, by cutting the amount that lands in the mouth.",
+   "lv": 1
+  },
+  {
+   "q": "What does a silent chest mean in an acute attack?",
+   "a": "Too little air is moving",
+   "w": [
+    "The attack is settling down",
+    "The wheeze has been treated",
+    "The lungs are over-inflated"
+   ],
+   "e": "No wheeze because nothing is moving. It is a pre-arrest sign and needs immediate senior help, not reassurance.",
+   "lv": 3
+  },
+  {
+   "q": "Why can a normal oxygen saturation be misleading in asthma?",
+   "a": "It falls only very late",
+   "w": [
+    "The probe reads high in asthma",
+    "Oxygen is given beforehand",
+    "Saturation rises in an attack"
+   ],
+   "e": "Work of breathing, speech and peak flow change long before saturation does. A falling saturation is a late and ominous sign.",
+   "lv": 3
   }
  ]
 }

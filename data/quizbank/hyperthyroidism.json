@@ -208,6 +208,138 @@
    ],
    "e": "Propylthiouracil actually carries the higher risk of liver injury, which is why it is reserved for storm and the first trimester rather than used routinely.",
    "lv": 4
+  },
+  {
+   "q": "What is the commonest cause of an overactive thyroid?",
+   "a": "Graves disease",
+   "w": [
+    "A toxic adenoma",
+    "Subacute thyroiditis",
+    "Excess iodine intake"
+   ],
+   "e": "An autoantibody stimulating the TSH receptor. Toxic multinodular goitre is next, and commoner in older people and in iodine-deficient areas.",
+   "lv": 1
+  },
+  {
+   "q": "Which eye changes occur in Graves disease?",
+   "a": "Protrusion and lid retraction",
+   "w": [
+    "Cataract and glaucoma",
+    "Retinal detachment",
+    "Corneal ulceration first"
+   ],
+   "e": "Thyroid eye disease is a separate autoimmune process, so it can appear before, during or after the thyroid problem and does not always track with it.",
+   "lv": 2
+  },
+  {
+   "q": "Why is smoking particularly important in Graves disease?",
+   "a": "It worsens the eye disease",
+   "w": [
+    "It raises the thyroid hormones",
+    "It prevents remission entirely",
+    "It interferes with carbimazole"
+   ],
+   "e": "Smoking multiplies the risk and severity of thyroid eye disease, and makes radioiodine more likely to worsen it. Cessation is part of the treatment.",
+   "lv": 3
+  },
+  {
+   "q": "What is the role of a beta blocker?",
+   "a": "It settles the symptoms",
+   "w": [
+    "It lowers thyroid hormone levels",
+    "It cures the overactivity",
+    "It protects the thyroid gland"
+   ],
+   "e": "Propranolol for tremor, palpitations and anxiety while the antithyroid drug takes weeks to work. It also blocks some peripheral T4 to T3 conversion.",
+   "lv": 2
+  },
+  {
+   "q": "Which treatment options exist for Graves disease?",
+   "a": "Drugs, radioiodine or surgery",
+   "w": [
+    "Drugs or radioiodine only",
+    "Surgery as the first option",
+    "Observation in every case"
+   ],
+   "e": "Antithyroid drugs for 12 to 18 months give remission in roughly half. Radioiodine and surgery are definitive but usually cause hypothyroidism.",
+   "lv": 2
+  },
+  {
+   "q": "Why can radioiodine not be used in pregnancy?",
+   "a": "It ablates the fetal thyroid",
+   "w": [
+    "It causes maternal bleeding",
+    "It is not effective then",
+    "It raises blood pressure"
+   ],
+   "e": "The fetal thyroid concentrates iodine from about 10 to 12 weeks. Pregnancy must be excluded first and avoided for months afterwards.",
+   "lv": 2
+  },
+  {
+   "q": "Which antithyroid drug is preferred in the first trimester?",
+   "a": "Propylthiouracil",
+   "w": [
+    "Carbimazole",
+    "Radioiodine",
+    "Lithium"
+   ],
+   "e": "Carbimazole carries a small risk of embryopathy, so PTU is used early and often switched later because of its liver risk.",
+   "lv": 3
+  },
+  {
+   "q": "What does a low TSH with normal free hormones mean?",
+   "a": "Subclinical hyperthyroidism",
+   "w": [
+    "Normal thyroid function",
+    "Overt hyperthyroidism",
+    "An underactive thyroid"
+   ],
+   "e": "It still carries a risk of atrial fibrillation and bone loss, particularly over 65, so it is not always left alone.",
+   "lv": 3
+  },
+  {
+   "q": "Why is a thyroid nodule scanned before treatment?",
+   "a": "To find whether it is hot",
+   "w": [
+    "To measure its exact size",
+    "To exclude an infection",
+    "To check the blood supply"
+   ],
+   "e": "A hot autonomously functioning nodule is almost never malignant and needs no biopsy. A cold one does.",
+   "lv": 3
+  },
+  {
+   "q": "What does a suppressed TSH do to bone?",
+   "a": "It accelerates bone loss",
+   "w": [
+    "It strengthens the bone",
+    "It has no effect on bone",
+    "It causes bone pain only"
+   ],
+   "e": "Thyroid hormone drives bone turnover. In older adults and after menopause it is one of the main reasons to treat subclinical disease.",
+   "lv": 3
+  },
+  {
+   "q": "Why can thyroid disease present as atrial fibrillation alone?",
+   "a": "Adrenergic features can be absent",
+   "w": [
+    "The heart is affected first",
+    "AF always causes thyroid disease",
+    "The thyroid tests are unreliable"
+   ],
+   "e": "Apathetic thyrotoxicosis in older people: no tremor, no heat intolerance, just AF, weight loss or low mood. A TSH is part of any new AF work-up.",
+   "lv": 3
+  },
+  {
+   "q": "What happens to the thyroid after pregnancy in some women?",
+   "a": "Postpartum thyroiditis",
+   "w": [
+    "Permanent hyperthyroidism",
+    "A thyroid nodule forms",
+    "Nothing ever changes"
+   ],
+   "e": "A thyrotoxic phase, then a hypothyroid phase, then usually recovery within a year. It is often mistaken for postnatal depression or ordinary exhaustion.",
+   "lv": 3
   }
  ]
 }

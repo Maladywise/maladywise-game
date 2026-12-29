@@ -199,6 +199,138 @@
    "e": "Usually the C282Y mutation in the HFE gene. Treatment: venesection.",
    "d": "2026-10-25",
    "src": "Triviosis #8"
+  },
+  {
+   "q": "Which gene is most often involved?",
+   "a": "HFE",
+   "w": [
+    "BRCA1",
+    "CFTR",
+    "HBB"
+   ],
+   "e": "C282Y homozygosity accounts for most cases in people of northern European descent. Penetrance is incomplete, so carrying it is not the same as having the disease.",
+   "lv": 2
+  },
+  {
+   "q": "Which test is the best initial screen?",
+   "a": "Transferrin saturation",
+   "w": [
+    "Serum iron alone",
+    "A full blood count",
+    "A liver biopsy"
+   ],
+   "e": "It rises earliest. Ferritin follows, and is far less specific because inflammation, alcohol and fatty liver all raise it.",
+   "lv": 2
+  },
+  {
+   "q": "Which joints are classically affected?",
+   "a": "The second and third knuckles",
+   "w": [
+    "The knees and the ankles",
+    "The lower spine",
+    "The shoulders"
+   ],
+   "e": "A painful handshake from arthropathy of the second and third metacarpophalangeal joints is a genuinely useful clue, and it often predates the diagnosis.",
+   "lv": 3
+  },
+  {
+   "q": "Why is the heart involved in iron overload?",
+   "a": "Iron deposits in the muscle",
+   "w": [
+    "The valves become calcified",
+    "The arteries fill with iron",
+    "The conducting system is spared"
+   ],
+   "e": "Cardiomyopathy and arrhythmias. It is a leading cause of death in untreated iron overload and can improve with venesection.",
+   "lv": 3
+  },
+  {
+   "q": "What does venesection actually achieve?",
+   "a": "It removes iron with the blood",
+   "w": [
+    "It dilutes the iron in plasma",
+    "It stops iron being absorbed",
+    "It stimulates iron excretion"
+   ],
+   "e": "Each 500 mL carries about 250 mg of iron. Weekly induction, then a few sessions a year, and the blood can often be donated.",
+   "lv": 2
+  },
+  {
+   "q": "Which organ damage is irreversible once established?",
+   "a": "Cirrhosis of the liver",
+   "w": [
+    "Fatigue and joint pain",
+    "Skin pigmentation",
+    "Raised liver enzymes"
+   ],
+   "e": "Cirrhosis does not reverse, and it carries an ongoing liver cancer risk that needs surveillance even after iron is normal.",
+   "lv": 3
+  },
+  {
+   "q": "Why is diabetes part of the picture?",
+   "a": "Iron damages the pancreas",
+   "w": [
+    "The liver stops storing glucose",
+    "Venesection raises glucose",
+    "Iron blocks insulin receptors"
+   ],
+   "e": "Deposition in the islets. Together with the skin pigmentation it gave the old name, bronze diabetes.",
+   "lv": 2
+  },
+  {
+   "q": "What should be avoided in the diet?",
+   "a": "Iron and vitamin C supplements",
+   "w": [
+    "All red meat, strictly",
+    "Tea and coffee entirely",
+    "Dairy and calcium"
+   ],
+   "e": "Vitamin C mobilises stored iron. Red meat need not be excluded; tea with meals actually reduces absorption.",
+   "lv": 2
+  },
+  {
+   "q": "Why avoid raw shellfish?",
+   "a": "Vibrio thrives in iron-rich blood",
+   "w": [
+    "It contains a lot of iron",
+    "It interferes with venesection",
+    "It raises the ferritin level"
+   ],
+   "e": "Vibrio vulnificus infection can be rapidly fatal in iron overload. It is one of the few genuinely strict instructions in the condition.",
+   "lv": 4
+  },
+  {
+   "q": "When does haemochromatosis usually become apparent?",
+   "a": "Middle age",
+   "w": [
+    "In early childhood",
+    "In the teenage years",
+    "After the age of 80"
+   ],
+   "e": "Iron accumulates for decades, so men typically present in their forties or fifties and women later, after menstruation stops.",
+   "lv": 2
+  },
+  {
+   "q": "Why is liver cancer surveillance needed in some patients?",
+   "a": "Cirrhosis carries ongoing risk",
+   "w": [
+    "Iron itself becomes malignant",
+    "Venesection raises the risk",
+    "All patients need screening"
+   ],
+   "e": "Those with cirrhosis need six-monthly ultrasound regardless of how well the iron is controlled. Those without cirrhosis do not.",
+   "lv": 4
+  },
+  {
+   "q": "Why do women tend to present later than men?",
+   "a": "Periods and pregnancy lose iron",
+   "w": [
+    "They absorb a good deal less",
+    "The gene behaves differently",
+    "They eat much less red meat"
+   ],
+   "e": "Decades of iron loss delay it, often until after menopause. The gene is autosomal recessive and affects both sexes equally.",
+   "lv": 2
   }
  ]
 }

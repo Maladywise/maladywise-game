@@ -199,6 +199,138 @@
    "e": "Lhermitte’s sign comes from damaged nerve coverings in the neck part of the spinal cord, classically in MS.",
    "d": "2026-10-23",
    "src": "Triviosis #6"
+  },
+  {
+   "q": "What is multiple sclerosis?",
+   "a": "Immune attack on myelin",
+   "w": [
+    "Degeneration of the nerve cells",
+    "A virus infecting the brain",
+    "Loss of blood flow to the brain"
+   ],
+   "e": "Inflammatory demyelination in the central nervous system, with axonal loss over time. The peripheral nerves are not involved.",
+   "lv": 1
+  },
+  {
+   "q": "Which pattern is most common at diagnosis?",
+   "a": "Relapsing-remitting",
+   "w": [
+    "Primary progressive",
+    "Secondary progressive",
+    "Benign and non-progressive"
+   ],
+   "e": "Around 85%. Many later transition to secondary progressive, and early effective treatment appears to delay that.",
+   "lv": 2
+  },
+  {
+   "q": "Why is MS more common further from the equator?",
+   "a": "Sunlight and vitamin D differ",
+   "w": [
+    "Colder air damages myelin",
+    "Diet varies by latitude",
+    "Testing is more available"
+   ],
+   "e": "The gradient is striking, and migration before adolescence shifts the risk. Low vitamin D and past EBV infection are the strongest associations.",
+   "lv": 3
+  },
+  {
+   "q": "What does an MRI look for in MS?",
+   "a": "Lesions in typical locations",
+   "w": [
+    "Shrinkage of the whole brain",
+    "Bleeding around the ventricles",
+    "Loss of the blood supply"
+   ],
+   "e": "Periventricular, juxtacortical, infratentorial and spinal cord. Gadolinium enhancement marks an active lesion, which helps establish dissemination in time.",
+   "lv": 2
+  },
+  {
+   "q": "Which symptom is often the first?",
+   "a": "Optic neuritis",
+   "w": [
+    "A seizure",
+    "Sudden deafness",
+    "Severe headache"
+   ],
+   "e": "Painful loss of vision in one eye with reduced colour vision. A quarter of people with MS present this way.",
+   "lv": 2
+  },
+  {
+   "q": "What is the McDonald criteria for?",
+   "a": "Diagnosing MS",
+   "w": [
+    "Grading disability",
+    "Choosing a treatment",
+    "Predicting a relapse"
+   ],
+   "e": "Dissemination in space and time, using MRI and spinal fluid alongside the clinical picture. The 2017 revision allows earlier diagnosis.",
+   "lv": 3
+  },
+  {
+   "q": "How is an acute relapse usually treated?",
+   "a": "High-dose steroids",
+   "w": [
+    "A change of disease-modifying drug",
+    "Plasma exchange first",
+    "Antibiotics and rest"
+   ],
+   "e": "They shorten the relapse without changing the eventual outcome. Infection should be excluded first, since a pseudo-relapse looks identical.",
+   "lv": 2
+  },
+  {
+   "q": "What does fatigue in MS respond to?",
+   "a": "Pacing, exercise and sleep review",
+   "w": [
+    "Medication on its own",
+    "Complete and prolonged rest",
+    "Caffeine and nothing else"
+   ],
+   "e": "It is the most disabling symptom for many and the least visible. Depression, anaemia, thyroid disease and poor sleep all worsen it and are treatable.",
+   "lv": 2
+  },
+  {
+   "q": "Why does bladder dysfunction matter in MS?",
+   "a": "Retention risks kidney damage",
+   "w": [
+    "It always resolves alone",
+    "It has no treatment",
+    "It only causes embarrassment"
+   ],
+   "e": "A post-void residual is a simple, useful measurement. Anticholinergics for urgency and catheterisation for retention are different treatments for opposite problems.",
+   "lv": 3
+  },
+  {
+   "q": "What is a clinically isolated syndrome?",
+   "a": "A first episode, not yet MS",
+   "w": [
+    "A relapse with no new lesions",
+    "MS confined to the spinal cord",
+    "Progressive MS from the start"
+   ],
+   "e": "A single demyelinating event. With typical lesions on MRI, the chance of going on to MS is high, and treatment is often started then.",
+   "lv": 3
+  },
+  {
+   "q": "Which treatments are considered higher efficacy?",
+   "a": "Natalizumab and ocrelizumab",
+   "w": [
+    "Interferon beta",
+    "Glatiramer acetate",
+    "Teriflunomide"
+   ],
+   "e": "Monoclonals reduce relapses considerably more, at the cost of infection and, for natalizumab in JC virus-positive patients, PML risk.",
+   "lv": 4
+  },
+  {
+   "q": "Why does exercise matter in MS?",
+   "a": "It improves strength and mood",
+   "w": [
+    "It prevents new lesions",
+    "It replaces physiotherapy",
+    "It should be avoided in MS"
+   ],
+   "e": "Once thought harmful because of heat sensitivity. It improves strength, balance, fatigue and mood, and overheating is managed rather than avoided.",
+   "lv": 2
   }
  ]
 }
