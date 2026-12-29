@@ -598,7 +598,16 @@
     if (!fb || !fb.getBoundingClientRect) return;
     var bar = document.querySelector("header.bar");
     var pad = (bar && bar.getBoundingClientRect ? bar.getBoundingClientRect().height : 0) + 10;
-    var y = fb.getBoundingClientRect().top + (window.pageYOffset || window.scrollY || 0) - pad;
+    // 29 Dec 2026 (owner): this scrolled on every answer, including when the explanation and the
+    // Next button were both already on screen, so answering a short question jumped the page for
+    // nothing. Scroll only when something is actually out of reach: the explanation hidden under
+    // the header, or the Next button past the bottom. Same fault as Linkase and Triviosis.
+    var vh = window.innerHeight || 0;
+    var r = fb.getBoundingClientRect();
+    var nx = app.querySelector('[data-act="hnext"]');
+    var below = nx && nx.getBoundingClientRect ? nx.getBoundingClientRect().bottom : r.bottom;
+    if (r.top >= pad && below <= vh) return;
+    var y = r.top + (window.pageYOffset || window.scrollY || 0) - pad;
     if (y < 0) y = 0;
     try { window.scrollTo({ top: y, behavior: "smooth" }); }
     catch (e) { window.scrollTo(0, y); }
