@@ -36,24 +36,24 @@
   },
   {
    "q": "What is the first approach to agitation or distress in dementia?",
-   "a": "Look for an unmet need or physical cause",
+   "a": "Look for an unmet need",
    "w": [
-    "Start an antipsychotic",
-    "Start a benzodiazepine",
-    "Restrict visitors"
+    "Starting a regular antipsychotic",
+    "Starting a benzodiazepine",
+    "Restricting their visitors"
    ],
-   "e": "Pain, constipation, infection, fear and boredom account for most of it. Medication is a late step, not a first one.",
+   "e": "Pain, constipation, infection, thirst, fear and boredom account for most of it. Antipsychotics raise stroke and death risk and come last, not first.",
    "lv": 3
   },
   {
    "q": "Which reversible cause of cognitive decline classically presents with gait disturbance, urinary incontinence and confusion?",
    "a": "Normal pressure hydrocephalus",
    "w": [
-    "Hypothyroidism",
-    "B12 deficiency",
-    "Depression"
+    "An underactive thyroid",
+    "A deficiency of B12",
+    "An underlying depression"
    ],
-   "e": "Remembered as wet, wobbly and wacky. Shunting can help selected patients, which is why it is worth not missing.",
+   "e": "Wet, wacky and wobbly. A high-volume lumbar puncture predicts who will respond to shunting, and the gait improves first.",
    "lv": 4
   },
   {
@@ -80,13 +80,13 @@
   },
   {
    "q": "Why is driving discussed early after a dementia diagnosis?",
-   "a": "Judgement and reaction time decline before the person notices",
+   "a": "It declines before it is noticed",
    "w": [
-    "Insurance requires it",
-    "Medication prevents driving",
-    "It is illegal to drive after any diagnosis"
+    "Because the insurer requires it",
+    "The medication prevents driving",
+    "Driving is illegal after diagnosis"
    ],
-   "e": "Diagnosis alone does not end driving, but it does trigger assessment and regular review.",
+   "e": "Insight goes early, so self-assessment is unreliable. Raising it while the person can still take part in the decision is kinder than a crisis later.",
    "lv": 2
   },
   {
@@ -104,11 +104,11 @@
    "q": "Which reversible cause classically presents with gait disturbance, incontinence and confusion?",
    "a": "Normal pressure hydrocephalus",
    "w": [
-    "Hypothyroidism",
-    "B12 deficiency",
-    "Depression"
+    "An underactive thyroid",
+    "A deficiency of B12",
+    "An underlying depression"
    ],
-   "e": "Wet, wobbly and wacky. Shunting helps selected patients, which is why it is worth not missing.",
+   "e": "The magnetic, shuffling gait is the most characteristic feature and the one most likely to improve after shunting.",
    "lv": 4
   },
   {
@@ -135,13 +135,13 @@
   },
   {
    "q": "Why are antipsychotics particularly dangerous in Lewy body dementia?",
-   "a": "Severe sensitivity reactions can occur",
+   "a": "Severe sensitivity reactions",
    "w": [
-    "They cause weight gain",
-    "They worsen hearing",
-    "They are ineffective"
+    "They cause marked weight gain",
+    "They worsen the hearing",
+    "They simply do not work"
    ],
-   "e": "Neuroleptic sensitivity can cause marked rigidity and deterioration, so antipsychotics are avoided wherever possible.",
+   "e": "Neuroleptic sensitivity affects up to half, with rigidity, confusion and occasionally death. It is a reason to establish the diagnosis before prescribing.",
    "lv": 3
   },
   {
@@ -179,13 +179,13 @@
   },
   {
    "q": "What characterises behavioural variant frontotemporal dementia early on?",
-   "a": "Personality and behaviour change with relatively preserved memory",
+   "a": "Behaviour change, memory intact",
    "w": [
-    "Early memory loss",
-    "Visual hallucinations",
-    "Stepwise decline"
+    "An early loss of the memory",
+    "Visual hallucinations early on",
+    "A stepwise pattern of decline"
    ],
-   "e": "It often presents in people in their 50s and is frequently mistaken for a psychiatric illness for years.",
+   "e": "Disinhibition, apathy and loss of empathy in a younger person, often misread as a midlife crisis or depression for years before diagnosis.",
    "lv": 3
   },
   {
@@ -201,24 +201,24 @@
   },
   {
    "q": "What is the first-line approach to agitation in dementia?",
-   "a": "Identify and treat the underlying cause",
+   "a": "Find and treat the cause",
    "w": [
-    "Start an antipsychotic",
-    "Start a benzodiazepine",
-    "Increase the cholinesterase inhibitor"
+    "Starting an antipsychotic",
+    "Starting a benzodiazepine",
+    "Increasing the cholinesterase inhibitor"
    ],
-   "e": "Pain, constipation, infection, retention and environment account for most agitation. Medication comes last and briefly.",
+   "e": "Check for pain, infection, constipation and retention first. Distress is communication, not a symptom to sedate.",
    "lv": 2
   },
   {
    "q": "Why is driving raised early after a dementia diagnosis?",
-   "a": "Capacity to drive safely will decline, and planning works better than crisis",
+   "a": "Planning beats a crisis",
    "w": [
     "It is a legal formality only",
-    "Insurance requires it immediately",
-    "Driving worsens dementia"
+    "The insurer requires it at once",
+    "Because driving worsens dementia"
    ],
-   "e": "Early discussion allows a planned transition rather than a sudden loss after an incident.",
+   "e": "An early conversation lets the person arrange alternatives and keep some control. Leaving it until a crash or a licence revocation does the opposite.",
    "lv": 2
   },
   {
