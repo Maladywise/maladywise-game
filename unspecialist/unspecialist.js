@@ -820,12 +820,12 @@
   var BILL_VIEWS = /^#?(desk|cheat|curriculum)?$/;
   function loadBilling() {
     if (loadBilling.p) return loadBilling.p;
-    return (loadBilling.p = getJSON(DATA + "billing.json?v=3").then(function (b) {
+    return (loadBilling.p = getJSON(DATA + "billing.json?v=4").then(function (b) {
       if (b && Array.isArray(b.scenarios)) { D.billing = b; if (BILL_VIEWS.test(location.hash.split("/")[0])) render(); }
     }).catch(function () {}));
   }
   if (/^#(desk|cheat)/.test(location.hash)) loadBilling();
-  Promise.all([getJSON(DATA + "huddle.json?v=7"), getJSON(DATA + "cases.json?v=12"), getJSON(DATA + "results.json?v=4")]).then(function (r) {
+  Promise.all([getJSON(DATA + "huddle.json?v=8"), getJSON(DATA + "cases.json?v=13"), getJSON(DATA + "results.json?v=4")]).then(function (r) {
     D.huddle = r[0]; D.cases = r[1]; D.results = r[2];
     render();
     setTimeout(loadBilling, 1200);

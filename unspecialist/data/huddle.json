@@ -35,7 +35,7 @@
   "q": "An abnormal result was filed without action and a patient's diagnosis was delayed. How do you open the conversation?",
   "options": [
    "Avoid saying sorry, as it admits liability",
-   "Say sorry, explain the known facts and next steps",
+   "Say sorry, explain facts and next steps",
    "Explain it was a reception system problem",
    "Wait until the practice review is finished"
   ],
@@ -185,7 +185,7 @@
   "q": "New methotrexate script for rheumatoid arthritis. Which instruction prevents a classic, sometimes fatal, error?",
   "options": [
    "Take one tablet daily, with food",
-   "Take it once a week, on the same named day",
+   "Once a week, on the same named day",
    "Take it only on days the joints flare",
    "Take it twice daily, morning and night"
   ],
@@ -259,10 +259,10 @@
   "room": "kids",
   "q": "Under the National Immunisation Program, measles-containing vaccines are given at...",
   "options": [
-   "6 months and 12 months",
-   "12 months (MMR) and 18 months (MMRV)",
-   "18 months and 4 years",
-   "4 years only, before school"
+   "6 months and then 12 months",
+   "12 months (MMR), 18 months (MMRV)",
+   "18 months and then 4 years",
+   "4 years only, just before school"
   ],
   "answer": 1,
   "why": "Dose 1 is MMR at 12 months; dose 2 is MMRV at 18 months. MMRV isn't recommended as the first dose for children under 4.",
@@ -305,7 +305,7 @@
   "q": "A 45-year-old gardener has a deep puncture wound full of soil. Last tetanus vaccine was 7 years ago. Booster?",
   "options": [
    "No: a booster lasts 10 years",
-   "Yes: tetanus-prone wound, last dose over 5 years",
+   "Yes: tetanus-prone, over 5 years",
    "Only if the wound becomes infected",
    "Tetanus immunoglobulin only, no vaccine"
   ],
@@ -350,7 +350,7 @@
   "q": "Rolled ankle. Under the Ottawa ankle rules, which finding means you need an X-ray?",
   "options": [
    "Swelling and bruising over the outside of the ankle",
-   "Bony tenderness at the tip or back edge of a malleolus",
+   "Bony tenderness at the malleolus tip",
    "Bruising that spreads down towards the toes overnight",
    "Pain when you turn the foot inwards against resistance"
   ],
@@ -636,9 +636,9 @@
   "q": "Best way to check a patient understood your plan?",
   "options": [
    "Ask \"Do you understand?\"",
-   "Give a printed handout only",
+   "Give them a printed handout only",
    "Repeat it slowly and clearly",
-   "Ask them to explain it back (teach-back)"
+   "Ask them to explain it back"
   ],
   "answer": 3,
   "why": "\"Do you understand?\" almost always gets a yes. Teach-back reveals the gaps, and it's quick.",
@@ -726,7 +726,7 @@
   "q": "A deaf patient who uses Auslan books a consult about new chest pain. Best set-up?",
   "options": [
    "Write notes back and forth",
-   "Book an Auslan interpreter (in person or video)",
+   "Book an Auslan interpreter",
    "Ask her daughter to interpret",
    "Speak slowly so she can lip-read"
   ],
@@ -788,7 +788,7 @@
    "Use their legal name to avoid confusion",
    "Ask what they were \"born as\" first",
    "Skip the sexual history to avoid offence",
-   "Use and record the name and pronouns they give"
+   "Use and record the name they give"
   ],
   "answer": 3,
   "why": "Using affirmed names and pronouns builds trust. Ask about anatomy only when it's clinically relevant (e.g. screening), and explain why.",
@@ -845,10 +845,10 @@
   "cu": "Professionalism",
   "q": "CPD for GPs in Australia each year needs about...",
   "options": [
-   "10 hours of any education",
+   "10 hours of any education at all",
    "100 hours, all as lectures",
    "None once you're a Fellow",
-   "50 hours across education, review and outcomes"
+   "50 hours across the three types"
   ],
   "answer": 3,
   "why": "The Medical Board's CPD standard is 50 hours a year, with at least 25 hours on reviewing performance and measuring outcomes, plus a professional development plan.",
@@ -890,10 +890,10 @@
   "cu": "Practice and business",
   "q": "Better Access mental health: how many individual psychology sessions a year under a GP mental health treatment plan?",
   "options": [
-   "6",
+   "Up to 6",
    "Up to 10",
-   "20",
-   "Unlimited"
+   "Up to 20",
+   "No limit at all"
   ],
   "answer": 1,
   "why": "Up to 10 individual sessions a calendar year (with a review after the first 6). The temporary extra 10 sessions ended in 2022.",
@@ -923,7 +923,7 @@
    "Only a specialist who treated the patient in hospital",
    "The funeral director, after viewing the body",
    "Only a doctor working at the nearest public hospital",
-   "A doctor who knew them and is sure of the cause"
+   "A doctor who knew them and the cause"
   ],
   "answer": 3,
   "why": "If you can state the cause and the death isn't reportable (e.g. unexpected, violent, unnatural, unknown cause), you can certify. Otherwise report to the coroner.",
@@ -997,7 +997,7 @@
   "options": [
    "Write it: they seem genuinely honest",
    "Refuse to see them about it",
-   "Certify only what you can verify, and say so",
+   "Certify only what you can verify",
    "Write it, but charge a private fee"
   ],
   "answer": 2,
@@ -1071,7 +1071,7 @@
   "q": "An Aboriginal patient has a Close the Gap PBS annotation. What does it do?",
   "options": [
    "Free GP visits at any practice",
-   "Lower or no PBS co-payment on eligible medicines",
+   "Lower or no PBS co-payment",
    "Free visits to any specialist",
    "Free access to private hospitals"
   ],
@@ -1117,7 +1117,7 @@
   "options": [
    "Wash the bite, then apply a tourniquet",
    "Ice the bite, elevate the leg and rest",
-   "Pressure bandage over the whole limb, splint, keep still",
+   "Pressure bandage, splint, keep still",
    "Cut over the bite and suck out the venom"
   ],
   "answer": 2,
@@ -1160,7 +1160,7 @@
   "cu": "Occupational and environmental",
   "q": "Bitten or scratched by a bat in Australia. Next step?",
   "options": [
-   "Wash for 15 minutes; urgent post-exposure vaccine",
+   "Wash 15 minutes; urgent vaccine",
    "Nothing, if the bat looked healthy",
    "Oral antibiotics only",
    "A tetanus booster only"
@@ -1760,9 +1760,9 @@
   "cu": "Child and youth",
   "q": "A 10-month-old with bronchiolitis, feeding well, sats normal. Which treatment helps?",
   "options": [
-   "Salbutamol puffer",
-   "Oral steroids",
-   "Oral antibiotics",
+   "A salbutamol puffer",
+   "A course of oral steroids",
+   "A course of oral antibiotics",
    "Supportive care and feeds"
   ],
   "answer": 3,
@@ -1880,7 +1880,7 @@
   "cu": "Child and youth",
   "q": "A 2-year-old swallowed a button battery 1 hour ago and seems fine. Action?",
   "options": [
-   "Go to ED now; call Poisons on 13 11 26",
+   "ED now; call Poisons on 13 11 26",
    "Watch at home and check the nappies",
    "Give milk and wait for it to pass",
    "Make them vomit, then watch at home"
@@ -1985,10 +1985,10 @@
   "cu": "Sexual and reproductive health",
   "q": "Uncomplicated chlamydia in a 22-year-old. First-line treatment in Australian guidelines?",
   "options": [
-   "Azithromycin 1 g, single dose",
-   "Amoxicillin 500 mg for 7 days",
-   "Ciprofloxacin 500 mg for 3 days",
-   "Doxycycline 100 mg twice daily for 7 days"
+   "Azithromycin 1 g as a single dose",
+   "Amoxicillin 500 mg three times daily",
+   "Ciprofloxacin 500 mg twice for 3 days",
+   "Doxycycline 100 mg twice daily, 7 days"
   ],
   "answer": 3,
   "why": "Doxycycline is now preferred (more effective, especially for rectal infection). Do contact tracing and retest at 3 months.",
@@ -2046,7 +2046,7 @@
   "q": "A woman at 34 weeks has headache, visual disturbance and BP 160/105. Action?",
   "options": [
    "Paracetamol and review tomorrow",
-   "Severe pre-eclampsia: urgent hospital transfer",
+   "Severe pre-eclampsia: transfer now",
    "Advise rest and fluids at home",
    "Recheck BP at next week's visit"
   ],
@@ -2255,10 +2255,10 @@
   "cu": "Mental health",
   "q": "Generalised anxiety disorder, first-line management?",
   "options": [
-   "Long-term benzodiazepines at night",
-   "CBT, plus an SSRI or SNRI if needed",
-   "Low-dose antipsychotics, as needed",
-   "Propranolol alone, before stressful events"
+   "Long-term benzodiazepines taken at night",
+   "CBT, plus an SSRI if needed",
+   "Low-dose antipsychotics used as needed",
+   "Propranolol alone, taken before stressful events"
   ],
   "answer": 1,
   "why": "CBT and SSRIs/SNRIs are first line. Benzodiazepines cause dependence.",
@@ -2300,10 +2300,10 @@
   "cu": "Mental health",
   "q": "Adult ADHD: what should be checked before starting a stimulant?",
   "options": [
-   "BP, heart rate, cardiac and substance history",
-   "Nothing beyond the diagnosis",
-   "A urine drug screen only",
-   "Weight and height only"
+   "BP, pulse, cardiac and drug history",
+   "Nothing beyond the diagnosis itself",
+   "A urine drug screen on its own",
+   "Weight and height measurements only"
   ],
   "answer": 0,
   "why": "Stimulants raise heart rate and BP. Ask about palpitations, syncope and family history of sudden death. Check your state's prescribing rules.",
@@ -2405,7 +2405,7 @@
   "cu": "Endocrine",
   "q": "Diabetes screening for a 45-year-old non-Indigenous adult starts with...",
   "options": [
-   "HbA1c for everyone, yearly",
+   "HbA1c for everyone, every single year",
    "Fasting glucose every month",
    "Nothing until symptoms appear",
    "AUSDRISK every 3 years from 40"
@@ -2495,10 +2495,10 @@
   "cu": "Gastro and liver",
   "q": "Fatty liver on ultrasound with mild ALT rise. Best first step for fibrosis risk?",
   "options": [
-   "Liver biopsy",
-   "Repeat ultrasound every month",
-   "Nothing: it's very common",
-   "FIB-4 score, then elastography if needed"
+   "An immediate liver biopsy",
+   "Repeat ultrasound every single month",
+   "Nothing: the finding is very common",
+   "FIB-4, then elastography if needed"
   ],
   "answer": 3,
   "why": "FIB-4 is a simple first triage. MASLD is the new name for metabolic fatty liver disease.",
@@ -2675,7 +2675,7 @@
   "cu": "Oncology",
   "q": "Australian lung cancer screening program (from July 2025). Who's eligible?",
   "options": [
-   "50 to 70, 30+ pack-years, smoked in last 10 years",
+   "50 to 70, 30+ pack-years",
    "Everyone over 40 who has ever smoked",
    "Only current smokers over 65",
    "Anyone with a cough lasting over 3 weeks"
@@ -2720,7 +2720,7 @@
   "cu": "Cardiovascular",
   "q": "Familial hypercholesterolaemia: when should you suspect it?",
   "options": [
-   "Very high LDL, early heart disease, xanthomata",
+   "High LDL, early disease, xanthomata",
    "LDL over 2 on a routine test",
    "Low HDL on its own",
    "High triglycerides on their own"
@@ -2750,8 +2750,8 @@
   "cu": "Aboriginal and Torres Strait Islander health",
   "q": "What does culturally safe care mean?",
   "options": [
-   "Care that the patient defines as safe",
-   "Treating everyone exactly the same",
+   "Care the patient defines as safe",
+   "Treating every single patient exactly the same",
    "Hiring an Aboriginal staff member",
    "A one-off training course"
   ],
@@ -3005,9 +3005,9 @@
   "q": "A 27-year-old woman gets palpitations and dizziness on standing. Her notes say ‘anxiety’. Simple test to do today?",
   "options": [
    "Repeat the anxiety questionnaire",
-   "Lying, then standing, heart rate and BP",
+   "Lying and standing pulse and BP",
    "Holter monitor in 6 months",
-   "Nothing: anxiety is already diagnosed"
+   "Nothing: the anxiety is already diagnosed"
   ],
   "answer": 1,
   "why": "A sustained rise of 30 beats a minute or more within 10 minutes of standing (40 or more under 20), without a big blood pressure drop, with symptoms, suggests POTS. It needs no equipment beyond a cuff and a clock.",
@@ -3126,7 +3126,7 @@
   "options": [
    "Whenever the scans are normal",
    "When the patient seems stressed",
-   "With positive exam signs, after a proper work-up",
+   "On positive signs, after work-up",
    "When symptoms don't fit a textbook"
   ],
   "answer": 2,
@@ -3710,7 +3710,7 @@
   "q": "Why is thiamine given before glucose in someone with heavy alcohol use?",
   "options": [
    "Glucose destroys thiamine in the stomach",
-   "A glucose load can precipitate Wernicke's encephalopathy in a thiamine-deficient patient",
+   "Glucose can precipitate Wernicke's",
    "It improves the taste",
    "Glucose blocks thiamine absorption from the gut"
   ],
@@ -3770,7 +3770,7 @@
   "q": "Why should a hypotensive anaphylaxis patient be kept lying flat?",
   "options": [
    "It improves drug absorption",
-   "Standing or sitting up has been associated with sudden deaths",
+   "Sitting up has caused sudden deaths",
    "It reduces the rash",
    "It makes the airway easier to see"
   ],
@@ -3861,7 +3861,7 @@
   "options": [
    "Continue, since the daughter knows the history",
    "Use a phone translation app instead",
-   "Arrange a credentialed interpreter and ask the child to step out",
+   "Credentialed interpreter; child steps out",
    "Rebook when an adult relative can attend"
   ],
   "answer": 2,
@@ -3890,7 +3890,7 @@
   "q": "A 54-year-old has four months of chest tightness walking uphill, relieved by rest, now occurring on the flat. Her resting ECG is normal. What does that tell you?",
   "options": [
    "Angina is excluded",
-   "A normal resting ECG does not exclude angina",
+   "It does not exclude angina",
    "It confirms an anxiety cause",
    "It means the pain is musculoskeletal"
   ],
@@ -3905,7 +3905,7 @@
   "q": "Previous notes label a patient's chest pain as 'anxiety'. What is the risk when you read that before seeing her?",
   "options": [
    "None, prior clinicians had more information",
-   "Anchoring on an untested label carried through the notes",
+   "Anchoring on an untested label",
    "It saves consultation time",
    "It improves diagnostic accuracy"
   ],
@@ -3936,7 +3936,7 @@
   "options": [
    "Any child with a red drum",
    "A well 3-year-old with one sore ear",
-   "A systemically unwell child, under 6 months, or bilateral under 2",
+   "Unwell, under 6 months, or bilateral",
    "Any child whose parent requests them"
   ],
   "answer": 2,
@@ -3950,7 +3950,7 @@
   "q": "Which is the safest record of a clinical phone call that redirects a patient to hospital?",
   "options": [
    "A note that the patient called",
-   "Time of call, the problem, the advice given and that it was understood",
+   "Time, problem, advice, and understanding",
    "A reminder to follow up next week",
    "Nothing, as it was not a consultation"
   ],
@@ -3965,10 +3965,10 @@
   "cu": "Cardiovascular",
   "q": "The 2025 Australian ACS guideline adopted which new term?",
   "options": [
-   "Acute coronary occlusion myocardial infarction (ACOMI)",
-   "Occlusive cardiac event",
-   "Major adverse coronary occlusion",
-   "Type 3 myocardial infarction"
+   "Acute coronary occlusion MI (ACOMI)",
+   "Occlusive cardiac event syndrome",
+   "Major adverse coronary occlusion event",
+   "Type 3 myocardial infarction pattern"
   ],
   "answer": 0,
   "why": "ACOMI covers acute coronary occlusion whether or not the ECG shows ST elevation. STEMI remains in use as one pattern within it.",
@@ -3980,7 +3980,7 @@
   "cu": "Cardiovascular",
   "q": "Why did the Australian guideline move beyond the STEMI and NSTEMI split?",
   "options": [
-   "ST elevation criteria miss many people with a genuinely occluded artery",
+   "ST elevation criteria miss occlusions",
    "Troponin assays became unreliable",
    "STEMI was too difficult to pronounce",
    "Angioplasty is no longer first-line"

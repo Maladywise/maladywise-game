@@ -2996,7 +2996,7 @@
    "type": "single",
    "options": [
     "A vaccine item plus a 23",
-    "An attendance item (23); the vaccine itself isn't billable to Medicare",
+    "An attendance item (23) only",
     "Nothing: vaccines are never Medicare services",
     "The vaccine's cost to Medicare"
    ],
@@ -3019,10 +3019,10 @@
    "q": "Which item?",
    "type": "single",
    "options": [
-    "93644",
-    "The relevant time-tiered attendance item",
-    "10660",
-    "No item at all"
+    "93644, the telehealth item",
+    "The time-tiered attendance item",
+    "10660, the practice nurse item",
+    "No item at all here"
    ],
    "answer": 1,
    "why": "The COVID-19 vaccine suitability items (including 93644 to 93656, 10660 and 10661) ceased on 1 July 2025. Use the relevant attendance item. Incentives apply if bulk billed.",
@@ -3124,8 +3124,8 @@
    "type": "single",
    "options": [
     "One item covering 20 minutes",
-    "Two separate attendances, each at the level its own time supports",
-    "One attendance plus a pathology item",
+    "Two attendances, each at its own level",
+    "One attendance plus a pathology item too",
     "The second visit cannot be billed"
    ],
    "answer": 1,
@@ -3208,7 +3208,7 @@
    "type": "single",
    "options": [
     "Never claim both",
-    "Claim both only if the consultation was for a problem separate from the procedure",
+    "Both, only if the problem was separate",
     "Always claim both",
     "Claim both only if the patient is bulk billed"
    ],
@@ -3236,7 +3236,7 @@
    "type": "single",
    "options": [
     "Bill a standard consultation",
-    "Routine aftercare is included in the original procedure item",
+    "Nothing: aftercare is included",
     "Bill a nurse item only",
     "Bill a consultation at half the usual level"
    ],
@@ -3264,8 +3264,8 @@
    "type": "single",
    "options": [
     "No, all aftercare is included",
-    "Yes, management of a complication is beyond routine aftercare",
-    "Only if the patient is referred",
+    "Yes: a complication is beyond aftercare",
+    "Only if the patient has been referred on",
     "Only after 10 days"
    ],
    "answer": 1,
@@ -3292,7 +3292,7 @@
    "type": "single",
    "options": [
     "Whether they have a Medicare card",
-    "Whether an existing clinical relationship requirement applies to the item",
+    "Whether the relationship rule applies",
     "Whether they can pay the gap",
     "Whether video is available"
    ],
@@ -3320,7 +3320,7 @@
    "type": "single",
    "options": [
     "The video item, since that is how it started",
-    "The item matching the modality actually used for the substance of the consultation",
+    "The item for the modality actually used",
     "Both items",
     "Nothing can be claimed"
    ],
@@ -3348,7 +3348,7 @@
    "type": "single",
    "options": [
     "Medicare covers it as usual",
-    "Medicare benefits are not payable for services to a person outside Australia",
+    "No benefit: she is outside Australia",
     "It can be claimed at a reduced rate",
     "It depends on the country"
    ],
@@ -3404,7 +3404,7 @@
    "type": "single",
    "options": [
     "None, the template is the record",
-    "The assessment must actually be performed and the record show it, not just a form completed",
+    "It must actually be performed",
     "Templates are not permitted",
     "It must take at least 45 minutes"
    ],
@@ -3432,8 +3432,8 @@
    "type": "single",
    "options": [
     "Nothing, the anniversary is enough",
-    "The review must actually be conducted, with the plan reassessed and the record updated",
-    "The practice nurse signing the plan",
+    "A review actually conducted and recorded",
+    "The practice nurse signing off the plan",
     "A specialist letter"
    ],
    "answer": 1,
@@ -3460,8 +3460,8 @@
    "type": "single",
    "options": [
     "Their Medicare number only",
-    "That they agreed to the plan and to the services arranged",
-    "That they paid a gap",
+    "That they agreed to the plan",
+    "That they paid a gap on the day",
     "Their next of kin"
    ],
    "answer": 1,
@@ -3488,9 +3488,9 @@
    "type": "single",
    "options": [
     "To sign the document",
-    "To personally perform the components the item requires of them, not merely sign off",
+    "To personally do what the item requires",
     "To be in the building",
-    "To review it within 30 days"
+    "To review and sign it within 30 days"
    ],
    "answer": 1,
    "why": "Practice staff can assist, but the item specifies what the practitioner must personally do. Signing a document prepared entirely by someone else does not meet it.",
@@ -3516,7 +3516,7 @@
    "type": "single",
    "options": [
     "Complete the plan quickly within the 15 minutes",
-    "Do what is needed today, and book adequate time to prepare the plan properly",
+    "Do today's need; book time for the plan",
     "Have the nurse complete it",
     "Refer without a plan"
    ],
@@ -3544,7 +3544,7 @@
    "type": "single",
    "options": [
     "A new referral letter only",
-    "A clinical review of progress and need, documented, before further sessions are supported",
+    "A documented review of progress",
     "The psychologist's report alone",
     "Nothing, sessions are automatic"
    ],
@@ -3572,7 +3572,7 @@
    "type": "single",
    "options": [
     "A signed form only",
-    "A determining clinical service: the practitioner must determine the tests are needed for that patient's management",
+    "A determining clinical service",
     "The patient's verbal request",
     "Nothing, repeat forms are permitted"
    ],
@@ -3600,7 +3600,7 @@
    "type": "single",
    "options": [
     "The patient's consent",
-    "The trace, and a recorded interpretation by the practitioner",
+    "A recorded interpretation",
     "The nurse's initials only",
     "A cardiologist's report"
    ],
@@ -3627,8 +3627,8 @@
    "q": "What applies?",
    "type": "single",
    "options": [
-    "The item can be claimed in full",
-    "The item's requirements, including interpretation and recording, must be met",
+    "The item can be claimed in full anyway",
+    "All the item's requirements must be met",
     "Only a nurse item applies",
     "Nothing can be claimed"
    ],
@@ -3656,7 +3656,7 @@
    "type": "single",
    "options": [
     "Yes, it is after 7pm",
-    "No, the practice's own routine opening hours are the relevant question for some items",
+    "No: the practice's own hours decide",
     "Yes, if the patient says it was urgent",
     "Only if the doctor was called in"
    ],
@@ -3684,7 +3684,7 @@
    "type": "single",
    "options": [
     "Yes, it is after hours",
-    "No, urgency items require the patient's condition to have required urgent attention",
+    "No: the condition must be urgent",
     "Yes, if the doctor agrees it was inconvenient",
     "Only on weekends"
    ],
@@ -3712,7 +3712,7 @@
    "type": "single",
    "options": [
     "Bill a standard consultation in your name",
-    "Bill only what the nurse-delivered service supports under its own requirements",
+    "Only what the nurse item supports",
     "Bill nothing",
     "Bill a consultation at Level A"
    ],
@@ -3740,7 +3740,7 @@
    "type": "single",
    "options": [
     "Only the vaccination service",
-    "An attendance for the new problem may be claimed alongside, with the record showing it",
+    "An attendance for the new problem",
     "Nothing extra can be claimed",
     "Rebook them for a separate visit"
    ],
@@ -3768,7 +3768,7 @@
    "type": "single",
    "options": [
     "It is allowed if disclosed",
-    "Bulk billing means the benefit is accepted as full payment for that service",
+    "The benefit is payment in full",
     "It is allowed if under $20",
     "It is allowed for after-hours only"
    ],
@@ -3796,7 +3796,7 @@
    "type": "single",
    "options": [
     "Nothing, the fee is displayed in reception",
-    "Informed financial consent before the service, so the patient knows the expected cost",
+    "Informed financial consent beforehand",
     "A signed contract",
     "A quote from the practice manager"
    ],
@@ -3824,7 +3824,7 @@
    "type": "single",
    "options": [
     "It is permitted if clinically indicated",
-    "Medicare benefits are generally not payable for services to immediate family or practice associates",
+    "Not payable for immediate family",
     "It is permitted if bulk billed",
     "It is permitted once a year"
    ],
@@ -3852,7 +3852,7 @@
    "type": "single",
    "options": [
     "Software timestamps are not evidence",
-    "The record contradicts the claim and would need a credible explanation",
+    "The record contradicts the claim",
     "Nothing, timestamps are unreliable",
     "The second patient should have been rebooked"
    ],
@@ -3880,7 +3880,7 @@
    "type": "single",
    "options": [
     "This is routine and fine",
-    "Records may be corrected transparently, but adding detail to support a higher claim after the fact is a serious problem",
+    "Correction yes; back-filling no",
     "Amendments are never permitted",
     "It is fine if the patient agrees"
    ],
@@ -3908,7 +3908,7 @@
    "type": "single",
    "options": [
     "None, templates save time",
-    "Copied notes do not evidence that the service claimed was individually provided",
+    "Copied notes evidence nothing",
     "It breaches copyright",
     "It is only a problem for specialists"
    ],
@@ -3935,8 +3935,8 @@
    "q": "What may be passed on to the patient?",
    "type": "single",
    "options": [
-    "The interpreter's hourly cost",
-    "Nothing for TIS National's free interpreting service in eligible circumstances",
+    "The interpreter's hourly cost to you",
+    "Nothing: TIS National is free",
     "Half the cost",
     "A booking fee"
    ],
@@ -3964,7 +3964,7 @@
    "type": "single",
    "options": [
     "No, only direct speech counts",
-    "Yes, the extra time genuinely needed to communicate counts",
+    "Yes: the extra time genuinely needed",
     "Only half of it counts",
     "Only if the interpreter is in the room"
    ],
@@ -3992,7 +3992,7 @@
    "type": "single",
    "options": [
     "Only one procedure may be claimed",
-    "Each lesion may be claimable on its own merits, subject to the items' own multiple-procedure rules",
+    "Each lesion on its own merits",
     "Claim one and double the fee",
     "Claim a long consultation instead"
    ],
@@ -4019,10 +4019,10 @@
    "q": "What must the record contain?",
    "type": "single",
    "options": [
-    "The patient's consent only",
-    "The lesion type, measured size, site, and the histology result when available",
-    "A photograph",
-    "The suture material used"
+    "The patient's written consent only",
+    "Type, measured size, site, histology",
+    "A clinical photograph of it",
+    "The suture material that was used"
    ],
    "answer": 1,
    "why": "The item is defined by those features, so the record must contain them. Measuring at the time is the only reliable way.",
@@ -4048,7 +4048,7 @@
    "type": "single",
    "options": [
     "Only the excision may be claimed",
-    "Both services may be claimable, each on its own date and merits",
+    "Both, each on its own merits",
     "Only the biopsy may be claimed",
     "They must be billed as one service"
    ],
@@ -4076,7 +4076,7 @@
    "type": "single",
    "options": [
     "One attendance for the trip",
-    "Each resident's attendance is claimed on its own merits, with any applicable arrangements for multiple patients at one visit",
+    "Each resident on their own merits",
     "Attendances cannot be claimed in facilities",
     "Only the first resident can be claimed"
    ],
@@ -4104,7 +4104,7 @@
    "type": "single",
    "options": [
     "Home visit items apply whenever a visit occurs",
-    "The service must meet the item's requirements, which generally concern the patient's clinical need",
+    "The item's requirements must be met",
     "Home visits can never be claimed",
     "Only after hours"
    ],
@@ -4132,7 +4132,7 @@
    "type": "single",
    "options": [
     "Yes, a certificate is a service",
-    "No, there must be a clinically relevant service provided by the practitioner",
+    "No: a relevant service is needed",
     "Yes, at Level A",
     "Yes, if the doctor signs it that day"
    ],
@@ -4159,10 +4159,10 @@
    "q": "What applies?",
    "type": "single",
    "options": [
-    "Claim a long consultation",
-    "Third-party report work is generally not a Medicare service and is billed privately",
+    "Claim a long consultation instead",
+    "Not Medicare: bill it privately",
     "It cannot be charged for at all",
-    "Claim a health assessment"
+    "Claim a health assessment item"
    ],
    "answer": 1,
    "why": "Reports for third parties are not clinically relevant services to the patient in the Medicare sense. They are legitimately charged privately, with the fee agreed beforehand.",
@@ -4188,7 +4188,7 @@
    "type": "single",
    "options": [
     "Backdate it, they were clearly unwell",
-    "Decline to certify a period you did not assess, and state what you can attest to",
+    "Certify only what you assessed",
     "Backdate it with a note saying so",
     "Refer them to another doctor"
    ],
@@ -4384,8 +4384,8 @@
    "q": "Is that permitted?",
    "type": "single",
    "options": [
-    "No, billing must be uniform",
-    "Yes, practices may set their own billing policy, provided each claim is correct and consent is informed",
+    "No, billing must be uniform across all",
+    "Yes, if each claim is correct",
     "Only in rural areas",
     "Only if advertised"
    ],
@@ -4413,7 +4413,7 @@
    "type": "single",
    "options": [
     "It is fine, the nurse is qualified",
-    "Supervision requirements attached to the item must actually be met at the time",
+    "The supervision requirement must be met",
     "It is fine if the doctor is contactable by phone",
     "Nurse items never require supervision"
    ],
@@ -4441,7 +4441,7 @@
    "type": "single",
    "options": [
     "The hospital bills everything",
-    "You bill the attendances you provide, under the items that fit them",
+    "The attendances you actually provide",
     "Antenatal care cannot be bulk billed",
     "Only the first visit can be billed"
    ],
@@ -4468,10 +4468,10 @@
    "q": "What applies?",
    "type": "single",
    "options": [
-    "Only the procedure",
-    "The procedure plus an attendance for the separate problem, documented",
-    "Two procedures",
-    "A long consultation only"
+    "Only the procedure item itself",
+    "The procedure plus an attendance",
+    "Two separate procedure items",
+    "A long consultation on its own"
    ],
    "answer": 1,
    "why": "The hypertension is a distinct problem and the record should show the assessment. The procedure item covers the insertion and its routine aftercare.",
@@ -4497,7 +4497,7 @@
    "type": "single",
    "options": [
     "Only cost",
-    "Items for pathology services carry requirements, including quality standards, that must be met",
+    "Pathology items carry requirements too",
     "There is no concern",
     "It must be sent to a laboratory anyway"
    ],
@@ -4525,7 +4525,7 @@
    "type": "single",
    "options": [
     "The opportunity has passed",
-    "A refugee health assessment remains appropriate where one has not been done; check the item's requirements",
+    "Still appropriate if not yet done",
     "Only a standard consultation can be billed",
     "They must be referred to a refugee health service"
    ],
@@ -4553,7 +4553,7 @@
    "type": "single",
    "options": [
     "Nothing can be claimed without a plan",
-    "An attendance at the level the time and content support",
+    "An attendance at the level supported",
     "A plan must be backdated",
     "Only a standard consultation"
    ],
@@ -4581,7 +4581,7 @@
    "type": "single",
    "options": [
     "Ignore it, peer comparison proves nothing",
-    "Review your own records against the item requirements and get advice",
+    "Review your records and get advice",
     "Immediately stop using the item",
     "Change your notes to match"
    ],
@@ -4637,7 +4637,7 @@
    "type": "single",
    "options": [
     "Quote a figure to be helpful",
-    "Say you will find out and confirm the expected cost before proceeding",
+    "Find out and confirm before proceeding",
     "Tell them Medicare covers it",
     "Refer the question to reception without follow-up"
    ],
@@ -4665,7 +4665,7 @@
    "type": "single",
    "options": [
     "It is standard practice",
-    "The claim must reflect who provided the service and the arrangements that actually applied",
+    "The claim must reflect who provided it",
     "It is fine if the registrar is competent",
     "It is fine if the patient is bulk billed"
    ],
@@ -4693,7 +4693,7 @@
    "type": "single",
    "options": [
     "Claim the item anyway, you offered it",
-    "Claim what the service actually amounted to, and record what was declined",
+    "Claim what actually happened",
     "Claim half the item",
     "Nothing can be claimed"
    ],
