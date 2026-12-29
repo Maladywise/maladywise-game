@@ -1,6 +1,6 @@
 {
  "_about": "Google Trends fetched by GitHub Actions (.github/workflows/trends.yml) each morning ~5:40am Sydney. health = 'Trending now' Health category (past 24h); all = every category; rss = public RSS top list.",
- "fetched": "2026-12-29T15:43:21Z",
+ "fetched": "2026-12-29T15:55:39Z",
  "regions": {
   "AU": {
    "all": [
@@ -63,14 +63,14 @@
      "health": false
     },
     {
-     "term": "australian dollar",
+     "term": "dollar",
      "volume": 5000,
      "pct": 1000,
      "active": true,
-     "started": "2026-12-29T09:20:00Z",
+     "started": "2026-12-29T09:40:00Z",
      "related": [
-      "australian dollar",
-      "dollar"
+      "dollar",
+      "australian dollar"
      ],
      "health": false
     },
@@ -86,6 +86,18 @@
      "health": false
     },
     {
+     "term": "hugh jackman deborra lee furness",
+     "volume": 2000,
+     "pct": 900,
+     "active": true,
+     "started": "2026-12-29T02:20:00Z",
+     "related": [
+      "hugh jackman deborra lee furness",
+      "hugh jackman"
+     ],
+     "health": false
+    },
+    {
      "term": "michael douglas",
      "volume": 2000,
      "pct": 900,
@@ -93,18 +105,6 @@
      "started": "2026-12-29T09:50:00Z",
      "related": [
       "michael douglas"
-     ],
-     "health": false
-    },
-    {
-     "term": "hugh jackman deborra lee furness",
-     "volume": 2000,
-     "pct": 1000,
-     "active": true,
-     "started": "2026-12-29T02:20:00Z",
-     "related": [
-      "hugh jackman deborra lee furness",
-      "hugh jackman"
      ],
      "health": false
     },
@@ -132,6 +132,17 @@
      "related": [
       "star trek actress dies",
       "eve brenner star trek actress"
+     ],
+     "health": false
+    },
+    {
+     "term": "samsung s27 ultra release timeline",
+     "volume": 1000,
+     "pct": 300,
+     "active": true,
+     "started": "2026-12-29T05:30:00Z",
+     "related": [
+      "samsung s27 ultra release timeline"
      ],
      "health": false
     },
@@ -188,6 +199,21 @@
      "health": false
     },
     {
+     "term": "cricket score",
+     "volume": 20000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T23:50:00Z",
+     "related": [
+      "cricket score",
+      "australia national cricket team vs new zealand national cricket team",
+      "third test day four highlights",
+      "cricket australia score",
+      "cricket score aus v nz"
+     ],
+     "health": false
+    },
+    {
      "term": "wow asx cyberattack service resumption",
      "volume": 10000,
      "pct": 1000,
@@ -212,21 +238,6 @@
      "health": false
     },
     {
-     "term": "cricket score",
-     "volume": 20000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T23:50:00Z",
-     "related": [
-      "cricket score",
-      "cricket australia score",
-      "cricket score aus v nz",
-      "cricket scores australia versus new zealand",
-      "test cricket scores today"
-     ],
-     "health": false
-    },
-    {
      "term": "kevin caton",
      "volume": 5000,
      "pct": 1000,
@@ -234,6 +245,17 @@
      "started": "2026-12-29T05:00:00Z",
      "related": [
       "kevin caton"
+     ],
+     "health": false
+    },
+    {
+     "term": "russian",
+     "volume": 500,
+     "pct": 400,
+     "active": true,
+     "started": "2026-12-29T13:30:00Z",
+     "related": [
+      "russian"
      ],
      "health": false
     },
@@ -265,17 +287,6 @@
      "health": false
     },
     {
-     "term": "samsung s27 ultra release timeline",
-     "volume": 1000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T05:30:00Z",
-     "related": [
-      "samsung s27 ultra release timeline"
-     ],
-     "health": false
-    },
-    {
      "term": "keith urban",
      "volume": 5000,
      "pct": 1000,
@@ -295,17 +306,6 @@
      "related": [
       "jim maxwell",
       "abc news australia"
-     ],
-     "health": false
-    },
-    {
-     "term": "philly",
-     "volume": 100,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T15:10:00Z",
-     "related": [
-      "philly"
      ],
      "health": false
     },
@@ -335,14 +335,17 @@
      "health": false
     },
     {
-     "term": "russian",
-     "volume": 1000,
-     "pct": 600,
-     "active": false,
-     "started": "2026-12-29T13:30:00Z",
+     "term": "philly",
+     "volume": 2000,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-29T15:10:00Z",
      "related": [
-      "russian",
-      "putin finland"
+      "philly",
+      "cuban donald trump",
+      "abc news",
+      "us strikes on cuba",
+      "why did america attack cuba"
      ],
      "health": false
     },
@@ -358,30 +361,6 @@
      "health": false
     },
     {
-     "term": "australia national cricket team vs new zealand national cricket team",
-     "volume": 5000,
-     "pct": 600,
-     "active": false,
-     "started": "2026-12-29T03:20:00Z",
-     "related": [
-      "australia national cricket team vs new zealand national cricket team",
-      "jack clayton",
-      "new zealand national cricket team"
-     ],
-     "health": false
-    },
-    {
-     "term": "anne hathaway",
-     "volume": 1000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T06:30:00Z",
-     "related": [
-      "anne hathaway"
-     ],
-     "health": false
-    },
-    {
      "term": "2026",
      "volume": 2000,
      "pct": 1000,
@@ -393,14 +372,13 @@
      "health": false
     },
     {
-     "term": "primetime",
+     "term": "anne hathaway",
      "volume": 1000,
      "pct": 200,
      "active": false,
-     "started": "2026-12-29T08:20:00Z",
+     "started": "2026-12-29T06:30:00Z",
      "related": [
-      "primetime",
-      "primetime movie"
+      "anne hathaway"
      ],
      "health": false
     },
@@ -417,6 +395,18 @@
      "health": false
     },
     {
+     "term": "primetime",
+     "volume": 1000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T08:20:00Z",
+     "related": [
+      "primetime",
+      "primetime movie"
+     ],
+     "health": false
+    },
+    {
      "term": "adam gilchrist",
      "volume": 2000,
      "pct": 1000,
@@ -424,17 +414,6 @@
      "started": "2026-12-29T04:20:00Z",
      "related": [
       "adam gilchrist"
-     ],
-     "health": false
-    },
-    {
-     "term": "te waihou blue spring",
-     "volume": 500,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-29T12:40:00Z",
-     "related": [
-      "te waihou blue spring"
      ],
      "health": false
     },
@@ -464,6 +443,17 @@
      "health": false
     },
     {
+     "term": "te waihou blue spring",
+     "volume": 500,
+     "pct": 400,
+     "active": false,
+     "started": "2026-12-29T12:40:00Z",
+     "related": [
+      "te waihou blue spring"
+     ],
+     "health": false
+    },
+    {
      "term": "fred vasseur",
      "volume": 1000,
      "pct": 500,
@@ -482,30 +472,6 @@
      "started": "2026-12-29T08:10:00Z",
      "related": [
       "chris hansen"
-     ],
-     "health": false
-    },
-    {
-     "term": "monaro highway",
-     "volume": 1000,
-     "pct": 800,
-     "active": false,
-     "started": "2026-12-29T09:20:00Z",
-     "related": [
-      "monaro highway"
-     ],
-     "health": false
-    },
-    {
-     "term": "will cherry?",
-     "volume": 2000,
-     "pct": 700,
-     "active": false,
-     "started": "2026-12-29T08:30:00Z",
-     "related": [
-      "will cherry?",
-      "south east melbourne phoenix",
-      "will cherry"
      ],
      "health": false
     },
@@ -534,6 +500,30 @@
      "health": false
     },
     {
+     "term": "monaro highway",
+     "volume": 1000,
+     "pct": 800,
+     "active": false,
+     "started": "2026-12-29T09:20:00Z",
+     "related": [
+      "monaro highway"
+     ],
+     "health": false
+    },
+    {
+     "term": "will cherry?",
+     "volume": 2000,
+     "pct": 700,
+     "active": false,
+     "started": "2026-12-29T08:30:00Z",
+     "related": [
+      "will cherry?",
+      "south east melbourne phoenix",
+      "will cherry"
+     ],
+     "health": false
+    },
+    {
      "term": "water",
      "volume": 2000,
      "pct": 1000,
@@ -545,15 +535,13 @@
      "health": false
     },
     {
-     "term": "third test day four highlights",
-     "volume": 2000,
+     "term": "putin finland",
+     "volume": 500,
      "pct": 1000,
      "active": false,
-     "started": "2026-12-29T00:50:00Z",
+     "started": "2026-12-29T12:30:00Z",
      "related": [
-      "third test day four highlights",
-      "jamie smith",
-      "jordan cox"
+      "putin finland"
      ],
      "health": false
     },
@@ -657,8 +645,7 @@
      "started": "2026-12-29T00:40:00Z",
      "related": [
       "lions vs giants",
-      "detroit lions vs new york giants match player stats",
-      "football scores"
+      "jahmyr gibbs"
      ],
      "health": false
     },
@@ -696,17 +683,6 @@
      "health": false
     },
     {
-     "term": "benjamin netanyahu",
-     "volume": 500,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-29T10:10:00Z",
-     "related": [
-      "benjamin netanyahu"
-     ],
-     "health": false
-    },
-    {
      "term": "ram raiding",
      "volume": 2000,
      "pct": 800,
@@ -719,13 +695,13 @@
      "health": false
     },
     {
-     "term": "outage tracker",
-     "volume": 1000,
-     "pct": 800,
+     "term": "benjamin netanyahu",
+     "volume": 500,
+     "pct": 400,
      "active": false,
-     "started": "2026-12-29T06:50:00Z",
+     "started": "2026-12-29T10:10:00Z",
      "related": [
-      "outage tracker"
+      "benjamin netanyahu"
      ],
      "health": false
     },
@@ -741,17 +717,13 @@
      "health": false
     },
     {
-     "term": "cuban donald trump",
-     "volume": 2000,
-     "pct": 500,
+     "term": "outage tracker",
+     "volume": 1000,
+     "pct": 800,
      "active": false,
-     "started": "2026-12-29T08:10:00Z",
+     "started": "2026-12-29T06:50:00Z",
      "related": [
-      "cuban donald trump",
-      "abc news",
-      "us strikes on cuba",
-      "why did america attack cuba",
-      "cuba map"
+      "outage tracker"
      ],
      "health": false
     },
@@ -844,6 +816,18 @@
      "health": false
     },
     {
+     "term": "jamie smith",
+     "volume": 500,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T10:20:00Z",
+     "related": [
+      "jamie smith",
+      "jordan cox"
+     ],
+     "health": false
+    },
+    {
      "term": "pokemon winds and waves gameplay leaks",
      "volume": 500,
      "pct": 300,
@@ -862,6 +846,17 @@
      "started": "2026-12-29T08:00:00Z",
      "related": [
       "burglary"
+     ],
+     "health": false
+    },
+    {
+     "term": "jack clayton",
+     "volume": 2000,
+     "pct": 600,
+     "active": false,
+     "started": "2026-12-29T01:00:00Z",
+     "related": [
+      "jack clayton"
      ],
      "health": false
     },
@@ -945,17 +940,6 @@
      "health": false
     },
     {
-     "term": "harry brook",
-     "volume": 200,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T10:30:00Z",
-     "related": [
-      "harry brook"
-     ],
-     "health": false
-    },
-    {
      "term": "mark webber",
      "volume": 500,
      "pct": 200,
@@ -963,6 +947,17 @@
      "started": "2026-12-28T22:20:00Z",
      "related": [
       "mark webber"
+     ],
+     "health": false
+    },
+    {
+     "term": "harry brook",
+     "volume": 200,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T10:30:00Z",
+     "related": [
+      "harry brook"
      ],
      "health": false
     },
@@ -1022,17 +1017,6 @@
      "health": false
     },
     {
-     "term": "geelong weather",
-     "volume": 500,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T06:00:00Z",
-     "related": [
-      "geelong weather"
-     ],
-     "health": false
-    },
-    {
      "term": "zac brown",
      "volume": 500,
      "pct": 900,
@@ -1044,6 +1028,17 @@
      "health": false
     },
     {
+     "term": "geelong weather",
+     "volume": 500,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T06:00:00Z",
+     "related": [
+      "geelong weather"
+     ],
+     "health": false
+    },
+    {
      "term": "british royal family",
      "volume": 500,
      "pct": 600,
@@ -1051,6 +1046,18 @@
      "started": "2026-12-29T01:50:00Z",
      "related": [
       "british royal family"
+     ],
+     "health": false
+    },
+    {
+     "term": "rockstar games gta vi",
+     "volume": 500,
+     "pct": 500,
+     "active": false,
+     "started": "2026-12-28T17:50:00Z",
+     "related": [
+      "rockstar games gta vi",
+      "george anthony richardson"
      ],
      "health": false
     },
@@ -1073,18 +1080,6 @@
      "started": "2026-12-29T08:50:00Z",
      "related": [
       "marco jansen"
-     ],
-     "health": false
-    },
-    {
-     "term": "rockstar games gta vi",
-     "volume": 500,
-     "pct": 500,
-     "active": false,
-     "started": "2026-12-28T17:50:00Z",
-     "related": [
-      "rockstar games gta vi",
-      "george anthony richardson"
      ],
      "health": false
     },
@@ -1122,17 +1117,6 @@
      "health": false
     },
     {
-     "term": "gang",
-     "volume": 100,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T12:20:00Z",
-     "related": [
-      "gang"
-     ],
-     "health": false
-    },
-    {
      "term": "crime boss",
      "volume": 200,
      "pct": 500,
@@ -1152,6 +1136,17 @@
      "related": [
       "connections hint",
       "connections 29 december 2026"
+     ],
+     "health": false
+    },
+    {
+     "term": "gang",
+     "volume": 100,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T12:20:00Z",
+     "related": [
+      "gang"
      ],
      "health": false
     },
@@ -1211,13 +1206,14 @@
      "health": false
     },
     {
-     "term": "digger",
-     "volume": 100,
-     "pct": 100,
+     "term": "detroit lions vs new york giants match player stats",
+     "volume": 200,
+     "pct": 500,
      "active": false,
-     "started": "2026-12-29T12:10:00Z",
+     "started": "2026-12-29T03:20:00Z",
      "related": [
-      "digger"
+      "detroit lions vs new york giants match player stats",
+      "football scores"
      ],
      "health": false
     },
@@ -1229,6 +1225,17 @@
      "started": "2026-12-29T10:30:00Z",
      "related": [
       "2027 supercars finals format changes"
+     ],
+     "health": false
+    },
+    {
+     "term": "digger",
+     "volume": 100,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T12:10:00Z",
+     "related": [
+      "digger"
      ],
      "health": false
     },
@@ -1255,17 +1262,6 @@
      "health": false
     },
     {
-     "term": "brisbane international",
-     "volume": 100,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T09:00:00Z",
-     "related": [
-      "brisbane international"
-     ],
-     "health": false
-    },
-    {
      "term": "bushfire watch and act",
      "volume": 200,
      "pct": 800,
@@ -1273,6 +1269,17 @@
      "started": "2026-12-29T03:10:00Z",
      "related": [
       "bushfire watch and act"
+     ],
+     "health": false
+    },
+    {
+     "term": "brisbane international",
+     "volume": 100,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T09:00:00Z",
+     "related": [
+      "brisbane international"
      ],
      "health": false
     },
@@ -1288,17 +1295,6 @@
      "health": false
     },
     {
-     "term": "lucy beaumont",
-     "volume": 100,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-29T10:00:00Z",
-     "related": [
-      "lucy beaumont"
-     ],
-     "health": false
-    },
-    {
      "term": "brisbane heat adelaide strikers",
      "volume": 200,
      "pct": 500,
@@ -1306,6 +1302,17 @@
      "started": "2026-12-28T22:30:00Z",
      "related": [
       "brisbane heat adelaide strikers"
+     ],
+     "health": false
+    },
+    {
+     "term": "lucy beaumont",
+     "volume": 100,
+     "pct": 400,
+     "active": false,
+     "started": "2026-12-29T10:00:00Z",
+     "related": [
+      "lucy beaumont"
      ],
      "health": false
     },
@@ -1362,17 +1369,6 @@
      "started": "2026-12-29T10:10:00Z",
      "related": [
       "hobart weather"
-     ],
-     "health": false
-    },
-    {
-     "term": "jahmyr gibbs",
-     "volume": 100,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T02:30:00Z",
-     "related": [
-      "jahmyr gibbs"
      ],
      "health": false
     },
@@ -1439,10 +1435,10 @@
      "started": "2026-12-28T09:40:00Z",
      "related": [
       "jarman impey",
-      "jarman impey accident",
       "jarman impey news",
       "jarman impey wife",
-      "jarman impey boat accident"
+      "jarman impey boat accident",
+      "jarman impey accident"
      ],
      "health": false
     },
@@ -1484,19 +1480,6 @@
      "health": false
     },
     {
-     "term": "counterfeit $50 $100 notes rba",
-     "volume": 50000,
-     "pct": 1000,
-     "active": true,
-     "started": "2026-12-28T04:30:00Z",
-     "related": [
-      "counterfeit $50 $100 notes rba",
-      "rba warning fake banknotes",
-      "banknote"
-     ],
-     "health": false
-    },
-    {
      "term": "deborra-lee furness",
      "volume": 50000,
      "pct": 1000,
@@ -1506,6 +1489,19 @@
       "deborra-lee furness",
       "hugh jackman deborra lee furness",
       "hugh jackman"
+     ],
+     "health": false
+    },
+    {
+     "term": "counterfeit $50 $100 notes rba",
+     "volume": 50000,
+     "pct": 1000,
+     "active": true,
+     "started": "2026-12-28T04:30:00Z",
+     "related": [
+      "counterfeit $50 $100 notes rba",
+      "rba warning fake banknotes",
+      "banknote"
      ],
      "health": false
     },
@@ -1559,6 +1555,17 @@
      "health": false
     },
     {
+     "term": "oscar piastri future f1 rumors",
+     "volume": 5000,
+     "pct": 600,
+     "active": true,
+     "started": "2026-12-28T07:20:00Z",
+     "related": [
+      "oscar piastri future f1 rumors"
+     ],
+     "health": false
+    },
+    {
      "term": "altona beach",
      "volume": 50000,
      "pct": 1000,
@@ -1581,10 +1588,10 @@
      "started": "2026-12-28T08:20:00Z",
      "related": [
       "news",
+      "philly",
       "why did trump attack cuba",
       "us cuba",
-      "trump cuba",
-      "where is cuba"
+      "trump cuba"
      ],
      "health": false
     },
@@ -1596,17 +1603,6 @@
      "started": "2026-12-27T16:00:00Z",
      "related": [
       "oakleigh chargers captain"
-     ],
-     "health": false
-    },
-    {
-     "term": "oscar piastri future f1 rumors",
-     "volume": 5000,
-     "pct": 600,
-     "active": false,
-     "started": "2026-12-28T07:20:00Z",
-     "related": [
-      "oscar piastri future f1 rumors"
      ],
      "health": false
     },
@@ -1711,17 +1707,6 @@
      "health": false
     },
     {
-     "term": "man utd vs nottm forest",
-     "volume": 10000,
-     "pct": 1000,
-     "active": false,
-     "started": "2026-12-27T15:40:00Z",
-     "related": [
-      "man utd vs nottm forest"
-     ],
-     "health": false
-    },
-    {
      "term": "brad pitt",
      "volume": 5000,
      "pct": 300,
@@ -1810,6 +1795,21 @@
      "started": "2026-12-27T20:40:00Z",
      "related": [
       "2027 housing market outlook"
+     ],
+     "health": false
+    },
+    {
+     "term": "david bedingham",
+     "volume": 2000,
+     "pct": 400,
+     "active": false,
+     "started": "2026-12-28T08:50:00Z",
+     "related": [
+      "david bedingham",
+      "jamie smith",
+      "jordan cox",
+      "test cricket scores today",
+      "temba bavuma"
      ],
      "health": false
     },
@@ -1915,7 +1915,7 @@
      "related": [
       "the times of india"
      ],
-     "health": true
+     "health": false
     },
     {
      "term": "manchester united f.c. vs nottingham forest standings",
@@ -2295,8 +2295,7 @@
       "coventry city fc vs chelsea f.c. standings",
       "joao pedro",
       "coventry city fc vs chelsea f.c.",
-      "joao pedro injury",
-      "chelsea vs coventry"
+      "joao pedro injury"
      ],
      "health": false
     },
@@ -3327,33 +3326,22 @@
      "health": false
     }
    ],
-   "health": [
-    {
-     "term": "the times of india",
-     "volume": 1000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T12:40:00Z",
-     "related": [
-      "the times of india"
-     ]
-    }
-   ],
+   "health": [],
    "rss": [
     {
      "term": "philly",
-     "volume": "100+",
+     "volume": "2000+",
      "news": [
-      "My toddler loved our family trip to Philadelphia. It felt like kids were welcome everywhere we went.",
-      "Written off: How a suspected serial killer exposed Philly police’s neglect of missing women"
+      "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "No evidence to back Trump strike on Cuba: UK PM Burnham"
      ]
     },
     {
      "term": "russian",
-     "volume": "1000+",
+     "volume": "500+",
      "news": [
-      "Putin admits Russian cruise missile entered Finnish airspace",
-      "A rare near-apology from Putin – but was Finland incursion really an accident?"
+      "Kyiv halts most electric public transport services as Russian strikes strain power supply",
+      "Putin admits Russian cruise missile entered Finnish airspace"
      ]
     },
     {
@@ -3370,6 +3358,14 @@
      "news": [
       "Popular walkway closed after bad behaviour, 40 parking fines in one day",
       "Tourist hotspot Blue Spring to close after big spend to keep it open"
+     ]
+    },
+    {
+     "term": "putin finland",
+     "volume": "500+",
+     "news": [
+      "Putin admits Russian missile crossed into Finland, says it was ‘unintentional’",
+      "Putin apologises to Finland after Russian missile shot down over NATO territory"
      ]
     },
     {
@@ -3410,14 +3406,6 @@
      "news": [
       "Inside RH CEO Gary Friedman’s bet on Aspen",
       "Brandon: Fitting right into the ecosystem"
-     ]
-    },
-    {
-     "term": "harry brook",
-     "volume": "200+",
-     "news": [
-      "Harry Brook: Stephen Fleming on what he is learning from England's 'different' batter",
-      "England lose Harry Brook against South Africa as collapse continues!"
      ]
     }
    ]
@@ -3504,9 +3492,9 @@
      "related": [
       "timberwolves vs nuggets",
       "timberwolves vs denver nuggets",
+      "rudy gobert",
       "nuggets",
-      "nuggets vs timberwolves",
-      "denver nuggets"
+      "nuggets vs timberwolves"
      ],
      "health": false
     },
@@ -3550,8 +3538,8 @@
       "brian branch",
       "brian branch injury",
       "brian branch injury update",
-      "branch lions",
-      "branch injury"
+      "dan campbell",
+      "branch lions"
      ],
      "health": false
     },
@@ -3608,6 +3596,17 @@
      "health": false
     },
     {
+     "term": "suki ewers",
+     "volume": 20000,
+     "pct": 800,
+     "active": true,
+     "started": "2026-12-28T23:00:00Z",
+     "related": [
+      "suki ewers"
+     ],
+     "health": false
+    },
+    {
      "term": "cuban donald trump",
      "volume": 50000,
      "pct": 600,
@@ -3617,19 +3616,8 @@
       "cuban donald trump",
       "fox news cuba",
       "skywalker x8",
-      "the onion",
-      "florida"
-     ],
-     "health": false
-    },
-    {
-     "term": "suki ewers",
-     "volume": 20000,
-     "pct": 800,
-     "active": true,
-     "started": "2026-12-28T23:00:00Z",
-     "related": [
-      "suki ewers"
+      "florida",
+      "american airlines flights"
      ],
      "health": false
     },
@@ -3658,7 +3646,7 @@
     },
     {
      "term": "sitcom",
-     "volume": 5000,
+     "volume": 10000,
      "pct": 1000,
      "active": true,
      "started": "2026-12-29T14:00:00Z",
@@ -3710,6 +3698,21 @@
      "health": false
     },
     {
+     "term": "arizona football",
+     "volume": 100000,
+     "pct": 500,
+     "active": true,
+     "started": "2026-12-28T19:00:00Z",
+     "related": [
+      "arizona football",
+      "the onion holiday bowl",
+      "duke vs arizona",
+      "holiday bowl",
+      "holiday bowl 2026"
+     ],
+     "health": false
+    },
+    {
      "term": "kate middleton red manicure christmas",
      "volume": 20000,
      "pct": 400,
@@ -3723,23 +3726,8 @@
      "health": false
     },
     {
-     "term": "arizona football",
-     "volume": 100000,
-     "pct": 500,
-     "active": true,
-     "started": "2026-12-28T19:00:00Z",
-     "related": [
-      "arizona football",
-      "duke vs arizona",
-      "holiday bowl",
-      "the onion holiday bowl",
-      "snapdragon stadium"
-     ],
-     "health": false
-    },
-    {
      "term": "keisha lance bottoms inauguration tickets",
-     "volume": 2000,
+     "volume": 5000,
      "pct": 800,
      "active": true,
      "started": "2026-12-29T12:50:00Z",
@@ -3751,6 +3739,21 @@
      "health": false
     },
     {
+     "term": "pop tart bowl",
+     "volume": 10000,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-28T19:30:00Z",
+     "related": [
+      "pop tart bowl",
+      "clemson football",
+      "oklahoma state football",
+      "pop tart bowl 2026",
+      "poptart bowl"
+     ],
+     "health": false
+    },
+    {
      "term": "isaac teslaa",
      "volume": 20000,
      "pct": 500,
@@ -3758,10 +3761,10 @@
      "started": "2026-12-28T23:40:00Z",
      "related": [
       "isaac teslaa",
-      "dan campbell",
       "teslaa",
       "why is isaac teslaa not playing",
-      "why is teslaa inactive"
+      "why is teslaa inactive",
+      "why isn't teslaa playing today"
      ],
      "health": false
     },
@@ -3778,27 +3781,12 @@
     },
     {
      "term": "unicornio negro",
-     "volume": 5000,
-     "pct": 700,
+     "volume": 10000,
+     "pct": 600,
      "active": true,
      "started": "2026-12-29T03:40:00Z",
      "related": [
       "unicornio negro"
-     ],
-     "health": false
-    },
-    {
-     "term": "pop tart bowl",
-     "volume": 10000,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-28T19:30:00Z",
-     "related": [
-      "pop tart bowl",
-      "clemson football",
-      "oklahoma state football",
-      "pop tart bowl 2026",
-      "poptart bowl"
      ],
      "health": false
     },
@@ -3827,13 +3815,36 @@
      "health": false
     },
     {
+     "term": "cramer urges buying tech stock",
+     "volume": 2000,
+     "pct": 400,
+     "active": true,
+     "started": "2026-12-29T10:30:00Z",
+     "related": [
+      "cramer urges buying tech stock"
+     ],
+     "health": false
+    },
+    {
      "term": "nick cannon tax debt",
      "volume": 5000,
-     "pct": 400,
+     "pct": 300,
      "active": true,
      "started": "2026-12-29T01:40:00Z",
      "related": [
       "nick cannon tax debt"
+     ],
+     "health": false
+    },
+    {
+     "term": "kilauea",
+     "volume": 5000,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-28T22:50:00Z",
+     "related": [
+      "kilauea",
+      "kilauea eruption"
      ],
      "health": false
     },
@@ -3853,13 +3864,13 @@
      "health": false
     },
     {
-     "term": "cramer urges buying tech stock",
-     "volume": 2000,
-     "pct": 400,
+     "term": "ben johnson lineup change impact",
+     "volume": 5000,
+     "pct": 200,
      "active": true,
-     "started": "2026-12-29T10:30:00Z",
+     "started": "2026-12-29T02:10:00Z",
      "related": [
-      "cramer urges buying tech stock"
+      "ben johnson lineup change impact"
      ],
      "health": false
     },
@@ -3875,25 +3886,13 @@
      "health": false
     },
     {
-     "term": "kilauea",
+     "term": "ticketmaster",
      "volume": 5000,
      "pct": 100,
      "active": true,
-     "started": "2026-12-28T22:50:00Z",
+     "started": "2026-12-29T14:40:00Z",
      "related": [
-      "kilauea",
-      "kilauea eruption"
-     ],
-     "health": false
-    },
-    {
-     "term": "ben johnson lineup change impact",
-     "volume": 5000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T02:10:00Z",
-     "related": [
-      "ben johnson lineup change impact"
+      "ticketmaster"
      ],
      "health": false
     },
@@ -3913,17 +3912,6 @@
      "health": false
     },
     {
-     "term": "ticketmaster",
-     "volume": 2000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T14:40:00Z",
-     "related": [
-      "ticketmaster"
-     ],
-     "health": false
-    },
-    {
      "term": "brian schottenheimer message nfc east",
      "volume": 2000,
      "pct": 400,
@@ -3931,17 +3919,6 @@
      "started": "2026-12-29T13:20:00Z",
      "related": [
       "brian schottenheimer message nfc east"
-     ],
-     "health": false
-    },
-    {
-     "term": "justin reid",
-     "volume": 10000,
-     "pct": 300,
-     "active": true,
-     "started": "2026-12-28T21:30:00Z",
-     "related": [
-      "justin reid"
      ],
      "health": false
     },
@@ -3957,19 +3934,6 @@
      "health": false
     },
     {
-     "term": "week 17 fantasy rankings",
-     "volume": 5000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T04:20:00Z",
-     "related": [
-      "week 17 fantasy rankings",
-      "nfl week 17",
-      "week 17 defense rankings"
-     ],
-     "health": false
-    },
-    {
      "term": "the wire",
      "volume": 10000,
      "pct": 75,
@@ -3979,6 +3943,18 @@
       "the wire",
       "the wire photoshoot",
       "the wire cast photoshoot interrupted"
+     ],
+     "health": false
+    },
+    {
+     "term": "week 17 fantasy rankings",
+     "volume": 2000,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-29T04:20:00Z",
+     "related": [
+      "week 17 fantasy rankings",
+      "week 17 defense rankings"
      ],
      "health": false
     },
@@ -3998,25 +3974,27 @@
      "health": false
     },
     {
-     "term": "vancouver airport us customs refusal",
-     "volume": 10000,
+     "term": "south carolina football",
+     "volume": 2000,
      "pct": 200,
      "active": true,
-     "started": "2026-12-28T23:40:00Z",
+     "started": "2026-12-29T10:10:00Z",
      "related": [
-      "vancouver airport us customs refusal",
-      "vancouver international airport"
+      "south carolina football",
+      "east carolina vs south carolina prediction",
+      "birmingham bowl",
+      "east carolina football"
      ],
      "health": false
     },
     {
-     "term": "delta air lines",
-     "volume": 5000,
-     "pct": 1000,
+     "term": "samsung s27 ultra release timeline",
+     "volume": 2000,
+     "pct": 100,
      "active": true,
-     "started": "2026-12-29T13:00:00Z",
+     "started": "2026-12-29T04:00:00Z",
      "related": [
-      "delta air lines"
+      "samsung s27 ultra release timeline"
      ],
      "health": false
     },
@@ -4032,13 +4010,26 @@
      "health": false
     },
     {
-     "term": "samsung s27 ultra release timeline",
+     "term": "sony january 2027 ps plus",
      "volume": 2000,
-     "pct": 100,
+     "pct": 200,
      "active": true,
-     "started": "2026-12-29T04:00:00Z",
+     "started": "2026-12-29T13:00:00Z",
      "related": [
-      "samsung s27 ultra release timeline"
+      "sony january 2027 ps plus",
+      "playstation plus"
+     ],
+     "health": false
+    },
+    {
+     "term": "vancouver airport us customs refusal",
+     "volume": 10000,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-28T23:40:00Z",
+     "related": [
+      "vancouver airport us customs refusal",
+      "vancouver international airport"
      ],
      "health": false
     },
@@ -4058,32 +4049,6 @@
      "health": false
     },
     {
-     "term": "sony january 2027 ps plus",
-     "volume": 2000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T13:00:00Z",
-     "related": [
-      "sony january 2027 ps plus",
-      "playstation plus"
-     ],
-     "health": false
-    },
-    {
-     "term": "south carolina football",
-     "volume": 2000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T10:10:00Z",
-     "related": [
-      "south carolina football",
-      "east carolina vs south carolina prediction",
-      "east carolina football",
-      "birmingham bowl"
-     ],
-     "health": false
-    },
-    {
      "term": "dylan dreyer",
      "volume": 2000,
      "pct": 300,
@@ -4092,6 +4057,17 @@
      "related": [
       "dylan dreyer",
       "how did the today show hosts announce emilie ikeda's baby birth"
+     ],
+     "health": false
+    },
+    {
+     "term": "supreme court reform in the united states",
+     "volume": 1000,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-29T13:10:00Z",
+     "related": [
+      "supreme court reform in the united states"
      ],
      "health": false
     },
@@ -4109,24 +4085,14 @@
      "health": false
     },
     {
-     "term": "supreme court reform in the united states",
-     "volume": 1000,
+     "term": "nvidia stock forecast 2027",
+     "volume": 2000,
      "pct": 200,
      "active": true,
-     "started": "2026-12-29T13:10:00Z",
+     "started": "2026-12-29T12:40:00Z",
      "related": [
-      "supreme court reform in the united states"
-     ],
-     "health": false
-    },
-    {
-     "term": "arby's",
-     "volume": 2000,
-     "pct": 400,
-     "active": true,
-     "started": "2026-12-29T13:00:00Z",
-     "related": [
-      "arby's"
+      "nvidia stock forecast 2027",
+      "nvidia shares down from peak"
      ],
      "health": false
     },
@@ -4143,20 +4109,9 @@
      "health": false
     },
     {
-     "term": "south carolina",
-     "volume": 1000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T12:50:00Z",
-     "related": [
-      "south carolina"
-     ],
-     "health": false
-    },
-    {
      "term": "chow chow",
      "volume": 5000,
-     "pct": 75,
+     "pct": 100,
      "active": true,
      "started": "2026-12-28T23:50:00Z",
      "related": [
@@ -4166,13 +4121,13 @@
      "health": false
     },
     {
-     "term": "76ers problems jaylen brown lebron",
+     "term": "arby's",
      "volume": 2000,
-     "pct": 100,
+     "pct": 400,
      "active": true,
-     "started": "2026-12-29T01:30:00Z",
+     "started": "2026-12-29T13:00:00Z",
      "related": [
-      "76ers problems jaylen brown lebron"
+      "arby's"
      ],
      "health": false
     },
@@ -4188,31 +4143,30 @@
      "health": false
     },
     {
-     "term": "jaxson dart",
-     "volume": 5000,
-     "pct": 300,
+     "term": "76ers problems jaylen brown lebron",
+     "volume": 2000,
+     "pct": 100,
      "active": true,
-     "started": "2026-12-29T00:30:00Z",
+     "started": "2026-12-29T01:30:00Z",
      "related": [
-      "jaxson dart"
+      "76ers problems jaylen brown lebron"
      ],
      "health": false
     },
     {
-     "term": "nvidia stock forecast 2027",
-     "volume": 2000,
+     "term": "south carolina",
+     "volume": 1000,
      "pct": 200,
      "active": true,
-     "started": "2026-12-29T12:40:00Z",
+     "started": "2026-12-29T12:50:00Z",
      "related": [
-      "nvidia stock forecast 2027",
-      "nvidia shares down from peak"
+      "south carolina"
      ],
      "health": false
     },
     {
      "term": "ionq stock",
-     "volume": 1000,
+     "volume": 2000,
      "pct": 100,
      "active": true,
      "started": "2026-12-29T11:20:00Z",
@@ -4246,27 +4200,13 @@
      "health": false
     },
     {
-     "term": "flight",
-     "volume": 2000,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T12:20:00Z",
+     "term": "delta air lines",
+     "volume": 5000,
+     "pct": 1000,
+     "active": false,
+     "started": "2026-12-29T13:00:00Z",
      "related": [
-      "flight",
-      "american airlines flights",
-      "american airlines cuba faa ban",
-      "travelers"
-     ],
-     "health": false
-    },
-    {
-     "term": "state law",
-     "volume": 1000,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T12:50:00Z",
-     "related": [
-      "state law"
+      "delta air lines"
      ],
      "health": false
     },
@@ -4304,6 +4244,28 @@
      "health": false
     },
     {
+     "term": "state law",
+     "volume": 1000,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-29T12:50:00Z",
+     "related": [
+      "state law"
+     ],
+     "health": false
+    },
+    {
+     "term": "ncis",
+     "volume": 1000,
+     "pct": 400,
+     "active": true,
+     "started": "2026-12-29T15:40:00Z",
+     "related": [
+      "ncis"
+     ],
+     "health": false
+    },
+    {
      "term": "watch what happens live",
      "volume": 1000,
      "pct": 100,
@@ -4322,6 +4284,42 @@
      "started": "2026-12-29T10:20:00Z",
      "related": [
       "ucla vs smu bowl game"
+     ],
+     "health": false
+    },
+    {
+     "term": "katherine timmerman",
+     "volume": 2000,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-29T03:10:00Z",
+     "related": [
+      "katherine timmerman",
+      "oregon"
+     ],
+     "health": false
+    },
+    {
+     "term": "flight",
+     "volume": 2000,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-29T12:20:00Z",
+     "related": [
+      "flight",
+      "american airlines cuba faa ban",
+      "travelers"
+     ],
+     "health": false
+    },
+    {
+     "term": "jonathan haight",
+     "volume": 1000,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-29T13:50:00Z",
+     "related": [
+      "jonathan haight"
      ],
      "health": false
     },
@@ -4348,15 +4346,13 @@
      "health": false
     },
     {
-     "term": "rose bowl",
-     "volume": 5000,
+     "term": "bronco sport carbon monoxide risk",
+     "volume": 1000,
      "pct": 100,
      "active": true,
-     "started": "2026-12-28T19:30:00Z",
+     "started": "2026-12-29T12:10:00Z",
      "related": [
-      "rose bowl",
-      "rose bowl 2027",
-      "wake forest demon deacons football"
+      "bronco sport carbon monoxide risk"
      ],
      "health": false
     },
@@ -4372,24 +4368,13 @@
      "health": false
     },
     {
-     "term": "jonathan haight",
-     "volume": 500,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T13:50:00Z",
+     "term": "carretera",
+     "volume": 5000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T23:00:00Z",
      "related": [
-      "jonathan haight"
-     ],
-     "health": false
-    },
-    {
-     "term": "bronco sport carbon monoxide risk",
-     "volume": 1000,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T12:10:00Z",
-     "related": [
-      "bronco sport carbon monoxide risk"
+      "carretera"
      ],
      "health": false
     },
@@ -4405,25 +4390,40 @@
      "health": false
     },
     {
-     "term": "carretera",
-     "volume": 5000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T23:00:00Z",
+     "term": "weather san diego",
+     "volume": 1000,
+     "pct": 50,
+     "active": true,
+     "started": "2026-12-29T06:20:00Z",
      "related": [
-      "carretera"
+      "weather san diego"
      ],
      "health": false
     },
     {
-     "term": "the good stuff strands",
+     "term": "the onion",
+     "volume": 20000,
+     "pct": 600,
+     "active": false,
+     "started": "2026-12-28T22:00:00Z",
+     "related": [
+      "the onion",
+      "onion holiday bowl",
+      "kenny mayne",
+      "onion bowl",
+      "what is the onion"
+     ],
+     "health": false
+    },
+    {
+     "term": "mongolia",
      "volume": 1000,
      "pct": 100,
      "active": true,
-     "started": "2026-12-29T12:00:00Z",
+     "started": "2026-12-29T13:10:00Z",
      "related": [
-      "the good stuff strands",
-      "connections hint today mashable"
+      "mongolia",
+      "11"
      ],
      "health": false
     },
@@ -4435,29 +4435,6 @@
      "started": "2026-12-29T08:00:00Z",
      "related": [
       "seahawks playoff picture after lions"
-     ],
-     "health": false
-    },
-    {
-     "term": "mongolia",
-     "volume": 500,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T13:10:00Z",
-     "related": [
-      "mongolia",
-      "11"
-     ],
-     "health": false
-    },
-    {
-     "term": "equifax credit score settlement",
-     "volume": 1000,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T12:20:00Z",
-     "related": [
-      "equifax credit score settlement"
      ],
      "health": false
     },
@@ -4477,24 +4454,14 @@
      "health": false
     },
     {
-     "term": "weather san diego",
+     "term": "the good stuff strands",
      "volume": 1000,
-     "pct": 50,
-     "active": true,
-     "started": "2026-12-29T06:20:00Z",
-     "related": [
-      "weather san diego"
-     ],
-     "health": false
-    },
-    {
-     "term": "dianna russini",
-     "volume": 2000,
      "pct": 100,
      "active": true,
-     "started": "2026-12-29T00:10:00Z",
+     "started": "2026-12-29T12:00:00Z",
      "related": [
-      "dianna russini"
+      "the good stuff strands",
+      "connections hint today mashable"
      ],
      "health": false
     },
@@ -4514,13 +4481,13 @@
      "health": false
     },
     {
-     "term": "warren buffett",
-     "volume": 5000,
-     "pct": 800,
-     "active": false,
-     "started": "2026-12-29T04:00:00Z",
+     "term": "emilie kiser",
+     "volume": 200,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-29T15:00:00Z",
      "related": [
-      "warren buffett"
+      "emilie kiser"
      ],
      "health": false
     },
@@ -4532,6 +4499,42 @@
      "started": "2026-12-28T17:10:00Z",
      "related": [
       "lee white"
+     ],
+     "health": false
+    },
+    {
+     "term": "nfl week 17",
+     "volume": 2000,
+     "pct": 75,
+     "active": true,
+     "started": "2026-12-29T04:20:00Z",
+     "related": [
+      "nfl week 17",
+      "commanders standings",
+      "power"
+     ],
+     "health": false
+    },
+    {
+     "term": "warren buffett",
+     "volume": 5000,
+     "pct": 800,
+     "active": false,
+     "started": "2026-12-29T04:00:00Z",
+     "related": [
+      "warren buffett"
+     ],
+     "health": false
+    },
+    {
+     "term": "cedrick wilson jr.",
+     "volume": 5000,
+     "pct": 700,
+     "active": false,
+     "started": "2026-12-29T03:10:00Z",
+     "related": [
+      "cedrick wilson jr.",
+      "cedrick wilson jr"
      ],
      "health": false
     },
@@ -4548,14 +4551,13 @@
      "health": false
     },
     {
-     "term": "cedrick wilson jr.",
-     "volume": 5000,
-     "pct": 700,
+     "term": "justin reid",
+     "volume": 10000,
+     "pct": 300,
      "active": false,
-     "started": "2026-12-29T03:10:00Z",
+     "started": "2026-12-28T21:30:00Z",
      "related": [
-      "cedrick wilson jr.",
-      "cedrick wilson jr"
+      "justin reid"
      ],
      "health": false
     },
@@ -4586,28 +4588,6 @@
      "health": false
     },
     {
-     "term": "ryan seacrest",
-     "volume": 2000,
-     "pct": 500,
-     "active": false,
-     "started": "2026-12-29T12:30:00Z",
-     "related": [
-      "ryan seacrest"
-     ],
-     "health": false
-    },
-    {
-     "term": "2027 medicare and social security",
-     "volume": 500,
-     "pct": 75,
-     "active": true,
-     "started": "2026-12-29T13:40:00Z",
-     "related": [
-      "2027 medicare and social security"
-     ],
-     "health": false
-    },
-    {
      "term": "superhero",
      "volume": 500,
      "pct": 50,
@@ -4619,13 +4599,13 @@
      "health": false
     },
     {
-     "term": "deschanel roday rodriguez new film",
+     "term": "2027 medicare and social security",
      "volume": 500,
      "pct": 75,
      "active": true,
-     "started": "2026-12-29T11:10:00Z",
+     "started": "2026-12-29T13:40:00Z",
      "related": [
-      "deschanel roday rodriguez new film"
+      "2027 medicare and social security"
      ],
      "health": false
     },
@@ -4643,6 +4623,17 @@
      "health": false
     },
     {
+     "term": "ryan seacrest",
+     "volume": 2000,
+     "pct": 500,
+     "active": false,
+     "started": "2026-12-29T12:30:00Z",
+     "related": [
+      "ryan seacrest"
+     ],
+     "health": false
+    },
+    {
      "term": "eagles coach leaves late season",
      "volume": 5000,
      "pct": 500,
@@ -4655,13 +4646,26 @@
      "health": false
     },
     {
-     "term": "emilie kiser",
-     "volume": 200,
-     "pct": 75,
+     "term": "eric schmidt",
+     "volume": 500,
+     "pct": 50,
      "active": true,
-     "started": "2026-12-29T15:00:00Z",
+     "started": "2026-12-29T13:20:00Z",
      "related": [
-      "emilie kiser"
+      "eric schmidt"
+     ],
+     "health": false
+    },
+    {
+     "term": "oregon football",
+     "volume": 1000,
+     "pct": 50,
+     "active": true,
+     "started": "2026-12-29T15:30:00Z",
+     "related": [
+      "oregon football",
+      "alamo bowl",
+      "oregon ducks football"
      ],
      "health": false
     },
@@ -4689,17 +4693,6 @@
      "health": false
     },
     {
-     "term": "arvell reese",
-     "volume": 5000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T01:30:00Z",
-     "related": [
-      "arvell reese"
-     ],
-     "health": false
-    },
-    {
      "term": "goldie hawn winter wonderland house",
      "volume": 10000,
      "pct": 400,
@@ -4711,13 +4704,13 @@
      "health": false
     },
     {
-     "term": "svetlana kuznetsova",
-     "volume": 500,
-     "pct": 75,
-     "active": true,
-     "started": "2026-12-29T12:40:00Z",
+     "term": "arvell reese",
+     "volume": 5000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T01:30:00Z",
      "related": [
-      "svetlana kuznetsova"
+      "arvell reese"
      ],
      "health": false
     },
@@ -4737,26 +4730,13 @@
      "health": false
     },
     {
-     "term": "oregon football",
-     "volume": 1000,
-     "pct": 50,
+     "term": "canelo unfinished business rematch",
+     "volume": 200,
+     "pct": 75,
      "active": true,
-     "started": "2026-12-29T15:30:00Z",
+     "started": "2026-12-29T15:40:00Z",
      "related": [
-      "oregon football",
-      "alamo bowl",
-      "oregon ducks football"
-     ],
-     "health": false
-    },
-    {
-     "term": "eric schmidt",
-     "volume": 500,
-     "pct": 50,
-     "active": true,
-     "started": "2026-12-29T13:20:00Z",
-     "related": [
-      "eric schmidt"
+      "canelo unfinished business rematch"
      ],
      "health": false
     },
@@ -4768,6 +4748,17 @@
      "started": "2026-12-29T04:20:00Z",
      "related": [
       "nfc east standings"
+     ],
+     "health": false
+    },
+    {
+     "term": "jaxson dart",
+     "volume": 5000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T00:30:00Z",
+     "related": [
+      "jaxson dart"
      ],
      "health": false
     },
@@ -4785,6 +4776,17 @@
      "health": false
     },
     {
+     "term": "rich reese minnesota twins veteran",
+     "volume": 200,
+     "pct": 50,
+     "active": true,
+     "started": "2026-12-29T14:30:00Z",
+     "related": [
+      "rich reese minnesota twins veteran"
+     ],
+     "health": false
+    },
+    {
      "term": "gardner-webb vs kentucky",
      "volume": 10000,
      "pct": 700,
@@ -4794,6 +4796,30 @@
       "gardner-webb vs kentucky",
       "gardner webb basketball",
       "uk basketball schedule"
+     ],
+     "health": false
+    },
+    {
+     "term": "fidel castro daughter",
+     "volume": 200,
+     "pct": 50,
+     "active": true,
+     "started": "2026-12-29T15:40:00Z",
+     "related": [
+      "fidel castro daughter"
+     ],
+     "health": false
+    },
+    {
+     "term": "rose bowl",
+     "volume": 5000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T19:30:00Z",
+     "related": [
+      "rose bowl",
+      "rose bowl 2027",
+      "wake forest demon deacons football"
      ],
      "health": false
     },
@@ -4809,6 +4835,17 @@
       "giants playoff chances",
       "are the giants in the playoffs",
       "nfc east playoff picture"
+     ],
+     "health": false
+    },
+    {
+     "term": "demar derozan",
+     "volume": 10000,
+     "pct": 600,
+     "active": false,
+     "started": "2026-12-28T19:30:00Z",
+     "related": [
+      "demar derozan"
      ],
      "health": false
     },
@@ -4836,62 +4873,15 @@
      "health": false
     },
     {
-     "term": "today's bowl game matchups",
-     "volume": 500,
-     "pct": 50,
-     "active": true,
-     "started": "2026-12-29T14:00:00Z",
-     "related": [
-      "today's bowl game matchups"
-     ],
-     "health": false
-    },
-    {
-     "term": "demar derozan",
-     "volume": 10000,
-     "pct": 600,
-     "active": false,
-     "started": "2026-12-28T19:30:00Z",
-     "related": [
-      "demar derozan"
-     ],
-     "health": false
-    },
-    {
-     "term": "onion holiday bowl",
-     "volume": 20000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T22:10:00Z",
-     "related": [
-      "onion holiday bowl",
-      "kenny mayne",
-      "onion bowl",
-      "holiday bowl 2026",
-      "what is the onion"
-     ],
-     "health": false
-    },
-    {
-     "term": "rich reese minnesota twins veteran",
-     "volume": 200,
-     "pct": 50,
-     "active": true,
-     "started": "2026-12-29T14:30:00Z",
-     "related": [
-      "rich reese minnesota twins veteran"
-     ],
-     "health": false
-    },
-    {
-     "term": "rudy gobert",
-     "volume": 2000,
+     "term": "kings vs canucks",
+     "volume": 5000,
      "pct": 400,
      "active": false,
-     "started": "2026-12-29T04:40:00Z",
+     "started": "2026-12-29T01:40:00Z",
      "related": [
-      "rudy gobert",
-      "has rudy gobert ever made a 3"
+      "kings vs canucks",
+      "la kings",
+      "canucks"
      ],
      "health": false
     },
@@ -4907,30 +4897,6 @@
      "health": false
     },
     {
-     "term": "usar stock",
-     "volume": 200,
-     "pct": 50,
-     "active": true,
-     "started": "2026-12-29T14:40:00Z",
-     "related": [
-      "usar stock"
-     ],
-     "health": false
-    },
-    {
-     "term": "kings vs canucks",
-     "volume": 5000,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-29T01:40:00Z",
-     "related": [
-      "kings vs canucks",
-      "la kings",
-      "canucks"
-     ],
-     "health": false
-    },
-    {
      "term": "abdul carter",
      "volume": 5000,
      "pct": 700,
@@ -4938,6 +4904,28 @@
      "started": "2026-12-29T01:40:00Z",
      "related": [
       "abdul carter"
+     ],
+     "health": false
+    },
+    {
+     "term": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+     "volume": 200,
+     "pct": 50,
+     "active": true,
+     "started": "2026-12-29T15:40:00Z",
+     "related": [
+      "south africa women's national cricket team vs india women's national cricket team match scorecard"
+     ],
+     "health": false
+    },
+    {
+     "term": "equifax credit score settlement",
+     "volume": 1000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T12:20:00Z",
+     "related": [
+      "equifax credit score settlement"
      ],
      "health": false
     },
@@ -4996,6 +4984,18 @@
      "health": false
     },
     {
+     "term": "sharks vs jets",
+     "volume": 10000,
+     "pct": 900,
+     "active": false,
+     "started": "2026-12-28T23:10:00Z",
+     "related": [
+      "sharks vs jets",
+      "winnipeg jets"
+     ],
+     "health": false
+    },
+    {
      "term": "gardner-webb vs south carolina",
      "volume": 10000,
      "pct": 600,
@@ -5009,17 +5009,6 @@
      "health": false
     },
     {
-     "term": "sharks vs jets",
-     "volume": 10000,
-     "pct": 900,
-     "active": false,
-     "started": "2026-12-28T23:10:00Z",
-     "related": [
-      "sharks vs jets"
-     ],
-     "health": false
-    },
-    {
      "term": "tyrone tracy jr.",
      "volume": 5000,
      "pct": 100,
@@ -5028,6 +5017,17 @@
      "related": [
       "tyrone tracy jr.",
       "tyrone tracy"
+     ],
+     "health": false
+    },
+    {
+     "term": "matt dinniman new book release",
+     "volume": 200,
+     "pct": 50,
+     "active": true,
+     "started": "2026-12-29T15:30:00Z",
+     "related": [
+      "matt dinniman new book release"
      ],
      "health": false
     },
@@ -5045,13 +5045,13 @@
      "health": false
     },
     {
-     "term": "matt dinniman new book release",
-     "volume": 200,
-     "pct": 50,
-     "active": true,
-     "started": "2026-12-29T15:30:00Z",
+     "term": "deschanel roday rodriguez new film",
+     "volume": 500,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T11:10:00Z",
      "related": [
-      "matt dinniman new book release"
+      "deschanel roday rodriguez new film"
      ],
      "health": false
     },
@@ -5104,14 +5104,13 @@
      "health": false
     },
     {
-     "term": "katherine timmerman",
-     "volume": 2000,
-     "pct": 100,
+     "term": "svetlana kuznetsova",
+     "volume": 500,
+     "pct": 75,
      "active": false,
-     "started": "2026-12-29T03:10:00Z",
+     "started": "2026-12-29T12:40:00Z",
      "related": [
-      "katherine timmerman",
-      "oregon"
+      "svetlana kuznetsova"
      ],
      "health": false
     },
@@ -5127,17 +5126,6 @@
      "health": false
     },
     {
-     "term": "ana montana",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T06:00:00Z",
-     "related": [
-      "ana montana"
-     ],
-     "health": false
-    },
-    {
      "term": "digger",
      "volume": 2000,
      "pct": 50,
@@ -5149,13 +5137,13 @@
      "health": false
     },
     {
-     "term": "connections today",
+     "term": "ana montana",
      "volume": 1000,
-     "pct": 50,
+     "pct": 100,
      "active": false,
-     "started": "2026-12-29T12:30:00Z",
+     "started": "2026-12-29T06:00:00Z",
      "related": [
-      "connections today"
+      "ana montana"
      ],
      "health": false
     },
@@ -5171,6 +5159,17 @@
      "health": false
     },
     {
+     "term": "today's bowl game matchups",
+     "volume": 500,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T14:00:00Z",
+     "related": [
+      "today's bowl game matchups"
+     ],
+     "health": false
+    },
+    {
      "term": "eagle",
      "volume": 5000,
      "pct": 300,
@@ -5178,6 +5177,17 @@
      "started": "2026-12-28T18:40:00Z",
      "related": [
       "eagle"
+     ],
+     "health": false
+    },
+    {
+     "term": "connections today",
+     "volume": 1000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T12:30:00Z",
+     "related": [
+      "connections today"
      ],
      "health": false
     },
@@ -5208,17 +5218,6 @@
      "health": false
     },
     {
-     "term": "barry sanders",
-     "volume": 5000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T23:30:00Z",
-     "related": [
-      "barry sanders"
-     ],
-     "health": false
-    },
-    {
      "term": "six kings slam",
      "volume": 10000,
      "pct": 100,
@@ -5229,6 +5228,17 @@
       "six kings slam 2026",
       "novak djokovic",
       "djokovic"
+     ],
+     "health": false
+    },
+    {
+     "term": "barry sanders",
+     "volume": 5000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T23:30:00Z",
+     "related": [
+      "barry sanders"
      ],
      "health": false
     },
@@ -5244,18 +5254,6 @@
       "jauan jennings",
       "washington commanders schedule",
       "juan jennings"
-     ],
-     "health": false
-    },
-    {
-     "term": "nfc playoff scenarios week 17",
-     "volume": 2000,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-29T12:00:00Z",
-     "related": [
-      "nfc playoff scenarios week 17",
-      "nfc standings"
      ],
      "health": false
     },
@@ -5283,6 +5281,29 @@
      "health": false
     },
     {
+     "term": "nfc playoff scenarios week 17",
+     "volume": 2000,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T12:00:00Z",
+     "related": [
+      "nfc playoff scenarios week 17",
+      "nfc standings"
+     ],
+     "health": false
+    },
+    {
+     "term": "usar stock",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T14:40:00Z",
+     "related": [
+      "usar stock"
+     ],
+     "health": false
+    },
+    {
      "term": "mica miller",
      "volume": 2000,
      "pct": 50,
@@ -5290,6 +5311,17 @@
      "started": "2026-12-28T16:40:00Z",
      "related": [
       "mica miller"
+     ],
+     "health": false
+    },
+    {
+     "term": "dianna russini",
+     "volume": 2000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T00:10:00Z",
+     "related": [
+      "dianna russini"
      ],
      "health": false
     },
@@ -5303,17 +5335,6 @@
       "laura rutledge"
      ],
      "health": false
-    },
-    {
-     "term": "谭秦东",
-     "volume": 1000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T06:50:00Z",
-     "related": [
-      "谭秦东"
-     ],
-     "health": true
     },
     {
      "term": "sam laporta",
@@ -5342,6 +5363,17 @@
      "health": false
     },
     {
+     "term": "谭秦东",
+     "volume": 1000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T06:50:00Z",
+     "related": [
+      "谭秦东"
+     ],
+     "health": true
+    },
+    {
      "term": "ben sauls",
      "volume": 5000,
      "pct": 400,
@@ -5352,18 +5384,6 @@
       "dominic zvada",
       "giants kicker",
       "zvada"
-     ],
-     "health": false
-    },
-    {
-     "term": "mike florio joe mixon report",
-     "volume": 2000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T22:40:00Z",
-     "related": [
-      "mike florio joe mixon report",
-      "joe mixon seahawks debut"
      ],
      "health": false
     },
@@ -5380,13 +5400,14 @@
      "health": false
     },
     {
-     "term": "steve gleason",
-     "volume": 500,
-     "pct": 100,
+     "term": "mike florio joe mixon report",
+     "volume": 2000,
+     "pct": 50,
      "active": false,
-     "started": "2026-12-29T12:20:00Z",
+     "started": "2026-12-28T22:40:00Z",
      "related": [
-      "steve gleason"
+      "mike florio joe mixon report",
+      "joe mixon seahawks debut"
      ],
      "health": false
     },
@@ -5402,6 +5423,17 @@
      "health": false
     },
     {
+     "term": "steve gleason",
+     "volume": 500,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T12:20:00Z",
+     "related": [
+      "steve gleason"
+     ],
+     "health": false
+    },
+    {
      "term": "devin singletary",
      "volume": 2000,
      "pct": 200,
@@ -5411,17 +5443,6 @@
       "devin singletary",
       "singletary",
       "singletary giants"
-     ],
-     "health": false
-    },
-    {
-     "term": "inmigración irregular",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T10:00:00Z",
-     "related": [
-      "inmigración irregular"
      ],
      "health": false
     },
@@ -5440,25 +5461,13 @@
      "health": false
     },
     {
-     "term": "nieve",
-     "volume": 500,
-     "pct": 300,
+     "term": "inmigración irregular",
+     "volume": 200,
+     "pct": 100,
      "active": false,
-     "started": "2026-12-29T11:30:00Z",
+     "started": "2026-12-29T10:00:00Z",
      "related": [
-      "nieve"
-     ],
-     "health": false
-    },
-    {
-     "term": "jay-z super bowl performer requirements",
-     "volume": 1000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T13:00:00Z",
-     "related": [
-      "jay-z super bowl performer requirements",
-      "super bowl halftime show 2027"
+      "inmigración irregular"
      ],
      "health": false
     },
@@ -5475,6 +5484,17 @@
      "health": false
     },
     {
+     "term": "nieve",
+     "volume": 500,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T11:30:00Z",
+     "related": [
+      "nieve"
+     ],
+     "health": false
+    },
+    {
      "term": "arch manning nil valuation drop",
      "volume": 2000,
      "pct": 100,
@@ -5482,6 +5502,18 @@
      "started": "2026-12-28T17:20:00Z",
      "related": [
       "arch manning nil valuation drop"
+     ],
+     "health": false
+    },
+    {
+     "term": "jay-z super bowl performer requirements",
+     "volume": 1000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T13:00:00Z",
+     "related": [
+      "jay-z super bowl performer requirements",
+      "super bowl halftime show 2027"
      ],
      "health": false
     },
@@ -5497,17 +5529,6 @@
      "health": false
     },
     {
-     "term": "stable ronaldo",
-     "volume": 500,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T06:30:00Z",
-     "related": [
-      "stable ronaldo"
-     ],
-     "health": false
-    },
-    {
      "term": "cholangiocarcinoma",
      "volume": 2000,
      "pct": 75,
@@ -5519,13 +5540,13 @@
      "health": true
     },
     {
-     "term": "bud dupree",
-     "volume": 200,
+     "term": "stable ronaldo",
+     "volume": 500,
      "pct": 100,
      "active": false,
-     "started": "2026-12-29T11:10:00Z",
+     "started": "2026-12-29T06:30:00Z",
      "related": [
-      "bud dupree"
+      "stable ronaldo"
      ],
      "health": false
     },
@@ -5562,6 +5583,28 @@
      "started": "2026-12-28T21:50:00Z",
      "related": [
       "deadpool wolverine in avengers doomsday"
+     ],
+     "health": false
+    },
+    {
+     "term": "bud dupree",
+     "volume": 200,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T11:10:00Z",
+     "related": [
+      "bud dupree"
+     ],
+     "health": false
+    },
+    {
+     "term": "has rudy gobert ever made a 3",
+     "volume": 1000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T05:50:00Z",
+     "related": [
+      "has rudy gobert ever made a 3"
      ],
      "health": false
     },
@@ -5637,6 +5680,17 @@
      "health": false
     },
     {
+     "term": "kate bishop avengers doomsday memes",
+     "volume": 2000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T16:20:00Z",
+     "related": [
+      "kate bishop avengers doomsday memes"
+     ],
+     "health": false
+    },
+    {
      "term": "ali larter",
      "volume": 500,
      "pct": 75,
@@ -5648,13 +5702,13 @@
      "health": false
     },
     {
-     "term": "kate bishop avengers doomsday memes",
+     "term": "amd chip export law january",
      "volume": 2000,
-     "pct": 200,
+     "pct": 75,
      "active": false,
-     "started": "2026-12-28T16:20:00Z",
+     "started": "2026-12-28T23:40:00Z",
      "related": [
-      "kate bishop avengers doomsday memes"
+      "amd chip export law january"
      ],
      "health": false
     },
@@ -5667,29 +5721,6 @@
      "related": [
       "lake tahoe weather",
       "lake tahoe"
-     ],
-     "health": false
-    },
-    {
-     "term": "snow storm weather forecast",
-     "volume": 1000,
-     "pct": 900,
-     "active": false,
-     "started": "2026-12-29T12:00:00Z",
-     "related": [
-      "snow storm weather forecast",
-      "long island"
-     ],
-     "health": false
-    },
-    {
-     "term": "amd chip export law january",
-     "volume": 2000,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T23:40:00Z",
-     "related": [
-      "amd chip export law january"
      ],
      "health": false
     },
@@ -5718,13 +5749,14 @@
      "health": false
     },
     {
-     "term": "mta",
-     "volume": 200,
-     "pct": 75,
+     "term": "snow storm weather forecast",
+     "volume": 1000,
+     "pct": 900,
      "active": false,
-     "started": "2026-12-29T13:50:00Z",
+     "started": "2026-12-29T12:00:00Z",
      "related": [
-      "mta"
+      "snow storm weather forecast",
+      "long island"
      ],
      "health": false
     },
@@ -5740,13 +5772,13 @@
      "health": false
     },
     {
-     "term": "2027",
+     "term": "mta",
      "volume": 200,
-     "pct": 50,
+     "pct": 75,
      "active": false,
-     "started": "2026-12-29T11:30:00Z",
+     "started": "2026-12-29T13:50:00Z",
      "related": [
-      "2027"
+      "mta"
      ],
      "health": false
     },
@@ -5762,17 +5794,6 @@
      "health": false
     },
     {
-     "term": "scott van pelt",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T01:00:00Z",
-     "related": [
-      "scott van pelt"
-     ],
-     "health": false
-    },
-    {
      "term": "lakers 7-2 center acquisition",
      "volume": 2000,
      "pct": 100,
@@ -5780,6 +5801,17 @@
      "started": "2026-12-28T17:30:00Z",
      "related": [
       "lakers 7-2 center acquisition"
+     ],
+     "health": false
+    },
+    {
+     "term": "scott van pelt",
+     "volume": 1000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T01:00:00Z",
+     "related": [
+      "scott van pelt"
      ],
      "health": false
     },
@@ -5818,6 +5850,17 @@
      "health": false
     },
     {
+     "term": "2027",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T11:30:00Z",
+     "related": [
+      "2027"
+     ],
+     "health": false
+    },
+    {
      "term": "miami airport",
      "volume": 2000,
      "pct": 75,
@@ -5825,17 +5868,6 @@
      "started": "2026-12-28T23:00:00Z",
      "related": [
       "miami airport"
-     ],
-     "health": false
-    },
-    {
-     "term": "kt tunstall",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T10:50:00Z",
-     "related": [
-      "kt tunstall"
      ],
      "health": false
     },
@@ -5851,6 +5883,17 @@
      "health": false
     },
     {
+     "term": "trump mexico",
+     "volume": 2000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T19:50:00Z",
+     "related": [
+      "trump mexico"
+     ],
+     "health": false
+    },
+    {
      "term": "dj reader",
      "volume": 1000,
      "pct": 200,
@@ -5862,13 +5905,13 @@
      "health": false
     },
     {
-     "term": "trump mexico",
-     "volume": 2000,
+     "term": "kt tunstall",
+     "volume": 200,
      "pct": 50,
      "active": false,
-     "started": "2026-12-28T19:50:00Z",
+     "started": "2026-12-29T10:50:00Z",
      "related": [
-      "trump mexico"
+      "kt tunstall"
      ],
      "health": false
     },
@@ -5907,17 +5950,6 @@
      "health": false
     },
     {
-     "term": "sofia vergara",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T07:50:00Z",
-     "related": [
-      "sofia vergara"
-     ],
-     "health": false
-    },
-    {
      "term": "lions injury report",
      "volume": 2000,
      "pct": 100,
@@ -5927,6 +5959,17 @@
       "lions injury report",
       "jevon holland",
       "is isaiah likely playing today"
+     ],
+     "health": false
+    },
+    {
+     "term": "sofia vergara",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T07:50:00Z",
+     "related": [
+      "sofia vergara"
      ],
      "health": false
     },
@@ -5942,6 +5985,18 @@
      "health": false
     },
     {
+     "term": "good morning america",
+     "volume": 1000,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T13:30:00Z",
+     "related": [
+      "good morning america",
+      "abc"
+     ],
+     "health": false
+    },
+    {
      "term": "bradley cooper",
      "volume": 500,
      "pct": 50,
@@ -5953,17 +6008,6 @@
      "health": false
     },
     {
-     "term": "kelly ripa",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T14:50:00Z",
-     "related": [
-      "kelly ripa"
-     ],
-     "health": false
-    },
-    {
      "term": "michael c hall dexter update",
      "volume": 1000,
      "pct": 50,
@@ -5971,41 +6015,6 @@
      "started": "2026-12-28T22:00:00Z",
      "related": [
       "michael c hall dexter update"
-     ],
-     "health": false
-    },
-    {
-     "term": "good morning america",
-     "volume": 100,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-29T13:30:00Z",
-     "related": [
-      "good morning america"
-     ],
-     "health": false
-    },
-    {
-     "term": "amy robach",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T12:00:00Z",
-     "related": [
-      "amy robach",
-      "marilee fiebig",
-      "andrew shue"
-     ],
-     "health": false
-    },
-    {
-     "term": "paige drummond gives sofia present",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T13:10:00Z",
-     "related": [
-      "paige drummond gives sofia present"
      ],
      "health": false
     },
@@ -6066,6 +6075,19 @@
      "health": false
     },
     {
+     "term": "amy robach",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T12:00:00Z",
+     "related": [
+      "amy robach",
+      "marilee fiebig",
+      "andrew shue"
+     ],
+     "health": false
+    },
+    {
      "term": "states raising minimum wage 2027",
      "volume": 1000,
      "pct": 50,
@@ -6090,13 +6112,13 @@
      "health": false
     },
     {
-     "term": "freezing fog",
-     "volume": 100,
+     "term": "paige drummond gives sofia present",
+     "volume": 200,
      "pct": 50,
      "active": false,
      "started": "2026-12-29T13:10:00Z",
      "related": [
-      "freezing fog"
+      "paige drummond gives sofia present"
      ],
      "health": false
     },
@@ -6112,28 +6134,6 @@
      "health": false
     },
     {
-     "term": "fireworks near me",
-     "volume": 2000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T15:50:00Z",
-     "related": [
-      "fireworks near me"
-     ],
-     "health": false
-    },
-    {
-     "term": "flood damage restoration near me",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T13:30:00Z",
-     "related": [
-      "flood damage restoration near me"
-     ],
-     "health": false
-    },
-    {
      "term": "james harden",
      "volume": 2000,
      "pct": 300,
@@ -6141,6 +6141,17 @@
      "started": "2026-12-29T01:40:00Z",
      "related": [
       "james harden"
+     ],
+     "health": false
+    },
+    {
+     "term": "freezing fog",
+     "volume": 100,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T13:10:00Z",
+     "related": [
+      "freezing fog"
      ],
      "health": false
     },
@@ -6167,13 +6178,13 @@
      "health": false
     },
     {
-     "term": "car chase",
+     "term": "kelly ripa",
      "volume": 200,
      "pct": 50,
      "active": false,
-     "started": "2026-12-29T14:10:00Z",
+     "started": "2026-12-29T14:50:00Z",
      "related": [
-      "car chase"
+      "kelly ripa"
      ],
      "health": false
     },
@@ -6203,13 +6214,13 @@
      "health": false
     },
     {
-     "term": "today show",
+     "term": "flood damage restoration near me",
      "volume": 200,
-     "pct": 50,
+     "pct": 100,
      "active": false,
-     "started": "2026-12-29T14:10:00Z",
+     "started": "2026-12-29T13:30:00Z",
      "related": [
-      "today show"
+      "flood damage restoration near me"
      ],
      "health": false
     },
@@ -6221,39 +6232,6 @@
      "started": "2026-12-28T22:30:00Z",
      "related": [
       "old dominion basketball"
-     ],
-     "health": false
-    },
-    {
-     "term": "brooks nader",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T11:30:00Z",
-     "related": [
-      "brooks nader"
-     ],
-     "health": false
-    },
-    {
-     "term": "trump approval rating",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T11:30:00Z",
-     "related": [
-      "trump approval rating"
-     ],
-     "health": false
-    },
-    {
-     "term": "eversource power outage",
-     "volume": 200,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-29T11:00:00Z",
-     "related": [
-      "eversource power outage"
      ],
      "health": false
     },
@@ -6282,6 +6260,17 @@
      "health": false
     },
     {
+     "term": "shedeur sanders stays in bounds",
+     "volume": 2000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T17:50:00Z",
+     "related": [
+      "shedeur sanders stays in bounds"
+     ],
+     "health": false
+    },
+    {
      "term": "rieger lorenz",
      "volume": 1000,
      "pct": 300,
@@ -6293,13 +6282,46 @@
      "health": false
     },
     {
-     "term": "shedeur sanders stays in bounds",
-     "volume": 2000,
+     "term": "brooks nader",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T11:30:00Z",
+     "related": [
+      "brooks nader"
+     ],
+     "health": false
+    },
+    {
+     "term": "trump approval rating",
+     "volume": 200,
      "pct": 100,
      "active": false,
-     "started": "2026-12-28T17:50:00Z",
+     "started": "2026-12-29T11:30:00Z",
      "related": [
-      "shedeur sanders stays in bounds"
+      "trump approval rating"
+     ],
+     "health": false
+    },
+    {
+     "term": "car chase",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T14:10:00Z",
+     "related": [
+      "car chase"
+     ],
+     "health": false
+    },
+    {
+     "term": "eversource power outage",
+     "volume": 200,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T11:00:00Z",
+     "related": [
+      "eversource power outage"
      ],
      "health": false
     },
@@ -6327,6 +6349,28 @@
      "health": false
     },
     {
+     "term": "today show",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T14:10:00Z",
+     "related": [
+      "today show"
+     ],
+     "health": false
+    },
+    {
+     "term": "tamara joseph",
+     "volume": 2000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T23:30:00Z",
+     "related": [
+      "tamara joseph"
+     ],
+     "health": false
+    },
+    {
      "term": "石油",
      "volume": 200,
      "pct": 75,
@@ -6349,17 +6393,6 @@
      "health": false
     },
     {
-     "term": "tamara joseph",
-     "volume": 2000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T23:30:00Z",
-     "related": [
-      "tamara joseph"
-     ],
-     "health": false
-    },
-    {
      "term": "magnus carlsen",
      "volume": 200,
      "pct": 50,
@@ -6371,24 +6404,13 @@
      "health": false
     },
     {
-     "term": "best picture winners",
-     "volume": 100,
+     "term": "carlos alcaraz",
+     "volume": 1000,
      "pct": 100,
      "active": false,
-     "started": "2026-12-29T13:20:00Z",
+     "started": "2026-12-28T16:30:00Z",
      "related": [
-      "best picture winners"
-     ],
-     "health": false
-    },
-    {
-     "term": "michael schumacher",
-     "volume": 100,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T12:50:00Z",
-     "related": [
-      "michael schumacher"
+      "carlos alcaraz"
      ],
      "health": false
     },
@@ -6405,13 +6427,35 @@
      "health": false
     },
     {
-     "term": "carlos alcaraz",
+     "term": "blue jays vladimir guerrero jr",
      "volume": 1000,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-28T16:20:00Z",
+     "related": [
+      "blue jays vladimir guerrero jr"
+     ],
+     "health": false
+    },
+    {
+     "term": "michael schumacher",
+     "volume": 100,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T12:50:00Z",
+     "related": [
+      "michael schumacher"
+     ],
+     "health": false
+    },
+    {
+     "term": "best picture winners",
+     "volume": 100,
      "pct": 100,
      "active": false,
-     "started": "2026-12-28T16:30:00Z",
+     "started": "2026-12-29T13:20:00Z",
      "related": [
-      "carlos alcaraz"
+      "best picture winners"
      ],
      "health": false
     },
@@ -6423,17 +6467,6 @@
      "started": "2026-12-29T08:30:00Z",
      "related": [
       "joseph zada"
-     ],
-     "health": false
-    },
-    {
-     "term": "blue jays vladimir guerrero jr",
-     "volume": 1000,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T16:20:00Z",
-     "related": [
-      "blue jays vladimir guerrero jr"
      ],
      "health": false
     },
@@ -6459,17 +6492,6 @@
      "related": [
       "lions coach",
       "detroit lions coach"
-     ],
-     "health": false
-    },
-    {
-     "term": "wmur",
-     "volume": 200,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T11:30:00Z",
-     "related": [
-      "wmur"
      ],
      "health": false
     },
@@ -6529,14 +6551,13 @@
      "health": false
     },
     {
-     "term": "primetime",
-     "volume": 1000,
-     "pct": 50,
+     "term": "wmur",
+     "volume": 200,
+     "pct": 200,
      "active": false,
-     "started": "2026-12-29T02:20:00Z",
+     "started": "2026-12-29T11:30:00Z",
      "related": [
-      "primetime",
-      "a24"
+      "wmur"
      ],
      "health": false
     },
@@ -6548,6 +6569,18 @@
      "started": "2026-12-28T21:20:00Z",
      "related": [
       "air jordan 72 sp launch"
+     ],
+     "health": false
+    },
+    {
+     "term": "primetime",
+     "volume": 1000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T02:20:00Z",
+     "related": [
+      "primetime",
+      "a24"
      ],
      "health": false
     },
@@ -6586,17 +6619,6 @@
      "health": false
     },
     {
-     "term": "portland press herald",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T11:30:00Z",
-     "related": [
-      "portland press herald"
-     ],
-     "health": false
-    },
-    {
      "term": "the spot hulu",
      "volume": 1000,
      "pct": 200,
@@ -6621,17 +6643,6 @@
      "health": false
     },
     {
-     "term": "jack black",
-     "volume": 500,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T05:40:00Z",
-     "related": [
-      "jack black"
-     ],
-     "health": false
-    },
-    {
      "term": "six season fx spy series",
      "volume": 1000,
      "pct": 50,
@@ -6639,6 +6650,17 @@
      "started": "2026-12-29T00:40:00Z",
      "related": [
       "six season fx spy series"
+     ],
+     "health": false
+    },
+    {
+     "term": "jack black",
+     "volume": 500,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T05:40:00Z",
+     "related": [
+      "jack black"
      ],
      "health": false
     },
@@ -6655,13 +6677,13 @@
      "health": false
     },
     {
-     "term": "weather miami",
+     "term": "portland press herald",
      "volume": 200,
-     "pct": 75,
+     "pct": 50,
      "active": false,
-     "started": "2026-12-29T12:20:00Z",
+     "started": "2026-12-29T11:30:00Z",
      "related": [
-      "weather miami"
+      "portland press herald"
      ],
      "health": false
     },
@@ -6699,6 +6721,17 @@
      "health": false
     },
     {
+     "term": "weather miami",
+     "volume": 200,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T12:20:00Z",
+     "related": [
+      "weather miami"
+     ],
+     "health": false
+    },
+    {
      "term": "dog rescued from well",
      "volume": 1000,
      "pct": 75,
@@ -6706,17 +6739,6 @@
      "started": "2026-12-28T20:30:00Z",
      "related": [
       "dog rescued from well"
-     ],
-     "health": false
-    },
-    {
-     "term": "wcax",
-     "volume": 100,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-29T11:40:00Z",
-     "related": [
-      "wcax"
      ],
      "health": false
     },
@@ -6756,28 +6778,6 @@
      "health": false
     },
     {
-     "term": "sports",
-     "volume": 500,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T11:30:00Z",
-     "related": [
-      "sports"
-     ],
-     "health": false
-    },
-    {
-     "term": "10 year treasury yield",
-     "volume": 100,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T12:30:00Z",
-     "related": [
-      "10 year treasury yield"
-     ],
-     "health": false
-    },
-    {
      "term": "johni broome",
      "volume": 500,
      "pct": 75,
@@ -6789,13 +6789,13 @@
      "health": false
     },
     {
-     "term": "winnipeg jets",
-     "volume": 1000,
-     "pct": 50,
+     "term": "wcax",
+     "volume": 100,
+     "pct": 75,
      "active": false,
-     "started": "2026-12-29T00:30:00Z",
+     "started": "2026-12-29T11:40:00Z",
      "related": [
-      "winnipeg jets"
+      "wcax"
      ],
      "health": false
     },
@@ -6811,6 +6811,17 @@
      "health": false
     },
     {
+     "term": "sports",
+     "volume": 500,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T11:30:00Z",
+     "related": [
+      "sports"
+     ],
+     "health": false
+    },
+    {
      "term": "james franklin",
      "volume": 1000,
      "pct": 50,
@@ -6818,6 +6829,17 @@
      "started": "2026-12-28T20:00:00Z",
      "related": [
       "james franklin"
+     ],
+     "health": false
+    },
+    {
+     "term": "10 year treasury yield",
+     "volume": 100,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T12:30:00Z",
+     "related": [
+      "10 year treasury yield"
      ],
      "health": false
     },
@@ -6856,24 +6878,13 @@
      "health": false
     },
     {
-     "term": "truck driver",
-     "volume": 100,
-     "pct": 50,
+     "term": "tarleton state basketball",
+     "volume": 500,
+     "pct": 75,
      "active": false,
-     "started": "2026-12-29T12:10:00Z",
+     "started": "2026-12-29T01:40:00Z",
      "related": [
-      "truck driver"
-     ],
-     "health": false
-    },
-    {
-     "term": "abc",
-     "volume": 1000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T01:20:00Z",
-     "related": [
-      "abc"
+      "tarleton state basketball"
      ],
      "health": false
     },
@@ -6889,13 +6900,13 @@
      "health": false
     },
     {
-     "term": "tarleton state basketball",
-     "volume": 500,
-     "pct": 75,
+     "term": "truck driver",
+     "volume": 100,
+     "pct": 50,
      "active": false,
-     "started": "2026-12-29T01:40:00Z",
+     "started": "2026-12-29T12:10:00Z",
      "related": [
-      "tarleton state basketball"
+      "truck driver"
      ],
      "health": false
     },
@@ -6933,28 +6944,6 @@
      "health": false
     },
     {
-     "term": "jennifer connelly",
-     "volume": 100,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-29T12:00:00Z",
-     "related": [
-      "jennifer connelly"
-     ],
-     "health": false
-    },
-    {
-     "term": "medically frail medicaid exemption lawsuit",
-     "volume": 100,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T13:10:00Z",
-     "related": [
-      "medically frail medicaid exemption lawsuit"
-     ],
-     "health": false
-    },
-    {
      "term": "vaki lions",
      "volume": 500,
      "pct": 100,
@@ -6962,6 +6951,17 @@
      "started": "2026-12-29T03:10:00Z",
      "related": [
       "vaki lions"
+     ],
+     "health": false
+    },
+    {
+     "term": "jennifer connelly",
+     "volume": 100,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T12:00:00Z",
+     "related": [
+      "jennifer connelly"
      ],
      "health": false
     },
@@ -6988,6 +6988,17 @@
      "health": false
     },
     {
+     "term": "medically frail medicaid exemption lawsuit",
+     "volume": 100,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T13:10:00Z",
+     "related": [
+      "medically frail medicaid exemption lawsuit"
+     ],
+     "health": false
+    },
+    {
      "term": "harvard vs texas",
      "volume": 500,
      "pct": 50,
@@ -6999,25 +7010,14 @@
      "health": false
     },
     {
-     "term": "zoo",
+     "term": "polymarket",
      "volume": 100,
      "pct": 100,
      "active": false,
      "started": "2026-12-29T10:20:00Z",
      "related": [
-      "zoo"
-     ],
-     "health": false
-    },
-    {
-     "term": "commanders standings",
-     "volume": 500,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T04:20:00Z",
-     "related": [
-      "commanders standings",
-      "power"
+      "polymarket",
+      "times of india"
      ],
      "health": false
     },
@@ -7044,14 +7044,13 @@
      "health": false
     },
     {
-     "term": "incarnate word cardinals men's basketball vs arizona wildcats men's basketball",
-     "volume": 500,
+     "term": "zoo",
+     "volume": 100,
      "pct": 100,
      "active": false,
-     "started": "2026-12-29T04:30:00Z",
+     "started": "2026-12-29T10:20:00Z",
      "related": [
-      "incarnate word cardinals men's basketball vs arizona wildcats men's basketball",
-      "u of a basketball"
+      "zoo"
      ],
      "health": false
     },
@@ -7068,15 +7067,16 @@
      "health": false
     },
     {
-     "term": "va",
-     "volume": 100,
+     "term": "incarnate word cardinals men's basketball vs arizona wildcats men's basketball",
+     "volume": 500,
      "pct": 100,
      "active": false,
-     "started": "2026-12-29T10:30:00Z",
+     "started": "2026-12-29T04:30:00Z",
      "related": [
-      "va"
+      "incarnate word cardinals men's basketball vs arizona wildcats men's basketball",
+      "u of a basketball"
      ],
-     "health": true
+     "health": false
     },
     {
      "term": "san francisco weather",
@@ -7099,6 +7099,17 @@
       "fc porto vs c.d. nacional standings"
      ],
      "health": false
+    },
+    {
+     "term": "va",
+     "volume": 100,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T10:30:00Z",
+     "related": [
+      "va"
+     ],
+     "health": true
     },
     {
      "term": "elizabeth holmes documentary",
@@ -7170,17 +7181,6 @@
      "health": false
     },
     {
-     "term": "nate bargatze",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T04:50:00Z",
-     "related": [
-      "nate bargatze"
-     ],
-     "health": false
-    },
-    {
      "term": "aeropuerto internacional de miami",
      "volume": 500,
      "pct": 75,
@@ -7192,13 +7192,13 @@
      "health": false
     },
     {
-     "term": "walker scobell",
+     "term": "nate bargatze",
      "volume": 200,
-     "pct": 50,
+     "pct": 100,
      "active": false,
-     "started": "2026-12-29T06:10:00Z",
+     "started": "2026-12-29T04:50:00Z",
      "related": [
-      "walker scobell"
+      "nate bargatze"
      ],
      "health": false
     },
@@ -7210,6 +7210,17 @@
      "started": "2026-12-28T21:00:00Z",
      "related": [
       "stock market index"
+     ],
+     "health": false
+    },
+    {
+     "term": "walker scobell",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T06:10:00Z",
+     "related": [
+      "walker scobell"
      ],
      "health": false
     },
@@ -7236,17 +7247,6 @@
      "health": false
     },
     {
-     "term": "polymarket",
-     "volume": 100,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T10:20:00Z",
-     "related": [
-      "polymarket"
-     ],
-     "health": false
-    },
-    {
      "term": "ralph fiennes",
      "volume": 200,
      "pct": 50,
@@ -7258,13 +7258,13 @@
      "health": false
     },
     {
-     "term": "ilhan omar",
-     "volume": 100,
+     "term": "new movies to stream",
+     "volume": 500,
      "pct": 75,
      "active": false,
-     "started": "2026-12-29T12:00:00Z",
+     "started": "2026-12-29T00:50:00Z",
      "related": [
-      "ilhan omar"
+      "new movies to stream"
      ],
      "health": false
     },
@@ -7276,17 +7276,6 @@
      "started": "2026-12-29T03:20:00Z",
      "related": [
       "sam merrill"
-     ],
-     "health": false
-    },
-    {
-     "term": "new movies to stream",
-     "volume": 500,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-29T00:50:00Z",
-     "related": [
-      "new movies to stream"
      ],
      "health": false
     },
@@ -7309,6 +7298,17 @@
      "started": "2026-12-29T03:40:00Z",
      "related": [
       "elle fanning"
+     ],
+     "health": false
+    },
+    {
+     "term": "ilhan omar",
+     "volume": 100,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T12:00:00Z",
+     "related": [
+      "ilhan omar"
      ],
      "health": false
     },
@@ -7346,17 +7346,6 @@
      "health": false
     },
     {
-     "term": "the wall street journal",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T02:30:00Z",
-     "related": [
-      "the wall street journal"
-     ],
-     "health": false
-    },
-    {
      "term": "patrick ricard",
      "volume": 200,
      "pct": 50,
@@ -7364,6 +7353,17 @@
      "started": "2026-12-29T02:00:00Z",
      "related": [
       "patrick ricard"
+     ],
+     "health": false
+    },
+    {
+     "term": "the wall street journal",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T02:30:00Z",
+     "related": [
+      "the wall street journal"
      ],
      "health": false
     },
@@ -7447,17 +7447,6 @@
      "health": false
     },
     {
-     "term": "blueface",
-     "volume": 100,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T08:40:00Z",
-     "related": [
-      "blueface"
-     ],
-     "health": false
-    },
-    {
      "term": "geraldo rivera",
      "volume": 200,
      "pct": 75,
@@ -7465,6 +7454,17 @@
      "started": "2026-12-29T05:00:00Z",
      "related": [
       "geraldo rivera"
+     ],
+     "health": false
+    },
+    {
+     "term": "blueface",
+     "volume": 100,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-29T08:40:00Z",
+     "related": [
+      "blueface"
      ],
      "health": false
     },
@@ -7524,17 +7524,6 @@
      "health": false
     },
     {
-     "term": "lea seydoux",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T06:20:00Z",
-     "related": [
-      "lea seydoux"
-     ],
-     "health": false
-    },
-    {
      "term": "syracuse vs duke",
      "volume": 200,
      "pct": 50,
@@ -7542,6 +7531,17 @@
      "started": "2026-12-28T23:50:00Z",
      "related": [
       "syracuse vs duke"
+     ],
+     "health": false
+    },
+    {
+     "term": "lea seydoux",
+     "volume": 200,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T06:20:00Z",
+     "related": [
+      "lea seydoux"
      ],
      "health": false
     },
@@ -7590,6 +7590,17 @@
      "health": false
     },
     {
+     "term": "is tom llamas cuban",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T23:50:00Z",
+     "related": [
+      "is tom llamas cuban"
+     ],
+     "health": false
+    },
+    {
      "term": "sf weather",
      "volume": 200,
      "pct": 50,
@@ -7598,17 +7609,6 @@
      "related": [
       "sf weather",
       "weather san francisco"
-     ],
-     "health": false
-    },
-    {
-     "term": "is tom llamas cuban",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T23:50:00Z",
-     "related": [
-      "is tom llamas cuban"
      ],
      "health": false
     },
@@ -7851,8 +7851,8 @@
       "yellowstone cast member boots southerland",
       "marlin southerland",
       "actor",
-      "yellowstone actor boots southerland",
-      "yellowstone actor dies"
+      "wade morrow",
+      "yellowstone actor boots southerland"
      ],
      "health": false
     },
@@ -7970,17 +7970,6 @@
      "health": false
     },
     {
-     "term": "dominion power outage",
-     "volume": 10000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-28T10:30:00Z",
-     "related": [
-      "dominion power outage"
-     ],
-     "health": false
-    },
-    {
      "term": "taiwan",
      "volume": 20000,
      "pct": 100,
@@ -7995,13 +7984,13 @@
      "health": false
     },
     {
-     "term": "martin luther king day 2027",
-     "volume": 5000,
-     "pct": 100,
+     "term": "dominion power outage",
+     "volume": 10000,
+     "pct": 200,
      "active": true,
-     "started": "2026-12-28T10:50:00Z",
+     "started": "2026-12-28T10:30:00Z",
      "related": [
-      "martin luther king day 2027"
+      "dominion power outage"
      ],
      "health": false
     },
@@ -8017,6 +8006,17 @@
      "health": false
     },
     {
+     "term": "martin luther king day 2027",
+     "volume": 5000,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-28T10:50:00Z",
+     "related": [
+      "martin luther king day 2027"
+     ],
+     "health": false
+    },
+    {
      "term": "happy new year",
      "volume": 5000,
      "pct": 100,
@@ -8024,20 +8024,6 @@
      "started": "2026-12-28T12:10:00Z",
      "related": [
       "happy new year"
-     ],
-     "health": false
-    },
-    {
-     "term": "pope leo dog",
-     "volume": 10000,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-28T01:10:00Z",
-     "related": [
-      "pope leo dog",
-      "chow chow",
-      "pope dog",
-      "pope leo chow chow puppy"
      ],
      "health": false
     },
@@ -8081,18 +8067,6 @@
       "blue star donuts",
       "blue",
       "doughnut"
-     ],
-     "health": false
-    },
-    {
-     "term": "new years eve",
-     "volume": 5000,
-     "pct": 50,
-     "active": true,
-     "started": "2026-12-27T15:50:00Z",
-     "related": [
-      "new years eve",
-      "kiribati"
      ],
      "health": false
     },
@@ -8239,8 +8213,7 @@
      "active": false,
      "started": "2026-12-28T02:50:00Z",
      "related": [
-      "2027 state minimum wage increases",
-      "states raising minimum wage 2027"
+      "2027 state minimum wage increases"
      ],
      "health": false
     },
@@ -8341,6 +8314,18 @@
       "clippers",
       "76ers - clippers",
       "clippers vs 76ers"
+     ],
+     "health": false
+    },
+    {
+     "term": "equifax settlement",
+     "volume": 10000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T11:40:00Z",
+     "related": [
+      "equifax settlement",
+      "equifax credit score settlement"
      ],
      "health": false
     },
@@ -8624,6 +8609,19 @@
      "health": false
     },
     {
+     "term": "aaron glenn",
+     "volume": 20000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-27T17:50:00Z",
+     "related": [
+      "aaron glenn",
+      "saints nfl standings",
+      "jets coach"
+     ],
+     "health": false
+    },
+    {
      "term": "andy garcia",
      "volume": 20000,
      "pct": 1000,
@@ -8631,17 +8629,6 @@
      "started": "2026-12-28T01:10:00Z",
      "related": [
       "andy garcia"
-     ],
-     "health": false
-    },
-    {
-     "term": "aaron glenn",
-     "volume": 10000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-27T17:50:00Z",
-     "related": [
-      "aaron glenn"
      ],
      "health": false
     },
@@ -8799,21 +8786,6 @@
      "health": false
     },
     {
-     "term": "manchester united",
-     "volume": 100000,
-     "pct": 600,
-     "active": false,
-     "started": "2026-12-27T15:50:00Z",
-     "related": [
-      "manchester united",
-      "manchester united f.c. vs nottingham forest standings",
-      "man utd",
-      "man united",
-      "premier league table"
-     ],
-     "health": false
-    },
-    {
      "term": "lupillo rivera",
      "volume": 10000,
      "pct": 100,
@@ -8866,17 +8838,6 @@
      "health": false
     },
     {
-     "term": "us news",
-     "volume": 5000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T07:40:00Z",
-     "related": [
-      "us news"
-     ],
-     "health": false
-    },
-    {
      "term": "costco wholesale corp",
      "volume": 10000,
      "pct": 400,
@@ -8884,6 +8845,17 @@
      "started": "2026-12-27T22:00:00Z",
      "related": [
       "costco wholesale corp"
+     ],
+     "health": false
+    },
+    {
+     "term": "us news",
+     "volume": 5000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T07:40:00Z",
+     "related": [
+      "us news"
      ],
      "health": false
     },
@@ -8950,17 +8922,6 @@
      "health": false
     },
     {
-     "term": "ronit kanuga",
-     "volume": 2000,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T15:00:00Z",
-     "related": [
-      "ronit kanuga"
-     ],
-     "health": false
-    },
-    {
      "term": "guy ritchie",
      "volume": 5000,
      "pct": 100,
@@ -8984,6 +8945,29 @@
      "health": false
     },
     {
+     "term": "ronit kanuga",
+     "volume": 2000,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-28T15:00:00Z",
+     "related": [
+      "ronit kanuga"
+     ],
+     "health": false
+    },
+    {
+     "term": "bucks vs magic",
+     "volume": 20000,
+     "pct": 1000,
+     "active": false,
+     "started": "2026-12-27T22:10:00Z",
+     "related": [
+      "bucks vs magic",
+      "milwaukee bucks vs orlando magic"
+     ],
+     "health": false
+    },
+    {
      "term": "pokemon winds and waves gameplay leaks",
      "volume": 10000,
      "pct": 100,
@@ -8997,14 +8981,17 @@
      "health": false
     },
     {
-     "term": "bucks vs magic",
-     "volume": 20000,
+     "term": "manchester united f.c. vs nottingham forest standings",
+     "volume": 50000,
      "pct": 1000,
      "active": false,
-     "started": "2026-12-27T22:10:00Z",
+     "started": "2026-12-27T17:50:00Z",
      "related": [
-      "bucks vs magic",
-      "milwaukee bucks vs orlando magic"
+      "manchester united f.c. vs nottingham forest standings",
+      "man utd",
+      "man united",
+      "premier league table",
+      "manchester united f.c. vs nottingham forest"
      ],
      "health": false
     },
@@ -9478,17 +9465,6 @@
      "health": false
     },
     {
-     "term": "nyt",
-     "volume": 5000,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T08:00:00Z",
-     "related": [
-      "nyt"
-     ],
-     "health": false
-    },
-    {
      "term": "david howard thornton",
      "volume": 10000,
      "pct": 200,
@@ -9497,6 +9473,17 @@
      "related": [
       "david howard thornton",
       "robert eggers terrifier"
+     ],
+     "health": false
+    },
+    {
+     "term": "nyt",
+     "volume": 5000,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-28T08:00:00Z",
+     "related": [
+      "nyt"
      ],
      "health": false
     },
@@ -9653,17 +9640,6 @@
      "health": false
     },
     {
-     "term": "life after winning huge jackpot",
-     "volume": 2000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T03:20:00Z",
-     "related": [
-      "life after winning huge jackpot"
-     ],
-     "health": false
-    },
-    {
      "term": "kick",
      "volume": 10000,
      "pct": 100,
@@ -9671,6 +9647,17 @@
      "started": "2026-12-28T00:40:00Z",
      "related": [
       "kick"
+     ],
+     "health": false
+    },
+    {
+     "term": "life after winning huge jackpot",
+     "volume": 2000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T03:20:00Z",
+     "related": [
+      "life after winning huge jackpot"
      ],
      "health": false
     },
@@ -9734,21 +9721,6 @@
      "health": false
     },
     {
-     "term": "dow jones",
-     "volume": 20000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T15:00:00Z",
-     "related": [
-      "dow jones",
-      "stock futures",
-      "dow",
-      "stock market futures",
-      "dow jones today"
-     ],
-     "health": false
-    },
-    {
      "term": "bruins vs devils",
      "volume": 10000,
      "pct": 1000,
@@ -9762,13 +9734,17 @@
      "health": false
     },
     {
-     "term": "man u",
-     "volume": 10000,
-     "pct": 600,
+     "term": "dow jones",
+     "volume": 20000,
+     "pct": 50,
      "active": false,
-     "started": "2026-12-27T15:50:00Z",
+     "started": "2026-12-28T15:00:00Z",
      "related": [
-      "man u"
+      "dow jones",
+      "stock futures",
+      "dow",
+      "stock market futures",
+      "dow jones today"
      ],
      "health": false
     },
@@ -10069,6 +10045,19 @@
      "health": false
     },
     {
+     "term": "wsj",
+     "volume": 2000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T08:40:00Z",
+     "related": [
+      "wsj",
+      "polymarket",
+      "times of india"
+     ],
+     "health": false
+    },
+    {
      "term": "sean patrick thomas",
      "volume": 2000,
      "pct": 200,
@@ -10128,14 +10117,13 @@
      "health": false
     },
     {
-     "term": "wsj",
-     "volume": 2000,
-     "pct": 50,
+     "term": "angie harmon",
+     "volume": 5000,
+     "pct": 700,
      "active": false,
-     "started": "2026-12-28T08:40:00Z",
+     "started": "2026-12-28T03:20:00Z",
      "related": [
-      "wsj",
-      "polymarket"
+      "angie harmon"
      ],
      "health": false
     },
@@ -10152,17 +10140,6 @@
      "health": false
     },
     {
-     "term": "angie harmon",
-     "volume": 5000,
-     "pct": 700,
-     "active": false,
-     "started": "2026-12-28T03:20:00Z",
-     "related": [
-      "angie harmon"
-     ],
-     "health": false
-    },
-    {
      "term": "jk dobbins",
      "volume": 5000,
      "pct": 1000,
@@ -10171,6 +10148,17 @@
      "related": [
       "jk dobbins",
       "j.k. dobbins"
+     ],
+     "health": false
+    },
+    {
+     "term": "fireworks near me",
+     "volume": 2000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T15:50:00Z",
+     "related": [
+      "fireworks near me"
      ],
      "health": false
     },
@@ -10269,17 +10257,6 @@
      "health": false
     },
     {
-     "term": "ncis",
-     "volume": 2000,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-28T12:00:00Z",
-     "related": [
-      "ncis"
-     ],
-     "health": false
-    },
-    {
      "term": "billionaire forecast spacex stock",
      "volume": 2000,
      "pct": 75,
@@ -10374,17 +10351,6 @@
      "health": false
     },
     {
-     "term": "minimum wage",
-     "volume": 2000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T02:10:00Z",
-     "related": [
-      "minimum wage"
-     ],
-     "health": false
-    },
-    {
      "term": "breece hall",
      "volume": 2000,
      "pct": 300,
@@ -10392,6 +10358,17 @@
      "started": "2026-12-27T18:40:00Z",
      "related": [
       "breece hall"
+     ],
+     "health": false
+    },
+    {
+     "term": "minimum wage",
+     "volume": 2000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T02:10:00Z",
+     "related": [
+      "minimum wage"
      ],
      "health": false
     },
@@ -10429,17 +10406,6 @@
      "health": false
     },
     {
-     "term": "washington post",
-     "volume": 2000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T10:00:00Z",
-     "related": [
-      "washington post"
-     ],
-     "health": false
-    },
-    {
      "term": "jarrett allen",
      "volume": 2000,
      "pct": 50,
@@ -10447,6 +10413,17 @@
      "started": "2026-12-28T03:30:00Z",
      "related": [
       "jarrett allen"
+     ],
+     "health": false
+    },
+    {
+     "term": "washington post",
+     "volume": 2000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T10:00:00Z",
+     "related": [
+      "washington post"
      ],
      "health": false
     },
@@ -10462,17 +10439,6 @@
      "health": false
     },
     {
-     "term": "emma raducanu",
-     "volume": 2000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T13:40:00Z",
-     "related": [
-      "emma raducanu"
-     ],
-     "health": false
-    },
-    {
      "term": "when does the new congress get sworn in",
      "volume": 2000,
      "pct": 75,
@@ -10482,6 +10448,17 @@
       "when does the new congress get sworn in",
       "huffington post",
       "huffpost"
+     ],
+     "health": false
+    },
+    {
+     "term": "emma raducanu",
+     "volume": 2000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T13:40:00Z",
+     "related": [
+      "emma raducanu"
      ],
      "health": false
     },
@@ -10526,17 +10503,6 @@
      "health": false
     },
     {
-     "term": "oscar piastri future f1 rumors",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T13:30:00Z",
-     "related": [
-      "oscar piastri future f1 rumors"
-     ],
-     "health": false
-    },
-    {
      "term": "joe biden",
      "volume": 1000,
      "pct": 100,
@@ -10544,6 +10510,17 @@
      "started": "2026-12-28T05:20:00Z",
      "related": [
       "joe biden"
+     ],
+     "health": false
+    },
+    {
+     "term": "oscar piastri future f1 rumors",
+     "volume": 1000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T13:30:00Z",
+     "related": [
+      "oscar piastri future f1 rumors"
      ],
      "health": false
     },
@@ -10650,17 +10627,6 @@
      "health": false
     },
     {
-     "term": "health care",
-     "volume": 1000,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T14:20:00Z",
-     "related": [
-      "health care"
-     ],
-     "health": false
-    },
-    {
      "term": "isaiah williams",
      "volume": 2000,
      "pct": 500,
@@ -10668,6 +10634,17 @@
      "started": "2026-12-27T18:10:00Z",
      "related": [
       "isaiah williams"
+     ],
+     "health": false
+    },
+    {
+     "term": "health care",
+     "volume": 1000,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-28T14:20:00Z",
+     "related": [
+      "health care"
      ],
      "health": false
     },
@@ -10754,6 +10731,17 @@
      "health": false
     },
     {
+     "term": "real estate",
+     "volume": 2000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T09:50:00Z",
+     "related": [
+      "real estate"
+     ],
+     "health": false
+    },
+    {
      "term": "alcorn vs lsu",
      "volume": 2000,
      "pct": 200,
@@ -10762,17 +10750,6 @@
      "related": [
       "alcorn vs lsu",
       "harvard vs texas"
-     ],
-     "health": false
-    },
-    {
-     "term": "real estate",
-     "volume": 2000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T09:50:00Z",
-     "related": [
-      "real estate"
      ],
      "health": false
     },
@@ -10841,17 +10818,6 @@
      "health": false
     },
     {
-     "term": "brandon aubrey",
-     "volume": 2000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T01:20:00Z",
-     "related": [
-      "brandon aubrey"
-     ],
-     "health": false
-    },
-    {
      "term": "brian robinson jr.",
      "volume": 2000,
      "pct": 200,
@@ -10859,6 +10825,17 @@
      "started": "2026-12-27T18:20:00Z",
      "related": [
       "brian robinson jr."
+     ],
+     "health": false
+    },
+    {
+     "term": "brandon aubrey",
+     "volume": 2000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T01:20:00Z",
+     "related": [
+      "brandon aubrey"
      ],
      "health": false
     },
@@ -10940,17 +10917,6 @@
      "health": false
     },
     {
-     "term": "josh hines allen",
-     "volume": 2000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T02:30:00Z",
-     "related": [
-      "josh hines allen"
-     ],
-     "health": false
-    },
-    {
      "term": "lucy guo",
      "volume": 2000,
      "pct": 300,
@@ -10959,6 +10925,17 @@
      "related": [
       "lucy guo",
       "lucy guo website"
+     ],
+     "health": false
+    },
+    {
+     "term": "josh hines allen",
+     "volume": 2000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T02:30:00Z",
+     "related": [
+      "josh hines allen"
      ],
      "health": false
     },
@@ -11037,18 +11014,6 @@
      "health": false
     },
     {
-     "term": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T11:10:00Z",
-     "related": [
-      "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
-      "snowfall"
-     ],
-     "health": false
-    },
-    {
      "term": "cbs sunday morning",
      "volume": 1000,
      "pct": 100,
@@ -11119,18 +11084,6 @@
      "started": "2026-12-28T00:40:00Z",
      "related": [
       "thunderbolts"
-     ],
-     "health": false
-    },
-    {
-     "term": "saints nfl standings",
-     "volume": 10000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-27T21:30:00Z",
-     "related": [
-      "saints nfl standings",
-      "jets coach"
      ],
      "health": false
     },
@@ -11293,6 +11246,17 @@
      "health": false
     },
     {
+     "term": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
+     "volume": 500,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T11:10:00Z",
+     "related": [
+      "tell me about the latest news on the deadly snowfall and avalanches in kashmir."
+     ],
+     "health": false
+    },
+    {
      "term": "tankathon nfl",
      "volume": 2000,
      "pct": 50,
@@ -11316,17 +11280,6 @@
      "health": false
     },
     {
-     "term": "karrueche tran",
-     "volume": 1000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T03:20:00Z",
-     "related": [
-      "karrueche tran"
-     ],
-     "health": false
-    },
-    {
      "term": "tamyra mensah stock",
      "volume": 2000,
      "pct": 50,
@@ -11339,13 +11292,13 @@
      "health": false
     },
     {
-     "term": "melissa gilbert",
-     "volume": 2000,
+     "term": "karrueche tran",
+     "volume": 1000,
      "pct": 50,
      "active": false,
-     "started": "2026-12-27T15:50:00Z",
+     "started": "2026-12-28T03:20:00Z",
      "related": [
-      "melissa gilbert"
+      "karrueche tran"
      ],
      "health": false
     },
@@ -11417,17 +11370,6 @@
      "health": false
     },
     {
-     "term": "ceedee lamb nfl fines",
-     "volume": 1000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T05:00:00Z",
-     "related": [
-      "ceedee lamb nfl fines"
-     ],
-     "health": false
-    },
-    {
      "term": "storm schedule connecticut monday",
      "volume": 2000,
      "pct": 100,
@@ -11435,6 +11377,17 @@
      "started": "2026-12-27T22:00:00Z",
      "related": [
       "storm schedule connecticut monday"
+     ],
+     "health": false
+    },
+    {
+     "term": "ceedee lamb nfl fines",
+     "volume": 1000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T05:00:00Z",
+     "related": [
+      "ceedee lamb nfl fines"
      ],
      "health": false
     },
@@ -11521,17 +11474,6 @@
      "health": false
     },
     {
-     "term": "castro",
-     "volume": 1000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T12:00:00Z",
-     "related": [
-      "castro"
-     ],
-     "health": false
-    },
-    {
      "term": "falcons vs buccaneers",
      "volume": 1000,
      "pct": 100,
@@ -11577,6 +11519,17 @@
      "health": false
     },
     {
+     "term": "alan ritchson 2026 action thriller",
+     "volume": 2000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-27T17:00:00Z",
+     "related": [
+      "alan ritchson 2026 action thriller"
+     ],
+     "health": false
+    },
+    {
      "term": "oil prices today",
      "volume": 1000,
      "pct": 50,
@@ -11585,17 +11538,6 @@
      "related": [
       "oil prices today",
       "oil price today"
-     ],
-     "health": false
-    },
-    {
-     "term": "alan ritchson 2026 action thriller",
-     "volume": 2000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-27T17:00:00Z",
-     "related": [
-      "alan ritchson 2026 action thriller"
      ],
      "health": false
     },
@@ -11671,17 +11613,6 @@
      "health": false
     },
     {
-     "term": "jeff ross",
-     "volume": 500,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T13:40:00Z",
-     "related": [
-      "jeff ross"
-     ],
-     "health": false
-    },
-    {
      "term": "inter miami",
      "volume": 1000,
      "pct": 50,
@@ -11689,6 +11620,17 @@
      "started": "2026-12-27T19:00:00Z",
      "related": [
       "inter miami"
+     ],
+     "health": false
+    },
+    {
+     "term": "jeff ross",
+     "volume": 500,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T13:40:00Z",
+     "related": [
+      "jeff ross"
      ],
      "health": false
     },
@@ -12255,17 +12197,6 @@
      "health": false
     },
     {
-     "term": "melissa stark",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T01:20:00Z",
-     "related": [
-      "melissa stark"
-     ],
-     "health": false
-    },
-    {
      "term": "sean tucker",
      "volume": 2000,
      "pct": 700,
@@ -12273,6 +12204,17 @@
      "started": "2026-12-27T19:10:00Z",
      "related": [
       "sean tucker"
+     ],
+     "health": false
+    },
+    {
+     "term": "melissa stark",
+     "volume": 1000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T01:20:00Z",
+     "related": [
+      "melissa stark"
      ],
      "health": false
     },
@@ -12355,17 +12297,6 @@
      "health": false
     },
     {
-     "term": "погода",
-     "volume": 500,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T11:30:00Z",
-     "related": [
-      "погода"
-     ],
-     "health": false
-    },
-    {
      "term": "jalen coker injury",
      "volume": 2000,
      "pct": 200,
@@ -12374,6 +12305,17 @@
      "related": [
       "jalen coker injury",
       "darren waller"
+     ],
+     "health": false
+    },
+    {
+     "term": "погода",
+     "volume": 500,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-28T11:30:00Z",
+     "related": [
+      "погода"
      ],
      "health": false
     },
@@ -12457,17 +12399,6 @@
      "health": false
     },
     {
-     "term": "property tax",
-     "volume": 500,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T14:30:00Z",
-     "related": [
-      "property tax"
-     ],
-     "health": false
-    },
-    {
      "term": "schd stock",
      "volume": 500,
      "pct": 50,
@@ -12475,6 +12406,17 @@
      "started": "2026-12-28T15:00:00Z",
      "related": [
       "schd stock"
+     ],
+     "health": false
+    },
+    {
+     "term": "property tax",
+     "volume": 500,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T14:30:00Z",
+     "related": [
+      "property tax"
      ],
      "health": false
     },
@@ -12523,17 +12465,6 @@
      "health": false
     },
     {
-     "term": "spy stock",
-     "volume": 1000,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T14:40:00Z",
-     "related": [
-      "spy stock"
-     ],
-     "health": false
-    },
-    {
      "term": "kaytron allen",
      "volume": 1000,
      "pct": 200,
@@ -12541,6 +12472,17 @@
      "started": "2026-12-27T20:50:00Z",
      "related": [
       "kaytron allen"
+     ],
+     "health": false
+    },
+    {
+     "term": "spy stock",
+     "volume": 1000,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T14:40:00Z",
+     "related": [
+      "spy stock"
      ],
      "health": false
     },
@@ -12673,17 +12615,6 @@
      "started": "2026-12-27T18:50:00Z",
      "related": [
       "mark andrews"
-     ],
-     "health": false
-    },
-    {
-     "term": "divorce",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-27T15:50:00Z",
-     "related": [
-      "divorce"
      ],
      "health": false
     },
@@ -13037,17 +12968,6 @@
      "health": false
     },
     {
-     "term": "prison",
-     "volume": 200,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T10:10:00Z",
-     "related": [
-      "prison"
-     ],
-     "health": false
-    },
-    {
      "term": "eddy pineiro",
      "volume": 500,
      "pct": 200,
@@ -13055,6 +12975,17 @@
      "started": "2026-12-27T22:10:00Z",
      "related": [
       "eddy pineiro"
+     ],
+     "health": false
+    },
+    {
+     "term": "prison",
+     "volume": 200,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T10:10:00Z",
+     "related": [
+      "prison"
      ],
      "health": false
     },
@@ -13116,17 +13047,6 @@
      "health": false
     },
     {
-     "term": "ashley judd",
-     "volume": 500,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T03:20:00Z",
-     "related": [
-      "ashley judd"
-     ],
-     "health": false
-    },
-    {
      "term": "cam heyward",
      "volume": 500,
      "pct": 200,
@@ -13134,6 +13054,17 @@
      "started": "2026-12-27T19:10:00Z",
      "related": [
       "cam heyward"
+     ],
+     "health": false
+    },
+    {
+     "term": "ashley judd",
+     "volume": 500,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T03:20:00Z",
+     "related": [
+      "ashley judd"
      ],
      "health": false
     },
@@ -13183,17 +13114,6 @@
      "health": false
     },
     {
-     "term": "ryan gosling",
-     "volume": 200,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T13:00:00Z",
-     "related": [
-      "ryan gosling"
-     ],
-     "health": false
-    },
-    {
      "term": "silvio rodríguez",
      "volume": 500,
      "pct": 50,
@@ -13201,6 +13121,17 @@
      "started": "2026-12-27T18:00:00Z",
      "related": [
       "silvio rodríguez"
+     ],
+     "health": false
+    },
+    {
+     "term": "ryan gosling",
+     "volume": 200,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-28T13:00:00Z",
+     "related": [
+      "ryan gosling"
      ],
      "health": false
     },
@@ -13216,17 +13147,6 @@
      "health": false
     },
     {
-     "term": "tesla cybertruck",
-     "volume": 500,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-27T15:50:00Z",
-     "related": [
-      "tesla cybertruck"
-     ],
-     "health": false
-    },
-    {
      "term": "sydney fc",
      "volume": 200,
      "pct": 100,
@@ -13234,17 +13154,6 @@
      "started": "2026-12-28T09:00:00Z",
      "related": [
       "sydney fc"
-     ],
-     "health": false
-    },
-    {
-     "term": "gunshot wound",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T15:10:00Z",
-     "related": [
-      "gunshot wound"
      ],
      "health": false
     },
@@ -13267,6 +13176,17 @@
      "started": "2026-12-28T01:30:00Z",
      "related": [
       "tina fey"
+     ],
+     "health": false
+    },
+    {
+     "term": "gunshot wound",
+     "volume": 200,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T15:10:00Z",
+     "related": [
+      "gunshot wound"
      ],
      "health": false
     },
@@ -13483,17 +13403,6 @@
      "health": false
     },
     {
-     "term": "criminal minds",
-     "volume": 500,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-28T03:10:00Z",
-     "related": [
-      "criminal minds"
-     ],
-     "health": false
-    },
-    {
      "term": "chris richards",
      "volume": 500,
      "pct": 50,
@@ -13501,6 +13410,17 @@
      "started": "2026-12-27T19:20:00Z",
      "related": [
       "chris richards"
+     ],
+     "health": false
+    },
+    {
+     "term": "criminal minds",
+     "volume": 500,
+     "pct": 50,
+     "active": false,
+     "started": "2026-12-28T03:10:00Z",
+     "related": [
+      "criminal minds"
      ],
      "health": false
     },
@@ -13604,17 +13524,6 @@
      "health": false
     },
     {
-     "term": "dell stock",
-     "volume": 200,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-28T15:00:00Z",
-     "related": [
-      "dell stock"
-     ],
-     "health": false
-    },
-    {
      "term": "sheriff country",
      "volume": 200,
      "pct": 75,
@@ -13622,6 +13531,17 @@
      "started": "2026-12-27T21:50:00Z",
      "related": [
       "sheriff country"
+     ],
+     "health": false
+    },
+    {
+     "term": "dell stock",
+     "volume": 200,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-28T15:00:00Z",
+     "related": [
+      "dell stock"
      ],
      "health": false
     },
@@ -14374,11 +14294,43 @@
    ],
    "rss": [
     {
+     "term": "ncis",
+     "volume": "1000+",
+     "news": [
+      "‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show",
+      "‘NCIS’ Star Addresses Potential Exit After 500 Episodes"
+     ]
+    },
+    {
+     "term": "canelo unfinished business rematch",
+     "volume": "200+",
+     "news": [
+      "Canelo called out for rematch 'the fans have been waiting for': \"We have unfinished business\"",
+      "Terence Crawford Gets Offered Historic 6th-Division Title Shot"
+     ]
+    },
+    {
+     "term": "fidel castro daughter",
+     "volume": "200+",
+     "news": [
+      "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
+      "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power"
+     ]
+    },
+    {
+     "term": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+     "volume": "200+",
+     "news": [
+      "India Women Vs South Africa Women 2nd T20I Live Streaming: When And Where To Watch IND-W Vs SA-W Match?",
+      "Everyone in our squad is a match-winner: Shafali Verma"
+     ]
+    },
+    {
      "term": "oregon football",
      "volume": "1000+",
      "news": [
-      "What time is Oregon football vs. Houston in Alamo Bowl today? TV channel, streaming, how to watch online",
-      "Everything you need to know about Tuesday’s Valero Alamo Bowl"
+      "Everything you need to know about Tuesday’s Valero Alamo Bowl",
+      "What time is Oregon football vs. Houston in Alamo Bowl today? TV channel, streaming, how to watch online"
      ]
     },
     {
@@ -14407,7 +14359,7 @@
     },
     {
      "term": "ticketmaster",
-     "volume": "2000+",
+     "volume": "5000+",
      "news": [
       "One Direction alum Niall Horan cancels Hartford show",
       "Niall Horan Cancels Five Spring 2027 US Tour Dates via Ticketmaster With No Specific Explanation Given"
@@ -14418,39 +14370,7 @@
      "volume": "200+",
      "news": [
       "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-      "US AI chip curbs have made rare-earth stocks a bet on who can supply magnets from outside China"
-     ]
-    },
-    {
-     "term": "superhero",
-     "volume": "500+",
-     "news": [
-      "5 Masterpiece Superhero Movies Better Than Avengers: Doomsday",
-      "5 Unwatchable Movies That Are Still Better Than ‘Avengers: Doomsday’"
-     ]
-    },
-    {
-     "term": "rich reese minnesota twins veteran",
-     "volume": "200+",
-     "news": [
-      "Rich Reese Passes Away",
-      "Former Twins infielder Rich Reese dead at 85"
-     ]
-    },
-    {
-     "term": "francesca eastwood tribute clint eastwood",
-     "volume": "1000+",
-     "news": [
-      "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
-      "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices"
-     ]
-    },
-    {
-     "term": "car chase",
-     "volume": "200+",
-     "news": [
-      "OHP: 2 in custody after pursuit ends in crash in southwest Oklahoma City",
-      "OHP investigates pursuit that ended in southwest Oklahoma City crash"
+      "USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12?"
      ]
     }
    ]
@@ -14486,12 +14406,30 @@
     },
     {
      "term": "high street shop shuts down",
-     "volume": 20000,
+     "volume": 50000,
      "pct": 1000,
      "active": true,
      "started": "2026-12-29T07:20:00Z",
      "related": [
-      "high street shop shuts down"
+      "high street shop shuts down",
+      "poundstretcher administration",
+      "poundstretcher administration jobs",
+      "poundstretcher near me"
+     ],
+     "health": false
+    },
+    {
+     "term": "met office snow warnings scotland",
+     "volume": 20000,
+     "pct": 1000,
+     "active": true,
+     "started": "2026-12-29T14:30:00Z",
+     "related": [
+      "met office snow warnings scotland",
+      "scotland",
+      "snow uk",
+      "cold weather forecast uk",
+      "stv news"
      ],
      "health": false
     },
@@ -14541,22 +14479,8 @@
      "started": "2026-12-29T08:00:00Z",
      "related": [
       "julián quiñones",
-      "julian quiñones"
-     ],
-     "health": false
-    },
-    {
-     "term": "met office snow warnings scotland",
-     "volume": 20000,
-     "pct": 1000,
-     "active": true,
-     "started": "2026-12-29T14:30:00Z",
-     "related": [
-      "met office snow warnings scotland",
-      "scotland",
-      "snow uk",
-      "cold weather forecast uk",
-      "stv news"
+      "julian quiñones",
+      "quinones"
      ],
      "health": false
     },
@@ -14627,6 +14551,17 @@
      "health": false
     },
     {
+     "term": "dwp benefit payment dates change",
+     "volume": 2000,
+     "pct": 1000,
+     "active": true,
+     "started": "2026-12-29T14:20:00Z",
+     "related": [
+      "dwp benefit payment dates change"
+     ],
+     "health": false
+    },
+    {
      "term": "aaron ramsey oxford united",
      "volume": 5000,
      "pct": 600,
@@ -14634,18 +14569,6 @@
      "started": "2026-12-28T16:20:00Z",
      "related": [
       "aaron ramsey oxford united"
-     ],
-     "health": false
-    },
-    {
-     "term": "dwp benefit payment dates change",
-     "volume": 5000,
-     "pct": 1000,
-     "active": true,
-     "started": "2026-12-29T14:20:00Z",
-     "related": [
-      "dwp benefit payment dates change",
-      "dwp payments"
      ],
      "health": false
     },
@@ -14672,6 +14595,20 @@
      "health": false
     },
     {
+     "term": "van gerwen greaves littler darts",
+     "volume": 2000,
+     "pct": 700,
+     "active": true,
+     "started": "2026-12-29T13:10:00Z",
+     "related": [
+      "van gerwen greaves littler darts",
+      "stephen bunting",
+      "bunting darts",
+      "darts results today"
+     ],
+     "health": false
+    },
+    {
      "term": "johan manzambi",
      "volume": 2000,
      "pct": 1000,
@@ -14694,35 +14631,16 @@
      "health": false
     },
     {
-     "term": "bonus payment",
-     "volume": 5000,
+     "term": "dave chisnall",
+     "volume": 2000,
      "pct": 1000,
      "active": true,
-     "started": "2026-12-29T10:00:00Z",
+     "started": "2026-12-29T14:40:00Z",
      "related": [
-      "bonus payment"
-     ],
-     "health": false
-    },
-    {
-     "term": "motorcycle",
-     "volume": 1000,
-     "pct": 800,
-     "active": true,
-     "started": "2026-12-29T13:10:00Z",
-     "related": [
-      "motorcycle"
-     ],
-     "health": false
-    },
-    {
-     "term": "cody gakpo tottenham transfer decision",
-     "volume": 5000,
-     "pct": 700,
-     "active": true,
-     "started": "2026-12-28T19:30:00Z",
-     "related": [
-      "cody gakpo tottenham transfer decision"
+      "dave chisnall",
+      "max hopp",
+      "chisnall",
+      "max hopp darts"
      ],
      "health": false
     },
@@ -14735,47 +14653,42 @@
      "related": [
       "sony january 2027 ps plus",
       "ps plus january 2027",
+      "january 2027 playstation plus games",
       "playstation plus january 2027",
       "playstation plus january 2027 games"
      ],
      "health": false
     },
     {
-     "term": "van gerwen greaves littler darts",
-     "volume": 2000,
-     "pct": 700,
+     "term": "motorcycle",
+     "volume": 1000,
+     "pct": 900,
      "active": true,
      "started": "2026-12-29T13:10:00Z",
      "related": [
-      "van gerwen greaves littler darts",
-      "stephen bunting",
-      "alexandra palace",
-      "darts results today"
+      "motorcycle"
      ],
      "health": false
     },
     {
-     "term": "dave chisnall",
-     "volume": 2000,
+     "term": "bonus payment",
+     "volume": 5000,
      "pct": 1000,
      "active": true,
-     "started": "2026-12-29T14:40:00Z",
+     "started": "2026-12-29T10:00:00Z",
      "related": [
-      "dave chisnall",
-      "max hopp",
-      "max hopp darts",
-      "chisnall"
+      "bonus payment"
      ],
      "health": false
     },
     {
-     "term": "paul nicholls",
-     "volume": 1000,
-     "pct": 1000,
+     "term": "cody gakpo tottenham transfer decision",
+     "volume": 5000,
+     "pct": 700,
      "active": true,
-     "started": "2026-12-29T14:20:00Z",
+     "started": "2026-12-28T19:30:00Z",
      "related": [
-      "paul nicholls"
+      "cody gakpo tottenham transfer decision"
      ],
      "health": false
     },
@@ -14802,13 +14715,13 @@
      "health": false
     },
     {
-     "term": "patrick dorgu",
-     "volume": 2000,
-     "pct": 600,
+     "term": "paul nicholls",
+     "volume": 1000,
+     "pct": 1000,
      "active": true,
-     "started": "2026-12-29T09:10:00Z",
+     "started": "2026-12-29T14:20:00Z",
      "related": [
-      "patrick dorgu"
+      "paul nicholls"
      ],
      "health": false
     },
@@ -14835,24 +14748,13 @@
      "health": false
     },
     {
-     "term": "the argus",
+     "term": "patrick dorgu",
      "volume": 2000,
-     "pct": 800,
+     "pct": 600,
      "active": true,
-     "started": "2026-12-29T11:20:00Z",
+     "started": "2026-12-29T09:10:00Z",
      "related": [
-      "the argus"
-     ],
-     "health": false
-    },
-    {
-     "term": "suki ewers",
-     "volume": 2000,
-     "pct": 400,
-     "active": true,
-     "started": "2026-12-29T00:00:00Z",
-     "related": [
-      "suki ewers"
+      "patrick dorgu"
      ],
      "health": false
     },
@@ -14869,8 +14771,8 @@
     },
     {
      "term": "cost-of-living crisis",
-     "volume": 1000,
-     "pct": 400,
+     "volume": 2000,
+     "pct": 300,
      "active": true,
      "started": "2026-12-29T09:40:00Z",
      "related": [
@@ -14893,24 +14795,35 @@
      "health": false
     },
     {
-     "term": "jockey",
-     "volume": 1000,
-     "pct": 700,
+     "term": "suki ewers",
+     "volume": 2000,
+     "pct": 400,
      "active": true,
-     "started": "2026-12-29T14:10:00Z",
+     "started": "2026-12-29T00:00:00Z",
      "related": [
-      "jockey"
+      "suki ewers"
      ],
      "health": false
     },
     {
-     "term": "new year's eve",
-     "volume": 1000,
-     "pct": 400,
+     "term": "the argus",
+     "volume": 2000,
+     "pct": 800,
      "active": true,
-     "started": "2026-12-29T12:30:00Z",
+     "started": "2026-12-29T11:20:00Z",
      "related": [
-      "new year's eve"
+      "the argus"
+     ],
+     "health": false
+    },
+    {
+     "term": "jockey",
+     "volume": 1000,
+     "pct": 800,
+     "active": true,
+     "started": "2026-12-29T14:10:00Z",
+     "related": [
+      "jockey"
      ],
      "health": false
     },
@@ -14934,16 +14847,16 @@
      "related": [
       "ana gabriela amato",
       "ana gabriela",
-      "quinones",
       "julian quinones wife",
-      "julian quiñones wife passed away"
+      "julian quiñones wife passed away",
+      "julian quinones wife ana gabriela"
      ],
      "health": false
     },
     {
      "term": "joe perry defeats ronnie o'sullivan",
      "volume": 2000,
-     "pct": 400,
+     "pct": 500,
      "active": true,
      "started": "2026-12-29T14:10:00Z",
      "related": [
@@ -14956,14 +14869,36 @@
      "health": false
     },
     {
+     "term": "new year's eve",
+     "volume": 1000,
+     "pct": 400,
+     "active": true,
+     "started": "2026-12-29T12:30:00Z",
+     "related": [
+      "new year's eve"
+     ],
+     "health": false
+    },
+    {
      "term": "uk aging population projections 2027",
      "volume": 500,
-     "pct": 400,
+     "pct": 500,
      "active": true,
      "started": "2026-12-29T14:30:00Z",
      "related": [
       "uk aging population projections 2027",
       "the guardian uk"
+     ],
+     "health": false
+    },
+    {
+     "term": "blizzard",
+     "volume": 500,
+     "pct": 500,
+     "active": true,
+     "started": "2026-12-29T14:40:00Z",
+     "related": [
+      "blizzard"
      ],
      "health": false
     },
@@ -14979,6 +14914,17 @@
      "health": false
     },
     {
+     "term": "the daily show",
+     "volume": 1000,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-29T08:50:00Z",
+     "related": [
+      "the daily show"
+     ],
+     "health": false
+    },
+    {
      "term": "gta vi",
      "volume": 500,
      "pct": 500,
@@ -14990,35 +14936,13 @@
      "health": false
     },
     {
-     "term": "blizzard",
-     "volume": 500,
-     "pct": 700,
-     "active": true,
-     "started": "2026-12-29T14:40:00Z",
-     "related": [
-      "blizzard"
-     ],
-     "health": false
-    },
-    {
      "term": "wayne rooney",
      "volume": 1000,
-     "pct": 400,
+     "pct": 300,
      "active": true,
      "started": "2026-12-29T12:40:00Z",
      "related": [
       "wayne rooney"
-     ],
-     "health": false
-    },
-    {
-     "term": "the daily show",
-     "volume": 1000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-29T08:50:00Z",
-     "related": [
-      "the daily show"
      ],
      "health": false
     },
@@ -15037,35 +14961,13 @@
      "health": false
     },
     {
-     "term": "digger",
-     "volume": 2000,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-28T18:00:00Z",
-     "related": [
-      "digger"
-     ],
-     "health": false
-    },
-    {
-     "term": "well-known english cricket figure linked to spiking and sexual assault allegations",
-     "volume": 200,
-     "pct": 400,
-     "active": true,
-     "started": "2026-12-29T14:50:00Z",
-     "related": [
-      "well-known english cricket figure linked to spiking and sexual assault allegations"
-     ],
-     "health": false
-    },
-    {
-     "term": "jay jay okocha",
+     "term": "tyrese dyce",
      "volume": 200,
      "pct": 200,
      "active": true,
-     "started": "2026-12-29T14:30:00Z",
+     "started": "2026-12-29T14:20:00Z",
      "related": [
-      "jay jay okocha"
+      "tyrese dyce"
      ],
      "health": false
     },
@@ -15081,24 +14983,24 @@
      "health": false
     },
     {
-     "term": "gatwick flight evacuated before takeoff",
-     "volume": 5000,
-     "pct": 700,
-     "active": false,
-     "started": "2026-12-28T19:00:00Z",
+     "term": "well-known english cricket figure linked to spiking and sexual assault allegations",
+     "volume": 200,
+     "pct": 400,
+     "active": true,
+     "started": "2026-12-29T14:50:00Z",
      "related": [
-      "gatwick flight evacuated before takeoff"
+      "well-known english cricket figure linked to spiking and sexual assault allegations"
      ],
      "health": false
     },
     {
-     "term": "tyrese dyce",
+     "term": "south africa women's national cricket team vs india women's national cricket team match scorecard",
      "volume": 200,
-     "pct": 200,
+     "pct": 400,
      "active": true,
-     "started": "2026-12-29T14:20:00Z",
+     "started": "2026-12-29T15:40:00Z",
      "related": [
-      "tyrese dyce"
+      "south africa women's national cricket team vs india women's national cricket team match scorecard"
      ],
      "health": false
     },
@@ -15114,6 +15016,17 @@
      "health": false
     },
     {
+     "term": "gatwick flight evacuated before takeoff",
+     "volume": 5000,
+     "pct": 700,
+     "active": false,
+     "started": "2026-12-28T19:00:00Z",
+     "related": [
+      "gatwick flight evacuated before takeoff"
+     ],
+     "health": false
+    },
+    {
      "term": "the diplomat",
      "volume": 500,
      "pct": 200,
@@ -15125,6 +15038,17 @@
      "health": false
     },
     {
+     "term": "jay jay okocha",
+     "volume": 200,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-29T14:30:00Z",
+     "related": [
+      "jay jay okocha"
+     ],
+     "health": false
+    },
+    {
      "term": "songwriter",
      "volume": 200,
      "pct": 200,
@@ -15132,19 +15056,6 @@
      "started": "2026-12-29T14:00:00Z",
      "related": [
       "songwriter"
-     ],
-     "health": false
-    },
-    {
-     "term": "poundstretcher administration",
-     "volume": 10000,
-     "pct": 1000,
-     "active": false,
-     "started": "2026-12-28T16:10:00Z",
-     "related": [
-      "poundstretcher administration",
-      "poundstretcher administration jobs",
-      "poundstretcher near me"
      ],
      "health": false
     },
@@ -15210,7 +15121,19 @@
       "cuba us military action trump",
       "did congress approve the attack on cuba",
       "cuban donald trump",
-      "ed miliband"
+      "ed miliband",
+      "white"
+     ],
+     "health": false
+    },
+    {
+     "term": "fabrizio romano man utd transfers",
+     "volume": 200,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-29T13:50:00Z",
+     "related": [
+      "fabrizio romano man utd transfers"
      ],
      "health": false
     },
@@ -15222,17 +15145,6 @@
      "started": "2026-12-29T12:30:00Z",
      "related": [
       "catherine, princess of wales"
-     ],
-     "health": false
-    },
-    {
-     "term": "graham norton nye 2026 lineup",
-     "volume": 200,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T14:10:00Z",
-     "related": [
-      "graham norton nye 2026 lineup"
      ],
      "health": false
     },
@@ -15275,6 +15187,17 @@
      "health": false
     },
     {
+     "term": "delawyk crescent",
+     "volume": 100,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-29T15:20:00Z",
+     "related": [
+      "delawyk crescent"
+     ],
+     "health": false
+    },
+    {
      "term": "gate",
      "volume": 1000,
      "pct": 700,
@@ -15286,13 +15209,35 @@
      "health": false
     },
     {
-     "term": "delawyk crescent",
+     "term": "kyle richards",
      "volume": 100,
      "pct": 100,
      "active": true,
-     "started": "2026-12-29T15:20:00Z",
+     "started": "2026-12-29T15:30:00Z",
      "related": [
-      "delawyk crescent"
+      "kyle richards"
+     ],
+     "health": false
+    },
+    {
+     "term": "countdown countdown",
+     "volume": 500,
+     "pct": 100,
+     "active": true,
+     "started": "2026-12-29T09:10:00Z",
+     "related": [
+      "countdown countdown"
+     ],
+     "health": false
+    },
+    {
+     "term": "kevin pietersen",
+     "volume": 100,
+     "pct": 200,
+     "active": true,
+     "started": "2026-12-29T15:40:00Z",
+     "related": [
+      "kevin pietersen"
      ],
      "health": false
     },
@@ -15322,13 +15267,13 @@
      "health": false
     },
     {
-     "term": "us navy trident launches",
-     "volume": 500,
-     "pct": 300,
+     "term": "princess catherine sprinting heels",
+     "volume": 1000,
+     "pct": 600,
      "active": false,
-     "started": "2026-12-29T13:40:00Z",
+     "started": "2026-12-29T10:20:00Z",
      "related": [
-      "us navy trident launches"
+      "princess catherine sprinting heels"
      ],
      "health": false
     },
@@ -15355,6 +15300,17 @@
      "health": false
     },
     {
+     "term": "us navy trident launches",
+     "volume": 500,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T13:40:00Z",
+     "related": [
+      "us navy trident launches"
+     ],
+     "health": false
+    },
+    {
      "term": "putin acknowledges finnish airspace breach",
      "volume": 2000,
      "pct": 400,
@@ -15364,30 +15320,6 @@
       "putin acknowledges finnish airspace breach",
       "missile",
       "russian missile finland"
-     ],
-     "health": false
-    },
-    {
-     "term": "lions vs giants",
-     "volume": 2000,
-     "pct": 600,
-     "active": false,
-     "started": "2026-12-29T00:50:00Z",
-     "related": [
-      "lions vs giants",
-      "detroit lions",
-      "jahmyr gibbs"
-     ],
-     "health": false
-    },
-    {
-     "term": "kyle richards",
-     "volume": 100,
-     "pct": 100,
-     "active": true,
-     "started": "2026-12-29T15:30:00Z",
-     "related": [
-      "kyle richards"
      ],
      "health": false
     },
@@ -15402,6 +15334,41 @@
       "lindsay craig foreman",
       "lindsay and craig foreman",
       "iran news"
+     ],
+     "health": false
+    },
+    {
+     "term": "dwp payments",
+     "volume": 2000,
+     "pct": 800,
+     "active": false,
+     "started": "2026-12-29T01:40:00Z",
+     "related": [
+      "dwp payments",
+      "dwp"
+     ],
+     "health": false
+    },
+    {
+     "term": "lions vs giants",
+     "volume": 2000,
+     "pct": 600,
+     "active": false,
+     "started": "2026-12-29T00:50:00Z",
+     "related": [
+      "lions vs giants",
+      "jahmyr gibbs"
+     ],
+     "health": false
+    },
+    {
+     "term": "graham norton nye 2026 lineup",
+     "volume": 200,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T14:10:00Z",
+     "related": [
+      "graham norton nye 2026 lineup"
      ],
      "health": false
     },
@@ -15439,6 +15406,17 @@
      "health": false
     },
     {
+     "term": "dejan kulusevski",
+     "volume": 1000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T20:20:00Z",
+     "related": [
+      "dejan kulusevski"
+     ],
+     "health": false
+    },
+    {
      "term": "stock",
      "volume": 500,
      "pct": 200,
@@ -15450,24 +15428,13 @@
      "health": false
     },
     {
-     "term": "fabrizio romano man utd transfers",
-     "volume": 200,
+     "term": "alexandra palace",
+     "volume": 500,
      "pct": 200,
      "active": false,
-     "started": "2026-12-29T13:50:00Z",
+     "started": "2026-12-29T15:00:00Z",
      "related": [
-      "fabrizio romano man utd transfers"
-     ],
-     "health": false
-    },
-    {
-     "term": "cameron crabtree",
-     "volume": 500,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T13:30:00Z",
-     "related": [
-      "cameron crabtree"
+      "alexandra palace"
      ],
      "health": false
     },
@@ -15479,17 +15446,6 @@
      "started": "2026-12-29T09:50:00Z",
      "related": [
       "brian o'driscoll"
-     ],
-     "health": false
-    },
-    {
-     "term": "dejan kulusevski",
-     "volume": 1000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T20:20:00Z",
-     "related": [
-      "dejan kulusevski"
      ],
      "health": false
     },
@@ -15507,6 +15463,17 @@
      "health": false
     },
     {
+     "term": "cameron crabtree",
+     "volume": 500,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T13:30:00Z",
+     "related": [
+      "cameron crabtree"
+     ],
+     "health": false
+    },
+    {
      "term": "the debut",
      "volume": 2000,
      "pct": 300,
@@ -15516,20 +15483,6 @@
       "the debut",
       "jesse eisenberg",
       "julianne moore"
-     ],
-     "health": false
-    },
-    {
-     "term": "ftse 100",
-     "volume": 5000,
-     "pct": 75,
-     "active": false,
-     "started": "2026-12-29T08:10:00Z",
-     "related": [
-      "ftse 100",
-      "ftse",
-      "ftse100",
-      "ftse 100 today"
      ],
      "health": false
     },
@@ -15549,6 +15502,20 @@
      "health": false
     },
     {
+     "term": "ftse 100",
+     "volume": 5000,
+     "pct": 75,
+     "active": false,
+     "started": "2026-12-29T08:10:00Z",
+     "related": [
+      "ftse 100",
+      "ftse",
+      "ftse100",
+      "ftse 100 today"
+     ],
+     "health": false
+    },
+    {
      "term": "scuderia ferrari",
      "volume": 1000,
      "pct": 400,
@@ -15561,19 +15528,6 @@
      "health": false
     },
     {
-     "term": "gary anderson short press conference",
-     "volume": 2000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T12:50:00Z",
-     "related": [
-      "gary anderson short press conference",
-      "gary anderson",
-      "justin hood darts"
-     ],
-     "health": false
-    },
-    {
      "term": "suns vs warriors",
      "volume": 1000,
      "pct": 400,
@@ -15582,17 +15536,6 @@
      "related": [
       "suns vs warriors",
       "brandon williams"
-     ],
-     "health": false
-    },
-    {
-     "term": "ab de villiers",
-     "volume": 1000,
-     "pct": 1000,
-     "active": false,
-     "started": "2026-12-29T10:50:00Z",
-     "related": [
-      "ab de villiers"
      ],
      "health": false
     },
@@ -15611,24 +15554,36 @@
      "health": false
     },
     {
-     "term": "joe shorrocks super league transfer",
-     "volume": 200,
-     "pct": 200,
+     "term": "gary anderson short press conference",
+     "volume": 500,
+     "pct": 300,
      "active": false,
-     "started": "2026-12-29T14:20:00Z",
+     "started": "2026-12-29T12:50:00Z",
      "related": [
-      "joe shorrocks super league transfer"
+      "gary anderson short press conference",
+      "justin hood darts"
      ],
      "health": false
     },
     {
-     "term": "brajan gruda",
-     "volume": 500,
+     "term": "ab de villiers",
+     "volume": 1000,
+     "pct": 1000,
+     "active": false,
+     "started": "2026-12-29T10:50:00Z",
+     "related": [
+      "ab de villiers"
+     ],
+     "health": false
+    },
+    {
+     "term": "digger",
+     "volume": 2000,
      "pct": 100,
      "active": false,
-     "started": "2026-12-29T09:30:00Z",
+     "started": "2026-12-28T18:00:00Z",
      "related": [
-      "brajan gruda"
+      "digger"
      ],
      "health": false
     },
@@ -15644,13 +15599,25 @@
      "health": false
     },
     {
-     "term": "federal reserve system",
-     "volume": 100,
+     "term": "brajan gruda",
+     "volume": 500,
      "pct": 100,
      "active": false,
-     "started": "2026-12-29T14:30:00Z",
+     "started": "2026-12-29T09:30:00Z",
      "related": [
-      "federal reserve system"
+      "brajan gruda"
+     ],
+     "health": false
+    },
+    {
+     "term": "celtics vs cavaliers",
+     "volume": 1000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T00:50:00Z",
+     "related": [
+      "celtics vs cavaliers",
+      "boston celtics"
      ],
      "health": false
     },
@@ -15666,14 +15633,13 @@
      "health": false
     },
     {
-     "term": "celtics vs cavaliers",
-     "volume": 1000,
+     "term": "joe shorrocks super league transfer",
+     "volume": 200,
      "pct": 200,
      "active": false,
-     "started": "2026-12-29T00:50:00Z",
+     "started": "2026-12-29T14:20:00Z",
      "related": [
-      "celtics vs cavaliers",
-      "boston celtics"
+      "joe shorrocks super league transfer"
      ],
      "health": false
     },
@@ -15701,17 +15667,6 @@
      "health": false
     },
     {
-     "term": "ibrahima konaté",
-     "volume": 200,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T11:40:00Z",
-     "related": [
-      "ibrahima konaté"
-     ],
-     "health": false
-    },
-    {
      "term": "george anthony richardson",
      "volume": 2000,
      "pct": 100,
@@ -15724,13 +15679,35 @@
      "health": false
     },
     {
-     "term": "countdown countdown",
-     "volume": 500,
+     "term": "federal reserve system",
+     "volume": 100,
      "pct": 100,
      "active": false,
-     "started": "2026-12-29T09:10:00Z",
+     "started": "2026-12-29T14:30:00Z",
      "related": [
-      "countdown countdown"
+      "federal reserve system"
+     ],
+     "health": false
+    },
+    {
+     "term": "ibrahima konaté",
+     "volume": 200,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T11:40:00Z",
+     "related": [
+      "ibrahima konaté"
+     ],
+     "health": false
+    },
+    {
+     "term": "detroit lions",
+     "volume": 500,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T01:50:00Z",
+     "related": [
+      "detroit lions"
      ],
      "health": false
     },
@@ -15804,24 +15781,14 @@
      "health": false
     },
     {
-     "term": "dwp",
+     "term": "ross smith",
      "volume": 2000,
      "pct": 1000,
      "active": false,
-     "started": "2026-12-28T17:20:00Z",
+     "started": "2026-12-28T19:10:00Z",
      "related": [
-      "dwp"
-     ],
-     "health": false
-    },
-    {
-     "term": "jofra archer",
-     "volume": 200,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T12:50:00Z",
-     "related": [
-      "jofra archer"
+      "ross smith",
+      "darts world championship 2027"
      ],
      "health": false
     },
@@ -15837,18 +15804,6 @@
      "health": false
     },
     {
-     "term": "ross smith",
-     "volume": 2000,
-     "pct": 1000,
-     "active": false,
-     "started": "2026-12-28T19:10:00Z",
-     "related": [
-      "ross smith",
-      "darts world championship 2027"
-     ],
-     "health": false
-    },
-    {
      "term": "patrick stewart",
      "volume": 2000,
      "pct": 800,
@@ -15860,13 +15815,13 @@
      "health": false
     },
     {
-     "term": "hugh jackman",
+     "term": "jofra archer",
      "volume": 200,
-     "pct": 600,
+     "pct": 300,
      "active": false,
-     "started": "2026-12-29T11:00:00Z",
+     "started": "2026-12-29T12:50:00Z",
      "related": [
-      "hugh jackman"
+      "jofra archer"
      ],
      "health": false
     },
@@ -15882,13 +15837,13 @@
      "health": false
     },
     {
-     "term": "bomb threat",
+     "term": "hugh jackman",
      "volume": 200,
-     "pct": 300,
+     "pct": 600,
      "active": false,
-     "started": "2026-12-29T12:40:00Z",
+     "started": "2026-12-29T11:00:00Z",
      "related": [
-      "bomb threat"
+      "hugh jackman"
      ],
      "health": false
     },
@@ -15915,13 +15870,13 @@
      "health": false
     },
     {
-     "term": "what happens during the mystery shooting in emmerdale's joe tate storyline",
-     "volume": 200,
-     "pct": 300,
+     "term": "olivia wilde",
+     "volume": 1000,
+     "pct": 200,
      "active": false,
-     "started": "2026-12-29T10:10:00Z",
+     "started": "2026-12-28T19:00:00Z",
      "related": [
-      "what happens during the mystery shooting in emmerdale's joe tate storyline"
+      "olivia wilde"
      ],
      "health": false
     },
@@ -15937,13 +15892,24 @@
      "health": false
     },
     {
-     "term": "olivia wilde",
-     "volume": 1000,
-     "pct": 200,
+     "term": "what happens during the mystery shooting in emmerdale's joe tate storyline",
+     "volume": 200,
+     "pct": 300,
      "active": false,
-     "started": "2026-12-28T19:00:00Z",
+     "started": "2026-12-29T10:10:00Z",
      "related": [
-      "olivia wilde"
+      "what happens during the mystery shooting in emmerdale's joe tate storyline"
+     ],
+     "health": false
+    },
+    {
+     "term": "bomb threat",
+     "volume": 200,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T12:40:00Z",
+     "related": [
+      "bomb threat"
      ],
      "health": false
     },
@@ -15980,30 +15946,7 @@
       "a tale of two cities tv series 2026",
       "a tale of two cities 2026",
       "tale of two cities bbc",
-      "tale of two cities 2026",
-      "tale of two cities bbc episodes"
-     ],
-     "health": false
-    },
-    {
-     "term": "tim allen",
-     "volume": 200,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-29T11:40:00Z",
-     "related": [
-      "tim allen"
-     ],
-     "health": false
-    },
-    {
-     "term": "emma stone",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T08:50:00Z",
-     "related": [
-      "emma stone"
+      "tale of two cities 2026"
      ],
      "health": false
     },
@@ -16019,6 +15962,17 @@
      "health": false
     },
     {
+     "term": "emma stone",
+     "volume": 200,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T08:50:00Z",
+     "related": [
+      "emma stone"
+     ],
+     "health": false
+    },
+    {
      "term": "baller league",
      "volume": 1000,
      "pct": 100,
@@ -16026,6 +15980,17 @@
      "started": "2026-12-28T17:20:00Z",
      "related": [
       "baller league"
+     ],
+     "health": false
+    },
+    {
+     "term": "tim allen",
+     "volume": 200,
+     "pct": 400,
+     "active": false,
+     "started": "2026-12-29T11:40:00Z",
+     "related": [
+      "tim allen"
      ],
      "health": false
     },
@@ -16038,17 +16003,6 @@
      "related": [
       "cristiano ronaldo",
       "ronaldo"
-     ],
-     "health": false
-    },
-    {
-     "term": "rob brydon",
-     "volume": 200,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-29T11:10:00Z",
-     "related": [
-      "rob brydon"
      ],
      "health": false
     },
@@ -16073,6 +16027,17 @@
      "related": [
       "harry potter films",
       "harry potter episode 3"
+     ],
+     "health": false
+    },
+    {
+     "term": "rob brydon",
+     "volume": 200,
+     "pct": 400,
+     "active": false,
+     "started": "2026-12-29T11:10:00Z",
+     "related": [
+      "rob brydon"
      ],
      "health": false
     },
@@ -16139,19 +16104,7 @@
      "started": "2026-12-28T18:40:00Z",
      "related": [
       "robert pattinson",
-      "kit harington criticises bond shortlist",
-      "white"
-     ],
-     "health": false
-    },
-    {
-     "term": "man utd striker transfer target",
-     "volume": 200,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T07:50:00Z",
-     "related": [
-      "man utd striker transfer target"
+      "kit harington criticises bond shortlist"
      ],
      "health": false
     },
@@ -16163,6 +16116,17 @@
      "started": "2026-12-28T18:30:00Z",
      "related": [
       "gordon ramsay"
+     ],
+     "health": false
+    },
+    {
+     "term": "man utd striker transfer target",
+     "volume": 200,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T07:50:00Z",
+     "related": [
+      "man utd striker transfer target"
      ],
      "health": false
     },
@@ -16279,17 +16243,6 @@
      "health": false
     },
     {
-     "term": "highley straw fire shropshire",
-     "volume": 200,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-29T10:20:00Z",
-     "related": [
-      "highley straw fire shropshire"
-     ],
-     "health": false
-    },
-    {
      "term": "mika",
      "volume": 500,
      "pct": 500,
@@ -16308,6 +16261,17 @@
      "started": "2026-12-28T21:40:00Z",
      "related": [
       "keanu reeves"
+     ],
+     "health": false
+    },
+    {
+     "term": "highley straw fire shropshire",
+     "volume": 200,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-29T10:20:00Z",
+     "related": [
+      "highley straw fire shropshire"
      ],
      "health": false
     },
@@ -16427,17 +16391,6 @@
      "health": false
     },
     {
-     "term": "thames water executives 5m payout",
-     "volume": 100,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T12:10:00Z",
-     "related": [
-      "thames water executives 5m payout"
-     ],
-     "health": false
-    },
-    {
      "term": "uk bank holidays 2027",
      "volume": 200,
      "pct": 100,
@@ -16445,6 +16398,17 @@
      "started": "2026-12-29T08:30:00Z",
      "related": [
       "uk bank holidays 2027"
+     ],
+     "health": false
+    },
+    {
+     "term": "thames water executives 5m payout",
+     "volume": 100,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T12:10:00Z",
+     "related": [
+      "thames water executives 5m payout"
      ],
      "health": false
     },
@@ -16482,28 +16446,6 @@
      "health": false
     },
     {
-     "term": "serena williams",
-     "volume": 100,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T09:40:00Z",
-     "related": [
-      "serena williams"
-     ],
-     "health": false
-    },
-    {
-     "term": "northern bank robbery",
-     "volume": 500,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T15:50:00Z",
-     "related": [
-      "northern bank robbery"
-     ],
-     "health": false
-    },
-    {
      "term": "brendan gleeson",
      "volume": 200,
      "pct": 200,
@@ -16511,6 +16453,17 @@
      "started": "2026-12-28T18:10:00Z",
      "related": [
       "brendan gleeson"
+     ],
+     "health": false
+    },
+    {
+     "term": "serena williams",
+     "volume": 100,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T09:40:00Z",
+     "related": [
+      "serena williams"
      ],
      "health": false
     },
@@ -16537,17 +16490,6 @@
      "health": false
     },
     {
-     "term": "virus",
-     "volume": 100,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T11:50:00Z",
-     "related": [
-      "virus"
-     ],
-     "health": true
-    },
-    {
      "term": "twitch",
      "volume": 200,
      "pct": 50,
@@ -16555,17 +16497,6 @@
      "started": "2026-12-29T03:40:00Z",
      "related": [
       "twitch"
-     ],
-     "health": false
-    },
-    {
-     "term": "владимир путин",
-     "volume": 100,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-29T09:10:00Z",
-     "related": [
-      "владимир путин"
      ],
      "health": false
     },
@@ -16588,6 +16519,28 @@
      "started": "2026-12-28T22:00:00Z",
      "related": [
       "jaafar jackson"
+     ],
+     "health": false
+    },
+    {
+     "term": "virus",
+     "volume": 100,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T11:50:00Z",
+     "related": [
+      "virus"
+     ],
+     "health": true
+    },
+    {
+     "term": "владимир путин",
+     "volume": 100,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-29T09:10:00Z",
+     "related": [
+      "владимир путин"
      ],
      "health": false
     },
@@ -16670,17 +16623,6 @@
      "health": false
     },
     {
-     "term": "robbie williams",
-     "volume": 100,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-29T11:00:00Z",
-     "related": [
-      "robbie williams"
-     ],
-     "health": false
-    },
-    {
      "term": "paul whitehouse",
      "volume": 500,
      "pct": 600,
@@ -16700,6 +16642,17 @@
      "related": [
       "worthing f.c. vs aldershot town f.c. standings",
       "worthing fc"
+     ],
+     "health": false
+    },
+    {
+     "term": "robbie williams",
+     "volume": 100,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T11:00:00Z",
+     "related": [
+      "robbie williams"
      ],
      "health": false
     },
@@ -16839,17 +16792,6 @@
      "health": false
     },
     {
-     "term": "connections hint today",
-     "volume": 200,
-     "pct": 50,
-     "active": false,
-     "started": "2026-12-29T07:30:00Z",
-     "related": [
-      "connections hint today"
-     ],
-     "health": false
-    },
-    {
      "term": "what is the recent reunion between jane danson and chris gascoyne at the pantomime",
      "volume": 200,
      "pct": 300,
@@ -16861,13 +16803,13 @@
      "health": false
     },
     {
-     "term": "martin drury",
-     "volume": 100,
-     "pct": 100,
+     "term": "connections hint today",
+     "volume": 200,
+     "pct": 50,
      "active": false,
-     "started": "2026-12-29T08:50:00Z",
+     "started": "2026-12-29T07:30:00Z",
      "related": [
-      "martin drury"
+      "connections hint today"
      ],
      "health": false
     },
@@ -16894,6 +16836,17 @@
      "health": false
     },
     {
+     "term": "martin drury",
+     "volume": 100,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-29T08:50:00Z",
+     "related": [
+      "martin drury"
+     ],
+     "health": false
+    },
+    {
      "term": "what time is emmerdale on tonight",
      "volume": 200,
      "pct": 300,
@@ -16912,17 +16865,6 @@
      "started": "2026-12-28T20:00:00Z",
      "related": [
       "roberto fernandez"
-     ],
-     "health": false
-    },
-    {
-     "term": "london underground strikes",
-     "volume": 200,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T15:50:00Z",
-     "related": [
-      "london underground strikes"
      ],
      "health": false
     },
@@ -17062,17 +17004,6 @@
      "health": false
     },
     {
-     "term": "alexandra palace",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T21:30:00Z",
-     "related": [
-      "alexandra palace"
-     ],
-     "health": false
-    },
-    {
      "term": "chester fc",
      "volume": 100,
      "pct": 100,
@@ -17091,17 +17022,6 @@
      "started": "2026-12-28T21:10:00Z",
      "related": [
       "baywatch 2027"
-     ],
-     "health": false
-    },
-    {
-     "term": "sheffield",
-     "volume": 200,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T15:50:00Z",
-     "related": [
-      "sheffield"
      ],
      "health": false
     },
@@ -17247,6 +17167,7 @@
      "started": "2026-12-28T13:20:00Z",
      "related": [
       "attendance allowance unclaimed uk",
+      "dwp payments",
       "dwp",
       "dwp payments for over 66s"
      ],
@@ -17254,31 +17175,16 @@
     },
     {
      "term": "beau greaves pdc world championship",
-     "volume": 50000,
+     "volume": 100000,
      "pct": 1000,
      "active": true,
      "started": "2026-12-28T05:00:00Z",
      "related": [
       "beau greaves pdc world championship",
-      "van gerwen greaves littler darts",
-      "stephen bunting",
-      "alexandra palace",
-      "darts results today"
-     ],
-     "health": false
-    },
-    {
-     "term": "met office snow forecast",
-     "volume": 50000,
-     "pct": 1000,
-     "active": true,
-     "started": "2026-12-28T01:20:00Z",
-     "related": [
-      "met office snow forecast",
-      "met office snow warnings scotland",
-      "scotland",
-      "snow uk",
-      "cold weather forecast uk"
+      "luke littler",
+      "beau greaves",
+      "jack drayton",
+      "beau greaves world darts championship"
      ],
      "health": false
     },
@@ -17339,36 +17245,6 @@
      "related": [
       "henry pollock",
       "brian o'driscoll"
-     ],
-     "health": false
-    },
-    {
-     "term": "when is eastenders on this week",
-     "volume": 10000,
-     "pct": 200,
-     "active": true,
-     "started": "2026-12-28T07:00:00Z",
-     "related": [
-      "when is eastenders on this week",
-      "eastenders 28th december 2026",
-      "why isn t eastenders on tonight bbc",
-      "was eastenders on tonight",
-      "is eastenders on today"
-     ],
-     "health": false
-    },
-    {
-     "term": "poundstretcher",
-     "volume": 20000,
-     "pct": 300,
-     "active": true,
-     "started": "2026-12-28T12:40:00Z",
-     "related": [
-      "poundstretcher",
-      "poundstretcher administration",
-      "poundstretcher job cuts risk",
-      "poundstretcher administration jobs",
-      "poundstretcher near me"
      ],
      "health": false
     },
@@ -17564,13 +17440,14 @@
      "health": false
     },
     {
-     "term": "mateo kovačić",
+     "term": "the graham norton show new year's eve show",
      "volume": 5000,
-     "pct": 500,
+     "pct": 600,
      "active": false,
-     "started": "2026-12-28T13:00:00Z",
+     "started": "2026-12-28T08:00:00Z",
      "related": [
-      "mateo kovačić"
+      "the graham norton show new year's eve show",
+      "graham norton nye 2026 lineup"
      ],
      "health": false
     },
@@ -17586,17 +17463,13 @@
      "health": false
     },
     {
-     "term": "luke littler",
-     "volume": 100000,
-     "pct": 1000,
+     "term": "mateo kovačić",
+     "volume": 5000,
+     "pct": 500,
      "active": false,
-     "started": "2026-12-27T21:40:00Z",
+     "started": "2026-12-28T13:00:00Z",
      "related": [
-      "luke littler",
-      "beau greaves",
-      "jack drayton",
-      "beau greaves world darts championship",
-      "jack drayton darts"
+      "mateo kovačić"
      ],
      "health": false
     },
@@ -17672,17 +17545,6 @@
      "health": false
     },
     {
-     "term": "stranger things",
-     "volume": 5000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T06:40:00Z",
-     "related": [
-      "stranger things"
-     ],
-     "health": false
-    },
-    {
      "term": "oli mcburnie la liga",
      "volume": 5000,
      "pct": 800,
@@ -17690,6 +17552,17 @@
      "started": "2026-12-27T23:00:00Z",
      "related": [
       "oli mcburnie la liga"
+     ],
+     "health": false
+    },
+    {
+     "term": "stranger things",
+     "volume": 5000,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T06:40:00Z",
+     "related": [
+      "stranger things"
      ],
      "health": false
     },
@@ -17726,19 +17599,8 @@
       "a tale of two cities bbc kit harington",
       "a tale of two cities bbc",
       "a tale of two cities 2026",
-      "a tale of two cities tv series 2026",
-      "tale of two cities 2026"
-     ],
-     "health": false
-    },
-    {
-     "term": "iran",
-     "volume": 5000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-28T15:20:00Z",
-     "related": [
-      "iran"
+      "tale of two cities 2026",
+      "a tale of two cities tv series 2026"
      ],
      "health": false
     },
@@ -17891,17 +17753,6 @@
      "health": false
     },
     {
-     "term": "che guevara",
-     "volume": 2000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T09:30:00Z",
-     "related": [
-      "che guevara"
-     ],
-     "health": false
-    },
-    {
      "term": "ebenezer movie digital release",
      "volume": 2000,
      "pct": 400,
@@ -17909,6 +17760,17 @@
      "started": "2026-12-27T18:40:00Z",
      "related": [
       "ebenezer movie digital release"
+     ],
+     "health": false
+    },
+    {
+     "term": "che guevara",
+     "volume": 2000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T09:30:00Z",
+     "related": [
+      "che guevara"
      ],
      "health": false
     },
@@ -18260,18 +18122,6 @@
      "health": false
     },
     {
-     "term": "gerry adams",
-     "volume": 2000,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-28T11:20:00Z",
-     "related": [
-      "gerry adams",
-      "northern bank robbery"
-     ],
-     "health": false
-    },
-    {
      "term": "al-nassr vs al wasl f.c. standings",
      "volume": 5000,
      "pct": 1000,
@@ -18281,6 +18131,18 @@
       "al-nassr vs al wasl f.c. standings",
       "al-nassr vs al wasl f.c.",
       "afc champions league"
+     ],
+     "health": false
+    },
+    {
+     "term": "gerry adams",
+     "volume": 2000,
+     "pct": 400,
+     "active": false,
+     "started": "2026-12-28T11:20:00Z",
+     "related": [
+      "gerry adams",
+      "northern bank robbery"
      ],
      "health": false
     },
@@ -18355,21 +18217,6 @@
      "health": false
     },
     {
-     "term": "marcus rashford",
-     "volume": 5000,
-     "pct": 300,
-     "active": false,
-     "started": "2026-12-27T17:30:00Z",
-     "related": [
-      "marcus rashford",
-      "rashford",
-      "fabrizio romano rashford bayern news",
-      "manchester united game",
-      "mufc fixtures"
-     ],
-     "health": false
-    },
-    {
      "term": "ravens vs browns",
      "volume": 2000,
      "pct": 700,
@@ -18382,15 +18229,13 @@
      "health": false
     },
     {
-     "term": "altrincham vs barrow",
+     "term": "seat",
      "volume": 1000,
-     "pct": 400,
+     "pct": 200,
      "active": false,
-     "started": "2026-12-28T14:30:00Z",
+     "started": "2026-12-28T07:10:00Z",
      "related": [
-      "altrincham vs barrow",
-      "altrincham f.c. vs barrow a.f.c. standings",
-      "altrincham fc"
+      "seat"
      ],
      "health": false
     },
@@ -18407,13 +18252,15 @@
      "health": false
     },
     {
-     "term": "seat",
+     "term": "altrincham vs barrow",
      "volume": 1000,
-     "pct": 200,
+     "pct": 400,
      "active": false,
-     "started": "2026-12-28T07:10:00Z",
+     "started": "2026-12-28T14:30:00Z",
      "related": [
-      "seat"
+      "altrincham vs barrow",
+      "altrincham f.c. vs barrow a.f.c. standings",
+      "altrincham fc"
      ],
      "health": false
     },
@@ -18609,6 +18456,17 @@
      "health": false
     },
     {
+     "term": "stephen graham",
+     "volume": 1000,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T07:40:00Z",
+     "related": [
+      "stephen graham"
+     ],
+     "health": false
+    },
+    {
      "term": "hornchurch vs boreham wood",
      "volume": 1000,
      "pct": 300,
@@ -18617,17 +18475,6 @@
      "related": [
       "hornchurch vs boreham wood",
       "hornchurch f.c. vs boreham wood f.c. standings"
-     ],
-     "health": false
-    },
-    {
-     "term": "stephen graham",
-     "volume": 1000,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T07:40:00Z",
-     "related": [
-      "stephen graham"
      ],
      "health": false
     },
@@ -18700,17 +18547,6 @@
      "health": false
     },
     {
-     "term": "rugby today",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-28T15:40:00Z",
-     "related": [
-      "rugby today"
-     ],
-     "health": false
-    },
-    {
      "term": "luke littler net worth",
      "volume": 2000,
      "pct": 900,
@@ -18718,6 +18554,17 @@
      "started": "2026-12-27T21:30:00Z",
      "related": [
       "luke littler net worth"
+     ],
+     "health": false
+    },
+    {
+     "term": "rugby today",
+     "volume": 1000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T15:40:00Z",
+     "related": [
+      "rugby today"
      ],
      "health": false
     },
@@ -18777,6 +18624,17 @@
      "health": false
     },
     {
+     "term": "ludwig christmas special cast",
+     "volume": 1000,
+     "pct": 400,
+     "active": false,
+     "started": "2026-12-27T19:20:00Z",
+     "related": [
+      "ludwig christmas special cast"
+     ],
+     "health": false
+    },
+    {
      "term": "taiwan",
      "volume": 500,
      "pct": 100,
@@ -18798,17 +18656,6 @@
       "football transfer news man utd",
       "fabrizio romano",
       "psg calls manchester united transfer"
-     ],
-     "health": false
-    },
-    {
-     "term": "ludwig christmas special cast",
-     "volume": 1000,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-27T19:20:00Z",
-     "related": [
-      "ludwig christmas special cast"
      ],
      "health": false
     },
@@ -18957,6 +18804,17 @@
      "health": false
     },
     {
+     "term": "warehouse",
+     "volume": 500,
+     "pct": 500,
+     "active": false,
+     "started": "2026-12-28T08:10:00Z",
+     "related": [
+      "warehouse"
+     ],
+     "health": false
+    },
+    {
      "term": "denosh bennett",
      "volume": 500,
      "pct": 100,
@@ -18965,17 +18823,6 @@
      "related": [
       "denosh bennett",
       "robbie williams"
-     ],
-     "health": false
-    },
-    {
-     "term": "warehouse",
-     "volume": 500,
-     "pct": 500,
-     "active": false,
-     "started": "2026-12-28T08:10:00Z",
-     "related": [
-      "warehouse"
      ],
      "health": false
     },
@@ -19091,17 +18938,6 @@
      "health": false
     },
     {
-     "term": "james garner",
-     "volume": 1000,
-     "pct": 400,
-     "active": false,
-     "started": "2026-12-27T15:50:00Z",
-     "related": [
-      "james garner"
-     ],
-     "health": false
-    },
-    {
      "term": "timothee chalamet",
      "volume": 1000,
      "pct": 100,
@@ -19168,17 +19004,6 @@
      "health": false
     },
     {
-     "term": "scottish transfer news celtic rangers",
-     "volume": 500,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T10:40:00Z",
-     "related": [
-      "scottish transfer news celtic rangers"
-     ],
-     "health": false
-    },
-    {
      "term": "luke shaw",
      "volume": 1000,
      "pct": 400,
@@ -19190,13 +19015,13 @@
      "health": false
     },
     {
-     "term": "fast results",
-     "volume": 1000,
-     "pct": 100,
+     "term": "scottish transfer news celtic rangers",
+     "volume": 500,
+     "pct": 200,
      "active": false,
-     "started": "2026-12-28T14:10:00Z",
+     "started": "2026-12-28T10:40:00Z",
      "related": [
-      "fast results"
+      "scottish transfer news celtic rangers"
      ],
      "health": false
     },
@@ -19209,6 +19034,17 @@
      "related": [
       "uss hershel woody williams",
       "uss hershel \"woody\" williams"
+     ],
+     "health": false
+    },
+    {
+     "term": "fast results",
+     "volume": 1000,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T14:10:00Z",
+     "related": [
+      "fast results"
      ],
      "health": false
     },
@@ -19399,20 +19235,6 @@
      "health": false
     },
     {
-     "term": "ally pally",
-     "volume": 1000,
-     "pct": 100,
-     "active": false,
-     "started": "2026-12-27T22:20:00Z",
-     "related": [
-      "ally pally",
-      "darts prize money",
-      "alexandra palace",
-      "world darts championship 2027 prize money"
-     ],
-     "health": false
-    },
-    {
      "term": "tommy and tuppence channel 5",
      "volume": 1000,
      "pct": 300,
@@ -19491,17 +19313,6 @@
      "health": false
     },
     {
-     "term": "pete hegseth",
-     "volume": 200,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T15:00:00Z",
-     "related": [
-      "pete hegseth"
-     ],
-     "health": false
-    },
-    {
      "term": "spurs news",
      "volume": 200,
      "pct": 300,
@@ -19509,6 +19320,17 @@
      "started": "2026-12-28T10:50:00Z",
      "related": [
       "spurs news"
+     ],
+     "health": false
+    },
+    {
+     "term": "pete hegseth",
+     "volume": 200,
+     "pct": 200,
+     "active": false,
+     "started": "2026-12-28T15:00:00Z",
+     "related": [
+      "pete hegseth"
      ],
      "health": false
     },
@@ -19670,6 +19492,17 @@
      "health": false
     },
     {
+     "term": "london underground strikes",
+     "volume": 200,
+     "pct": 300,
+     "active": false,
+     "started": "2026-12-28T15:50:00Z",
+     "related": [
+      "london underground strikes"
+     ],
+     "health": false
+    },
+    {
      "term": "tarot",
      "volume": 200,
      "pct": 200,
@@ -19783,18 +19616,6 @@
      "health": false
     },
     {
-     "term": "genk fc",
-     "volume": 500,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-27T15:50:00Z",
-     "related": [
-      "genk fc",
-      "genk"
-     ],
-     "health": false
-    },
-    {
      "term": "billy loughnane wolverhampton four timer",
      "volume": 200,
      "pct": 200,
@@ -19835,17 +19656,6 @@
      "started": "2026-12-27T17:30:00Z",
      "related": [
       "betsy swain coronation street"
-     ],
-     "health": false
-    },
-    {
-     "term": "is the stock market open today",
-     "volume": 200,
-     "pct": 200,
-     "active": false,
-     "started": "2026-12-28T09:00:00Z",
-     "related": [
-      "is the stock market open today"
      ],
      "health": false
     },
@@ -20236,6 +20046,17 @@
      "health": false
     },
     {
+     "term": "sheffield",
+     "volume": 200,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-28T15:50:00Z",
+     "related": [
+      "sheffield"
+     ],
+     "health": false
+    },
+    {
      "term": "mark feehily",
      "volume": 500,
      "pct": 100,
@@ -20265,17 +20086,6 @@
      "started": "2026-12-27T16:50:00Z",
      "related": [
       "lincolnshire"
-     ],
-     "health": false
-    },
-    {
-     "term": "marco jansen",
-     "volume": 500,
-     "pct": 600,
-     "active": false,
-     "started": "2026-12-28T15:30:00Z",
-     "related": [
-      "marco jansen"
      ],
      "health": false
     },
@@ -20486,6 +20296,17 @@
      "started": "2026-12-27T16:30:00Z",
      "related": [
       "曼聯對諾丁漢森林"
+     ],
+     "health": false
+    },
+    {
+     "term": "genk",
+     "volume": 200,
+     "pct": 100,
+     "active": false,
+     "started": "2026-12-27T16:40:00Z",
+     "related": [
+      "genk"
      ],
      "health": false
     },
@@ -20899,6 +20720,30 @@
    ],
    "rss": [
     {
+     "term": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+     "volume": "200+",
+     "news": [
+      "Wolvaardt lasted two balls in Benoni, and India can seal the T20I series in Potchefstroom on Tuesday",
+      "Everyone in our squad is a match-winner: Shafali Verma"
+     ]
+    },
+    {
+     "term": "kevin pietersen",
+     "volume": "100+",
+     "news": [
+      "All eyes on Jansen, as small-town boy faces his big-time reckoning",
+      "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing"
+     ]
+    },
+    {
+     "term": "kyle richards",
+     "volume": "100+",
+     "news": [
+      "Kyle Richards Poses with Newborn Grandson and All 4 of Her Daughters on Christmas",
+      "Nicky Hilton's former nanny revealed as her brazen past comes to light"
+     ]
+    },
+    {
      "term": "michael vaughan",
      "volume": "200+",
      "news": [
@@ -20918,8 +20763,16 @@
      "term": "ben stokes",
      "volume": "200+",
      "news": [
-      "Ben Stokes: Kolkata Knight Riders name ex-England international as captain",
-      "Ben Stokes' KKR blueprint inspired by MI, CSK: Local players hold key to IPL glory"
+      "England miss Stokes the bowler as batsmen stare at mammoth target",
+      "England feel different with Stokes in Australian crowds rather than on South African pitches"
+     ]
+    },
+    {
+     "term": "alexandra palace",
+     "volume": "500+",
+     "news": [
+      "Like panto, the darts shows British festive jollity at its best",
+      "To Ally Pally and beyond: Buzz Lightyear joins costume capers at the darts"
      ]
     },
     {
@@ -20932,50 +20785,18 @@
     },
     {
      "term": "dave chisnall",
-     "volume": "5000+",
+     "volume": "2000+",
      "news": [
       "World Darts Championship 2027 LIVE: Max Hopp vs Dave Chisnall - scores, results & updates",
-      "December 29, 2026: Cameron Crabtree vs Man Lok Leung Darts Prediction Market"
+      "Dave Chisnall beats Max Hopp to reach last 16 of PDC World Darts Championship"
      ]
     },
     {
      "term": "blizzard",
-     "volume": "200+",
+     "volume": "500+",
      "news": [
       "NorCal storm live updates: Sierra chain controls in effect",
       "Sierra storm could bring 'largest snowfall forecasts of the 21st century'"
-     ]
-    },
-    {
-     "term": "met office snow warnings scotland",
-     "volume": "20000+",
-     "news": [
-      "UK weather: Colder air to return this week with chance for snow",
-      "Temperatures to drop as New Year approaches - with yellow snow warnings for some"
-     ]
-    },
-    {
-     "term": "ex-celtic striker move to japan",
-     "volume": "500+",
-     "news": [
-      "Six years after leaving Celtic I'm set for big-money move to Japan",
-      "The Celtic flop set to move to the seventh country of his career"
-     ]
-    },
-    {
-     "term": "arsenal transfer news",
-     "volume": "1000+",
-     "news": [
-      "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "Mikel Arteta hints at January transfers: 'Risky' to rely on players staying fit"
-     ]
-    },
-    {
-     "term": "gta vi",
-     "volume": "500+",
-     "news": [
-      "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
-      "‘GTA 6’ Is About To Patch A Widespread Player Complaint"
      ]
     }
    ]
