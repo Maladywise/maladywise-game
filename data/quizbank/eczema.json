@@ -3,13 +3,13 @@
  "extra": [
   {
    "q": "Where does eczema typically appear in older children and adults?",
-   "a": "In the skin creases, such as elbows and behind the knees",
+   "a": "In the skin creases",
    "w": [
-    "On the palms only",
-    "On the scalp only",
-    "On the shins"
+    "On the palms of the hands",
+    "On the scalp and nowhere else",
+    "On the front of the shins"
    ],
-   "e": "Infants get it on the face and outer limbs; the pattern moves into the flexures as they grow.",
+   "e": "Flexural eczema is the adult pattern. Infants get it on the cheeks and the outer surfaces of the limbs, which flips as they grow.",
    "lv": 2
   },
   {
@@ -25,35 +25,35 @@
   },
   {
    "q": "Which sign suggests eczema has become infected?",
-   "a": "Weeping, golden crusting and sudden worsening",
+   "a": "Weeping and golden crusting",
    "w": [
-    "Dryness",
-    "Mild redness",
-    "Flaking"
+    "Dryness of the skin",
+    "Mild redness of the skin",
+    "Flaking of the surface"
    ],
-   "e": "Staphylococcus aureus is the usual culprit. Clustered painful punched-out lesions instead suggest eczema herpeticum, which is urgent.",
+   "e": "Golden crust means staphylococcal infection. Clustered punched-out erosions with fever are eczema herpeticum, which is an emergency.",
    "lv": 3
   },
   {
    "q": "How should topical steroids be used in a flare?",
-   "a": "A strong enough one, properly, until the skin is clear",
+   "a": "Strong enough, until clear",
    "w": [
-    "The weakest available, indefinitely",
-    "Only once a week",
-    "Never on children"
+    "The weakest one, indefinitely",
+    "Only once in a single week",
+    "Never at all on children"
    ],
-   "e": "Steroid phobia leads to under-treatment, longer flares and more total steroid used. Potency is matched to the site and severity.",
+   "e": "Timid under-treatment prolongs flares and uses more steroid overall. Use a potency that matches the site and the severity, then stop.",
    "lv": 3
   },
   {
    "q": "Does eczema usually mean a food allergy is the cause?",
-   "a": "No, food is rarely the driver",
+   "a": "No, food is rarely the cause",
    "w": [
-    "Yes, almost always",
-    "Yes, in adults",
-    "Only dairy"
+    "Yes, in almost every case",
+    "Yes, in adults particularly",
+    "Only dairy products cause it"
    ],
-   "e": "Unnecessary food exclusion is common, unhelpful and can itself cause allergy by delaying exposure.",
+   "e": "Eczema is a barrier and immune problem. Unnecessary elimination diets risk nutritional harm and may even increase the chance of true food allergy.",
    "lv": 3
   },
   {
@@ -166,13 +166,13 @@
   },
   {
    "q": "What is lichenification?",
-   "a": "Thickened leathery skin from long-term scratching",
+   "a": "Thickened skin from scratching",
    "w": [
     "Blistering of the palms",
-    "Loss of pigment",
+    "Loss of skin pigment",
     "Scaling of the scalp"
    ],
-   "e": "It signals a long-standing itch-scratch cycle, and breaking the itch is what resolves it.",
+   "e": "The itch-scratch cycle thickens the skin and exaggerates its markings. Breaking the cycle, including at night, matters as much as the cream.",
    "lv": 3
   },
   {
@@ -188,13 +188,13 @@
   },
   {
    "q": "What does dupilumab block?",
-   "a": "Interleukin 4 and 13 signalling",
+   "a": "Interleukin 4 and 13",
    "w": [
-    "TNF alpha",
-    "Interleukin 17",
-    "Histamine"
+    "TNF alpha signalling",
+    "Interleukin 17 signalling",
+    "Histamine at its receptor"
    ],
-   "e": "A monoclonal antibody for moderate to severe eczema not controlled by topical treatment.",
+   "e": "Blocking the shared IL-4 receptor alpha subunit. Conjunctivitis is the notable side effect, and it is effective in moderate to severe disease.",
    "lv": 4
   },
   {
@@ -210,57 +210,57 @@
   },
   {
    "q": "Which steroid-free cream can be used on the face and eyelids?",
-   "a": "A topical calcineurin inhibitor",
+   "a": "A calcineurin inhibitor",
    "w": [
-    "Hydrocortisone",
-    "Benzoyl peroxide",
-    "Salicylic acid"
+    "Hydrocortisone one per cent",
+    "Benzoyl peroxide gel",
+    "Salicylic acid ointment"
    ],
-   "e": "Pimecrolimus or tacrolimus, useful where skin is thin and long-term steroid is unwise.",
+   "e": "Pimecrolimus or tacrolimus, with no skin thinning, which makes them useful on the face, eyelids and flexures. Expect stinging in the first few days.",
    "lv": 3
   },
   {
    "q": "Which bathing habit helps eczema?",
-   "a": "Short lukewarm baths, then moisturiser straight after",
+   "a": "Short baths, then moisturiser",
    "w": [
-    "Long hot showers",
-    "Soap twice daily",
-    "Avoiding water entirely"
+    "Long and very hot showers",
+    "Using soap twice a day",
+    "Avoiding water altogether"
    ],
-   "e": "Hot water and soap strip lipids. Moisturising within minutes of patting dry traps the water in.",
+   "e": "Moisturising within a few minutes traps the water in the skin. Soap substitutes rather than soap, and bath oils make the bath slippery.",
    "lv": 2
   },
   {
    "q": "Which sign suggests eczema has become bacterially infected?",
-   "a": "Weeping, golden crusting and sudden worsening",
+   "a": "Weeping and golden crusting",
    "w": [
-    "Dry scaling",
-    "Thickened skin",
-    "Pale patches"
+    "Dry scaling of the skin",
+    "Thickening of the skin",
+    "Pale patches of the skin"
    ],
-   "e": "Usually Staphylococcus aureus. Treat the infection and keep treating the eczema underneath.",
+   "e": "Swab it, treat the staphylococcus, and keep treating the eczema underneath. Antibiotics alone will not settle it.",
    "lv": 2
   },
   {
    "q": "What are wet wraps used for?",
-   "a": "Severe flares, applying damp dressings over emollient and steroid",
+   "a": "Damp dressings over treatment",
    "w": [
-    "Preventing infection",
-    "Replacing moisturiser",
-    "Treating fungal infection"
+    "Preventing skin infection",
+    "Replacing the moisturiser",
+    "Treating a fungal infection"
    ],
-   "e": "They cool, protect from scratching and increase absorption. Usually started with specialist guidance.",
+   "e": "They cool the skin, stop scratching and drive the treatment in. Usually started under nursing or specialist guidance, and transformative in a bad flare.",
    "lv": 3
   },
   {
    "q": "Why is steroid phobia a clinical problem in eczema?",
-   "a": "Under-treating prolongs flares and worsens the skin barrier",
+   "a": "Under-treatment prolongs flares",
    "w": [
     "Steroids are genuinely unsafe",
-    "It leads to overdose",
-    "It causes allergy"
+    "It can lead to an overdose",
+    "It can cause a skin allergy"
    ],
-   "e": "Appropriate topical steroid use is safe. The harm is usually from too little, applied too late.",
+   "e": "Fear of steroids, often from the internet, leads to using too little for too long. Explaining fingertip units and a clear stopping point works better than reassurance.",
    "lv": 2
   }
  ]

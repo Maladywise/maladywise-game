@@ -3,24 +3,24 @@
  "extra": [
   {
    "q": "Type 1 diabetes is caused by…",
-   "a": "The immune system destroying insulin-producing cells",
+   "a": "Immune destruction of beta cells",
    "w": [
-    "Eating too much sugar",
-    "Being overweight",
-    "Lack of exercise"
+    "Eating far too much sugar",
+    "Being significantly overweight",
+    "A lack of regular exercise"
    ],
-   "e": "An autoimmune condition. Nothing the person or their parents did caused it.",
+   "e": "An autoimmune process destroys the pancreatic beta cells, usually over months to years. Nothing the person or their family did caused it.",
    "lv": 1
   },
   {
    "q": "Which symptom combination should prompt a same-day glucose check in a child?",
-   "a": "Thirst, passing lots of urine and weight loss",
+   "a": "Thirst, urine and weight loss",
    "w": [
-    "Cough and fever",
-    "Rash and itch",
-    "Headache and tiredness alone"
+    "A cough with a high fever",
+    "A rash with marked itch",
+    "A headache and tiredness"
    ],
-   "e": "Add bedwetting in a previously dry child. Missing this is how children arrive in ketoacidosis.",
+   "e": "A finger-prick glucose takes seconds and children can be in ketoacidosis within days. Bedwetting in a previously dry child belongs on this list.",
    "lv": 2
   },
   {
@@ -36,24 +36,24 @@
   },
   {
    "q": "Which is the correct first treatment for a hypo in someone conscious?",
-   "a": "Fast-acting carbohydrate such as glucose tablets or juice",
+   "a": "Fast-acting carbohydrate",
    "w": [
-    "A chocolate bar",
-    "A sandwich only",
-    "Water"
+    "A chocolate bar or similar",
+    "A sandwich on its own",
+    "A large glass of water"
    ],
-   "e": "Fat slows absorption, which is why chocolate is a poor rescue. Longer-acting carbohydrate follows afterwards.",
+   "e": "Fat in chocolate slows absorption. Fifteen grams, wait fifteen minutes, recheck, then a longer-acting carbohydrate to stop it recurring.",
    "lv": 2
   },
   {
    "q": "Which antibodies support a diagnosis of type 1 rather than type 2 diabetes?",
    "a": "GAD and IA-2 antibodies",
    "w": [
-    "Anti-CCP",
-    "ANA",
-    "Anti-TPO"
+    "Anti-CCP for arthritis",
+    "ANA for lupus",
+    "Anti-TPO for thyroid"
    ],
-   "e": "Useful when the picture is ambiguous, particularly in adults, where misdiagnosis as type 2 is common.",
+   "e": "Also ZnT8 and insulin autoantibodies. They matter most in adults, where slow-onset type 1 is regularly misdiagnosed as type 2 for years.",
    "lv": 3
   },
   {
@@ -69,24 +69,24 @@
   },
   {
    "q": "Which complication can occur with SGLT2 inhibitors in type 1 diabetes?",
-   "a": "Ketoacidosis with a normal or near-normal glucose",
+   "a": "Ketoacidosis at normal glucose",
    "w": [
-    "Severe hypoglycaemia",
-    "Liver failure",
-    "Hearing loss"
+    "Severe and recurrent hypoglycaemia",
+    "Failure of the liver",
+    "Permanent hearing loss"
    ],
-   "e": "Euglycaemic DKA. It is easily missed because the glucose does not look alarming.",
+   "e": "Euglycaemic DKA. The glucose looks reassuring while the patient is acidotic, which is exactly why it gets missed. Check ketones, not just glucose.",
    "lv": 3
   },
   {
    "q": "What does the honeymoon period mean in newly diagnosed type 1 diabetes?",
-   "a": "A temporary period of reduced insulin need as remaining cells recover",
+   "a": "Insulin need falls for a time",
    "w": [
-    "A cure",
-    "A worsening phase",
+    "A cure for the condition",
+    "A phase of rapid worsening",
     "The first week in hospital"
    ],
-   "e": "It can last months and is often mistaken for a misdiagnosis, which makes clear explanation important.",
+   "e": "Surviving beta cells recover once the glucose toxicity settles. Families need warning that it ends, or the return of higher doses feels like failure.",
    "lv": 3
   },
   {
@@ -115,11 +115,11 @@
    "q": "Which antibodies support type 1 rather than type 2 diabetes?",
    "a": "GAD and IA-2 antibodies",
    "w": [
-    "Anti-CCP antibodies",
-    "Thyroid peroxidase antibodies",
-    "Anti-nuclear antibodies"
+    "Anti-CCP in arthritis",
+    "ANA in lupus",
+    "Anti-TPO in thyroid disease"
    ],
-   "e": "Along with C-peptide, they help when the clinical picture is ambiguous in an adult.",
+   "e": "Worth checking in a lean adult whose diabetes is not behaving like type 2, particularly if oral agents fail quickly.",
    "lv": 3
   },
   {
@@ -135,13 +135,13 @@
   },
   {
    "q": "What is the honeymoon period in newly diagnosed type 1 diabetes?",
-   "a": "A temporary partial recovery of insulin production",
+   "a": "Insulin production partly returns",
    "w": [
     "The first week in hospital",
     "The period before diagnosis",
-    "Remission after transplant"
+    "A remission after transplant"
    ],
-   "e": "Insulin requirements fall for months. Families need warning that it ends, or it feels like relapse.",
+   "e": "Weeks to months, occasionally longer. It is a pause, not a reprieve, and insulin is never stopped altogether.",
    "lv": 3
   },
   {
@@ -157,24 +157,24 @@
   },
   {
    "q": "What is the first treatment for a hypo in someone conscious and able to swallow?",
-   "a": "Fast-acting glucose, then a longer-acting carbohydrate",
+   "a": "Fast glucose, then slow carb",
    "w": [
-    "An insulin dose",
-    "Glucagon injection",
-    "Water only"
+    "A dose of their insulin",
+    "An injection of glucagon",
+    "A large glass of water"
    ],
-   "e": "Around 15 grams of fast carbohydrate, recheck in 15 minutes, then something sustaining.",
+   "e": "Fifteen grams fast, recheck at fifteen minutes, then something longer-acting. Glucagon is for someone who cannot swallow safely.",
    "lv": 1
   },
   {
    "q": "What is given if someone is unconscious from a hypo?",
-   "a": "Intramuscular glucagon or intravenous glucose",
+   "a": "Glucagon or IV glucose",
    "w": [
-    "Oral juice",
-    "Insulin",
-    "Oral glucose gel in the mouth"
+    "Juice given by mouth",
+    "A dose of their insulin",
+    "Glucose gel in the mouth"
    ],
-   "e": "Nothing by mouth in an unconscious person. Glucagon can be given by a trained family member.",
+   "e": "Nothing goes in the mouth of an unconscious person. Glucagon intramuscularly, intravenous glucose if a paramedic is present, and call 000.",
    "lv": 2
   },
   {
@@ -190,24 +190,24 @@
   },
   {
    "q": "What does time in range mean on a continuous glucose monitor?",
-   "a": "The proportion of time glucose stays within target",
+   "a": "Time spent in target range",
    "w": [
-    "Hours the sensor worked",
+    "Hours the sensor worked for",
     "Days between sensor changes",
-    "Time between meals"
+    "The time between meals"
    ],
-   "e": "Increasingly used alongside HbA1c, because it captures variability that an average hides.",
+   "e": "Usually 3.9 to 10 mmol/L, with 70% a common goal. It shows the variability that an HbA1c averages away.",
    "lv": 2
   },
   {
    "q": "Which organ transplant can cure type 1 diabetes?",
-   "a": "Pancreas or islet cell transplant",
+   "a": "Pancreas or islet transplant",
    "w": [
-    "Liver transplant",
-    "Kidney transplant alone",
-    "Bone marrow transplant"
+    "A transplant of the liver",
+    "A kidney transplant alone",
+    "A bone marrow transplant"
    ],
-   "e": "Uncommon because lifelong immunosuppression carries its own risks, usually reserved for those also needing a kidney.",
+   "e": "It restores insulin production, but trades diabetes for lifelong immunosuppression, so it is usually reserved for those with a kidney transplant or dangerous hypos.",
    "lv": 3
   }
  ]

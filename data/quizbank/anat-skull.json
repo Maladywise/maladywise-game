@@ -151,13 +151,13 @@
   },
   {
    "q": "What is a suture in the skull?",
-   "a": "A fibrous joint between two skull bones",
+   "a": "A fibrous joint between bones",
    "w": [
-    "A hole for a nerve",
-    "An air-filled cavity",
-    "A muscle attachment"
+    "A hole for a nerve to pass",
+    "An air-filled cavity inside",
+    "A point of muscle attachment"
    ],
-   "e": "Almost immovable in adults, and the line along which the skull grows in children.",
+   "e": "Barely mobile in adults, but in infancy the sutures allow the skull to mould during birth and the brain to grow afterwards.",
    "lv": 1
   },
   {
@@ -173,13 +173,13 @@
   },
   {
    "q": "The paranasal sinuses are?",
-   "a": "Air-filled spaces in the skull bones that open into the nose",
+   "a": "Air spaces opening into the nose",
    "w": [
     "Solid areas of dense bone",
     "Fluid-filled sacs behind the eye",
     "Parts of the inner ear"
    ],
-   "e": "Frontal, maxillary, ethmoid and sphenoid. They lighten the skull and warm the air.",
+   "e": "Frontal, maxillary, ethmoid and sphenoid. They lighten the skull and warm inspired air, and their narrow openings are why they block and infect.",
    "lv": 1
   },
   {
@@ -250,13 +250,13 @@
   },
   {
    "q": "Bruising around both eyes after a head injury, with no direct blow there, is called?",
-   "a": "Raccoon eyes, or periorbital ecchymosis",
+   "a": "Raccoon eyes",
    "w": [
-    "A black eye",
-    "Battle's sign",
+    "An ordinary black eye",
+    "Battle's sign behind the ear",
     "Subconjunctival haemorrhage"
    ],
-   "e": "Another base of skull sign, from blood tracking forward along the floor of the anterior fossa.",
+   "e": "Bruising around both eyes with no local blow suggests an anterior skull base fracture. Battle's sign, behind the ear, points to the middle fossa.",
    "lv": 2
   },
   {
@@ -327,13 +327,13 @@
   },
   {
    "q": "A newborn's head is long and narrow after a vaginal birth because?",
-   "a": "The skull bones overlapped to pass through",
+   "a": "The bones overlapped to fit",
    "w": [
-    "The brain is still growing",
-    "The sutures have fused",
-    "The fontanelles are closed"
+    "The brain is still growing fast",
+    "The sutures have already fused",
+    "The fontanelles are all closed"
    ],
-   "e": "Moulding. It settles over days, and the fontanelles are what allow it.",
+   "e": "Moulding resolves over a few days. The open sutures and fontanelles that allow it also let a clinician feel raised pressure in an infant.",
    "lv": 2
   },
   {
@@ -382,13 +382,13 @@
   },
   {
    "q": "Which cranial nerve passes through the foramen ovale?",
-   "a": "The mandibular division of the trigeminal",
+   "a": "The mandibular trigeminal division",
    "w": [
-    "The optic nerve",
-    "The facial nerve",
-    "The vagus nerve"
+    "The optic nerve to the eye",
+    "The facial nerve to the face",
+    "The vagus nerve to the gut"
    ],
-   "e": "Standard mnemonic: rotundum takes V2, ovale takes V3.",
+   "e": "Standing room only: the mnemonic for the foramina is worth learning, because the exits predict which nerves a base-of-skull fracture takes out.",
    "lv": 3
   },
   {
@@ -415,35 +415,35 @@
   },
   {
    "q": "Why is an extradural haematoma often biconvex, or lens-shaped, on a CT?",
-   "a": "Blood is held in by the sutures where the dura is tightly attached",
+   "a": "The sutures hold the blood in",
    "w": [
-    "Blood clots in a circle",
-    "The skull is curved there",
-    "It follows the ventricles"
+    "The blood clots into a circle",
+    "The skull is curved just there",
+    "It follows the ventricle shape"
    ],
-   "e": "A subdural bleed is not bound by sutures, so it spreads as a crescent.",
+   "e": "The dura is bound to the suture lines, so arterial blood pushes it off the bone in a lens shape. Subdural blood crosses sutures and looks crescentic.",
    "lv": 3
   },
   {
    "q": "The classic history of an extradural haematoma includes?",
-   "a": "A knock out, then a lucid interval, then deterioration",
+   "a": "Knocked out, lucid, then worse",
    "w": [
-    "Gradual headache over weeks",
-    "Sudden thunderclap headache with no injury",
-    "Fever and neck stiffness"
+    "A gradual headache over weeks",
+    "A thunderclap headache, no injury",
+    "A fever with neck stiffness"
    ],
-   "e": "The lucid interval is the trap: the patient looks fine while arterial blood collects.",
+   "e": "The lucid interval is the trap. It appears in under half of cases, and a patient who is talking can still be bleeding arterially.",
    "lv": 3
   },
   {
    "q": "Chronic subdural haematoma is more common in older people because?",
-   "a": "Brain shrinkage stretches the bridging veins",
+   "a": "Shrinkage stretches the veins",
    "w": [
-    "The skull thins with age",
-    "Sutures reopen with age",
+    "The skull thins out with age",
+    "The sutures reopen with age",
     "CSF pressure rises with age"
    ],
-   "e": "Stretched veins tear with trivial knocks, and the bleed can present weeks later as confusion or a fall.",
+   "e": "A trivial knock can tear a stretched bridging vein, and anticoagulants make it worse. The history of injury is often forgotten or absent.",
    "lv": 3
   },
   {
@@ -503,35 +503,35 @@
   },
   {
    "q": "Fluid from the nose after head injury is more likely CSF than mucus if?",
-   "a": "It tests positive for beta-2 transferrin",
+   "a": "Beta-2 transferrin is positive",
    "w": [
-    "It is sticky",
-    "It is yellow",
+    "It feels sticky to touch",
+    "It has a yellow colour",
     "It stops when lying down"
    ],
-   "e": "Beta-2 transferrin is nearly specific to CSF. The halo or ring sign on tissue is unreliable.",
+   "e": "Beta-2 transferrin is found in CSF and not in nasal mucus. The old halo sign on a tissue is unreliable.",
    "lv": 4
   },
   {
    "q": "Why can a middle meningeal artery bleed deteriorate so fast?",
-   "a": "It is arterial, so blood collects under pressure in a closed box",
+   "a": "Arterial blood in a closed box",
    "w": [
     "The skull absorbs blood slowly",
     "Veins clot faster than arteries",
     "The dura expands to compensate"
    ],
-   "e": "The cranium cannot expand, so pressure rises steeply once compensation is used up.",
+   "e": "Arterial pressure fills the space fast, and the skull cannot expand, so pressure rises and the brain herniates. It is a neurosurgical emergency.",
    "lv": 4
   },
   {
    "q": "The Monro-Kellie doctrine states that inside the skull?",
-   "a": "Brain, blood and CSF share a fixed volume, so one can only grow if another shrinks",
+   "a": "Three contents, one fixed volume",
    "w": [
     "Pressure is the same at all points",
     "CSF is made at a constant rate",
-    "Blood flow does not change with pressure"
+    "Blood flow is pressure-independent"
    ],
-   "e": "It explains why a bleed is silent for a while, then decompensates suddenly.",
+   "e": "Compensation works by squeezing CSF and venous blood out, until it runs out. That is why pressure stays normal and then rises suddenly.",
    "lv": 4
   },
   {
