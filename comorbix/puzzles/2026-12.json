@@ -1563,19 +1563,8 @@
     "info": "Birdie = 1 under par, eagle = 2 under, bogey = 1 over."
    },
    {
-    "label": "Classic endometriosis symptoms",
-    "level": 2,
-    "words": [
-     "DYSMENORRHOEA",
-     "DYSPAREUNIA",
-     "DYSCHEZIA",
-     "SUBFERTILITY"
-    ],
-    "info": "Dyschezia = pain opening bowels. Average diagnosis takes about 6.5 years in Australia."
-   },
-   {
     "label": "Injuries named after athletes",
-    "level": 3,
+    "level": 2,
     "words": [
      "GOLFER'S ELBOW",
      "JUMPER'S KNEE",
@@ -1583,6 +1572,17 @@
      "SKIER'S THUMB"
     ],
     "info": "Golfer's elbow: inner elbow tendon. Jumper's knee: patellar tendon. Skier's thumb: torn thumb ligament (UCL)."
+   },
+   {
+    "label": "Flukes that infect people",
+    "level": 3,
+    "words": [
+     "OPISTHORCHIS",
+     "CLONORCHIS",
+     "FASCIOLA",
+     "SCHISTOSOMA"
+    ],
+    "info": "Flatworm flukes. Opisthorchis and Clonorchis live in bile ducts, come from raw freshwater fish and can cause bile duct cancer."
    },
    {
     "label": "Hidden golf kit",

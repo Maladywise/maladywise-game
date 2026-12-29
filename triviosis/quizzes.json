@@ -7891,7 +7891,7 @@
   "date": "2026-12-30",
   "number": 74,
   "difficulty": "Medium",
-  "theme": "Back in the game: sports medicine",
+  "theme": "Bile ducts, blood tests for cancer, and a nod to Tiger",
   "questions": [
    {
     "q": "Today is Tiger Woods’s birthday. He won the 2019 Masters less than two years after surgery on his?",
@@ -7901,47 +7901,67 @@
      "Left hip",
      "Right shoulder"
     ],
-    "e": "A spinal fusion in 2017, then his 15th major title. Few had seen that coming."
+    "e": "Back surgery in 2017, then his 15th major title. Few had seen that coming."
    },
    {
-    "q": "Golfer’s elbow is pain at the?",
-    "a": "Medial epicondyle",
+    "q": "Which liver disease, closely tied to ulcerative colitis, carries up to about a 1 in 5 lifetime risk of cholangiocarcinoma?",
+    "a": "Primary sclerosing cholangitis",
     "w": [
-     "Lateral epicondyle",
-     "Olecranon",
-     "Radial head"
+     "Primary biliary cholangitis",
+     "Autoimmune hepatitis",
+     "Haemochromatosis"
     ],
-    "e": "Tennis elbow gets the outside. Most sufferers have played neither, which rather spoils the naming."
+    "e": "Most people with PSC also have inflammatory bowel disease, usually ulcerative colitis. PBC is the one that mostly affects middle-aged women and rarely causes bile duct cancer."
    },
    {
-    "q": "The Ottawa ankle rules help decide?",
-    "a": "Whether an ankle injury needs an X-ray",
+    "q": "Lirafugratinib, approved by the FDA in September 2026 for previously treated cholangiocarcinoma, targets which rearranged gene?",
+    "a": "FGFR2",
     "w": [
-     "How long to rest",
-     "Whether to strap the ankle",
-     "When to return to sport"
+     "IDH1",
+     "HER2",
+     "KRAS"
     ],
-    "e": "Cut needless X-rays while missing almost no fractures. A small victory for common sense."
+    "e": "FGFR2 rearrangements drive roughly 10 to 20% of these cancers. In its trial, tumours shrank substantially in 46% of people. IDH1 is a different target, with its own drug (ivosidenib)."
    },
    {
-    "q": "France won the women’s European handball title on 20 December. In pivoting sports like handball, non-contact ACL tears occur several times more often in which group of athletes?",
-    "a": "Women",
+    "q": "Which procedure can both image a biliary blockage and relieve it on the spot with a stent?",
+    "a": "ERCP",
     "w": [
-     "Men",
-     "Older players",
-     "Tall players"
+     "MRCP",
+     "HIDA scan",
+     "CT cholangiography"
     ],
-    "e": "Women tear the ACL roughly two to eight times as often as men in the same sport. Some of the first prevention trials were run in Norwegian women’s handball, and neuromuscular warm-ups now cut non-contact ACL tears in female athletes by about two-thirds in pooled trials."
+    "e": "MRCP gives beautiful pictures and touches nothing. ERCP goes in through the duodenum with a camera, so it can clear stones and place stents. Being invasive, it carries real risks, so it is kept for when treatment is likely to be needed."
    },
    {
-    "q": "Which bedside test is the classic for spotting an ACL tear?",
-    "a": "Lachman test",
+    "q": "Jaundice with dark urine, pale stools and itch suggests which kind of jaundice?",
+    "a": "Obstructive (post-hepatic)",
     "w": [
-     "McMurray test",
-     "Thompson test",
-     "Phalen test"
+     "Haemolytic (pre-hepatic)",
+     "Hepatocellular",
+     "Unconjugated (Gilbert)"
     ],
-    "e": "McMurray is for meniscus. Thompson is for the Achilles. Phalen is for the wrist, and you’re in the wrong room."
+    "e": "Conjugated bilirubin can't reach the gut, so stools go pale and it spills into urine instead. Haemolysis and Gilbert raise unconjugated bilirubin, which doesn't darken the urine."
+   },
+   {
+    "q": "In obstructive jaundice, which vitamin's poor absorption can prolong the INR?",
+    "a": "Vitamin K",
+    "w": [
+     "Vitamin A",
+     "Vitamin D",
+     "Vitamin E"
+    ],
+    "e": "No bile in the gut means fat-soluble vitamins go unabsorbed, and the vitamin K-dependent clotting factors fall. IV vitamin K usually corrects the INR within a day if the liver itself works."
+   },
+   {
+    "q": "Galleri, the multi-cancer blood test the FDA approved in December 2026, reads which signal in circulating DNA?",
+    "a": "Methylation patterns",
+    "w": [
+     "Point mutations",
+     "Fragment lengths",
+     "Copy number changes"
+    ],
+    "e": "In PATHFINDER 2 its false positive rate was 0.15%, but about two-thirds of cancers gave no signal. It adds to the usual screening tests rather than replacing them."
    },
    {
     "q": "Which surgery, first done on a baseball pitcher in 1974, reconstructs the elbow’s ulnar collateral ligament?",
@@ -7954,34 +7974,14 @@
     "e": "Frank Jobe was the surgeon. Pitcher John played another 14 seasons, and now it’s practically a rite of passage."
    },
    {
-    "q": "In the ‘PEACE & LOVE’ injury advice, what does the first E stand for?",
-    "a": "Elevate",
+    "q": "Which non-motor symptom is found in about 80 to 90% of people with Parkinson's disease at diagnosis, often years earlier?",
+    "a": "Reduced sense of smell",
     "w": [
-     "Exercise",
-     "Educate",
-     "Ice"
+     "Ringing in the ears",
+     "Double vision",
+     "Loss of taste for sweet"
     ],
-    "e": "Protect, Elevate, Avoid anti-inflammatories, Compress, Educate. A rethink of RICE, and it’s harder to spell."
-   },
-   {
-    "q": "Which Nigerian-American pathologist first described CTE in a former American football player, in 2005?",
-    "a": "Bennet Omalu",
-    "w": [
-     "Ann McKee",
-     "Harrison Martland",
-     "Robert Cantu"
-    ],
-    "e": "Mike Webster’s brain. The NFL wasn’t happy. Will Smith played Omalu in ‘Concussion’."
-   },
-   {
-    "q": "The IOC’s term RED-S, introduced in 2014, stands for?",
-    "a": "Relative Energy Deficiency in Sport",
-    "w": [
-     "Rapid Exercise Decline Syndrome",
-     "Recurrent Exertional Dehydration in Sport",
-     "Reduced Endurance in Developing Sportspeople"
-    ],
-    "e": "It broadened the female athlete triad, recognising that men can be affected too."
+    "e": "Smell loss can show up several years before the tremor. On its own it is common and not specific: plenty of things dull smell, including age, colds and smoking."
    },
    {
     "q": "Roger Bannister, first to run a mile in under four minutes, in 1954, went on to a career as a?",
