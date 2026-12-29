@@ -25,13 +25,13 @@
   },
   {
    "q": "Which dental or jaw problem is common?",
-   "a": "Jaw joint pain and dislocation",
+   "a": "Jaw pain and dislocation",
    "w": [
-    "Extra teeth",
-    "Loss of enamel",
-    "Jaw fusion"
+    "Growing extra adult teeth",
+    "Loss of the tooth enamel",
+    "Fusion of the jaw joint"
    ],
-   "e": "The temporomandibular joint is as lax as any other, and long dental appointments can dislocate it.",
+   "e": "Temporomandibular dysfunction is common and under-recognised. Long dental appointments with the mouth held open can dislocate the joint.",
    "lv": 2
   },
   {
@@ -49,11 +49,11 @@
    "q": "What Beighton score is usually taken as generalised hypermobility in an adult?",
    "a": "Five or more out of nine",
    "w": [
-    "Two or more",
-    "Eight or more",
+    "Two or more out of nine",
+    "Eight or more out of nine",
     "Any score above zero"
    ],
-   "e": "The threshold is lower in children and higher in older adults, because flexibility declines with age.",
+   "e": "The threshold falls with age and differs for children and post-pubertal adults. A historical five, using the five-point questionnaire, counts too.",
    "lv": 3
   },
   {
@@ -69,13 +69,13 @@
   },
   {
    "q": "Why do some people with EDS report that local anaesthetic works poorly?",
-   "a": "It is widely reported, though the mechanism is not established",
+   "a": "Widely reported, mechanism unclear",
    "w": [
-    "They metabolise it faster",
+    "They metabolise it much faster",
     "It is a myth with no reports",
     "The injections are given wrongly"
    ],
-   "e": "Taking the report seriously and planning for it matters more than the explanation, especially in dentistry.",
+   "e": "Patients report it consistently enough that it is worth asking about and planning for, even though the mechanism has not been pinned down. Dismissing it does nobody any good.",
    "lv": 3
   },
   {
@@ -102,35 +102,35 @@
   },
   {
    "q": "Which feature helps distinguish Marfan syndrome from EDS?",
-   "a": "Upward lens dislocation and aortic root dilation",
+   "a": "Lens dislocation and aortic root",
    "w": [
-    "Joint hypermobility",
-    "Easy bruising",
-    "Flat feet"
+    "Having joint hypermobility",
+    "Bruising unusually easily",
+    "Having very flat feet"
    ],
-   "e": "Both are connective tissue disorders with overlapping features; the eye and the aortic root point to Marfan.",
+   "e": "Marfan has upward lens dislocation, long limbs and aortic root dilation. Vascular EDS affects medium-sized arteries and the bowel instead.",
    "lv": 4
   },
   {
    "q": "What Beighton score usually indicates generalised hypermobility in an adult?",
-   "a": "5 or more out of 9",
+   "a": "Five or more out of nine",
    "w": [
-    "2 or more",
-    "8 or more",
-    "Any positive finding"
+    "Two or more out of nine",
+    "Eight or more out of nine",
+    "Any positive single finding"
    ],
-   "e": "Thresholds differ by age and sex, and a historical questionnaire helps in people who have stiffened with age.",
+   "e": "A score alone is not a diagnosis. The hEDS criteria also require systemic features and a family history, and exclude other causes.",
    "lv": 3
   },
   {
    "q": "What is hypermobility spectrum disorder?",
-   "a": "Symptomatic hypermobility that does not meet the hEDS criteria",
+   "a": "Symptomatic, but not hEDS",
    "w": [
     "A milder form of vascular EDS",
     "Hypermobility without symptoms",
-    "A psychiatric diagnosis"
+    "A psychiatric diagnosis instead"
    ],
-   "e": "Management is identical. The label matters less than the treatment.",
+   "e": "The symptoms and the management are the same. The label is about criteria, not severity, and it should never be used to dismiss someone.",
    "lv": 3
   },
   {
@@ -146,24 +146,24 @@
   },
   {
    "q": "Which skin feature suggests classical EDS?",
-   "a": "Velvety hyperextensible skin with atrophic scars",
+   "a": "Velvety skin, atrophic scars",
    "w": [
-    "Thick scaly skin",
-    "Pigmented patches",
-    "Blistering"
+    "Thick and scaly skin",
+    "Patches of pigmented skin",
+    "Blistering of the skin"
    ],
-   "e": "Scars widen over time, sometimes described as cigarette-paper or papyraceous.",
+   "e": "Cigarette-paper scarring over the knees and shins is characteristic, and the skin stretches and recoils rather than staying stretched.",
    "lv": 3
   },
   {
    "q": "Which activity advice is given in vascular EDS?",
-   "a": "Avoid contact sport and heavy straining",
+   "a": "Avoid contact sport and strain",
    "w": [
-    "Avoid all exercise",
-    "Unrestricted exercise",
+    "Avoid all exercise entirely",
+    "Exercise without restriction",
     "Only swimming is unsafe"
    ],
-   "e": "Moderate low-impact activity is encouraged; it is the sudden pressure spikes that threaten arteries.",
+   "e": "Arterial and bowel rupture are the risks, so isometric straining and collision are out. Gentle aerobic activity is still encouraged.",
    "lv": 3
   },
   {
@@ -205,23 +205,23 @@
    "q": "The vascular type of Ehlers-Danlos syndrome is the most serious because it can cause?",
    "a": "Artery or bowel rupture",
    "w": [
-    "Early cataracts",
-    "Kidney stones",
-    "Sudden deafness"
+    "Developing early cataracts",
+    "Forming painful kidney stones",
+    "Sudden loss of hearing"
    ],
-   "e": "It affects type III collagen (the COL3A1 gene). Easy bruising is common, and pregnancy carries a risk of uterine rupture, so specialist care matters.",
+   "e": "Caused by COL3A1 variants. Rupture can be the first presentation, which is why a confirmed diagnosis changes how any acute abdomen is handled.",
    "d": "2026-12-07",
    "src": "Triviosis #51"
   },
   {
    "q": "Which conditions often go along with POTS?",
-   "a": "Hypermobility (hEDS) and mast cell activation",
+   "a": "Hypermobility and mast cell issues",
    "w": [
     "Glaucoma and cataracts",
     "Kidney stones and gallstones",
     "Gout and high uric acid"
    ],
-   "e": "Ask about joint hypermobility, easy bruising, flushing and food reactions.",
+   "e": "The triad travels together often enough that finding one is a reason to ask about the others, and these patients are frequently dismissed before they are believed.",
    "d": "2026-01-01",
    "src": "POTS Quiz",
    "href": "/pots-quiz/"
