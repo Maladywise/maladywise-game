@@ -1,1 +1,214 @@
-{"id":"menopause","extra":[{"q":"What is actually happening during a hot flush?","a":"The body briefly behaves as if it is overheating and dumps heat","w":["Blood pressure spikes","Blood sugar drops","The thyroid surges"],"e":"The temperature window in which the body feels comfortable narrows, so small changes trigger sweating and flushing.","lv":2},{"q":"Why is a progestogen given alongside oestrogen in a woman with a uterus?","a":"To protect the lining of the womb","w":["To improve hot flushes","To prevent clots","To protect the bones"],"e":"Unopposed oestrogen thickens the endometrium and raises the risk of endometrial cancer.","lv":3},{"q":"What did later re-analysis of the Women’s Health Initiative change?","a":"That timing matters — risk differs greatly by age at starting","w":["That hormone therapy never works","That oestrogen causes dementia","Nothing at all"],"e":"The original 2002 reporting frightened a generation away. Starting within ten years of menopause and under 60 has a very different balance.","lv":4},{"q":"What is perimenopause?","a":"The years of changing hormones leading up to the final period","w":["The year after the last period","The same as menopause","Menopause before 40"],"e":"It can run for several years, and it is when symptoms are often worst, while periods are still happening.","lv":1},{"q":"Menopause before what age is called premature ovarian insufficiency?","a":"40","w":["45","50","55"],"e":"It needs investigation and usually hormone therapy until the average age of menopause, for bone and heart protection.","lv":2},{"q":"Is contraception still needed during perimenopause?","a":"Yes, pregnancy is still possible","w":["No, never","Only over 50","Only if periods are regular"],"e":"Generally continued for a year after the last period over 50, or two years under 50.","lv":2},{"q":"Which non-hormonal medicines have evidence for reducing hot flushes?","a":"Certain antidepressants such as venlafaxine","w":["Antihistamines","Statins","Antibiotics"],"e":"Useful where hormone therapy is unsuitable, for example after hormone-sensitive breast cancer.","lv":3},{"q":"Which new class of non-hormonal drug targets the brain pathway behind hot flushes?","a":"Neurokinin-3 receptor antagonists","w":["Beta blockers","SGLT2 inhibitors","Antihistamines"],"e":"They act on the KNDy neurons in the hypothalamus that drive the flush, the first genuinely new mechanism in decades.","lv":3},{"q":"Why does testosterone sometimes feature in menopause care?","a":"It can help low sexual desire where hormone therapy alone has not","w":["It prevents hot flushes","It protects the womb","It replaces oestrogen"],"e":"The evidence supports low desire specifically. Claims about energy and mood are not well supported.","lv":3},{"q":"Hot flushes are driven by hypothalamic neurons named after which three signals?","a":"Kisspeptin, neurokinin B and dynorphin","w":["Dopamine, serotonin and GABA","Insulin, glucagon and cortisol","Oxytocin, prolactin and ADH"],"e":"The KNDy neurons. Losing oestrogen leaves them unrestrained, which narrows the comfortable temperature window.","lv":4},{"q":"Menopause before which age is called premature ovarian insufficiency?","a":"40","w":["45","50","35"],"e":"Before 40 is premature ovarian insufficiency; 40 to 45 is early menopause. Both usually need hormone therapy until the average age of menopause.","lv":2},{"q":"Which non-hormonal drug class targets the brain pathway behind hot flushes?","a":"Neurokinin-3 receptor antagonists","w":["SSRIs","Beta blockers","Statins"],"e":"Fezolinetant and related drugs block the KNDy neuron pathway in the hypothalamus, the first non-hormonal treatment designed specifically for flushes.","lv":4},{"q":"Which menopausal symptom tends to worsen rather than fade with time?","a":"Vaginal dryness and urinary symptoms","w":["Hot flushes","Night sweats","Mood swings"],"e":"Genitourinary syndrome of menopause is progressive without treatment, while vasomotor symptoms usually settle over years.","lv":2},{"q":"Which route of oestrogen carries the lowest clot risk?","a":"Transdermal","w":["Oral","Vaginal ring for systemic use","Injected"],"e":"Transdermal oestrogen avoids first-pass liver metabolism and does not raise venous thromboembolism risk in the way oral oestrogen does.","lv":3},{"q":"Why is vaginal oestrogen considered safe for most women?","a":"Systemic absorption is minimal","w":["It is not actually a hormone","It only works for a week","It is applied to skin"],"e":"Local treatment can be used long term, including by many women for whom systemic therapy is unsuitable.","lv":3},{"q":"Which health risk rises in the years after menopause?","a":"Osteoporosis","w":["Asthma","Coeliac disease","Epilepsy"],"e":"Bone loss accelerates sharply with falling oestrogen, and cardiovascular risk also rises.","lv":1},{"q":"Why is testosterone sometimes used in menopause care?","a":"For low sexual desire where other causes have been addressed","w":["To treat hot flushes","To protect bone","To improve memory"],"e":"The only evidence-based indication is hypoactive sexual desire disorder, using doses appropriate for women.","lv":3},{"q":"What did later re-analysis of the Women's Health Initiative change?","a":"Risk depends heavily on age and time since menopause","w":["Hormone therapy was banned","The trial was retracted","Oestrogen was shown to be useless"],"e":"Starting within 10 years of menopause and under 60 carries a far more favourable balance than the original headlines suggested.","lv":3},{"q":"How is menopause usually diagnosed in a woman over 45?","a":"Clinically, from symptoms and cycle change","w":["By FSH blood test","By pelvic ultrasound","By bone density scan"],"e":"Hormone levels fluctuate too much to be useful and are not required over 45.","lv":2}]}
+{
+ "id": "menopause",
+ "extra": [
+  {
+   "q": "What is actually happening during a hot flush?",
+   "a": "The body dumps heat",
+   "w": [
+    "Blood pressure spikes sharply",
+    "Blood sugar drops suddenly",
+    "The thyroid gland surges"
+   ],
+   "e": "The brain's temperature set point narrows, so a small rise is read as overheating. Flushing, sweating and then a chill follow.",
+   "lv": 2
+  },
+  {
+   "q": "Why is a progestogen given alongside oestrogen in a woman with a uterus?",
+   "a": "To protect the womb lining",
+   "w": [
+    "To improve the hot flushes",
+    "To prevent blood clots",
+    "To protect against fractures"
+   ],
+   "e": "Unopposed oestrogen thickens the endometrium and raises cancer risk. After hysterectomy, oestrogen alone is appropriate.",
+   "lv": 3
+  },
+  {
+   "q": "What did later re-analysis of the Women’s Health Initiative change?",
+   "a": "Timing matters a great deal",
+   "w": [
+    "That hormone therapy never works",
+    "That oestrogen causes dementia",
+    "Nothing changed at all"
+   ],
+   "e": "The original 2002 headlines came from an older cohort, average age 63. Starting within ten years of menopause and under 60 looks very different.",
+   "lv": 4
+  },
+  {
+   "q": "What is perimenopause?",
+   "a": "The years before the last period",
+   "w": [
+    "The year after the last period",
+    "Exactly the same as menopause",
+    "Menopause occurring before 40"
+   ],
+   "e": "It can run for four to eight years, and symptoms are often worst here, while periods are still happening and nobody has joined the dots.",
+   "lv": 1
+  },
+  {
+   "q": "Menopause before what age is called premature ovarian insufficiency?",
+   "a": "40",
+   "w": [
+    "45",
+    "50",
+    "55"
+   ],
+   "e": "It needs investigation and usually hormone therapy until the average age of menopause, for bone and heart protection.",
+   "lv": 2
+  },
+  {
+   "q": "Is contraception still needed during perimenopause?",
+   "a": "Yes, pregnancy is still possible",
+   "w": [
+    "No, never",
+    "Only over 50",
+    "Only if periods are regular"
+   ],
+   "e": "Generally continued for a year after the last period over 50, or two years under 50.",
+   "lv": 2
+  },
+  {
+   "q": "Which non-hormonal medicines have evidence for reducing hot flushes?",
+   "a": "Some antidepressants",
+   "w": [
+    "Antihistamine tablets",
+    "Statins for cholesterol",
+    "A course of antibiotics"
+   ],
+   "e": "Venlafaxine, escitalopram and paroxetine all have trial evidence, though paroxetine interacts with tamoxifen. Gabapentin and clonidine are alternatives.",
+   "lv": 3
+  },
+  {
+   "q": "Which new class of non-hormonal drug targets the brain pathway behind hot flushes?",
+   "a": "Neurokinin-3 antagonists",
+   "w": [
+    "Beta blockers for the heart",
+    "SGLT2 inhibitors for sugar",
+    "Antihistamines for allergy"
+   ],
+   "e": "Fezolinetant and elinzanetant block the KNDy neurons that drive the flush, giving a non-hormonal option for women who cannot take oestrogen.",
+   "lv": 3
+  },
+  {
+   "q": "Why does testosterone sometimes feature in menopause care?",
+   "a": "It can help low desire",
+   "w": [
+    "It prevents the hot flushes",
+    "It protects the womb lining",
+    "It fully replaces oestrogen"
+   ],
+   "e": "Testosterone has evidence for hypoactive sexual desire after menopause, once other causes are addressed. No approved female formulation exists in some markets.",
+   "lv": 3
+  },
+  {
+   "q": "Hot flushes are driven by hypothalamic neurons named after which three signals?",
+   "a": "Kisspeptin, neurokinin B and dynorphin",
+   "w": [
+    "Dopamine, serotonin and GABA",
+    "Insulin, glucagon and cortisol",
+    "Oxytocin, prolactin and ADH"
+   ],
+   "e": "The KNDy neurons. Losing oestrogen leaves them unrestrained, which narrows the comfortable temperature window.",
+   "lv": 4
+  },
+  {
+   "q": "Menopause before which age is called premature ovarian insufficiency?",
+   "a": "40",
+   "w": [
+    "45",
+    "50",
+    "35"
+   ],
+   "e": "Before 40 is premature ovarian insufficiency; 40 to 45 is early menopause. Both usually need hormone therapy until the average age of menopause.",
+   "lv": 2
+  },
+  {
+   "q": "Which non-hormonal drug class targets the brain pathway behind hot flushes?",
+   "a": "Neurokinin-3 antagonists",
+   "w": [
+    "SSRI antidepressants",
+    "Beta blockers for the heart",
+    "Statins for cholesterol"
+   ],
+   "e": "Fezolinetant and elinzanetant act on the KNDy pathway in the hypothalamus rather than on hormones.",
+   "lv": 4
+  },
+  {
+   "q": "Which menopausal symptom tends to worsen rather than fade with time?",
+   "a": "Vaginal and urinary symptoms",
+   "w": [
+    "The hot flushes",
+    "The night sweats",
+    "The mood swings"
+   ],
+   "e": "Genitourinary syndrome of menopause is progressive and responds well to local oestrogen, which can be used long term and is safe for most women.",
+   "lv": 2
+  },
+  {
+   "q": "Which route of oestrogen carries the lowest clot risk?",
+   "a": "Transdermal",
+   "w": [
+    "Oral",
+    "Vaginal ring for systemic use",
+    "Injected"
+   ],
+   "e": "Transdermal oestrogen avoids first-pass liver metabolism and does not raise venous thromboembolism risk in the way oral oestrogen does.",
+   "lv": 3
+  },
+  {
+   "q": "Why is vaginal oestrogen considered safe for most women?",
+   "a": "Systemic absorption is minimal",
+   "w": [
+    "It is not actually a hormone",
+    "It only works for a week",
+    "It is applied to skin"
+   ],
+   "e": "Local treatment can be used long term, including by many women for whom systemic therapy is unsuitable.",
+   "lv": 3
+  },
+  {
+   "q": "Which health risk rises in the years after menopause?",
+   "a": "Osteoporosis",
+   "w": [
+    "Asthma",
+    "Coeliac disease",
+    "Epilepsy"
+   ],
+   "e": "Bone loss accelerates sharply with falling oestrogen, and cardiovascular risk also rises.",
+   "lv": 1
+  },
+  {
+   "q": "Why is testosterone sometimes used in menopause care?",
+   "a": "For low sexual desire",
+   "w": [
+    "To treat the hot flushes",
+    "To protect against fractures",
+    "To improve the memory"
+   ],
+   "e": "Relationship, mood, medication and pain causes come first. Blood levels are monitored to stay in the female range.",
+   "lv": 3
+  },
+  {
+   "q": "What did later re-analysis of the Women's Health Initiative change?",
+   "a": "Risk depends on age and timing",
+   "w": [
+    "Hormone therapy was banned",
+    "The whole trial was retracted",
+    "Oestrogen was shown useless"
+   ],
+   "e": "The absolute risks in women starting under 60 are small, and a generation of women was left untreated on the strength of the first headlines.",
+   "lv": 3
+  },
+  {
+   "q": "How is menopause usually diagnosed in a woman over 45?",
+   "a": "From symptoms and cycles",
+   "w": [
+    "By an FSH blood test",
+    "By a pelvic ultrasound",
+    "By a bone density scan"
+   ],
+   "e": "No blood test is needed over 45. FSH is only useful under 45, or where the picture is genuinely unclear.",
+   "lv": 2
+  }
+ ]
+}
