@@ -209,6 +209,138 @@
    ],
    "e": "It restores insulin production, but trades diabetes for lifelong immunosuppression, so it is usually reserved for those with a kidney transplant or dangerous hypos.",
    "lv": 3
+  },
+  {
+   "q": "What is the honeymoon period?",
+   "a": "Insulin need falls for a time",
+   "w": [
+    "A cure for the condition",
+    "A phase of rapid worsening",
+    "The first week in hospital"
+   ],
+   "e": "Surviving beta cells recover once glucose toxicity settles. Families need warning that it ends, or the return of higher doses feels like failure.",
+   "lv": 2
+  },
+  {
+   "q": "Why is an insulin pump not an artificial pancreas?",
+   "a": "It still needs carbohydrate input",
+   "w": [
+    "It delivers the wrong insulin",
+    "It cannot measure glucose",
+    "It only works at night"
+   ],
+   "e": "Hybrid closed-loop systems adjust the background rate from the sensor, but meal boluses still have to be entered. The name oversells it.",
+   "lv": 3
+  },
+  {
+   "q": "What is the sick day rule about insulin?",
+   "a": "Never stop it",
+   "w": [
+    "Halve it until better",
+    "Stop it if not eating",
+    "Double it during illness"
+   ],
+   "e": "Illness raises insulin needs even when food intake falls. Stopping insulin during a vomiting illness is the commonest route to ketoacidosis.",
+   "lv": 2
+  },
+  {
+   "q": "Why are ketones checked during illness?",
+   "a": "They rise before glucose does",
+   "w": [
+    "They confirm an infection",
+    "They measure dehydration",
+    "They replace a glucose test"
+   ],
+   "e": "A blood ketone meter is the single most useful thing a family can own. Over 1.5 mmol/L with illness means getting help.",
+   "lv": 2
+  },
+  {
+   "q": "What does carbohydrate counting allow?",
+   "a": "Matching the dose to the meal",
+   "w": [
+    "Eating no carbohydrate at all",
+    "Fewer injections each day",
+    "Skipping glucose monitoring"
+   ],
+   "e": "It replaces the fixed-diet approach and allows normal eating. Structured education programmes improve control measurably.",
+   "lv": 2
+  },
+  {
+   "q": "Why does exercise sometimes raise glucose?",
+   "a": "Adrenaline can outweigh the uptake",
+   "w": [
+    "Muscles release stored sugar",
+    "Insulin stops working",
+    "It always lowers glucose"
+   ],
+   "e": "Intense or competitive exercise releases adrenaline and cortisol. Steady aerobic exercise lowers it, often for hours afterwards.",
+   "lv": 3
+  },
+  {
+   "q": "What is hypoglycaemia unawareness?",
+   "a": "Losing the warning symptoms",
+   "w": [
+    "Not knowing what a hypo is",
+    "Hypos that cause no harm",
+    "Hypos only during sleep"
+   ],
+   "e": "Repeated hypos blunt the counter-regulatory response. Deliberately running higher for a few weeks can restore the warning signs.",
+   "lv": 3
+  },
+  {
+   "q": "Why are injection sites rotated?",
+   "a": "To prevent lipohypertrophy",
+   "w": [
+    "To reduce the pain",
+    "To use less insulin",
+    "To avoid infection"
+   ],
+   "e": "Lumpy sites absorb erratically, which is a common hidden cause of unexplained variability. Examining the sites is part of every review.",
+   "lv": 2
+  },
+  {
+   "q": "Which other autoimmune conditions are screened for?",
+   "a": "Coeliac and thyroid disease",
+   "w": [
+    "Asthma and eczema",
+    "Migraine and epilepsy",
+    "Gout and psoriasis"
+   ],
+   "e": "Both can be silent, and both are screened at diagnosis and periodically after. Addison's disease is rarer but worth remembering.",
+   "lv": 2
+  },
+  {
+   "q": "Why does type 1 diabetes raise cardiovascular risk?",
+   "a": "Long exposure to high glucose",
+   "w": [
+    "The insulin itself causes it",
+    "Only if overweight",
+    "It does not raise the risk"
+   ],
+   "e": "Decades of exposure, starting young. Blood pressure, lipids, kidney screening and smoking all matter as much as the HbA1c.",
+   "lv": 2
+  },
+  {
+   "q": "What does continuous glucose monitoring add beyond HbA1c?",
+   "a": "The pattern, not just the average",
+   "w": [
+    "A rather more accurate average",
+    "A replacement for insulin doses",
+    "An alarm warning of infection"
+   ],
+   "e": "Time in range, variability and the overnight picture. Two people with the same HbA1c can have entirely different days.",
+   "lv": 2
+  },
+  {
+   "q": "Why is driving advice part of routine care?",
+   "a": "A hypo at the wheel",
+   "w": [
+    "Because insulin is sedating",
+    "Because diabetes is notifiable",
+    "Because vision is affected"
+   ],
+   "e": "Check before driving, carry glucose, and stop at the first warning. Hypoglycaemia unawareness has specific licensing consequences.",
+   "lv": 2
   }
  ]
 }

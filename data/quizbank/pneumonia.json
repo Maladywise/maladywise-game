@@ -209,6 +209,138 @@
    ],
    "e": "Worth telling people in advance, because unexpected prolonged tiredness causes a lot of worried re-presentation.",
    "lv": 1
+  },
+  {
+   "q": "What does CURB-65 assess?",
+   "a": "How severe the pneumonia is",
+   "w": [
+    "Which antibiotic to choose",
+    "Whether it is viral",
+    "The chance of complications"
+   ],
+   "e": "Confusion, urea, respiratory rate, blood pressure and age 65. It guides whether someone can be treated at home.",
+   "lv": 2
+  },
+  {
+   "q": "Which organism most commonly causes community pneumonia?",
+   "a": "Streptococcus pneumoniae",
+   "w": [
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Pseudomonas aeruginosa"
+   ],
+   "e": "Then Haemophilus influenzae and the atypicals. Viruses, especially influenza and COVID, account for a large share too.",
+   "lv": 1
+  },
+  {
+   "q": "What makes an atypical pneumonia atypical?",
+   "a": "The organism, not the symptoms",
+   "w": [
+    "It only affects young people",
+    "The X-ray looks normal",
+    "It never causes fever"
+   ],
+   "e": "Mycoplasma, Chlamydophila and Legionella, which do not respond to beta-lactams. The clinical picture overlaps far more than the name suggests.",
+   "lv": 3
+  },
+  {
+   "q": "Which exposure points to Legionella?",
+   "a": "Air conditioning or spa water",
+   "w": [
+    "Contact with a cat",
+    "Eating undercooked meat",
+    "Swimming in the ocean"
+   ],
+   "e": "Cooling towers, spas and potting mix in Australia. Hyponatraemia and diarrhoea alongside the pneumonia are the classic clues.",
+   "lv": 3
+  },
+  {
+   "q": "What is aspiration pneumonia?",
+   "a": "Infection after inhaling contents",
+   "w": [
+    "Pneumonia caught in hospital",
+    "Pneumonia with a pleural effusion",
+    "Pneumonia in a smoker"
+   ],
+   "e": "Stroke, reduced consciousness and swallowing problems are the risks. It favours the right lower lobe because of the bronchial anatomy.",
+   "lv": 2
+  },
+  {
+   "q": "Why does a pneumonia need follow-up imaging in some people?",
+   "a": "To exclude a hidden cancer",
+   "w": [
+    "To confirm it has resolved",
+    "To measure lung function",
+    "To check the antibiotic worked"
+   ],
+   "e": "Six weeks, particularly in smokers and over 50. A tumour can present as pneumonia that clears and comes back.",
+   "lv": 2
+  },
+  {
+   "q": "What does a parapneumonic effusion require?",
+   "a": "Sampling if it is large",
+   "w": [
+    "Antibiotics alone, always",
+    "Immediate surgery",
+    "No action at all"
+   ],
+   "e": "A simple effusion settles with antibiotics; an infected one is an empyema and needs draining. Ultrasound-guided sampling tells them apart.",
+   "lv": 3
+  },
+  {
+   "q": "Which vaccination reduces pneumococcal pneumonia?",
+   "a": "The pneumococcal vaccine",
+   "w": [
+    "The influenza vaccine",
+    "The COVID vaccine",
+    "The BCG vaccine"
+   ],
+   "e": "Influenza and COVID vaccination also prevent pneumonia, by preventing the viral illness that precedes it. All three are worth offering.",
+   "lv": 1
+  },
+  {
+   "q": "Why can an X-ray be normal early in pneumonia?",
+   "a": "Changes lag behind symptoms",
+   "w": [
+    "The film is taken wrongly",
+    "Pneumonia never shows up",
+    "Dehydration hides it"
+   ],
+   "e": "Consolidation takes time to appear, and dehydration was long blamed though the evidence is thin. Treat the patient if the picture fits.",
+   "lv": 3
+  },
+  {
+   "q": "How long should antibiotics be given in mild pneumonia?",
+   "a": "About five days",
+   "w": [
+    "At least two weeks",
+    "A single dose",
+    "Until the X-ray clears"
+   ],
+   "e": "Five days is enough for most people who improve, and shorter courses reduce resistance and side effects without worse outcomes.",
+   "lv": 2
+  },
+  {
+   "q": "What does failure to improve after 48 hours suggest?",
+   "a": "The diagnosis or drug is wrong",
+   "w": [
+    "The dose is too low",
+    "It is always viral",
+    "Recovery is simply slow"
+   ],
+   "e": "Think empyema, abscess, resistant or atypical organism, obstruction, or a different diagnosis entirely such as heart failure or embolism.",
+   "lv": 3
+  },
+  {
+   "q": "Why is pneumonia often missed in older people?",
+   "a": "Fever and cough may be absent",
+   "w": [
+    "X-rays are less reliable",
+    "They do not report symptoms",
+    "It is genuinely rarer"
+   ],
+   "e": "Confusion, falls or simply being off their feet may be all there is. A low temperature is worse than a high one.",
+   "lv": 2
   }
  ]
 }

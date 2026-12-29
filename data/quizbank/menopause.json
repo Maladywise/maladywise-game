@@ -209,6 +209,138 @@
    ],
    "e": "No blood test is needed over 45. FSH is only useful under 45, or where the picture is genuinely unclear.",
    "lv": 2
+  },
+  {
+   "q": "What defines menopause?",
+   "a": "Twelve months without a period",
+   "w": [
+    "The first hot flush",
+    "A raised FSH level",
+    "The end of fertility"
+   ],
+   "e": "A retrospective diagnosis, at an average age of 51 in Australia. Before 45 it is early, and before 40 it is premature ovarian insufficiency.",
+   "lv": 1
+  },
+  {
+   "q": "What is premature ovarian insufficiency?",
+   "a": "Menopause before the age of 40",
+   "w": [
+    "Menopause between 40 and 45",
+    "Menopause after 55",
+    "Menopause following surgery"
+   ],
+   "e": "It affects about 1%, and hormone therapy is recommended until the usual age of menopause, for bone and cardiovascular protection rather than symptoms alone.",
+   "lv": 3
+  },
+  {
+   "q": "Which route of oestrogen avoids the clot risk?",
+   "a": "Transdermal patch or gel",
+   "w": [
+    "Oral tablets at low dose",
+    "Vaginal pessary only",
+    "Implanted pellets"
+   ],
+   "e": "Transdermal bypasses first-pass metabolism, so it does not raise clotting factors. It is the preferred route with migraine, obesity or clot history.",
+   "lv": 3
+  },
+  {
+   "q": "What does a levonorgestrel intrauterine device offer in menopause care?",
+   "a": "Endometrial protection",
+   "w": [
+    "Oestrogen replacement",
+    "Relief of hot flushes",
+    "Protection against osteoporosis"
+   ],
+   "e": "It provides the progestogen component and handles heavy bleeding, and it is contraception too. A tidy solution in perimenopause.",
+   "lv": 3
+  },
+  {
+   "q": "Why does hormone therapy risk differ with time since menopause?",
+   "a": "Vessels respond differently",
+   "w": [
+    "Doses are higher later",
+    "Symptoms change with time",
+    "Absorption falls with age"
+   ],
+   "e": "Started within ten years and under 60, cardiovascular outcomes are neutral or favourable. Started in a much older woman they are not, which is the whole timing hypothesis.",
+   "lv": 4
+  },
+  {
+   "q": "What is the role of cognitive behavioural therapy in menopause?",
+   "a": "It reduces the bother of flushes",
+   "w": [
+    "It stops the flushes entirely",
+    "It replaces hormone therapy",
+    "It only treats low mood"
+   ],
+   "e": "It does not reduce the number of flushes but reliably reduces how much they interfere. Useful where hormones are not an option.",
+   "lv": 3
+  },
+  {
+   "q": "Why should unexpected bleeding after menopause be investigated?",
+   "a": "It may be endometrial cancer",
+   "w": [
+    "It means the therapy failed",
+    "It indicates a return of fertility",
+    "It is always from fibroids"
+   ],
+   "e": "Around one in ten turns out to be cancer, and it is highly curable when caught early. Pelvic ultrasound and usually a biopsy.",
+   "lv": 2
+  },
+  {
+   "q": "How long can hormone therapy be continued?",
+   "a": "There is no fixed stopping age",
+   "w": [
+    "No more than five years",
+    "Only until age 60",
+    "Only while flushes persist"
+   ],
+   "e": "The arbitrary five-year rule is gone. It is reviewed annually, weighing symptoms, risks and the lowest effective dose.",
+   "lv": 3
+  },
+  {
+   "q": "What happens to body composition after menopause?",
+   "a": "Fat shifts to the abdomen",
+   "w": [
+    "Total weight always rises",
+    "Muscle mass increases",
+    "Nothing measurable changes"
+   ],
+   "e": "Oestrogen loss redistributes fat centrally, which carries its own metabolic risk. Resistance training is the most effective response.",
+   "lv": 2
+  },
+  {
+   "q": "Why does sleep worsen in menopause?",
+   "a": "Night sweats and hormone change",
+   "w": [
+    "Only because of ageing",
+    "Caffeine becomes stronger",
+    "Sleep needs increase"
+   ],
+   "e": "Vasomotor symptoms interrupt sleep, and hormonal change affects its architecture directly. Sleep apnoea also becomes commoner after menopause.",
+   "lv": 2
+  },
+  {
+   "q": "Which symptom responds best to vaginal oestrogen?",
+   "a": "Dryness and urinary symptoms",
+   "w": [
+    "The hot flushes",
+    "Joint aches",
+    "Low mood"
+   ],
+   "e": "It barely reaches the bloodstream, can be used long term, needs no progestogen, and is suitable for most women including many after breast cancer.",
+   "lv": 2
+  },
+  {
+   "q": "Why is the term 'surgical menopause' used?",
+   "a": "Removing the ovaries ends it abruptly",
+   "w": [
+    "Surgery brings it on gradually",
+    "It follows a hysterectomy alone",
+    "It is reversible afterwards"
+   ],
+   "e": "No perimenopausal transition, so symptoms arrive at full force overnight. Hormone therapy is usually recommended up to the natural age of menopause.",
+   "lv": 2
   }
  ]
 }

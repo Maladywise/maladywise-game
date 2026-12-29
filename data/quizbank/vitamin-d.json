@@ -253,6 +253,138 @@
    "d": "2026-01-01",
    "src": "Psoriasis Quiz",
    "href": "/psoriasis-quiz/"
+  },
+  {
+   "q": "How does the body make vitamin D?",
+   "a": "Sunlight on the skin",
+   "w": [
+    "Entirely from the diet",
+    "From gut bacteria",
+    "In the liver from protein"
+   ],
+   "e": "UVB converts a cholesterol precursor in the skin. Diet contributes relatively little, which is why latitude and sun habits matter more than food.",
+   "lv": 1
+  },
+  {
+   "q": "Which organs activate vitamin D?",
+   "a": "The liver and the kidney",
+   "w": [
+    "The liver and the spleen",
+    "The kidney and the pancreas",
+    "The skin and the gut"
+   ],
+   "e": "Hydroxylated first in the liver to 25-OH, then in the kidney to the active form. Kidney disease therefore causes a functional deficiency.",
+   "lv": 2
+  },
+  {
+   "q": "Which form is measured in a blood test?",
+   "a": "25-hydroxyvitamin D",
+   "w": [
+    "The active 1,25 form",
+    "Vitamin D2 only",
+    "Calcium in the blood"
+   ],
+   "e": "It reflects stores. The active form can be normal or even high in deficiency because parathyroid hormone drives its production.",
+   "lv": 3
+  },
+  {
+   "q": "What does severe deficiency cause in adults?",
+   "a": "Osteomalacia",
+   "w": [
+    "Osteoporosis",
+    "Rickets",
+    "Osteoarthritis"
+   ],
+   "e": "Soft, poorly mineralised bone with aching and proximal muscle weakness. In children, where the growth plates are open, the same deficiency causes rickets.",
+   "lv": 2
+  },
+  {
+   "q": "Why does deficiency cause muscle weakness?",
+   "a": "Muscle has its own receptors",
+   "w": [
+    "Calcium is drawn from muscle",
+    "The nerves are affected first",
+    "It only weakens bone"
+   ],
+   "e": "Classically proximal, giving difficulty rising from a chair or climbing stairs. It improves on replacement, often within weeks.",
+   "lv": 3
+  },
+  {
+   "q": "Which groups should be tested rather than screened broadly?",
+   "a": "Those with a real reason",
+   "w": [
+    "Everyone each winter",
+    "Only people over 70",
+    "Nobody needs testing"
+   ],
+   "e": "Suspected deficiency, malabsorption, osteoporosis, chronic kidney disease, or before a bisphosphonate. Testing everyone is a costly habit.",
+   "lv": 2
+  },
+  {
+   "q": "What happens to parathyroid hormone in deficiency?",
+   "a": "It rises",
+   "w": [
+    "It falls",
+    "It stays the same",
+    "It stops being made"
+   ],
+   "e": "Secondary hyperparathyroidism pulls calcium out of bone to keep the blood level normal, which is how the bone damage happens quietly.",
+   "lv": 3
+  },
+  {
+   "q": "Why can vitamin D be harmful in excess?",
+   "a": "It raises blood calcium",
+   "w": [
+    "It damages the liver",
+    "It thins the blood",
+    "It blocks iron absorption"
+   ],
+   "e": "Hypercalcaemia with stones, confusion and kidney damage. Very high intermittent doses have also been associated with more falls, not fewer.",
+   "lv": 3
+  },
+  {
+   "q": "Which condition makes supplements hazardous?",
+   "a": "Sarcoidosis",
+   "w": [
+    "Asthma",
+    "Migraine",
+    "Eczema"
+   ],
+   "e": "Granulomas activate vitamin D outside normal regulation, so supplementing can push calcium dangerously high. Check the calcium first.",
+   "lv": 4
+  },
+  {
+   "q": "How much sun exposure is usually enough in summer?",
+   "a": "A few minutes most days",
+   "w": [
+    "An hour each day",
+    "No exposure is needed",
+    "Two hours twice a week"
+   ],
+   "e": "In most of Australia, a few minutes to the face, arms and hands most days outside peak UV. Longer in winter and in the south.",
+   "lv": 2
+  },
+  {
+   "q": "Why is deficiency common despite Australian sunshine?",
+   "a": "People cover up and stay in",
+   "w": [
+    "The UV is too weak here",
+    "Diets lack vitamin D",
+    "Testing is inaccurate"
+   ],
+   "e": "Sun protection, indoor work, darker skin, covering clothing and older age all contribute. Aged care residents are often treated without testing.",
+   "lv": 2
+  },
+  {
+   "q": "Does vitamin D prevent respiratory infections?",
+   "a": "Possibly, in deficiency",
+   "w": [
+    "Yes, in everyone",
+    "No, never",
+    "Only in children"
+   ],
+   "e": "Meta-analyses suggest a small benefit, concentrated in those who were deficient. Correcting a deficiency is sensible; dosing everyone is not.",
+   "lv": 3
   }
  ]
 }

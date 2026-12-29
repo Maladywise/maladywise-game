@@ -209,6 +209,138 @@
    ],
    "e": "X-ray severity correlates poorly with symptoms, so it is the pain and function that decide. Pre-operative strengthening improves the outcome.",
    "lv": 2
+  },
+  {
+   "q": "What actually happens to the joint in osteoarthritis?",
+   "a": "The whole joint remodels",
+   "w": [
+    "Only the cartilage wears away",
+    "The joint becomes inflamed",
+    "The bone softens and bends"
+   ],
+   "e": "Cartilage loss, bone remodelling with osteophytes, and changes in the synovium and ligaments. It is a joint disease rather than simple wear.",
+   "lv": 2
+  },
+  {
+   "q": "Why is 'wear and tear' a misleading description?",
+   "a": "Use does not wear the joint out",
+   "w": [
+    "The joint does not change at all",
+    "It only affects the very elderly",
+    "The damage is always rapid"
+   ],
+   "e": "Activity protects cartilage; inactivity harms it. The phrase makes people stop moving, which is the single worst thing for the condition.",
+   "lv": 2
+  },
+  {
+   "q": "Which exercise type helps knee osteoarthritis most?",
+   "a": "Strengthening the quadriceps",
+   "w": [
+    "High-impact running",
+    "Stretching alone",
+    "Complete rest of the joint"
+   ],
+   "e": "Quadriceps strength protects the joint and reduces pain. Any aerobic activity helps too, and the effect is comparable to analgesia.",
+   "lv": 1
+  },
+  {
+   "q": "What do X-ray findings tell you about symptoms?",
+   "a": "Surprisingly little",
+   "w": [
+    "They match pain closely",
+    "They predict surgery timing",
+    "They show cartilage directly"
+   ],
+   "e": "Severe changes with no pain and bad pain with mild changes are both common. Treat the person, not the film.",
+   "lv": 2
+  },
+  {
+   "q": "Which joints are typically affected in hand osteoarthritis?",
+   "a": "The end joints of the fingers",
+   "w": [
+    "The knuckles, symmetrically",
+    "The wrists on both sides",
+    "The joints of the thumb only"
+   ],
+   "e": "Heberden's nodes at the DIPs and Bouchard's at the PIPs, plus the base of the thumb. Knuckle involvement suggests rheumatoid arthritis instead.",
+   "lv": 2
+  },
+  {
+   "q": "Why are topical anti-inflammatories preferred for knee and hand?",
+   "a": "Less systemic risk",
+   "w": [
+    "They work much faster",
+    "They cost a good deal less",
+    "They last the whole day"
+   ],
+   "e": "Comparable benefit with a fraction of the gastrointestinal, renal and cardiovascular risk. First-line in Australian guidelines.",
+   "lv": 2
+  },
+  {
+   "q": "What is the evidence for glucosamine?",
+   "a": "Little better than placebo",
+   "w": [
+    "It rebuilds the cartilage",
+    "It prevents progression",
+    "It works as well as surgery"
+   ],
+   "e": "Trials have been largely negative. It is usually harmless, which is a different thing from useful.",
+   "lv": 2
+  },
+  {
+   "q": "Why has arthroscopic washout fallen out of favour?",
+   "a": "Trials showed no benefit",
+   "w": [
+    "It was too expensive",
+    "It caused frequent infection",
+    "Only surgeons rejected it"
+   ],
+   "e": "Sham-controlled trials found no advantage for degenerative knees. It is still appropriate for a true locking meniscal tear.",
+   "lv": 3
+  },
+  {
+   "q": "What role does weight loss play in knee osteoarthritis?",
+   "a": "Each kilogram eases the load",
+   "w": [
+    "Weight does not affect joints",
+    "Only large losses matter",
+    "It worsens the symptoms"
+   ],
+   "e": "About four kilograms of load off the knee per kilogram lost. Combined with exercise it outperforms either alone.",
+   "lv": 1
+  },
+  {
+   "q": "When is a joint replacement considered?",
+   "a": "When pain and function fail to improve",
+   "w": [
+    "Once the X-ray starts to look severe",
+    "On reaching a particular age",
+    "After a single bad flare"
+   ],
+   "e": "Symptoms and function decide, not the film. Pre-operative strengthening improves the recovery.",
+   "lv": 2
+  },
+  {
+   "q": "Why does osteoarthritis pain often worsen at the end of the day?",
+   "a": "The joint loads cumulatively",
+   "w": [
+    "Inflammation peaks at night",
+    "Pain thresholds fall at night",
+    "The cartilage swells by evening"
+   ],
+   "e": "Unlike inflammatory arthritis, which is worst on waking with over an hour of stiffness. That difference is one of the most useful questions in the history.",
+   "lv": 2
+  },
+  {
+   "q": "What is the role of a walking stick?",
+   "a": "It offloads the affected side",
+   "w": [
+    "It prevents further damage",
+    "It replaces physiotherapy",
+    "It is only for the elderly"
+   ],
+   "e": "Held in the opposite hand, it takes a meaningful share of the load. Correct height matters: the handle at wrist crease level.",
+   "lv": 2
   }
  ]
 }

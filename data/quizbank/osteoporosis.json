@@ -242,6 +242,138 @@
    "d": "2026-01-01",
    "src": "Vitamin D Quiz",
    "href": "/vitamin-d-quiz/"
+  },
+  {
+   "q": "What does a DXA scan measure?",
+   "a": "Bone mineral density",
+   "w": [
+    "The strength of the muscles",
+    "The thickness of cartilage",
+    "The calcium in the blood"
+   ],
+   "e": "Reported as a T-score against a young adult reference. A T-score of minus 2.5 or lower at hip or spine defines osteoporosis.",
+   "lv": 1
+  },
+  {
+   "q": "What is a T-score of minus 1.5 called?",
+   "a": "Osteopenia",
+   "w": [
+    "Normal bone density",
+    "Osteoporosis",
+    "Severe osteoporosis"
+   ],
+   "e": "Between minus 1 and minus 2.5. Most fragility fractures actually occur in this range, because far more people sit in it.",
+   "lv": 2
+  },
+  {
+   "q": "What is a fragility fracture?",
+   "a": "A break from a standing-height fall",
+   "w": [
+    "Any fracture after the age of 70",
+    "A fracture of the hip only",
+    "A break from a sporting injury"
+   ],
+   "e": "A fall from standing height or less. It defines osteoporosis regardless of the density result, and it should trigger treatment.",
+   "lv": 2
+  },
+  {
+   "q": "Why does a vertebral fracture often go unnoticed?",
+   "a": "Many cause no acute pain",
+   "w": [
+    "They never cause symptoms",
+    "They heal within days",
+    "X-rays cannot show them"
+   ],
+   "e": "Two-thirds are not diagnosed at the time. Loss of height and a stooped posture are the clues, and one fracture predicts the next.",
+   "lv": 3
+  },
+  {
+   "q": "How should an oral bisphosphonate be taken?",
+   "a": "Upright, with water, before food",
+   "w": [
+    "With breakfast and a coffee",
+    "At night, lying down",
+    "With a calcium tablet"
+   ],
+   "e": "Thirty minutes upright with a full glass of water, nothing else by mouth. Lying down risks oesophagitis and ulceration.",
+   "lv": 2
+  },
+  {
+   "q": "What is a drug holiday in bisphosphonate treatment?",
+   "a": "A planned pause after some years",
+   "w": [
+    "Stopping during an acute illness",
+    "Alternating two bisphosphonates",
+    "A planned break each summer"
+   ],
+   "e": "After three to five years in lower-risk patients, because the drug persists in bone. It does not apply to denosumab, where stopping causes rebound fractures.",
+   "lv": 3
+  },
+  {
+   "q": "Which medicine class most commonly causes bone loss?",
+   "a": "Oral corticosteroids",
+   "w": [
+    "Antihistamines",
+    "Beta blockers",
+    "Antibiotics"
+   ],
+   "e": "Fastest in the first six months, so protection starts with the prescription. Aromatase inhibitors and androgen deprivation do it too.",
+   "lv": 2
+  },
+  {
+   "q": "Why does protein intake matter for bone?",
+   "a": "Bone is largely protein",
+   "w": [
+    "It raises calcium absorption",
+    "It prevents falls",
+    "It replaces vitamin D"
+   ],
+   "e": "The collagen matrix is protein, and older adults often fall short. Adequate protein alongside resistance exercise supports both bone and muscle.",
+   "lv": 3
+  },
+  {
+   "q": "What kind of exercise builds bone?",
+   "a": "Weight-bearing and resistance",
+   "w": [
+    "Swimming and cycling",
+    "Stretching and yoga",
+    "Walking on soft ground"
+   ],
+   "e": "Bone responds to load. Swimming and cycling are good for the heart but do almost nothing for bone density.",
+   "lv": 2
+  },
+  {
+   "q": "Why is falls prevention as important as bone treatment?",
+   "a": "Most fractures follow a fall",
+   "w": [
+    "Treatment does not work",
+    "Bone density cannot change",
+    "Falls are unavoidable"
+   ],
+   "e": "Vision, footwear, home hazards, balance training and a medication review. Treating bone without addressing falls leaves most of the risk in place.",
+   "lv": 2
+  },
+  {
+   "q": "Which secondary causes should be excluded?",
+   "a": "Thyroid, coeliac and myeloma",
+   "w": [
+    "Asthma and eczema",
+    "Migraine and epilepsy",
+    "Gout and psoriasis"
+   ],
+   "e": "Also hyperparathyroidism, vitamin D deficiency, hypogonadism and chronic kidney disease. A basic screen finds a cause in a meaningful minority.",
+   "lv": 3
+  },
+  {
+   "q": "Why is osteoporosis under-treated after a hip fracture?",
+   "a": "Nobody owns the follow-up",
+   "w": [
+    "The treatments do not work",
+    "Patients always refuse",
+    "It is too late to help"
+   ],
+   "e": "Fracture liaison services exist because the gap was so wide. The second fracture is preventable and the first one is the warning.",
+   "lv": 3
   }
  ]
 }

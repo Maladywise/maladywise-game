@@ -233,6 +233,127 @@
    "d": "2026-01-01",
    "src": "High Potassium Quiz",
    "href": "/high-potassium-quiz/"
+  },
+  {
+   "q": "What is Addison's disease?",
+   "a": "Failure of the adrenal cortex",
+   "w": [
+    "Failure of the pituitary gland",
+    "Overproduction of cortisol",
+    "Failure of the thyroid gland"
+   ],
+   "e": "Primary adrenal insufficiency, usually autoimmune in Australia. Both cortisol and aldosterone are lost, which is what distinguishes it from the secondary form.",
+   "lv": 1
+  },
+  {
+   "q": "Why does the skin darken in Addison's disease?",
+   "a": "ACTH stimulates pigment cells",
+   "w": [
+    "Cortisol bleaches the skin",
+    "Iron is deposited in the skin",
+    "Sunlight affects it more"
+   ],
+   "e": "High ACTH acts on melanocytes, so pigmentation appears in scars, palmar creases and the buccal mucosa. It does not happen in secondary insufficiency.",
+   "lv": 2
+  },
+  {
+   "q": "Which electrolyte pattern is typical?",
+   "a": "Low sodium with high potassium",
+   "w": [
+    "High sodium with low potassium",
+    "Low sodium with low potassium",
+    "Normal sodium and potassium"
+   ],
+   "e": "Aldosterone deficiency. A young person with unexplained hyponatraemia, hyperkalaemia and fatigue deserves a morning cortisol.",
+   "lv": 2
+  },
+  {
+   "q": "Which test confirms the diagnosis?",
+   "a": "A short synacthen test",
+   "w": [
+    "A random cortisol level",
+    "A thyroid function test",
+    "An adrenal ultrasound"
+   ],
+   "e": "Cortisol before and after synthetic ACTH. A morning cortisol screens; the synacthen test confirms, and treatment should not wait for it in a crisis.",
+   "lv": 2
+  },
+  {
+   "q": "What are the sick day rules?",
+   "a": "Double the steroid dose",
+   "w": [
+    "Halve the dose when unwell",
+    "Stop it during an illness",
+    "Change to a different steroid"
+   ],
+   "e": "Double for fever or infection, and switch to injection if vomiting. Every patient should have written rules and an emergency injection at home.",
+   "lv": 2
+  },
+  {
+   "q": "Why must a patient carry a steroid card?",
+   "a": "Treatment cannot be delayed",
+   "w": [
+    "It proves the diagnosis",
+    "It is a legal requirement",
+    "It records the dose history"
+   ],
+   "e": "A crisis looks like any other collapse. The card and the bracelet tell whoever finds them to give hydrocortisone before anything else.",
+   "lv": 2
+  },
+  {
+   "q": "What triggers an adrenal crisis?",
+   "a": "Illness, surgery or missed doses",
+   "w": [
+    "Eating too much salt",
+    "Exercise in hot weather",
+    "Taking the dose too early"
+   ],
+   "e": "Vomiting is the dangerous one, because tablets do not stay down. Surgery and dental procedures need extra cover arranged in advance.",
+   "lv": 2
+  },
+  {
+   "q": "What does fludrocortisone replace?",
+   "a": "Aldosterone",
+   "w": [
+    "Cortisol",
+    "Adrenaline",
+    "Thyroid hormone"
+   ],
+   "e": "Needed in primary insufficiency but not secondary, because aldosterone is regulated by renin rather than ACTH. Salt craving is a clue it is underdosed.",
+   "lv": 3
+  },
+  {
+   "q": "Which other autoimmune diseases cluster with it?",
+   "a": "Thyroid disease and type 1 diabetes",
+   "w": [
+    "Asthma and seasonal hay fever",
+    "Migraine and adult epilepsy",
+    "Gout and plaque psoriasis"
+   ],
+   "e": "Autoimmune polyglandular syndrome. Also coeliac disease, pernicious anaemia and vitiligo, so a new symptom is worth taking seriously.",
+   "lv": 3
+  },
+  {
+   "q": "Why is secondary adrenal insufficiency more common?",
+   "a": "Long-term steroid use causes it",
+   "w": [
+    "Pituitary tumours are common",
+    "It is inherited more often",
+    "It follows infection"
+   ],
+   "e": "Exogenous steroids suppress the axis, and recovery takes months. It is far commoner than Addison's disease and just as capable of causing a crisis.",
+   "lv": 3
+  },
+  {
+   "q": "What is the commonest cause worldwide?",
+   "a": "Tuberculosis",
+   "w": [
+    "Autoimmune destruction",
+    "Metastatic cancer",
+    "Adrenal haemorrhage"
+   ],
+   "e": "Autoimmune in Australia and most high-income countries, tuberculosis globally. Fungal infection and HIV-related disease occur too.",
+   "lv": 3
   }
  ]
 }

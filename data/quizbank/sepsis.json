@@ -209,6 +209,138 @@
    ],
    "e": "The treatments are cheap and available. Recognition is the bottleneck, which is why screening tools sit at triage rather than in the lab.",
    "lv": 2
+  },
+  {
+   "q": "Why does sepsis cause low blood pressure?",
+   "a": "Vessels dilate and leak",
+   "w": [
+    "The heart stops pumping",
+    "Blood is lost from the gut",
+    "The blood becomes too thick"
+   ],
+   "e": "Inflammatory mediators dilate vessels and make capillaries leak, so volume moves into the tissues. That is why fluids come first and vasopressors second.",
+   "lv": 2
+  },
+  {
+   "q": "Which source of sepsis is easiest to miss?",
+   "a": "An infected joint or spine",
+   "w": [
+    "A urinary tract infection",
+    "A chest infection",
+    "A skin infection"
+   ],
+   "e": "Septic arthritis, discitis and epidural abscess hide. Back pain with fever and raised inflammatory markers deserves imaging, not analgesia.",
+   "lv": 3
+  },
+  {
+   "q": "What does source control mean?",
+   "a": "Removing or draining the focus",
+   "w": [
+    "Giving the right antibiotic",
+    "Isolating the patient",
+    "Stopping the spread to others"
+   ],
+   "e": "A drained abscess, a removed line, a decompressed obstruction. Antibiotics alone will not settle sepsis with an undrained source.",
+   "lv": 2
+  },
+  {
+   "q": "Why is a central line a sepsis risk?",
+   "a": "It is a direct route in",
+   "w": [
+    "It damages the vein wall",
+    "It slows the blood flow",
+    "It dilutes the antibiotics"
+   ],
+   "e": "Any indwelling device bypasses the skin barrier. A fever in someone with a line means considering the line itself as the source.",
+   "lv": 2
+  },
+  {
+   "q": "What does a rising creatinine in sepsis indicate?",
+   "a": "Acute kidney injury",
+   "w": [
+    "Dehydration alone",
+    "Muscle breakdown",
+    "A laboratory error"
+   ],
+   "e": "Organ dysfunction, which is what separates sepsis from an ordinary infection. Hourly urine output is the earlier and simpler measure.",
+   "lv": 2
+  },
+  {
+   "q": "Why are broad-spectrum antibiotics narrowed later?",
+   "a": "To limit resistance and harm",
+   "w": [
+    "Because they stop working",
+    "They are too expensive",
+    "The patient improves anyway"
+   ],
+   "e": "Broad to cover the likely organisms, then narrowed once cultures return. Antimicrobial stewardship is a core part of sepsis care, not an afterthought.",
+   "lv": 2
+  },
+  {
+   "q": "What is neutropenic sepsis?",
+   "a": "Fever with a very low neutrophil count",
+   "w": [
+    "Sepsis with a high white count",
+    "Sepsis in a newborn",
+    "Sepsis without a fever"
+   ],
+   "e": "Usually after chemotherapy. Antibiotics within an hour, before the blood count is even back, because deterioration is fast and the usual signs are muted.",
+   "lv": 3
+  },
+  {
+   "q": "Which meningococcal sign must never be waited for?",
+   "a": "The non-blanching rash",
+   "w": [
+    "A high fever",
+    "Neck stiffness",
+    "Photophobia"
+   ],
+   "e": "It appears late and in only some cases. Treating on suspicion, before the rash, is what saves lives.",
+   "lv": 2
+  },
+  {
+   "q": "Why is lactate measured and then remeasured?",
+   "a": "The trend shows the response",
+   "w": [
+    "One reading is enough",
+    "It replaces blood pressure",
+    "It confirms the organism"
+   ],
+   "e": "A falling lactate suggests the treatment is working; a rising one means escalate. It is one of the few numbers that tracks resuscitation in real time.",
+   "lv": 3
+  },
+  {
+   "q": "What role do steroids have in septic shock?",
+   "a": "Only when pressors are not enough",
+   "w": [
+    "In every case of sepsis",
+    "Never, under any circumstances",
+    "Instead of antibiotics"
+   ],
+   "e": "Hydrocortisone for shock that is not responding to fluids and vasopressors. Not for sepsis without shock.",
+   "lv": 4
+  },
+  {
+   "q": "Why can antibiotics alone fail in sepsis?",
+   "a": "The host response keeps going",
+   "w": [
+    "The dose is always too low",
+    "Organisms are always resistant",
+    "They cannot reach the blood"
+   ],
+   "e": "The organism may be dead while the inflammatory cascade and organ dysfunction continue. That is what the supportive care is for.",
+   "lv": 3
+  },
+  {
+   "q": "What should happen if sepsis is suspected in general practice?",
+   "a": "Start the clock and transfer",
+   "w": [
+    "Review again the next day",
+    "Take cultures and wait",
+    "Give oral antibiotics only"
+   ],
+   "e": "Intramuscular benzylpenicillin for suspected meningococcal disease, and an ambulance. Delay in recognition is the main cause of preventable death.",
+   "lv": 2
   }
  ]
 }
