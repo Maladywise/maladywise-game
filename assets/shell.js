@@ -2075,7 +2075,7 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     }
 
     // Compact game tiles (new home layout): mascot, name, short kind, small tag. Today's 3 are skipped.
-    function shortDay(r) { return r.split(/\s*[&,]\s*/).map(function (x) { return x.slice(0, 3); }).join(" + "); }
+    function shortDay(r) { var d = r.split(/\s*[&,]\s*/).map(function (x) { return x.slice(0, 3); }); return d.join(d.length > 2 ? "\u00b7" : " + "); } // three days fit the tile tag only without the spaces
     function tile(g, chip) {
       var st = g.live ? readStats(g) : null, dn = st && st.done, sp = g.special && g.live && spDow(g.special, dow) && !(g.special.from && today < g.special.from);
       var off = !!(g.live && (g.weekly || (g.store && g.store.weekly)) && !openToday(g)); // weekly game, not its day
