@@ -7999,7 +7999,7 @@
   "date": "2026-12-31",
   "number": 75,
   "difficulty": "Medium",
-  "theme": "Up all night: Boerhaave and New Year",
+  "theme": "Up all night: Boerhaave, the bowel and the year in pills",
   "questions": [
    {
     "q": "Herman Boerhaave, born on this date in 1668, described the oesophageal rupture named after him in 1724, in?",
@@ -8012,14 +8012,14 @@
     "e": "Baron van Wassenaer feasted, vomited and died. It remains a poor way to round off a big dinner."
    },
    {
-    "q": "Boerhaave syndrome is a full-thickness oesophageal tear. A Mallory-Weiss tear is?",
-    "a": "A mucosal tear, usually less serious",
+    "q": "The 2026 American College of Gastroenterology guideline says antibiotics for low-risk, uncomplicated diverticulitis should be?",
+    "a": "Used selectively, not routinely",
     "w": [
-     "A tear in the stomach only",
-     "A tear in the vocal cords",
-     "The same thing, in a younger person"
+     "Given routinely for 7 days",
+     "Given IV for the first 48 hours",
+     "Started only once CT confirms it"
     ],
-    "e": "Mallory-Weiss usually settles on its own. Boerhaave’s is one of the great surgical emergencies."
+    "e": "Four randomised trials found routine antibiotics made no difference to complications, recurrence, surgery or readmission. They are kept for high-risk features, frailty or immunosuppression."
    },
    {
     "q": "Mackler’s triad of Boerhaave syndrome is vomiting, lower chest pain and?",
@@ -8032,24 +8032,24 @@
     "e": "Air under the skin of the neck. Only a minority have all three, so the suspicious doctor wins."
    },
    {
-    "q": "Boerhaave was famous for bringing students to the bedside at which Dutch university?",
-    "a": "Leiden",
+    "q": "Lunsotogene parvec, approved by the FDA in April 2026 as the first gene therapy for genetic deafness, replaces which gene?",
+    "a": "OTOF (otoferlin)",
     "w": [
-     "Utrecht",
-     "Amsterdam",
-     "Groningen"
+     "GJB2 (connexin 26)",
+     "SLC26A4 (pendrin)",
+     "MYO7A (myosin VIIA)"
     ],
-    "e": "Students came from all over Europe, and modern clinical teaching owes him a lot. Letters addressed to him simply as ‘Boerhaave, Europe’ supposedly arrived."
+    "e": "One infusion into the cochlea delivers a working copy by an AAV vector. Otoferlin lets inner hair cells release their signal to the auditory nerve."
    },
    {
-    "q": "Alcohol’s first breakdown product, often blamed for flushing and hangovers, is?",
-    "a": "Acetaldehyde",
+    "q": "On CT, which finding turns acute diverticulitis from uncomplicated into complicated?",
+    "a": "An abscess",
     "w": [
-     "Acetone",
-     "Methanol",
-     "Lactate"
+     "Bowel wall thickening",
+     "Stranding of the pericolic fat",
+     "An inflamed diverticulum"
     ],
-    "e": "Nastier than the alcohol itself. Your liver’s doing its best, truly."
+    "e": "Complicated means abscess, fistula, obstruction or free perforation. About 1 in 8 people present that way; the other three findings are the everyday uncomplicated picture."
    },
    {
     "q": "The medical name for a hangover, proposed in a 2000 paper, is?",
@@ -8062,14 +8062,14 @@
     "e": "From a Norwegian word for uneasiness after debauchery, and the Greek for pain. Now you can say it with a straight face at work tomorrow."
    },
    {
-    "q": "About a third of East Asian people carry a variant of which enzyme gene, causing the ‘alcohol flush’?",
-    "a": "ALDH2",
+    "q": "Orforglipron, approved in 2026 as a once-daily GLP-1 pill, differs from oral semaglutide because it is?",
+    "a": "A small molecule, not a peptide",
     "w": [
-     "CYP2D6",
-     "ADH7",
-     "G6PD"
+     "An amylin analogue, not a GLP-1",
+     "A weekly tablet, not a daily one",
+     "A dual GIP and GLP-1 agonist"
     ],
-    "e": "Acetaldehyde builds up. It also raises the risk of oesophageal cancer in those who drink, so the flush is a good warning."
+    "e": "Being non-peptide, it can be taken any time, with or without food. Oral semaglutide has to go down on an empty stomach with a sip of water."
    },
    {
     "q": "Heavy drinkers are given which vitamin to protect against Wernicke encephalopathy?",
@@ -8082,14 +8082,14 @@
     "e": "Confusion, trouble with eye movements and unsteady walking. Easy to miss, and serious."
    },
    {
-    "q": "Alcohol makes you urinate more because it suppresses which hormone?",
-    "a": "ADH (vasopressin)",
+    "q": "People with diverticular disease were long told to avoid which foods, advice the evidence does not support?",
+    "a": "Nuts, seeds and popcorn",
     "w": [
-     "Aldosterone",
-     "Insulin",
-     "Renin"
+     "Red and processed meat",
+     "Bran and whole grains",
+     "Milk, cheese and yoghurt"
     ],
-    "e": "The queue for the bathroom at midnight is pure endocrinology."
+    "e": "No good evidence links them to flare-ups. The 2026 ACG guideline suggests a high-fibre diet and less red meat, and says there is no need to avoid nuts, corn, seeds or popcorn."
    },
    {
     "q": "Which chronic vomiting syndrome is classically relieved by long hot showers?",

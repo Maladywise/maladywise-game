@@ -3703,149 +3703,142 @@
   "date": "2026-12-31",
   "number": 67,
   "difficulty": "Medium",
-  "patient": "Sarah, 36, female",
-  "story": "Started the celebrations early. Two days of heavy drinking, hardly anything eaten, then a night of repeated vomiting. Now breathing deep and fast, with tummy pain. No diabetes, and everything she drank came from a bottle shop.",
-  "theme": "New Year's Eve",
+  "patient": "Margaret, 64, female",
+  "story": "A cold snap, and the heating has been on all week. Three days of headache, nausea and dizziness, worse at home and better after an afternoon out. Her husband has been off colour too. Has never smoked. The finger probe reads 98%.",
+  "theme": "Cold-health alert",
   "panels": [
    {
-    "name": "Venous blood gas",
+    "name": "Venous blood gas with co-oximetry",
     "rows": [
      [
       "pH (venous)",
-      "7.26",
+      "7.33",
       "",
       "7.32–7.42",
-      "L"
+      ""
      ],
      [
       "pCO2 (venous)",
-      "28",
+      "38",
       "mmHg",
       "41–51",
       "L"
      ],
      [
       "Bicarbonate",
-      "12",
+      "20",
       "mmol/L",
       "22–32",
       "L"
      ],
      [
       "Lactate",
-      "3.1",
+      "2.8",
       "mmol/L",
       "<2.0",
       "H"
      ],
      [
-      "Ketones (β-hydroxybutyrate)",
-      "7.4",
-      "mmol/L",
-      "<0.6",
+      "Carboxyhaemoglobin",
+      "17",
+      "%",
+      "<3",
       "H"
+     ],
+     [
+      "Methaemoglobin",
+      "0.8",
+      "%",
+      "<1.5",
+      ""
      ]
     ]
    },
    {
-    "name": "Biochemistry",
+    "name": "Bloods",
     "rows": [
      [
+      "Haemoglobin",
+      "136",
+      "g/L",
+      "115–165",
+      ""
+     ],
+     [
+      "White cell count",
+      "7.9",
+      "×10⁹/L",
+      "4.0–11.0",
+      ""
+     ],
+     [
       "Sodium",
-      "138",
+      "139",
       "mmol/L",
       "135–145",
       ""
      ],
      [
       "Potassium",
-      "3.3",
+      "4.1",
       "mmol/L",
       "3.5–5.2",
-      "L"
-     ],
-     [
-      "Chloride",
-      "94",
-      "mmol/L",
-      "95–110",
-      "L"
+      ""
      ],
      [
       "Glucose",
-      "4.2",
+      "6.1",
       "mmol/L",
       "3.0–7.8",
       ""
      ],
      [
-      "Urea",
-      "4.8",
-      "mmol/L",
-      "2.5–8.0",
-      ""
-     ],
-     [
-      "Osmolality",
-      "294",
-      "mOsm/kg",
-      "275–295",
-      ""
-     ],
-     [
-      "Ethanol",
-      "8",
-      "mmol/L",
-      "<2",
+      "Creatine kinase",
+      "240",
+      "U/L",
+      "<150",
       "H"
      ],
      [
-      "Magnesium",
-      "0.62",
-      "mmol/L",
-      "0.70–1.10",
-      "L"
-     ],
-     [
-      "Phosphate",
-      "0.68",
-      "mmol/L",
-      "0.75–1.50",
-      "L"
+      "Troponin (high-sensitivity)",
+      "22",
+      "ng/L",
+      "<16",
+      "H"
      ]
     ]
    }
   ],
-  "answer": "Alcoholic ketoacidosis",
+  "answer": "Carbon monoxide poisoning",
   "wrong": [
-   "Diabetic ketoacidosis",
-   "Methanol poisoning",
-   "Ethylene glycol poisoning",
-   "Salicylate poisoning",
-   "Boerhaave syndrome"
+   "Heavy smoking alone",
+   "Methaemoglobinaemia",
+   "Cyanide poisoning",
+   "Sulfhaemoglobinaemia",
+   "Influenza"
   ],
   "hints": [
    [
-    "There's a large anion gap, but what's in it? The biggest number is on the ketone line, and the glucose is ordinary.",
+    "The finger probe can't tell normal haemoglobin from one of the lines on the gas. Which one is high?",
     [
-     "Ketones (β-hydroxybutyrate)",
-     "Glucose"
+     "Carboxyhaemoglobin",
+     "Methaemoglobin"
     ]
    ],
    [
-    "Calculate the osmolal gap. Ethanol alone fully explains it, so no toxic alcohol hides here.",
+    "Heavy smokers sit at about 5 to 10%, and she has never smoked. Her heart muscle is complaining too.",
     [
-     "Osmolality",
-     "Ethanol"
+     "Carboxyhaemoglobin",
+     "Troponin (high-sensitivity)"
     ]
    ]
   ],
   "key": [
-   "Ketones (β-hydroxybutyrate)",
-   "Glucose",
-   "Ethanol"
+   "Carboxyhaemoglobin",
+   "Lactate",
+   "Troponin (high-sensitivity)"
   ],
-  "why": "A high anion gap acidosis (32) with big ketones and a normal glucose, after days of drinking without food. Starved of carbohydrate and with alcohol shifting her metabolism, her liver makes ketones. Alcoholic ketoacidosis. DKA would have a high glucose. The osmolal gap (about 9) is explained by the ethanol, which argues against methanol or ethylene glycol. Vomiting explains low chloride and potassium. Boerhaave's chest pain would not show these bloods.",
-  "pearl": "Herman Boerhaave, born on this day in 1668, described the oesophageal rupture named after him in 1724, in a Dutch admiral who died after a feast and forced vomiting. Happy New Year. Please eat something."
+  "why": "A carboxyhaemoglobin of 17% in a non-smoker (normal is about 1 to 2%), with flu-like symptoms that ease away from home and a second person in the house unwell. A pulse oximeter reads carboxyhaemoglobin as oxygenated haemoglobin, so 98% means nothing here; only co-oximetry shows it. The mild lactate and troponin rise reflect tissues short of oxygen. Methaemoglobin is normal, and the lactate is far too low for cyanide.",
+  "pearl": "Carbon monoxide's half-life is about 5 hours on room air and about 80 minutes on 100% oxygen. Treatment starts with leaving the source and high-flow oxygen; hyperbaric oxygen is considered for loss of consciousness or levels above 25%. A faulty boiler or heater is the usual culprit, and a CO alarm is the fix."
  }
 ]

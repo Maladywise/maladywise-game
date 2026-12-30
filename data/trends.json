@@ -3039,6 +3039,36 @@
     "gridectomy"
    ],
    "note": "trends-google.json fetched fresh 2026-12-29T08:45Z via workflow dispatch. Skipped: Camryn Manheim, Terry Crews, Scarlette Douglas (named people); Illinois tick death (used 29 Dec); sildenafil (used 29 Dec); Bundibugyo Ebola (ongoing deaths); MERS Xinjiang and Zika Taiwan (no natural slot); Charcot's triad (Triviosis 18 Oct) and tumour markers (Comorbix 13 Nov) avoided as repeats. Wordemic Long PANCREAS kept, so no Triviosis text mentions the pancreas."
+  },
+  {
+   "date": "2026-12-31",
+   "main_theme": "Diverticulitis (US Health 'diverticulitis' 50,000+, the top medical trend; 2026 ACG guideline: selective antibiotics, no need to avoid nuts and seeds, colonoscopy 6 to 8 weeks after complicated disease). Boerhaave's birthday (priority 4) and New Year's Eve (priority 5) stay nods: the monthly build's Boerhaave/alcohol items in Triviosis, Zebritis, Dxtective, Anatomegaly, Suturix and Gridectomy are kept.",
+   "source": "trend",
+   "terms_used": [
+    "diverticulitis (US): Triviosis re-themed 'Up all night: Boerhaave, the bowel and the year in pills' (Q2 selective antibiotics, ACG 2026; Q5 abscess = complicated on CT, MSD; Q9 nuts/seeds/popcorn myth, ACG 2026)",
+    "Wordemic POUCH (diverticula) replaces VOMIT (VOMIT was also a Gridectomy and Suturix answer the same day)",
+    "Comorbix 'Sigmoid ___' (COLON SINUS NOTCH VOLVULUS COLECTOMY) replaces 'Types of exercise'",
+    "Gridectomy SCOPE clue: colonoscopy 6 to 8 weeks after complicated diverticulitis (old clue named Mallory-Weiss, the Dxtective answer)",
+    "UKHSA yellow cold-health alert, 30 Dec 2026 to 4 Jan 2027 (GB): Panelysis carbon monoxide poisoning replaces alcoholic ketoacidosis (the 7:30am X post on 31 Dec reveals AKA with near-identical bloods)",
+    "weight loss (US, GB) / orforglipron (Foundayo) non-peptide GLP-1 pill, FDA April 2026: Triviosis Q7 (replaces ALDH2)",
+    "OTOF gene therapy lunsotogene parvec (Otarmeni), FDA 23 Apr 2026 (year-in-review news): Triviosis Q4 (replaces Leiden)",
+    "9am MCQ: none written. STYLE.md reserves 31 Dec 9am, and 31 Dec already has the 7:30am NYE clinician quiz (AKA) and the 12:30pm Boerhaave post in Typefully"
+   ],
+   "niche_terms": [
+    "UKHSA cold-health alert / carbon monoxide",
+    "orforglipron (non-peptide GLP-1)",
+    "OTOF gene therapy (lunsotogene parvec)",
+    "complicated vs uncomplicated diverticulitis on CT",
+    "sigmoid volvulus / sigmoid sinus"
+   ],
+   "games": [
+    "triviosis",
+    "wordemic",
+    "comorbix",
+    "gridectomy",
+    "panelysis"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-30T08:46Z via workflow dispatch. Removed Triviosis Q2 (Mallory-Weiss gave away Dxtective) and Q9 (ADH duplicated Anatomegaly round 1). Skipped: named people (Phoebe Litchfield, Camryn Manheim, Snooki), US healthcare bill (political), 'spike in heart attacks' (used 28 Dec), covid symptoms (used 25-27 Dec), yellow fever Burkina Faso DON (source page unreachable, not verified)."
   }
  ],
  "suggested_days": [
