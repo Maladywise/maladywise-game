@@ -3069,6 +3069,38 @@
     "panelysis"
    ],
    "note": "trends-google.json fetched fresh 2026-12-30T08:46Z via workflow dispatch. Removed Triviosis Q2 (Mallory-Weiss gave away Dxtective) and Q9 (ADH duplicated Anatomegaly round 1). Skipped: named people (Phoebe Litchfield, Camryn Manheim, Snooki), US healthcare bill (political), 'spike in heart attacks' (used 28 Dec), covid symptoms (used 25-27 Dec), yellow fever Burkina Faso DON (source page unreachable, not verified)."
+  },
+  {
+   "date": "2027-01-01",
+   "main_theme": "Adenovirus, the winter 'mystery virus' (US Health 'adenoviruses' 20,000+, related 'mystery virus'; CDC data show levels rising since late August). Global Family Day (priority 4) and Public Domain Day (priority 5) stay nods: the monthly build's New Year resolution items in Zebritis, Comorbix, Wordemic (DETOX), Suturix and Panelysis are kept, and three classic medical-history questions stay in Triviosis.",
+   "source": "trend",
+   "terms_used": [
+    "adenovirus (US): Triviosis re-themed 'The winter mystery virus, new drugs and old discoveries' (types 40/41 infant diarrhoea, pharyngoconjunctival fever, EKC corneal lesions, military types 4 and 7 vaccine; MSD Manual, CDC); kept ferrets, Semmelweis and Laennec, dropped Harvey, Vesalius, Hooke, Jenner, Nightingale, Snow and Röntgen",
+    "Zebritis: 'Name an illness that adenoviruses can cause (CDC)' (neurological disease unicorn) replaces the Millennium Development Goals prompt, moved into core slot 3",
+    "Comorbix 'Viruses with no lipid envelope' (ADENOVIRUS NOROVIRUS POLIOVIRUS HEPATITIS A; Kampf, J Hosp Infect 2017) replaces 'Hogmanay traditions'",
+    "Gridectomy TEST clue: 'Swab ___ that unmasks many a mystery virus'",
+    "sodium dichloroacetate (Kindosys), FDA 11 Dec 2026, primary PDC deficiency: Triviosis",
+    "ianalumab (Khondaya), FDA 15 Dec 2026, severe Sjögren disease, BAFF receptor: Triviosis",
+    "MERS-CoV cluster, Urumqi, Xinjiang (UKHSA week 51): Triviosis, factual",
+    "Wordemic Long HOOKWORM (Tropical January Friday) replaces MALARIA: 7 letters, and the same day's Zebritis Plasmodium prompt and 7:30am X post (answer: malaria) gave it away; MALARIA moved to reserve.json",
+    "9am MCQ: anti-Ro in pregnancy, congenital heart block (neighbouring concept to the Sjögren question), scheduled in Typefully (draft 13128007)"
+   ],
+   "niche_terms": [
+    "pharyngoconjunctival fever",
+    "adenovirus types 40 and 41",
+    "sodium dichloroacetate / pyruvate dehydrogenase kinase",
+    "ianalumab / BAFF receptor",
+    "MERS-CoV Xinjiang cluster",
+    "non-enveloped viruses and ethanol hand gel"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "gridectomy",
+    "wordemic-long"
+   ],
+   "note": "trends-google.json fetched fresh 2026-12-31T08:45Z via workflow dispatch. Skipped: named people (Phoebe Litchfield, Busy Philipps, Princess of Wales, Mark Labbett), US healthcare bill (political), heart attack spike (used 28 Dec), UKHSA cold alert (used 31 Dec), Bundibugyo Ebola (ongoing deaths), Zika Taiwan (Glimpsis dengue decoy is Zika). Blood donation (US) not used: no natural slot."
   }
  ],
  "suggested_days": [

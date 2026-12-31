@@ -27,14 +27,14 @@
     "level": 2
    },
    {
-    "label": "Hogmanay traditions",
+    "label": "Viruses with no lipid envelope",
     "words": [
-     "FIRST FOOTING",
-     "AULD LANG SYNE",
-     "BLACK BUN",
-     "STEAK PIE"
+     "ADENOVIRUS",
+     "NOROVIRUS",
+     "POLIOVIRUS",
+     "HEPATITIS A"
     ],
-    "info": "Scottish New Year. First footing: the first visitor after midnight, ideally tall and dark-haired, bearing coal, salt or whisky.",
+    "info": "No envelope, so ethanol hand gels only partly reduce most of them (Kampf, J Hosp Infect 2017). Soap, water and bleach matter more.",
     "level": 3
    },
    {

@@ -165,6 +165,96 @@
     ]
    },
    {
+    "q": "Name an illness that adenoviruses can cause (CDC)",
+    "note": "CDC's clinical overview of adenovirus. Adenovirus is behind much of this winter's US talk of a 'mystery virus'.",
+    "src": "CDC: Clinical Overview of Adenovirus",
+    "a": [
+     [
+      "Common cold",
+      1,
+      [
+       "cold",
+       "colds",
+       "upper respiratory tract infection",
+       "urti",
+       "uri"
+      ],
+      "Common cold"
+     ],
+     [
+      "Conjunctivitis",
+      1,
+      [
+       "pink eye",
+       "red eye",
+       "pinkeye",
+       "keratoconjunctivitis",
+       "epidemic keratoconjunctivitis"
+      ],
+      "Conjunctivitis"
+     ],
+     [
+      "Pneumonia",
+      3,
+      [
+       "chest infection",
+       "lung infection"
+      ],
+      "Pneumonia"
+     ],
+     [
+      "Bronchitis",
+      3,
+      [
+       "acute bronchitis",
+       "bronchiolitis"
+      ],
+      "Bronchitis"
+     ],
+     [
+      "Gastroenteritis",
+      3,
+      [
+       "gastro",
+       "diarrhoea",
+       "diarrhea",
+       "stomach bug"
+      ],
+      "Gastroenteritis"
+     ],
+     [
+      "Croup",
+      6,
+      [
+       "laryngotracheobronchitis"
+      ],
+      "Croup"
+     ],
+     [
+      "Cystitis",
+      10,
+      [
+       "bladder infection",
+       "haemorrhagic cystitis",
+       "hemorrhagic cystitis",
+       "bladder inflammation"
+      ],
+      "Cystitis"
+     ],
+     [
+      "Neurological disease",
+      20,
+      [
+       "meningitis",
+       "encephalitis",
+       "meningoencephalitis",
+       "neurologic disease"
+      ],
+      "Meningoencephalitis"
+     ]
+    ]
+   },
+   {
     "q": "Name one of the items scored on the 14-item Mediterranean Diet Adherence Screener (MEDAS)",
     "note": "PREDIMED trial's MEDAS (Schröder et al., J Nutr 2011): one point per healthy habit. Olive oil scores twice (main fat, and 4+ tablespoons a day), so it appears here once.",
     "a": [
@@ -302,79 +392,6 @@
        "tomato and onion sauce"
       ],
       "Sofrito"
-     ]
-    ]
-   },
-   {
-    "q": "Name one of the eight Millennium Development Goals",
-    "note": "The UN's eight goals for 2000 to 2015, three of which were about health. They were replaced by the 17 Sustainable Development Goals.",
-    "a": [
-     [
-      "Eradicate extreme poverty and hunger",
-      1,
-      [
-       "end poverty",
-       "poverty and hunger"
-      ],
-      "Millennium Development Goals"
-     ],
-     [
-      "Achieve universal primary education",
-      3,
-      [
-       "primary education",
-       "universal education"
-      ],
-      "Millennium Development Goals"
-     ],
-     [
-      "Reduce child mortality",
-      3,
-      [
-       "child mortality"
-      ],
-      "Millennium Development Goals"
-     ],
-     [
-      "Improve maternal health",
-      3,
-      [
-       "maternal health"
-      ],
-      "Millennium Development Goals"
-     ],
-     [
-      "Promote gender equality and empower women",
-      6,
-      [
-       "gender equality"
-      ],
-      "Millennium Development Goals"
-     ],
-     [
-      "Combat HIV/AIDS, malaria and other diseases",
-      6,
-      [
-       "hiv aids and malaria",
-       "combat disease"
-      ],
-      "Millennium Development Goals"
-     ],
-     [
-      "Ensure environmental sustainability",
-      10,
-      [
-       "environmental sustainability"
-      ],
-      "Millennium Development Goals"
-     ],
-     [
-      "Develop a global partnership for development",
-      20,
-      [
-       "global partnership"
-      ],
-      "Millennium Development Goals"
      ]
     ]
    },

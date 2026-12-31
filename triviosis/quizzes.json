@@ -8107,67 +8107,27 @@
   "date": "2027-01-01",
   "number": 76,
   "difficulty": "Hard",
-  "theme": "Out of copyright: medical firsts",
+  "theme": "The winter 'mystery virus', new drugs and old discoveries",
   "questions": [
    {
-    "q": "Public Domain Day frees old works. Which 1628 book by William Harvey first described the circulation of blood?",
-    "a": "De Motu Cordis",
+    "q": "Which pair of adenovirus types is best known for causing diarrhoea in infants?",
+    "a": "40 and 41",
     "w": [
-     "De Humani Corporis Fabrica",
-     "The Canon of Medicine",
-     "Micrographia"
+     "3 and 7",
+     "4 and 7",
+     "8 and 37"
     ],
-    "e": "Harvey showed the heart pumps blood round in a circuit, overturning 1,400 years of Galen."
+    "e": "Types 40 and 41 are the gut adenoviruses (MSD Manual). Adenovirus has been rising in the US since late August and is behind much of the 'mystery virus' talk this winter."
    },
    {
-    "q": "Andreas Vesalius’s 1543 anatomy masterpiece is called?",
-    "a": "De Humani Corporis Fabrica",
+    "q": "A child has fever, a sore throat and pink eyes three days after swimming in a poorly chlorinated pool. What is the likeliest diagnosis?",
+    "a": "Pharyngoconjunctival fever",
     "w": [
-     "De Motu Cordis",
-     "Gray’s Anatomy",
-     "Anatomia Mundini"
+     "Kawasaki disease",
+     "Herpangina",
+     "Acute haemorrhagic conjunctivitis"
     ],
-    "e": "Its woodcut illustrations are still reproduced, freely, almost 500 years on."
-   },
-   {
-    "q": "Robert Hooke coined the word ‘cell’ in Micrographia (1665) after looking at?",
-    "a": "Cork",
-    "w": [
-     "Blood",
-     "Pond water",
-     "Onion skin"
-    ],
-    "e": "The empty boxes reminded him of monks’ cells."
-   },
-   {
-    "q": "Edward Jenner’s 1798 paper on vaccination described protection using material from?",
-    "a": "Cowpox",
-    "w": [
-     "Smallpox scabs from monkeys",
-     "Horse serum",
-     "Chickenpox"
-    ],
-    "e": "The word vaccine comes from the Latin vacca, cow."
-   },
-   {
-    "q": "Who wrote ‘Notes on Nursing’ in 1859?",
-    "a": "Florence Nightingale",
-    "w": [
-     "Mary Seacole",
-     "Clara Barton",
-     "Edith Cavell"
-    ],
-    "e": "It was written for ordinary households, not just nurses, and sold widely."
-   },
-   {
-    "q": "John Snow’s famous 1854 map linked cholera deaths in London to?",
-    "a": "A water pump on Broad Street",
-    "w": [
-     "A sewer outlet on the Thames",
-     "A butcher’s shop",
-     "A crowded workhouse"
-    ],
-    "e": "The pump handle was removed. Germ theory was still decades away."
+    "e": "Conjunctivitis, pharyngitis and fever, classically adenovirus types 3, 4 and 7, linked to unchlorinated water (MSD Manual). Kawasaki disease needs at least five days of fever."
    },
    {
     "q": "In 1933, London scientists first proved flu is caused by a virus by dripping filtered throat washings from a sick colleague into the noses of which animals?",
@@ -8180,6 +8140,26 @@
     "e": "Wilson Smith, Christopher Andrewes and Patrick Laidlaw’s ferrets were sneezing within 48 hours (The Lancet, July 1933). Ferrets are still the standard animal model for flu, which is busy filling northern-hemisphere hospitals this winter."
    },
    {
+    "q": "Epidemic keratoconjunctivitis usually settles in 3 to 4 weeks. What can persist for much longer?",
+    "a": "Corneal lesions",
+    "w": [
+     "Eyelid ptosis",
+     "Lens opacities",
+     "Retinal scars"
+    ],
+    "e": "Corneal lesions can persist long after the red eye has settled (MSD Manual). EKC is linked to adenovirus types 8, 37, 53 and 54."
+   },
+   {
+    "q": "The US adenovirus vaccine, a live oral vaccine against types 4 and 7, is approved for which group?",
+    "a": "Military personnel",
+    "w": [
+     "Childcare workers",
+     "Transplant recipients",
+     "Swimming coaches"
+    ],
+    "e": "CDC: it is approved only for US military personnel aged 17 to 50. There is no civilian version (MSD Manual)."
+   },
+   {
     "q": "Which 1847 discovery by Ignaz Semmelweis was mocked by his colleagues?",
     "a": "Handwashing prevents childbed fever",
     "w": [
@@ -8188,6 +8168,26 @@
      "Blood groups"
     ],
     "e": "He used chlorinated lime. Doctors were offended at being called the cause."
+   },
+   {
+    "q": "In December 2026 the FDA approved sodium dichloroacetate for primary pyruvate dehydrogenase complex deficiency. Which enzyme does it inhibit?",
+    "a": "Pyruvate dehydrogenase kinase",
+    "w": [
+     "Pyruvate carboxylase",
+     "Lactate dehydrogenase",
+     "Pyruvate dehydrogenase phosphatase"
+    ],
+    "e": "The kinase switches the complex off. Blocking it keeps what is left of the complex working, so less pyruvate is shunted to lactate. It is the first approved treatment for the condition (FDA, 11 Dec 2026)."
+   },
+   {
+    "q": "Ianalumab became the first targeted treatment for severe Sjögren disease in December 2026. What does it block on B cells?",
+    "a": "BAFF receptor",
+    "w": [
+     "CD20",
+     "CD19",
+     "CD22"
+    ],
+    "e": "It blocks the BAFF receptor and also depletes B cells. In the NEPTUNUS trials, monthly dosing modestly improved disease activity (ESSDAI) against placebo."
    },
    {
     "q": "René Laennec invented which instrument in 1816, partly from embarrassment about putting his ear to a young woman’s chest?",
@@ -8200,14 +8200,14 @@
     "e": "His first one was a rolled-up roll of paper."
    },
    {
-    "q": "Which 1895 discovery by Wilhelm Röntgen won the first Nobel Prize in Physics?",
-    "a": "X-rays",
+    "q": "Three MERS cases, one of them fatal, were reported in Xinjiang, China, in December 2026. Which animal is the main reservoir that passes MERS-CoV to people?",
+    "a": "Dromedary camels",
     "w": [
-     "Radioactivity",
-     "The electron",
-     "Radio waves"
+     "Fruit bats",
+     "Palm civets",
+     "Pangolins"
     ],
-    "e": "He never patented it, so it spread round the world within months."
+    "e": "WHO: dromedary camels are the primary reservoir. Palm civets were the go-between for SARS. No camel or travel link has yet been found for the Xinjiang cases (UKHSA, Dec 2026)."
    }
   ]
  },
