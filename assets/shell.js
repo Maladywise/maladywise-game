@@ -2857,7 +2857,8 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       if (sab) {
         if (NORMIE && sab.getAttribute("data-normie") !== "neutral") {
           var nab = g.nmode && window.MW_ABOUT_N && MW_ABOUT_N[g.id];
-          if (nab) sab.innerHTML = "<h2>About " + g.name + "</h2><p>" + nab[0] + "</p>" + nab[1].map(function (q) { return "<details><summary>" + q[0] + "</summary><p>" + q[1] + "</p></details>"; }).join("");
+          // 1 Jan 2027: folded like the static Medical block, so Normie reads the same if it ever comes back.
+          if (nab) sab.innerHTML = '<details class="mw-about-fold"><summary><h2>About ' + g.name + "</h2></summary><div class=\"mw-about-body\"><p>" + nab[0] + "</p>" + nab[1].map(function (q) { return "<details><summary>" + q[0] + "</summary><p>" + q[1] + "</p></details>"; }).join("") + "</div></details>";
           else sab.hidden = true;
         }
         ab = null;
