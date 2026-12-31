@@ -180,14 +180,14 @@
     "level": 2
    },
    {
-    "label": "Words for a bruise",
+    "label": "Touch receptors in the skin",
     "words": [
-     "CONTUSION",
-     "HAEMATOMA",
-     "ECCHYMOSIS",
-     "SHINER"
+     "MEISSNER",
+     "MERKEL",
+     "PACINIAN",
+     "RUFFINI"
     ],
-    "info": "A haematoma is a collection of blood you can feel. Ecchymosis is a flat bruise. A shiner is a black eye.",
+    "info": "Merkel discs pick up edges and points, which is how fingertips read Braille dots. Meissner senses light flutter, Pacinian vibration, Ruffini stretch.",
     "level": 3
    },
    {

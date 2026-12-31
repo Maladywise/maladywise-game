@@ -546,5 +546,54 @@
     "info": "Each hides ERG: allERGy, ERGometer, synERGy, ERGot."
    }
   ]
+ },
+ {
+  "difficulty": "Easy",
+  "groups": [
+   {
+    "label": "Parts of a stethoscope",
+    "words": [
+     "DIAPHRAGM",
+     "BELL",
+     "TUBING",
+     "EARTIPS"
+    ],
+    "info": "The diaphragm picks up higher-pitched sounds, the bell lower ones such as mitral stenosis and a third heart sound.",
+    "level": 1
+   },
+   {
+    "label": "Measured at a routine check-up",
+    "words": [
+     "BLOOD PRESSURE",
+     "PULSE",
+     "WEIGHT",
+     "HEIGHT"
+    ],
+    "info": "Height matters as much as weight: it gives you BMI, and losing height can be the first clue to spinal fractures.",
+    "level": 2
+   },
+   {
+    "label": "Words for a bruise",
+    "words": [
+     "CONTUSION",
+     "HAEMATOMA",
+     "ECCHYMOSIS",
+     "SHINER"
+    ],
+    "info": "A haematoma is a collection of blood you can feel. Ecchymosis is a flat bruise. A shiner is a black eye.",
+    "level": 3
+   },
+   {
+    "label": "___ doctor",
+    "words": [
+     "SPIN",
+     "WITCH",
+     "FAMILY",
+     "FLYING"
+    ],
+    "info": "Spin doctor, witch doctor, family doctor, Flying Doctor. One of them covers 7 million square kilometres.",
+    "level": 4
+   }
+  ]
  }
 ]

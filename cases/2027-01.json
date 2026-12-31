@@ -192,35 +192,49 @@
   "date": "2027-01-06",
   "number": 82,
   "difficulty": "Medium",
-  "title": "Tea and toast",
-  "answer": "Scurvy (vitamin C deficiency)",
+  "title": "Just indigestion",
+  "answer": "NSTEMI (non-ST-elevation myocardial infarction)",
   "accept": [
-   "scurvy",
-   "vitamin c deficiency",
-   "ascorbic acid deficiency",
-   "vit c deficiency"
+   "nstemi",
+   "non-st-elevation myocardial infarction",
+   "non st elevation myocardial infarction",
+   "non-st elevation myocardial infarction",
+   "non st elevation mi",
+   "non-stemi",
+   "myocardial infarction",
+   "acute myocardial infarction",
+   "ami",
+   "mi",
+   "heart attack",
+   "acute coronary syndrome",
+   "acs",
+   "nste-acs",
+   "nste acs",
+   "type 1 myocardial infarction"
   ],
   "clues": [
    {
-    "t": "67-year-old man, living alone since his wife died."
+    "t": "58-year-old woman, woken at 4 am after a big family dinner by nausea and a heavy ache high in her stomach."
    },
    {
-    "t": "Gums bleed when he brushes his teeth."
+    "t": "She blamed the rich food and a late night. Two doses of antacid have not helped."
    },
    {
-    "t": "Painful legs and swollen ankles."
+    "t": "Breathless walking to the letterbox, and more tired than she can remember being."
    },
    {
-    "t": "Tiny bleeds around hair follicles on his shins, with corkscrew-shaped hairs."
+    "t": "Type 2 diabetes for 12 years and an ex-smoker. Pale and clammy, BP 150/90."
    },
    {
-    "t": "A leg graze from 2 months ago still hasn't healed."
+    "t": "ECG: 2 mm ST depression in V4 to V6, no ST elevation",
+    "d": 1
    },
    {
-    "t": "Diet is mostly toast and tea. No fruit or vegetables."
+    "t": "High-sensitivity troponin 18 ng/L on arrival, 410 ng/L three hours later",
+    "d": 1
    }
   ],
-  "pearl": "Not just a sailor's disease. It still turns up with restrictive diets, alcohol use disorder and in older men living alone. Symptoms respond within days of vitamin C replacement."
+  "pearl": "A heart attack does not have to start with crushing chest pain, and women and people with diabetes are the ones it most often fools. NHS England data show heart attack and cardiac arrest admissions run about 19% higher on 30 and 31 December than the rest of the year, so 'indigestion' that won't settle earns an ECG and a troponin."
  },
  {
   "date": "2027-01-07",
