@@ -879,3 +879,32 @@ the two separately rather than aligning them.
   steadily: Mon Easy, Tue Easy, Wed Medium, Thu Hard, Fri Hard, weekends Mixed. February
   is already written the old way and stays as it is. `triviosis/check.py` holds both
   patterns and switches at `SWAP_FROM`.
+
+## The About block is folded (1 Jan 2027, owner)
+
+Measured at 390x844: every game page ran 4.3 to 5.5 phone screens, and the static
+`About <game>` block was 890 to 1080px of that, on every one. It is now wrapped in a
+**closed `<details>`** with the existing `<h2>` as its summary. Average page height went
+4.8 to 3.8 screens.
+
+- `_scripts/about_fold.py` does it, idempotently, with `--check`. **Run it after adding a
+  game page.** It keys on the `<section class="mw-about mw-about-s" id="...about-static">`
+  element, NOT the `<!-- mw-about-static -->` comments around it: Toxiquest has the block
+  without the comments, and the first pass silently skipped it.
+- The whole block stays in the HTML, so crawlers and the FAQ markup are unchanged, and a
+  closed `<details>` paints nothing, so there is no flash of the full block on load.
+- Two things the result taught, both caught by looking rather than assuming:
+  `.mw-about details` already styles the FAQ items, so the fold inherited a stray border
+  and padding; and the block sits in a centred flex column, so with only a one-line summary
+  inside it the card shrank from 358px to 186px to fit its own text.
+
+The games were never what made the pages long. All of them put the puzzle, the input and
+the buttons on the first screen. Panelysis is the one real exception: its blood panel runs
+past two screens and the options sit below that. Fix that one on its own merits.
+
+## Run check_sitemap.py --fix with site_check (1 Jan 2027)
+
+The sitemap's lastmod dates had drifted on 1031 of 1053 URLs: 903 still predated the
+28 December share-card work. `check_sitemap.py` ignores pure `?v=` bumps and takes the last
+commit that changed a page's HTML for real, so it is safe to run often and worth running in
+the same breath as `site_check.py` before any commit that touches a lot of pages.
