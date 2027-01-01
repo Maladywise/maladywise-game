@@ -37,8 +37,8 @@
 },
 "bunkemia": {
 "file": "assets/og/bunkemia.png",
-"key": "890e176d1d56",
-"v": "8c18ce71",
+"key": "aa58b5a1240d",
+"v": "b8de830a",
 "title": "Bunkemia"
 },
 "cluetaneous": {
@@ -65,11 +65,23 @@
 "v": "97c36e23",
 "title": "Conditions A–Z"
 },
+"criteria": {
+"file": "assets/og/key/criteria.png",
+"key": "9cb2c5a22259",
+"v": "3f3ac659",
+"title": "Diagnostic criteria, plainly written"
+},
 "cryptoplexy": {
 "file": "assets/og/cryptoplexy.png",
 "key": "2e16dfe1877d",
 "v": "b6cdaedf",
 "title": "Cryptoplexy"
+},
+"daily-medical-quiz": {
+"file": "assets/og/key/daily-medical-quiz.png",
+"key": "e004c1a1dd72",
+"v": "93d32c8b",
+"title": "Daily medical quiz"
 },
 "days": {
 "file": "assets/og/key/days.png",
@@ -88,6 +100,12 @@
 "key": "cb32505b75b5",
 "v": "38e0a903",
 "title": "Dx Gauntlet"
+},
+"ecg-practice": {
+"file": "assets/og/key/ecg-practice.png",
+"key": "5bfdb7a4d358",
+"v": "a734c2ca",
+"title": "Free ECG practice"
 },
 "ecg-quiz": {
 "file": "assets/og/key/ecg-quiz.png",
@@ -173,6 +191,12 @@
 "v": "5ed678f6",
 "title": "Medical games and quizzes"
 },
+"medical-word-games": {
+"file": "assets/og/key/medical-word-games.png",
+"key": "bfca97225783",
+"v": "f91810b5",
+"title": "Medical word games"
+},
 "medicines": {
 "file": "assets/og/key/medicines.png",
 "key": "33a33930f735",
@@ -193,8 +217,8 @@
 },
 "nomulous": {
 "file": "assets/og/nomulous.png",
-"key": "e5bd1e367462",
-"v": "57631157",
+"key": "e90672fb378e",
+"v": "277f390a",
 "title": "Nomulous"
 },
 "normie": {
@@ -220,6 +244,12 @@
 "key": "b8b8d239de7c",
 "v": "0941a3a3",
 "title": "Free printable health forms"
+},
+"puzzle-friends": {
+"file": "assets/og/key/puzzle-friends.png",
+"key": "abaf8ce6a481",
+"v": "d7c52867",
+"title": "Puzzle friends"
 },
 "quantosis": {
 "file": "assets/og/quantosis.png",

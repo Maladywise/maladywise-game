@@ -60,7 +60,7 @@ SP = {
    "UK: about 6 years after Foundation. US: a 4-year residency.",
    "Long assessments, talking and medicines, team meetings, community and hospital work, and mental health law.",
    "Mental health nurse, psychologist, occupational therapist, social worker.",
-   [("Linkase", "/linkase/"), ("Grand Rounds", "/grand-rounds/")]),
+   [("Linkase", "/linkase/"), ("Triviosis", "/triviosis/")]),
  "rad": ("Radiology", "\U0001fa7b",
    "You’d rather find the answer than chase it. A quiet room, big screens and the deep satisfaction of spotting the thing everyone else walked past.",
    "5 years of RANZCR clinical radiology training after hospital years.",
@@ -109,7 +109,7 @@ SP = {
    "Few countries train it as its own path. Canada has rural family medicine with optional enhanced skills, and New Zealand has rural hospital medicine.",
    "Clinic, ward round, emergency call-outs, maybe a birth, and being a familiar face around town.",
    "Remote area nurse, rural and isolated practice nurse, flight nurse, Aboriginal health worker.",
-   [("GP School: free GP training", "/gp-school/"), ("Grand Rounds", "/grand-rounds/")]),
+   [("GP School: free GP training", "/gp-school/"), ("Dxtective", "/dxtective/")]),
 }
 ORDER = list(SP)
 

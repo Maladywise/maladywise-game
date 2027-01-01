@@ -101,7 +101,7 @@ for G in GAMES:
             + ("    " + G["after"] + "\n" if G.get("after") else "") + '  </section>\n'
             '  <section class="lb-game" id="lb-game" hidden>\n%s\n  </section>\n'
             '  <section class="lb-vote" id="lb-vote"><b>Keep this game?</b><span>Labs games that get the most thumbs up join the daily puzzles.</span>'
-            '<div><button type="button" data-v="up" aria-label="Thumbs up">\U0001F44D Keep it</button><button type="button" data-v="down" aria-label="Thumbs down">\U0001F44E Not for me</button></div></section>\n'
+            '<div><button type="button" data-v="up" aria-label="Keep it (thumbs up)">\U0001F44D Keep it</button><button type="button" data-v="down" aria-label="Not for me (thumbs down)">\U0001F44E Not for me</button></div></section>\n'
             '  <p class="mg-foot"><a href="/">&larr; Back to the puzzles</a> · <a href="/contact/">Send feedback</a></p>\n'
             ) % tuple([G["slug"], G["masc"], G["kick"], G["h1"], G["lede"]]
                        + ([G["small"]] if G["small"] else []) + [body])

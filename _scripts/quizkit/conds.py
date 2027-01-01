@@ -306,7 +306,7 @@ ADDISON = C("addisons-disease", "Addison’s Disease", "🧂",
      ("Is this quiz medical advice?", "No. It’s general education. Follow your own endocrinologist’s plan.")])
 
 HAEMO = C("haemochromatosis", "Haemochromatosis", "🧲",
-    "Free haemochromatosis quiz: 12 questions on iron overload: the HFE gene, ferritin and transferrin saturation, venesection, blood donation and what to skip.",
+    "Free haemochromatosis quiz: fifteen questions on iron overload, the HFE gene, ferritin and transferrin saturation, venesection and blood donation.",
     "Twelve questions, easy to hard, on haemochromatosis, one of the most common genetic conditions in Australia: how to find it, treat it and prevent damage.",
     [
         Q("What happens in haemochromatosis?", "The body absorbs too much iron from food", ["The body can't absorb any iron", "Iron leaks out in the urine", "Too much copper builds up"],

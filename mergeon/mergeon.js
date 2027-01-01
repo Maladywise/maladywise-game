@@ -1122,7 +1122,7 @@
     if (OUT) html += '<span class="ob"' + (RX ? ' title="' + esc(RXK.tip.join("\n")) + '"' : "") + ">" + OUTK.badge + "</span> ";
     if (on) html += tgtHit ? '<span class="hit">⭐ ' + esc(O[tgt].n) + "</span>" // 28 Nov 2026: shorter target labels
       : "🎯 " + esc(O[tgt].n);
-    if (GOALS) { var gn = practice ? 0 : gDone.filter(Boolean).length; html = '<button type="button" class="gl" id="mrg-gl" aria-label="' + esc(K.GOALW) + " goals: " + gn + ' of 3 done">📋 ' + gn + "/3</button> " + html; }
+    if (GOALS) { var gn = practice ? 0 : gDone.filter(Boolean).length; html = '<button type="button" class="gl" id="mrg-gl" aria-label="' + gn + "/3 " + esc(K.GOALW) + ' goals done">📋 ' + gn + "/3</button> " + html; }
     t.innerHTML = html; if ($("gl")) $("gl").onclick = openMore; t.title = on ? "Today’s target: make " + aName(tgt) + (RX ? "\n" + RXK.tip.join("\n") : "") : "";
     $("tools").hidden = !NEW;
     var c = $("cut"); c.textContent = K.TOOL.e + " " + cuts; c.disabled = !cuts || (over && !limbo);

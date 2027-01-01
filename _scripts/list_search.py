@@ -13,6 +13,19 @@ h2/h3 headings immediately before the first list.
 """
 import io, os, re, sys, glob
 from bs4 import BeautifulSoup
+from bs4.formatter import HTMLFormatter
+
+
+class KeepOrder(HTMLFormatter):
+    """1 Jan 2027: bs4 sorts attributes alphabetically and writes <meta .../> by default. That turned
+    <meta property="og:image" content=...> into <meta content=... property="og:image"/> on ten list pages,
+    which the og_cards, key_cards, share_block and breadcrumb scripts then failed to recognise, so every
+    run appended another copy (up to 40 og:image tags on /medicines/). Keep the page's own attribute order."""
+    def attributes(self, tag):
+        return list(tag.attrs.items()) if tag.attrs else []
+
+
+KEEP = KeepOrder(void_element_close_prefix="", empty_attributes_are_booleans=True)
 
 MARK = "data-lsrch"
 SKIP = {"/crosswords/"}   # a hub of cards, not a list to filter
@@ -64,8 +77,8 @@ def run(paths):
                'autocomplete="off" disabled %s>' % (nm, nm, MARK))
         no = '<p class="meta" hidden %s-no>No match. Try another word.</p>' % MARK
         a = anchor_for(ul)
-        out = str(soup)
-        a_s, ul_s = str(a), str(ul)
+        out = soup.decode(formatter=KEEP)
+        a_s, ul_s = a.decode(formatter=KEEP), ul.decode(formatter=KEEP)
         i = out.find(a_s)
         if i < 0:
             print("list_search: could not place the box on", p); continue
