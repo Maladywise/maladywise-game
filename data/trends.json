@@ -3101,6 +3101,34 @@
     "wordemic-long"
    ],
    "note": "trends-google.json fetched fresh 2026-12-31T08:45Z via workflow dispatch. Skipped: named people (Phoebe Litchfield, Busy Philipps, Princess of Wales, Mark Labbett), US healthcare bill (political), heart attack spike (used 28 Dec), UKHSA cold alert (used 31 Dec), Bundibugyo Ebola (ongoing deaths), Zika Taiwan (Glimpsis dengue decoy is Zika). Blood donation (US) not used: no natural slot."
+  },
+  {
+   "date": "2027-01-02",
+   "main_theme": "Neonatal opioid withdrawal and the Eat, Sleep, Console approach (US Health 'neonatal withdrawal' 5,000+; ESC-NOW, NEJM 2023: ready for home 8.2 vs 14.9 days; OPTimize NOW, JAMA 2026). Isaac Asimov's birthday (priority 4) and World Introvert Day (priority 5) stay nods: the monthly build's cell-cycle (cloning) Zebritis prompt is kept.",
+   "source": "trend",
+   "terms_used": [
+    "Eat, Sleep, Console (US): Triviosis Q1 (ESC-NOW 8.2 vs 14.9 days) and Comorbix 'Comfort care for a newborn in opioid withdrawal' (SWADDLING ROCKING HOLDING BREASTFEEDING; NIH HEAL/NICHD), replacing 'Stingers in Australian water'",
+    "Finnegan neonatal abstinence score: Zebritis 'Name a sign scored on the modified Finnegan tool' (21 signs, excoriation unicorn) replaces 'Name a type of epithelium'; Triviosis Q5 (convulsions score 5)",
+    "kratom / mitragynine / 7-OH neonatal withdrawal (Public Citizen report 15 Dec 2026, Clinical Toxicology Nov 2026): Triviosis Q9, replacing Public Domain Day Harvey question",
+    "opioids and the brainstem drive to breathe: Gridectomy STEM clue",
+    "naloxone at birth (ANMF): 9am MCQ, scheduled in Typefully (draft 13153215)",
+    "Dxtective: Irukandji (2 Jan) swapped with Guillain-Barre (29 Jan): the 7:30am X post already scheduled for 2 Jan gives Irukandji as its answer, and Toxiquest 2-3 Jan are box jellyfish and Irukandji",
+    "Triviosis weekend mix: dropped the stale 'Today is Stan Lee's/Tiger Woods's birthday' questions; Boerhaave question now says 31 December 1668"
+   ],
+   "niche_terms": [
+    "Eat, Sleep, Console",
+    "modified Finnegan score",
+    "kratom / 7-hydroxymitragynine in newborns",
+    "naloxone contraindicated in infants of opioid-dependent mothers"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "gridectomy",
+    "dxtective"
+   ],
+   "note": "trends-google.json fetched fresh 2027-01-01T08:45Z via workflow dispatch. AU Health list empty (New Year's Day). Skipped: named people (Brooke Valentine, Busy Philipps), adenovirus (used 1 Jan), heart attack spike (used 28 Dec), cold-weather heating advice (used 31 Dec), US flu outbreak (flu theme 13 Dec, news nod 1 Jan), FDA record 61 novel approvals (no natural slot). Comorbix beach-kit blurb no longer names box jellyfish (Toxiquest 2 Jan answer)."
   }
  ],
  "suggested_days": [

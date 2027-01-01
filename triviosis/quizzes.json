@@ -8218,14 +8218,14 @@
   "theme": "The week's mix",
   "questions": [
    {
-    "q": "Today is Stan Lee’s birthday. In Marvel comics, Bruce Banner became the Hulk after exposure to?",
-    "a": "Gamma radiation",
+    "q": "In the ESC-NOW trial (NEJM 2023, 26 US hospitals), the 'Eat, Sleep, Console' approach had newborns in opioid withdrawal medically ready for home in?",
+    "a": "About 8 days, versus 15 with usual care",
     "w": [
-     "A spider bite",
-     "Cosmic rays",
-     "A chemical spill"
+     "About 12 days, versus 15 with usual care",
+     "About 4 days, versus 8 with usual care",
+     "About 15 days, versus 8 with usual care"
     ],
-    "e": "In reality, radiation causes burns and cancer risk, not green muscle. Please don’t try."
+    "e": "8.2 days versus 14.9 with usual care (Finnegan scoring), with similar safety. Comfort comes first: swaddling, skin-to-skin, holding, breastfeeding and a dim, quiet room."
    },
    {
     "q": "A large US study of death certificates found more cardiac deaths happen on which day than any other?",
@@ -8258,14 +8258,14 @@
     "e": "It appears in about 7 to 8 in 10 people with Lyme disease, and it's rarely itchy or painful (CDC)."
    },
    {
-    "q": "Today is Tiger Woods’s birthday. He won the 2019 Masters less than two years after surgery on his?",
-    "a": "Lower back",
+    "q": "On the modified Finnegan neonatal abstinence score, which single sign scores the most points?",
+    "a": "Generalised convulsions",
     "w": [
-     "Neck",
-     "Left hip",
-     "Right shoulder"
+     "Projectile vomiting",
+     "Myoclonic jerks",
+     "Watery stools"
     ],
-    "e": "Back surgery in 2017, then his 15th major title. Few had seen that coming."
+    "e": "Convulsions score 5. Projectile vomiting, myoclonic jerks and watery stools score 3 each. Loretta Finnegan and colleagues published the tool in 1975."
    },
    {
     "q": "Which liver disease, closely tied to ulcerative colitis, carries up to about a 1 in 5 lifetime risk of cholangiocarcinoma?",
@@ -8278,7 +8278,7 @@
     "e": "Most people with PSC also have inflammatory bowel disease, usually ulcerative colitis. PBC is the one that mostly affects middle-aged women and rarely causes bile duct cancer."
    },
    {
-    "q": "Herman Boerhaave, born on this date in 1668, described the oesophageal rupture named after him in 1724, in?",
+    "q": "Herman Boerhaave, born on 31 December 1668, described the oesophageal rupture named after him in 1724, in?",
     "a": "A Dutch grand admiral",
     "w": [
      "A Scottish king",
@@ -8298,14 +8298,14 @@
     "e": "Mallory-Weiss usually settles on its own. Boerhaave’s is one of the great surgical emergencies."
    },
    {
-    "q": "Public Domain Day frees old works. Which 1628 book by William Harvey first described the circulation of blood?",
-    "a": "De Motu Cordis",
+    "q": "Kratom used in pregnancy can cause opioid-like withdrawal in the newborn. Kratom's main opioid-acting alkaloid is?",
+    "a": "Mitragynine",
     "w": [
-     "De Humani Corporis Fabrica",
-     "The Canon of Medicine",
-     "Micrographia"
+     "Mescaline",
+     "Muscimol",
+     "Ibogaine"
     ],
-    "e": "Harvey showed the heart pumps blood round in a circuit, overturning 1,400 years of Galen."
+    "e": "Its concentrated derivative, 7-hydroxymitragynine (7-OH), is sold as tablets and shots. Standard urine drug screens don't detect kratom, so a withdrawing baby's screen can come back negative."
    },
    {
     "q": "Andreas Vesalius’s 1543 anatomy masterpiece is called?",

@@ -866,66 +866,223 @@
     ]
    },
    {
-    "q": "Name a type of epithelium",
-    "note": "Epithelia are named by the shape of the cells and by how many layers there are.",
+    "q": "Name a sign scored on the modified Finnegan neonatal abstinence scoring tool",
+    "note": "Finnegan et al. 1975, modified scoring sheet: 21 signs across the nervous system, breathing and metabolism, and the gut. Many units now use the Eat, Sleep, Console approach instead (ESC-NOW, NEJM 2023).",
     "a": [
      [
-      "Simple squamous",
+      "High-pitched cry",
       1,
       [
-       "squamous"
+       "crying",
+       "excessive crying",
+       "high pitched cry",
+       "continuous crying",
+       "irritability"
       ],
-      "Epithelium"
+      "Neonatal withdrawal"
      ],
      [
-      "Stratified squamous",
+      "Short sleep after feeding",
+      3,
+      [
+       "poor sleep",
+       "not sleeping",
+       "short sleeps",
+       "sleeps less than 3 hours after feeds"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Hyperactive Moro reflex",
+      3,
+      [
+       "moro reflex",
+       "exaggerated moro reflex",
+       "exaggerated startle"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Tremors",
       1,
-      [],
-      "Epithelium"
+      [
+       "tremor",
+       "jitteriness",
+       "jittery",
+       "shaking"
+      ],
+      "Neonatal withdrawal"
      ],
      [
-      "Simple columnar",
+      "Increased muscle tone",
       3,
       [
-       "columnar"
+       "hypertonia",
+       "stiffness",
+       "high tone",
+       "muscle tone"
       ],
-      "Epithelium"
+      "Neonatal withdrawal"
      ],
      [
-      "Simple cuboidal",
-      3,
-      [
-       "cuboidal"
-      ],
-      "Epithelium"
-     ],
-     [
-      "Transitional",
-      6,
-      [
-       "urothelium"
-      ],
-      "Transitional epithelium"
-     ],
-     [
-      "Pseudostratified columnar",
-      6,
-      [
-       "pseudostratified"
-      ],
-      "Pseudostratified columnar epithelium"
-     ],
-     [
-      "Stratified cuboidal",
-      10,
-      [],
-      "Epithelium"
-     ],
-     [
-      "Stratified columnar",
+      "Excoriation",
       20,
-      [],
-      "Epithelium"
+      [
+       "skin excoriation",
+       "skin abrasions",
+       "rubbed raw skin",
+       "raw skin on knees"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Myoclonic jerks",
+      6,
+      [
+       "myoclonus",
+       "twitching",
+       "jerking"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Generalised convulsions",
+      3,
+      [
+       "seizures",
+       "seizure",
+       "convulsions",
+       "fits",
+       "generalized convulsions"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Sweating",
+      1,
+      [
+       "sweats",
+       "diaphoresis"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Fever",
+      3,
+      [
+       "hyperthermia",
+       "high temperature",
+       "raised temperature"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Frequent yawning",
+      6,
+      [
+       "yawning",
+       "yawns"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Mottling",
+      10,
+      [
+       "mottled skin",
+       "skin mottling"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Nasal stuffiness",
+      6,
+      [
+       "stuffy nose",
+       "blocked nose",
+       "nasal congestion",
+       "snuffles"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Sneezing",
+      3,
+      [
+       "sneezes",
+       "sneeze"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Nasal flaring",
+      10,
+      [
+       "flaring nostrils",
+       "flaring"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Rapid breathing",
+      3,
+      [
+       "tachypnoea",
+       "tachypnea",
+       "fast breathing",
+       "respiratory rate over 60"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Excessive sucking",
+      10,
+      [
+       "sucking",
+       "frantic sucking",
+       "increased sucking"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Poor feeding",
+      1,
+      [
+       "feeding difficulty",
+       "feeding problems",
+       "feeds poorly"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Regurgitation",
+      6,
+      [
+       "posseting",
+       "spitting up",
+       "reflux"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Projectile vomiting",
+      3,
+      [
+       "vomiting",
+       "vomit"
+      ],
+      "Neonatal withdrawal"
+     ],
+     [
+      "Loose or watery stools",
+      1,
+      [
+       "diarrhoea",
+       "diarrhea",
+       "loose stools",
+       "watery stools"
+      ],
+      "Neonatal withdrawal"
      ]
     ]
    },

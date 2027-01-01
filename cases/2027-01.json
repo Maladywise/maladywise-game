@@ -40,40 +40,42 @@
   "date": "2027-01-02",
   "number": 78,
   "difficulty": "Hard",
-  "title": "Barely a sting",
-  "answer": "Irukandji syndrome",
+  "title": "Climbing weakness",
+  "answer": "Guillain–Barré syndrome",
   "accept": [
-   "irukandji",
-   "irukandji syndrome",
-   "irukandji sting",
-   "carukia barnesi",
-   "jellyfish sting",
-   "box jellyfish"
+   "guillain barre syndrome",
+   "guillain barre",
+   "guillain-barre syndrome",
+   "guillain-barre",
+   "gbs",
+   "acute inflammatory demyelinating polyneuropathy",
+   "aidp",
+   "guillain barré",
+   "guillain barré syndrome"
   ],
   "clues": [
    {
-    "t": "29-year-old tourist with severe lower back pain that came on suddenly."
+    "t": "34-year-old man, had a bout of gastro three weeks ago."
    },
    {
-    "t": "Drenched in sweat. Vomiting. Says she feels like she's going to die."
+    "t": "Now tingling in his toes and fingers for 3 days."
    },
    {
-    "t": "BP 190/110, HR 125",
+    "t": "His legs feel heavy; today he can’t climb the stairs."
+   },
+   {
+    "t": "Knee and ankle reflexes are absent."
+   },
+   {
+    "t": "Lumbar puncture: protein 1.2 g/L, white cells normal",
     "d": 1
    },
    {
-    "t": "She was swimming off a beach near Cairns in December, 40 minutes ago."
-   },
-   {
-    "t": "She felt a small prick on her arm. Barely a mark there now."
-   },
-   {
-    "t": "Troponin rising",
+    "t": "Nerve conduction studies show demyelination",
     "d": 1
    }
   ],
-  "pearl": "The sting is often trivial, then severe pain, sweating, hypertension and dread arrive 20–40 minutes later. Douse tropical stings with vinegar and call 000. It can cause heart failure, so monitor in hospital.",
-  "fact": "/marine-stings/"
+  "pearl": "Campylobacter gut infection is a classic trigger. Measure breathing capacity regularly: about a quarter need a ventilator. IV immunoglobulin or plasma exchange speeds recovery."
  },
  {
   "date": "2027-01-03",
@@ -1111,42 +1113,40 @@
   "date": "2027-01-29",
   "number": 105,
   "difficulty": "Hard",
-  "title": "Climbing weakness",
-  "answer": "Guillain–Barré syndrome",
+  "title": "Barely a sting",
+  "answer": "Irukandji syndrome",
   "accept": [
-   "guillain barre syndrome",
-   "guillain barre",
-   "guillain-barre syndrome",
-   "guillain-barre",
-   "gbs",
-   "acute inflammatory demyelinating polyneuropathy",
-   "aidp",
-   "guillain barré",
-   "guillain barré syndrome"
+   "irukandji",
+   "irukandji syndrome",
+   "irukandji sting",
+   "carukia barnesi",
+   "jellyfish sting",
+   "box jellyfish"
   ],
   "clues": [
    {
-    "t": "34-year-old man, had a bout of gastro three weeks ago."
+    "t": "29-year-old tourist with severe lower back pain that came on suddenly."
    },
    {
-    "t": "Now tingling in his toes and fingers for 3 days."
+    "t": "Drenched in sweat. Vomiting. Says she feels like she's going to die."
    },
    {
-    "t": "His legs feel heavy; today he can’t climb the stairs."
-   },
-   {
-    "t": "Knee and ankle reflexes are absent."
-   },
-   {
-    "t": "Lumbar puncture: protein 1.2 g/L, white cells normal",
+    "t": "BP 190/110, HR 125",
     "d": 1
    },
    {
-    "t": "Nerve conduction studies show demyelination",
+    "t": "She was swimming off a beach near Cairns in December, 40 minutes ago."
+   },
+   {
+    "t": "She felt a small prick on her arm. Barely a mark there now."
+   },
+   {
+    "t": "Troponin rising",
     "d": 1
    }
   ],
-  "pearl": "Campylobacter gut infection is a classic trigger. Measure breathing capacity regularly: about a quarter need a ventilator. IV immunoglobulin or plasma exchange speeds recovery."
+  "pearl": "The sting is often trivial, then severe pain, sweating, hypertension and dread arrive 20–40 minutes later. Douse tropical stings with vinegar and call 000. It can cause heart failure, so monitor in hospital.",
+  "fact": "/marine-stings/"
  },
  {
   "date": "2027-01-30",
