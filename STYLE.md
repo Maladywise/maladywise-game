@@ -695,6 +695,7 @@ was. It isn't.
   runway. The reason is in the numbers: between them those four are played about 4 a day, against 71 a day for
   Zebritis, and three months of content was written for them on 29 Dec before anyone checked the usage. Write for
   what is played. Cryptoplexy was listed here too and is not: it is in the run (owner, 28 Dec 2026), confirmed against the code on 29 Dec.
+- The static games index on /medical-games/ (hand-edited, no generator) was brought into line with the code on 1 Jan 2027 (owner): its "Archived games" section had drifted to list live daily games (Suturix, Quantosis, Nomulous, Lunicorn, Cryptoplexy, Bunkemia) and arcade or Labs games. It now holds only Fridaemia, Dx Gauntlet, Dactylosis and Grand Rounds. Fridaemia is also in the Labs section because LABS_PAGES still lists it while MW_ARCHIVED calls it archived; settle that with the owner before moving it.
 - This list moved three times on 27-28 Dec. Do not promote or demote anything here without the owner saying so, and change `LAB_G`, `ARCH`, `MW_ARCHIVED`, `LABS`, `LABS_PAGES`, the Labs cards and the games index together or the game ends up listed in two places at once.
 
 ## Triagic is an Arcade game, not a daily one (27 Dec 2026, after checking the code)
