@@ -116,6 +116,9 @@
   function usuk(s) { return norm(s).replace(/'/g, "").split(" ").map(function (w) { return w.replace(/ae/g, "e").replace(/oe/g, "e").replace(/our$/, "or").replace(/(is|iz)(e|ed|es|ing|ation|ations)$/, "iz$2").replace(/([^aeiou])tre$/, "$1ter").replace(/ogue$/, "og").replace(/yse$/, "yze"); }).join(" "); }
   function tokens(s) { return norm(s).replace(/'/g, "").split(" ").filter(function (w) { return w.length >= 4 && !STOP[w]; }); }
   function isNonsense(n) {
+    // A known acronym is never nonsense. Without this, MS, PMR, COPD and HSP were all thrown out
+    // by the no-vowel rule below before they were ever compared to the answer.
+    if (window.MW_isAcro && MW_isAcro(n)) return false;
     var bare = n.replace(/[^a-z]/g, "");
     return bare.length < 2 || !/[aeiouy]/.test(bare) || /^(.)\1+$/.test(bare) || /(asdf|qwer|zxcv|hjkl|sdfg)/.test(bare);
   }
@@ -260,7 +263,14 @@
     var raw = $("guess").value.trim(); if (!raw) { say(NORMIE ? "Type something. Anything. Ideally a guess." : "Type something. Anything. Ideally a diagnosis."); return; }
 var sw0 = window.MW_swear && MW_swear(raw); if (sw0) { $("guess").value = ""; say(sw0); return; }
         var n = norm(raw); $("guess").value = "";
-    if ((C.accept || []).concat([C.answer]).some(function (a) { return norm(a) === n || usuk(a) === usuk(n); })) { finish(true); render(); return; }
+    var ACC = (C.accept || []).concat([C.answer]);
+    if (ACC.some(function (a) { return norm(a) === n || usuk(a) === usuk(n); })) { finish(true); render(); return; }
+    // 2 Jan 2027 (owner): people type MS, not multiple sclerosis. An acronym only passes when one
+    // of its own expansions is this case's answer, so MS solves a mitral stenosis case and not a
+    // measles one. assets/acronyms.js holds the table.
+    if (window.MW_acroMatch && MW_acroMatch(raw, ACC, function (a, b) { return usuk(a) === usuk(b); })) {
+      finish(true); render(); say("Counts \u2713 " + C.answer + "."); return;
+    }
     var tc = typoCands(n);
     if (tc.length) { loadDict(function (D) { if (tc.some(function (ch) { return ch.every(function (w) { return !D[w]; }); })) { finish(true); render(); say("Spelling forgiven \u2713 " + C.answer + "."); } else wrongPath(raw, n); }); return; }
     if (nearly(n)) { finish(true); render(); say("Close enough \u2713 Full answer: " + C.answer + "."); return; } // subtype not needed

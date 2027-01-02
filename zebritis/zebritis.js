@@ -127,6 +127,20 @@
   }
   function match(guess, prompt) {
     var g = core(guess), gs = g.replace(/ /g, ""); if (!g) return -1;
+    // 2 Jan 2027 (owner): accept medical acronyms. Checked first and exactly, so "MS" scores the
+    // answer it actually stands for here and nothing else; the fuzzy pass below never sees it.
+    if (window.MW_acroHits) {
+      var ex = MW_acroHits(guess);
+      for (var e = 0; e < ex.length; e++) {
+        var ce = core(ex[e]).replace(/ /g, "");
+        for (var ai = 0; ai < prompt.a.length; ai++) {
+          var names = [prompt.a[ai][0]].concat(prompt.a[ai][2] || []);
+          for (var ni = 0; ni < names.length; ni++) {
+            if (core(names[ni]).replace(/ /g, "") === ce) return ai;
+          }
+        }
+      }
+    }
     var best = -1, bestD = 9, ov = {}, gt = tailTok(guess);
     prompt.a.forEach(function (ans, idx) {
       [ans[0]].concat(ans[2] || []).forEach(function (s) {
