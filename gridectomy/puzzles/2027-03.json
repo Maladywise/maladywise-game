@@ -19,49 +19,49 @@
     "r": 0,
     "c": 0,
     "len": 4,
-    "clue": "Methicillin resistant staphylococcus aureus"
+    "clue": "Golden staph the flucloxacillin will not touch"
    },
    {
     "n": 3,
     "r": 1,
     "c": 4,
     "len": 2,
-    "clue": "Osteoarthritis"
+    "clue": "Joint pain worse with use, better with rest"
    },
    {
     "n": 4,
     "r": 2,
     "c": 3,
     "len": 4,
-    "clue": "Mast cell activation syndrome"
+    "clue": "Flushing, gut and allergic symptoms from mast cell mediators"
    },
    {
     "n": 6,
     "r": 3,
     "c": 2,
     "len": 3,
-    "clue": "Hypermobility spectrum disorder"
+    "clue": "Bendy painful joints short of a named syndrome"
    },
    {
     "n": 7,
     "r": 4,
     "c": 0,
     "len": 4,
-    "clue": "Systemic juvenile idiopathic arthritis"
+    "clue": "Childhood arthritis with daily fever and a salmon rash"
    },
    {
     "n": 9,
     "r": 5,
     "c": 1,
     "len": 2,
-    "clue": "Infective endocarditis"
+    "clue": "Fever, new murmur and splinter haemorrhages"
    },
    {
     "n": 10,
     "r": 6,
     "c": 3,
     "len": 4,
-    "clue": "Disorders of gut-brain interaction"
+    "clue": "The modern name for gut symptoms with normal tests"
    }
   ],
   "down": [
@@ -70,49 +70,49 @@
     "r": 0,
     "c": 0,
     "len": 5,
-    "clue": "Myalgic encephalomyelitis/chronic fatigue syndrome"
+    "clue": "Post-exertional malaise with unrefreshing sleep"
    },
    {
     "n": 2,
     "r": 0,
     "c": 5,
     "len": 3,
-    "clue": "Abdominal aortic aneurysm"
+    "clue": "Pulsatile mass above the umbilicus"
    },
    {
     "n": 3,
     "r": 1,
     "c": 4,
     "len": 3,
-    "clue": "Obsessive compulsive disorder"
+    "clue": "Intrusive thoughts and the rituals that answer them"
    },
    {
     "n": 4,
     "r": 2,
     "c": 3,
     "len": 3,
-    "clue": "Multiple system atrophy"
+    "clue": "Parkinsonism with early autonomic failure"
    },
    {
     "n": 5,
     "r": 2,
     "c": 6,
     "len": 5,
-    "clue": "St elevation myocardial infarction"
+    "clue": "Infarct with the segment up"
    },
    {
     "n": 6,
     "r": 3,
     "c": 2,
     "len": 3,
-    "clue": "Hypoxic ischaemic encephalopathy"
+    "clue": "Brain injury from asphyxia around birth"
    },
    {
     "n": 8,
     "r": 4,
     "c": 1,
     "len": 3,
-    "clue": "Juvenile idiopathic arthritis"
+    "clue": "Arthritis that starts before sixteen"
    }
   ]
  },

@@ -19,42 +19,42 @@
     "r": 0,
     "c": 2,
     "len": 5,
-    "clue": "Non-alcoholic fatty liver disease"
+    "clue": "Fatty liver in someone who barely drinks"
    },
    {
     "n": 4,
     "r": 1,
     "c": 0,
     "len": 3,
-    "clue": "Otitis media with effusion"
+    "clue": "Glue ear, dull drum, hearing down"
    },
    {
     "n": 6,
     "r": 2,
     "c": 1,
     "len": 4,
-    "clue": "Severe combined immunodeficiency"
+    "clue": "Baby born with no working immune system"
    },
    {
     "n": 9,
     "r": 4,
     "c": 2,
     "len": 4,
-    "clue": "Attention deficit hyperactivity disorder"
+    "clue": "Inattention, restlessness and impulsivity since childhood"
    },
    {
     "n": 12,
     "r": 5,
     "c": 4,
     "len": 3,
-    "clue": "Spinal muscular atrophy"
+    "clue": "Inherited loss of anterior horn cells in infancy"
    },
    {
     "n": 13,
     "r": 6,
     "c": 0,
     "len": 5,
-    "clue": "Metabolic dysfunction associated steatotic liver disease"
+    "clue": "The new name for fatty liver driven by metabolic risk"
    }
   ],
   "down": [
@@ -63,63 +63,63 @@
     "r": 0,
     "c": 2,
     "len": 3,
-    "clue": "Necrotising enterocolitis"
+    "clue": "Premature gut emergency with gas in the bowel wall"
    },
    {
     "n": 2,
     "r": 0,
     "c": 4,
     "len": 3,
-    "clue": "Frontotemporal dementia"
+    "clue": "Early dementia that changes personality first"
    },
    {
     "n": 3,
     "r": 0,
     "c": 6,
     "len": 4,
-    "clue": "Disorders of gut-brain interaction"
+    "clue": "The modern name for gut symptoms with normal tests"
    },
    {
     "n": 5,
     "r": 1,
     "c": 1,
     "len": 2,
-    "clue": "Multiple sclerosis"
+    "clue": "Relapsing demyelination of brain and cord"
    },
    {
     "n": 7,
     "r": 2,
     "c": 3,
     "len": 3,
-    "clue": "Ischaemic heart disease"
+    "clue": "Narrowed coronaries, felt as angina"
    },
    {
     "n": 8,
     "r": 3,
     "c": 0,
     "len": 4,
-    "clue": "Prelabour rupture of membranes"
+    "clue": "Waters go before labour starts"
    },
    {
     "n": 9,
     "r": 4,
     "c": 2,
     "len": 3,
-    "clue": "Acute coronary syndrome"
+    "clue": "Chest pain, ECG and troponin all at once"
    },
    {
     "n": 10,
     "r": 4,
     "c": 4,
     "len": 3,
-    "clue": "Hypermobility spectrum disorder"
+    "clue": "Bendy painful joints short of a named syndrome"
    },
    {
     "n": 11,
     "r": 4,
     "c": 5,
     "len": 2,
-    "clue": "Diabetes mellitus"
+    "clue": "Thirst, polyuria and a high HbA1c"
    }
   ]
  },

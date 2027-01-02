@@ -19,59 +19,30 @@ import json, os, re, sys, random, io, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-# Expansions that make a clue read badly or give the game away as a plain word; cluing is by
-# the first expansion unless overridden.
-CLUE_OVERRIDE = {
-    "osteo": "Osteoarthritis, as the notes have it",
-    "dress": "Drug reaction with eosinophilia and systemic symptoms",
-    "mecfs": "Myalgic encephalomyelitis/chronic fatigue syndrome",
-}
+EXP = None  # set below
 
 def _expansions():
     """Read window.MW_ACRO out of assets/acronyms.js without running a browser."""
     src = io.open(os.path.join(ROOT, "assets/acronyms.js"), encoding="utf-8").read()
     m = re.search(r"var A\s*=\s*(\{.*?\n\s*\});", src, re.S)
-    if not m: raise SystemExit("could not find MW_ACRO in assets/acronyms.js")
-    body = m.group(1)
+    if not m: raise SystemExit("could not find the acronym table in assets/acronyms.js")
     out = {}
-    for k, v in re.findall(r'(?m)^\s*([a-z0-9]+)\s*:\s*\[(.*?)\],?\s*$', body):
+    for k, v in re.findall(r'(?m)^\s*([a-z0-9]+)\s*:\s*\[(.*?)\],?\s*$', m.group(1)):
         terms = re.findall(r'"([^"]+)"', v)
         if terms: out[k] = terms
     return out
 
 EXP = _expansions()
+# 2 Jan 2027 (owner): the clue is a real clue, not the expansion written out. grid_acro_clues.py
+# holds one per acronym. A missing clue fails the build rather than quietly falling back to the
+# expansion, because that is exactly the thing this replaced.
+from grid_acro_clues import CLUES
 ACRO = {}
 for a, terms in EXP.items():
     if len(a) < 2 or len(a) > 7 or not a.isalpha(): continue
-    ACRO[a.upper()] = CLUE_OVERRIDE.get(a, terms[0][0].upper() + terms[0][1:])
-
-def _ok_pattern(g, n):
-    """min run 2, max run 4, every white checked both ways, whites connected."""
-    from grid_fill import slots
-    pat = "\n".join("".join(r) for r in g)
-    gg, ss = slots(pat)
-    if not ss or any(s[3] > 5 for s in ss): return None
-    if sum(1 for s in ss if s[3] == 5) > 3: return None
-    cov_a, cov_d = set(), set()
-    for s in ss:
-        d, r, c, L = s
-        for i in range(L):
-            (cov_a if d == "A" else cov_d).add((r, c + i) if d == "A" else (r + i, c))
-    white = {(r, c) for r in range(n) for c in range(n) if g[r][c] == "."}
-    # Every white square must belong to at least one entry, and most must be checked both
-    # ways. A 7x7 whose every square is checked both ways and whose every run is 2-4 long
-    # barely exists, so Abbrevix allows up to a quarter of its squares to be crossed once
-    # only. The engine already copes: fixSel() flips direction when a cell has no entry the
-    # way you are facing.
-    if cov_a | cov_d != white: return None
-    if len(white - (cov_a & cov_d)) * 2 > len(white): return None
-    stack = [next(iter(white))]; seen_w = set(stack)
-    while stack:
-        r, c = stack.pop()
-        for dr, dc in ((1,0),(-1,0),(0,1),(0,-1)):
-            q = (r+dr, c+dc)
-            if q in white and q not in seen_w: seen_w.add(q); stack.append(q)
-    return pat if seen_w == white else None
+    u = a.upper()
+    if u not in CLUES: raise SystemExit("no clue written for %s - add it to grid_acro_clues.py" % u)
+    ACRO[u] = CLUES[u]
 
 def _patterns(n=7, want=60, seed=7):
     """Search symmetric n x n patterns that Abbrevix can be filled into."""
