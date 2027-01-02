@@ -1,0 +1,1038 @@
+[
+ {
+  "date": "2027-02-01",
+  "number": 100,
+  "difficulty": "Easy",
+  "title": "Back again before the exam",
+  "context": "A 24-year-old woman with a tingling, burning patch on her lower lip that has flared three times this year, always when she is run down.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-01.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1573",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of lips, with a cluster of small blisters on a reddened patch of the lower lip."
+  },
+  "answer": "Herpes labialis",
+  "wrong": [
+   "Angular cheilitis",
+   "Impetigo",
+   "Aphthous ulcer",
+   "Perioral dermatitis",
+   "Squamous cell carcinoma of the lip"
+  ],
+  "hints": [
+   "A crop of small blisters on one spot of the lip, in the same place every time.",
+   "Tingling comes first, hours before anything is visible."
+  ],
+  "why": "A tight cluster of small vesicles on a red base at the vermilion border of the lower lip, slightly off-centre.",
+  "assoc": [
+   "Herpes simplex virus type 1",
+   "Prodromal tingling",
+   "Ultraviolet light as a trigger",
+   "Eczema herpeticum"
+  ],
+  "pearl": "Around two-thirds of people under 50 carry HSV-1, most without ever getting a cold sore. Antiviral cream barely helps once blisters appear; oral antivirals shorten an attack by about a day, and only if started in the tingling stage. The useful advice is sunscreen on the lip for people whose attacks follow sun exposure."
+ },
+ {
+  "date": "2027-02-02",
+  "number": 101,
+  "difficulty": "Easy",
+  "title": "The eye that would not open",
+  "context": "A 31-year-old woman with a red, swollen eyelid and fever, two days after what she thought was a blocked sinus.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-02.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2843",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of one eye, swollen shut, with red, tense, puffy skin of the lid and surrounding area."
+  },
+  "answer": "Orbital cellulitis",
+  "wrong": [
+   "Preseptal cellulitis",
+   "Allergic angio-oedema",
+   "Acute dacryocystitis",
+   "Herpes zoster ophthalmicus",
+   "Chalazion"
+  ],
+  "hints": [
+   "Swelling and redness around one eye in someone who is systemically unwell.",
+   "The sinus next door is the usual source, and the question that decides management is whether the eye itself moves."
+  ],
+  "why": "Marked periorbital swelling and erythema closing one eye, in a febrile patient.",
+  "assoc": [
+   "Ethmoid sinusitis",
+   "Painful or restricted eye movements",
+   "Proptosis",
+   "Urgent CT and intravenous antibiotics"
+  ],
+  "pearl": "Preseptal and orbital cellulitis can look identical from outside. What separates them is behind the septum: pain on eye movement, restricted movement, proptosis or changed colour vision mean orbital, which needs admission, intravenous antibiotics and a CT. Children are at higher risk because the ethmoid sinus wall is paper-thin."
+ },
+ {
+  "date": "2027-02-03",
+  "number": 102,
+  "difficulty": "Medium",
+  "title": "Rings on both palms",
+  "context": "A 28-year-old man with a symmetrical rash on both palms that appeared a week after a cold sore, each spot with a darker centre.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-03.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1264",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "Both palms held up, covered in round, raised pink lesions, several with ring-like centres."
+  },
+  "answer": "Erythema multiforme",
+  "wrong": [
+   "Secondary syphilis",
+   "Hand, foot and mouth disease",
+   "Palmar psoriasis",
+   "Dyshidrotic eczema",
+   "Rocky Mountain spotted fever"
+  ],
+  "hints": [
+   "Round lesions with rings, in the same places on both hands.",
+   "The commonest trigger is a virus that had already announced itself on this man's lip."
+  ],
+  "why": "Symmetrical round, raised lesions on both palms, several with a concentric target appearance.",
+  "assoc": [
+   "Herpes simplex virus",
+   "Mycoplasma pneumoniae",
+   "Target lesions",
+   "Mucosal involvement in the major form"
+  ],
+  "pearl": "Erythema multiforme is driven by herpes simplex in most adult cases, not by drugs, and it recurs with the cold sores. The true target lesion has three zones: a dusky centre, a pale ring and a red outer rim. Widespread skin loss with mucosal involvement is a different and far more serious disease, and belongs to the Stevens-Johnson and toxic epidermal necrolysis spectrum."
+ },
+ {
+  "date": "2027-02-04",
+  "number": 103,
+  "difficulty": "Medium",
+  "title": "Faint spots, high fever",
+  "context": "A 26-year-old returning from three weeks in South Asia with a fever that climbs each evening, headache and constipation, now with a few pale pink spots on the abdomen.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-04.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2214",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The abdomen and lower chest of a patient lying in bed, with a few faint pink spots on the skin."
+  },
+  "answer": "Typhoid fever",
+  "wrong": [
+   "Dengue",
+   "Measles",
+   "Acute HIV seroconversion",
+   "Meningococcal septicaemia",
+   "Secondary syphilis"
+  ],
+  "hints": [
+   "A handful of faint, salmon-coloured spots on the trunk, easy to miss on first look.",
+   "Fever that steps up over days, with a relatively slow pulse, after travel."
+  ],
+  "why": "Sparse, faint pink macules scattered over the abdomen and lower chest of a febrile patient.",
+  "assoc": [
+   "Salmonella Typhi",
+   "Rose spots",
+   "Relative bradycardia",
+   "Blood culture and bone marrow culture"
+  ],
+  "pearl": "Rose spots appear in under half of typhoid cases and fade in a few days, and they are genuinely hard to see on darker skin, which is one reason the diagnosis is missed. Blood cultures are positive in about 60 per cent in the first week; the Widal test is unreliable enough that most guidelines have abandoned it. Growing resistance now shapes antibiotic choice in South Asia."
+ },
+ {
+  "date": "2027-02-05",
+  "number": 104,
+  "difficulty": "Hard",
+  "title": "Sore joints and a few odd spots",
+  "context": "A 24-year-old woman with fever, a painful swollen wrist and a handful of tender spots on the limbs, a fortnight after a new sexual partner.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-05.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2038",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A knee with a single raised pustular spot surrounded by a ring of darker, inflamed skin."
+  },
+  "answer": "Disseminated gonococcal infection",
+  "wrong": [
+   "Acute rheumatic fever",
+   "Reactive arthritis",
+   "Meningococcaemia",
+   "Septic arthritis from Staphylococcus aureus",
+   "Erythema nodosum"
+  ],
+  "hints": [
+   "A few scattered tender spots on the limbs, with painful joints and tenosynovitis.",
+   "The organism is commoner in the genital tract than anywhere else, and the skin lesions are sparse and easy to miss."
+  ],
+  "why": "A solitary pustular lesion with surrounding erythema over the knee of a febrile patient with arthritis.",
+  "assoc": [
+   "Neisseria gonorrhoeae",
+   "Arthritis-dermatitis syndrome",
+   "Tenosynovitis",
+   "Nucleic acid testing of all sites"
+  ],
+  "pearl": "Disseminated gonococcal infection is the commonest cause of septic arthritis in sexually active young adults, and the rash gives it away: only five to forty scattered lesions in total, typically pustular on a red base, on the limbs rather than the trunk. Blood cultures are often negative, so swab or NAAT every site, including throat and rectum."
+ },
+ {
+  "date": "2027-02-06",
+  "number": 105,
+  "difficulty": "Hard",
+  "title": "A blister that wanted water",
+  "context": "A 34-year-old man from a village with no piped water, with a burning blister on the lower leg that eased when he stood in the pond.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-06.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1343",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A person's lower leg at the edge of a water source, with a wound and a fine pale thread emerging from it."
+  },
+  "answer": "Dracunculiasis",
+  "wrong": [
+   "Cutaneous larva migrans",
+   "Tropical ulcer",
+   "Mycetoma",
+   "Buruli ulcer",
+   "Chronic venous ulcer"
+  ],
+  "hints": [
+   "A blister on the lower leg that stings until it is put in water.",
+   "Something white and thread-like emerges from the wound over days."
+  ],
+  "why": "A lesion on the lower leg with a blister and a thread-like worm emerging, in someone standing at a water source.",
+  "assoc": [
+   "Dracunculus medinensis",
+   "Guinea worm",
+   "Copepods in drinking water",
+   "Near-eradication"
+  ],
+  "pearl": "Guinea worm disease is close to eradicated: from about 3.5 million cases a year in the mid-1980s to a handful worldwide now. There is no drug and no vaccine. It was beaten with cloth filters, teaching people not to wade into drinking water when a worm is emerging, and winding the worm out a few centimetres a day on a stick, which is probably the oldest treatment still in use."
+ },
+ {
+  "date": "2027-02-07",
+  "number": 106,
+  "difficulty": "Genius",
+  "title": "Puffy eyes and aching muscles",
+  "context": "A 38-year-old woman with swelling around both eyes, muscle pain and diarrhoea a fortnight after a family meal of home-cured pork.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-07.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=342",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of both eyes, the upper and lower lids markedly swollen and the skin stretched."
+  },
+  "answer": "Trichinellosis",
+  "wrong": [
+   "Nephrotic syndrome",
+   "Dermatomyositis",
+   "Angio-oedema",
+   "Acute glomerulonephritis",
+   "Thyroid eye disease"
+  ],
+  "hints": [
+   "Both eyelids are puffy, and the muscles ache more than the illness seems to justify.",
+   "The blood film holds the clue: a striking rise in one white cell line, after undercooked pork."
+  ],
+  "why": "Marked swelling of both upper and lower eyelids, with the skin tight and oedematous around both eyes.",
+  "assoc": [
+   "Trichinella spiralis",
+   "Eosinophilia",
+   "Undercooked pork or game",
+   "Raised creatine kinase"
+  ],
+  "pearl": "Periorbital oedema plus myalgia plus eosinophilia is close to diagnostic of trichinellosis. Eosinophils can reach 50 per cent or more, and the creatine kinase rises as larvae encyst in muscle. Freezing pork kills Trichinella spiralis, but the Arctic species in bear and walrus meat survives freezing, which is why outbreaks still occur in the far north."
+ },
+ {
+  "date": "2027-02-08",
+  "number": 107,
+  "difficulty": "Easy",
+  "title": "Ten days into the new tablet",
+  "context": "A 52-year-old woman with a widespread red rash over the trunk and arms, ten days after starting a new medicine, with no fever and no blisters.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-08.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1266",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The trunk of a patient lying down, the skin diffusely reddened."
+  },
+  "answer": "Drug eruption",
+  "wrong": [
+   "Scarlet fever",
+   "Viral exanthem",
+   "Acute graft-versus-host disease",
+   "Toxic shock syndrome",
+   "Pityriasis rosea"
+  ],
+  "hints": [
+   "A widespread red rash over the trunk, looking almost like sunburn.",
+   "The timing is the clue: about a week to ten days after a new medicine was started."
+  ],
+  "why": "Widespread confluent erythema across the trunk and upper limbs, without blistering or skin loss.",
+  "assoc": [
+   "Maculopapular drug eruption",
+   "Onset 7 to 14 days after a new drug",
+   "DRESS syndrome",
+   "Stopping the culprit"
+  ],
+  "pearl": "A simple maculopapular drug eruption is the commonest drug reaction and settles when the drug stops. The features that change everything are fever, facial swelling, tender skin, blisters, mucosal involvement, lymphadenopathy or a rising eosinophil count, which point to DRESS or the Stevens-Johnson spectrum and make it an emergency rather than a nuisance."
+ },
+ {
+  "date": "2027-02-09",
+  "number": 108,
+  "difficulty": "Easy",
+  "title": "Sore throat, no cough",
+  "context": "A 9-year-old with a sore throat, fever and no cough, whose palate shows tiny red spots.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-09.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=3184",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The inside of an open mouth, the throat red and swollen, with tiny red spots across the soft palate."
+  },
+  "answer": "Streptococcal pharyngitis",
+  "wrong": [
+   "Infectious mononucleosis",
+   "Herpangina",
+   "Viral pharyngitis",
+   "Kawasaki disease",
+   "Acute HIV seroconversion"
+  ],
+  "hints": [
+   "Tiny red pinpoint spots on the soft palate, with a red, swollen throat and no cough.",
+   "The bacterium behind it is the reason we still worry about rheumatic fever."
+  ],
+  "why": "A red, oedematous oropharynx with scattered petechiae across the soft palate.",
+  "assoc": [
+   "Group A Streptococcus",
+   "Palatal petechiae",
+   "Centor criteria",
+   "Acute rheumatic fever"
+  ],
+  "pearl": "Palatal petechiae, tender anterior neck nodes, fever and absence of cough are the classic pointers, but even all four together are only about 50 per cent predictive, so testing beats guessing. In populations with high rates of acute rheumatic fever, including Aboriginal and Torres Strait Islander communities, the threshold for treating is deliberately much lower."
+ },
+ {
+  "date": "2027-02-10",
+  "number": 109,
+  "difficulty": "Medium",
+  "title": "Three weeks of feeling wrung out",
+  "context": "A 19-year-old student with weeks of fatigue, a sore throat and big neck glands, whose palate is covered in small red spots.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-10.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1620",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "An open mouth showing the hard palate and tongue, the palate covered in small red spots."
+  },
+  "answer": "Infectious mononucleosis",
+  "wrong": [
+   "Streptococcal pharyngitis",
+   "Acute HIV seroconversion",
+   "Cytomegalovirus infection",
+   "Herpangina",
+   "Oral lichen planus"
+  ],
+  "hints": [
+   "A spotty palate with a sore throat in a teenager who has been exhausted for weeks.",
+   "Giving amoxicillin to this patient would produce a spectacular rash."
+  ],
+  "why": "Inflamed palatal mucosa and tongue, with a maculopapular rash across the hard palate.",
+  "assoc": [
+   "Epstein-Barr virus",
+   "Atypical lymphocytes",
+   "Splenomegaly",
+   "Amoxicillin rash"
+  ],
+  "pearl": "Glandular fever and strep throat can look identical in the mouth, which is why so many people with EBV receive amoxicillin and then develop a florid rash in up to 90 per cent of cases. The practical advice that matters is avoiding contact sport for at least a month, because the spleen can rupture; the fatigue outlasts everything else."
+ },
+ {
+  "date": "2027-02-11",
+  "number": 110,
+  "difficulty": "Medium",
+  "title": "Dry eyes in the dry season",
+  "context": "A 4-year-old brought in because he stops being able to see once the sun goes down, with a dry, dull patch on the white of the eye.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-11.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1701",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of an eye, with a dry, dull, foamy pale patch on the white of the eye beside the iris."
+  },
+  "answer": "Vitamin A deficiency",
+  "wrong": [
+   "Viral conjunctivitis",
+   "Pterygium",
+   "Pinguecula",
+   "Trachoma",
+   "Vernal keratoconjunctivitis"
+  ],
+  "hints": [
+   "A dry, foamy grey patch on the conjunctiva, with night blindness.",
+   "One missing nutrient explains the whole picture, and it can take a child's sight within days."
+  ],
+  "why": "A dry, lustreless conjunctiva with a raised, foamy, keratinised patch beside the cornea.",
+  "assoc": [
+   "Bitot's spots",
+   "Night blindness",
+   "Keratomalacia",
+   "Measles"
+  ],
+  "pearl": "Vitamin A deficiency is still a leading cause of preventable childhood blindness. Night blindness comes first, then Bitot's spots, then corneal drying and melting, which can destroy an eye in 48 hours. Two high-dose vitamin A capsules a year prevent it, and vitamin A given during measles cuts mortality substantially."
+ },
+ {
+  "date": "2027-02-12",
+  "number": 111,
+  "difficulty": "Hard",
+  "title": "A lump in the groin after the harvest",
+  "context": "A 37-year-old man with high fever, rigors and a single, exquisitely tender lump in the groin, from a rural area where rodents had been dying.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-12.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1953",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The groin and upper thigh, with a swollen, reddened mass over the femoral region."
+  },
+  "answer": "Bubonic plague",
+  "wrong": [
+   "Lymphogranuloma venereum",
+   "Strangulated femoral hernia",
+   "Tuberculous lymphadenitis",
+   "Cat scratch disease",
+   "Hidradenitis suppurativa"
+  ],
+  "hints": [
+   "One very tender, swollen node with red skin over it, and a high fever.",
+   "Rodents were dying in the area before people became ill."
+  ],
+  "why": "A swollen, erythematous mass in the femoral and inguinal region, representing a grossly enlarged lymph node.",
+  "assoc": [
+   "Yersinia pestis",
+   "Bubo",
+   "Flea bite",
+   "Gentamicin or doxycycline"
+  ],
+  "pearl": "Plague is not history: a few thousand cases are reported worldwide each year, mostly from the Democratic Republic of the Congo, Madagascar and Peru. Untreated bubonic plague kills more than half of those infected; treated early, most survive. Pneumonic plague spreads person to person and is the form that triggers a public health emergency."
+ },
+ {
+  "date": "2027-02-13",
+  "number": 112,
+  "difficulty": "Hard",
+  "title": "The rose gardener's thumb",
+  "context": "A 44-year-old nursery worker with a painless firm swelling of the thumb that appeared weeks after a thorn scratch, with small lumps now tracking up the forearm.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-13.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=3011",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of a thumb against a plain blue background, with a firm swelling around the last joint."
+  },
+  "answer": "Sporotrichosis",
+  "wrong": [
+   "Atypical mycobacterial infection",
+   "Gouty tophus",
+   "Tuberculous dactylitis",
+   "Cutaneous leishmaniasis",
+   "Giant cell tumour of tendon sheath"
+  ],
+  "hints": [
+   "A firm swelling at the site of a plant injury, with more lumps appearing in a line up the limb.",
+   "A fungus from soil, sphagnum moss and rose thorns."
+  ],
+  "why": "A firm, non-tender swelling over the distal interphalangeal joint of the thumb.",
+  "assoc": [
+   "Sporothrix schenckii",
+   "Lymphocutaneous spread",
+   "Rose thorns and sphagnum moss",
+   "Itraconazole"
+  ],
+  "pearl": "Sporotrichosis classically marches up the limb in a line of nodules following lymphatics, a pattern shared with atypical mycobacteria, nocardia and leishmaniasis. It is slow, painless and easily mistaken for something mechanical. Itraconazole for three to six months is the usual treatment; the old potassium iodide solution still works and is still used where cost matters."
+ },
+ {
+  "date": "2027-02-14",
+  "number": 113,
+  "difficulty": "Genius",
+  "title": "A sore on the tongue that would not settle",
+  "context": "A 58-year-old farm worker from rural Brazil with a painful ulcer on the side of the tongue, hoarseness and weight loss over several months.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-14.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=521",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "An open mouth, with an ulcerated, granular lesion on the side of the tongue."
+  },
+  "answer": "Paracoccidioidomycosis",
+  "wrong": [
+   "Squamous cell carcinoma of the tongue",
+   "Tuberculous ulcer",
+   "Syphilitic gumma",
+   "Histoplasmosis",
+   "Traumatic ulcer"
+  ],
+  "hints": [
+   "A chronic, painful ulcer with a granular base on the tongue, with weight loss.",
+   "A fungus of South American soil, often waking up years after the person left the farm."
+  ],
+  "why": "An ulcerated, granular lesion on the lateral edge of the tongue, with surrounding mucosal inflammation.",
+  "assoc": [
+   "Paracoccidioides brasiliensis",
+   "Mulberry-like ulcers",
+   "Rural Latin America",
+   "Long latency"
+  ],
+  "pearl": "Paracoccidioidomycosis is the commonest systemic mycosis in Latin America and has a striking sex ratio: men are affected far more often, because oestrogen blocks the fungus changing into its invasive yeast form. The oral ulcers have a granular, mulberry-like base, and the disease can surface decades after someone has left the endemic area."
+ },
+ {
+  "date": "2027-02-15",
+  "number": 114,
+  "difficulty": "Easy",
+  "title": "A hot, tender cord",
+  "context": "A 61-year-old woman with a painful, red, swollen ankle and lower leg after a long flight, the skin warm and tender to touch.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-15.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1345",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A lower leg and ankle, swollen and reddened, resting on a white sheet."
+  },
+  "answer": "Thrombophlebitis",
+  "wrong": [
+   "Cellulitis",
+   "Ruptured Baker's cyst",
+   "Acute gout",
+   "Erysipelas",
+   "Necrotising fasciitis"
+  ],
+  "hints": [
+   "A red, swollen, tender lower leg after a long period of sitting still.",
+   "The problem is in the vein, not the skin."
+  ],
+  "why": "Swelling and erythema around the ankle and lower leg, with the surrounding skin tense.",
+  "assoc": [
+   "Superficial vein thrombosis",
+   "Deep vein thrombosis",
+   "Ultrasound",
+   "Immobility and long travel"
+  ],
+  "pearl": "Superficial thrombophlebitis was long treated as trivial, but up to a quarter of people with it have a deep vein thrombosis at the same time, and a proportion go on to develop one, so current guidance is to scan rather than reassure. Length matters: a thrombosed segment of 5 cm or more, or one within 3 cm of the deep system, is usually anticoagulated."
+ },
+ {
+  "date": "2027-02-16",
+  "number": 115,
+  "difficulty": "Easy",
+  "title": "A red eye that does not hurt",
+  "context": "A 20-year-old with a painless bright red patch on the white of one eye, noticed by a friend, with normal vision and no discharge.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-16.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2862",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of one eye held open, the white of the eye covered by a sheet of bright red blood."
+  },
+  "answer": "Subconjunctival haemorrhage",
+  "wrong": [
+   "Acute anterior uveitis",
+   "Bacterial conjunctivitis",
+   "Episcleritis",
+   "Acute angle closure glaucoma",
+   "Scleritis"
+  ],
+  "hints": [
+   "A sharply bounded sheet of bright red on the white of the eye, with no pain and no change in vision.",
+   "It looks alarming and does nothing; it clears on its own over a fortnight."
+  ],
+  "why": "A flat, sharply demarcated area of bright red blood beneath the conjunctiva of one eye, with a clear cornea.",
+  "assoc": [
+   "Epstein-Barr virus",
+   "Valsalva, coughing and straining",
+   "Anticoagulants",
+   "Resolves in 10 to 14 days"
+  ],
+  "pearl": "A painless red eye with normal vision needs no treatment and clears in about two weeks, changing colour like a bruise. What deserves attention is the company it keeps: recurrent episodes, anticoagulation, a bleeding tendency, or trauma, where blood with no visible posterior limit can mean an orbital or skull base fracture."
+ },
+ {
+  "date": "2027-02-17",
+  "number": 116,
+  "difficulty": "Medium",
+  "title": "The tongue that turned",
+  "context": "A 66-year-old man whose tongue has turned dark and furry over a fortnight on antibiotics, with a bad taste but no pain.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-17.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1262",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A tongue protruding from an open mouth, its upper surface covered by a dark brown-black furry coating."
+  },
+  "answer": "Black hairy tongue",
+  "wrong": [
+   "Oral hairy leukoplakia",
+   "Oral melanoacanthoma",
+   "Pigmented fungiform papillae",
+   "Melanoma of the tongue",
+   "Acanthosis nigricans"
+  ],
+  "hints": [
+   "A dark, furred coating over the middle of the tongue, painless, with an odd taste.",
+   "It is overgrown papillae holding pigment, not a growth, and it brushes off."
+  ],
+  "why": "The dorsum of the tongue covered by a dark brown-black, elongated, furry coating.",
+  "assoc": [
+   "Elongated filiform papillae",
+   "Antibiotics and smoking",
+   "Poor oral hygiene",
+   "Resolves with brushing"
+  ],
+  "pearl": "Black hairy tongue is harmless and alarming in equal measure. The filiform papillae fail to shed, grow up to a centimetre long and trap pigment from tobacco, coffee, tea and bacteria. Brushing the tongue, stopping the trigger and time fix it. Bismuth-containing medicines turn the tongue black too, without the fur."
+ },
+ {
+  "date": "2027-02-18",
+  "number": 117,
+  "difficulty": "Medium",
+  "title": "Spots that do not blanch",
+  "context": "A 55-year-old man with rigors and a racing pulse three days after a boil was squeezed, now with small dark spots on the lip and fingers.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-18.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2861",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of the upper lip, with a small dark red spot on the skin just above the lip border."
+  },
+  "answer": "Bacteraemia",
+  "wrong": [
+   "Idiopathic thrombocytopenic purpura",
+   "Trauma to the lip",
+   "Hereditary haemorrhagic telangiectasia",
+   "Vasculitic rash of Henoch-Schonlein purpura",
+   "Scurvy"
+  ],
+  "hints": [
+   "Small dark spots that do not fade under pressure, in someone who is systemically unwell.",
+   "The primary source was a skin infection that has now spread through the blood."
+  ],
+  "why": "A petechial haemorrhage on the upper lip of a patient with a systemic staphylococcal infection.",
+  "assoc": [
+   "Staphylococcus aureus",
+   "Non-blanching petechiae",
+   "Infective endocarditis",
+   "Blood cultures before antibiotics"
+  ],
+  "pearl": "Petechiae in a febrile, unwell patient are a reason to act now rather than observe. Staphylococcus aureus bacteraemia carries a mortality of roughly 20 per cent, needs at least two weeks of intravenous antibiotics, and mandates a hunt for seeded infection, especially an echocardiogram for endocarditis. Squeezing boils on the face is how some of these start."
+ },
+ {
+  "date": "2027-02-19",
+  "number": 118,
+  "difficulty": "Hard",
+  "title": "Three days after something bit in the shed",
+  "context": "A 29-year-old who felt a sharp sting while moving boxes in a dark shed, with a painful arm lesion that has turned dusky and begun to blister.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-19.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=3160",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The back of a forearm with a dark necrotic area, surrounding redness and a raised blister."
+  },
+  "answer": "Loxoscelism",
+  "wrong": [
+   "Necrotising fasciitis",
+   "Pyoderma gangrenosum",
+   "Cutaneous anthrax",
+   "Ecthyma gangrenosum",
+   "Vasculitic ulcer"
+  ],
+  "hints": [
+   "A bite that became a dusky, sinking, blistering sore over a few days, more painful than it looks.",
+   "The spider hides in sheds and behind furniture, and does not hunt people."
+  ],
+  "why": "A dusky, necrotic lesion with surrounding erythema and blistering on the dorsum of the forearm, days after a bite.",
+  "assoc": [
+   "Loxosceles species",
+   "Recluse spiders",
+   "Sphingomyelinase D",
+   "Haemolysis in the systemic form"
+  ],
+  "pearl": "Recluse spider venom contains sphingomyelinase D, which destroys tissue locally; most bites still heal without surgery, and early excision makes outcomes worse. The systemic form, far more common with the South American species, causes haemolysis and kidney injury and is the part that kills. Australia has no recluse population of consequence, so a 'white-tail spider necrosis' diagnosis here has repeatedly failed to stand up."
+ },
+ {
+  "date": "2027-02-20",
+  "number": 119,
+  "difficulty": "Hard",
+  "title": "A newborn's arm",
+  "context": "A newborn whose right forearm is short and curved, with the hand turned sharply towards the thumb side.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-20.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2635",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A newborn's short, curved forearm and hand, the hand angled sharply to one side."
+  },
+  "answer": "Radial dysplasia",
+  "wrong": [
+   "Erb's palsy",
+   "Congenital amputation band",
+   "Arthrogryposis",
+   "Ulnar club hand",
+   "Fracture at birth"
+  ],
+  "hints": [
+   "The forearm is short and bowed and the hand deviates to one side, from birth.",
+   "A whole bone is missing or underdeveloped, and that finding sends you looking at the heart, kidneys and spine."
+  ],
+  "why": "A shortened, curved right forearm with the hand radially deviated, in a newborn.",
+  "assoc": [
+   "Radial club hand",
+   "VACTERL association",
+   "Fanconi anaemia",
+   "Holt-Oram syndrome"
+  ],
+  "pearl": "A missing or hypoplastic radius is rarely an isolated problem. It is a prompt to look for VACTERL association, Fanconi anaemia, which needs a chromosome breakage test before marrow failure appears, Holt-Oram syndrome with its heart defects, and thrombocytopenia with absent radius. The arm matters; what it points to matters more."
+ },
+ {
+  "date": "2027-02-21",
+  "number": 120,
+  "difficulty": "Genius",
+  "title": "A lump by the jaw that keeps discharging",
+  "context": "A 47-year-old man with a firm, indurated swelling in front of the ear and along the jaw, discharging small amounts of pus for months, following dental work.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-21.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2856",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The skin in front of an ear and over the jaw, with a raised scarred lesion and surrounding induration."
+  },
+  "answer": "Actinomycosis",
+  "wrong": [
+   "Tuberculous lymphadenitis",
+   "Infected sebaceous cyst",
+   "Parotid tumour",
+   "Osteomyelitis of the mandible",
+   "Squamous cell carcinoma"
+  ],
+  "hints": [
+   "A chronic, woody swelling along the jaw that discharges through the skin and keeps coming back after antibiotics.",
+   "The organism lives quietly in the mouth until dental work or an injury lets it in, and the pus contains gritty yellow granules."
+  ],
+  "why": "A chronic indurated cutaneous lesion anterior to the ear, with surrounding scarring and sinus formation.",
+  "assoc": [
+   "Actinomyces israelii",
+   "Sulphur granules",
+   "Cervicofacial disease",
+   "Months of penicillin"
+  ],
+  "pearl": "Actinomycosis is the great mimic of malignancy: a firm, spreading, woody mass that crosses tissue planes and sinuses onto the skin. The gritty yellow sulphur granules in the pus are clumps of organism, not sulphur. It responds to plain penicillin, but needs months of it, because short courses let it relapse."
+ },
+ {
+  "date": "2027-02-22",
+  "number": 121,
+  "difficulty": "Easy",
+  "title": "Counting at the newborn check",
+  "context": "A newborn examined on the postnatal ward, where the midwife notes an extra digit on each foot.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-22.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2633",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A newborn's two feet held by adult hands, each foot with an extra small digit on the outer edge."
+  },
+  "answer": "Polydactyly",
+  "wrong": [
+   "Syndactyly",
+   "Macrodactyly",
+   "Amniotic band sequence",
+   "Clinodactyly",
+   "Overriding toes"
+  ],
+  "hints": [
+   "There are more digits than there should be, and they are present from birth.",
+   "Usually an isolated finding and often familial, but worth a careful look for anything else unusual."
+  ],
+  "why": "A newborn's feet, each with an additional digit on the outer border.",
+  "assoc": [
+   "Postaxial polydactyly",
+   "Familial inheritance",
+   "Bardet-Biedl syndrome",
+   "Ellis-van Creveld syndrome"
+  ],
+  "pearl": "Polydactyly is one of the commonest congenital limb differences, occurring in roughly 1 in 500 to 1,000 births and much more often in children of African ancestry, where isolated postaxial polydactyly is usually simply familial. The old practice of tying off a digit with a thread leaves a painful nubbin and a neuroma; surgical removal gives a better result."
+ },
+ {
+  "date": "2027-02-23",
+  "number": 122,
+  "difficulty": "Easy",
+  "title": "Three days and gone",
+  "context": "A 3-year-old with a mild fever and a fine pink rash that started on the face and spread down over a day, with tender lumps behind the ears.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-23.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=712",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The upper back of a small child, covered in a fine, discrete pink rash."
+  },
+  "answer": "Rubella",
+  "wrong": [
+   "Measles",
+   "Roseola infantum",
+   "Scarlet fever",
+   "Slapped cheek disease",
+   "Drug eruption"
+  ],
+  "hints": [
+   "A fine pink rash spreading head to toe, with a child who is barely unwell.",
+   "The tender nodes behind the ears and at the back of the neck are the giveaway, and the real danger is to someone else entirely."
+  ],
+  "why": "A fine, discrete pink maculopapular rash over the back and trunk of a young child.",
+  "assoc": [
+   "Rubella virus",
+   "Postauricular lymphadenopathy",
+   "Congenital rubella syndrome",
+   "MMR vaccine"
+  ],
+  "pearl": "Rubella is a trivial illness in a child and a catastrophe in early pregnancy, where it causes deafness, cataracts and congenital heart disease in up to 90 per cent of first-trimester infections. Australia was verified as having eliminated endemic rubella in 2018; the cases now seen are imported, which is why checking rubella immunity before pregnancy still matters."
+ },
+ {
+  "date": "2027-02-24",
+  "number": 123,
+  "difficulty": "Medium",
+  "title": "A swollen cheek and a dry mouth",
+  "context": "A 79-year-old woman in hospital after surgery, with a tender, red swelling over the angle of the jaw and pus visible at the duct inside her cheek.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-24.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1265",
+   "author": "CDC (cropped)",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The cheek and jaw of an older woman in profile, with swelling and redness over the area in front of the ear."
+  },
+  "answer": "Acute bacterial parotitis",
+  "wrong": [
+   "Mumps",
+   "Parotid tumour",
+   "Dental abscess",
+   "Sjogren's syndrome",
+   "Masseter hypertrophy"
+  ],
+  "hints": [
+   "A hot, tender, one-sided swelling over the angle of the jaw in a dehydrated older patient.",
+   "Pressing the gland brings pus to the duct opening inside the cheek."
+  ],
+  "why": "Swelling and overlying erythema over the right parotid region, extending to the angle of the jaw.",
+  "assoc": [
+   "Staphylococcus aureus",
+   "Dehydration and reduced salivary flow",
+   "Stensen's duct",
+   "Anticholinergic medicines"
+  ],
+  "pearl": "Acute suppurative parotitis is a disease of dry mouths: postoperative patients, the dehydrated, the frail and anyone on anticholinergics. Unlike mumps it is usually one-sided, tender and hot, with pus expressible from Stensen's duct. Rehydration, sialogogues and gland massage are as much of the treatment as the antibiotics."
+ },
+ {
+  "date": "2027-02-25",
+  "number": 124,
+  "difficulty": "Medium",
+  "title": "Shoes that never fitted",
+  "context": "A 7-year-old brought to clinic because shoes never fit properly, with a deep central cleft in both feet present since birth.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-25.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2631",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "Two feet on a patterned floor, each with a deep cleft running up the centre of the foot."
+  },
+  "answer": "Ectrodactyly",
+  "wrong": [
+   "Amniotic band sequence",
+   "Syndactyly",
+   "Clubfoot",
+   "Macrodactyly",
+   "Charcot foot"
+  ],
+  "hints": [
+   "A deep V-shaped cleft running back into the foot, present from birth and usually on both sides.",
+   "Often inherited, and the hands frequently show the same pattern."
+  ],
+  "why": "Both feet with a deep central cleft extending proximally, and absent central rays.",
+  "assoc": [
+   "Split hand-foot malformation",
+   "EEC syndrome",
+   "Autosomal dominant inheritance",
+   "Associated hearing loss"
+  ],
+  "pearl": "Ectrodactyly, or split hand-foot malformation, affects roughly 1 in 90,000 births and is usually autosomal dominant with variable expression, so a parent may have a far milder version. It can come with the EEC syndrome of ectrodactyly, ectodermal dysplasia and cleft lip or palate, and hearing should be tested. Walking is often surprisingly good; shoe fitting is the practical problem."
+ },
+ {
+  "date": "2027-02-26",
+  "number": 125,
+  "difficulty": "Hard",
+  "title": "A nail that never recovered",
+  "context": "A 52-year-old chef with one thickened, ridged nail and a swollen, tender nail fold, after months of wet work.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-26.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2924",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A close view of a fingertip, the nail thickened, ridged and discoloured, with the nail fold swollen."
+  },
+  "answer": "Candidal nail infection",
+  "wrong": [
+   "Dermatophyte onychomycosis",
+   "Nail psoriasis",
+   "Lichen planus of the nail",
+   "Chronic trauma",
+   "Subungual melanoma"
+  ],
+  "hints": [
+   "One nail thickened and ridged, with the nail fold itself swollen and sore.",
+   "Constant wet work lets a yeast, not a dermatophyte, into the nail fold."
+  ],
+  "why": "A thickened, irregular, discoloured nail plate with transverse ridging and loss of the cuticle.",
+  "assoc": [
+   "Candida species",
+   "Chronic paronychia",
+   "Wet work",
+   "Nail clippings for culture"
+  ],
+  "pearl": "Dermatophytes usually invade the nail from the free edge; candida gets in at the nail fold, so the cuticle is lost and the fold is swollen and tender. It matters because terbinafine works poorly against candida while an azole works well, and nail clippings for microscopy and culture cost little and change the drug."
+ },
+ {
+  "date": "2027-02-27",
+  "number": 126,
+  "difficulty": "Hard",
+  "title": "A bone that got infected",
+  "context": "A 14-year-old with sickle cell disease, with fever and a painful, swollen area over the shin that has been discharging.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-27.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2840",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "The front of a lower leg with a raised, discharging lesion over the shin."
+  },
+  "answer": "Salmonella osteomyelitis",
+  "wrong": [
+   "Staphylococcal osteomyelitis",
+   "Vaso-occlusive crisis",
+   "Ewing sarcoma",
+   "Chronic venous ulcer",
+   "Pyoderma gangrenosum"
+  ],
+  "hints": [
+   "Bone infection in a child with sickle cell disease.",
+   "In sickle cell disease one particular organism causes bone infection far more often than it does in anyone else."
+  ],
+  "why": "A discharging lesion over the anterior shin of a patient with sickle cell disease and systemic salmonellosis.",
+  "assoc": [
+   "Sickle cell disease",
+   "Functional asplenia",
+   "Bone infarction",
+   "Blood and bone cultures"
+  ],
+  "pearl": "Staphylococcus aureus still causes most osteomyelitis overall, but in sickle cell disease salmonella is disproportionately common, probably because bowel infarction lets organisms in and infarcted bone gives them somewhere to settle. The hard part is that a vaso-occlusive crisis and osteomyelitis look almost identical, and the difference decides whether a child needs antibiotics or analgesia."
+ },
+ {
+  "date": "2027-02-28",
+  "number": 127,
+  "difficulty": "Genius",
+  "title": "The test they used to do",
+  "context": "Rare Disease Day: an archive image of a forearm 20 minutes after a small injection, in a sheep farmer investigated for cysts in the liver.",
+  "question": "What's the diagnosis?",
+  "img": {
+   "url": "img/2027-02-28.jpg",
+   "source": "CDC Public Health Image Library",
+   "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=347",
+   "author": "CDC",
+   "licence": "Public domain",
+   "licence_url": "",
+   "alt": "A forearm with several raised pale weals in a row on the skin of the inner surface."
+  },
+  "answer": "Hydatid disease",
+  "wrong": [
+   "Tuberculin skin test reaction",
+   "Allergic contact dermatitis",
+   "Urticaria",
+   "Insect bite reaction",
+   "Cutaneous larva migrans"
+  ],
+  "hints": [
+   "A raised weal where fluid from a cyst was injected into the skin, read after minutes.",
+   "The parasite cycles between dogs and sheep, and humans get in the way."
+  ],
+  "why": "A positive Casoni intradermal skin test: a raised weal on the forearm after injection of hydatid cyst fluid.",
+  "assoc": [
+   "Echinococcus granulosus",
+   "Sheep and dogs",
+   "Casoni test, now obsolete",
+   "Albendazole and PAIR"
+  ],
+  "pearl": "The Casoni test is a piece of history, abandoned because it was unreliable and risked anaphylaxis; serology and ultrasound replaced it. Hydatid disease itself has not gone: Australia still reports cases, mostly in sheep-farming areas and in wild dog and macropod cycles. Treatment is albendazole with surgery or the PAIR technique, and spilling cyst contents can cause anaphylaxis and seeding."
+ }
+]
