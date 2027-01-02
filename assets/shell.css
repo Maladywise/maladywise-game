@@ -824,6 +824,11 @@ html[data-theme="dark"] .sp-card .sp-t-v{background:#1E2E1C;color:#B9DDB2}
 @media print{
   .sp-phead{display:block;font-size:10pt;color:#444;margin:0 0 8pt;border-bottom:1px solid #ccc;padding-bottom:4pt}
   .sp-search,.sp-chips,.sp-bnote,.sp-tools,.sp-act,.sp-sugbox,.sp-more,.sp-results{display:none!important}
+  /* 2 Jan 2027 (owner): off the printed list. The page-level "checked <date>" is about the
+     list rather than the doctor, and Map and reviews is a link, which on paper is just
+     underlined text. Each carries its own separator inside its span, so hiding it leaves no
+     dangling middot behind. */
+  .sp-chk,.sp-map{display:none!important}
   .sp-card{break-inside:avoid;box-shadow:none!important;border:1px solid #bbb!important;margin-bottom:6pt}
   .sp-card[hidden]{display:none!important}
   body.sp-print1 .sp-card:not(.sp-one),body.sp-print1 .lede{display:none!important}
