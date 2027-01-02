@@ -143,9 +143,90 @@
     return { va: va, vasc: vasc, rate: AHA_RATE[vasc], advice: adv };
   }
 
+  // ---- Blood test decoder (2 Jan 2027) ------------------------------------------------
+  // Adult reference intervals, AACB/RCPA harmonised where a harmonised one exists (sodium,
+  // potassium, calcium); otherwise the usual Australian adult interval, which genuinely varies
+  // between laboratories - ALT upper limits run from 30 to 55 U/L across Australian labs. So the
+  // tool never tells anyone their result is normal. It says which side of the usual adult range
+  // a number sits on, says the lab's own range wins, and points at the explainer.
+  //
+  // "urgent" uses the RCPA/AACB recommended alert thresholds. These are deliberately one-way: the
+  // tool will tell someone to seek care today, and will never tell them they do not need to.
+  var BLOOD = [
+    { id: "ferritin", name: "Ferritin", unit: "\u00b5g/L", bySex: true,
+      low: { f: 30, m: 30 }, high: { f: 200, m: 300 },
+      lowPage: "/blood-tests/low-ferritin/", highPage: "/blood-tests/high-ferritin/",
+      note: "Ferritin rises with any inflammation, so a normal result does not always rule out low iron." },
+    { id: "potassium", name: "Potassium", unit: "mmol/L", low: 3.5, high: 5.2,
+      urgentLow: 2.8, urgentHigh: 6.2, highPage: "/blood-tests/high-potassium/",
+      note: "A squeezed or slow-to-reach-the-lab sample can raise potassium falsely. A repeat is common." },
+    { id: "sodium", name: "Sodium", unit: "mmol/L", low: 135, high: 145,
+      urgentLow: 120, urgentHigh: 155, lowPage: "/blood-tests/low-sodium/" },
+    { id: "calcium", name: "Calcium (albumin adjusted)", unit: "mmol/L", low: 2.10, high: 2.60,
+      urgentLow: 1.70, urgentHigh: 3.20, highPage: "/blood-tests/high-calcium/" },
+    { id: "tsh", name: "TSH", unit: "mIU/L", low: 0.4, high: 4.0,
+      highPage: "/blood-tests/high-tsh/",
+      note: "TSH moves the opposite way to thyroid hormone: a high TSH suggests an underactive thyroid." },
+    { id: "alt", name: "ALT", unit: "U/L", bySex: true, low: null, high: { f: 35, m: 40 },
+      highPage: "/blood-tests/high-alt/",
+      note: "Upper limits differ more between Australian laboratories for ALT than for almost any other test." },
+    { id: "bilirubin", name: "Bilirubin (total)", unit: "\u00b5mol/L", low: null, high: 20,
+      highPage: "/blood-tests/high-bilirubin/" },
+    { id: "crp", name: "CRP", unit: "mg/L", low: null, high: 5, highPage: "/blood-tests/high-crp/" },
+    { id: "esr", name: "ESR", unit: "mm/hr", low: null, high: 20,
+      highPage: "/blood-tests/high-esr/",
+      note: "The usual upper limit rises with age, so an ESR that is high for a 30-year-old can be ordinary at 80." },
+    { id: "platelets", name: "Platelets", unit: "\u00d710\u2079/L", low: 150, high: 400,
+      urgentLow: 20, urgentHigh: 1000,
+      lowPage: "/blood-tests/low-platelets/", highPage: "/blood-tests/high-platelets/" },
+    { id: "neutrophils", name: "Neutrophils", unit: "\u00d710\u2079/L", low: 2.0, high: 7.5,
+      urgentLow: 0.5, lowPage: "/blood-tests/low-neutrophils/",
+      note: "Low neutrophils with a fever is an emergency, whatever the number." },
+    { id: "b12", name: "Vitamin B12", unit: "pmol/L", low: 150, high: null,
+      lowPage: "/blood-tests/low-b12/" },
+    { id: "hba1c", name: "HbA1c", unit: "%", low: null, high: 5.7, bands: "hba1c",
+      highPage: "/blood-tests/hba1c/" },
+    { id: "egfr", name: "eGFR", unit: "mL/min/1.73m\u00b2", low: 60, high: null,
+      lowPage: "/blood-tests/low-egfr/",
+      note: "One low eGFR is not kidney disease. That needs results staying low for more than three months." },
+    { id: "chol", name: "Total cholesterol", unit: "mmol/L", low: null, high: 5.5,
+      highPage: "/blood-tests/high-cholesterol/",
+      note: "The target depends on your overall heart risk, not on the number alone." },
+    { id: "lpa", name: "Lipoprotein(a)", unit: "nmol/L", low: null, high: 125,
+      lowPage: null, highPage: "/blood-tests/lipoprotein-a/",
+      note: "Largely inherited and steady through life, so it is usually measured once." }
+  ];
+  function bloodTests() { return BLOOD.map(function (t) { return { id: t.id, name: t.name, unit: t.unit, bySex: !!t.bySex }; }); }
+  function limit(v, sex) { return (v && typeof v === "object") ? (sex === "m" ? v.m : v.f) : v; }
+  function bloodTest(o) {
+    var t = null, i;
+    for (i = 0; i < BLOOD.length; i++) if (BLOOD[i].id === o.test) t = BLOOD[i];
+    if (!t) return { error: "Pick a test." };
+    var v = parseFloat(o.value);
+    if (!isFinite(v) || v < 0) return { error: "Enter the number from your report." };
+    var sex = o.sex === "m" ? "m" : "f";
+    var lo = limit(t.low, sex), hi = limit(t.high, sex);
+    var r = { id: t.id, name: t.name, unit: t.unit, value: v, low: lo, high: hi,
+              note: t.note || "", urgent: false, band: "in", page: null };
+    if (t.urgentLow != null && v < t.urgentLow) r.urgent = true;
+    if (t.urgentHigh != null && v > t.urgentHigh) r.urgent = true;
+    if (lo != null && v < lo) { r.band = "low"; r.page = t.lowPage || null; }
+    else if (hi != null && v > hi) { r.band = "high"; r.page = t.highPage || null; }
+    // HbA1c is reported in bands rather than a reference interval, so it gets its own wording.
+    if (t.bands === "hba1c") {
+      r.band = v >= 6.5 ? "high" : v >= 5.7 ? "mid" : "in";
+      r.page = t.highPage;
+      r.hba1c = v >= 6.5 ? "In the range used to diagnose diabetes"
+              : v >= 5.7 ? "In the range often called prediabetes"
+              : "Below the prediabetes range";
+    }
+    return r;
+  }
+
   var api = { parseDate: parseDate, addDays: addDays, iso: iso, diffDays: diffDays, todayUTC: todayUTC,
     dueDate: dueDate, MILESTONES: MILESTONES, ovulation: ovulation, bmi: bmi, ftInToCm: ftInToCm, lbToKg: lbToKg, stLbToKg: stLbToKg,
-    egfr: egfr, egfr2021: egfr2021, egfr2009: egfr2009, gStage: gStage, UMOL_PER_MGDL: UMOL_PER_MGDL, chads: chads, AHA_RATE: AHA_RATE };
+    egfr: egfr, egfr2021: egfr2021, egfr2009: egfr2009, gStage: gStage, UMOL_PER_MGDL: UMOL_PER_MGDL, chads: chads, AHA_RATE: AHA_RATE,
+    BLOOD: BLOOD, bloodTests: bloodTests, bloodTest: bloodTest };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.MWCalc = api;
 })(this);

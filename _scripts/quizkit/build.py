@@ -16,8 +16,9 @@ from conds6 import CONDS6
 from conds7 import CONDS7
 from conds8 import CONDS8
 from conds9 import CONDS9
+from conds10 import CONDS10
 from tropical import TROPICAL
-CONDS = TROPICAL + CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6 + CONDS7 + CONDS8 + CONDS9
+CONDS = TROPICAL + CONDS + CONDS2 + CONDS3 + CONDS4 + CONDS5 + CONDS6 + CONDS7 + CONDS8 + CONDS9 + CONDS10
 from physio import PHYS
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 from headkit import fix_html  # shared <head> clean-up: self-hosted fonts, deferred scripts, honest JSON-LD

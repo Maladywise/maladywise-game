@@ -81,5 +81,30 @@ eq("all VASc 9", C.chads({ age: 80, sex: "f", chf: 1, htn: 1, dm: 1, stroke: 1, 
 eq("67M HTN VA 2", C.chads({ age: 67, sex: "m", htn: true }).va, 2);
 eq("55M CHF VA 1 consider", C.chads({ age: 55, sex: "m", chf: true }).advice, "consider");
 
+// ---- blood test decoder ----
+// Every test must route to a page that exists, the sex-specific limits must actually differ, and
+// the urgent flag must fire on the RCPA/AACB recommended alert thresholds and not before.
+var bt = function (t, v, x) { return C.bloodTest({ test: t, value: v, sex: x || "f" }); };
+eq("decoder test count", C.bloodTests().length, 16);
+eq("K 4.2 in range", bt("potassium", 4.2).band, "in");
+eq("K 6.9 high", bt("potassium", 6.9).band, "high");
+eq("K 6.9 urgent", bt("potassium", 6.9).urgent, true);
+eq("K 5.8 high but not urgent", bt("potassium", 5.8).urgent, false);
+eq("Na 118 urgent", bt("sodium", 118).urgent, true);
+eq("Na 130 low not urgent", bt("sodium", 130).urgent, false);
+eq("Ca 3.4 urgent", bt("calcium", 3.4).urgent, true);
+eq("neutrophils 0.3 urgent", bt("neutrophils", 0.3).urgent, true);
+eq("platelets 15 urgent", bt("platelets", 15).urgent, true);
+eq("ALT 38 female high", bt("alt", 38, "f").band, "high");
+eq("ALT 38 male in range", bt("alt", 38, "m").band, "in");
+eq("ferritin 250 female high", bt("ferritin", 250, "f").band, "high");
+eq("ferritin 250 male in range", bt("ferritin", 250, "m").band, "in");
+eq("HbA1c 5.2 below", bt("hba1c", 5.2).band, "in");
+eq("HbA1c 6.0 mid", bt("hba1c", 6.0).band, "mid");
+eq("HbA1c 6.5 high", bt("hba1c", 6.5).band, "high");
+eq("no test picked", !!bt("nope", 5).error, true);
+eq("empty value", !!C.bloodTest({ test: "crp", value: "" }).error, true);
+eq("negative value", !!bt("crp", -1).error, true);
+
 console.log((n - fails) + "/" + n + " checks passed");
 process.exit(fails ? 1 : 0);

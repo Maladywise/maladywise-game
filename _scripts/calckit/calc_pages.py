@@ -604,4 +604,127 @@ ACE = dict(
              ("Tools", "What health checks do I need?", "/tools/health-check/")],
 )
 
-CALCS = [DUE, WEEK, OVU, BMI, EGFR, CHA, ACE]
+# ---------------- Blood test decoder ----------------
+# 2 Jan 2027 (owner). /blood-tests/ is the biggest reference page on the site and had neither a
+# quiz nor a tool. This is the tool. It deliberately never says a result is normal: it says which
+# side of the usual adult range a number sits on, says the laboratory's own range wins, and sends
+# the reader to the explainer. The urgent flag is one-way - it will tell someone to seek care
+# today, never that they do not need to.
+BLOODDEC = dict(
+    path="/tools/blood-test-decoder/", crumb="Blood test decoder", kind="Lookup",
+    rev="Updated 2 January 2027",
+    title="Blood Test Decoder: What Your Result Means (Australia)",
+    h1="Blood test decoder",
+    desc="Enter a blood test result and see which side of the usual Australian adult range it sits on, what the test measures, and when a number needs same-day attention.",
+    about={"@type": "MedicalTest", "name": "Blood test"},
+    lede="Pick a test, type the number off your report, and see where it sits against the usual Australian adult range \u2014 plus a plain-English explainer for that test. It will not tell you a result is normal, because only your laboratory\u2019s own range and your own history can say that.",
+    callout="<b>This does not interpret your result.</b> Reference ranges differ between laboratories, and between people \u2014 age, pregnancy, medicines and illness all move them. The range printed on your own report is the one that counts, and your doctor reads the number alongside everything else. Nothing you enter leaves this device. Adults only.",
+    form='''<form class="form" id="cx-form" onsubmit="return false" autocomplete="off">
+<label>Test<select id="cx-t"><option value="">Choose a test</option></select></label>
+<label>Your result<input id="cx-v" type="number" inputmode="decimal" min="0" step="any" placeholder="the number on your report"><small id="cx-un">Units are shown once you pick a test</small></label>
+<label>Sex<select id="cx-x"><option value="f" selected>Female</option><option value="m">Male</option></select><small>Some ranges differ; for others this makes no difference</small></label>
+</form>''',
+    empty="Pick a test and enter your result.",
+    js='''(function () {
+  var C = MWCalc, $ = function (i) { return document.getElementById(i); };
+  var t = $("cx-t"), v = $("cx-v"), x = $("cx-x"), un = $("cx-un"), out = $("cx-out");
+  C.bloodTests().forEach(function (b) {
+    var o = document.createElement("option");
+    // Name only. With the unit appended the option truncates inside a phone-width select, and
+    // the unit is already under the result box and beside the range.
+    o.value = b.id; o.textContent = b.name;
+    t.appendChild(o);
+  });
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function range(r) {
+    if (r.low != null && r.high != null) return r.low + " to " + r.high + " " + r.unit;
+    if (r.high != null) return "under " + r.high + " " + r.unit;
+    if (r.low != null) return r.low + " " + r.unit + " or above";
+    return "";
+  }
+  function run() {
+    document.querySelectorAll("#cx-bands li").forEach(function (li) { li.classList.remove("on"); });
+    un.textContent = t.value ? "" : "Units are shown once you pick a test";
+    if (!t.value || v.value === "") { out.innerHTML = \'<p class="meta">Pick a test and enter your result.</p>\'; return; }
+    var r = C.bloodTest({ test: t.value, value: v.value, sex: x.value });
+    if (r.error) { out.innerHTML = \'<p class="warn">\' + esc(r.error) + "</p>"; return; }
+    // HbA1c is reported against diagnostic thresholds, not a reference interval, so calling 5.7
+    // a "usual adult range" would be wrong. It gets the band wording and no range line.
+    un.textContent = r.hba1c ? "Diabetes is diagnosed at 6.5% and over; 5.7 to 6.4% is often called prediabetes"
+                             : "Usual adult range: " + range(r);
+    var h = "";
+    if (r.urgent) {
+      h += \'<p class="warn"><b>This number is in the range laboratories are asked to phone through the same day.</b> \' +
+           "Contact your doctor today. If you feel unwell \u2014 or have chest pain, confusion, fainting, a fever, " +
+           "trouble breathing or a seizure \u2014 go to an emergency department or call 000. Do not wait for a callback.</p>";
+    }
+    h += \'<p class="cxbig">\' + esc(r.value) + " " + esc(r.unit) + "</p>";
+    var says = r.hba1c ? r.hba1c
+      : r.band === "high" ? "Above the usual adult range"
+      : r.band === "low" ? "Below the usual adult range"
+      : "Within the usual adult range";
+    h += "<p><b>" + says + "</b>" + (!r.hba1c && range(r) ? " \u00b7 usual adult range " + esc(range(r)) : "") + ".</p>";
+    h += \'<p class="meta">Your laboratory prints its own range next to your result, and that is the one that applies to you. \' +
+         "A number just outside a range is common and often means nothing; a number inside one does not rule anything out.</p>";
+    if (r.note) h += "<p>" + esc(r.note) + "</p>";
+    if (r.page) h += \'<p><a class="btn" href="\' + r.page + \'">Read about \' + esc(r.name.toLowerCase()) + " results \u203a</a></p>";
+    out.innerHTML = h;
+  }
+  [t, v, x].forEach(function (el) { el.addEventListener("input", run); el.addEventListener("change", run); });
+  run();
+})();''',
+    body='''<h2>What this is, and what it is not</h2>
+<ul>
+<li><b>It does not diagnose anything.</b> It tells you which side of a typical range a number falls on, and points you at an explainer for that test.</li>
+<li><b>It will never tell you a result is fine.</b> Ranges are built so that about 1 in 20 perfectly healthy people fall outside them, and plenty of illness sits inside them.</li>
+<li><b>Your own report wins.</b> Laboratories calibrate differently. Upper limits for ALT, for example, run anywhere from 30 to 55 U/L across Australian laboratories.</li>
+<li><b>Adults only.</b> Children\u2019s ranges are different for almost every test, and change with age.</li>
+</ul>
+<h2>Results that need attention today</h2>
+<p>A few numbers are urgent whatever else is going on, and laboratories are asked to phone them through. This tool flags them:</p>
+<ul class="bands">
+<li><b>Potassium</b>under 2.8 or over 6.2 mmol/L</li>
+<li><b>Sodium</b>under 120 or over 155 mmol/L</li>
+<li><b>Calcium</b>under 1.70 or over 3.20 mmol/L</li>
+<li><b>Neutrophils</b>under 0.5 \u00d710\u2079/L \u2014 and with a fever, that is an emergency at any level</li>
+<li><b>Platelets</b>under 20 or over 1000 \u00d710\u2079/L</li>
+</ul>
+<p>Seeing no flag here is not clearance. It only means the number is not on that short list.</p>
+<h2>Why a result can be outside the range and mean nothing</h2>
+<ul>
+<li>A reference range is usually the middle 95% of a healthy group, so 1 in 20 healthy people sit outside it by definition.</li>
+<li>Order enough tests and something will fall out of range by chance alone.</li>
+<li>Ferritin and CRP rise with any inflammation, so a chest infection last week can move them.</li>
+<li>A squeezed sample, or one that took too long to reach the laboratory, raises potassium falsely. A repeat is routine, not alarming.</li>
+<li>Pregnancy, age and several common medicines shift ranges on their own.</li>
+</ul>''',
+    faqs=[
+        ("What is a normal blood test result in Australia?",
+         "There is no single answer, which is why this tool will not give you one. Most Australian laboratories follow the AACB and RCPA harmonised reference intervals for tests like sodium, potassium and calcium, but many other tests are not harmonised and limits differ between laboratories. The range printed beside your own result is the one that applies to you."),
+        ("My result is slightly out of range. Should I worry?",
+         "Usually not by itself. A reference range covers the middle 95% of a healthy group, so around 1 in 20 healthy people fall outside it. What matters is how far out, whether it is changing over time, and how you feel. Your doctor reads it alongside the rest."),
+        ("Can a normal result rule out illness?",
+         "No. Plenty of conditions sit inside the reference range, especially early on. Ferritin is the clearest example: it rises with inflammation, so it can look normal while iron stores are low."),
+        ("Which blood results need same-day attention?",
+         "Very low or high potassium, sodium or calcium, very low neutrophils, and very low or very high platelets. These sit on the RCPA and AACB recommended alert list, and laboratories are asked to phone them through. Low neutrophils together with a fever needs emergency care at any level."),
+        ("Does this tool send my results anywhere?",
+         "No. Everything is worked out in your browser. Nothing you type is stored or sent."),
+    ],
+    sources=[
+        ("RCPA Manual: Harmonised reference intervals for chemical pathology",
+         "https://www.rcpa.edu.au/Manuals/RCPA-Manual/General-Information/IG/Table-6-Harmonised-reference-intervals-for-chem",
+         "Australasian harmonised adult reference intervals"),
+        ("Koerbin G et al. An update report on the harmonization of adult reference intervals in Australasia. Clin Chem Lab Med.",
+         "https://doi.org/10.1515/cclm-2017-0920",
+         "sodium 135-145, potassium 3.5-5.2, calcium 2.10-2.60 mmol/L; ALT upper limits vary 30-55 U/L between Australian laboratories"),
+        ("RCPA/AACB position statement: recommended alert thresholds",
+         "https://www.aacb.asn.au/",
+         "same-day alert thresholds for potassium, sodium and calcium"),
+    ],
+    related=[("Hub", "Blood tests explained", "/blood-tests/"),
+             ("Calculator", "eGFR calculator", "/tools/egfr-calculator/"),
+             ("Quiz", "Blood tests quiz", "/blood-tests-quiz/"),
+             ("Fact sheet", "Iron infusion", "/iron-infusion/")],
+)
+
+CALCS = [DUE, WEEK, OVU, BMI, EGFR, CHA, ACE, BLOODDEC]

@@ -118,6 +118,7 @@ TAGLINE = {
     "/uti-quiz/": "Burning questions.",
     "/vertigo-quiz/": "The room is spinning.",
     "/vitamin-d-quiz/": "Made by sunshine.",
+    "/blood-tests-quiz/": "The range is not a verdict.",
 }
 
 
