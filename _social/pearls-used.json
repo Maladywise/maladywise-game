@@ -195,6 +195,11 @@
    "date": "2027-01-02",
    "topic": "naloxone at birth contraindicated when mother is opioid-dependent: ventilate, don't reverse (ANMF) (draft 13153215)",
    "kind": "mcq"
+  },
+  {
+   "date": "2027-01-03",
+   "topic": "carbon monoxide poisoning: COHb tracks severity poorly, venous co-oximetry fine, pulse oximetry falsely normal (draft 13180316)",
+   "kind": "mcq"
   }
  ]
 }

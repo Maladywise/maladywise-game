@@ -3129,6 +3129,37 @@
     "dxtective"
    ],
    "note": "trends-google.json fetched fresh 2027-01-01T08:45Z via workflow dispatch. AU Health list empty (New Year's Day). Skipped: named people (Brooke Valentine, Busy Philipps), adenovirus (used 1 Jan), heart attack spike (used 28 Dec), cold-weather heating advice (used 31 Dec), US flu outbreak (flu theme 13 Dec, news nod 1 Jan), FDA record 61 novel approvals (no natural slot). Comorbix beach-kit blurb no longer names box jellyfish (Toxiquest 2 Jan answer)."
+  },
+  {
+   "date": "2027-01-03",
+   "main_theme": "The UK's smoke-free generation law: no tobacco sales to anyone born on or after 1 January 2009, in force from 1 January 2027 (Health trends: AU 'uk generational tobacco ban', US 'tobacco'/'tobacco ban' 5,000+, GB 'uk generational tobacco ban' via 'sainsburys'; GOV.UK 1 Jan 2027). Drinking straw patent (priority 4) and Tolkien's birthday (priority 5) stay nods: the monthly build's swallowing prompts (pharyngeal muscles, IDDSI) are kept.",
+   "source": "trend",
+   "terms_used": [
+    "generational tobacco ban (AU/US/GB): Triviosis Q3 (born on or after 1 Jan 2009; NZ repealed its law in 2024), theme 'Smoke-free generation, and the week's mix'",
+    "varenicline alpha4beta2 partial agonist: Triviosis Q4",
+    "pulmonary Langerhans cell histiocytosis (90-95% smokers, upper/mid zones, bases spared; Insights Imaging 2014): Triviosis Q5",
+    "smoking and ulcerative colitis vs Crohn's and microscopic colitis: Triviosis Q8",
+    "anabasine to detect tobacco use on NRT (Mayo Clinic Laboratories): Triviosis Q9",
+    "blood donation (US): Australia's UK-residence vCJD deferral (1980-1996) lifted July 2022 (Lifeblood): Triviosis Q10",
+    "Zebritis 'Name a cancer that tobacco smoking causes (IARC)' (IARC 100E via Cancer Australia; mucinous ovarian cancer unicorn) replaces the thin 6-answer 'stomach lining cells' prompt",
+    "Comorbix 'Levels can climb after quitting smoking' (CLOZAPINE OLANZAPINE THEOPHYLLINE CAFFEINE; Australian Prescriber, MHRA) replaces 'Anticholinergics that raise heat risk'",
+    "Gridectomy STOPPED clue: 'Quit, as a smoker might have'",
+    "9am MCQ: carbon monoxide poisoning, COHb and co-oximetry (Austin Health 2021, MSD Manual), scheduled in Typefully (draft 13180316)"
+   ],
+   "niche_terms": [
+    "pulmonary Langerhans cell histiocytosis",
+    "anabasine vs cotinine",
+    "CYP1A2 de-induction after quitting (clozapine +72%)",
+    "mucinous ovarian cancer and smoking (IARC)",
+    "vCJD blood donor deferral"
+   ],
+   "games": [
+    "triviosis",
+    "zebritis",
+    "comorbix",
+    "gridectomy"
+   ],
+   "note": "trends-google.json fetched fresh 2027-01-02T08:46Z via workflow dispatch. Skipped: named people (Brooke Valentine, Jamie Lee Curtis, Ken Jeong), neonatal withdrawal (used 2 Jan), adenovirus (used 1 Jan), heart attack and cold-weather advice (used late Dec), US flu outbreak (flu theme 13 Dec; Gridectomy ILL already clued 'off sick with the flu'). Dropped from Triviosis: Lyme tick timing, Queensland tick typhus (ticks themed 29 Dec), lirafugratinib, Boerhaave's Leiden, Hooke's cork, Jenner's cowpox."
   }
  ],
  "suggested_days": [

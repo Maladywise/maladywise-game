@@ -1542,59 +1542,186 @@
     ]
    },
    {
-    "q": "Name a cell type found in the lining of the stomach",
-    "note": "The gastric glands hold several specialised cells, each with its own secretion.",
+    "q": "Name a cancer that tobacco smoking causes (IARC)",
+    "note": "IARC Monograph 100E (2012) found sufficient evidence for these sites, as listed by Cancer Australia. Female breast cancer has only limited evidence, so it doesn't count here.",
     "a": [
      [
-      "Parietal cell",
+      "Lung",
       1,
       [
-       "oxyntic cell"
+       "lung cancer",
+       "bronchus",
+       "bronchial",
+       "nsclc",
+       "small cell lung cancer"
       ],
-      "Parietal cell"
+      "Cancers caused by tobacco smoking"
      ],
      [
-      "Chief cell",
+      "Bladder",
       3,
       [
-       "peptic cell",
-       "zymogenic cell"
+       "bladder cancer",
+       "urinary bladder",
+       "urothelial"
       ],
-      "Gastric chief cell"
+      "Cancers caused by tobacco smoking"
      ],
      [
-      "Mucous neck cell",
+      "Larynx",
+      3,
+      [
+       "laryngeal",
+       "voice box",
+       "throat cancer"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Mouth",
+      3,
+      [
+       "oral cavity",
+       "oral cancer",
+       "tongue",
+       "lip",
+       "gum"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Pharynx",
+      3,
+      [
+       "pharyngeal",
+       "oropharynx",
+       "nasopharynx",
+       "hypopharynx",
+       "oropharyngeal",
+       "nasopharyngeal",
+       "hypopharyngeal"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Oesophagus",
+      3,
+      [
+       "oesophageal",
+       "esophagus",
+       "esophageal",
+       "gullet"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Pancreas",
+      3,
+      [
+       "pancreatic"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Kidney",
       6,
       [
-       "mucous cell"
+       "renal",
+       "renal cell",
+       "kidney cancer",
+       "renal pelvis"
       ],
-      "Gastric glands"
+      "Cancers caused by tobacco smoking"
      ],
      [
-      "G cell",
+      "Stomach",
       6,
       [
-       "gastrin cell"
+       "gastric",
+       "stomach cancer"
       ],
-      "G cell"
+      "Cancers caused by tobacco smoking"
      ],
      [
-      "D cell",
+      "Liver",
+      6,
+      [
+       "hepatocellular",
+       "hcc",
+       "liver cancer"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Cervix",
+      6,
+      [
+       "cervical",
+       "cervical cancer",
+       "uterine cervix"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Bowel",
+      6,
+      [
+       "colorectal",
+       "colon",
+       "rectum",
+       "rectal",
+       "colorectum",
+       "large bowel"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Myeloid leukaemia",
       10,
       [
-       "delta cell",
-       "somatostatin cell"
+       "aml",
+       "acute myeloid leukaemia",
+       "myeloid leukemia",
+       "acute myeloid leukemia",
+       "leukaemia",
+       "leukemia",
+       "cml",
+       "chronic myeloid leukaemia"
       ],
-      "Delta cell"
+      "Cancers caused by tobacco smoking"
      ],
      [
-      "Enterochromaffin-like cell",
+      "Ureter",
+      10,
+      [
+       "ureteric",
+       "ureteral"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Nasal cavity and sinuses",
+      10,
+      [
+       "nasal cavity",
+       "paranasal sinuses",
+       "sinus",
+       "sinonasal",
+       "nose",
+       "nasal"
+      ],
+      "Cancers caused by tobacco smoking"
+     ],
+     [
+      "Mucinous ovarian cancer",
       20,
       [
-       "ecl cell",
-       "enterochromaffin like"
+       "ovary",
+       "ovarian",
+       "mucinous ovarian",
+       "ovarian cancer"
       ],
-      "Enterochromaffin-like cell"
+      "Cancers caused by tobacco smoking"
      ]
     ]
    },

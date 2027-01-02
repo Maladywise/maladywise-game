@@ -8323,7 +8323,7 @@
   "date": "2027-01-03",
   "number": 78,
   "difficulty": "Mixed",
-  "theme": "The week's mix",
+  "theme": "Smoke-free generation, and the week's mix",
   "questions": [
    {
     "q": "In women having a heart attack, what is the most common symptom?",
@@ -8346,34 +8346,34 @@
     "e": "In a 2023 study of 165 adults, a too-small cuff gave higher readings in 39% of people. Size the cuff to the arm, every time."
    },
    {
-    "q": "CDC says a tick carrying Lyme bacteria usually has to stay attached for how long before it passes them on?",
-    "a": "More than 24 hours",
+    "q": "The UK's smoke-free generation law, in force from 1 January 2027, bans selling tobacco to anyone born on or after?",
+    "a": "1 January 2009",
     "w": [
-     "About 10 minutes",
-     "About 2 hours",
-     "About a week"
+     "1 January 2007",
+     "1 January 2010",
+     "1 January 2012"
     ],
-    "e": "That's why a daily tick check works for Lyme. Some tick viruses, Powassan among them, can pass on far faster."
+    "e": "The cut-off never moves, so the legal age rises by a year every year. New Zealand passed a similar law in 2022 and repealed it in 2024, before it began. Vapes stay at 18 (GOV.UK, 1 Jan 2027)."
    },
    {
-    "q": "Queensland tick typhus, found along Australia's east coast, is treated first line with?",
-    "a": "Doxycycline",
+    "q": "How does varenicline help people stop smoking?",
+    "a": "α4β2 nicotinic partial agonist",
     "w": [
-     "Amoxicillin",
-     "Cefalexin",
-     "Flucloxacillin"
+     "α7 nicotinic full agonist",
+     "Nicotinic receptor antagonist",
+     "Dopamine reuptake inhibitor"
     ],
-    "e": "It's caused by Rickettsia australis. Look for a small black scab, an eschar, where the tick bit (AJGP 2018)."
+    "e": "It gives a little of nicotine's dopamine release to ease cravings, and it sits on the receptor so a cigarette feels flat. Blocking dopamine reuptake is bupropion's trick, not varenicline's."
    },
    {
-    "q": "Lirafugratinib, approved by the FDA in September 2026 for previously treated cholangiocarcinoma, targets which rearranged gene?",
-    "a": "FGFR2",
+    "q": "A 32-year-old smoker's CT shows nodules and odd-shaped cysts in the upper and middle zones, sparing the bases. Most likely?",
+    "a": "Langerhans cell histiocytosis",
     "w": [
-     "IDH1",
-     "HER2",
-     "KRAS"
+     "Lymphangioleiomyomatosis",
+     "Birt-Hogg-Dubé syndrome",
+     "Lymphocytic interstitial pneumonia"
     ],
-    "e": "FGFR2 rearrangements drive roughly 10 to 20% of these cancers. In its trial, tumours shrank substantially in 46% of people. IDH1 is a different target, with its own drug (ivosidenib)."
+    "e": "About 90 to 95% of people with pulmonary Langerhans cell histiocytosis smoke, and stopping is the first treatment. LAM cysts are round, thin-walled and spread evenly, bases included (Insights Imaging 2014)."
    },
    {
     "q": "Which procedure can both image a biliary blockage and relieve it on the spot with a stent?",
@@ -8396,34 +8396,34 @@
     "e": "Air under the skin of the neck. Only a minority have all three, so the suspicious doctor wins."
    },
    {
-    "q": "Boerhaave was famous for bringing students to the bedside at which Dutch university?",
-    "a": "Leiden",
+    "q": "Smoking raises the risk of Crohn's disease, but goes with a lower risk of which bowel condition?",
+    "a": "Ulcerative colitis",
     "w": [
-     "Utrecht",
-     "Amsterdam",
-     "Groningen"
+     "Microscopic colitis",
+     "Coeliac disease",
+     "Diverticular disease"
     ],
-    "e": "Students came from all over Europe, and modern clinical teaching owes him a lot. Letters addressed to him simply as ‘Boerhaave, Europe’ supposedly arrived."
+    "e": "Some people first develop ulcerative colitis within a few years of quitting. Microscopic colitis is the trap: smoking raises its risk. None of this is a reason to smoke."
    },
    {
-    "q": "Robert Hooke coined the word ‘cell’ in Micrographia (1665) after looking at?",
-    "a": "Cork",
+    "q": "A woman on nicotine patches says she has stopped smoking. Which urine marker would show she is still using tobacco?",
+    "a": "Anabasine",
     "w": [
-     "Blood",
-     "Pond water",
-     "Onion skin"
+     "Cotinine",
+     "Nornicotine",
+     "Hydroxycotinine"
     ],
-    "e": "The empty boxes reminded him of monks’ cells."
+    "e": "Anabasine is a tobacco alkaloid that patches, gum and lozenges don't contain. Cotinine (half-life about 15 hours) rises with any nicotine, patches included (Mayo Clinic Laboratories)."
    },
    {
-    "q": "Edward Jenner’s 1798 paper on vaccination described protection using material from?",
-    "a": "Cowpox",
+    "q": "Until July 2022, Australia turned away blood donors who had spent 6 months or more in the UK during which years?",
+    "a": "1980 to 1996",
     "w": [
-     "Smallpox scabs from monkeys",
-     "Horse serum",
-     "Chickenpox"
+     "1970 to 1986",
+     "1986 to 2000",
+     "1990 to 2005"
     ],
-    "e": "The word vaccine comes from the Latin vacca, cow."
+    "e": "The rule, in place since December 2000, guarded against variant CJD from 'mad cow' beef. The evidence showed the risk was tiny, so the TGA approved lifting it (Lifeblood)."
    }
   ]
  },

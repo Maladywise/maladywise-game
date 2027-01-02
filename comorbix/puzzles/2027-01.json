@@ -129,14 +129,14 @@
     "level": 2
    },
    {
-    "label": "Anticholinergics that raise heat risk",
+    "label": "Levels can climb after quitting smoking",
     "words": [
-     "AMITRIPTYLINE",
-     "OXYBUTYNIN",
-     "BENZTROPINE",
-     "HYOSCINE"
+     "CLOZAPINE",
+     "OLANZAPINE",
+     "THEOPHYLLINE",
+     "CAFFEINE"
     ],
-    "info": "They all block sweating, so the body loses its main way of shedding heat. Worth reviewing before a heatwave.",
+    "info": "Smoke's tar, not nicotine, speeds up the liver enzyme CYP1A2. Stop smoking and it slows within a week; clozapine levels rise by about 70% on average.",
     "level": 3
    },
    {
