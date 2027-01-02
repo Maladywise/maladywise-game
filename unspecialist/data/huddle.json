@@ -4213,5 +4213,455 @@
   "answer": 1,
   "why": "The National Guide, produced by the RACGP with NACCHO, covers preventive health assessment for Aboriginal and Torres Strait Islander people and sits alongside the Red Book rather than inside it.",
   "source": "https://www.racgp.org.au/the-racgp/faculties/atsi/guides/national-guide"
+ },
+ {
+  "id": "2701h01",
+  "room": "consult",
+  "cu": "Ethics and law",
+  "q": "A man with a valid advance care directive refuses CPR. His daughter demands it. What applies?",
+  "options": [
+   "The daughter decides now",
+   "The treating team votes",
+   "Call the ethics committee first",
+   "His directive must be followed"
+  ],
+  "answer": 3,
+  "why": "A valid advance care directive made by a person with capacity is his own decision. A family member can't overrule it, though they deserve an explanation and support.",
+  "source": "https://www.advancecareplanning.org.au/law-and-ethics/advance-care-planning-and-the-law"
+ },
+ {
+  "id": "2701h02",
+  "room": "consult",
+  "cu": "Ethics and law",
+  "q": "A capable adult refuses a blood transfusion for religious reasons. What do you do?",
+  "options": [
+   "Transfuse her if she gets worse",
+   "Respect it, offer alternatives",
+   "Ask her family to consent instead",
+   "Refuse to treat her"
+  ],
+  "answer": 1,
+  "why": "A competent adult can refuse treatment for any reason, including religious ones. Document her decision, check she understands the risks, and offer blood-sparing options.",
+  "source": "https://end-of-life.qut.edu.au/advance-directives/common-law-advance-directives"
+ },
+ {
+  "id": "2701h03",
+  "room": "desk",
+  "cu": "Ethics and law",
+  "q": "A grateful patient offers you a $500 voucher. What does the code of conduct say?",
+  "options": [
+   "Accept if you declare it for tax",
+   "Accept and share it with the staff",
+   "Accept, but bulk-bill her",
+   "Decline: more than token value"
+  ],
+  "answer": 3,
+  "why": "The Medical Board's code says not to accept gifts of more than token value, because they can affect, or look like they affect, your judgement. A box of biscuits is fine.",
+  "source": "https://www.medicalboard.gov.au/Codes-Guidelines-Policies/Code-of-conduct"
+ },
+ {
+  "id": "2701h04",
+  "room": "mind",
+  "cu": "LGBTIQ+ health",
+  "q": "Who answers the phones at QLife?",
+  "options": [
+   "Psychiatrists on call",
+   "Peer supporters and staff",
+   "Police liaison officers",
+   "An automated chatbot service"
+  ],
+  "answer": 1,
+  "why": "QLife is national LGBTIQ+ peer support by phone (1800 184 527) and webchat, open 3pm to 9pm every day. It isn't a crisis line: for immediate danger call 000 or Lifeline 13 11 14.",
+  "source": "https://qlife.org.au/get-help"
+ },
+ {
+  "id": "2701h05",
+  "room": "drugs",
+  "cu": "LGBTIQ+ health",
+  "q": "Which is true about on-demand (2-1-1) HIV PrEP?",
+  "options": [
+   "Cis men, not cis women",
+   "Best suited to cis women",
+   "Needs no HIV testing at all",
+   "Works after a single dose"
+  ],
+  "answer": 0,
+  "why": "On-demand PrEP is an option for cisgender men and for trans people assigned male at birth not taking oestradiol. It isn't recommended for cisgender women. HIV testing is still needed every 3 months.",
+  "source": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-guidelines-2025_FINAL.pdf"
+ },
+ {
+  "id": "2701h06",
+  "room": "desk",
+  "cu": "Admin and legal",
+  "q": "A NSW private practice. How long must an adult patient's record be kept?",
+  "options": [
+   "7 years after the last visit",
+   "2 years after the last visit",
+   "Until the patient turns 65",
+   "Forever, by law"
+  ],
+  "answer": 0,
+  "why": "In NSW, private providers keep adult records for 7 years from the last service. For someone under 18 when the information was collected, keep it until they turn 25. Other states differ.",
+  "source": "https://www.ipc.nsw.gov.au/node/2873"
+ },
+ {
+  "id": "2701h07",
+  "room": "desk",
+  "cu": "Admin and legal",
+  "q": "You receive a subpoena for a patient's records. Best first step?",
+  "options": [
+   "Ignore it unless police call you",
+   "Post the whole file straight away",
+   "Call your defence organisation",
+   "Ring the patient and refuse"
+  ],
+  "answer": 2,
+  "why": "A subpoena is a court order with a deadline. Get advice from your medical defence organisation about what to produce, whether to tell the patient, and how to raise any concerns with the court.",
+  "source": "https://www.medicalboard.gov.au/Codes-Guidelines-Policies/Code-of-conduct"
+ },
+ {
+  "id": "2701h08",
+  "room": "womens",
+  "cu": "Genetics",
+  "q": "In women with Lynch syndrome, which cancer is most common after bowel cancer?",
+  "options": [
+   "Cervical cancer",
+   "Endometrial cancer",
+   "Thyroid cancer",
+   "Triple-negative breast cancer"
+  ],
+  "answer": 1,
+  "why": "About 1 in 3 women with Lynch syndrome develop endometrial cancer before 70. Ovarian, urinary tract and stomach cancers are also linked.",
+  "source": "https://www.canceraustralia.gov.au/impacted-by-cancer/lynch-syndrome"
+ },
+ {
+  "id": "2701h09",
+  "room": "chronic",
+  "cu": "Genetics",
+  "q": "A man has familial hypercholesterolaemia. What share of his first-degree relatives will also have it?",
+  "options": [
+   "About 1 in 10",
+   "About 1 in 4",
+   "All of them",
+   "About half"
+  ],
+  "answer": 3,
+  "why": "FH is autosomal dominant, so half of first-degree relatives will carry it. That's why cascade testing of parents, siblings and children is part of the diagnosis.",
+  "source": "https://www1.racgp.org.au/ajgp/2019/september/familial-hypercholesterolaemia"
+ },
+ {
+  "id": "2701h10",
+  "room": "treatment",
+  "cu": "MSK and sports",
+  "q": "A 'sprained ankle' after a sprint. Calf squeeze gives no foot movement. Most likely?",
+  "options": [
+   "Lateral ligament tear",
+   "Achilles tendon rupture",
+   "Stress fracture of the fibula",
+   "Calf muscle cramp"
+  ],
+  "answer": 1,
+  "why": "No foot movement on calf squeeze is a sign of Achilles rupture. Up to 1 in 4 are missed at first, often called a sprain. Boot with the foot pointed down and refer within days.",
+  "source": "https://www1.racgp.org.au/getattachment/0b91eecc-e058-4f46-ac4d-a52be590c85c/The-Achilles-tendon.aspx"
+ },
+ {
+  "id": "2701h11",
+  "room": "kids",
+  "cu": "MSK and sports",
+  "q": "A 13-year-old has had knee pain and a limp for 3 weeks. His knee examines normally. Next?",
+  "options": [
+   "Knee MRI",
+   "Examine both hips",
+   "Physio for growing pains",
+   "Review in 6 weeks"
+  ],
+  "answer": 1,
+  "why": "Knee pain can be the only symptom of a slipped upper femoral epiphysis. Look for loss of internal rotation and a leg that turns out when the hip is flexed.",
+  "source": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Slipped_upper_femoral_epiphysis_SUFE_-_Emergency_Department/"
+ },
+ {
+  "id": "2701h12",
+  "room": "desk",
+  "cu": "Disability",
+  "q": "What is the age rule for applying to the NDIS?",
+  "options": [
+   "Under 65 on the day you apply",
+   "Under 18 at diagnosis",
+   "Any age, if disability is lifelong",
+   "Under 70 with a carer"
+  ],
+  "answer": 0,
+  "why": "You must be younger than 65 on the day you apply. People who join before 65 can stay on after. Older people needing support go through aged care.",
+  "source": "https://ndis.gov.au/participants/applying/eligibility-requirements/what-are-age-requirements"
+ },
+ {
+  "id": "2701h13",
+  "room": "resus",
+  "cu": "Disability",
+  "q": "A man with a high spinal cord injury has a pounding headache and BP 190/110. First step?",
+  "options": [
+   "Lie him flat and raise his legs",
+   "Give an IV fluid bolus",
+   "Recheck in 30 minutes",
+   "Sit him up, loosen clothing"
+  ],
+  "answer": 3,
+  "why": "This is autonomic dysreflexia. Sit him up, lower his legs, loosen tight clothing and straps, then look for the trigger, most often a full bladder or bowel. A rise of 20 mmHg or more over baseline needs action.",
+  "source": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0019/155143/ACI-Treatment-algorithm-for-autonomic-dysreflexia-for-people-with-spinal-cord-injuries.pdf"
+ },
+ {
+  "id": "2701h14",
+  "room": "consult",
+  "cu": "Digital health",
+  "q": "You want to use an AI scribe in a consult. What does the RACGP say?",
+  "options": [
+   "No consent needed if deleted",
+   "Get consent and check notes",
+   "Only for telehealth calls",
+   "The vendor owns the notes"
+  ],
+  "answer": 1,
+  "why": "Get the patient's consent before using an AI scribe, and check and correct its output before saving. You stay responsible for the accuracy of the record.",
+  "source": "https://www.racgp.org.au/running-a-practice/technology/business-technology/artificial-intelligence-ai-scribes-fact-sheet"
+ },
+ {
+  "id": "2701h15",
+  "room": "blind",
+  "cu": "Digital health",
+  "q": "A patient's chatbot printout says 'MS' for tingling feet. Best stance?",
+  "options": [
+   "Refuse to read the printout",
+   "Order the MRI it suggests",
+   "Tell her to stop using AI tools",
+   "Read it together, then examine"
+  ],
+  "answer": 3,
+  "why": "People bring online and AI answers because they're worried. Going through it together builds trust. Then do your own history and exam: in a vegan with symmetrical feet symptoms, check B12 first.",
+  "source": "https://www.healthdirect.gov.au/vitamin-b-deficiency"
+ },
+ {
+  "id": "2701h16",
+  "room": "womens",
+  "cu": "Obstetrics and pregnancy",
+  "q": "Rh D negative, no antibodies, fetal RHD not tested. When is routine anti-D given?",
+  "options": [
+   "At booking only",
+   "36 weeks only",
+   "After birth only",
+   "28 and 34 weeks"
+  ],
+  "answer": 3,
+  "why": "Routine antenatal prophylaxis is 625 IU at 28 and at 34 weeks, unless NIPT shows the baby is Rh D negative. Extra doses are needed after sensitising events.",
+  "source": "https://www.blood.gov.au/sites/default/files/documents/2024-07/Guideline%20summary.pdf"
+ },
+ {
+  "id": "2701h17",
+  "room": "womens",
+  "cu": "Obstetrics and pregnancy",
+  "q": "High risk of pre-eclampsia. What does the 2023 SOMANZ guideline advise?",
+  "options": [
+   "300 mg daily, from 28 weeks",
+   "150 mg nightly, before 16 weeks",
+   "100 mg daily, after 20 weeks",
+   "None at all in a first pregnancy"
+  ],
+  "answer": 1,
+  "why": "Start aspirin 150 mg a day, ideally at night, before 16 weeks, and stop between 34 weeks and birth. Universal aspirin for low-risk women isn't recommended.",
+  "source": "https://www.mja.com.au/journal/2024/220/11/summary-2023-society-obstetric-medicine-australia-and-new-zealand-somanz"
+ },
+ {
+  "id": "2701h18",
+  "room": "drugs",
+  "cu": "Palliative care",
+  "q": "A patient on 60 mg oral morphine a day can't swallow. Roughly what subcutaneous dose?",
+  "options": [
+   "60 mg a day, unchanged",
+   "120 mg a day, doubled",
+   "20 to 30 mg a day",
+   "5 mg a day"
+  ],
+  "answer": 2,
+  "why": "Oral to subcutaneous morphine is about 2:1 to 3:1, so 60 mg oral is about 20 to 30 mg subcut over 24 hours. Round down and review often.",
+  "source": "https://www.safercare.vic.gov.au/sites/default/files/2021-02/GUIDANCE_Opioid%20Conversion%20FINAL_0.pdf"
+ },
+ {
+  "id": "2701h19",
+  "room": "chronic",
+  "cu": "Palliative care",
+  "q": "A woman with advanced dementia is eating less. Her family asks about a feeding tube. Evidence?",
+  "options": [
+   "No benefit; hand feed",
+   "It extends life by months",
+   "It prevents aspiration",
+   "Needed within a week"
+  ],
+  "answer": 0,
+  "why": "The Australian and NZ Society of Palliative Medicine says not to use feeding tubes in advanced dementia. Careful hand feeding is better for comfort and doesn't shorten life.",
+  "source": "https://www.hqsc.govt.nz/assets/Resource-library/Choosing-Wisely/Publications-resources/CMC0003-Australian-and-New-Zealand-Society-of-Palliative-Medicine-1.pdf"
+ },
+ {
+  "id": "2701h20",
+  "room": "mind",
+  "cu": "Sleep",
+  "q": "Restless legs. What ferritin should iron treatment aim for?",
+  "options": [
+   "Above 15 µg/L",
+   "Above 30 µg/L",
+   "Above 500 µg/L",
+   "Above 75 µg/L"
+  ],
+  "answer": 3,
+  "why": "In restless legs, aim for ferritin above 75 µg/L and/or transferrin saturation above 20%. A 'normal' lab ferritin can still be too low for this.",
+  "source": "https://www1.racgp.org.au/getattachment/890649ee-8674-45f2-86eb-b1fcbd91ba3a/Restless-legs-syndrome.aspx"
+ },
+ {
+  "id": "2701h21",
+  "room": "outreach",
+  "cu": "Rural and remote",
+  "q": "Top End, wet season. A man with diabetes has pneumonia. Which germ must you cover?",
+  "options": [
+   "Legionella longbeachae",
+   "Burkholderia pseudomallei",
+   "Coxiella burnetii",
+   "Haemophilus influenzae type b"
+  ],
+  "answer": 1,
+  "why": "Melioidosis (Burkholderia pseudomallei) peaks in the NT wet season, October to April. Diabetes, kidney disease and heavy alcohol use raise the risk. Pneumonia is the usual first sign.",
+  "source": "https://nt.gov.au/wellbeing/health-conditions/melioidosis"
+ },
+ {
+  "id": "2701h22",
+  "room": "outreach",
+  "cu": "Rural and remote",
+  "q": "Remote clinic, brown snake bite. What first aid is correct?",
+  "options": [
+   "Wash it, then bandage it firmly",
+   "Tourniquet above the bite",
+   "Bandage and splint the limb",
+   "Walk to the car quickly"
+  ],
+  "answer": 2,
+  "why": "Pressure immobilisation: bandage from the toes up, splint the limb and keep the person lying still. Don't wash the bite, cut it or use a tourniquet.",
+  "source": "https://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/discover/first-aid/pressure-immobilisation-first-aid"
+ },
+ {
+  "id": "2701h23",
+  "room": "kids",
+  "cu": "Immunisation",
+  "q": "What temperature range must a vaccine fridge stay within?",
+  "options": [
+   "0 °C to +4 °C",
+   "+4 °C to +12 °C",
+   "+2 °C to +8 °C",
+   "-2 °C to +6 °C"
+  ],
+  "answer": 2,
+  "why": "Strive for Five: keep vaccines between +2 °C and +8 °C. Readings outside that range are a cold chain breach: isolate the vaccines and follow your state's protocol.",
+  "source": "https://www.health.gov.au/sites/default/files/2025-09/national-vaccine-storage-guidelines-strive-for-5-cold-chain-breach-protocol-poster.pdf"
+ },
+ {
+  "id": "2701h24",
+  "room": "kids",
+  "cu": "ENT",
+  "q": "A 3-year-old pushed a button battery up her nose an hour ago. Plan?",
+  "options": [
+   "Remove it now, or ED now",
+   "Nasal saline, review tomorrow",
+   "Wait for it to come out",
+   "X-ray it next week"
+  ],
+  "answer": 0,
+  "why": "A button battery in the nose needs removal straight away. It can burn through tissue and the septum. If you can't get it out, it's urgent ENT or ED.",
+  "source": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-nose"
+ },
+ {
+  "id": "2701h25",
+  "room": "blind",
+  "cu": "Neurology",
+  "q": "Facial weakness. Which finding points to stroke rather than Bell's palsy?",
+  "options": [
+   "Forehead moves normally",
+   "Loss of taste on one side",
+   "Pain behind the ear",
+   "Sensitive hearing"
+  ],
+  "answer": 0,
+  "why": "Bell's palsy usually affects the whole side, forehead included. If the forehead moves, think of a central cause such as stroke. Bell's gets steroids within 72 hours.",
+  "source": "https://www.racgp.org.au/afp/2016/november/a-general-practice-approach-to-bell-s-palsy"
+ },
+ {
+  "id": "2701h26",
+  "room": "chronic",
+  "cu": "Haematology",
+  "q": "MCV 64, Hb 118, ferritin normal. Most useful next test?",
+  "options": [
+   "Haemoglobin studies",
+   "Repeat the ferritin",
+   "Bone marrow biopsy",
+   "Start oral iron now"
+  ],
+  "answer": 0,
+  "why": "Small red cells with normal iron stores suggest thalassaemia trait. Haemoglobin studies (electrophoresis) confirm it, and partner testing matters if pregnancy is planned.",
+  "source": "https://www.rcpa.edu.au/Manuals/RCPA-Manual/Pathology-Tests"
+ },
+ {
+  "id": "2701h27",
+  "room": "blind",
+  "cu": "Haematology",
+  "q": "A 62-year-old man has iron deficiency anaemia. No obvious bleeding. Next?",
+  "options": [
+   "Oral iron and recheck",
+   "Iron infusion only",
+   "Check his diet and reassure",
+   "Gastroscopy and colonoscopy"
+  ],
+  "answer": 3,
+  "why": "Iron deficiency in a man or a postmenopausal woman is gastrointestinal blood loss until proven otherwise. Replace the iron and refer for both scopes.",
+  "source": "https://www.gesa.org.au"
+ },
+ {
+  "id": "2701h28",
+  "room": "outreach",
+  "cu": "Travel medicine",
+  "q": "How long is a yellow fever vaccination certificate valid in Australia?",
+  "options": [
+   "1 year",
+   "10 years",
+   "Until the next trip",
+   "For life"
+  ],
+  "answer": 3,
+  "why": "Since 16 June 2016 the certificate is valid for life. It becomes valid 10 days after vaccination. Some travellers still need a booster, for example pregnant women or people with HIV at their first dose.",
+  "source": "https://immunisationhandbook.health.gov.au/node/164"
+ },
+ {
+  "id": "2701h29",
+  "room": "resus",
+  "cu": "Eye",
+  "q": "Oven cleaner splashed into a worker's eye. First priority?",
+  "options": [
+   "Check visual acuity first",
+   "Start antibiotic drops",
+   "Irrigate with lots of water",
+   "Patch the eye closed until seen"
+  ],
+  "answer": 2,
+  "why": "Alkali burns keep damaging the eye. Irrigate straight away with lots of water or saline, for at least 20 to 30 minutes, then check pH and refer urgently.",
+  "source": "https://www.healthdirect.gov.au"
+ },
+ {
+  "id": "2701h30",
+  "room": "womens",
+  "cu": "Nutrition and obesity",
+  "q": "What iodine supplement does the NHMRC advise in pregnancy?",
+  "options": [
+   "150 µg each day",
+   "50 µg each day",
+   "500 µg each day",
+   "None if she eats bread"
+  ],
+  "answer": 0,
+  "why": "The NHMRC advises 150 µg of iodine a day when pregnant, breastfeeding or planning pregnancy. Women with thyroid conditions should check with their doctor first.",
+  "source": "https://nhmrc.gov.au/about-us/publications/iodine-supplementation-pregnant-and-breastfeeding-women"
  }
 ]

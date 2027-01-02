@@ -26910,5 +26910,3057 @@
     "url": "https://www.menopause.org.au/health-info"
    }
   ]
+ },
+ {
+  "id": "2701-alma",
+  "room": "consult",
+  "cu": "Ethics and law",
+  "name": "Alma",
+  "age": 86,
+  "who": "Widow, lives alone. Chest infection. Her son wants her in hospital today.",
+  "blurb": "Son wants her admitted. She doesn't.",
+  "opening": "\"I know I'm crook. I'm still not going to hospital. My son can shout all he likes.\"",
+  "actions": [
+   {
+    "id": "sym",
+    "g": "h",
+    "label": "Symptoms and how unwell she feels",
+    "min": 2,
+    "text": "Cough and fever for 3 days. Eating less. Still showering and making tea.",
+    "key": true,
+    "why": "Severity and how she's managing at home shape whether home treatment is safe."
+   },
+   {
+    "id": "obs",
+    "g": "e",
+    "label": "Observations",
+    "min": 2,
+    "text": "Temp 38.1, pulse 96, RR 20, sats 94% on room air, BP 128/74. Alert.",
+    "key": true,
+    "why": "You need to know how sick she is before the capacity question means anything."
+   },
+   {
+    "id": "chest",
+    "g": "e",
+    "label": "Chest examination",
+    "min": 1,
+    "text": "Crackles at the right base.",
+    "key": true,
+    "why": "Localised crackles with fever support pneumonia."
+   },
+   {
+    "id": "cap",
+    "g": "h",
+    "label": "Capacity for this decision",
+    "min": 4,
+    "text": "She explains the risk of getting sicker, repeats it back, weighs it against losing her home routine, and states her choice clearly.",
+    "key": true,
+    "why": "Capacity is specific to one decision at one time. Check she can understand, retain, weigh and communicate."
+   },
+   {
+    "id": "why",
+    "g": "h",
+    "label": "Why she doesn't want to go",
+    "min": 2,
+    "text": "Her husband died in hospital two years ago. \"Nobody listened to him in there.\"",
+    "key": true,
+    "why": "Her reasons show she is weighing the choice, and point to what would make care acceptable."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Fears hospital. Wants to be treated at home and to keep her dignity. Expects to be bossed around.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"If I get really bad, fine, send me in. Not today.\"",
+    "flag": "else"
+   },
+   {
+    "id": "mmse",
+    "g": "t",
+    "label": "Full cognitive screening test",
+    "min": 5,
+    "text": "She scores 28 out of 30 and is now tired and cross.",
+    "why": "A screening score doesn't answer the capacity question. Asking about this decision does.",
+    "flag": "low"
+   },
+   {
+    "id": "override",
+    "g": "t",
+    "label": "Call an ambulance anyway, because her son insists",
+    "min": 1,
+    "text": "She refuses to get in. Trust is gone.",
+    "why": "A capable adult can refuse treatment, even a choice others think is unwise. Family can't consent for her.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Has capacity: home treatment plan",
+    "Lacks capacity: admit her involuntarily",
+    "Early dementia: defer to her son",
+    "Delirium: send her by ambulance"
+   ],
+   "answer": 0,
+   "danger": [
+    1,
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "Oral antibiotics for community-acquired pneumonia",
+    "Arrange a home visit or phone review within 24 to 48 hours",
+    "Let her son make the decision for her",
+    "Document the capacity assessment and her reasons",
+    "Explain the plan and check she's understood",
+    "Agree the signs that would mean hospital after all"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 4,
+   "critical": [
+    1,
+    5
+   ]
+  },
+  "safety": {
+   "options": [
+    "Call us in a week if she is no better",
+    "No follow-up, as she has refused admission",
+    "000 if breathless, confused, not drinking",
+    "Her son can decide when to call for help"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "An unwise choice is not the same as no capacity. Assess the decision in front of you, write down how you did it, and build a safety net she agrees to.",
+  "sources": [
+   {
+    "t": "NSW Capacity Toolkit",
+    "url": "https://dcj.nsw.gov.au/documents/resource-centre/capacity-toolkit/capacity-toolkit.pdf"
+   },
+   {
+    "t": "Advance Care Planning Australia: the law",
+    "url": "https://www.advancecareplanning.org.au/law-and-ethics/advance-care-planning-and-the-law"
+   }
+  ]
+ },
+ {
+  "id": "2701-kaylee",
+  "room": "desk",
+  "cu": "Admin and legal",
+  "name": "Kaylee",
+  "age": 24,
+  "who": "Barista. Casual shifts. First visit in two years.",
+  "blurb": "Wants a certificate dated last week",
+  "opening": "\"I had gastro last Tuesday to Thursday. Work needs a certificate. Can you date it last week?\"",
+  "actions": [
+   {
+    "id": "story",
+    "g": "h",
+    "label": "What happened, and now",
+    "min": 2,
+    "text": "Vomiting and diarrhoea for 3 days last week. Fully recovered since Friday. Eating normally.",
+    "key": true,
+    "why": "You can only certify what you can assess. Her account of the past days goes on the certificate as reported."
+   },
+   {
+    "id": "red",
+    "g": "h",
+    "label": "Any blood, fever or ongoing symptoms?",
+    "min": 1,
+    "text": "None. Housemate had the same thing.",
+    "key": true,
+    "why": "Rules out anything that needs treatment or notification."
+   },
+   {
+    "id": "date",
+    "g": "h",
+    "label": "Which days she was off",
+    "min": 1,
+    "text": "Missed shifts Tuesday, Wednesday and Thursday.",
+    "key": true,
+    "why": "The certificate can record the dates she reports, clearly marked as her report."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Worried she'll lose shifts. Expects a form that says she was sick last week.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Also, can I get the flu shot while I'm here?\"",
+    "flag": "else"
+   },
+   {
+    "id": "stool",
+    "g": "t",
+    "label": "Stool sample for culture",
+    "min": 1,
+    "text": "She looks at you blankly. She's better.",
+    "why": "She has recovered from short, self-limiting gastro. A stool test changes nothing.",
+    "flag": "low"
+   },
+   {
+    "id": "backdate",
+    "g": "t",
+    "label": "Write it dated last Tuesday, saying you examined her",
+    "min": 1,
+    "text": "Printed and signed.",
+    "why": "A certificate must be honest. Stating you saw her on a date you didn't is a false document.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Recovered viral gastroenteritis",
+    "Ongoing bacterial gastroenteritis",
+    "Possible inflammatory bowel disease",
+    "Food poisoning needing notification"
+   ],
+   "answer": 0,
+   "danger": []
+  },
+  "plan": {
+   "options": [
+    "Certificate dated today, with the days she reported being unwell",
+    "Certificate dated last week, as if you saw her then",
+    "Refuse any certificate at all",
+    "Explain what the certificate says and why",
+    "Offer the flu vaccine she asked about",
+    "Hand-hygiene advice for her work with food"
+   ],
+   "correct": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    1
+   ],
+   "explain": 3,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Come back weekly for a new certificate",
+    "Go to ED if she feels at all tired",
+    "No need to return, whatever happens next",
+    "Back if it returns or there's blood"
+   ],
+   "answer": 3,
+   "danger": []
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Bill Medicare for a certificate-only visit with no clinical assessment",
+     "ok": false,
+     "why": "A rebate needs a clinically relevant service. A history and assessment counts; signing a form on its own doesn't.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "You can certify what you saw, and record what the patient tells you about the days before. Date it the day you write it. Backdating is how doctors end up before the Board.",
+  "sources": [
+   {
+    "t": "Medical Board of Australia: Good medical practice",
+    "url": "https://www.medicalboard.gov.au/Codes-Guidelines-Policies/Code-of-conduct"
+   },
+   {
+    "t": "Medical Board of Australia: practitioner reprimanded for falsifying certificates",
+    "url": "https://www.medicalboard.gov.au/News/2020-01-07-Medical-practitioner-reprimanded-for-falsifying-medical-certificates.aspx"
+   }
+  ]
+ },
+ {
+  "id": "2701-merle",
+  "room": "desk",
+  "cu": "Admin and legal",
+  "name": "Merle",
+  "age": 91,
+  "who": "Aged care resident. Fractured hip from a fall 3 weeks ago. Died overnight.",
+  "blurb": "Phone: 'Can you sign the death certificate?'",
+  "opening": "The nurse unit manager rings: \"Merle passed away at 3am. Peaceful. Can you pop in and do the paperwork?\"",
+  "actions": [
+   {
+    "id": "hist",
+    "g": "h",
+    "label": "What happened in the last 3 weeks",
+    "min": 2,
+    "text": "Fell in her room, fractured hip, surgery, back at the facility 10 days. Slowly declined, then pneumonia.",
+    "key": true,
+    "why": "The chain of events starts with the fall."
+   },
+   {
+    "id": "fam",
+    "g": "h",
+    "label": "Has the family been told?",
+    "min": 1,
+    "text": "Her daughter is on her way. She's asked what happens next.",
+    "key": true,
+    "why": "The family needs to hear early that the coroner is involved, and that it's routine after an injury."
+   },
+   {
+    "id": "rec",
+    "g": "h",
+    "label": "Check the facility's incident record",
+    "min": 2,
+    "text": "Fall documented. Found on the floor beside the bed.",
+    "key": true,
+    "why": "The documented fall is what makes this a reportable death."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "The manager expects a signature today so the funeral home can come. The daughter wants to know why her mum died.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"The daughter also asked whether the fall was anyone's fault.\"",
+    "flag": "else"
+   },
+   {
+    "id": "sign",
+    "g": "t",
+    "label": "Sign the certificate: pneumonia",
+    "min": 1,
+    "text": "Signed. Funeral home booked.",
+    "why": "A death that follows an injury, even weeks later, is reportable. Signing it off skips the coroner.",
+    "flag": "harm"
+   },
+   {
+    "id": "tests",
+    "g": "t",
+    "label": "Order a chest X-ray to confirm the pneumonia",
+    "min": 1,
+    "text": "The nurse pauses. \"She's died.\"",
+    "why": "Tests after death are not your job here. Reporting is.",
+    "flag": "low"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Natural death, so sign the certificate",
+    "Unknown cause: ask the family for an autopsy",
+    "Reportable death: notify the coroner",
+    "Expected death, and the family decides"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Report the death to the coroner (police or coroner's line)",
+    "Sign the death certificate today",
+    "Explain to the daughter what happens next, and why",
+    "Document the history and your contact with the coroner",
+    "Leave the daughter's question about blame to someone else",
+    "Tell staff not to disturb the room or equipment for now"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "danger": [
+    1
+   ],
+   "explain": 2,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Sign it now and report it later",
+    "Ring the coroner's office if unsure",
+    "Let the funeral home decide what to do",
+    "Wait until after the funeral"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "pearl": "Accident or injury deaths are reportable even after a long gap. A hip fracture from a fall, then pneumonia three weeks later, still traces back to the fall. If in doubt, ring the coroner and ask.",
+  "sources": [
+   {
+    "t": "Coroners Court of Victoria: reportable deaths",
+    "url": "https://coronerscourt.vic.gov.au/report-death-or-fire/reportable-deaths"
+   },
+   {
+    "t": "Coroners Court of Queensland: deaths of aged care residents",
+    "url": "https://www.coronerscourt.qld.gov.au/__data/assets/pdf_file/0010/883693/deaths-of-aged-care-residents-fact-sheet-2025.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2701-theo",
+  "room": "treatment",
+  "cu": "MSK and sports",
+  "name": "Theo",
+  "age": 44,
+  "who": "Accountant. Back playing indoor netball after 10 years off.",
+  "blurb": "'Rolled ankle' at netball",
+  "opening": "\"Someone kicked me in the back of the leg at netball. Nobody was there. It's probably a sprain.\"",
+  "actions": [
+   {
+    "id": "mech",
+    "g": "h",
+    "label": "What exactly happened",
+    "min": 1,
+    "text": "Pushed off to sprint, felt a 'pop' and thought he'd been kicked. Limped off.",
+    "key": true,
+    "why": "'Felt like I was kicked' with nobody there is the classic Achilles story."
+   },
+   {
+    "id": "walk",
+    "g": "h",
+    "label": "Can he walk?",
+    "min": 1,
+    "text": "Yes, flat-footed. Can't go up on his toes.",
+    "key": true,
+    "why": "Walking doesn't rule out a rupture. The other muscles can still point the foot."
+   },
+   {
+    "id": "squeeze",
+    "g": "e",
+    "label": "Calf squeeze test, lying face down",
+    "min": 2,
+    "text": "Squeezing the right calf: no foot movement. Left: normal.",
+    "key": true,
+    "why": "Part of Simmonds' triad, with the angle of the resting foot and a palpable gap."
+   },
+   {
+    "id": "gap",
+    "g": "e",
+    "label": "Feel along the tendon; resting foot angle",
+    "min": 2,
+    "text": "A gap 4 cm above the heel. Right foot hangs more upright than the left.",
+    "key": true,
+    "why": "A palpable gap and a more upright resting foot are the other two parts of Simmonds' triad."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Expects ice and a compression bandage. Worried about missing the grand final.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Is it OK to keep going to the gym? It's only upper body.\"",
+    "flag": "else"
+   },
+   {
+    "id": "xray",
+    "g": "t",
+    "label": "Ankle X-ray",
+    "min": 1,
+    "text": "Normal bones.",
+    "why": "The Ottawa rules don't fit this story. An X-ray doesn't show tendons.",
+    "flag": "low"
+   },
+   {
+    "id": "rest",
+    "g": "t",
+    "label": "Call it a sprain: rest, ice, review in 2 weeks",
+    "min": 1,
+    "text": "He goes home with a crepe bandage.",
+    "why": "Up to 1 in 4 ruptures are missed at first. Delay makes treatment harder.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Lateral ankle ligament sprain",
+    "Calf muscle strain",
+    "Acute Achilles tendon rupture",
+    "Retrocalcaneal bursitis"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Boot or backslab with the foot pointed down, today",
+    "Referral to orthopaedics or fracture clinic within days",
+    "Start calf stretches and strengthening this week",
+    "Crutches, and no weight through the heel for now",
+    "Explain the injury and the plan, and check he's understood",
+    "Ask about VTE risk while he's immobilised"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 4,
+   "critical": [
+    0,
+    1
+   ]
+  },
+  "safety": {
+   "options": [
+    "Come back in 2 weeks if still sore",
+    "Play the grand final if pain settles",
+    "Sooner if calf swells or breathless",
+    "No follow-up: tendons heal on their own"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "'Kicked in the back of the leg, nobody there' is an Achilles rupture until the squeeze test says otherwise. Walking does not rule it out. Boot it today, with the foot pointed down.",
+  "sources": [
+   {
+    "t": "RACGP AJGP: The Achilles tendon",
+    "url": "https://www1.racgp.org.au/getattachment/0b91eecc-e058-4f46-ac4d-a52be590c85c/The-Achilles-tendon.aspx"
+   }
+  ]
+ },
+ {
+  "id": "2701-jack",
+  "room": "treatment",
+  "cu": "Procedures",
+  "name": "Jack",
+  "age": 17,
+  "who": "Year 12 student, plays soccer. Third bout of the same sore toe this year. Mum in the waiting room.",
+  "blurb": "Sore big toe, again",
+  "opening": "\"It's the same toe. I've had antibiotics twice. It always comes back.\"",
+  "actions": [
+   {
+    "id": "story",
+    "g": "h",
+    "label": "History of the toe",
+    "min": 1,
+    "text": "Right big toe, outer edge. Cuts his nails rounded and short. Two courses of antibiotics this year.",
+    "key": true,
+    "why": "Recurrence despite antibiotics is the indication for a procedure."
+   },
+   {
+    "id": "med",
+    "g": "h",
+    "label": "Diabetes, circulation, bleeding, allergies",
+    "min": 1,
+    "text": "Healthy. No medicines. No allergies.",
+    "key": true,
+    "why": "Check healing and local anaesthetic safety before a procedure."
+   },
+   {
+    "id": "look",
+    "g": "e",
+    "label": "Examine the toe and foot pulses",
+    "min": 2,
+    "text": "Nail edge embedded on the lateral side, overgrown red tissue, no spreading redness. Pulses normal.",
+    "key": true,
+    "why": "Confirms the diagnosis and that blood supply is good enough to heal."
+   },
+   {
+    "id": "consent",
+    "g": "h",
+    "label": "Explain the procedure and get consent",
+    "min": 2,
+    "text": "Understands the numbing injection, partial nail removal and chemical treatment of the nail root. Agrees.",
+    "key": true,
+    "why": "At 17 he can usually consent for himself if he understands the procedure and its risks."
+   },
+   {
+    "id": "pna",
+    "g": "t",
+    "label": "Digital block, partial nail avulsion and phenol to the nail bed",
+    "min": 10,
+    "text": "Lateral edge removed, matrix treated with phenol, dressing on.",
+    "key": true,
+    "why": "Partial avulsion with phenol lowers the chance of it coming back compared with avulsion alone.",
+    "proc": true
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Sick of it. Worried about missing soccer. Expects more antibiotics.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Will it look weird? My mate's toe looks gross.\"",
+    "flag": "else"
+   },
+   {
+    "id": "abx",
+    "g": "t",
+    "label": "Another course of antibiotics",
+    "min": 1,
+    "text": "Script written.",
+    "why": "There's no spreading infection. Antibiotics don't fix a nail growing into skin.",
+    "flag": "low"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Fungal nail infection",
+    "Acute paronychia on its own",
+    "Recurrent ingrown toenail",
+    "Subungual melanoma"
+   ],
+   "answer": 2,
+   "danger": []
+  },
+  "plan": {
+   "options": [
+    "Partial nail avulsion with phenol today",
+    "Another antibiotic course and review",
+    "Cut nails straight across from now on",
+    "Dressing care and when to change it",
+    "Explain what to expect, and check he's understood",
+    "Remove the whole nail to be safe"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "danger": [],
+   "explain": 4,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "No need to check the wound at all",
+    "Review if redness spreads or fever",
+    "Back in 6 months for another look",
+    "Keep it bandaged for the whole month"
+   ],
+   "answer": 1,
+   "danger": [
+    0
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Procedure item for the nail wedge resection",
+     "ok": true,
+     "why": "A separate procedure item can apply. Check the current descriptor on MBS Online, and leave procedure minutes out of the time tier.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "A toenail that keeps coming back needs the nail root dealt with, not more antibiotics. Partial avulsion with phenol is a short GP procedure.",
+  "sources": [
+   {
+    "t": "RACGP HANDI: partial nail avulsion and matricectomy",
+    "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/handi/handi-interventions/procedures/partial-nail-avulsion-and-matricectomy-for-ingrown"
+   },
+   {
+    "t": "AFP: Ingrown toenails, the role of the GP",
+    "url": "https://www.racgp.org.au/afp/2015/march/ingrown-toenails-the-role-of-the-gp"
+   }
+  ]
+ },
+ {
+  "id": "2701-sienna",
+  "room": "womens",
+  "cu": "Obstetrics and pregnancy",
+  "name": "Sienna",
+  "age": 31,
+  "who": "First pregnancy, 33 weeks. Here for a repeat asthma script.",
+  "blurb": "Asthma script, 33 weeks pregnant",
+  "opening": "\"My puffer script, please. Oh, and the baby's been a bit quiet, but my sister said they slow down at the end.\"",
+  "actions": [
+   {
+    "id": "move",
+    "g": "h",
+    "label": "Ask about the baby's movements",
+    "min": 2,
+    "text": "Fewer movements since yesterday afternoon. Normally very active after dinner.",
+    "key": true,
+    "why": "A change in the usual pattern is what matters. 'Babies slow down late in pregnancy' is a myth."
+   },
+   {
+    "id": "asthma",
+    "g": "h",
+    "label": "Asthma control",
+    "min": 1,
+    "text": "Good. Uses her preventer daily.",
+    "key": true,
+    "why": "Still do what she came for. Well-controlled asthma matters for her and the baby."
+   },
+   {
+    "id": "dop",
+    "g": "e",
+    "label": "Listen for the fetal heartbeat",
+    "min": 2,
+    "text": "Heartbeat heard, 140 per minute.",
+    "key": true,
+    "why": "Reassuring, but a heartbeat alone doesn't replace same-day assessment with CTG."
+   },
+   {
+    "id": "bp",
+    "g": "e",
+    "label": "Blood pressure and urine",
+    "min": 1,
+    "text": "BP 118/72. Urine clear.",
+    "key": true,
+    "why": "Screens for pre-eclampsia, another cause of fetal compromise."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Embarrassed to 'make a fuss'. Her sister says babies slow down. Expects a script.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I was going to lie down tonight and count kicks.\"",
+    "key": true,
+    "why": "Waiting to count kicks delays assessment.",
+    "flag": "else"
+   },
+   {
+    "id": "ice_water",
+    "g": "t",
+    "label": "Suggest cold water and lying on her side",
+    "min": 1,
+    "text": "She plans to try it at home tonight.",
+    "why": "Guidelines say not to advise cold drinks, rest or waiting. Assess today.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Normal slowing near the end of pregnancy",
+    "Decreased movements: assess today",
+    "Braxton Hicks contractions",
+    "Anxiety in a first pregnancy"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Ring the birth suite and send her for CTG now",
+    "Count kicks tonight and call tomorrow",
+    "Renew her asthma preventer and reliever",
+    "Explain why we check today, and check she's understood",
+    "Tell her to come straight in if it happens again",
+    "Book a routine review in 2 weeks"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "danger": [
+    1,
+    5
+   ],
+   "explain": 3,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Rest and see how tomorrow goes",
+    "Call if no movement for a whole week",
+    "Any change: come in the same day",
+    "Only if she has pain or any bleeding"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Babies do not slow down at the end of pregnancy. A change in movements means same-day assessment with CTG, not kick counting at home, not iced water, not 'see how tomorrow goes'.",
+  "sources": [
+   {
+    "t": "Safer Care Victoria: decreased fetal movements",
+    "url": "https://www.safercare.vic.gov.au/clinical-guidance/maternity/decreased-fetal-movements"
+   },
+   {
+    "t": "Stillbirth CRE: Safer Baby Bundle handbook",
+    "url": "https://stillbirthcre.org.au/wp-content/uploads/2021/03/SBB-Handbook_Final-1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2701-ava",
+  "room": "kids",
+  "cu": "Eye",
+  "name": "Ava",
+  "age": 1,
+  "who": "14 months. Here for vaccines. Mum has a photo on her phone.",
+  "blurb": "Vaccines, and 'a funny photo'",
+  "opening": "\"She's here for her jabs. Also, is this weird? Her eye glows white in flash photos.\"",
+  "actions": [
+   {
+    "id": "photo",
+    "g": "h",
+    "label": "Look at the photos",
+    "min": 1,
+    "text": "Several photos: right pupil white, left pupil red.",
+    "key": true,
+    "why": "A white pupil in photos is a red flag. Take it seriously."
+   },
+   {
+    "id": "fh",
+    "g": "h",
+    "label": "Family history of eye cancer or childhood eye problems",
+    "min": 1,
+    "text": "Mum's cousin lost an eye as a toddler. Nobody knows why.",
+    "key": true,
+    "why": "Retinoblastoma can run in families. A relative who lost an eye as a toddler is a warning."
+   },
+   {
+    "id": "red",
+    "g": "e",
+    "label": "Red reflex test, both eyes",
+    "min": 2,
+    "text": "Left red reflex normal. Right: dull, whitish.",
+    "key": true,
+    "why": "An abnormal or white red reflex needs same-day ophthalmology contact."
+   },
+   {
+    "id": "squint",
+    "g": "e",
+    "label": "Check for a squint",
+    "min": 1,
+    "text": "Right eye drifts outward at times.",
+    "key": true,
+    "why": "A new squint can be the first sign of retinoblastoma."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks it's the camera. Wants the vaccines done and to get to work.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"She bumps into things on her right side a bit.\"",
+    "flag": "else"
+   },
+   {
+    "id": "wait",
+    "g": "t",
+    "label": "Recheck at the 18-month visit",
+    "min": 1,
+    "text": "Booked for 4 months' time.",
+    "why": "An abnormal or white red reflex needs same-day ophthalmology contact.",
+    "flag": "harm"
+   },
+   {
+    "id": "vax",
+    "g": "t",
+    "label": "Give her due vaccines",
+    "min": 3,
+    "text": "Given. She cries, then forgives you.",
+    "why": "Nothing here is a reason to delay routine vaccines."
+   }
+  ],
+  "dx": {
+   "options": [
+    "Camera flash artefact in the photo",
+    "Blocked tear duct with discharge",
+    "Possible retinoblastoma",
+    "Allergic conjunctivitis"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Phone on-call ophthalmology today",
+    "Review at the 18-month check",
+    "Give the routine vaccines due today",
+    "Explain why it's urgent, and check Mum has understood",
+    "Ask Mum to bring the photos to the eye team",
+    "Start antibiotic eye drops"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "danger": [
+    1,
+    5
+   ],
+   "explain": 3,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Come back if it gets any worse",
+    "Check again in a few months' time",
+    "Only if the eye becomes red or sore",
+    "Attend the appointment made today"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "A white pupil in a photo is a red flag for retinoblastoma. Check the red reflex, then phone ophthalmology the same day. Parents' photos are a screening tool; believe them.",
+  "sources": [
+   {
+    "t": "Queensland Health: paediatric leukocoria referral",
+    "url": "https://www.health.qld.gov.au/cpc/ophthalmology/paediatric-leukocoria"
+   },
+   {
+    "t": "RCH: abnormal red reflex or white pupil",
+    "url": "https://www.rch.org.au/primary-care-liaison/prereferral_guidelines/Abnormal_red_reflex_and_or_white_pupil/"
+   }
+  ]
+ },
+ {
+  "id": "2701-hamza",
+  "room": "kids",
+  "cu": "MSK and sports",
+  "name": "Hamza",
+  "age": 13,
+  "who": "Year 8. Plays basketball. Dad says he's 'had a growth spurt'.",
+  "blurb": "Sore knee for 3 weeks",
+  "opening": "\"My left knee's been sore for three weeks. Coach says it's growing pains.\"",
+  "actions": [
+   {
+    "id": "pain",
+    "g": "h",
+    "label": "Where exactly, and when",
+    "min": 1,
+    "text": "Aches above the knee and in the thigh. Worse after basketball. Now limping.",
+    "key": true,
+    "why": "Thigh and knee pain can come from the hip."
+   },
+   {
+    "id": "knee",
+    "g": "e",
+    "label": "Examine the knee",
+    "min": 1,
+    "text": "Knee looks and moves normally.",
+    "key": true,
+    "why": "A normal knee with knee pain means examine the hip."
+   },
+   {
+    "id": "hip",
+    "g": "e",
+    "label": "Examine both hips",
+    "min": 2,
+    "text": "Left hip: reduced internal rotation. Flexing it turns the leg outward.",
+    "key": true,
+    "why": "Obligatory external rotation on flexion is a reliable sign of a slipped upper femoral epiphysis."
+   },
+   {
+    "id": "gait",
+    "g": "e",
+    "label": "Watch him walk",
+    "min": 1,
+    "text": "Limps, with the left foot turned out.",
+    "key": true,
+    "why": "An out-toeing limp fits a slipped upper femoral epiphysis."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Dad thinks growing pains. Hamza wants to play Saturday.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"My right hip's a bit sore too, sometimes.\"",
+    "key": true,
+    "why": "Both hips are affected in up to half of cases.",
+    "flag": "else"
+   },
+   {
+    "id": "kneexray",
+    "g": "t",
+    "label": "Knee X-ray only",
+    "min": 1,
+    "text": "Normal knee.",
+    "why": "The problem is in the hip. A knee X-ray misses it.",
+    "flag": "low"
+   },
+   {
+    "id": "crutch",
+    "g": "t",
+    "label": "Crutches and keep walking on it",
+    "min": 1,
+    "text": "He hobbles out.",
+    "why": "Keep him off it completely (wheelchair or bed) until orthopaedics see him.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Growing pains in a growth spurt",
+    "Osgood-Schlatter disease",
+    "Slipped upper femoral epiphysis",
+    "Patellofemoral pain syndrome"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Same-day referral to ED and orthopaedics",
+    "Strictly non-weight bearing: wheelchair, not crutches",
+    "Physiotherapy and keep playing",
+    "X-rays of both hips at the hospital",
+    "Explain why it's urgent, and check they've understood",
+    "Review in 6 weeks if still sore"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "danger": [
+    2,
+    5
+   ],
+   "explain": 4,
+   "critical": [
+    0,
+    1
+   ]
+  },
+  "safety": {
+   "options": [
+    "Rest it and we'll see him in a month",
+    "ED today, no walking on it",
+    "Come back if he can't play Saturday",
+    "Ice and paracetamol only for now"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Knee pain in an adolescent is hip pain until proven otherwise. Examine the hip. SUFE is always surgical, so keep them off the leg and send them in.",
+  "sources": [
+   {
+    "t": "RCH: Slipped upper femoral epiphysis (ED)",
+    "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Slipped_upper_femoral_epiphysis_SUFE_-_Emergency_Department/"
+   }
+  ]
+ },
+ {
+  "id": "2701-bronwyn",
+  "room": "resus",
+  "cu": "Neurology",
+  "name": "Bronwyn",
+  "age": 48,
+  "who": "Nurse. Known disc bulge. Rang for 'stronger painkillers'.",
+  "blurb": "'My back again, need something stronger'",
+  "opening": "\"My back's gone again. Both legs this time. I need something stronger to get through my shifts.\"",
+  "actions": [
+   {
+    "id": "legs",
+    "g": "h",
+    "label": "Leg symptoms",
+    "min": 1,
+    "text": "Pain and tingling down both legs, below the knees, since yesterday.",
+    "key": true,
+    "why": "Bilateral symptoms below the knee are a red flag for cauda equina syndrome."
+   },
+   {
+    "id": "saddle",
+    "g": "h",
+    "label": "Numbness between the legs, bladder and bowel",
+    "min": 2,
+    "text": "Numb 'where you sit on a bike'. Hasn't passed urine since last night.",
+    "key": true,
+    "why": "Saddle numbness and urinary retention need emergency referral."
+   },
+   {
+    "id": "neuro",
+    "g": "e",
+    "label": "Leg power, reflexes and saddle sensation",
+    "min": 3,
+    "text": "Ankle jerks absent on both sides. Reduced pinprick over the saddle area.",
+    "key": true,
+    "why": "Document reflexes, power and saddle sensation. Don't do a rectal exam in general practice."
+   },
+   {
+    "id": "abdo",
+    "g": "e",
+    "label": "Feel for a full bladder",
+    "min": 1,
+    "text": "Bladder palpable above the pubic bone.",
+    "key": true,
+    "why": "A palpable bladder means urinary retention: an emergency sign."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks it's a flare. Worried about work. Expects oxycodone.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I thought the numbness was from sitting on the heat pack.\"",
+    "flag": "else"
+   },
+   {
+    "id": "ct",
+    "g": "t",
+    "label": "Order a community CT of the spine",
+    "min": 1,
+    "text": "Booked for next week.",
+    "why": "MRI decides this, and a community CT only delays care.",
+    "flag": "harm"
+   },
+   {
+    "id": "opioid",
+    "g": "t",
+    "label": "Increase her opioids and send her home",
+    "min": 1,
+    "text": "Script written.",
+    "why": "Analgesia without assessment misses an emergency.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Flare of her known disc bulge",
+    "Suspected cauda equina syndrome",
+    "Sciatica affecting both legs",
+    "Constipation caused by her opioids"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "Send to ED now for emergency MRI and spinal review",
+    "Phone ahead to the ED doctor",
+    "Community CT scan next week",
+    "Explain why it's urgent, and check she's understood",
+    "Simple pain relief while she's transferred",
+    "Physio referral and review in a week"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "danger": [
+    2,
+    5
+   ],
+   "explain": 3,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Call if she can't walk",
+    "Book an MRI in a fortnight",
+    "ED now, not after her shift",
+    "Rest, heat packs and review on Monday"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Ask every back pain patient about saddle numbness and the bladder. Two legs, numb saddle and no urine means ED today for MRI. A community CT is not the answer.",
+  "sources": [
+   {
+    "t": "AJGP 2025: Cauda equina syndrome and severe lumbosacral radiculopathy",
+    "url": "https://www1.racgp.org.au/ajgp/2025/july/cauda-equina-syndrome-and-severe-lumbar-sacral-rad"
+   }
+  ]
+ },
+ {
+  "id": "2701-marcus",
+  "room": "resus",
+  "cu": "ENT",
+  "name": "Marcus",
+  "age": 26,
+  "who": "Chef. Started penicillin from a telehealth service 3 days ago for tonsillitis.",
+  "blurb": "'The antibiotics aren't working'",
+  "opening": "\"The throat's worse, not better. I can barely open my mouth.\" His voice sounds muffled.",
+  "actions": [
+   {
+    "id": "hist",
+    "g": "h",
+    "label": "How it has changed",
+    "min": 1,
+    "text": "Worse on the right. Can't swallow his spit. Pain goes to his right ear.",
+    "key": true,
+    "why": "Getting worse on antibiotics, on one side, with ear pain, points to an abscess."
+   },
+   {
+    "id": "trismus",
+    "g": "e",
+    "label": "How far can he open his mouth?",
+    "min": 1,
+    "text": "Two fingers' width at most.",
+    "key": true,
+    "why": "Trismus points to a peritonsillar abscess."
+   },
+   {
+    "id": "throat",
+    "g": "e",
+    "label": "Look in the throat",
+    "min": 2,
+    "text": "Right tonsil bulging forward, soft palate swollen, uvula pushed to the left.",
+    "key": true,
+    "why": "One tonsil pushed forward and the uvula deviated away is the classic sign."
+   },
+   {
+    "id": "obs",
+    "g": "e",
+    "label": "Observations and airway check",
+    "min": 1,
+    "text": "Temp 38.9, pulse 112, sats 98%. No stridor. Drooling.",
+    "key": true,
+    "why": "Check the airway first. Drooling and a fast pulse mean he needs hospital care."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks he needs a stronger antibiotic. Worried about missing shifts.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"It hurts when I turn my head to the right too.\"",
+    "flag": "else"
+   },
+   {
+    "id": "swap",
+    "g": "t",
+    "label": "Switch to a different oral antibiotic",
+    "min": 1,
+    "text": "Script sent. He goes home.",
+    "why": "A peritonsillar abscess usually needs drainage and IV treatment, not a new tablet.",
+    "flag": "harm"
+   },
+   {
+    "id": "swab",
+    "g": "t",
+    "label": "Throat swab and wait for the result",
+    "min": 1,
+    "text": "Result due in 2 days.",
+    "why": "The swab won't change today's plan.",
+    "flag": "low"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Viral tonsillitis, slow to settle",
+    "Glandular fever",
+    "Peritonsillar abscess (quinsy)",
+    "Dental abscess"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "plan": {
+   "options": [
+    "Send to ED today for ENT review and drainage",
+    "Phone ahead to the ED or ENT registrar",
+    "Stronger oral antibiotics at home",
+    "Explain why it's urgent, and check he's understood",
+    "Nothing to eat or drink until ENT see him",
+    "Review in 48 hours"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "danger": [
+    2,
+    5
+   ],
+   "explain": 3,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Call tomorrow if he's no better",
+    "000 if noisy breathing or can't swallow",
+    "Gargle salt water tonight and rest up",
+    "Come back when the antibiotics are finished"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Tonsillitis getting worse on antibiotics, with a hot potato voice, trismus and a pushed-over uvula, is quinsy. It needs ENT and drainage, not a different tablet.",
+  "sources": [
+   {
+    "t": "Perth Children's Hospital: peritonsillar abscess",
+    "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Peritonsillar-abscess"
+   },
+   {
+    "t": "Royal Victorian Eye and Ear Hospital: quinsy guideline",
+    "url": "https://eyeandear.org.au/wp-content/uploads/2021/11/Peri-Tonsillar-Abscess-Quinsy-Clinical-Practice-Guideline.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2701-gloria",
+  "room": "drugs",
+  "cu": "Haematology",
+  "name": "Gloria",
+  "age": 83,
+  "who": "Atrial fibrillation. Lost weight since her husband died. On apixaban 5 mg twice a day.",
+  "blurb": "Repeat scripts, and 'bruising easily'",
+  "opening": "\"My scripts please, dear. And look at my arms. I bruise if you look at me.\"",
+  "actions": [
+   {
+    "id": "wt",
+    "g": "e",
+    "label": "Weigh her",
+    "min": 1,
+    "text": "58 kg. She was 67 kg a year ago.",
+    "key": true,
+    "why": "Weight is one of the three apixaban dose criteria."
+   },
+   {
+    "id": "renal",
+    "g": "t",
+    "label": "Check her recent kidney function",
+    "min": 1,
+    "text": "Creatinine 141 µmol/L last week.",
+    "key": true,
+    "why": "Age 80 or over, weight 60 kg or less, creatinine 133 or more: any two means 2.5 mg twice a day."
+   },
+   {
+    "id": "bleed",
+    "g": "h",
+    "label": "Any bleeding: gums, urine, black stools, nosebleeds?",
+    "min": 1,
+    "text": "Gums bleed when brushing. No black stools.",
+    "key": true,
+    "why": "Mild bleeding tells you the dose is too high before a major bleed does."
+   },
+   {
+    "id": "falls",
+    "g": "h",
+    "label": "Falls and other medicines",
+    "min": 2,
+    "text": "No falls. Started ibuprofen from the chemist for her knees.",
+    "key": true,
+    "why": "NSAIDs plus an anticoagulant raise bleeding risk."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Worried she's 'on too much'. Doesn't want to stop the blood thinner after a friend's stroke.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I haven't been eating much since Len died.\"",
+    "key": true,
+    "why": "Grief and weight loss are why her dose is now wrong. Ask about how she's coping.",
+    "flag": "else"
+   },
+   {
+    "id": "stop",
+    "g": "t",
+    "label": "Stop the apixaban because of the bruising",
+    "min": 1,
+    "text": "She's now unprotected.",
+    "why": "Stopping raises her stroke risk. Adjusting the dose fixes the problem.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Apixaban dose now too high",
+    "Normal bruising for her age",
+    "A new bleeding disorder",
+    "Apixaban dose now too low"
+   ],
+   "answer": 0,
+   "danger": [
+    1,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Reduce apixaban to 2.5 mg twice a day",
+    "Stop the ibuprofen; use paracetamol for her knees",
+    "Stop anticoagulation altogether",
+    "Full blood count to check for anaemia",
+    "Explain the change, and check she's understood",
+    "Check in on her grief and eating, and follow up"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 4,
+   "critical": [
+    0,
+    1
+   ]
+  },
+  "safety": {
+   "options": [
+    "Stop the tablets if she gets more bruises",
+    "ED if black stools or heavy bleeding",
+    "No need to watch for bleeding",
+    "Recheck everything in a year"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Apixaban doses drift as people age and lose weight. Recheck age, weight and creatinine at repeat scripts: any two of 80 or over, 60 kg or less, creatinine 133 or more means 2.5 mg twice a day for AF.",
+  "sources": [
+   {
+    "t": "TGA AusPAR: apixaban",
+    "url": "https://tga.gov.au/sites/default/files/auspar-apixaban-130621.pdf"
+   },
+   {
+    "t": "NPS MedicineWise",
+    "url": "https://www.nps.org.au/"
+   }
+  ]
+ },
+ {
+  "id": "2701-anh",
+  "room": "drugs",
+  "cu": "Immunisation",
+  "name": "Anh",
+  "age": 59,
+  "who": "Rheumatoid arthritis on methotrexate. Her mother had shingles in the eye.",
+  "blurb": "'Which shingles vaccine can I have?'",
+  "opening": "\"My rheumatologist said I should have the shingles vaccine. My friend said it's a live one and I'm not allowed.\"",
+  "actions": [
+   {
+    "id": "meds",
+    "g": "h",
+    "label": "Current medicines",
+    "min": 1,
+    "text": "Methotrexate weekly, folic acid, and a short prednisolone course last month.",
+    "key": true,
+    "why": "Her immunosuppression decides her funding and timing, not whether she can have it."
+   },
+   {
+    "id": "hist",
+    "g": "h",
+    "label": "Vaccine history",
+    "min": 1,
+    "text": "No shingles vaccine before. Flu vaccine this year.",
+    "key": true,
+    "why": "Shingrix is two doses. Know where she's starting."
+   },
+   {
+    "id": "air",
+    "g": "t",
+    "label": "Check her Australian Immunisation Register record",
+    "min": 1,
+    "text": "Confirms no zoster vaccine.",
+    "key": true,
+    "why": "The Register is the record to trust, and where today's dose goes."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Scared of shingles after her mum's eye. Worried a vaccine will 'give her' shingles.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Is it free? The chemist said it's expensive.\"",
+    "key": true,
+    "why": "Cost is often what stops people. Check her funding.",
+    "flag": "else"
+   },
+   {
+    "id": "delay",
+    "g": "t",
+    "label": "Tell her to wait until she's off methotrexate",
+    "min": 1,
+    "text": "She may never be off it.",
+    "why": "Shingrix isn't live. It can be given to people on immunosuppressants.",
+    "flag": "harm"
+   },
+   {
+    "id": "sero",
+    "g": "t",
+    "label": "Check varicella antibodies first",
+    "min": 1,
+    "text": "Bloods ordered.",
+    "why": "Serology isn't needed before Shingrix.",
+    "flag": "low"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Eligible for Shingrix now",
+    "Must wait until off methotrexate",
+    "Needs the live zoster vaccine",
+    "Vaccination not recommended"
+   ],
+   "answer": 0,
+   "danger": [
+    1,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Check whether her condition and therapy qualify for funded Shingrix",
+    "Give the first of two Shingrix doses",
+    "Live zoster vaccine instead",
+    "Explain that Shingrix isn't live, and check she's understood",
+    "Book the second dose",
+    "Record it on the Australian Immunisation Register"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 3,
+   "critical": [
+    1
+   ]
+  },
+  "safety": {
+   "options": [
+    "Stop methotrexate for a month first",
+    "Sore arm and tiredness are common",
+    "Avoid all vaccines from now on",
+    "No need for the second dose"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Consultation item for the vaccination visit",
+     "ok": true,
+     "why": "A genuine consultation about eligibility and risks can be billed as a time tier. Check MBS Online for current vaccine-related items.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Shingrix is the only zoster vaccine in Australia now, and it isn't live. It's funded for people 65 and over, First Nations people 50 and over, and people 18 and over with moderate or severe immunocompromise. Two doses.",
+  "sources": [
+   {
+    "t": "Australian Immunisation Handbook: zoster",
+    "url": "https://immunisationhandbook.health.gov.au/node/165"
+   },
+   {
+    "t": "Department of Health: NIP shingles program advice",
+    "url": "https://www.health.gov.au/sites/default/files/2024-11/national-immunisation-program-shingles-vaccination-program-advice-for-health-professionals.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2701-clive",
+  "room": "mind",
+  "cu": "LGBTIQ+ health",
+  "name": "Clive",
+  "age": 71,
+  "who": "Retired teacher. His partner of 38 years, Paul, died 4 months ago.",
+  "blurb": "'Can't sleep. Need tablets.'",
+  "opening": "\"I'm not sleeping. I'd like something to knock me out, please.\"",
+  "actions": [
+   {
+    "id": "sleep",
+    "g": "h",
+    "label": "Sleep pattern",
+    "min": 1,
+    "text": "Wakes at 3am every night. Lies there thinking.",
+    "key": true,
+    "why": "Early waking with rumination fits grief and low mood more than primary insomnia."
+   },
+   {
+    "id": "loss",
+    "g": "h",
+    "label": "What has changed this year",
+    "min": 2,
+    "text": "Paul died in April. Paul's family ran the funeral and listed Clive as 'a friend'.",
+    "key": true,
+    "why": "Grief that others don't recognise is harder to carry."
+   },
+   {
+    "id": "mood",
+    "g": "h",
+    "label": "Mood, and thoughts of suicide",
+    "min": 3,
+    "text": "Low most days. Has thought 'what's the point' but no plans or intent. Wants to see his garden through summer.",
+    "key": true,
+    "why": "Ask directly. Asking doesn't plant the idea."
+   },
+   {
+    "id": "supp",
+    "g": "h",
+    "label": "Who he has around him",
+    "min": 2,
+    "text": "Few friends left from the old days. Doesn't feel he 'fits' at the local grief group.",
+    "key": true,
+    "why": "Isolation raises risk. Mainstream grief groups don't always fit older gay men."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Expects sleeping tablets. Worries a doctor will judge him. Has never said 'my partner' to a GP before.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I haven't said Paul's name out loud to anyone in weeks.\"",
+    "key": true,
+    "why": "That's the real reason he came.",
+    "flag": "else"
+   },
+   {
+    "id": "benzo",
+    "g": "t",
+    "label": "Start a benzodiazepine for sleep",
+    "min": 1,
+    "text": "Script written.",
+    "why": "In a grieving older man, sedatives add falls, dependence and overdose risk, and don't treat the problem.",
+    "flag": "harm"
+   },
+   {
+    "id": "friend",
+    "g": "h",
+    "label": "Call Paul his 'friend'",
+    "min": 1,
+    "text": "Clive goes quiet.",
+    "why": "Use his words. He said partner.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Primary insomnia needing medication",
+    "Grief others don't recognise",
+    "Early dementia with sleep change",
+    "Alcohol use disorder"
+   ],
+   "answer": 1,
+   "danger": [
+    0
+   ]
+  },
+  "plan": {
+   "options": [
+    "Acknowledge Paul as his partner, by name",
+    "Sleeping tablets and review in 3 months",
+    "Offer a mental health plan and a psychologist who is LGBTIQ+ aware",
+    "Give QLife and a local LGBTIQ+ elders group",
+    "Explain grief and sleep, and check he's understood",
+    "Book a follow-up in 2 weeks"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    1
+   ],
+   "explain": 4,
+   "critical": [
+    5
+   ]
+  },
+  "safety": {
+   "options": [
+    "Come back if sleep isn't better in 6 months",
+    "Keep busy and it will pass",
+    "000 or Lifeline 13 11 14 if unsafe",
+    "Only return if he wants tablets"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "GP mental health treatment plan item",
+     "ok": true,
+     "why": "If you prepare a plan that meets the item requirements. Check the current descriptor on MBS Online.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Older LGBTIQ+ people often lost partners without public recognition. Say the partner's name. Treat the grief, screen for risk, and hold off on sedatives.",
+  "sources": [
+   {
+    "t": "QLife",
+    "url": "https://qlife.org.au/get-help"
+   },
+   {
+    "t": "RACGP: GP mental health standards collaboration",
+    "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/gp-mental-health-standards-collaboration"
+   }
+  ]
+ },
+ {
+  "id": "2701-rohan",
+  "room": "chronic",
+  "cu": "Genetics",
+  "name": "Rohan",
+  "age": 38,
+  "who": "Electrician. Non-smoker. Father had a heart attack at 44.",
+  "blurb": "'Cholesterol's a bit high, probably the pies'",
+  "opening": "\"The work health check said my cholesterol's high. I'll cut back on the pies.\"",
+  "actions": [
+   {
+    "id": "lipid",
+    "g": "t",
+    "label": "Look at the lipid result",
+    "min": 1,
+    "text": "LDL cholesterol 6.4 mmol/L. Triglycerides normal.",
+    "key": true,
+    "why": "LDL 5.0 or more in an adult should make you think of familial hypercholesterolaemia."
+   },
+   {
+    "id": "fh",
+    "g": "h",
+    "label": "Family history in detail",
+    "min": 2,
+    "text": "Dad: heart attack at 44. Aunt: stent at 50. Two children, aged 8 and 11.",
+    "key": true,
+    "why": "A father with a heart attack at 44 is premature heart disease, and his children may carry FH."
+   },
+   {
+    "id": "exam",
+    "g": "e",
+    "label": "Look for tendon xanthomas and corneal arcus",
+    "min": 2,
+    "text": "Thickened Achilles tendons. Faint arcus.",
+    "key": true,
+    "why": "Tendon xanthomas score 6 on the Dutch Lipid Clinic criteria."
+   },
+   {
+    "id": "sec",
+    "g": "t",
+    "label": "Check for secondary causes (TSH, glucose, kidney, liver)",
+    "min": 1,
+    "text": "All normal.",
+    "key": true,
+    "why": "Rule out hypothyroidism, kidney and liver causes before calling it FH."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks diet will fix it. Worried about his kids.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"My sister's pregnant. Does this affect her?\"",
+    "key": true,
+    "why": "Cascade testing: half of his first-degree relatives will carry it.",
+    "flag": "else"
+   },
+   {
+    "id": "calc",
+    "g": "t",
+    "label": "Calculate his 5-year cardiovascular risk",
+    "min": 2,
+    "text": "The calculator says 'low'.",
+    "why": "Risk calculators underestimate risk in suspected FH. Don't use them.",
+    "flag": "low"
+   },
+   {
+    "id": "diet",
+    "g": "t",
+    "label": "Diet alone and recheck in 6 months",
+    "min": 1,
+    "text": "He leaves with a pamphlet.",
+    "why": "Diet alone isn't enough in FH. He needs a statin.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "High cholesterol from diet and lifestyle",
+    "Likely familial hypercholesterolaemia",
+    "Hypothyroidism raising cholesterol",
+    "Normal for his age and sex"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Start a high-intensity statin",
+    "Score him with the Dutch Lipid Clinic criteria",
+    "Refer to a lipid or genetics clinic",
+    "Diet alone for 6 months",
+    "Explain FH, and check he's understood",
+    "Advise lipid testing for his children and sister"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "danger": [
+    3
+   ],
+   "explain": 4,
+   "critical": [
+    0,
+    5
+   ]
+  },
+  "safety": {
+   "options": [
+    "Lipids again in about 6 weeks",
+    "Recheck in 5 years",
+    "No follow-up if he feels well",
+    "Only if he has chest pain"
+   ],
+   "answer": 0,
+   "danger": [
+    1,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "LDL of 5 or more plus a father with a heart attack at 44 is FH until proven otherwise. Don't use the risk calculator. Start a statin and test the family: half of first-degree relatives will have it.",
+  "sources": [
+   {
+    "t": "AJGP: Familial hypercholesterolaemia",
+    "url": "https://www1.racgp.org.au/ajgp/2019/september/familial-hypercholesterolaemia"
+   },
+   {
+    "t": "Heart Foundation: clinical information",
+    "url": "https://www.heartfoundation.org.au/for-professionals/clinical-information"
+   }
+  ]
+ },
+ {
+  "id": "2701-vera",
+  "room": "chronic",
+  "cu": "Palliative care",
+  "name": "Vera",
+  "age": 89,
+  "who": "Advanced dementia in aged care. Bedbound. Family meeting at the facility.",
+  "blurb": "Family meeting: 'Should she have a feeding tube?'",
+  "opening": "Her son Peter: \"She's barely eating. Can't they put a tube in? We can't let her starve.\"",
+  "actions": [
+   {
+    "id": "course",
+    "g": "h",
+    "label": "The last 6 months",
+    "min": 2,
+    "text": "Eating less, coughs with drinks, lost 6 kg. Not recognising family for a year.",
+    "key": true,
+    "why": "Eating less and coughing with drinks late in dementia is part of the illness."
+   },
+   {
+    "id": "acd",
+    "g": "h",
+    "label": "Any advance care directive or known wishes",
+    "min": 2,
+    "text": "Advance care directive from 2019: 'no artificial feeding if I no longer know my family'.",
+    "key": true,
+    "why": "Her own earlier wishes guide the decision."
+   },
+   {
+    "id": "sdm",
+    "g": "h",
+    "label": "Who is her substitute decision-maker?",
+    "min": 1,
+    "text": "Peter and his sister Lina, jointly.",
+    "key": true,
+    "why": "Decisions go to her substitute decision-makers, guided by her wishes."
+   },
+   {
+    "id": "mouth",
+    "g": "e",
+    "label": "Check her mouth and teeth",
+    "min": 2,
+    "text": "A loose, painful tooth and dry mouth.",
+    "key": true,
+    "why": "A sore mouth is a fixable reason for eating less."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Peter thinks not feeding equals starving her. Lina thinks Mum wouldn't want a tube. Both want her comfortable.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "Lina: \"Is she in pain? That's what I really want to know.\"",
+    "flag": "else"
+   },
+   {
+    "id": "peg",
+    "g": "t",
+    "label": "Refer for a PEG tube",
+    "min": 1,
+    "text": "Referral sent.",
+    "why": "In advanced dementia, feeding tubes don't extend life or prevent aspiration, and they add distress.",
+    "flag": "harm"
+   },
+   {
+    "id": "bloods",
+    "g": "t",
+    "label": "Full set of bloods to find a cause",
+    "min": 1,
+    "text": "Vera is distressed by the needle.",
+    "why": "Tests that won't change comfort-focused care add burden.",
+    "flag": "low"
+   }
+  ],
+  "dx": {
+   "options": [
+    "A treatable swallowing problem needing a tube",
+    "Advanced dementia, nearing end of life",
+    "Depression causing a poor appetite",
+    "A new stroke affecting her swallowing"
+   ],
+   "answer": 1,
+   "danger": [
+    0
+   ]
+  },
+  "plan": {
+   "options": [
+    "Careful hand feeding: small amounts of what she enjoys",
+    "Refer for a PEG tube",
+    "Dental review or removal of the painful tooth",
+    "Mouth care to keep her comfortable",
+    "Explain that eating less is part of dementia, and check they've understood",
+    "Update her care plan with her own wishes"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    1
+   ],
+   "explain": 4,
+   "critical": [
+    4,
+    5
+   ]
+  },
+  "safety": {
+   "options": [
+    "Nothing more can be done for her",
+    "Send her to hospital whenever she eats less",
+    "Call if she seems in pain or distressed",
+    "Review in 6 months"
+   ],
+   "answer": 2,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Residential aged care attendance with a longer time tier",
+     "ok": true,
+     "why": "Bill the attendance that matches the real time spent with the patient and family. Check MBS Online for current residential aged care items.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Eating less is part of advanced dementia, not starvation. Tube feeding doesn't help; careful hand feeding, mouth care and honest talk do.",
+  "sources": [
+   {
+    "t": "ANZSPM Choosing Wisely recommendations",
+    "url": "https://www.hqsc.govt.nz/assets/Resource-library/Choosing-Wisely/Publications-resources/CMC0003-Australian-and-New-Zealand-Society-of-Palliative-Medicine-1.pdf"
+   },
+   {
+    "t": "Advance Care Planning Australia",
+    "url": "https://www.advancecareplanning.org.au/law-and-ethics/advance-care-planning-and-the-law"
+   }
+  ]
+ },
+ {
+  "id": "2701-wade",
+  "room": "outreach",
+  "cu": "Rural and remote",
+  "name": "Wade",
+  "age": 52,
+  "who": "Station hand. Small remote clinic, 2 hours by road from the nearest hospital.",
+  "blurb": "Snakebite, driven in by a mate",
+  "opening": "His mate: \"Brown snake got him on the ankle moving hay. He's walked round a bit. I washed it and tied a belt on.\"",
+  "actions": [
+   {
+    "id": "time",
+    "g": "h",
+    "label": "When, and symptoms since",
+    "min": 1,
+    "text": "About 40 minutes ago. Bit of a headache. Nausea. No collapse.",
+    "key": true,
+    "why": "Headache and nausea after a brown snake bite can mean envenomation."
+   },
+   {
+    "id": "pib",
+    "g": "t",
+    "label": "Remove the belt; pressure bandage and splint the whole leg",
+    "min": 3,
+    "text": "Bandage from the toes up, firm as for a sprain, splinted. Lying still.",
+    "key": true,
+    "why": "Pressure immobilisation, not a tourniquet."
+   },
+   {
+    "id": "obs",
+    "g": "e",
+    "label": "Observations and look for bleeding",
+    "min": 2,
+    "text": "BP 142/88, pulse 90. Oozing from the bite site.",
+    "key": true,
+    "why": "Oozing can mean venom-induced coagulopathy."
+   },
+   {
+    "id": "call",
+    "g": "t",
+    "label": "Call retrieval and the Poisons Information Centre (13 11 26)",
+    "min": 2,
+    "text": "Retrieval coordinated to a hospital with antivenom and a lab.",
+    "key": true,
+    "why": "He needs a hospital with antivenom and a lab. Poisons Information can advise the team."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "His mate feels bad about the washing. Wade wants to drive himself home.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I reckon it's a dry bite.\"",
+    "flag": "else"
+   },
+   {
+    "id": "cut",
+    "g": "t",
+    "label": "Cut and suck the bite",
+    "min": 1,
+    "text": "More bleeding.",
+    "why": "Never cut or suck a snakebite.",
+    "flag": "harm"
+   },
+   {
+    "id": "walk",
+    "g": "t",
+    "label": "Walk him to the toilet before transfer",
+    "min": 1,
+    "text": "He's up and moving.",
+    "why": "Keep the patient still. Movement spreads venom.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Dry bite: observe him here",
+    "Possible envenomation: transfer",
+    "Panic attack after a snake bite",
+    "Local wound infection from the bite"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "Pressure immobilisation bandage and splint",
+    "Keep him lying still",
+    "Send him home with the bandage on",
+    "Arrange retrieval to a hospital with antivenom",
+    "Explain what happens next, and check he's understood",
+    "Don't wash the bite; leave the bandage on"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [
+    2
+   ],
+   "explain": 4,
+   "critical": [
+    0,
+    3
+   ]
+  },
+  "safety": {
+   "options": [
+    "Drive to hospital himself if he feels worse",
+    "Go home if his symptoms settle",
+    "Take the bandage off after an hour",
+    "Still and monitored until retrieval"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "After-hours or emergency attendance item, if eligible",
+     "ok": true,
+     "why": "Rural generalists provide emergency care. Check the item rules on MBS Online.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Snakebite: bandage and splint the whole limb, lie them still, bring transport to them. No tourniquet, no washing, no cutting. Symptoms like headache, nausea and oozing mean they need antivenom care.",
+  "sources": [
+   {
+    "t": "Australian Venom Research Unit: pressure immobilisation first aid",
+    "url": "https://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/discover/first-aid/pressure-immobilisation-first-aid"
+   },
+   {
+    "t": "MJA: Snakebite in Australia",
+    "url": "https://www.mja.com.au/journal/2013/199/11/snakebite-australia-practical-approach-diagnosis-and-treatment"
+   },
+   {
+    "t": "ACRRM curriculum",
+    "url": "https://www.acrrm.org.au/fellowship/curriculum"
+   }
+  ]
+ },
+ {
+  "id": "2701-tjarra",
+  "room": "outreach",
+  "cu": "Aboriginal and Torres Strait Islander health",
+  "name": "Tjarra",
+  "age": 7,
+  "who": "Lives in a remote community. Brought in by her nana, who is her main carer.",
+  "blurb": "Sores on her legs",
+  "opening": "Her nana: \"She's got these sores on her legs. Her cousins have them too.\"",
+  "actions": [
+   {
+    "id": "sores",
+    "g": "e",
+    "label": "Look at the sores",
+    "min": 2,
+    "text": "Six crusted, pus-filled sores on both shins. Some itchy burrows between her fingers.",
+    "key": true,
+    "why": "Scabies often comes first and school sores follow."
+   },
+   {
+    "id": "hist",
+    "g": "h",
+    "label": "How long, and who else has them",
+    "min": 1,
+    "text": "Two weeks. Four kids in the house with the same.",
+    "key": true,
+    "why": "Skin sores spread in households. Everyone needs treating at once."
+   },
+   {
+    "id": "urine",
+    "g": "t",
+    "label": "Blood pressure and urine dipstick",
+    "min": 2,
+    "text": "BP normal for her age. Urine: no blood or protein.",
+    "key": true,
+    "why": "Skin strep can cause kidney inflammation. Check while she's here."
+   },
+   {
+    "id": "home",
+    "g": "h",
+    "label": "Household and washing facilities",
+    "min": 2,
+    "text": "Nine people, one working washing machine.",
+    "key": true,
+    "why": "Crowding and washing access drive skin infection."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Nana wants the sores gone. Worried about school. Prefers tablets over a needle.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Her big brother had rheumatic fever.\"",
+    "key": true,
+    "why": "Strep skin infection is linked to rheumatic fever. Treating it matters.",
+    "flag": "else"
+   },
+   {
+    "id": "cream",
+    "g": "t",
+    "label": "Antibiotic cream only",
+    "min": 1,
+    "text": "Tube given.",
+    "why": "Topical antibiotics aren't recommended for impetigo in remote communities.",
+    "flag": "low"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Impetigo and scabies",
+    "Eczema flare with scratching",
+    "Insect bites only",
+    "Chickenpox"
+   ],
+   "answer": 0,
+   "danger": []
+  },
+  "plan": {
+   "options": [
+    "Co-trimoxazole for 3 to 5 days, or one benzathine penicillin injection",
+    "Treat scabies in her and the whole household on the same day",
+    "Antibiotic cream only",
+    "Explain school sores and scabies to Nana, and check she's understood",
+    "Work with the Aboriginal health worker on a household plan",
+    "Review the sores in a week"
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "danger": [],
+   "explain": 3,
+   "critical": [
+    0,
+    1
+   ]
+  },
+  "safety": {
+   "options": [
+    "No need to come back",
+    "Only come back if the sores spread to her face",
+    "Back in 3 months",
+    "Back if puffy eyes, dark wee or sore joints"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Aboriginal and Torres Strait Islander health assessment, if due",
+     "ok": true,
+     "why": "If one is due and its requirements are met, it can be done and billed separately. Check MBS Online.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "In remote communities, treat school sores with co-trimoxazole for 3 to 5 days or one benzathine penicillin injection. They work equally well. Treat scabies in everyone at once, and think of the kidneys and rheumatic fever.",
+  "sources": [
+   {
+    "t": "National Healthy Skin Guideline, 2nd edition (2023)",
+    "url": "https://thekids.org.au/globalassets/media/documents/our-research/healthy-skin-arf/hsg-digital-04-12-2023.pdf"
+   },
+   {
+    "t": "NHMRC: healthy skin in remote communities",
+    "url": "https://www.nhmrc.gov.au/about-us/resources/healthy-skin-remote-communities"
+   }
+  ]
+ },
+ {
+  "id": "2701-layla",
+  "room": "blind",
+  "cu": "Haematology",
+  "name": "Layla",
+  "age": 16,
+  "who": "Year 11. Mum with her. Told at 13 that heavy periods were 'normal at her age'.",
+  "blurb": "Tired, periods 'a bit heavy'",
+  "opening": "\"I'm tired all the time. Mum made me come.\"",
+  "actions": [
+   {
+    "id": "hmb",
+    "g": "h",
+    "label": "Period history in detail",
+    "min": 2,
+    "text": "Heavy since her first period. 8 days long, soaks a pad in under 2 hours, has flooded at school.",
+    "key": true,
+    "why": "Periods of 7 days or more with a pad soaked in 2 hours or less is one of the screening criteria."
+   },
+   {
+    "id": "bleed",
+    "g": "h",
+    "label": "Other bleeding: nose, gums, dental work, cuts",
+    "min": 2,
+    "text": "Long nosebleeds as a child. Bled for a day after a tooth came out.",
+    "key": true,
+    "why": "Nosebleeds and bleeding after dental work suggest a bleeding disorder."
+   },
+   {
+    "id": "fam",
+    "g": "h",
+    "label": "Family history of bleeding",
+    "min": 1,
+    "text": "Mum had a large bleed after Layla's birth and needed a transfusion.",
+    "key": true,
+    "why": "A mother with a postpartum haemorrhage is a family history of bleeding."
+   },
+   {
+    "id": "exam",
+    "g": "e",
+    "label": "Look for bruising, pallor and signs of anaemia",
+    "min": 2,
+    "text": "Pale. Bruises on both shins.",
+    "key": true,
+    "why": "Pallor and bruising add to the picture and need a blood count."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Embarrassed. Thinks everyone's periods are like this. Mum wants answers this time.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"Can I go on the pill so they stop?\"",
+    "flag": "else"
+   },
+   {
+    "id": "norm",
+    "g": "h",
+    "label": "Reassure that heavy periods are normal in teens",
+    "min": 1,
+    "text": "She looks at her mum and shrugs.",
+    "why": "That's what was said at 13. 1 in 10 to 1 in 5 teens with heavy periods have a bleeding disorder.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Normal periods for a teenager",
+    "Possible bleeding disorder",
+    "Depression causing her fatigue",
+    "Polycystic ovary syndrome"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "FBC, iron studies and von Willebrand testing",
+    "Refer to a haematologist even if first tests are normal",
+    "Treat the iron deficiency",
+    "Reassure, and review in a year",
+    "Explain why we're testing, and check she's understood",
+    "Discuss options to control the bleeding"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "danger": [
+    3
+   ],
+   "explain": 4,
+   "critical": [
+    0,
+    1
+   ]
+  },
+  "safety": {
+   "options": [
+    "Come back next year for a review",
+    "ED if she floods and feels faint",
+    "Only if her periods stop altogether",
+    "Nothing needed, as it's normal"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Heavy periods since the very first one, plus nosebleeds and a mother with a postpartum haemorrhage, is a bleeding disorder until proven otherwise. Normal clotting tests don't exclude von Willebrand disease.",
+  "sources": [
+   {
+    "t": "Medicine Today 2026: heavy menstrual bleeding in adolescents",
+    "url": "https://medicinetoday.com.au/system/files/pdf/MT2026-06-046-UPPAL.pdf"
+   },
+   {
+    "t": "ACSQHC: Heavy Menstrual Bleeding Clinical Care Standard",
+    "url": "https://www.safetyandquality.gov.au"
+   }
+  ]
+ },
+ {
+  "id": "2701-aroha",
+  "room": "blind",
+  "cu": "Obstetrics and pregnancy",
+  "name": "Aroha",
+  "age": 34,
+  "who": "Baby born 6 days ago. Normal blood pressure throughout pregnancy.",
+  "blurb": "'Headache. Probably no sleep.'",
+  "opening": "\"I've had a headache for two days. It's probably the no sleep. Can I take something while breastfeeding?\"",
+  "actions": [
+   {
+    "id": "head",
+    "g": "h",
+    "label": "Describe the headache",
+    "min": 2,
+    "text": "Constant, front of her head, not helped by paracetamol. Lights look sparkly.",
+    "key": true,
+    "why": "A persistent headache with visual change after birth is a warning sign."
+   },
+   {
+    "id": "bp",
+    "g": "e",
+    "label": "Blood pressure",
+    "min": 1,
+    "text": "158/104, rechecked 160/106.",
+    "key": true,
+    "why": "Severe hypertension is 160/110 or more. This is close, and she has symptoms."
+   },
+   {
+    "id": "urine",
+    "g": "t",
+    "label": "Urine dipstick for protein",
+    "min": 1,
+    "text": "Protein 2+.",
+    "key": true,
+    "why": "Proteinuria with raised blood pressure after birth fits pre-eclampsia."
+   },
+   {
+    "id": "other",
+    "g": "h",
+    "label": "Pain under the ribs, swelling, breathlessness",
+    "min": 1,
+    "text": "Some pain under the right ribs. Puffy face.",
+    "key": true,
+    "why": "Right upper pain and swelling are signs of severe disease."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Thinks it's tiredness. Doesn't want to leave her baby. Expects a breastfeeding-safe painkiller.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"My sister said pre-eclampsia only happens in pregnancy.\"",
+    "flag": "else"
+   },
+   {
+    "id": "nsaid",
+    "g": "t",
+    "label": "Ibuprofen and sleep advice",
+    "min": 1,
+    "text": "She goes home.",
+    "why": "Pre-eclampsia can start for the first time after birth. Sending her home misses it.",
+    "flag": "harm"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Sleep-deprivation headache",
+    "Postpartum pre-eclampsia",
+    "Migraine with aura",
+    "Postnatal depression"
+   ],
+   "answer": 1,
+   "danger": [
+    0,
+    2,
+    3
+   ]
+  },
+  "plan": {
+   "options": [
+    "Send to the birth suite or ED now",
+    "Phone ahead to the obstetric team",
+    "Arrange for the baby to go with her if possible",
+    "Explain why it's urgent, and check she's understood",
+    "Ibuprofen and recheck in a week",
+    "Tell her about long-term heart risk at follow-up"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "danger": [
+    4
+   ],
+   "explain": 3,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "Go now, by ambulance if worse",
+    "Rest and see how tomorrow goes",
+    "Back at the 6-week check",
+    "Only if the baby is unwell"
+   ],
+   "answer": 0,
+   "danger": [
+    1,
+    2,
+    3
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Pre-eclampsia can appear for the first time after birth. A new mum with a headache is not 'just tired' until you've checked her blood pressure and urine.",
+  "sources": [
+   {
+    "t": "Pregnancy, Birth and Baby: hypertensive disorders in pregnancy",
+    "url": "https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/hypertensive-disorders-in-pregnancy-hdip"
+   },
+   {
+    "t": "MJA: Summary of the 2023 SOMANZ hypertension in pregnancy guideline",
+    "url": "https://www.mja.com.au/journal/2024/220/11/summary-2023-society-obstetric-medicine-australia-and-new-zealand-somanz"
+   }
+  ]
+ },
+ {
+  "id": "2701-freya",
+  "room": "consult",
+  "cu": "Digital health",
+  "name": "Freya",
+  "age": 33,
+  "who": "Graphic designer. Vegan for 6 years. Brought printouts from an AI chatbot.",
+  "blurb": "'The AI says I have MS'",
+  "opening": "\"My feet have been tingling for months. I asked an AI and it said multiple sclerosis. I want an MRI today.\"",
+  "actions": [
+   {
+    "id": "sym",
+    "g": "h",
+    "label": "Symptoms in detail",
+    "min": 2,
+    "text": "Tingling in both feet, slowly creeping up. Tired. Forgetting words at work.",
+    "key": true,
+    "why": "Symmetrical symptoms creeping up both feet suggest a neuropathy, not MS."
+   },
+   {
+    "id": "diet",
+    "g": "h",
+    "label": "Diet and supplements",
+    "min": 1,
+    "text": "Vegan for 6 years. Stopped her B12 supplement a year ago. 'It felt unnatural.'",
+    "key": true,
+    "why": "Vegans need a reliable B12 source."
+   },
+   {
+    "id": "neuro",
+    "g": "e",
+    "label": "Neurological examination",
+    "min": 3,
+    "text": "Reduced vibration sense at both ankles. Otherwise normal. Eyes normal.",
+    "key": true,
+    "why": "Reduced vibration sense at the ankles fits B12 deficiency."
+   },
+   {
+    "id": "pale",
+    "g": "e",
+    "label": "Look for pallor and a sore tongue",
+    "min": 1,
+    "text": "Pale. Smooth, red tongue.",
+    "key": true,
+    "why": "Pallor and a smooth tongue point to B12 deficiency with anaemia."
+   },
+   {
+    "id": "ice",
+    "g": "h",
+    "label": "Ideas, concerns, expectations",
+    "min": 2,
+    "text": "Scared of MS. Trusts the AI because 'it listened to everything'. Expects to be dismissed.",
+    "flag": "ice"
+   },
+   {
+    "id": "else",
+    "g": "h",
+    "label": "\"Anything else?\"",
+    "min": 1,
+    "text": "\"I've also been really short of breath on the stairs.\"",
+    "flag": "else"
+   },
+   {
+    "id": "dismiss",
+    "g": "h",
+    "label": "Tell her AI tools are rubbish",
+    "min": 1,
+    "text": "She folds her arms.",
+    "why": "She came in worried. Work with what she brought.",
+    "flag": "harm"
+   },
+   {
+    "id": "mri",
+    "g": "t",
+    "label": "Order an MRI brain and spine today",
+    "min": 1,
+    "text": "Booked.",
+    "why": "Symmetrical feet symptoms, vegan diet and pallor point elsewhere first. Test B12 and FBC.",
+    "flag": "low"
+   }
+  ],
+  "dx": {
+   "options": [
+    "Likely B12 deficiency",
+    "Multiple sclerosis",
+    "Anxiety from online searching",
+    "Carpal tunnel syndrome"
+   ],
+   "answer": 0,
+   "danger": [
+    2
+   ]
+  },
+  "plan": {
+   "options": [
+    "FBC, B12, folate and iron studies today",
+    "Go through the printout with her, point by point",
+    "Treat B12 promptly if low",
+    "Explain the likely cause, and check she's understood",
+    "Tell her to stop using AI tools",
+    "Reliable B12 sources on a vegan diet"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "danger": [
+    4
+   ],
+   "explain": 3,
+   "critical": [
+    0
+   ]
+  },
+  "safety": {
+   "options": [
+    "No follow-up if the results are normal",
+    "Ask the AI again next week",
+    "Back in 6 months",
+    "Sooner if weak or walking changes"
+   ],
+   "answer": 3,
+   "danger": [
+    0,
+    1,
+    2
+   ]
+  },
+  "billing": {
+   "extras": [
+    {
+     "label": "Longer consultation item",
+     "ok": true,
+     "why": "Supported where the clinically relevant time genuinely meets the threshold.",
+     "src": {
+      "t": "MBS Online",
+      "url": "https://www.mbsonline.gov.au"
+     }
+    }
+   ]
+  },
+  "pearl": "Patients bring AI answers now. Read them together. The chatbot heard 'tingling' and said MS; the exam and a diet history say B12. Untreated B12 deficiency can damage nerves permanently.",
+  "sources": [
+   {
+    "t": "Healthdirect: vitamin B12 deficiency",
+    "url": "https://www.healthdirect.gov.au/vitamin-b-deficiency"
+   },
+   {
+    "t": "MJA: Vitamin B12 and vegetarian diets",
+    "url": "https://www.mja.com.au/journal/2013/199/4/vitamin-b12-and-vegetarian-diets"
+   }
+  ]
  }
 ]
