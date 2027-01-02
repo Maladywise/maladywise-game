@@ -2635,9 +2635,17 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
     var strip = keepStrip(g.id, "../");
     arch.parentNode.insertBefore(strip, arch);
     if (!document.getElementById("newsletter")) { var nl = el(NL_HTML); nl.classList.add("nl-game"); arch.parentNode.insertBefore(nl, arch.nextSibling); }
-    // show the last 7 days straight away, older ones behind a button
+    // 2 Jan 2027 (owner): Keep playing and Past puzzles are always open under a game. Past puzzles
+    // was a <details> the player could collapse; it is now pinned open and its summary is a plain
+    // heading, not a toggle. The "Show N older" button stays: that is paging, not a dropdown.
     arch.open = true;
-    var sum = arch.querySelector("summary"); if (sum) sum.textContent = "Past puzzles";
+    arch.classList.add("open-always");
+    arch.addEventListener("toggle", function () { if (!arch.open) arch.open = true; });
+    var sum = arch.querySelector("summary");
+    if (sum) {
+      sum.textContent = "Past puzzles";
+      sum.addEventListener("click", function (e) { e.preventDefault(); });
+    }
     var expanded = false, obs;
     function limit() {
       if (obs) obs.disconnect();

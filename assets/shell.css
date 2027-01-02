@@ -2247,3 +2247,10 @@ footer.site.mwf .ft-links button.mw-fbl,footer.site .ft-links>button.mw-fbl{disp
 .hm-all{padding:12px 0;margin:-3px 0 -12px}
 .t3-head h2 a{display:inline-block;padding:9px 0;margin:-9px 0}
 @media (min-width:1000px){.navwrap .navlink{min-height:44px;box-sizing:border-box}.navwrap .subpill{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}}
+
+/* 2 Jan 2027 (owner): Past puzzles under a game no longer collapses. The summary stays as the
+   section heading, so the markup and any deep links are unchanged, but it does not read or
+   behave as a dropdown: no marker, no pointer, not focusable as a control. */
+details.archive.open-always > summary{list-style:none;cursor:default}
+details.archive.open-always > summary::-webkit-details-marker{display:none}
+details.archive.open-always > summary::marker{content:""}
