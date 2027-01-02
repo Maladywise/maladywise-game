@@ -1946,7 +1946,6 @@
     // that month so the theme never looks arbitrary. Evergreen: the names stay and the content rotates
     // every few years. The href is the best landing page the site actually has for that theme.
     var MONTH_ARC = {
-      0: { t: "\ud83c\udf34 Tropical January", d: "Marine stings, jungle fevers and the diseases of the hot world.", href: "/tropical/" },
       1: { t: "\ud83e\udd93 Zebra February", d: "Rare diseases, odd presentations and the cases nobody forgets.", href: "/dxtective/" },
       2: { t: "\ud83e\udde0 Head to Toe March", d: "Brain, ears, eyes: the senses and the organ behind them.", href: "/anatomegaly/" },
       3: { t: "\ud83e\udd9f Outbreak April", d: "Vaccines, epidemics and the diseases we nearly beat.", href: "/conditions/" },
@@ -2345,7 +2344,11 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
           return '<a class="tl qz-tl' + (i >= 5 ? " qz-phone" : "") + '" href="' + q.u +
             '" style="--accent:' + (dark() ? ac[1] : ac[0]) + '">' +
             '<span class="tl-ic"><img src="' + q.i + '" width="40" height="40" alt="" loading="lazy"></span>' +
-            "<b>" + esc2(q.n) + "</b>" + (q.t ? "<small>" + esc2(q.t) + "</small>" : "") + "</a>";
+            // 2 Jan 2027 (owner): "add Quiz to the titles unless it won't fit on a single line".
+            // The tile carries both names; fitQuizNames() measures and keeps the longer one
+            // only when it fits, because whether it fits is a rendering question, not a
+            // character count: "Lungs Quiz" fits and "Cholesterol Quiz" never will.
+            '<b data-short="' + esc2(q.n) + '" data-long="' + esc2(/quiz(zes)?$/i.test(q.n) ? q.n : q.n + " Quiz") + '">' + esc2(/quiz(zes)?$/i.test(q.n) ? q.n : q.n + " Quiz") + "</b>" + (q.t ? "<small>" + esc2(q.t) + "</small>" : "") + "</a>";
         }).join(""); })() + "</div>" +
         '<a class="hm-all" href="/quizzes/">All ' + (n || "the") + " quizzes \u203a</a></section>";
     }
@@ -2358,6 +2361,15 @@ function arcadeCards() { // the three arcade games, one card each (own "Arcade" 
       var ts = document.querySelectorAll(".qz-tl > b");
       Array.prototype.forEach.call(ts, function (b) {
         b.style.fontSize = "";
+        var sh = b.getAttribute("data-short"), lg = b.getAttribute("data-long");
+        if (lg) b.textContent = lg;  // start from the long name every time, so a wider window gets it back
+        // 2 Jan 2027 (owner): try the name with "Quiz" on the end first. If it needs shrinking to
+        // fit, drop back to the bare topic at full size - a readable "Cholesterol" beats a
+        // squeezed "Cholesterol Quiz". Only then does the old shrink loop come into play.
+        if (sh && sh !== b.textContent) {
+          var box0 = b.parentNode.clientWidth - 14;
+          if (box0 > 0 && b.scrollWidth > box0) b.textContent = sh;
+        }
         var box = b.parentNode.clientWidth - 14;
         if (box <= 0) return;
         for (var px = 12; px >= 9.5 && b.scrollWidth > box; px -= 0.5) b.style.fontSize = px + "px";
