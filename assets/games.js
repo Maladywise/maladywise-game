@@ -212,7 +212,7 @@ window.MW_GAMES = [
         "Check tells you how many are right, not which ones.",
         "New grid every day at midnight, Sydney time."
       ] },
-    { id: "gridectomy", normieMascot: true, kind: "Mini crossword", name: "Gridectomy", path: "gridectomy/", live: true, special: { dow: 0, from: "2026-11-22", short: "\ud83e\udde9 Big Sunday", label: "\ud83e\udde9 Big Gridectomy \u00b7 7\u00d77", tagline: "Seven-by-seven Sunday crossword. Bigger ego bruise." }, store: { stats: "grx-stats", day: "grx-day-", labels: ["<1m", "<2m", "<3m", "<5m", "<10m", "10m+", "Help"], distTitle: " (solve time)" },
+    { id: "gridectomy", normieMascot: true, kind: "Mini crossword", name: "Gridectomy", path: "gridectomy/", live: true, special: { dow: 0, from: "2026-11-22", short: "\ud83e\udde9 Big Sunday", label: "\ud83e\udde9 Big Gridectomy \u00b7 7\u00d77", tagline: "Seven-by-seven Sunday crossword. Bigger ego bruise." }, special2: { dom: 1, from: "2027-02-01", short: "\ud83d\udd20 Abbrevix", label: "\ud83d\udd20 Abbrevix \u00b7 every answer an acronym", tagline: "Every answer is a medical acronym. First of the month.", help1: "Fill the grid. Every answer is a medical acronym, clued by what it stands for." }, store: { stats: "grx-stats", day: "grx-day-", labels: ["<1m", "<2m", "<3m", "<5m", "<10m", "10m+", "Help"], distTitle: " (solve time)" },
     normie: { kind: "Mini crossword", tagline: "Five-by-five crossword. Big ego bruise.", quip: "Five by five. Done before the kettle boils.", helpQuip: "Speed counts. So does not peeking.", help: [
       "Fill the 5x5 grid. Every row and column is a word. Normie mode: everyday clues, no medicine.",
       "Tap a square to select it. Tap it again, or the clue bar, to switch Across/Down.",

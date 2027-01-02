@@ -909,3 +909,28 @@ The sitemap's lastmod dates had drifted on 1031 of 1053 URLs: 903 still predated
 28 December share-card work. `check_sitemap.py` ignores pure `?v=` bumps and takes the last
 commit that changed a page's HTML for real, so it is safe to run often and worth running in
 the same breath as `site_check.py` before any commit that touches a lot of pages.
+
+## Abbrevix, the first of every month (2 Jan 2027, owner)
+
+Every answer is a medical acronym, clued by what it stands for. The day carries
+`"special": "abbrevix"` in `gridectomy/puzzles/YYYY-MM.json`; `grid_build.py` builds it for any
+month generated from scratch, and `_scripts/gen/grid_abbrevix.py YYYY-MM` patches a month that
+already exists, leaving the other thirty grids untouched. It refuses a date already played.
+
+Abbrevix needs its own 7x7 patterns (`grid_acro.py`, cached in `grid_acro_pats.json`). The
+ordinary Gridectomy grids have five-letter runs and there are only twelve five-letter acronyms,
+so they cannot be filled. 5x5 does not work either: only six 5x5 patterns have no run over four
+letters and none of them fills.
+
+Two things that look optional and are not:
+- **Forward checking.** Plain backtracking never finishes on an interlocking grid with a 189-word
+  list. Every placement must leave every other slot with at least one candidate.
+- **A floor on entry quality.** Without `<=3` two-letter runs and `>=12` runs of three or more,
+  the search returns grids of a dozen two-letter answers, which are terrible crossword form.
+
+Acronyms are also in the ordinary Gridectomy bank now, clued "…, in short", so they turn up on
+any day and not only on the first.
+
+On the home page a game may carry `special2` as well as `special`, and a special may be dated by
+`dom` (day of month) instead of `dow`. `spNow(g, today, dow)` returns whichever is running, and
+checks `special2` first so Abbrevix beats Big Sunday when the first falls on a Sunday.

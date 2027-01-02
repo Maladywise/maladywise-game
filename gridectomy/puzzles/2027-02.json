@@ -3,85 +3,123 @@
   "date": "2027-02-01",
   "number": 108,
   "difficulty": "Easy",
+  "special": "abbrevix",
   "rows": [
-   "#VASE",
-   "TIBIA",
-   "ORALS",
-   "GUSTY",
-   "ASHY#"
+   "##NAFLD",
+   "OME#T#G",
+   "#SCID#B",
+   "P##H##I",
+   "R#ADHD#",
+   "O#C#SMA",
+   "MASLD##"
   ],
   "across": [
    {
     "n": 1,
     "r": 0,
-    "c": 1,
-    "len": 4,
-    "clue": "Pale grey, like cold ash"
+    "c": 2,
+    "len": 5,
+    "clue": "Non-alcoholic fatty liver disease"
    },
    {
-    "n": 5,
+    "n": 4,
     "r": 1,
     "c": 0,
-    "len": 5,
-    "clue": "Flowers go in it"
+    "len": 3,
+    "clue": "Otitis media with effusion"
    },
    {
     "n": 6,
     "r": 2,
-    "c": 0,
-    "len": 5,
-    "clue": "Shin bone"
-   },
-   {
-    "n": 7,
-    "r": 3,
-    "c": 0,
-    "len": 5,
-    "clue": "Spoken exams"
-   },
-   {
-    "n": 8,
-    "r": 4,
-    "c": 0,
+    "c": 1,
     "len": 4,
-    "clue": "Blustery"
+    "clue": "Severe combined immunodeficiency"
+   },
+   {
+    "n": 9,
+    "r": 4,
+    "c": 2,
+    "len": 4,
+    "clue": "Attention deficit hyperactivity disorder"
+   },
+   {
+    "n": 12,
+    "r": 5,
+    "c": 4,
+    "len": 3,
+    "clue": "Spinal muscular atrophy"
+   },
+   {
+    "n": 13,
+    "r": 6,
+    "c": 0,
+    "len": 5,
+    "clue": "Metabolic dysfunction associated steatotic liver disease"
    }
   ],
   "down": [
    {
     "n": 1,
     "r": 0,
-    "c": 1,
-    "len": 5,
-    "clue": "HIV, for one"
+    "c": 2,
+    "len": 3,
+    "clue": "Necrotising enterocolitis"
    },
    {
     "n": 2,
     "r": 0,
-    "c": 2,
-    "len": 5,
-    "clue": "Embarrass deeply"
+    "c": 4,
+    "len": 3,
+    "clue": "Frontotemporal dementia"
    },
    {
     "n": 3,
     "r": 0,
-    "c": 3,
-    "len": 5,
-    "clue": "Full of fine sediment, like a wet-season river"
-   },
-   {
-    "n": 4,
-    "r": 0,
-    "c": 4,
+    "c": 6,
     "len": 4,
-    "clue": "Not hard"
+    "clue": "Disorders of gut-brain interaction"
    },
    {
     "n": 5,
     "r": 1,
+    "c": 1,
+    "len": 2,
+    "clue": "Multiple sclerosis"
+   },
+   {
+    "n": 7,
+    "r": 2,
+    "c": 3,
+    "len": 3,
+    "clue": "Ischaemic heart disease"
+   },
+   {
+    "n": 8,
+    "r": 3,
     "c": 0,
     "len": 4,
-    "clue": "Roman wrap"
+    "clue": "Prelabour rupture of membranes"
+   },
+   {
+    "n": 9,
+    "r": 4,
+    "c": 2,
+    "len": 3,
+    "clue": "Acute coronary syndrome"
+   },
+   {
+    "n": 10,
+    "r": 4,
+    "c": 4,
+    "len": 3,
+    "clue": "Hypermobility spectrum disorder"
+   },
+   {
+    "n": 11,
+    "r": 4,
+    "c": 5,
+    "len": 2,
+    "clue": "Diabetes mellitus"
    }
   ]
  },

@@ -2,7 +2,7 @@
    Puzzles in puzzles/YYYY-MM.json: {date, number, difficulty, rows[5] ('#' = block); Sundays: rows[7] = Big Gridectomy (7x7), across/down:[{n,r,c,len,clue}]} */
 (function () {
   "use strict";
-  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "12";
+  var script = document.currentScript, BASE = new URL(".", script.src).href, BUILD = "13";
   // Normie mode: everyday clues from puzzles/normie/, stats under "n-" keys.
   var NORMIE = !!(window.MW_mode && MW_mode() === "normie"), PFX = NORMIE ? "n-" : "", PDIR = NORMIE ? "puzzles/normie/" : "puzzles/", NAME = NORMIE ? "Gridectomy (Normie)" : "Gridectomy";
   var root = document.getElementById("grx");
@@ -70,6 +70,10 @@
   // ---------- model ----------
   function N() { return P ? P.rows.length : 5; }  // 5 daily; 7 for Big Gridectomy (Sundays)
   function big() { return N() > 5; }
+  // 2 Jan 2027 (owner): Abbrevix, the first of every month, where every answer is a medical
+  // acronym clued by what it stands for. Marked {special:"abbrevix"} on the day. The player has
+  // to be told, or the clues read like someone forgot to write them.
+  function abbrevix() { return !!(P && P.special === "abbrevix"); }
   function blk(r, c) { return r < 0 || c < 0 || r >= N() || c >= N() || P.rows[r][c] === "#"; }
   function ans(r, c) { return P.rows[r][c]; }
   function entryAt(r, c, dir) {
@@ -118,7 +122,7 @@
     var r = $("result");
     if (!st.done) { r.hidden = true; return; }
     var extra = st.win ? (st.checks ? " \u00b7 " + st.checks + " check" + (st.checks > 1 ? "s" : "") : " \u00b7 clean") : "";
-    var share = (big() ? NAME.replace("Gridectomy", "Big Gridectomy") : NAME) + " #" + P.number + (isLive() ? "" : " (archive)") + " \u00b7 " + P.difficulty + " " + ICON[P.difficulty] + "\n" + (st.win ? "\u23f1 " + fmt(st.t) + extra : "\ud83c\udff3\ufe0f Grid won today") + "\nmaladywise.com";
+    var share = (abbrevix() ? NAME.replace("Gridectomy", "Abbrevix") : big() ? NAME.replace("Gridectomy", "Big Gridectomy") : NAME) + " #" + P.number + (isLive() ? "" : " (archive)") + " \u00b7 " + P.difficulty + " " + ICON[P.difficulty] + "\n" + (st.win ? "\u23f1 " + fmt(st.t) + extra : "\ud83c\udff3\ufe0f Grid won today") + "\nmaladywise.com";
     var pct = stats.played ? Math.round(stats.wins / stats.played * 100) : 0;
     r.hidden = false;
     r.innerHTML = '<div class="stats"><div><b>' + stats.played + '</b><span>Played</span></div><div><b>' + pct + '</b><span>Win %</span></div><div><b>' + stats.streak + '</b><span>Streak</span></div><div><b>' + stats.best + "</b><span>Best</span></div></div>" +
@@ -311,14 +315,21 @@
       }
       if (!st.g || st.g.length !== N()) st.g = P.rows.map(function (row) { return row.split("").map(function () { return ""; }); });
       var first = P.across[0]; sel = { r: first.r, c: first.c, dir: "a" };
-      $("eyebrow").textContent = (isLive() ? (big() ? "Big Gridectomy" : "Gridectomy") : "Archive") + " \u00b7 #" + P.number + " \u00b7 " + nice(date);
+      $("eyebrow").textContent = (isLive() ? (abbrevix() ? "Abbrevix" : big() ? "Big Gridectomy" : "Gridectomy") : "Archive") + " \u00b7 #" + P.number + " \u00b7 " + nice(date);
       // 22 Dec 2026 (owner): a themed week. When a run of grids shares a theme the puzzle carries
       // {theme, themeDay, themeOf} and we show the name plus which day of the run this is. Absent
       // on an ordinary day, so nothing changes for puzzles without it.
       var th = $("theme");
       if (th) {
-        if (P.theme && P.themeOf) {
+        if (abbrevix()) {
           th.hidden = false;
+          th.firstChild.textContent = "Abbrevix";
+          th.lastChild.textContent = "every answer is an acronym";
+          th.lastChild.className = "dots words";
+          th.lastChild.removeAttribute("aria-label");
+        } else if (P.theme && P.themeOf) {
+          th.hidden = false;
+          th.lastChild.className = "dots";
           th.firstChild.textContent = P.theme;
           var d = "";
           for (var ti = 1; ti <= P.themeOf; ti++) d += (ti <= (P.themeDay || 1) ? "\u25cf" : "\u25cb");

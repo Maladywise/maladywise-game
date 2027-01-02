@@ -9,6 +9,7 @@ dated before this month, so rebuilding one month does not renumber the ones afte
 import json, os, sys, random, collections, datetime, glob, io as _io
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from grid_fill import bank, slots, cells, PAT5, PAT5_ALL, PAT7, ROOT
+from grid_acro import ACRO, PAT_ACRO, fill as acro_fill
 
 B, USED = bank()
 # 29 Dec 2026: the bank only grows as fast as the months do, and it held just 22 seven-letter
@@ -19,6 +20,11 @@ try:
         B.setdefault(_w, []).append(_c)
 except ImportError:
     pass
+# 2 Jan 2027 (owner): "allow these as crossword answers in gridectomy". Acronyms now sit in the
+# ordinary bank too, clued by what they stand for, so they turn up in any month's grids and not
+# only in the Abbrevix special on the first.
+for _a, _c in ACRO.items():
+    if len(_a) >= 3: B.setdefault(_a, []).append(_c + ", in short")
 bylen = collections.defaultdict(list)
 for w in B: bylen[len(w)].append(w)
 MED = ("vein","bone","blood","heart","lung","nerve","drug","medic","patient","artery","muscle","skin",
@@ -92,6 +98,30 @@ clueuse = collections.Counter()
 out = []; n = start_number()
 d = datetime.date(YEAR, MONTH, 1)
 while d.month == MONTH:
+    # 2 Jan 2027 (owner): the first of every month is Abbrevix, where every entry is a medical
+    # acronym clued by what it stands for. Its grids come from grid_acro.py, which has its own
+    # 7x7 patterns because the ordinary ones need five-letter entries and there are only twelve
+    # five-letter acronyms.
+    if d.day == 1:
+        made = None
+        for attempt in range(60):
+            pat = PAT_ACRO[(int(YM.replace("-", "")) + attempt) % len(PAT_ACRO)]
+            rows = acro_fill(pat, rng)
+            if not rows or tuple(rows) in seen: continue
+            _g, sl = slots(pat)
+            acr, dwn = entries(rows, sl)
+            for e in acr + dwn:
+                e["clue"] = ACRO[e["w"]]; del e["w"]
+            made = (rows, acr, dwn); break
+        if made is None:
+            print("could not build Abbrevix for", d); sys.exit(1)
+        rows, acr, dwn = made
+        seen.add(tuple(rows))
+        n += 1
+        out.append({"date": d.isoformat(), "number": n, "difficulty": DIFF[d.weekday()],
+                    "special": "abbrevix", "rows": rows, "across": acr, "down": dwn})
+        d += datetime.timedelta(days=1)
+        continue
     sunday = d.weekday() == 6
     best = None
     # 29 Dec 2026: the clue bank only holds words already clued in an earlier month, so three new
@@ -145,4 +175,6 @@ for r in out:
         assert "#" not in w, r["date"]
     assert all(e["clue"] for e in r["across"] + r["down"]), r["date"]
 json.dump(out, open(os.path.join(ROOT, "gridectomy/puzzles/%s.json" % YM), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print("gridectomy %s: %d days, #%d to #%d, %d 7x7 Sundays" % (YM, len(out), out[0]["number"], out[-1]["number"], sum(1 for r in out if len(r["rows"]) == 7)))
+print("gridectomy %s: %d days, #%d to #%d, %d 7x7 grids, %d Abbrevix"
+      % (YM, len(out), out[0]["number"], out[-1]["number"], sum(1 for r in out if len(r["rows"]) == 7),
+         sum(1 for r in out if r.get("special") == "abbrevix")))

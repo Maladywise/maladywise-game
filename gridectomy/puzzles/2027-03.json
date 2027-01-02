@@ -3,85 +3,116 @@
   "date": "2027-03-01",
   "number": 136,
   "difficulty": "Easy",
+  "special": "abbrevix",
   "rows": [
-   "#SWAB",
-   "#TAXA",
-   "COLON",
-   "AMEN#",
-   "PASS#"
+   "MRSA#A#",
+   "E###OA#",
+   "C##MCAS",
+   "F#HSD#T",
+   "SJIA##E",
+   "#IE###M",
+   "#A#DGBI"
   ],
   "across": [
    {
     "n": 1,
     "r": 0,
-    "c": 1,
+    "c": 0,
     "len": 4,
-    "clue": "Self-collected sample for cervical screening"
+    "clue": "Methicillin resistant staphylococcus aureus"
    },
    {
-    "n": 5,
+    "n": 3,
     "r": 1,
-    "c": 1,
+    "c": 4,
+    "len": 2,
+    "clue": "Osteoarthritis"
+   },
+   {
+    "n": 4,
+    "r": 2,
+    "c": 3,
     "len": 4,
-    "clue": "Genera and species, collectively"
+    "clue": "Mast cell activation syndrome"
    },
    {
     "n": 6,
-    "r": 2,
-    "c": 0,
-    "len": 5,
-    "clue": "Large bowel"
+    "r": 3,
+    "c": 2,
+    "len": 3,
+    "clue": "Hypermobility spectrum disorder"
    },
    {
     "n": 7,
-    "r": 3,
-    "c": 0,
-    "len": 4,
-    "clue": "Word at the end of a prayer"
-   },
-   {
-    "n": 8,
     "r": 4,
     "c": 0,
     "len": 4,
-    "clue": "What every registrar hopes to do in the fellowship exam"
+    "clue": "Systemic juvenile idiopathic arthritis"
+   },
+   {
+    "n": 9,
+    "r": 5,
+    "c": 1,
+    "len": 2,
+    "clue": "Infective endocarditis"
+   },
+   {
+    "n": 10,
+    "r": 6,
+    "c": 3,
+    "len": 4,
+    "clue": "Disorders of gut-brain interaction"
    }
   ],
   "down": [
    {
     "n": 1,
     "r": 0,
-    "c": 1,
+    "c": 0,
     "len": 5,
-    "clue": "What the wound leaves"
+    "clue": "Myalgic encephalomyelitis/chronic fatigue syndrome"
    },
    {
     "n": 2,
     "r": 0,
-    "c": 2,
-    "len": 5,
-    "clue": "Country with a dragon on its flag"
+    "c": 5,
+    "len": 3,
+    "clue": "Abdominal aortic aneurysm"
    },
    {
     "n": 3,
-    "r": 0,
-    "c": 3,
-    "len": 5,
-    "clue": "Long cables leaving nerve cell bodies"
+    "r": 1,
+    "c": 4,
+    "len": 3,
+    "clue": "Obsessive compulsive disorder"
    },
    {
     "n": 4,
-    "r": 0,
-    "c": 4,
+    "r": 2,
+    "c": 3,
     "len": 3,
-    "clue": "Prohibition (asbestos got a total one in Australia in 2003)"
+    "clue": "Multiple system atrophy"
+   },
+   {
+    "n": 5,
+    "r": 2,
+    "c": 6,
+    "len": 5,
+    "clue": "St elevation myocardial infarction"
    },
    {
     "n": 6,
-    "r": 2,
-    "c": 0,
+    "r": 3,
+    "c": 2,
     "len": 3,
-    "clue": "Bathing headwear"
+    "clue": "Hypoxic ischaemic encephalopathy"
+   },
+   {
+    "n": 8,
+    "r": 4,
+    "c": 1,
+    "len": 3,
+    "clue": "Juvenile idiopathic arthritis"
    }
   ]
  },
